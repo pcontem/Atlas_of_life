@@ -75,10 +75,10 @@ Content level: **full** = holotype, material and biology written from the source
 | Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives (`neobatrachia2`) | 2026-12-25 | 202 | 0 | 0 | 202 | 0 | 29 | 34 | 0 | 0 |
 | Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods (`sarcopterygii`) | 2026-12-25 | 298 | 0 | 15 | 283 | 0 | 30 | 183 | 98 | 0 |
 | Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives (`teleostei1`) | 2026-12-25 | 389 | 0 | 0 | 389 | 0 | 49 | 226 | 7 | 0 |
-| Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives (`teleostei2`) | 2026-12-25 | 246 | 0 | 0 | 246 | 0 | 35 | 151 | 120 | 1 |
+| Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives (`teleostei2`) | 2026-12-25 | 246 | 1 | 33 | 212 | 0 | 35 | 151 | 120 | 1 |
 | Teleostei IV — characins and Neotropical knifefishes (`teleostei4`) | 2026-12-25 | 356 | 0 | 37 | 319 | 0 | 45 | 137 | 154 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
-| **Total** | | **20653** | **1497** | **676** | **18480** | **0** | **1931** | **10061** | **6173** | **13** |
+| **Total** | | **20653** | **1498** | **709** | **18446** | **0** | **1931** | **10061** | **6173** | **13** |
 
 ## NEXT
 
@@ -87,8 +87,8 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 7 | 13 |
-| Thin drafts to rewrite | 727 | 18480 |
-| Partial entries to complete | 41 | 676 |
+| Thin drafts to rewrite | 725 | 18446 |
+| Partial entries to complete | 43 | 709 |
 | Images | 69 | 10061 |
 | Scope checks | 29 | 532 |
 
@@ -1525,26 +1525,22 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Boulengeromyrus, Brevimyrus, Brienomyrus, Campylomormyrus, Cryptomyrus, Cyphomyrus, Genyomyrus, Gnathonemus, Heteromormyrus, Hippopotamyrus, Hyperopisus, Isichthys, Ivindomyrus, Marcusenius, Mormyrops, Mormyrus, Myomyrus, Oxymormyrus, Paramormyrops, Pollimyrus, Stomatorhinus, Chitala, Notopterus, Papyrocranus, Xenomystus, Osteoglossum, Scleropages
 - [ ] **`thin-teleostei1-16`** — Rewrite thin drafts — Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives: Phareodontinae, Pantodontidae (freshwater butterflyfishes) (20)
   Brychaetoides, Brychaetus, Cretophareodus, Dapedoglossus, Furichthys, Macroprosopon, Magnigena, Musperia, Phareodus, Phareodusichthys, Phareoides, Ridewoodichthys, Taverneichthys, Capassopiscis, Cretapantodon, Palaeopantodon, Pankowskipiscis, Pantodon, Petersichthys, Prognathoglossum
-- [ ] **`thin-teleostei2-01`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Alepocephalidae (22)
-  Alepocephalus, Asquamiceps, Aulastomatomorpha, Bajacalifornia, Bathylaco, Bathyprion, Bathytroctes, Carpathichthys, Conocara, Einara, Herwigia, Leptochilichthys, Leptoderma, Microphotolepis, Mirognathus, Narcetes, Palaeotroctes, Photostylus, Rinoctes, Rouleina, Talismania, Xenodermichthys
+- [ ] **`thin-teleostei2-01`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Alepocephalidae (18)
+  Alepocephalus, Asquamiceps, Aulastomatomorpha, Bathylaco, Bathytroctes, Conocara, Einara, Herwigia, Leptoderma, Microphotolepis, Mirognathus, Narcetes, Palaeotroctes, Photostylus, Rinoctes, Rouleina, Talismania, Xenodermichthys
 - [ ] **`thin-teleostei2-02`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Platytroctidae, Clupeomorpha, Clupeiformes, Clupeoidei (30)
   Barbantus, Holtbyrnia, Matsuichthys, Maulisia, Mentodus, Mirorictus, Normichthys, Pectinantus, Persparsia, Platytroctes, Sagamichthys, Searsia, Searsioides, Vachalia, Beurlenichthys, Cynoclupea, Hacquetia, Histiothrissa, Jhingrania, Pseudohilsa, Santanaclupea, Spathodactylus, Spratticeps, Alisea, Audenaerdia, Austroclupea, Azalois, Beksinskiella, Chirocentrus, Etringus
-- [ ] **`thin-teleostei2-03`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Clupeoidei (29)
-  Ganoessus, Ganolytes, Garganoclupea, Gosiutichthys, Horaclupea, Italoclupea, Karaganops, Knightia, Lecceclupea, Leufuichthys, Lygisma, Maicopiella, Marambionella, Nardoclupea, Nolfia, Paleopiquitinga, Primisardinella, Quisque, Rupelia, Sahelinia, Sarmatella, Scombroclupea, Smithites, Vectichthys, Waihaoclupea, Wisslerius, Xenophanis, Xyne, Xyrinius
-- [ ] **`thin-teleostei2-04`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Alosidae, Clupeidae, Clupeopsidae (12)
-  Alosa, Brevoortia, Eoalosa, Ethmidium, Moldavichthys, Sanalosa, Sardina, Sardinops, Clupea, Sprattus, Clupeopsis, Monosmilus
-- [ ] **`thin-teleostei2-05`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Dorosomatidae, Dussumieriidae (29)
-  Amblygaster, Anodontostoma, Bolcaichthys, Chasmoclupea, Clupanodon, Dorosoma, Escualosa, Ethmalosa, Gonialosa, Gudusia, Harengula, Herklotsichthys, Hilsa, Konosirus, Lile, Nematalosa, Opisthonema, Platanichthys, Ramnogaster, Rhinosardinia, Sardinella, Strangomera, Tenualosa, Dussumieria, Etrumeus, Lepidoclupea, Paretrumeus, Portoselvaggioclupea, Pseudoetringus
-- [ ] **`thin-teleostei2-06`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Ehiravinae, Pellonulinae, Engraulidae, Coiliinae (30)
-  Clupeichthys, Clupeoides, Clupeonella, Corica, Dayella, Ehirava, Gilchristella, Minyclupeoides, Sauvagella, Spratellomorpha, Sundasalanx, Congothrissa, Laeviscutella, Limnothrissa, Microthrissa, Nannothrissa, Odaxothrissa, Pellonula, Poecilothrissa, Potamothrissa, Sierrathrissa, Stolothrissa, Thrattidion, Engraulites, Coilia, Lycothrissa, Papuengraulis, Setipinna, Thrissina, Thryssa
-- [ ] **`thin-teleostei2-07`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Engraulinae, Hyperlophidae, Pristigasteridae, Spratelloididae, Denticipitidae (28)
-  Amazonsprattus, Anchoa, Anchovia, Anchoviella, Cetengraulis, Encrasicholina, Engraulis, Eoengraulis, Jurengraulis, Lycengraulis, Pterengraulis, Stolephorus, Hyperlophus, Potamalosa, Chirocentrodon, Ilisha, Neoopisthopterus, Odontognathus, Opisthopterus, Pellona, Pliosteostoma, Pristigaster, Raconda, Jenkinsia, Spratelloides, Trollichthys, Denticeps, Palaeodenticeps
-- [ ] **`thin-teleostei2-08`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Ellimmichthyiformes, Ancashichthyidae, Armigatidae, Gasteroclupeidae, Paraclupeidae, Scutatuspinosidae (27)
-  Codoichthys, Horseshoeichthys, Ornategulum, Ranulfoichthys, Sorbinichthys, Aijaichthys, Ancashichthys, Armigatus, Pugliaclupea, Diplomystus, Gasteroclupea, Guiclupea, Caboellimma, Ellimma, Ellimmichthys, Eoellimmichthys, Ezkutuberezi, Kwangoclupea, Paraclupea, Rhombichthys, Scutatoclupea, Thorectichthys, Triplomystus, Tunisiaclupea, Tycheroichthys, Foreyclupea, Scutatuspinosus
-- [ ] **`thin-teleostei2-09`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Ostariophysi, Gonorynchiformes, Chanidae (22)
-  Ancylostylos, Erythrinolepis, Nardonoides, Sorbininardus, Tischlingerichthys, Apulichthys, Halecopsis, Neohalecopsis, Phractolaemus, Aethalionopsis, Cabindachanos, Caeus, Chanos, Dastilbe, Eucoelogaster, Francischanos, Gordichthys, Nanaichthys, Parachanos, Rubiesichthys, Tharrhias, Vango
-- [ ] **`thin-teleostei2-10`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Gonorynchidae, Kneriidae, Otophysi, Clupavidae (17)
-  Charitopsis, Charitosomus, Gonorynchus, Hakeliosomus, Judeichthys, Lecceichthys, Notogoneus, Ramallichthys, Sapperichthys, Cromeria, Grasseichthys, Kneria, Parakneria, Acronichthys, Chanoides, Clupavus, Lusitanichthys
+- [ ] **`thin-teleostei2-03`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Clupeoidei (26)
+  Ganoessus, Ganolytes, Garganoclupea, Gosiutichthys, Italoclupea, Karaganops, Lecceclupea, Lygisma, Maicopiella, Marambionella, Nardoclupea, Nolfia, Paleopiquitinga, Primisardinella, Quisque, Rupelia, Sahelinia, Sarmatella, Scombroclupea, Smithites, Vectichthys, Waihaoclupea, Wisslerius, Xenophanis, Xyne, Xyrinius
+- [ ] **`thin-teleostei2-04`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Alosidae, Clupeidae, Clupeopsidae, Dorosomatidae (26)
+  Brevoortia, Eoalosa, Ethmidium, Moldavichthys, Sanalosa, Sardina, Sprattus, Clupeopsis, Amblygaster, Anodontostoma, Bolcaichthys, Chasmoclupea, Clupanodon, Dorosoma, Escualosa, Gonialosa, Gudusia, Harengula, Herklotsichthys, Hilsa, Lile, Nematalosa, Opisthonema, Ramnogaster, Rhinosardinia, Tenualosa
+- [ ] **`thin-teleostei2-05`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Dussumieriidae, Ehiravinae, Pellonulinae, Engraulidae (28)
+  Dussumieria, Etrumeus, Lepidoclupea, Paretrumeus, Portoselvaggioclupea, Pseudoetringus, Clupeichthys, Clupeoides, Clupeonella, Corica, Dayella, Ehirava, Minyclupeoides, Sauvagella, Spratellomorpha, Sundasalanx, Congothrissa, Laeviscutella, Limnothrissa, Microthrissa, Nannothrissa, Odaxothrissa, Pellonula, Poecilothrissa, Potamothrissa, Stolothrissa, Thrattidion, Engraulites
+- [ ] **`thin-teleostei2-06`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Coiliinae, Engraulinae, Hyperlophidae, Pristigasteridae (29)
+  Coilia, Lycothrissa, Papuengraulis, Setipinna, Thrissina, Thryssa, Amazonsprattus, Anchoa, Anchovia, Anchoviella, Cetengraulis, Encrasicholina, Engraulis, Eoengraulis, Jurengraulis, Lycengraulis, Pterengraulis, Stolephorus, Hyperlophus, Potamalosa, Chirocentrodon, Ilisha, Neoopisthopterus, Odontognathus, Opisthopterus, Pellona, Pliosteostoma, Pristigaster, Raconda
+- [ ] **`thin-teleostei2-07`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Spratelloididae, Denticipitidae, Ellimmichthyiformes, Ancashichthyidae, Armigatidae, Gasteroclupeidae, Paraclupeidae, Scutatuspinosidae, Ostariophysi (30)
+  Jenkinsia, Spratelloides, Trollichthys, Palaeodenticeps, Codoichthys, Horseshoeichthys, Ornategulum, Ranulfoichthys, Aijaichthys, Ancashichthys, Pugliaclupea, Guiclupea, Caboellimma, Eoellimmichthys, Ezkutuberezi, Kwangoclupea, Paraclupea, Rhombichthys, Scutatoclupea, Thorectichthys, Triplomystus, Tunisiaclupea, Tycheroichthys, Foreyclupea, Scutatuspinosus, Ancylostylos, Erythrinolepis, Nardonoides, Sorbininardus, Tischlingerichthys
+- [ ] **`thin-teleostei2-08`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Gonorynchiformes, Chanidae, Gonorynchidae, Kneriidae, Otophysi, Clupavidae (25)
+  Apulichthys, Neohalecopsis, Aethalionopsis, Cabindachanos, Caeus, Eucoelogaster, Francischanos, Gordichthys, Nanaichthys, Parachanos, Rubiesichthys, Tharrhias, Charitopsis, Charitosomus, Hakeliosomus, Lecceichthys, Notogoneus, Ramallichthys, Sapperichthys, Cromeria, Grasseichthys, Kneria, Parakneria, Chanoides, Lusitanichthys
 - [ ] **`thin-teleostei4-01`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Characiformes, Characoidei, Acestrorhamphidae (30)
   Eotexachara, Primuluchara, Bryconetes, Chalceus, Hepsetus, Lepidarchus, Paleotetra, Tiupampichthys, Andromakhe, Aphyodite, Astyanacinus, Axelrodia, Bario, Bramocharax, Brittanichthys, Bryconella, Carlana, Coptobrycon, Ctenobrycon, Dectobrycon, Deuterodon, Dinotopterygium, Erythrocharax, Genycharax, Grundulus, Gymnocharacinus, Gymnocorymbus, Hasemania, Hemigrammus, Hollandichthys
 - [ ] **`thin-teleostei4-02`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Acestrorhamphidae (30)
@@ -1652,6 +1648,10 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Cheirolepis, Platysomus, Bobasatrania
 - [ ] **`partial-sarcopterygii-01`** — Complete partial entries — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Actinistia (coelacanths), Coelacanthiformes, Latimeriidae, Mawsoniidae, Rhabdodermatidae, Onychodontida, Dipnoi (lungfishes), Holoptychiidae, Elpistostegalia, Tristichopteridae, Osteichthyes (15)
   Allenypterus, Coelacanthus, Rebellatrix, Latimeria, Axelrodichthys, Mawsonia, Caridosuctor, Onychodus, Dipterus, Griphognathus, Holoptychius, Laccognathus, Tiktaalik, Eusthenopteron, Lophosteus
+- [ ] **`partial-teleostei2-01`** — Complete partial entries — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Alepocephalidae, Clupeoidei, Alosidae, Clupeidae, Clupeopsidae, Dorosomatidae, Ehiravinae, Pellonulinae, Denticipitidae, Armigatidae, Gasteroclupeidae, Paraclupeidae, Gonorynchiformes, Chanidae (29)
+  Bajacalifornia, Bathyprion, Carpathichthys, Leptochilichthys, Horaclupea, Knightia, Leufuichthys, Alosa, Sardinops, Clupea, Monosmilus, Ethmalosa, Konosirus, Platanichthys, Sardinella, Strangomera, Gilchristella, Sierrathrissa, Denticeps, Armigatus, Diplomystus, Gasteroclupea, Ellimma, Ellimmichthys, Halecopsis, Phractolaemus, Chanos, Dastilbe, Vango
+- [ ] **`partial-teleostei2-02`** — Complete partial entries — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Gonorynchidae, Otophysi, Clupavidae (4)
+  Gonorynchus, Judeichthys, Acronichthys, Clupavus
 - [ ] **`partial-teleostei4-01`** — Complete partial entries — Teleostei IV — characins and Neotropical knifefishes: Characoidei, Acestrorhamphidae, Alestidae, Anostomidae, Bryconidae, Characidae, Iguanodectidae, Lebiasinidae, Parodontidae, Colossomatinae, Myleinae, Serrasalminae, Stevardiinae, Triportheidae, Citharinidae, Distichodontidae, Apteronotidae (30)
   Arnoldichthys, Tarumania, Astyanax, Hyphessobrycon, Stygichthys, Ladigesia, Brevidens, Brycon, Salminus, Exodon, Iguanodectes, Copella, Derhamia, Lebiasina, Saccodon, Colossoma, Myloplus, Ossubtus, Tometes, Megapiranha, Metynnis, Pygopristis, Corynopoma, Triportheus, Citharidium, Distichodus, Magosternarchus, Orthosternarchus, Sternarchorhynchus, Tenebrosternarchus
 - [ ] **`partial-teleostei4-02`** — Complete partial entries — Teleostei IV — characins and Neotropical knifefishes: Gymnotidae, Rhamphichthyidae, Sternopygidae, Eigenmanniinae, Otophysi (7)
@@ -4418,39 +4418,39 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 
 - **Otocephala**
 - **Alepocephaliformes**
-- **Alepocephalidae**: ○Alepocephalus, ○Asquamiceps, ○Aulastomatomorpha, ○Bajacalifornia ⌀, ○Bathylaco, ○Bathyprion ⌀, ○Bathytroctes, ○Carpathichthys ⌀, ○Conocara, ○Einara ⌀, ○Herwigia ⌀, ○Leptochilichthys, ○Leptoderma, ○Microphotolepis ⌀, ○Mirognathus ⌀, ○Narcetes, ○Palaeotroctes ⌀, ○Photostylus ⌀, ○Rinoctes ⌀, ○Rouleina, ○Talismania, ○Xenodermichthys
+- **Alepocephalidae**: ○Alepocephalus, ○Asquamiceps, ○Aulastomatomorpha, ◐Bajacalifornia ⌀, ○Bathylaco, ◐Bathyprion ⌀, ○Bathytroctes, ◐Carpathichthys ⌀, ○Conocara, ○Einara ⌀, ○Herwigia ⌀, ◐Leptochilichthys, ○Leptoderma, ○Microphotolepis ⌀, ○Mirognathus ⌀, ○Narcetes, ○Palaeotroctes ⌀, ○Photostylus ⌀, ○Rinoctes ⌀, ○Rouleina, ○Talismania, ○Xenodermichthys
 - **Platytroctidae**: ○Barbantus, ○Holtbyrnia ⌀, ○Matsuichthys ⌀, ○Maulisia ⌀, ○Mentodus, ○Mirorictus ⌀, ○Normichthys ⌀, ○Pectinantus ⌀, ○Persparsia ⌀, ○Platytroctes, ○Sagamichthys ⌀, ○Searsia ⌀, ○Searsioides ⌀, ○Vachalia ⌀
 - **Clupeomorpha**: ○Beurlenichthys ⌀
 - **Clupeiformes**: ○Cynoclupea ⌀, ○Hacquetia ⌀, ○Histiothrissa, ○Jhingrania ⌀, ○Pseudohilsa ⌀, ○Santanaclupea, ○Spathodactylus ⌀, ○Spratticeps ⌀
-- **Clupeoidei**: ○Alisea, ○Audenaerdia ⌀, ○Austroclupea ⌀, ○Azalois ⌀, ○Beksinskiella ⌀, ○Chirocentrus, ○Etringus ⌀, ○Ganoessus ⌀, ○Ganolytes ⌀, ○Garganoclupea ⌀, ○Gosiutichthys ⌀, ○Horaclupea ⌀, ○Italoclupea ⌀, ○Karaganops ⌀, ○Knightia, ○Lecceclupea ⌀, ○Leufuichthys ⌀, ○Lygisma ⌀, ○Maicopiella ⌀, ○Marambionella ⌀, ○Nardoclupea ⌀, ○Nolfia ⌀, ○Paleopiquitinga ⌀, ○Primisardinella ⌀, ○Quisque ⌀, ○Rupelia ⌀, ○Sahelinia ⌀, ○Sarmatella ⌀, ○Scombroclupea, ○Smithites ⌀, ○Vectichthys ⌀, ○Waihaoclupea ⌀, ○Wisslerius ⌀, ○Xenophanis ⌀, ○Xyne ⌀, ○Xyrinius ⌀
-- **Alosidae**: ○Alosa, ○Brevoortia, ○Eoalosa ⌀, ○Ethmidium, ○Moldavichthys ⌀, ○Sanalosa ⌀, ○Sardina ⌀, ○Sardinops
-- **Clupeidae**: ○Clupea, ○Sprattus
-- **Clupeopsidae**: ○Clupeopsis ⌀, ○Monosmilus
-- **Dorosomatidae**: ○Amblygaster, ○Anodontostoma, ○Bolcaichthys ⌀, ○Chasmoclupea ⌀, ○Clupanodon ⌀, ○Dorosoma, ○Escualosa, ○Ethmalosa, ○Gonialosa, ○Gudusia, ○Harengula, ○Herklotsichthys, ○Hilsa, ○Konosirus, ○Lile, ○Nematalosa, ○Opisthonema, ○Platanichthys ⌀, ○Ramnogaster, ○Rhinosardinia ⌀, ○Sardinella, ○Strangomera, ○Tenualosa
+- **Clupeoidei**: ○Alisea, ○Audenaerdia ⌀, ○Austroclupea ⌀, ○Azalois ⌀, ○Beksinskiella ⌀, ○Chirocentrus, ○Etringus ⌀, ○Ganoessus ⌀, ○Ganolytes ⌀, ○Garganoclupea ⌀, ○Gosiutichthys ⌀, ◐Horaclupea ⌀, ○Italoclupea ⌀, ○Karaganops ⌀, ◐Knightia, ○Lecceclupea ⌀, ◐Leufuichthys ⌀, ○Lygisma ⌀, ○Maicopiella ⌀, ○Marambionella ⌀, ○Nardoclupea ⌀, ○Nolfia ⌀, ○Paleopiquitinga ⌀, ○Primisardinella ⌀, ○Quisque ⌀, ○Rupelia ⌀, ○Sahelinia ⌀, ○Sarmatella ⌀, ○Scombroclupea, ○Smithites ⌀, ○Vectichthys ⌀, ○Waihaoclupea ⌀, ○Wisslerius ⌀, ○Xenophanis ⌀, ○Xyne ⌀, ○Xyrinius ⌀
+- **Alosidae**: ◐Alosa, ○Brevoortia, ○Eoalosa ⌀, ○Ethmidium, ○Moldavichthys ⌀, ○Sanalosa ⌀, ○Sardina ⌀, ◐Sardinops
+- **Clupeidae**: ◐Clupea, ○Sprattus
+- **Clupeopsidae**: ○Clupeopsis ⌀, ◐Monosmilus
+- **Dorosomatidae**: ○Amblygaster, ○Anodontostoma, ○Bolcaichthys ⌀, ○Chasmoclupea ⌀, ○Clupanodon ⌀, ○Dorosoma, ○Escualosa, ◐Ethmalosa, ○Gonialosa, ○Gudusia, ○Harengula, ○Herklotsichthys, ○Hilsa, ◐Konosirus, ○Lile, ○Nematalosa, ○Opisthonema, ◐Platanichthys ⌀, ○Ramnogaster, ○Rhinosardinia ⌀, ◐Sardinella, ◐Strangomera, ○Tenualosa
 - **Dussumieriidae**: ○Dussumieria, ○Etrumeus, ○Lepidoclupea ⌀, ○Paretrumeus ⌀, ○Portoselvaggioclupea ⌀, ○Pseudoetringus ⌀
 - **Ehiravidae**
-- **Ehiravinae**: ○Clupeichthys, ○Clupeoides, ○Clupeonella, ○Corica, ○Dayella, ○Ehirava ⌀, ○Gilchristella, ○Minyclupeoides ⌀, ○Sauvagella ⌀, ○Spratellomorpha ⌀, ○Sundasalanx ⌀
-- **Pellonulinae**: ○Congothrissa ⌀, ○Laeviscutella ⌀, ○Limnothrissa ⌀, ○Microthrissa, ○Nannothrissa ⌀, ○Odaxothrissa, ○Pellonula, ○Poecilothrissa ⌀, ○Potamothrissa ⌀, ○Sierrathrissa ⌀, ○Stolothrissa ⌀, ○Thrattidion ⌀
+- **Ehiravinae**: ○Clupeichthys, ○Clupeoides, ○Clupeonella, ○Corica, ○Dayella, ○Ehirava ⌀, ◐Gilchristella, ○Minyclupeoides ⌀, ○Sauvagella ⌀, ○Spratellomorpha ⌀, ○Sundasalanx ⌀
+- **Pellonulinae**: ○Congothrissa ⌀, ○Laeviscutella ⌀, ○Limnothrissa ⌀, ○Microthrissa, ○Nannothrissa ⌀, ○Odaxothrissa, ○Pellonula, ○Poecilothrissa ⌀, ○Potamothrissa ⌀, ◐Sierrathrissa ⌀, ○Stolothrissa ⌀, ○Thrattidion ⌀
 - **Engraulidae**: ○Engraulites ⌀
 - **Coiliinae**: ○Coilia, ○Lycothrissa ⌀, ○Papuengraulis ⌀, ○Setipinna, ○Thrissina ⌀, ○Thryssa ⌀
 - **Engraulinae**: ○Amazonsprattus, ○Anchoa, ○Anchovia, ○Anchoviella, ○Cetengraulis, ○Encrasicholina, ○Engraulis, ○Eoengraulis ⌀, ○Jurengraulis ⌀, ○Lycengraulis, ○Pterengraulis, ○Stolephorus
 - **Hyperlophidae**: ○Hyperlophus, ○Potamalosa ⌀
 - **Pristigasteridae**: ○Chirocentrodon, ○Ilisha, ○Neoopisthopterus ⌀, ○Odontognathus, ○Opisthopterus, ○Pellona, ○Pliosteostoma ⌀, ○Pristigaster, ○Raconda
 - **Spratelloididae**: ○Jenkinsia, ○Spratelloides, ○Trollichthys ⌀
-- **Denticipitidae**: ○Denticeps, ○Palaeodenticeps ⌀
-- **Ellimmichthyiformes**: ○Codoichthys ⌀, ○Horseshoeichthys ⌀, ○Ornategulum ⌀, ○Ranulfoichthys ⌀, ○Sorbinichthys
+- **Denticipitidae**: ◐Denticeps, ○Palaeodenticeps ⌀
+- **Ellimmichthyiformes**: ○Codoichthys ⌀, ○Horseshoeichthys ⌀, ○Ornategulum ⌀, ○Ranulfoichthys ⌀, ●Sorbinichthys
 - **Ancashichthyidae**: ○Aijaichthys ⌀, ○Ancashichthys ⌀
-- **Armigatidae**: ○Armigatus, ○Pugliaclupea ⌀
-- **Gasteroclupeidae**: ○Diplomystus, ○Gasteroclupea ⌀, ○Guiclupea ⌀
-- **Paraclupeidae**: ○Caboellimma ⌀, ○Ellimma, ○Ellimmichthys ⌀, ○Eoellimmichthys ⌀, ○Ezkutuberezi ⌀, ○Kwangoclupea ⌀, ○Paraclupea ⌀, ○Rhombichthys, ○Scutatoclupea ⌀, ○Thorectichthys ⌀, ○Triplomystus ⌀, ○Tunisiaclupea ⌀, ○Tycheroichthys ⌀
+- **Armigatidae**: ◐Armigatus, ○Pugliaclupea ⌀
+- **Gasteroclupeidae**: ◐Diplomystus, ◐Gasteroclupea ⌀, ○Guiclupea ⌀
+- **Paraclupeidae**: ○Caboellimma ⌀, ◐Ellimma, ◐Ellimmichthys ⌀, ○Eoellimmichthys ⌀, ○Ezkutuberezi ⌀, ○Kwangoclupea ⌀, ○Paraclupea ⌀, ○Rhombichthys, ○Scutatoclupea ⌀, ○Thorectichthys ⌀, ○Triplomystus ⌀, ○Tunisiaclupea ⌀, ○Tycheroichthys ⌀
 - **Scutatuspinosidae**: ○Foreyclupea ⌀, ○Scutatuspinosus ⌀
 - **Ostariophysi**: ○Ancylostylos ⌀, ○Erythrinolepis ⌀, ○Nardonoides ⌀, ○Sorbininardus ⌀, ○Tischlingerichthys ⌀
-- **Gonorynchiformes**: ○Apulichthys ⌀, ○Halecopsis ⌀, ○Neohalecopsis ⌀, ○Phractolaemus
-- **Chanidae**: ○Aethalionopsis, ○Cabindachanos ⌀, ○Caeus ⌀, ○Chanos, ○Dastilbe, ○Eucoelogaster ⌀, ○Francischanos ⌀, ○Gordichthys ⌀, ○Nanaichthys ⌀, ○Parachanos ⌀, ○Rubiesichthys ⌀, ○Tharrhias ⌀, ○Vango ⌀
-- **Gonorynchidae**: ○Charitopsis, ○Charitosomus ⌀, ○Gonorynchus, ○Hakeliosomus ⌀, ○Judeichthys ⌀, ○Lecceichthys ⌀, ○Notogoneus, ○Ramallichthys ⌀, ○Sapperichthys ⌀
+- **Gonorynchiformes**: ○Apulichthys ⌀, ◐Halecopsis ⌀, ○Neohalecopsis ⌀, ◐Phractolaemus
+- **Chanidae**: ○Aethalionopsis, ○Cabindachanos ⌀, ○Caeus ⌀, ◐Chanos, ◐Dastilbe, ○Eucoelogaster ⌀, ○Francischanos ⌀, ○Gordichthys ⌀, ○Nanaichthys ⌀, ○Parachanos ⌀, ○Rubiesichthys ⌀, ○Tharrhias ⌀, ◐Vango ⌀
+- **Gonorynchidae**: ○Charitopsis, ○Charitosomus ⌀, ◐Gonorynchus, ○Hakeliosomus ⌀, ◐Judeichthys ⌀, ○Lecceichthys ⌀, ○Notogoneus, ○Ramallichthys ⌀, ○Sapperichthys ⌀
 - **Kneriidae**: ○Cromeria, ○Grasseichthys ⌀, ○Kneria, ○Parakneria ⌀
-- **Otophysi**: ○Acronichthys ⌀, ○Chanoides
-- **Clupavidae**: ○Clupavus ⌀, ○Lusitanichthys ⌀
+- **Otophysi**: ◐Acronichthys ⌀, ○Chanoides
+- **Clupavidae**: ◐Clupavus ⌀, ○Lusitanichthys ⌀
 
 ### Teleostei IV — characins and Neotropical knifefishes (`teleostei4`) — 356 genera, 45 clades
 

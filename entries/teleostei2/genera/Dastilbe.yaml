@@ -8,8 +8,8 @@ type_species: ''
 type_species_note: ''
 summary: Small milkfish relative found in great numbers in the Early Cretaceous Crato Formation of Brazil.
 size:
-  length_m: null
-  note: No size taken from the harvested sources (pending).
+  length_m: [0.15, 0.15]
+  note: Greatest length given by the cited Wikipedia article.
 age:
   first_ma: 121.4
   last_ma: 48.07
@@ -69,10 +69,11 @@ formations:
   id: unnamed-serie-alagaos-brazil
 fossil_material:
   holotype: ''
-  material: ''
+  material: Many complete skeletons from the Crato Formation; most are 2.5 to 6 cm long.
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Small predator of other fishes, probably also of its own kind. It seems to have moved between the sea and
+  fresh water, tolerated very salty water and often died in masses.
 images:
 - kind: fossil
   file: 114 million year old Cretaceous Dastilbe crandalli fossil from the Crato formation Ceara Brazil view 1.jpg
@@ -177,5 +178,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; completeness.'
   reviews: []
