@@ -1,0 +1,88 @@
+name: Arcodonichthys
+rank: genus
+parent: pycnodontiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Pycnodontiformes.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Poyato-Ariza and Bermúdez-Rochas 2007
+type_species: Arcodonichthys pasiegae
+type_species_note: The only valid species.
+summary: A pycnodont from the Early Cretaceous of Spain and France, known from one species, A. pasiegae.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 143.1
+  last_ma: 121.4
+  early_interval: Berriasian
+  late_interval: Barremian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Arcodonichthys pasiegae
+  authority: Poyato-Ariza and Bermúdez-Rochas 2007
+  first_ma: 143.1
+  last_ma: 66
+  interval: Berriasian–Maastrichtian
+  reference: original description
+formations:
+- formation: El Castellar
+  group: ''
+  members: []
+  country: Spain
+  regions: [Aragon, Aragón]
+  interval: Late Berriasian–Late Barremian
+  occurrences: 2
+  ma: [121.4, 139.1]
+  id: el-castellar-spain
+- formation: Vega de Pas
+  group: ''
+  members: [Viviparus]
+  country: Spain
+  regions: [Cantabria]
+  interval: Cretaceous
+  occurrences: 1
+  ma: [66.0, 143.1]
+  id: vega-de-pas-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Poitou-Charentes]
+  interval: Early Berriasian–Middle Berriasian
+  occurrences: 1
+  ma: [139.1, 143.1]
+  id: unnamed-cherves-de-cognac-levels-3237-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/vector.svg
+  png: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/raster/512x401.png
+  page: https://www.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gyrodus circularis
+  matched: Pycnodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Poyato-Ariza and D. D. Bermúdez-Rochas. 2007. New Pycnodont Fish (Arcodonichthys pasiegae gen. et
+    sp. nov.) from the Early Cretaceous of the Basque-Cantabrian Basin, Northern Spain. Journal of Vertebrate Paleontology
+    29(1):271-275
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Arcodonichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Arcodonichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

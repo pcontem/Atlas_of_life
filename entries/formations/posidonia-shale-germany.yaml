@@ -12,15 +12,15 @@ regions:
 - Würtemberg
 - Württemberg
 location:
-  lat: 48.643
+  lat: 48.646
   lng: 9.526
-  basis: median of 54 PBDB collections that yielded the atlas genera
+  basis: median of 77 PBDB collections that yielded the atlas genera
 age:
   first_ma: 184.2
   last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore]
-lithology: ['"shale"', not reported, claystone, chalk]
+environment: [marine indet., offshore, offshore indet.]
+lithology: ['"shale"', not reported, mudstone, chalk]
 pbdb_collections:
 - '28506'
 - '31896'
@@ -62,8 +62,13 @@ pbdb_collections:
 - '91700'
 - '91704'
 - '91705'
+- '105002'
 - '114111'
 - '114112'
+- '117155'
+- '122460'
+- '122461'
+- '122462'
 - '122463'
 - '132361'
 - '132801'
@@ -75,8 +80,29 @@ pbdb_collections:
 - '138586'
 - '138587'
 - '138730'
+- '138749'
+- '148409'
+- '148410'
+- '148411'
 - '186710'
-includes: [German name of the Posidonia Shale (both spellings are used in PBDB).]
+- '186711'
+- '186712'
+- '186713'
+- '186715'
+- '186716'
+- '186717'
+- '186718'
+- '186719'
+- '228286'
+- '228287'
+- '228288'
+- '228289'
+- '228291'
+- '279895'
+includes:
+- German name of the Posidonia Shale (both spellings are used in PBDB).
+- PBDB collection “Posidonia Shale, Holzmaden (Winterthur collection)” has no formation but is a locality of the
+  Posidonia Shale.
 summary: ''
 paleoenvironment: ''
 sources:

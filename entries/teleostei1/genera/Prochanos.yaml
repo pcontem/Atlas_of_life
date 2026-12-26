@@ -1,0 +1,79 @@
+name: Prochanos
+rank: genus
+parent: albulidae
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Albuliformes
+  / Albulidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Bassani 1879
+type_species: Prochanos rectifrons
+type_species_note: The only valid species.
+summary: An albulid from the Early Cretaceous to Late Cretaceous of Italy and Croatia, known from one species, P.
+  rectifrons.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 110.1
+  last_ma: 93.9
+  early_interval: Albian
+  late_interval: Cenomanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Prochanos rectifrons
+  authority: Bassani 1879
+  first_ma: 110.1
+  last_ma: 93.9
+  interval: Albian–Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Salerno]
+  interval: Middle Albian
+  occurrences: 1
+  ma: [106.3, 110.1]
+  id: unnamed-alburni-mountain-petina-italy
+- formation: Starigrad Limestone
+  group: ''
+  members: []
+  country: Croatia
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: starigrad-limestone-croatia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Albulidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Bassani. 1879. Vorläufige Mitteilungen über die Fischfauna der Insel Lesina. Verhandlungen der Kaiserlich-Königlichen
+    Geologischen Reichsanstalt 1879:162-170
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prochanos (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prochanos
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

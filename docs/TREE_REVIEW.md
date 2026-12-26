@@ -1559,3 +1559,21 @@ Sources: the Wikipedia revisions cited in the clade entries (with their cladogra
 - **Ptycholepiformes** stand in Actinopteri.
 - **Neopterygii** is used in the wide sense, with Redfieldiiformes, Pholidopleuriformes, Platysiagidae, Colobodontidae and Peltopleuriformes. "Perleidiformes" is not supported by recent analyses; its other genera stand in Neopterygii *incertae sedis*.
 - **Acipenseridae**: *Acipenser*, *Huso* and *Sinosturio* after the revision of 2025.
+
+## 2026-12-25 — Actinopterygii II
+Sources: the Wikipedia revisions cited in the clade entries (with their cladograms) and PBDB.
+- Three root clades hang from Neopterygii: **Holostei**, **Pycnodontiformes** and **Teleosteomorpha**. Where the pycnodonts stand inside Neopterygii is disputed, so they are not put in either of the other two.
+- **Teleostei** becomes a volume clade inside Teleosteomorpha, in the wide sense that includes *Pholidophorus* and the other stem teleosts. Its backbone node is removed; Syngnathiformes keeps it as parent.
+- **Holostei** = Ginglymodi (Kyphosichthyiformes, Lepisosteiformes, Semionotiformes) + Halecomorphi (Parasemionotidae, Amiiformes, Ionoscopiformes), with Dapediidae directly in Holostei.
+- **Pachycormiformes** and Aspidorhynchidae stand in Teleosteomorpha, outside Teleostei.
+- **Ichthyodectiformes**, **Tselfatiiformes** and **Crossognathiformes** stand directly in Teleostei: analyses disagree about their order. Varasichthyidae stand there too, outside Crossognathiformes.
+- "Pholidophoriformes" and "Leptolepiformes" of PBDB are grades and are not used; the genera without an agreed place stand in Teleostei *incertae sedis*.
+
+## 2026-12-25 — Teleostei I
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Elopomorpha** and **Osteoglossomorpha** hang from Teleostei (volume clade of Actinopterygii II). Which of the two split first is disputed, so both stand directly in Teleostei.
+- **Elopomorpha**: Elopiformes, Albuliformes, Notacanthiformes and Anguilliformes. The gulper eels are a suborder inside the eels (Saccopharyngoidei), not an order of their own.
+- Families with a single genus are not made into clades: *Protanguilla* and *Coloconger* stand in Anguilliformes, *Myroconger* in Muraenoidei, *Simenchelys* in Synaphobranchidae, *Gymnarchus* in Mormyroidea, *Petrocephalus* in Mormyridae.
+- The fossil eel families of Monte Bolca and Lebanon with one or two genera are not used: their genera stand in Anguilliformes, mostly *incertae sedis*.
+- **Phyllodontidae** stand in Albuliformes, against PBDB (Elopiformes).
+- **Osteoglossomorpha**: Lycopteridae, Hiodontiformes and Osteoglossiformes. Arapaimidae (with *Heterotis*) is a family beside Osteoglossidae, which keeps Osteoglossinae and Phareodontinae.

@@ -1,0 +1,78 @@
+name: Lanxangichthys
+rank: genus
+parent: lepisosteiformes
+incertae_sedis: false
+placement_note: ''
+authority: Cavin et al. 2019
+type_species: Lanxangichthys alticephalus
+type_species_note: The only valid species.
+summary: A lepisosteiform from the Early Cretaceous of Thailand and Laos, known from one species, L. alticephalus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 100.5
+  early_interval: Aptian
+  late_interval: Albian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Lanxangichthys alticephalus
+  authority: Cavin et al. 2019
+  first_ma: 121.4
+  last_ma: 100.5
+  interval: Aptian–Albian
+  reference: original description
+formations:
+- formation: Khok Kruat
+  group: Khorat
+  members: []
+  country: Thailand
+  regions: [Nakhon Ratchasima, Ubon Ratchathani]
+  interval: Aptian–Albian
+  occurrences: 2
+  ma: [100.5, 121.4]
+  id: khok-kruat-thailand
+- formation: Grès supérieurs
+  group: Indosinias
+  members: []
+  country: Laos
+  regions: [Savannakhet]
+  interval: Aptian–Albian
+  occurrences: 1
+  ma: [100.5, 121.4]
+  id: gres-superieurs-laos
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798/vector.svg
+  png: https://images.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798/raster/512x94.png
+  page: https://www.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798
+  attribution: Milton Tan
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Lepisosteus oculatus
+  matched: Lepisosteiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'L. Cavin, U. Deesri, M. Veran, B. Khentavonge, P. Jintasakulf, P. Chanthasitg, and R. Allain. 2019. A new
+    Lepisosteiformes (Actinopterygii: Ginglymodi) from the Early Cretaceous of Laos and Thailand, SE Asia. Journal
+    of Systematic Palaeontology 17(5):593-407'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lanxangichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lanxangichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

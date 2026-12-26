@@ -1,0 +1,73 @@
+name: Deutschenchelys
+rank: genus
+parent: moringuidae
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes
+  / Moringuidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Prokofiev 2012
+type_species: Deutschenchelys micklichi
+type_species_note: The only valid species.
+summary: A spaghetti eel from the Oligocene (Rupelian) of Germany, known from one species, D. micklichi.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Deutschenchelys micklichi
+  authority: Prokofiev 2012
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/vector.svg
+  png: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/raster/512x180.png
+  page: https://www.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f
+  attribution: Richard J. Harris
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Monognathus
+  matched: Anguilliformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. M. Prokofiev. 2012. Oligocene eel from the Frauenweiler site (Germany). Journal of Ichthyology 52(1):11-18
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Deutschenchelys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Deutschenchelys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Moringuidae”. English Wikipedia, revision 1391703989.
+  url: https://en.wikipedia.org/w/index.php?title=Moringuidae&oldid=1391703989
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Moringuidae) without further data: read the original description for species,
+    age, locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

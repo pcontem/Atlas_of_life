@@ -1,0 +1,68 @@
+name: Unamichthys
+rank: genus
+parent: allothrissopidae
+incertae_sedis: false
+placement_note: ''
+authority: Alvarado-Ortega 2004
+type_species: Unamichthys espinosai
+type_species_note: The only valid species.
+summary: An allothrissopid from the Early Cretaceous (Albian) of Mexico, known from one species, U. espinosai.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 110.1
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Unamichthys espinosai
+  authority: Alvarado-Ortega 2004
+  first_ma: 110.1
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Tlayúa
+  group: ''
+  members: [Middle]
+  country: Mexico
+  regions: [Puebla]
+  interval: Middle Albian–Late Albian
+  occurrences: 1
+  ma: [100.5, 110.1]
+  id: tlayua-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. Alvarado-Ortega. 2004. Description and Relationships of a New Ichthyodectiform Fish from the Tlayúa
+    Formation (Early Cretaceous: Albian), Puebla, Mexico. Journal of Vertebrate Paleontology 24(4):802-813'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Unamichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Unamichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,78 @@
+name: Germanostomus
+rank: genus
+parent: pachycormidae
+incertae_sedis: false
+placement_note: ''
+authority: Cooper et al. 2022
+type_species: Germanostomus pectopteri
+type_species_note: The only valid species.
+summary: A pachycormid from the Early Jurassic (Toarcian) of Germany, known from one species, G. pectopteri.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 184.2
+  last_ma: 182.9
+  early_interval: Toarcian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Germanostomus pectopteri
+  authority: Cooper et al. 2022
+  first_ma: 184.2
+  last_ma: 182.9
+  interval: Toarcian
+  reference: original description
+formations:
+- formation: Posidonienschiefer
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Falciferum
+  occurrences: 1
+  ma: [182.9, 184.2]
+  id: posidonia-shale-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Falciferum
+  occurrences: 1
+  ma: [182.9, 184.2]
+  id: unnamed-ohmden-wurtemberg-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4/vector.svg
+  png: https://images.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4/raster/512x140.png
+  page: https://www.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4
+  attribution: JaimeLG
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ohmdenia multidentata
+  matched: Pachycormidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'S. L. A. Cooper, S. Giles, H. Young, and E. E. Maxwell. 2022. A new large †pachycormiform (Teleosteomorpha:
+    †Pachycormiformes) from the Lower Jurassic of Germany, with affinities to the suspension-feeding clade, and
+    comments on the gastrointestinal anatomy of pachycormid fishes. Diversity 14(1026)'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Germanostomus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Germanostomus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

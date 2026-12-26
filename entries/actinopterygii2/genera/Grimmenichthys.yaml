@@ -1,0 +1,60 @@
+name: Grimmenichthys
+rank: genus
+parent: teleostei
+incertae_sedis: false
+placement_note: ''
+authority: Konwert and Hörnig 2018
+type_species: Grimmenichthys ansorgei
+type_species_note: The only valid species.
+summary: An early teleost from the Early Jurassic (Toarcian) of Germany, known from one species, G. ansorgei.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 184.2
+  last_ma: 182.9
+  early_interval: Toarcian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Grimmenichthys ansorgei
+  authority: Konwert and Hörnig 2018
+  first_ma: 184.2
+  last_ma: 182.9
+  interval: Toarcian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Mecklenburg-Vorpommern]
+  interval: Falciferum
+  occurrences: 2
+  ma: [182.9, 184.2]
+  id: unnamed-grimmen-clay-pit-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. Konwert and M. Hörnig. 2018. Grimmenichthys ansorgei, gen. et sp. nov. (Teleostei, 'Pholidophoriformes'),
+    and other 'pholidophoriform' fishes from the early Toarcian of Grimmen (Mecklenburg-Western Pomerania, Germany).
+    Journal of Vertebrate Paleontology 38:e1451871
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Grimmenichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Grimmenichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

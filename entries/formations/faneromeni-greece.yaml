@@ -3,19 +3,20 @@ name: Faneromeni
 rank: formation
 group: ''
 country: Greece
-regions: [Crete Island]
+regions: [Crete, Crete Island]
 location:
-  lat: 35.164
-  lng: 26.113
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 35.186
+  lng: 26.079
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 8.725
+  first_ma: 11.63
   last_ma: 5.09
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [conglomerate]
-pbdb_collections: ['202722']
-includes: []
+environment: [marine indet., terrestrial indet.]
+lithology: [marl, conglomerate]
+pbdb_collections: ['202722', '207593']
+includes:
+- PBDB collection “Faneromeni Section” has no formation but is a locality of the Faneromeni.
 summary: ''
 paleoenvironment: ''
 sources:

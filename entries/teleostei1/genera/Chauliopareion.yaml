@@ -1,0 +1,75 @@
+name: Chauliopareion
+rank: genus
+parent: osteoglossiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Osteoglossiformes
+  / Singididae. No recent phylogenetic analysis placing it was read (pending).
+authority: Murray and Wilson 2005
+type_species: Chauliopareion mahengeense
+type_species_note: The only valid species.
+summary: An osteoglossiform from the Eocene (Lutetian) of Tanzania, known from one species, C. mahengeense.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 41.03
+  early_interval: Lutetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Chauliopareion mahengeense
+  authority: Murray and Wilson 2005
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Tanzania
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-mahenge-tanzania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51/vector.svg
+  png: https://images.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51/raster/512x191.png
+  page: https://www.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51
+  attribution: J. Green
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Petrocephalus bovei
+  matched: Osteoglossiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: L. Taverne. 2016. Chanopsis lombardi (Teleostei, Osteoglossiformes) from the continental Lower Cretaceous
+    of the Democratic Republic of Congo. Comments on the evolution of the caudal skeleton within osteoglossiform
+    fishes. Geologica Belgica 19(3-4):291-301
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chauliopareion (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chauliopareion
+- kind: encyclopedia
+  text: Wikipedia contributors. “Osteoglossidae”. English Wikipedia, revision 1362501841.
+  url: https://en.wikipedia.org/w/index.php?title=Osteoglossidae&oldid=1362501841
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Osteoglossidae) without further data: read the original description for
+    species, age, locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

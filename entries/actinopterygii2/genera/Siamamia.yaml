@@ -1,0 +1,75 @@
+name: Siamamia
+rank: genus
+parent: sinamiidae
+incertae_sedis: false
+placement_note: ''
+authority: Cavin et al. 2007
+type_species: Siamamia naga
+type_species_note: The only valid species.
+summary: An Early Cretaceous freshwater fish of northeastern Thailand, whose name means Siam Amia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 100.5
+  early_interval: Barremian
+  late_interval: Albian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Siamamia naga
+  authority: Cavin et al. 2007
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Sao Khua
+  group: Khorat
+  members: []
+  country: Thailand
+  regions: [Changwat, Sakon Nakhon, Udon Thani]
+  interval: Late Barremian
+  occurrences: 5
+  ma: [121.4, 125.77]
+  id: sao-khua-thailand
+- formation: Khok Kruat
+  group: Khorat
+  members: []
+  country: Thailand
+  regions: [Ubon Ratchathani]
+  interval: Aptian–Albian
+  occurrences: 1
+  ma: [100.5, 121.4]
+  id: khok-kruat-thailand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: L. Cavin, U. Deesri, and V. Suteethorn. 2009. The Jurassic and Cretaceous bony fish record (Actinopterygii,
+    Dipnoi) from Thailand.  In E. Buffetaut, G. Cuny, J. Le Loeuff, V. Suteethorn (eds.), Late Palaeozoic and Mesozoic
+    Ecosystems in SE Asia. The Geological Society of London, Special Publication 315:125-139
+- kind: literature
+  text: 'Cavin, Lionel; Suteethorn, Varavudh; Buffetaut, Eric; Claude, Julien; Cuny, Gilles; Le Loeuff, Jean; Tong,
+    Haiyan 2007. The first sinamiid fish (Holostei: Halecomorpha) from Southeast Asia (Early Cretaceous of Thailand).
+    Journal of Vertebrate Paleontology 27(4): 827–837. doi:10.1671/0272-4634%282007%2927%5B827%3ATFSFHH%5D2.0.CO%3B2'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Siamamia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Siamamia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Siamamia”. English Wikipedia, revision 1354791652.
+  url: https://en.wikipedia.org/w/index.php?title=Siamamia&oldid=1354791652
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

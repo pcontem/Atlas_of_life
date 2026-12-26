@@ -1,0 +1,86 @@
+name: Texasensis
+rank: genus
+parent: pycnodontidae
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Pycnodontiformes
+  / Pycnodontidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Özdikmen 2009
+pbdb_name: Callodus
+type_species: Texasensis coronatus
+type_species_note: The only valid species.
+summary: A pycnodontid from the Early Cretaceous (Albian) of the United States, known from one species, C. coronatus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Texasensis coronatus
+  authority: (Thurmond 1974)
+  first_ma: 113.2
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Paluxy
+  group: Trinity
+  members: [Middle]
+  country: United States
+  regions: [Texas]
+  interval: Albian
+  occurrences: 6
+  ma: [100.5, 113.2]
+  id: paluxy-united-states
+- formation: Glen Rose Limestone
+  group: Trinity
+  members: [Upper]
+  country: United States
+  regions: [Texas]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: glen-rose-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57/vector.svg
+  png: https://images.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57/raster/512x411.png
+  page: https://www.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Proscinetes elegans
+  matched: Pycnodontidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. T. Thurmond. 1974. Lower vertebrate faunas of the Trinity Division on north-central Texas.  In B. F.
+    Perkins (ed.), Aspects of Trinity Division Geology. A Symposium on the Stratigraphy, Sedimentary Environments,
+    and Fauna of the Comanche Cretaceous Trinity Division (Aptian and Albian) of Texas and Northern Mexico. Geoscience
+    and Man 8:103-129
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Callodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Callodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pycnodontiformes”. English Wikipedia, revision 1389439141.
+  url: https://en.wikipedia.org/w/index.php?title=Pycnodontiformes&oldid=1389439141
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - Texasensis is the published replacement name of Callodus, a name already used for another animal; the Paleobiology
+    Database still files the genus under the old name (pbdb_name).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

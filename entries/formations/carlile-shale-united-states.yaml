@@ -5,17 +5,40 @@ group: Colorado
 country: United States
 regions: [Kansas, Nebraska]
 location:
-  lat: 38.91
+  lat: 39.081
   lng: -98.912
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 93.9
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore indet., offshore, offshore ramp]
-lithology: [not reported, chalk, '"limestone"', '"shale"']
-pbdb_collections: ['102879', '113774', '115647', '117804', '117805', '117808', '117810', '117813', '117815', '213389',
-  '213390']
+environment:
+- marine indet.
+- offshore
+- offshore ramp
+- offshore indet.
+- transition zone/lower shoreface
+lithology: ['"shale"', not reported, chalk, '"limestone"']
+pbdb_collections:
+- '35365'
+- '36742'
+- '36747'
+- '102879'
+- '113774'
+- '115647'
+- '117804'
+- '117805'
+- '117808'
+- '117810'
+- '117813'
+- '117815'
+- '213387'
+- '213389'
+- '213390'
+- '213524'
+- '213525'
+- '213526'
+- '213528'
 includes: []
 summary: ''
 paleoenvironment: ''

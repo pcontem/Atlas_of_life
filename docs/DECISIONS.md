@@ -1145,3 +1145,8 @@ Fishes from the stem of all bony fishes (Andreolepis, Lophosteus, Dialipina, Lig
 
 ## 2026-12-25 — PBDB bases with several exclusions
 In a PBDB `base_name` such as `A^X,B^A` the exclusions apply to every base of the list, not to the one they follow: the second base removed the first. Give one base per request, or list the orders wanted.
+
+## 2026-12-25 — After the early ray-finned fishes: Actinopterygii II and Teleostei I
+The owner asked for the next two volumes without naming them. **Actinopterygii II** takes what was left before the crown teleosts: gars, bowfins, pycnodonts, pachycormids, aspidorhynchids, ichthyodectiforms and the other stem
+teleosts (about 490 genera). **Teleostei I** opens the crown teleosts with its two first living branches, Elopomorpha (tarpons, bonefishes, eels) and Osteoglossomorpha (bonytongues, elephantfishes), about 390 genera; the other teleosts follow.
+Three PBDB names already used for other animals carry their published replacement names, with the old one in `pbdb_name`: *Texasensis* (Callodus), *Mercediella* (Camposichthys) and *Thurmondella* (Paramicrodon).

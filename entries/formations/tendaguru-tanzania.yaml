@@ -7,7 +7,7 @@ regions: [Lindi]
 location:
   lat: -9.705
   lng: 39.228
-  basis: median of 75 PBDB collections that yielded the atlas genera
+  basis: median of 83 PBDB collections that yielded the atlas genera
 age:
   first_ma: 161.5
   last_ma: 143.1
@@ -16,8 +16,10 @@ environment:
 - estuary/bay
 - marginal marine indet.
 - terrestrial indet.
-- channel lag
 - '"channel"'
+- channel lag
+- fine channel fill
+- fluvial-deltaic indet.
 lithology: [marl, not reported, sandstone, siltstone]
 pbdb_collections:
 - '47123'
@@ -88,11 +90,19 @@ pbdb_collections:
 - '48387'
 - '48388'
 - '49820'
+- '53683'
 - '89996'
 - '97536'
 - '97537'
+- '97543'
 - '121195'
 - '121241'
+- '131075'
+- '136576'
+- '136578'
+- '136580'
+- '136585'
+- '136587'
 - '213406'
 - '213431'
 includes: []

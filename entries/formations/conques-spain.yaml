@@ -5,24 +5,36 @@ group: Tremp
 country: Spain
 regions: [Aragón, Cataluña, Lleida]
 location:
-  lat: 42.16
+  lat: 42.159
   lng: 0.973
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- coarse channel fill
 - terrestrial indet.
-- '"channel"'
-- fluvial indet.
+- coarse channel fill
+- pond
 - '"floodplain"'
 - lagoonal/restricted shallow subtidal
-- pond
-lithology: [sandstone, conglomerate, not reported, marl]
-pbdb_collections: ['36380', '45439', '45440', '67138', '111895', '139461', '148949', '148953', '171037', '171099',
-  '207033']
+- fluvial indet.
+- '"channel"'
+lithology: [sandstone, not reported, mudstone, marl]
+pbdb_collections:
+- '32322'
+- '36380'
+- '45439'
+- '45440'
+- '67138'
+- '111895'
+- '139461'
+- '148949'
+- '148953'
+- '171037'
+- '171099'
+- '171124'
+- '207033'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,59 @@
+name: Yudaiichthys
+rank: genus
+parent: kyphosichthyiformes
+incertae_sedis: false
+placement_note: ''
+authority: Xu et al. 2019
+type_species: Yudaiichthys eximius
+type_species_note: The only valid species.
+summary: A kyphosichthyiform from the Middle Triassic (Anisian) of China, known from one species, Y. eximius.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 244.4
+  last_ma: 243.43
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Yudaiichthys eximius
+  authority: Xu et al. 2019
+  first_ma: 244.4
+  last_ma: 243.43
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Guanling
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Pelsonian
+  occurrences: 1
+  ma: [243.43, 244.4]
+  id: guanling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. H. Xu, X. Y. Ma, F. X. Wu, and Y. Ren. 2019. A Middle Triassic kyphosichthyiform from Yunnan, China,
+    and phylogenetic reassessment of early ginglymodians. Vertebrata PalAsiatica 57:181-204
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Yudaiichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yudaiichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -3,17 +3,22 @@ name: Altmühltal
 rank: formation
 group: Weißjura
 country: Germany
-regions: [Bavaria, Bayern]
+regions: [Bavaria, Bayern, Land Bayern]
 location:
   lat: 48.91
   lng: 11.145
-  basis: median of 34 PBDB collections that yielded the atlas genera
+  basis: median of 45 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 149.2
+  first_ma: 152.21
   last_ma: 145.06
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, lagoonal, terrestrial indet.]
-lithology: [lime mudstone, '"limestone"', not reported]
+environment:
+- lagoonal/restricted shallow subtidal
+- marine indet.
+- terrestrial indet.
+- lagoonal
+- shallow subtidal indet.
+lithology: [lime mudstone, '"limestone"', not reported, '"siliciclastic"']
 pbdb_collections:
 - '29012'
 - '53034'
@@ -28,27 +33,38 @@ pbdb_collections:
 - '105541'
 - '105797'
 - '105798'
+- '105799'
 - '106543'
 - '117534'
+- '118174'
 - '119238'
 - '121197'
 - '122586'
+- '123739'
 - '123906'
 - '123985'
+- '130762'
 - '131959'
+- '133581'
+- '137801'
 - '138219'
 - '138988'
 - '139551'
 - '139876'
 - '144679'
+- '152882'
 - '152901'
 - '181425'
+- '198269'
 - '212954'
 - '212955'
 - '212956'
 - '212957'
 - '212958'
 - '216616'
+- '228758'
+- '278524'
+- '279898'
 includes:
 - 'The Solnhofen limestones are the Solnhofen Member of the Altmühltal Formation (Niebuhr & Pürner 2014; Rauhut
   et al. 2017, Zitteliana 89: 305–329).'

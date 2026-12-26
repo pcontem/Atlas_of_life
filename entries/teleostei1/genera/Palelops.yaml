@@ -1,0 +1,73 @@
+name: Palelops
+rank: genus
+parent: elopidae
+incertae_sedis: false
+placement_note: ''
+authority: Applegate 1970
+type_species: Palelops eutawensis
+type_species_note: The only valid species.
+summary: An elopid from the Late Cretaceous of the United States, known from one species, P. eutawensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  early_interval: Santonian
+  late_interval: Campanian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Palelops eutawensis
+  authority: Applegate 1970
+  first_ma: 85.7
+  last_ma: 72.2
+  interval: Santonian–Campanian
+  reference: original description
+formations:
+- formation: Mooreville Chalk
+  group: Selma
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Late Santonian–Early Campanian
+  occurrences: 3
+  ma: [72.2, 85.7]
+  id: mooreville-chalk-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/vector.svg
+  png: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/raster/512x216.png
+  page: https://www.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Megalops cyprinoides
+  matched: Elopidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'S. P. Applegate. 1970. The vertebrate fauna of the Selma Formation of Alabama, part VIII, the fishes. Fieldiana:
+    Geology Memoires 3(8):385-433'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palelops (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palelops
+- kind: encyclopedia
+  text: Wikipedia contributors. “Elopidae”. English Wikipedia, revision 1368263313.
+  url: https://en.wikipedia.org/w/index.php?title=Elopidae&oldid=1368263313
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Elopidae) without further data: read the original description for species,
+    age, locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,68 @@
+name: Antarctithrissops
+rank: genus
+parent: ichthyodectiformes
+incertae_sedis: false
+placement_note: ''
+authority: Arratia et al. 2004
+type_species: Antarctithrissops australis
+type_species_note: The only valid species.
+summary: An ichthyodectiform from the Late Jurassic (Tithonian) of Antarctica, known from one species, A. australis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 145.06
+  early_interval: Tithonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Antarctithrissops australis
+  authority: Arratia et al. 2004
+  first_ma: 149.2
+  last_ma: 145.06
+  interval: Tithonian
+  reference: original description
+formations:
+- formation: Ameghino
+  group: ''
+  members: [Longing]
+  country: Antarctica
+  regions: []
+  interval: Early Tithonian
+  occurrences: 2
+  ma: [145.06, 149.2]
+  id: ameghino-antarctica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectiformes
+  genus_level: false
+sources:
+- kind: original
+  text: G. Arratia, R. Scasso, and W. Kiessling. 2004. Late Jurassic fishes from Longing Gap, Antarctic Peninsula.
+    Journal of Vertebrate Paleontology 24(1):41-55
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Antarctithrissops (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Antarctithrissops
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

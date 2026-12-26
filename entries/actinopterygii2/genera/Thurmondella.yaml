@@ -1,0 +1,95 @@
+name: Thurmondella
+rank: genus
+parent: pycnodontiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Pycnodontiformes.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: ''
+pbdb_name: Paramicrodon
+type_species: Thurmondella estesi
+type_species_note: The only valid species.
+summary: A pycnodont from the Early Cretaceous of the United States, known from one species, P. estesi.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 119.57
+  last_ma: 100.5
+  early_interval: Aptian
+  late_interval: Albian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Thurmondella estesi
+  authority: (Thurmond 1974)
+  first_ma: 119.57
+  last_ma: 100.5
+  interval: Aptian–Albian
+  reference: original description
+formations:
+- formation: Paluxy
+  group: Trinity
+  members: [Lower]
+  country: United States
+  regions: [Texas]
+  interval: Albian
+  occurrences: 2
+  ma: [100.5, 113.2]
+  id: paluxy-united-states
+- formation: Twin Mountains
+  group: Trinity
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Late Aptian
+  occurrences: 1
+  ma: [113.2, 119.57]
+  id: twin-mountains-united-states
+- formation: Glen Rose Limestone
+  group: Trinity
+  members: [Upper]
+  country: United States
+  regions: [Texas]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: glen-rose-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/vector.svg
+  png: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/raster/512x401.png
+  page: https://www.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gyrodus circularis
+  matched: Pycnodontiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: J. T. Thurmond. 1974. Lower vertebrate faunas of the Trinity Division on north-central Texas.  In B. F.
+    Perkins (ed.), Aspects of Trinity Division Geology. A Symposium on the Stratigraphy, Sedimentary Environments,
+    and Fauna of the Comanche Cretaceous Trinity Division (Aptian and Albian) of Texas and Northern Mexico. Geoscience
+    and Man 8:103-129
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paramicrodon (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paramicrodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pycnodontiformes”. English Wikipedia, revision 1389439141.
+  url: https://en.wikipedia.org/w/index.php?title=Pycnodontiformes&oldid=1389439141
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - Thurmondella is the published replacement name of Paramicrodon, a name already used for another animal; the
+    Paleobiology Database still files the genus under the old name (pbdb_name).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

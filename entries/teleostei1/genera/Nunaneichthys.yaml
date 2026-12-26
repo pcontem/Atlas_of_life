@@ -1,0 +1,69 @@
+name: Nunaneichthys
+rank: genus
+parent: albulidae
+incertae_sedis: false
+placement_note: ''
+authority: Hernández-Guerrero et al. 2021
+type_species: Nunaneichthys mexicanus
+type_species_note: The only valid species.
+summary: An albulid from the Early Cretaceous to Late Cretaceous of Mexico, known from one species, N. mexicanus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 93.9
+  early_interval: Albian
+  late_interval: Cenomanian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Nunaneichthys mexicanus
+  authority: Hernández-Guerrero et al. 2021
+  first_ma: 113.2
+  last_ma: 93.9
+  interval: Albian–Cenomanian
+  reference: original description
+formations:
+- formation: El Doctor
+  group: ''
+  members: [La Negra]
+  country: Mexico
+  regions: [Hidalgo]
+  interval: Albian–Cenomanian
+  occurrences: 1
+  ma: [93.9, 113.2]
+  id: el-doctor-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Albulidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Hernández-Guerrero, K. M. Cantalice, K. A. González-Rodríguez, and V. M. Bravo-Cuevas. 2021. The first
+    record of a pterothrissin (Albuliformes, Albulidae) from the Muhi Quarry, mid-Cretaceous (Albian-Cenomanian)
+    of Hidalgo, central Mexico. Journal of South American Earth Sciences 107(103032)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nunaneichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nunaneichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

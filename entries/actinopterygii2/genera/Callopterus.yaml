@@ -1,0 +1,78 @@
+name: Callopterus
+rank: genus
+parent: ionoscopiformes
+incertae_sedis: false
+placement_note: ''
+authority: Thollière 1854
+type_species: Callopterus insignis
+type_species_note: The only valid species.
+summary: An ionoscopiform from the Late Jurassic to Early Cretaceous of Germany and Belgium, known from one species,
+  C. insignis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 152.21
+  last_ma: 119.57
+  early_interval: Kimmeridgian
+  late_interval: Aptian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Callopterus insignis
+  authority: Traquair 1911
+  first_ma: 125.77
+  last_ma: 119.57
+  interval: Barremian–Aptian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: Late Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 152.21]
+  id: unnamed-wattendorf-plattenkalk-lagestaette-germany
+- formation: Bückeberg
+  group: ''
+  members: []
+  country: Germany
+  regions: [Nordrhein-Westfalen]
+  interval: Late Berriasian
+  occurrences: 1
+  ma: [137.05, 139.1]
+  id: buckeberg-germany
+- formation: Sainte-Barbe Clays
+  group: Wealden
+  members: []
+  country: Belgium
+  regions: [Hainaut]
+  interval: Barremian–Early Aptian
+  occurrences: 1
+  ma: [119.57, 125.77]
+  id: sainte-barbe-clays-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Callopterus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Callopterus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

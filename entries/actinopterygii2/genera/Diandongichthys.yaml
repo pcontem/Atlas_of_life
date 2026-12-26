@@ -1,0 +1,59 @@
+name: Diandongichthys
+rank: genus
+parent: ginglymodi
+incertae_sedis: false
+placement_note: ''
+authority: Xu and Ma 2024
+type_species: Diandongichthys ocellatus
+type_species_note: The only valid species.
+summary: A ginglymodian from the Middle Triassic (Anisian) of China, known from one species, D. ocellatus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 244.4
+  last_ma: 243.43
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Diandongichthys ocellatus
+  authority: Xu and Ma 2024
+  first_ma: 244.4
+  last_ma: 243.43
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Guanling
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Pelsonian
+  occurrences: 1
+  ma: [243.43, 244.4]
+  id: guanling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'G. Xu and X. Ma. 2024. A new basal ginglymodian fish (Holostei: Neopterygii) from the Middle Triassic (Anisian)
+    Luoping Biota, Yunnan, China. Zoological Journal of the Linnean Society 201(3):zlad144'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Diandongichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diandongichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

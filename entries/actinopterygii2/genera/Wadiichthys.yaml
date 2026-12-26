@@ -1,0 +1,69 @@
+name: Wadiichthys
+rank: genus
+parent: saurodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Abu El-Kheir et al. 2026
+type_species: Wadiichthys anbaawyi
+type_species_note: The only valid species.
+summary: A saurodontid from the Late Cretaceous (Maastrichtian) of Egypt, known from one species, W. anbaawyi.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Wadiichthys anbaawyi
+  authority: Abu El-Kheir et al. 2026
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Dakhla
+  group: ''
+  members: [Mawhoob]
+  country: Egypt
+  regions: [El Wadi El Gedid]
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: dakhla-egypt
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectiformes
+  genus_level: false
+sources:
+- kind: original
+  text: G. A. Abu El-Kheir, A. Marzouk, L. Capasso, E. Zahran, A. M. Kasem, A. Kamel, M. K. Mousa, and A. Elbsebeshi.
+    2026. A new saurodontid fish from the Late Cretaceous of the Western Desert, Egypt. Acta Palaeontologica Polonica
+    71(1):85-94
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wadiichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wadiichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

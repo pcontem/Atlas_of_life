@@ -1,0 +1,69 @@
+name: Ogunichthys
+rank: genus
+parent: ichthyodectiformes
+incertae_sedis: false
+placement_note: ''
+authority: Alvarado-Ortega and Brito 2009
+type_species: Ogunichthys triangularis
+type_species_note: The only valid species.
+summary: An ichthyodectiform from the Early Cretaceous to Late Cretaceous of Brazil, known from one species, O.
+  triangularis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 143.1
+  last_ma: 66
+  early_interval: Berriasian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ogunichthys triangularis
+  authority: Alvarado-Ortega and Brito 2010
+  first_ma: 143.1
+  last_ma: 66
+  interval: Berriasian–Maastrichtian
+  reference: original description
+formations:
+- formation: Marizal
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Bahia]
+  interval: Cretaceous
+  occurrences: 1
+  ma: [66.0, 143.1]
+  id: marizal-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. Alvarado-Ortega and P. Brito. 2009. A New Ichthyodectiform (Actinopterygii, Teleostei) from the Lower
+    Cretaceous Marizal Formation, North-east Brazil. Palaeontology 53(2):297-306
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ogunichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ogunichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

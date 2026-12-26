@@ -1,0 +1,86 @@
+name: Sangiorgioichthys
+rank: genus
+parent: ginglymodi
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was
+  read (pending).
+authority: Tintori and Lombardo 2007
+type_species: ''
+type_species_note: ''
+summary: A ginglymodian from the Middle Triassic of Italy, Switzerland and elsewhere, with two species in the Paleobiology
+  Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 244.4
+  last_ma: 237
+  early_interval: Anisian
+  late_interval: Ladinian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Sangiorgioichthys aldae
+  authority: Tintori and Lombardo 2007
+  first_ma: 239.48
+  last_ma: 237
+  interval: Ladinian
+  reference: ''
+- name: Sangiorgioichthys valmarensis
+  authority: Lombardo et al. 2012
+  first_ma: 239.48
+  last_ma: 237
+  interval: Ladinian
+  reference: ''
+formations:
+- formation: Meride
+  group: ''
+  members: [Kalkschiefer]
+  country: Italy
+  regions: []
+  interval: Longobardian
+  occurrences: 2
+  ma: [237.0, 239.48]
+  id: meride-italy
+- formation: Meride
+  group: ''
+  members: [Kalkschiefer]
+  country: Switzerland
+  regions: []
+  interval: Longobardian
+  occurrences: 2
+  ma: [237.0, 239.48]
+  id: meride-switzerland
+- formation: Strelovec
+  group: ''
+  members: []
+  country: Slovenia
+  regions: []
+  interval: Pelsonian
+  occurrences: 1
+  ma: [243.43, 244.4]
+  id: strelovec-slovenia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Tintori and C. Lombardo. 2007. A new early Semionotidae (Semionotiformes, Actinopterygii) from the upper
+    Ladinian of Monte San Giorgio area (southern Switzerland and norther Italy). Rivista Italiana di Paleontologia
+    e Stratigrafia 113(3):369-381
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sangiorgioichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sangiorgioichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

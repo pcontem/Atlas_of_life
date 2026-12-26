@@ -1,0 +1,68 @@
+name: Tepexichthys
+rank: genus
+parent: pycnodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Applegate 1992
+type_species: Tepexichthys aranguthyorum
+type_species_note: The only valid species.
+summary: A pycnodontid from the Early Cretaceous (Albian) of Mexico, known from one species, T. aranguthyorum.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 110.1
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tepexichthys aranguthyorum
+  authority: Applegate 1992
+  first_ma: 110.1
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Tlayúa
+  group: ''
+  members: [Middle]
+  country: Mexico
+  regions: [Puebla]
+  interval: Middle Albian–Late Albian
+  occurrences: 3
+  ma: [100.5, 110.1]
+  id: tlayua-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57/vector.svg
+  png: https://images.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57/raster/512x411.png
+  page: https://www.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Proscinetes elegans
+  matched: Pycnodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: S. P. Applegate. 1992. A new genus species of pycnodont from the cretaceous (Albian) of Central Mexico,
+    Tepexi de Rodríguez, Puebla. Revista del Instituto de Geología, Universidad Nacional Autónoma de México 10:164-178
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tepexichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tepexichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

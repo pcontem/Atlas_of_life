@@ -1,0 +1,98 @@
+name: Derichthys
+rank: genus
+parent: derichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Gill 1884
+type_species: Derichthys serpentinus
+type_species_note: The only valid species.
+summary: The narrownecked oceanic eel, found in all oceans between 500 and 2,000 m.
+extant: true
+size:
+  length_m: [0.4, 0.4]
+  note: Up to 40 cm, from the cited Wikipedia revision.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Derichthys serpentinus
+  authority: Gill 1884
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [CA, IS, US]
+  introduced: []
+  records: 86
+  gbif_key: 2405399
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Derichthys serpentinus.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/08/Derichthys_serpentinus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Derichthys_serpentinus.jpg
+  artist: Unknown (no author on the Commons page)
+  license: Public domain
+  license_url: ''
+  date: ''
+  caption: Derichthys serpentinus
+  width: 1203
+  height: 476
+  review: unreviewed
+  local: img/gallery/Derichthys_001.webp
+- kind: photo
+  file: Derichthys serpentinus with prey.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Derichthys_serpentinus_with_prey.jpg/960px-Derichthys_serpentinus_with_prey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Derichthys_serpentinus_with_prey.jpg
+  artist: HulloThere
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2024-04-10'
+  caption: Derichthys serpentinus
+  width: 1912
+  height: 1350
+  review: unreviewed
+  local: img/gallery/Derichthys_002.webp
+silhouette:
+  src: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/vector.svg
+  png: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/raster/512x180.png
+  page: https://www.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f
+  attribution: Richard J. Harris
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Monognathus
+  matched: Anguilliformes
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Derichthys Gill, 1884 and its accepted living species (downloaded 2026-12-25).
+  url: https://www.catalogueoflife.org/data/taxon/KV7QK
+- kind: encyclopedia
+  text: Wikipedia contributors. “Narrownecked oceanic eel”. English Wikipedia, revision 1362842541.
+  url: https://en.wikipedia.org/w/index.php?title=Narrownecked_oceanic_eel&oldid=1362842541
+- kind: database
+  text: GBIF.org — occurrence records of Derichthys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405399
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

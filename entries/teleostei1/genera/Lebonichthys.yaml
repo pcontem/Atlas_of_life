@@ -1,0 +1,94 @@
+name: Lebonichthys
+rank: genus
+parent: albulidae
+incertae_sedis: false
+placement_note: ''
+authority: Forey 1973
+type_species: ''
+type_species_note: ''
+summary: An albulid from the Late Cretaceous of Lebanon, with three species in the Paleobiology Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 83.6
+  early_interval: Cenomanian
+  late_interval: Santonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Lebonichthys gracilis
+  authority: (Davis 1887)
+  first_ma: 85.7
+  last_ma: 83.6
+  interval: Santonian
+  reference: ''
+- name: Lebonichthys lewisi
+  authority: (Davis 1887)
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Lebonichthys namourensis
+  authority: Forey et al. 2003
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian–Late Santonian
+  occurrences: 3
+  ma: [83.6, 100.5]
+  id: [unnamed-haqel-lebanon, unnamed-sahil-alma-lebanon]
+- formation: Sannine
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: sannine-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Albulidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. L. Forey. 1973. A revision of the elopiform fishes, fossil and recent. Bulletin of the British Museum
+    (Natural History), Geology Supplement 10:1-222
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lebonichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lebonichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bonefishes”. English Wikipedia, revision 1368583793.
+  url: https://en.wikipedia.org/w/index.php?title=Bonefishes&oldid=1368583793
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Bonefishes) without further data: read the original description for species,
+    age, locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

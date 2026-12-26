@@ -1,0 +1,59 @@
+name: Aquilopiscis
+rank: genus
+parent: pachyrhizodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Cumbaa and Murray 2008
+type_species: Aquilopiscis wilsoni
+type_species_note: The only valid species.
+summary: A pachyrhizodontid from the Late Cretaceous (Turonian) of Canada, known from one species, A. wilsoni.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 89.8
+  early_interval: Turonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aquilopiscis wilsoni
+  authority: Cumbaa and Murray 2008
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Early Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: unnamed-gsc-84342-lac-des-bois-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: A. M. Murray and S. L. Cumbaa. 2015. New information on two Late Cretaceous (Turonian) fishes from Lac des
+    Bois, Northwest Territories, Canada. Vertebrate Anatomy Morphology Palaeontology 1(1):23-33
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aquilopiscis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aquilopiscis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

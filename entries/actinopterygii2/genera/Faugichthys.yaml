@@ -1,0 +1,69 @@
+name: Faugichthys
+rank: genus
+parent: ichthyodectidae
+incertae_sedis: false
+placement_note: ''
+authority: Taverne and Chanet 2000
+type_species: Faugichthys loryi
+type_species_note: The only valid species.
+summary: An ichthyodectiform from the Early Cretaceous (Albian) of France, known from one species, F. loryi.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 106.3
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Faugichthys loryi
+  authority: Taverne and Chanet 2000
+  first_ma: 106.3
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Late Albian
+  occurrences: 1
+  ma: [100.5, 106.3]
+  id: unnamed-fauge-valley-villard-de-lans-isere-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Taverne and B. Chanet. 2000. Faugichthys loryi n. gen., n. sp. (Teleostei, Ichthyodectiformes) de l'Albien
+    terminal (Cretace inferieur marin) du vallon de la Fauge (Isere, France) et considerations sur la phylogenie
+    des Ichthyodectidae. Geodiversitas 22(1):23-34
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Faugichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Faugichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

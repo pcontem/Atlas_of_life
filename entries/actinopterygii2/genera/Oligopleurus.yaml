@@ -1,0 +1,71 @@
+name: Oligopleurus
+rank: genus
+parent: teleostei
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Pholidophoriformes
+  / Oligopleuridae. No recent phylogenetic analysis placing it was read (pending).
+authority: Thiollière 1850
+type_species: Oligopleurus esocinus
+type_species_note: The only valid species.
+summary: A Late Jurassic to Early Cretaceous fish of France and Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 154.8
+  last_ma: 121.4
+  early_interval: Kimmeridgian
+  late_interval: Barremian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Oligopleurus esocinus
+  authority: Thiolliere 1850
+  first_ma: 154.8
+  last_ma: 149.2
+  interval: Kimmeridgian
+  reference: original description
+formations:
+- formation: Arcillas de Morella
+  group: ''
+  members: []
+  country: Spain
+  regions: [Valenciana]
+  interval: Late Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: arcillas-de-morella-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Auvergne-Rhône-Alpes]
+  interval: Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 154.8]
+  id: unnamed-cerin-jura-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligopleurus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligopleurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Oligopleurus”. English Wikipedia, revision 1297670359.
+  url: https://en.wikipedia.org/w/index.php?title=Oligopleurus&oldid=1297670359
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
