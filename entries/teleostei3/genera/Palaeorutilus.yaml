@@ -1,0 +1,84 @@
+name: Palaeorutilus
+rank: genus
+parent: leuciscidae
+incertae_sedis: true
+placement_note: The cited sources place it in Leuciscidae but do not settle its position inside the group.
+authority: Gaudant 1988
+type_species: ''
+type_species_note: ''
+summary: Oligocene roach-like fish from lake beds of Germany.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Palaeorutilus medius
+  authority: (Reuss 1844)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Palaeorutilus papyraceus
+  authority: (Bronn 1828)
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria, North Rhine-Westfalia]
+  interval: MP 30
+  occurrences: 4
+  ma: [23.04, 27.3]
+  id: [unnamed-oberleichtersbach-germany, unnamed-rott-germany]
+- formation: Enspel
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rheinland-Pfalz]
+  interval: MP 28
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: enspel-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/vector.svg
+  png: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/raster/512x196.png
+  page: https://www.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Luciobarbus graellsii
+  matched: Cyprinidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Gaudant. 1988. Mise au point sur lʼichthyofaune oligocène de Rott, Stösschen et Orsberg (Allemagne) [A
+    rectification of the oligocene fish-fauna from Rott, Stösschen and Orsberg(Germany)]. Comptes Rendus de l'Academie
+    des Sciences Paris, Série II 306:831-834
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeorutilus (downloaded 2026-12-26).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeorutilus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
