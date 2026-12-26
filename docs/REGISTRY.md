@@ -1817,7 +1817,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Freigichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Gondwanacanthus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Gordichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Hadromos | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Haplospondylus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Holcodon | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Leufuichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
@@ -1828,7 +1827,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Palaeolabrus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Parawenzichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Pattersonichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Pauciuncus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Phoenicolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Pseudoleptolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Ranulfoichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
