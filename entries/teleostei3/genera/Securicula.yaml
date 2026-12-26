@@ -1,0 +1,77 @@
+name: Securicula
+rank: genus
+parent: chedrinae
+incertae_sedis: false
+placement_note: ''
+authority: Günther 1868
+type_species: Securicula gora
+type_species_note: The only valid species.
+summary: The gora chela, a slender silver fish of northern India and Bangladesh.
+extant: true
+size:
+  length_m: [0.245, 0.245]
+  note: Greatest length (standard or total not said) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Securicula gora
+  authority: (Hamilton 1822)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2367600
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Takes insects, larvae and crustaceans at or near the surface.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/vector.svg
+  png: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/raster/512x196.png
+  page: https://www.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Luciobarbus graellsii
+  matched: Cyprinidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Nirupama Agrawal 1988. A new species of the monogenea genus Heteromazocraes Mamaev, 1981, from a freshwater
+    cyprinid Securicula gora (Ham.) from the Lucknow district, India. Systematic Parasitology 11(1): 59–64. doi:10.1007/BF00006977'
+- kind: database
+  text: Catalogue of Life, latest release — Securicula Günther, 1868 and its accepted living species (downloaded
+    2026-12-26).
+  url: https://www.catalogueoflife.org/data/taxon/KV5NN
+- kind: encyclopedia
+  text: Wikipedia contributors. “Securicula”. English Wikipedia, revision 1355333734.
+  url: https://en.wikipedia.org/w/index.php?title=Securicula&oldid=1355333734
+- kind: database
+  text: GBIF.org — occurrence records of Securicula per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2367600
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

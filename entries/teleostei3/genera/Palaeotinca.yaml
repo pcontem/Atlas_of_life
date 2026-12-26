@@ -1,0 +1,78 @@
+name: Palaeotinca
+rank: genus
+parent: cyprinoidei
+incertae_sedis: true
+placement_note: The cited sources place it in Cyprinoidei but do not settle its position inside the group.
+authority: Obrhelová 1969
+type_species: Palaeotinca egeriana
+type_species_note: The only valid species.
+summary: Oligocene and Miocene tench-like fish from Germany and France, perhaps the same as Tarsichthys.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 13.82
+  early_interval: Chattian
+  late_interval: Langhian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Palaeotinca egeriana
+  authority: Obrhelová 1969
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Ville
+  group: ''
+  members: [Frimmersdorf]
+  country: Germany
+  regions: []
+  interval: MN 5
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: ville-germany
+- formation: Niveau du gypse d'Aix
+  group: ''
+  members: []
+  country: France
+  regions: [Bouches-Du-Rhone]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: niveau-du-gypse-d-aix-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/vector.svg
+  png: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/raster/512x196.png
+  page: https://www.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Luciobarbus graellsii
+  matched: Cyprinidae
+  genus_level: false
+sources:
+- kind: literature
+  text: T. Mors, F. Hocht, and B. Wutzler. 2000. Die erst Wirbeltierfauna aus der miozanen Braunkohle der Niederrheinischen
+    Bucht (Ville-Schichten, Tagebau Hambach) [The first vertebrate fauna from the Miocene Ville Series of the Lower
+    Rhine Embayment (Hambach open cast mine, western Germany)]. Paläontologische Zeitschrift 74(1/2):145-170
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeotinca (downloaded 2026-12-26).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeotinca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
