@@ -1,0 +1,96 @@
+name: Rupelia
+rank: genus
+parent: clupeoidei
+incertae_sedis: true
+placement_note: The cited sources place it in Clupeoidei but do not settle its position inside the group.
+authority: Kovalchuk et al. 2020
+type_species: Rupelia rata
+type_species_note: The only valid species.
+summary: Herring from Oligocene seas of eastern Europe.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Rupelia rata
+  authority: (Daniltshenko 1959)
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Romania
+  regions: []
+  interval: Rupelian
+  occurrences: 4
+  ma: [27.3, 33.9]
+  id: [unnamed-cozla-romania, unnamed-pietricica-romania]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Adygeia]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-belaya-river-upstream-of-abadzekhskaya-russia
+- formation: Khadum
+  group: ''
+  members: []
+  country: Russia
+  regions: [Adygea]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: khadum-russia
+- formation: Pshekha Horizon
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: pshekha-horizon-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/vector.svg
+  png: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/raster/512x170.png
+  page: https://www.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2
+  attribution: xgirouxb
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Clupea pallasii
+  matched: Clupeidae
+  genus_level: false
+sources:
+- kind: original
+  text: O. Kovalchuk, E. Baykina, E. Świdnicka, K. Stefaniak, and A. Nadachowsk. 2020. A systematic revision of
+    herrings (Teleostei, Clupeidae, Clupeinae) from the Oligocene and early Miocene from the Eastern Paratethys
+    and the Carpathian Basin. Journal of Vertebrate Paleontology 40(2):e1778710
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rupelia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rupelia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

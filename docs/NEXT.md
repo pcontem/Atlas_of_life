@@ -5,6 +5,21 @@
 
 
 
+# Teleostei II — herrings, anchovies, slickheads, milkfish and the first otophysans (2026-12-25)
+
+Done: atlas.yml runs 60 and 63, 35 clade entries, 246 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them.
+Placement in docs/TREE_REVIEW.md. Built on top of Teleostei I, which must be merged first.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on contact sheets (sumacs under Searsia, food dishes, charts, album pages, larva plates and multi-species plates taken out); drawings of living
+  fishes are filed as `life`: check them in the triage page.
+- **Fossil clupeoids**: many genera once in Clupeidae stand directly in Clupeoidei, *incertae sedis*, after Marramà and Carnevale (2026). Next step: read that paper and place them.
+- Genera without an article, known only from the lists of the cited clade revisions (Aijaichthys, Ancashichthys, Apulichthys, Caboellimma, Cynoclupea, Garganoclupea, Italoclupea, Karaganops, Kwangoclupea, Lecceclupea...): find the
+  naming papers, ages and formations.
+- Validity (M1): Thrissina (often sunk in Thryssa), Hakeliosomus (perhaps Ramallichthys), Pseudohilsa, Xenophanis, Azalois. Eucoelogaster replaces Coelogaster, a name already in use.
+- **Next volumes**: Teleostei III (Cypriniformes), Teleostei IV (Characiformes and Gymnotiformes); Siluriformes (catfishes) come after them.
+- Clades marked DEF need a primary diagnosis.
+
 # Teleostei I — tarpons, bonefishes, eels and bonytongues (2026-12-25)
 
 Done: atlas.yml runs 56 and 58, 49 clade entries, 389 genus drafts (206 living), one-line summaries written by hand from the harvested text or, where there is no article, from the PBDB record or the Catalogue of Life.

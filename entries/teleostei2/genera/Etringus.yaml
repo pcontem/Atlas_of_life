@@ -1,0 +1,92 @@
+name: Etringus
+rank: genus
+parent: clupeoidei
+incertae_sedis: true
+placement_note: The cited sources place it in Clupeoidei but do not settle its position inside the group.
+authority: Jordan 1907
+type_species: Etringus scintillans
+type_species_note: The only valid species.
+summary: Miocene herring of southern California, known from skeletons and many loose scales.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 5.333
+  early_interval: Rupelian
+  late_interval: Messinian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Etringus scintillans
+  authority: Jordan 1907
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Modelo
+  group: ''
+  members: [Lower]
+  country: United States
+  regions: [California]
+  interval: Late Miocene
+  occurrences: 5
+  ma: [5.333, 11.63]
+  id: modelo-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Oligocene–Tortonian
+  occurrences: 3
+  ma: [7.246, 33.9]
+  id:
+  - soledad-united-states
+  - unnamed-axis-co-rowland-well-no-1-united-states
+  - unnamed-fred-jasper-oil-co-well-1-united-states
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Miocene
+  occurrences: 2
+  ma: [5.333, 23.04]
+  id: monterey-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/vector.svg
+  png: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/raster/512x170.png
+  page: https://www.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2
+  attribution: xgirouxb
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Clupea pallasii
+  matched: Clupeidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. S. Jordan. 1907. The fossil fishes of California, with supplementary notes on other species of extinct
+    fishes. University of California Publications, Bulletin of the Department of Geology 5(7):95-144
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Etringus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Etringus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Etringus”. English Wikipedia, revision 1345151468.
+  url: https://en.wikipedia.org/w/index.php?title=Etringus&oldid=1345151468
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

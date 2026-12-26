@@ -1,0 +1,70 @@
+name: Trollichthys
+rank: genus
+parent: spratelloididae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Trollichthys bolcensis
+type_species_note: The only valid species.
+summary: Small Eocene fish from Monte Bolca, Italy, an early relative of the dwarf round herrings.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Trollichthys bolcensis
+  authority: Marramà and Carnevale 2014
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: pesciara-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/vector.svg
+  png: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/raster/512x170.png
+  page: https://www.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2
+  attribution: xgirouxb
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Clupea pallasii
+  matched: Clupeidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. F. Bannikov. 2014. The systematic composition of the Eocene actinopterygian fish fauna from Monte Bolca,
+    northern Italy, as known to date. Studi e ricerche sui giacimenti terziari di Bolca, XV - Miscellanea paleontologica
+    12:23-34
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trollichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trollichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Marramà and Carnevale'');
+    authority; holotype; material; biology; completeness.'
+  reviews: []

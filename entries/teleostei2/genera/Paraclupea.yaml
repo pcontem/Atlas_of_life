@@ -1,0 +1,84 @@
+name: Paraclupea
+rank: genus
+parent: paraclupeidae
+incertae_sedis: false
+placement_note: ''
+authority: Sun 1956
+type_species: ''
+type_species_note: ''
+summary: Deep-bodied double-armoured herring of the Early Cretaceous, first found in China.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Paraclupea pietrarojae
+  authority: Marramà and Carnevale 2023
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: ''
+- name: Paraclupea seilacheri
+  authority: Alvarado-Ortega and Melgarejo-Damián 2017
+  first_ma: 110.1
+  last_ma: 100.5
+  interval: Albian
+  reference: ''
+formations:
+- formation: Tlayúa
+  group: ''
+  members: [Middle]
+  country: Mexico
+  regions: [Puebla]
+  interval: Middle Albian–Late Albian
+  occurrences: 5
+  ma: [100.5, 110.1]
+  id: tlayua-mexico
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Benevento]
+  interval: Early Albian
+  occurrences: 2
+  ma: [110.1, 113.2]
+  id: unnamed-la-cavere-pietraroja-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d562b1c1-517c-49d3-8b6a-d11da38a41f0/vector.svg
+  png: https://images.phylopic.org/images/d562b1c1-517c-49d3-8b6a-d11da38a41f0/raster/812x1024.png
+  page: https://www.phylopic.org/images/d562b1c1-517c-49d3-8b6a-d11da38a41f0
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Rhombichthys intoccabilis
+  matched: Paraclupeidae
+  genus_level: false
+sources:
+- kind: literature
+  text: K. M. Cantalice, A. M. Martinez-Melo, and V. A. Romero-Mayén. 2019. The paleoichthyofauna housed in the
+    Colección Nacional de Paleontología of Universidad Nacional Autónoma de México. Zoosystematics and Evolution
+    95(2):429-452
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paraclupea (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paraclupea
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
