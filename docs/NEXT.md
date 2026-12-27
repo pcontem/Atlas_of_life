@@ -5,6 +5,18 @@
 
 
 
+# Teleostei V — armoured, pencil and South American primitive catfishes (2026-12-27)
+
+Done: atlas.yml runs 67 and 70, 19 clade entries, 191 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
+present-day distribution filled from the harvested data. Placement in docs/TREE_REVIEW.md. Hangs from Otophysi, a clade of Teleostei II.
+
+Open:
+- **Macrotocinclus** and **Pseudocambeva** have no species list yet; the genera separated from *Trichomycterus* in 2026 (Mauri, Eremoglanis, Pericambeva, Pseudocambeva, Parascleronema) stand in Trichomycteridae *incertae sedis* until their papers are read.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets; drawings of living fishes are filed as `life`: check them in the triage page.
+- **Stenolicmus**: the length in the Wikipedia article (29.5 cm) looks like a slip for millimetres.
+- Three clipped PNG pictures (Dianema, Hoplosternum, Scleromystax) could not be downloaded and were left out.
+- Clades marked DEF need a primary diagnosis.
+
 # Teleostei IV — characins and Neotropical knifefishes (2026-12-26)
 
 Done: atlas.yml runs 62 and 64, 45 clade entries, 356 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
