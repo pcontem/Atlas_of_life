@@ -1,9 +1,9 @@
 ## Atlas census: teleostei7 — Lepidogalaxiidae, Argentinidae, Opisthoproctidae, Bathylagidae, Microstomatidae, Galaxiidae, Salmoniformes, Esociformes, Osmeriformes, Stomiiformes, Ateleopodiformes, Aulopiformes, Myctophiformes (2026-12-27)
 
-**347 valid genera** (140 extinct, 207 living; 0 already have an entry), 16 doubtful, 389 rejected, 42 left to other volumes.
+**346 valid genera** (139 extinct, 207 living; 343 already have an entry), 16 doubtful, 390 rejected, 42 left to other volumes.
 
-- Sources: PBDB 251 valid + 0 invalid names; GBIF 747 names (343 accepted); Catalogue of Life 201 living genera; Wikipedia 241 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 21, Wikipedia 1, COL 2.
+- Sources: PBDB 251 valid + 0 invalid names; GBIF 747 names (343 accepted); Catalogue of Life 202 living genera; Wikipedia 242 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 20, Wikipedia 1, COL 1.
 - PBDB base: `Lepidogalaxiiformes,Argentiniformes,Galaxiiformes,Salmoniformes,Esociformes,Osmeriformes,Stomiiformes,Ateleopodiformes,Aulopiformes,Myctophiformes`; COL bases: Lepidogalaxiiformes, Argentiniformes, Galaxiiformes, Salmoniformes, Esociformes, Osmeriformes, Stomiiformes, Ateleopodiformes, Aulopiformes, Myctophiformes.
 - Wikipedia categories not found: Category:Lepidogalaxiidae, Category:Barreleyes, Category:Galaxiiformes, Category:Esociformes, Category:Stomiatiformes, Category:Ateleopodidae, Category:Bathysauridae, Category:Pseudotrichonotidae, Category:Enchodontoidei, Category:Halecoidei, Category:Ichthyotringoidei, Category:Neoscopelidae, Category:Protacanthopterygii, Category:Prehistoric salmoniformes, Category:Prehistoric salmonidae, Category:Prehistoric Protacanthopterygii, Category:Prehistoric stomiiformes, Category:Prehistoric myctophiformes.
 
@@ -26,7 +26,7 @@
 - *Jerzmanskaephos* (owner): GBIF: doubtful
 - *Kermichthys* (owner): GBIF: doubtful
 - *Krumvirichthys* (owner): GBIF: doubtful
-- *Macrostoma* (col): PBDB: subjective synonym of Notoscopelus; GBIF: doubtful
+- *Lagiacrusichthys* (wikipedia, col): GBIF: doubtful
 - *Nardorex* (pbdb, wikipedia): GBIF: doubtful
 - *Natlandia* (pbdb, wikipedia): GBIF: doubtful
 - *Nybelinoides* (pbdb, wikipedia): GBIF: doubtful
@@ -78,12 +78,12 @@
 | *Allouarnia* | GBIF: synonym of Synodus Scopoli, 1777 |
 | *Alpismaris* | GBIF: synonym of Synodus Scopoli, 1777 |
 | *Alpocephalus* | GBIF: synonym of Alepocephalus Risso, 1820 |
-| *Alysia* | PBDB: subjective synonym of Gonichthys; GBIF: synonym of Gonichthys Gistel, 1850 |
+| *Alysia* | excluded.yaml: junior synonym |
 | *Anodontus* | GBIF: synonym of Guentherus Osório, 1917 |
 | *Anomalopterichthys* | GBIF: synonym of Leptochilichthys Garman, 1899 |
 | *Anomalopterus* | GBIF: synonym of Leptochilichthys Garman, 1899 |
 | *Aphanichthys* | GBIF: synonym of Maulisia Parr, 1960 |
-| *Archaeogadus* | PBDB: subjective synonym of Halec |
+| *Archaeogadus* | excluded.yaml: junior synonym |
 | *Archaulopus* | GBIF: doubtful |
 | *Argyropelachus* | GBIF: synonym of Argyropelecus Cocco, 1829 |
 | *Argyropelacus* | GBIF: synonym of Argyropelecus Cocco, 1829 |
@@ -126,11 +126,11 @@
 | *Brachypterois* | GBIF: synonym of Bathypterois Günther, 1878 |
 | *Brunichthys* | GBIF: doubtful |
 | *Caregonus* | GBIF: synonym of Coregonus Linnaeus, 1758 |
-| *Cassandra* | PBDB: subjective synonym of Sardinioides |
-| *Catablemella* | PBDB: subjective synonym of Notoscopelus |
+| *Cassandra* | excluded.yaml: junior synonym |
+| *Catablemella* | excluded.yaml: junior synonym |
 | *Caudania* | GBIF: synonym of Rouleina Jordan, 1923 |
 | *Caulopus* | GBIF: synonym of Alepisaurus Lowe, 1833 |
-| *Cavelampus* | PBDB: subjective synonym of Diaphus; GBIF: synonym of Diaphus Eigenmann & Eigenmann, 1890 |
+| *Cavelampus* | excluded.yaml: junior synonym |
 | *Characinus* | GBIF: synonym of Salmo Linnaeus, 1758 |
 | *Chauliodes* | GBIF: synonym of Chauliodus Bloch & Schneider, 1801 |
 | *Chirothrix* | GBIF: synonym of Cheirothrix Pictet & Humbert, 1866 |
@@ -143,7 +143,7 @@
 | *Cladotricha* | GBIF: doubtful |
 | *Cleirothrix* | GBIF: synonym of Cheirothrix Pictet & Humbert, 1866 |
 | *Coccia* | GBIF: synonym of Ichthyococcus Bonaparte, 1840 |
-| *Collettia* | PBDB: subjective synonym of Diaphus; GBIF: synonym of Diaphus Eigenmann & Eigenmann, 1890 |
+| *Collettia* | excluded.yaml: junior synonym |
 | *Corregonus* | GBIF: synonym of Coregonus Linnaeus, 1758 |
 | *Corygonus* | GBIF: synonym of Coregonus Linnaeus, 1758 |
 | *Cotterillia* | GBIF: doubtful |
@@ -198,6 +198,7 @@
 | *Harpodon* | GBIF: synonym of Harpadon Lesueur, 1825 |
 | *Hierops* | GBIF: synonym of Protomyctophum Fraser-Brunner, 1949 |
 | *Holbyrnia* | GBIF: doubtful |
+| *Humbertia* | not_written.yaml: replaced name |
 | *Hyalorhynchus* | GBIF: synonym of Rhynchohyalus Barnard, 1925 |
 | *Hygophym* | GBIF: synonym of Hygophum Bolin, 1939 |
 | *Hyperchoristus* | GBIF: synonym of Echiostoma Lowe, 1843 |
@@ -207,12 +208,11 @@
 | *Ichtyococcus* | GBIF: synonym of Ichthyococcus Bonaparte, 1840 |
 | *Idrissa* | GBIF: synonym of Idrissia Arambourg, 1955 |
 | *Ipnoceps* | GBIF: synonym of Ipnops Günther, 1878 |
-| *Ischyrocephalus* | PBDB: subjective synonym of Enchodus |
+| *Ischyrocephalus* | excluded.yaml: junior synonym |
 | *Jenynsella* | GBIF: synonym of Retropinna Gill, 1862 |
 | *Jilingichthys* | GBIF: doubtful |
 | *Kenoza* | GBIF: synonym of Esox Linnaeus, 1758 |
 | *Krefftia* | GBIF: synonym of Sagamichthys Parr, 1953 |
-| *Lagiacrusichthys* | GBIF: doubtful |
 | *Lampanctus* | GBIF: synonym of Lampanyctus Bonaparte, 1840 |
 | *Lampanictus* | GBIF: synonym of Lampanyctus Bonaparte, 1840 |
 | *Lampanyctas* | GBIF: synonym of Lampanyctus Bonaparte, 1840 |
@@ -241,7 +241,8 @@
 | *Macristiella* | GBIF: synonym of Bathytyphlops Nybelin, 1957 |
 | *Macristium* | GBIF: synonym of Bathysaurus Günther, 1878 |
 | *Macromastax* | GBIF: synonym of Bathylaco Goode & Bean, 1896 |
-| *Macrostomias* | PBDB: subjective synonym of Stomias; GBIF: synonym of Stomias Cuvier, 1816 |
+| *Macrostoma* | excluded.yaml: junior synonym |
+| *Macrostomias* | excluded.yaml: junior synonym |
 | *Mallatus* | GBIF: synonym of Mallotus Cuvier, 1829 |
 | *Mascalongus* | GBIF: synonym of Esox Linnaeus, 1758 |
 | *Maulichthys* | GBIF: synonym of Paralepis Cuvier, 1816 |
@@ -256,17 +257,17 @@
 | *Microstomus* | GBIF: synonym of Microstoma Cuvier, 1816 |
 | *Mictophum* | GBIF: synonym of Myctophum Rafinesque, 1810 |
 | *Mychtophum* | GBIF: synonym of Myctophum Rafinesque, 1810 |
-| *Mychtophus* | PBDB: subjective synonym of Myctophum |
+| *Mychtophus* | excluded.yaml: junior synonym |
 | *Myctoophum* | GBIF: synonym of Myctophum Rafinesque, 1810 |
 | *Myctophidarum* | not_written.yaml: not a genus |
-| *Myctophus* | PBDB: subjective synonym of Myctophum |
+| *Myctophus* | excluded.yaml: junior synonym |
 | *Nannobranchium* | GBIF: synonym of Nannobrachium Günther, 1887 |
 | *Nanobrachium* | GBIF: doubtful |
 | *Nanobranchium* | GBIF: synonym of Nannobrachium Günther, 1887 |
 | *Narooma* | GBIF: doubtful |
 | *Nasistomias* | GBIF: synonym of Bathophilus Giglioli, 1882 |
 | *Nasolychnus* | GBIF: synonym of Gymnoscopelus Günther, 1873 |
-| *Nasolynchnus* | PBDB: subjective synonym of Gymnoscopelus |
+| *Nasolynchnus* | excluded.yaml: junior synonym |
 | *Navidadichthys* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Negotirus* | GBIF: synonym of Synodus Scopoli, 1777 |
 | *Nemabathytroctes* | GBIF: synonym of Talismania Goode & Bean, 1896 |
@@ -287,7 +288,7 @@
 | *Notopodichthys* | GBIF: synonym of Bathophilus Giglioli, 1882 |
 | *Notoscopellus* | GBIF: synonym of Notoscopelus Günther, 1864 |
 | *Notosudis* | GBIF: synonym of Scopelosaurus Bleeker, 1860 |
-| *Nyctimaster* | PBDB: subjective synonym of Lampanyctus; GBIF: doubtful |
+| *Nyctimaster* | excluded.yaml: junior synonym |
 | *Nyctophus* | GBIF: synonym of Diaphus Eigenmann & Eigenmann, 1890 |
 | *Nyctophys* | GBIF: synonym of Myctophum Rafinesque, 1810 |
 | *Odondostomus* | GBIF: synonym of Evermannella Fowler, 1901 |
@@ -308,7 +309,7 @@
 | *Pantophos* | GBIF: doubtful |
 | *Parabathophilus* | GBIF: doubtful |
 | *Paraholtbyrnia* | GBIF: synonym of Holtbyrnia Parr, 1937 |
-| *Paralampanyctus* | PBDB: subjective synonym of Nannobrachium; GBIF: synonym of Nannobrachium Günther, 1887 |
+| *Paralampanyctus* | excluded.yaml: junior synonym |
 | *Paralepididarum* | not_written.yaml: not a genus |
 | *Paraoncorhynchus* | GBIF: doubtful |
 | *Paraphotichthys* | GBIF: doubtful |
@@ -337,12 +338,12 @@
 | *Platysalmo* | GBIF: synonym of Salmo Linnaeus, 1758 |
 | *Platytroctegen* | GBIF: synonym of Platytroctes Günther, 1878 |
 | *Pleurothyris* | GBIF: synonym of Argyropelecus Cocco, 1829 |
-| *Plinthophorus* | PBDB: subjective synonym of Cimolichthys |
+| *Plinthophorus* | excluded.yaml: junior synonym |
 | *Ploymetme* | GBIF: synonym of Polymetme McCulloch, 1926 |
 | *Pollymetme* | GBIF: synonym of Polymetme McCulloch, 1926 |
 | *Polymetmeglareosus* | GBIF: doubtful |
 | *Polypnus* | GBIF: synonym of Polyipnus Günther, 1887 |
-| *Pomognathus* | PBDB: subjective synonym of Halec; GBIF: synonym of Halec Agassiz, 1834 |
+| *Pomognathus* | excluded.yaml: junior synonym |
 | *Pontosudis* | GBIF: synonym of Uncisudis Maul, 1956 |
 | *Proditor* | GBIF: doubtful |
 | *Profundisudis* | GBIF: synonym of Arctozenus Gill, 1864 |
@@ -360,7 +361,7 @@
 | *Querigalaxias* | GBIF: synonym of Paragalaxias Scott, 1935 |
 | *Reganisalanx* | GBIF: synonym of Salanx Cuvier, 1816 |
 | *Rhinellus* | PBDB: replaced by Ichthyotringa; GBIF: doubtful |
-| *Rhinoscopelus* | PBDB: subjective synonym of Gonichthys; GBIF: synonym of Gonichthys Gistel, 1850 |
+| *Rhinoscopelus* | excluded.yaml: junior synonym |
 | *Rhynchostomias* | GBIF: synonym of Eustomias Vaillant, 1888 |
 | *Rhynchoyalus* | GBIF: synonym of Rhynchohyalus Barnard, 1925 |
 | *Rosaura* | GBIF: synonym of Gigantura Brauer, 1901 |
@@ -383,8 +384,8 @@
 | *Scopilus* | GBIF: synonym of Myctophum Rafinesque, 1810 |
 | *Searsea* | GBIF: synonym of Searsia Parr, 1937 |
 | *Serasia* | GBIF: synonym of Searsia Parr, 1937 |
-| *Serpa* | PBDB: subjective synonym of Lampanyctus; GBIF: synonym of Lampanyctus Bonaparte, 1840 |
-| *Serpe* | PBDB: subjective synonym of Lampanyctus; GBIF: synonym of Lampanyctus Bonaparte, 1840 |
+| *Serpa* | excluded.yaml: junior synonym |
+| *Serpe* | excluded.yaml: junior synonym |
 | *Skagerakia* | GBIF: synonym of Bathypterois Günther, 1878 |
 | *Snellius* | GBIF: synonym of Margrethia Jespersen & Tåning, 1919 |
 | *Sodis* | GBIF: synonym of Sudis Rafinesque, 1810 |
@@ -405,7 +406,7 @@
 | *Synodontidarum* | not_written.yaml: not a genus |
 | *Sytchevskia* | GBIF: doubtful |
 | *Tectosoma* | GBIF: synonym of Tactostoma Bolin, 1939 |
-| *Tetheodus* | PBDB: subjective synonym of Enchodus |
+| *Tetheodus* | excluded.yaml: junior synonym |
 | *Thaumastomias* | GBIF: synonym of Photostomias Collett, 1889 |
 | *Therobromus* | GBIF: synonym of Bathylagus Günther, 1878 |
 | *Thrissomimus* | GBIF: synonym of Coregonus Linnaeus, 1758 |
@@ -419,7 +420,7 @@
 | *Trachynocephalus* | GBIF: synonym of Trachinocephalus Gill, 1861 |
 | *Tragularius* | GBIF: synonym of Mentodus Parr, 1951 |
 | *Trematina* | GBIF: synonym of Esox Linnaeus, 1758 |
-| *Triaenaspis* | PBDB: subjective synonym of Benthesikyme |
+| *Triaenaspis* | excluded.yaml: junior synonym |
 | *Triarcus* | GBIF: synonym of Maurolicus Cocco, 1838 |
 | *Trichinocephalus* | GBIF: synonym of Trachinocephalus Gill, 1861 |
 | *Trichochirus* | GBIF: synonym of Bathophilus Giglioli, 1882 |

@@ -94,7 +94,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 777 | 19778 |
 | Partial entries to complete | 52 | 889 |
 | Images | 73 | 10773 |
-| Scope checks | 28 | 475 |
+| Scope checks | 29 | 476 |
 
 ### 1. Genera to write
 
@@ -1992,6 +1992,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Eospinus, Guntherichthys, Heteronectes, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
   Acregoliath, Bonefishes, Broweria, Coryphaenopsis, Echidnocephalus, Monopteros, Opistopteryx, Polinices, Tilurus
+- [ ] **`scope-teleostei7-01`** — Check scope: harvested with Teleostei VII — salmons, pikes, smelts, dragonfishes, lizardfishes and lanternfishes, family outside its clades (1)
+  Lagiacrusichthys
 
 ## Left out on purpose
 
