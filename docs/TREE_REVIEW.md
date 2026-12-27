@@ -1605,3 +1605,11 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - *Chalceus*, *Hepsetus*, *Lepidarchus*, *Arnoldichthys* and *Tarumania* stand directly in Characoidei: their families hold one or two genera (M6).
 - *Santanichthys* and *Sorbinicharax*, once taken for characins, stand in Otophysi *incertae sedis*.
 - *Humboldtichthys* stands in Sternopygidae; *Arhinolemur*, named as a primate, in Anostomidae.
+
+## 2026-12-27 — Teleostei V
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Siluriformes** hangs from Otophysi. Morphology puts Diplomystidae first among living catfishes, most molecular studies Loricarioidei; *Diplomystes* and *Olivaichthys* stand directly in the order, *Bachmannia* and *Hypsidoris* there *incertae sedis*.
+- **Loricarioidei** holds Trichomycteridae, Callichthyidae and Loricariidae; *Nematogenys*, *Scoloplax* and *Astroblepus* stand directly in it (families of one genus, M6).
+- **Hypoptopomatinae** is taken in the wide sense, with Neoplecostominae and Otothyrinae. The tribes of Loricariinae and Hypostominae are not used: their content changes between studies.
+- *Lithogenes* stands directly in Loricariidae, *Trichogenes* and *Potamoglanis* in Trichomycteridae.
+- *Corydoras* follows the division of 2024 (Brochis, Gastrodermus, Hoplisoma, Osteogaster).

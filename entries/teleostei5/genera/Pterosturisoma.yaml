@@ -1,0 +1,77 @@
+name: Pterosturisoma
+rank: genus
+parent: loricariinae
+incertae_sedis: false
+placement_note: ''
+authority: Isbrücker & Nijssen 1978
+type_species: Pterosturisoma microps
+type_species_note: The only valid species.
+summary: A whiptail catfish known only from the upper Amazon basin of Peru.
+extant: true
+size:
+  length_m: [0.161, 0.161]
+  note: Greatest length (standard length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Pterosturisoma microps
+  authority: (Eigenmann & Allen 1942)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2340366
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e557aeed-4adf-4953-ad1b-45490d3d7f3d/vector.svg
+  png: https://images.phylopic.org/images/e557aeed-4adf-4953-ad1b-45490d3d7f3d/raster/657x1536.png
+  page: https://www.phylopic.org/images/e557aeed-4adf-4953-ad1b-45490d3d7f3d
+  attribution: Guillaume Dera
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chaetostoma microps
+  matched: Loricariidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Covain, Raphael 2007. The genera of the Neotropical armored catfish subfamily Loricariinae (Siluriformes:
+    Loricariidae): a practical key and synopsis. Zootaxa 1462: 1–40. doi:10.11646/zootaxa.1462.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Pterosturisoma Isbrücker & Nijssen, 1978 and its accepted living species
+    (downloaded 2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVRPN
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pterosturisoma”. English Wikipedia, revision 1355305118.
+  url: https://en.wikipedia.org/w/index.php?title=Pterosturisoma&oldid=1355305118
+- kind: database
+  text: GBIF.org — occurrence records of Pterosturisoma per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2340366
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
