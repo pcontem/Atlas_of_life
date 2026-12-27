@@ -1605,3 +1605,12 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - *Chalceus*, *Hepsetus*, *Lepidarchus*, *Arnoldichthys* and *Tarumania* stand directly in Characoidei: their families hold one or two genera (M6).
 - *Santanichthys* and *Sorbinicharax*, once taken for characins, stand in Otophysi *incertae sedis*.
 - *Humboldtichthys* stands in Sternopygidae; *Arhinolemur*, named as a primate, in Anostomidae.
+
+## 2026-12-27 — Teleostei VII
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Euteleostei** hangs from Teleostei and holds Argentiniformes, Salmoniformes, Stomiati and Neoteleostei. *Lepidogalaxias* and Galaxiidae stand directly in it: studies disagree on the place of the second.
+- **Salmoniformes** includes the pikes and mudminnows (Esocoidei), as in the cited classification; many authors use an order Esociformes. *Dallia* and *Novumbra* stand in Esocidae.
+- **Stomiati** = Osmeriformes + Stomiiformes; the dragonfishes are therefore outside Neoteleostei, against older classifications. Phosichthyidae follows the revision of 2025.
+- **Neoteleostei** holds Ateleopodidae, Aulopiformes and Myctophiformes; Acanthomorpha will have volumes of its own.
+- **Enchodontoidei** is used as a suborder of Aulopiformes; some studies scatter its members. Eurypholidae stand in Enchodontidae.
+- Fossils once filed in Salmoniformes or Clupeiformes without a modern placement (Gaudryella, Gharbouria, Goudkoffia, Wenzichthys, Erichalcis...) stand in Euteleostei *incertae sedis*.
