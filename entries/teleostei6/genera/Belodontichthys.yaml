@@ -1,0 +1,111 @@
+name: Belodontichthys
+rank: genus
+parent: siluridae
+incertae_sedis: false
+placement_note: ''
+authority: Bleeker 1857
+type_species: ''
+type_species_note: ''
+summary: Upturned-mouth sheatfishes of large rivers in Southeast Asia.
+extant: true
+size:
+  length_m: [1.0, 1.0]
+  note: Greatest length (total length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Belodontichthys dinema
+  authority: (Bleeker 1851)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Belodontichthys truncatus
+  authority: Kottelat & Ng 1999
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 8
+  gbif_key: 2337805
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Hunts smaller fishes near the surface; one species moves upstream and into flooded forest in the wet season.
+images:
+- kind: photo
+  file: iNaturalist photo 271771450
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/271771450/large.jpg
+  page: https://www.inaturalist.org/photos/271771450
+  artist: opencage
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: Belodontichthys, photographed in the wild (iNaturalist)
+  width: 666
+  height: 444
+  review: unreviewed
+  local: img/gallery/Belodontichthys_001.webp
+- kind: photo
+  file: Belodontichthys dinema.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4c/Belodontichthys_dinema.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Belodontichthys_dinema.jpg
+  artist: opencage
+  license: CC BY 2.5
+  license_url: https://creativecommons.org/licenses/by/2.5
+  date: Unknown da
+  caption: Belodontichthys dinema
+  width: 666
+  height: 444
+  review: unreviewed
+  local: img/gallery/Belodontichthys_002.webp
+silhouette:
+  src: https://images.phylopic.org/images/7cb387d7-9b23-4e5c-a007-2d938339cb8a/vector.svg
+  png: https://images.phylopic.org/images/7cb387d7-9b23-4e5c-a007-2d938339cb8a/raster/512x141.png
+  page: https://www.phylopic.org/images/7cb387d7-9b23-4e5c-a007-2d938339cb8a
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Silurus glanis
+  matched: Siluridae
+  genus_level: false
+  w: 512
+  h: 141
+sources:
+- kind: literature
+  text: 'Ferraris, Carl J. Jr. 2007. Checklist of catfishes, recent and fossil (Osteichthyes: Siluriformes), and
+    catalogue of siluriform primary types. Zootaxa 1418: 1–628. doi:10.11646/zootaxa.1418.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Belodontichthys Bleeker, 1857 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KTZ9N
+- kind: encyclopedia
+  text: Wikipedia contributors. “Belodontichthys”. English Wikipedia, revision 1318369825.
+  url: https://en.wikipedia.org/w/index.php?title=Belodontichthys&oldid=1318369825
+- kind: database
+  text: GBIF.org — occurrence records of Belodontichthys per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2337805
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; completeness.'
+  reviews: []

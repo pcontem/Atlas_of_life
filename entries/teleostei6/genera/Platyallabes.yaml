@@ -1,0 +1,80 @@
+name: Platyallabes
+rank: genus
+parent: clariidae
+incertae_sedis: false
+placement_note: ''
+authority: Poll 1977
+type_species: Platyallabes tihoni
+type_species_note: The only valid species.
+summary: A flat-headed, eel-like catfish of rapids near the Malebo Pool of the Congo River.
+extant: true
+size:
+  length_m: [0.528, 0.528]
+  note: Greatest length (total length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Platyallabes tihoni
+  authority: (Poll 1944)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2342410
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8ea1f8e5-49cb-46f3-bf1a-f9a482e87f31/vector.svg
+  png: https://images.phylopic.org/images/8ea1f8e5-49cb-46f3-bf1a-f9a482e87f31/raster/512x138.png
+  page: https://www.phylopic.org/images/8ea1f8e5-49cb-46f3-bf1a-f9a482e87f31
+  attribution: Simon Eckerström Liedholm
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Clarias gariepinus
+  matched: Clariidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Devaere, Stijn 2005. Morphology and spatial constraints in a dorso-ventrally flattened skull, with a revised
+    species description of Platyallabes tihoni (Poll, 1944). Journal of Natural History 39(19): 1653–1673. doi:10.1080/00222930400020103'
+- kind: literature
+  text: 'Ferraris, Carl J. Jr. 2007. Checklist of catfishes, recent and fossil (Osteichthyes: Siluriformes), and
+    catalogue of siluriform primary types. Zootaxa 1418: 1–628. doi:10.11646/zootaxa.1418.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Platyallabes Poll, 1977 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVPTZ
+- kind: encyclopedia
+  text: Wikipedia contributors. “Platyallabes tihoni”. English Wikipedia, revision 1374858272.
+  url: https://en.wikipedia.org/w/index.php?title=Platyallabes_tihoni&oldid=1374858272
+- kind: database
+  text: GBIF.org — occurrence records of Platyallabes per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2342410
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

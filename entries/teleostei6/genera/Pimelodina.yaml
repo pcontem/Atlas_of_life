@@ -1,0 +1,80 @@
+name: Pimelodina
+rank: genus
+parent: pimelodidae
+incertae_sedis: false
+placement_note: ''
+authority: Steindachner 1876
+type_species: Pimelodina flavipinnis
+type_species_note: The only valid species.
+summary: A long-whiskered catfish of the Amazon, with small eyes and a long snout.
+extant: true
+size:
+  length_m: [0.34, 0.34]
+  note: Greatest length (standard length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Pimelodina flavipinnis
+  authority: Steindachner 1876
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [BR, PE]
+  introduced: []
+  records: 36
+  gbif_key: 2338805
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7266bafd-1d05-4aa7-af04-a9ea8d52c2ab/vector.svg
+  png: https://images.phylopic.org/images/7266bafd-1d05-4aa7-af04-a9ea8d52c2ab/raster/512x476.png
+  page: https://www.phylopic.org/images/7266bafd-1d05-4aa7-af04-a9ea8d52c2ab
+  attribution: Corrine Avidan
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pimelodus pictus
+  matched: Pimelodidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Stewart, Donald J. 1986. Revision of Pimelodina and Description of a New Genus and Species from the Peruvian
+    Amazon (Pisces: Pimelodidae). Copeia 1986(3): 653–672. doi:10.2307/1444947'
+- kind: literature
+  text: 'Ferraris, Carl J. Jr. 2007. Checklist of catfishes, recent and fossil (Osteichthyes: Siluriformes), and
+    catalogue of siluriform primary types. Zootaxa 1418: 1–628. doi:10.11646/zootaxa.1418.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Pimelodina Steindachner, 1876 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVN5K
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pimelodina flavipinnis”. English Wikipedia, revision 1362679680.
+  url: https://en.wikipedia.org/w/index.php?title=Pimelodina_flavipinnis&oldid=1362679680
+- kind: database
+  text: GBIF.org — occurrence records of Pimelodina per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2338805
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1160,3 +1160,7 @@ Volumes III and IV hang from Otophysi, a clade of volume II. Drawings and engrav
 The owner asked for three more volumes without naming them; the tree goes on. Siluriformes (about 575 genera) are cut at the suborder **Siluroidei**: **Teleostei V** = the order itself, Loricarioidei and the basal genera (it owns the
 clade Siluriformes); **Teleostei VI** = Siluroidei and Andinichthyidae; **Teleostei VII** = Euteleostei outside Acanthomorpha (about 340 genera). Acanthomorpha come next and need a division of their own.
 Pictures of more than 15 per kind are cut to the limit of I1 when the batch is built.
+
+## 2026-12-27 — GBIF "doubtful" does not remove a Catalogue of Life genus
+`scripts/fetch/atlas.py` left out living genera that the Catalogue of Life accepts when GBIF listed the name as doubtful, against the rule that COL is enough. Ten catfish genera were lost this way.
+Now only GBIF synonyms are skipped, and not even those when the name is given in `extra`. A genus COL accepts without any species is checked by hand: excluded when Wikipedia files its species elsewhere, written with a note otherwise.

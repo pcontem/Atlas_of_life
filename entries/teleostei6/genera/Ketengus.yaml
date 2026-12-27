@@ -1,0 +1,92 @@
+name: Ketengus
+rank: genus
+parent: ariidae
+incertae_sedis: false
+placement_note: ''
+authority: Bleeker 1847
+type_species: Ketengus typus
+type_species_note: The only valid species.
+summary: The bigmouth sea catfish of estuaries from India to Indonesia.
+extant: true
+size:
+  length_m: [0.25, 0.25]
+  note: Greatest length (total length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Ketengus typus
+  authority: Bleeker 1846
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2345204
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Feeds on the scales of other fishes as well as on small fishes and invertebrates.
+images:
+- kind: life
+  file: Ketengus typus Mintern 108.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ketengus_typus_Mintern_108.jpg/960px-Ketengus_typus_Mintern_108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Ketengus_typus_Mintern_108.jpg
+  artist: Robert Mintern
+  license: Public domain
+  license_url: ''
+  date: '1878'
+  caption: Ketengus typus Mintern 108
+  width: 1770
+  height: 800
+  review: unreviewed
+  local: img/gallery/Ketengus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/e360da33-ebe5-46cc-84c1-11bbe498a66b/vector.svg
+  png: https://images.phylopic.org/images/e360da33-ebe5-46cc-84c1-11bbe498a66b/raster/512x190.png
+  page: https://www.phylopic.org/images/e360da33-ebe5-46cc-84c1-11bbe498a66b
+  attribution: luthraa
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ariopsis felis
+  matched: Ariidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Marceniuk, Alexandre P. 2007. Systematics of the family Ariidae (Ostariophysi, Siluriformes), with a redefinition
+    of the genera. Zootaxa 1416: 1–126. doi:10.11646/zootaxa.1416.1.1'
+- kind: literature
+  text: 'Ferraris, Carl J. Jr. 2007. Checklist of catfishes, recent and fossil (Osteichthyes: Siluriformes), and
+    catalogue of siluriform primary types. Zootaxa 1418: 1–628. doi:10.11646/zootaxa.1418.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Ketengus Bleeker, 1847 and its accepted living species (downloaded 2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVJ4Q
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ketengus”. English Wikipedia, revision 1345196806.
+  url: https://en.wikipedia.org/w/index.php?title=Ketengus&oldid=1345196806
+- kind: database
+  text: GBIF.org — occurrence records of Ketengus per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2345204
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

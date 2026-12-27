@@ -1,0 +1,77 @@
+name: Astrodoras
+rank: genus
+parent: astrodoradinae
+incertae_sedis: false
+placement_note: ''
+authority: Bleeker 1862
+type_species: Astrodoras asterifrons
+type_species_note: The only valid species.
+summary: A small thorny catfish of the Amazon basin, about 8 cm long.
+extant: true
+size:
+  length_m: [0.08, 0.08]
+  note: Greatest length (standard length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Astrodoras asterifrons
+  authority: (Kner 1853)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 16
+  gbif_key: 2343876
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e/vector.svg
+  png: https://images.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e/raster/512x217.png
+  page: https://www.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e
+  attribution: Maija Karala
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Hoplosternum littorale
+  matched: Siluriformes
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Higuchi, Horácio 2007. Merodoras nheco, new genus and species from Rio Paraguay basin, Brazil (Siluriformes,
+    Doradidae), and nomination of the new subfamily Astrodoradinae. Zootaxa 1446: 31–42. doi:10.11646/zootaxa.1446.1.3'
+- kind: database
+  text: Catalogue of Life, latest release — Astrodoras Bleeker, 1862 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KTXQC
+- kind: encyclopedia
+  text: Wikipedia contributors. “Astrodoras”. English Wikipedia, revision 1354734521.
+  url: https://en.wikipedia.org/w/index.php?title=Astrodoras&oldid=1354734521
+- kind: database
+  text: GBIF.org — occurrence records of Astrodoras per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2343876
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
