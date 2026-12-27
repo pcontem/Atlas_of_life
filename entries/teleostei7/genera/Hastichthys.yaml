@@ -1,0 +1,99 @@
+name: Hastichthys
+rank: genus
+parent: dercetidae
+incertae_sedis: false
+placement_note: ''
+authority: Taverne 1991
+type_species: ''
+type_species_note: ''
+summary: Long-snouted dercetids from the Cenomanian of the Middle East and Mexico.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Turonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Hastichthys gracilis
+  authority: (Chalifa 1989)
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Hastichthys regio
+  authority: (Blanco and Alvarado-Ortega 2006)
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: ''
+- name: Hastichthys totonacus
+  authority: Alvarado-Ortega and Díaz-Cruz 2021
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: ''
+formations:
+- formation: Agua Nueva
+  group: ''
+  members: [Vallecillo, Vallecillo Platy Limestone]
+  country: Mexico
+  regions: [Nuevo León, Puebla]
+  interval: Turonian
+  occurrences: 3
+  ma: [89.8, 93.9]
+  id: agua-nueva-mexico
+- formation: Bet Meir or Amminadav
+  group: ''
+  members: []
+  country: PS
+  regions: []
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: bet-meir-or-amminadav-ps
+- formation: Sannine
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: sannine-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/06e54e2c-7034-4680-a500-81bd6f21db4c/vector.svg
+  png: https://images.phylopic.org/images/06e54e2c-7034-4680-a500-81bd6f21db4c/raster/512x93.png
+  page: https://www.phylopic.org/images/06e54e2c-7034-4680-a500-81bd6f21db4c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Candelarhynchus padillai
+  matched: Dercetidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. Alvarado-Ortega and J. A. Díaz-Cruz. 2021. Hastichthys totonacus sp. nov., a North American Turonian
+    dercetid fish (Teleostei, Aulopiformes) from the Huehuetla quarry, Puebla, Mexico. Journal of South American
+    Earth Sciences 105(102900)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hastichthys (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hastichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

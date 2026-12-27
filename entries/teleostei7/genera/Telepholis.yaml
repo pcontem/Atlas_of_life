@@ -1,0 +1,74 @@
+name: Telepholis
+rank: genus
+parent: aulopiformes
+incertae_sedis: true
+placement_note: Its family inside Aulopiformes is not agreed on.
+authority: von der Marck 1868
+type_species: Telepholis acrocephalus
+type_species_note: The only valid species.
+summary: Slender Late Cretaceous fishes best known from Sendenhorst in Germany.
+size:
+  length_m: [0.16, 0.16]
+  note: Greatest length (standard or total not said) given by the cited Wikipedia article.
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Telepholis acrocephalus
+  authority: von der Marck 1868
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Ahlen
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: ahlen-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5400612d-8088-470b-a7b0-36ecde18bbaf/vector.svg
+  png: https://images.phylopic.org/images/5400612d-8088-470b-a7b0-36ecde18bbaf/raster/512x142.png
+  page: https://www.phylopic.org/images/5400612d-8088-470b-a7b0-36ecde18bbaf
+  attribution: Yan Wong
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Malacosteus niger
+  matched: Stomiiformes
+  genus_level: false
+sources:
+- kind: original
+  text: W. von der Marck. 1868. Taxonomic names, in Neue Fische und Krebse aus der Kreide von Westfalen. Palaeontographica
+    15:269-305
+- kind: literature
+  text: 'Dietze, Kathrin 2009. Morphology and phylogenetic relationships of certain neoteleostean fishes from the
+    Upper Cretaceous of Sendenhorst, Germany. Cretaceous Research 30(3): 559–574. doi:10.1016/j.cretres.2008.11.001'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Telepholis (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Telepholis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Telepholis”. English Wikipedia, revision 1291865059.
+  url: https://en.wikipedia.org/w/index.php?title=Telepholis&oldid=1291865059
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,88 @@
+name: Lovettia
+rank: genus
+parent: galaxiidae
+incertae_sedis: false
+placement_note: ''
+authority: McCulloch 1915
+type_species: Lovettia sealii
+type_species_note: The only valid species.
+summary: The Tasmanian whitebait, a small fish that enters rivers of Tasmania and Victoria to spawn.
+extant: true
+size:
+  length_m: [0.077, 0.077]
+  note: Greatest length (standard or total not said) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Lovettia sealii
+  authority: (Johnston 1883)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU, NZ]
+  introduced: []
+  records: 15
+  gbif_key: 2410613
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Adults enter estuaries and move upstream to spawn near the limit of the tide, usually when one year old,
+  and darken as they do so.
+images:
+- kind: photo
+  file: iNaturalist photo 65868493
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/65868493/large.jpeg
+  page: https://www.inaturalist.org/photos/65868493
+  artist: Tim
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  date: ''
+  caption: Lovettia, photographed in the wild (iNaturalist)
+  width: 1024
+  height: 682
+  review: unreviewed
+  local: img/gallery/Lovettia_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/268be23e-bfda-4d33-bc05-866ca0ad020e/vector.svg
+  png: https://images.phylopic.org/images/268be23e-bfda-4d33-bc05-866ca0ad020e/raster/512x121.png
+  page: https://www.phylopic.org/images/268be23e-bfda-4d33-bc05-866ca0ad020e
+  attribution: Darren Naish (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Galaxias
+  matched: Galaxiidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Lovettia McCulloch, 1915 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVHRM
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tasmanian whitebait”. English Wikipedia, revision 1355302971.
+  url: https://en.wikipedia.org/w/index.php?title=Tasmanian_whitebait&oldid=1355302971
+- kind: database
+  text: GBIF.org — occurrence records of Lovettia per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2410613
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

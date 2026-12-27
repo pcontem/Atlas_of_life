@@ -1,0 +1,95 @@
+name: Hintonia
+rank: genus
+parent: myctophidae
+incertae_sedis: false
+placement_note: ''
+authority: Fraser-Brunner 1949
+type_species: ''
+type_species_note: ''
+summary: A lanternfish that circles the globe in southern waters, about 13 cm long.
+extant: true
+size:
+  length_m: [0.13, 0.13]
+  note: Greatest length (standard length) given by the cited Wikipedia article.
+age:
+  first_ma: 21.7
+  last_ma: 0
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hintonia candens
+  authority: Fraser-Brunner 1949
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Hintonia robertsi
+  authority: Schwarzhans 2019
+  first_ma: 21.7
+  last_ma: 18.7
+  interval: Aquitanian–Burdigalian
+  reference: ''
+formations:
+- formation: Pakaurangi
+  group: ''
+  members: [Waiteroa]
+  country: New Zealand
+  regions: [North Island]
+  interval: Otaian
+  occurrences: 1
+  ma: [18.7, 21.7]
+  id: pakaurangi-new-zealand
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2405680
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/vector.svg
+  png: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/raster/512x143.png
+  page: https://www.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680
+  attribution: Emma Kissling
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Myctophum punctatum
+  matched: Myctophidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Fraser-Brunner. 1949. A classification of the fishers in the Family Myctophidae. Proceedings of the Zoological
+    Society of London 118(4):1019-1106
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hintonia (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hintonia
+- kind: database
+  text: Catalogue of Life, latest release — Hintonia Fraser-Brunner, 1949 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVD2B
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hintonia candens”. English Wikipedia, revision 1158243503.
+  url: https://en.wikipedia.org/w/index.php?title=Hintonia_candens&oldid=1158243503
+- kind: database
+  text: GBIF.org — occurrence records of Hintonia per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2405680
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

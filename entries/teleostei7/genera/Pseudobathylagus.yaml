@@ -1,0 +1,84 @@
+name: Pseudobathylagus
+rank: genus
+parent: bathylagidae
+incertae_sedis: false
+placement_note: ''
+authority: Kobyliansky 1986
+type_species: Pseudobathylagus milleri
+type_species_note: The only valid species.
+summary: The stout blacksmelt or owlfish, a large-eyed deep-sea smelt of the North Pacific.
+extant: true
+size:
+  length_m: [0.2, 0.2]
+  note: Greatest length (standard or total not said) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Pseudobathylagus milleri
+  authority: (Jordan & Gilbert 1898)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [CA, JP, US]
+  introduced: []
+  records: 283
+  gbif_key: 2410962
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Eats small crustaceans such as copepods and amphipods.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cc3fd27a-ee4e-450e-9c43-ccf15edee7f8/vector.svg
+  png: https://images.phylopic.org/images/cc3fd27a-ee4e-450e-9c43-ccf15edee7f8/raster/512x96.png
+  page: https://www.phylopic.org/images/cc3fd27a-ee4e-450e-9c43-ccf15edee7f8
+  attribution: Gervais et Boulart
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Microstoma microstoma
+  matched: Argentiniformes
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Chapman, Wilbert McLeod 1939. Eleven new species and three new genera of oceanic fishes collected by the
+    International Fisheries Commission from the northeastern Pacific. Proceedings of the United States National
+    Museum 86(3062): 501–542. doi:10.5479/si.00963801.86-3062.501'
+- kind: literature
+  text: 'Orlov, A.; Binohlan, C. 2009. Length–weight relationships of deep-sea fishes from the western Bering Sea.
+    Journal of Applied Ichthyology 25(2): 223–227. doi:10.1111/j.1439-0426.2009.01215.x'
+- kind: literature
+  text: 'Cohen, Daniel M. 1966. The North Pacific Deepsea Fish Name Bathylagus milleri Gilbert, a Senior Synonym
+    of Bathylagus alascanus Chapman. Copeia 1966(4): 877–878. doi:10.2307/1441419'
+- kind: database
+  text: Catalogue of Life, latest release — Pseudobathylagus Kobyliansky, 1986 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVQZD
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pseudobathylagus”. English Wikipedia, revision 1345188903.
+  url: https://en.wikipedia.org/w/index.php?title=Pseudobathylagus&oldid=1345188903
+- kind: database
+  text: GBIF.org — occurrence records of Pseudobathylagus per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2410962
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

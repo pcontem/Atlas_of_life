@@ -1621,3 +1621,11 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - *Heteropneustes* stands in Clariidae; Erethistidae in Sisorinae; Ageneiosidae in Auchenipteridae. Aspredinidae stay outside Sisoroidea.
 - *Astephus*, once in Ictaluridae, and the other early fossils (Rhineastes, Bucklandium, Fajumia, Nigerium, Vorhisia...) stand in Siluroidei *incertae sedis*.
 - Living genera without an agreed family: *Conorhynchos*, *Phreatobius*, *Kryptoglanis* (Siluroidei, *incertae sedis*).
+## 2026-12-27 — Teleostei VII
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Euteleostei** hangs from Teleostei and holds Argentiniformes, Salmoniformes, Stomiati and Neoteleostei. *Lepidogalaxias* and Galaxiidae stand directly in it: studies disagree on the place of the second.
+- **Salmoniformes** includes the pikes and mudminnows (Esocoidei), as in the cited classification; many authors use an order Esociformes. *Dallia* and *Novumbra* stand in Esocidae.
+- **Stomiati** = Osmeriformes + Stomiiformes; the dragonfishes are therefore outside Neoteleostei, against older classifications. Phosichthyidae follows the revision of 2025.
+- **Neoteleostei** holds Ateleopodidae, Aulopiformes and Myctophiformes; Acanthomorpha will have volumes of its own.
+- **Enchodontoidei** is used as a suborder of Aulopiformes; some studies scatter its members. Eurypholidae stand in Enchodontidae.
+- Fossils once filed in Salmoniformes or Clupeiformes without a modern placement (Gaudryella, Gharbouria, Goudkoffia, Wenzichthys, Erichalcis...) stand in Euteleostei *incertae sedis*.

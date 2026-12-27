@@ -3,18 +3,29 @@ name: Unnamed beds, Migliuso
 rank: formation
 group: ''
 country: Italy
-regions: [Catanzaro, Emilia Romagna, Marche, Piacenza, Sicily, Siena, Tuscany]
+regions:
+- Calabria
+- Catanzaro
+- Emilia Romagna
+- Liguria
+- Marche
+- Piacenza
+- Piedmont
+- Sicily
+- Siena
+- Trentino-South Tyrol
+- Tuscany
 location:
-  lat: 38.956
-  lng: 16.433
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 38.978
+  lng: 16.467
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 5.333
-  last_ma: 2.58
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: []
-pbdb_collections: ['76973']
+environment: [terrestrial indet., marine indet.]
+lithology: [not reported]
+pbdb_collections: ['76973', '279966']
 includes: []
 summary: ''
 paleoenvironment: ''
