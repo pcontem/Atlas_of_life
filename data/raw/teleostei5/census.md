@@ -1,4 +1,4 @@
-## Atlas census: teleostei5 — Diplomystidae, Nematogenyidae, Trichomycteridae, Callichthyidae, Scoloplacidae, Astroblepidae, Loricariidae, Hypsidoridae, Bachmanniidae (2026-12-26)
+## Atlas census: teleostei5 — Diplomystidae, Nematogenyidae, Trichomycteridae, Callichthyidae, Scoloplacidae, Astroblepidae, Loricariidae, Hypsidoridae, Bachmanniidae (2026-12-27)
 
 **191 valid genera** (11 extinct, 180 living; 0 already have an entry), 13 doubtful, 75 rejected, 1 left to other volumes.
 
