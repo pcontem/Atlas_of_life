@@ -37,7 +37,7 @@
   "Andinichthyidae"
  ],
  "exclude": [],
- "pbdb_base": "Siluriformes^Diplomystidae^Nematogenyidae^Trichomycteridae^Callichthyidae^Scoloplacidae^Astroblepidae^Loricariidae^Hypsidoridae^Bachmanniidae",
+ "pbdb_base": "Hito,Hildadoras,Balroglanis,Barbeuchiloglanis,Tremeuchiloglanis,Brachysynodontis,Hemisynodontis,Gnathobagrus,Liauchenoglanis,Neotropius,Titanoglanis,Cetopangasius",
  "date": "2026-12-27",
  "since": 2023,
  "wikipedia_config": {
@@ -7223,6 +7223,158 @@
    "family": "Pimelodidae",
    "order": "Siluriformes",
    "wikipedia": "Zungaropsis"
+  },
+  "Balroglanis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Centromochlus Kner, 1858"
+   ],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Barbeuchiloglanis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Brachysynodontis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Cetopangasius": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cetopangasius"
+  },
+  "Gnathobagrus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Hemisynodontis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Hildadoras": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Hito": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Liauchenoglanis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Claroteidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Neotropius": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Schilbeidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Titanoglanis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Tremeuchiloglanis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": null
   }
  },
  "doubtful": {
@@ -7243,6 +7395,30 @@
    "family": "Auchenipteridae",
    "authority": "Sauvage, 1884",
    "gbif_key": 4814967
+  },
+  "Bucklandium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Bagridae",
+   "authority": "König, 1825",
+   "gbif_key": 4836038
+  },
+  "Claibornichthys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Bagridae",
+   "authority": "Frizzell & Dante, 1965",
+   "gbif_key": 4838200
+  },
+  "Fajumia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Bagridae",
+   "authority": "Stromer von Reichenbach, 1904",
+   "gbif_key": 4838199
+  },
+  "Socnopaea": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Bagridae",
+   "authority": "Stromer & Reichenbach, 1904",
+   "gbif_key": 4838193
   }
  },
  "rejected": {
@@ -7592,7 +7768,8 @@
   "Waallago": "GBIF: synonym of Wallago Bleeker, 1851",
   "Wallagu": "GBIF: synonym of Wallago Bleeker, 1851",
   "Xiliphius": "GBIF: synonym of Xyliphius Eigenmann, 1912",
-  "Zathorax": "GBIF: synonym of Amblydoras Bleeker, 1862"
+  "Zathorax": "GBIF: synonym of Amblydoras Bleeker, 1862",
+  "Sineuchiloglanis": "GBIF: doubtful"
  },
  "other_volume": {
   "Breviceps": "neobatrachia2",
