@@ -1,0 +1,90 @@
+name: Hatcheria
+rank: genus
+parent: trichomycterinae
+incertae_sedis: false
+placement_note: ''
+authority: Eigenmann 1909
+type_species: Hatcheria macraei
+type_species_note: The only valid species.
+summary: A pencil catfish of rivers east of the Andes in Argentina, with a long dorsal fin.
+extant: true
+size:
+  length_m: [0.208, 0.208]
+  note: Greatest length (standard or total not said) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Hatcheria macraei
+  authority: (Girard 1855)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AR]
+  introduced: []
+  records: 25
+  gbif_key: 2342954
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: PSM V68 D522 Hatcheria a mountain catfish.png
+  url: https://upload.wikimedia.org/wikipedia/commons/5/53/PSM_V68_D522_Hatcheria_a_mountain_catfish.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:PSM_V68_D522_Hatcheria_a_mountain_catfish.png
+  artist: Unknown author Unknown author
+  license: Public domain
+  license_url: ''
+  date: between 19
+  caption: PSM V68 D522 Hatcheria a mountain catfish
+  width: 1366
+  height: 323
+  review: unreviewed
+  local: img/gallery/Hatcheria_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/859649a7-c622-42f8-9a3a-6b9f5e480b5e/vector.svg
+  png: https://images.phylopic.org/images/859649a7-c622-42f8-9a3a-6b9f5e480b5e/raster/512x112.png
+  page: https://www.phylopic.org/images/859649a7-c622-42f8-9a3a-6b9f5e480b5e
+  attribution: Grupo de Ictiología de la Universidad de Antioquia
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Trichomycterus mogotensis
+  matched: Trichomycteridae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Ferraris, Carl J. Jr. 2007. Checklist of catfishes, recent and fossil (Osteichthyes: Siluriformes), and
+    catalogue of siluriform primary types. Zootaxa 1418: 1–628. doi:10.11646/zootaxa.1418.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Hatcheria Eigenmann, 1909 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KV9W7
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hatcheria”. English Wikipedia, revision 1355306466.
+  url: https://en.wikipedia.org/w/index.php?title=Hatcheria&oldid=1355306466
+- kind: database
+  text: GBIF.org — occurrence records of Hatcheria per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2342954
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

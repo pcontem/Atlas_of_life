@@ -2566,11 +2566,6 @@
   reason: no source
   note: "Name tried during the harvest; no harvested source says what kind of fish it is."
   source: atlas.yml runs 56 and 58, 2026-12-25
-- name: Astephus
-  volume: teleostei2
-  reason: other volume
-  note: "Catfish; belongs to the later volume of Siluriformes."
-  source: atlas.yml runs 60 and 63, 2026-12-25
 - name: Catfish
   volume: teleostei2
   reason: not a genus
@@ -2681,6 +2676,18 @@
   reason: replaced name
   note: "Its only species is treated as Ctenobrycon kennedyi, in Ctenobrycon, which has an entry."
   source: atlas.yml runs 62 and 64, 2026-12-25
+- name: Madtom
+  reason: not a genus
+  volume: teleostei6
+  note: "Common name of the living genus Noturus, which has an entry."
+- name: Amiurus
+  reason: misspelling
+  volume: teleostei6
+  note: "Old spelling of Ameiurus, which has an entry."
+- name: Titanoglanis
+  reason: no source
+  volume: teleostei6
+  note: "Informal name (Lundberg 1993, always cited in quotes) for an Eocene marine catfish from Arkansas; no published description of a genus was found."
 - name: Gonostomatidarum
   reason: not a genus
   volume: teleostei7

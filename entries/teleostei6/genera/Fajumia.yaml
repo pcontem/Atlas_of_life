@@ -1,0 +1,86 @@
+name: Fajumia
+rank: genus
+parent: siluroidei
+incertae_sedis: true
+placement_note: Placed in Bagridae by PBDB and in Claroteidae by others.
+authority: Stromer 1904
+type_species: Fajumia schweinfurthi
+type_species_note: The only valid species.
+summary: A large Eocene catfish first described from the Fayum of Egypt.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 33.9
+  early_interval: Bartonian
+  late_interval: Priabonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Fajumia schweinfurthi
+  authority: Andrews 1904
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Harudi
+  group: ''
+  members: []
+  country: India
+  regions: [Gujarat, Kachchh]
+  interval: Bartonian
+  occurrences: 2
+  ma: [37.71, 41.03]
+  id: harudi-india
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Libya
+  regions: []
+  interval: Bartonian–Late Eocene
+  occurrences: 2
+  ma: [33.9, 41.03]
+  id: [unnamed-dor-el-talha-evaporite-libya, unnamed-gebel-rascal-libya]
+- formation: Idam Unit
+  group: ''
+  members: []
+  country: Libya
+  regions: []
+  interval: Bartonian–Late Eocene
+  occurrences: 1
+  ma: [33.9, 41.03]
+  id: idam-unit-libya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9d7ceefe-f1e3-4f1d-bec2-0a52271ac236/vector.svg
+  png: https://images.phylopic.org/images/9d7ceefe-f1e3-4f1d-bec2-0a52271ac236/raster/512x243.png
+  page: https://www.phylopic.org/images/9d7ceefe-f1e3-4f1d-bec2-0a52271ac236
+  attribution: Cee Nell
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bagridae
+  matched: Bagridae
+  genus_level: false
+sources:
+- kind: literature
+  text: A. Sahni and V. P. Mishra. 1975. Lower Tertiary vertebrates from western India. Monograph of the Palaeontological
+    Society of India 3:1-48
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Fajumia (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fajumia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

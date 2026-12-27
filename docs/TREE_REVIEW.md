@@ -1606,6 +1606,21 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - *Santanichthys* and *Sorbinicharax*, once taken for characins, stand in Otophysi *incertae sedis*.
 - *Humboldtichthys* stands in Sternopygidae; *Arhinolemur*, named as a primate, in Anostomidae.
 
+## 2026-12-27 — Teleostei V
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Siluriformes** hangs from Otophysi. Morphology puts Diplomystidae first among living catfishes, most molecular studies Loricarioidei; *Diplomystes* and *Olivaichthys* stand directly in the order, *Bachmannia* and *Hypsidoris* there *incertae sedis*.
+- **Loricarioidei** holds Trichomycteridae, Callichthyidae and Loricariidae; *Nematogenys*, *Scoloplax* and *Astroblepus* stand directly in it (families of one genus, M6).
+- **Hypoptopomatinae** is taken in the wide sense, with Neoplecostominae and Otothyrinae. The tribes of Loricariinae and Hypostominae are not used: their content changes between studies.
+- *Lithogenes* stands directly in Loricariidae, *Trichogenes* and *Potamoglanis* in Trichomycteridae.
+- *Corydoras* follows the division of 2024 (Brochis, Gastrodermus, Hoplisoma, Osteogaster).
+
+## 2026-12-27 — Teleostei VI
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Siluroidei** and **Andinichthyidae** hang from Siluriformes (volume clade of Teleostei V). The families stand directly in Siluroidei, except Ictaluroidea and Sisoroidea, on which studies agree; the "Big Africa" and "Big Asia" groups of molecular studies are not used.
+- **Bagridae** is kept without Claroteidae, Auchenoglanididae, Horabagridae and *Austroglanis*. **Schilbeidae** is African only; Ailiidae and Horabagridae hold the Asian genera.
+- *Heteropneustes* stands in Clariidae; Erethistidae in Sisorinae; Ageneiosidae in Auchenipteridae. Aspredinidae stay outside Sisoroidea.
+- *Astephus*, once in Ictaluridae, and the other early fossils (Rhineastes, Bucklandium, Fajumia, Nigerium, Vorhisia...) stand in Siluroidei *incertae sedis*.
+- Living genera without an agreed family: *Conorhynchos*, *Phreatobius*, *Kryptoglanis* (Siluroidei, *incertae sedis*).
 ## 2026-12-27 — Teleostei VII
 Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
 - **Euteleostei** hangs from Teleostei and holds Argentiniformes, Salmoniformes, Stomiati and Neoteleostei. *Lepidogalaxias* and Galaxiidae stand directly in it: studies disagree on the place of the second.

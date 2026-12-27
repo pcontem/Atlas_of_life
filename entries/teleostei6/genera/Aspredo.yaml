@@ -1,0 +1,89 @@
+name: Aspredo
+rank: genus
+parent: aspredinidae
+incertae_sedis: false
+placement_note: ''
+authority: Scopoli 1777
+type_species: Aspredo aspredo
+type_species_note: The only valid species.
+summary: The largest banjo catfish, up to about 38 cm long, from rivers and estuaries of northern South America.
+extant: true
+size:
+  length_m: [0.383, 0.383]
+  note: Greatest length (standard length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Aspredo aspredo
+  authority: (Linnaeus 1758)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [BR, GF]
+  introduced: []
+  records: 97
+  gbif_key: 2340543
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: The female carries the eggs attached to her belly.
+images:
+- kind: life
+  file: Cuvier-100-Loricaire-Asprède.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Cuvier-100-Loricaire-Aspr%C3%A8de.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Cuvier-100-Loricaire-Aspr%C3%A8de.jpg
+  artist: Rvalette
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-05-07'
+  caption: Cuvier-100-Loricaire-Asprède
+  width: 1560
+  height: 1134
+  review: unreviewed
+  local: img/gallery/Aspredo_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/67d48c10-0f5e-4833-b934-11015f5d0616/vector.svg
+  png: https://images.phylopic.org/images/67d48c10-0f5e-4833-b934-11015f5d0616/raster/512x130.png
+  page: https://www.phylopic.org/images/67d48c10-0f5e-4833-b934-11015f5d0616
+  attribution: Melo-Ortiz O.E.; Herrera-R G.A. and Prada-Pedreros S
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Bunocephalus amaurus
+  matched: Aspredo
+  genus_level: true
+sources:
+- kind: literature
+  text: 'Ferraris, Carl J. Jr. 2007. Checklist of catfishes, recent and fossil (Osteichthyes: Siluriformes), and
+    catalogue of siluriform primary types. Zootaxa 1418: 1–628. doi:10.11646/zootaxa.1418.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Aspredo Scopoli, 1777 and its accepted living species (downloaded 2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KTZBS
+- kind: encyclopedia
+  text: Wikipedia contributors. “Aspredo”. English Wikipedia, revision 1345031269.
+  url: https://en.wikipedia.org/w/index.php?title=Aspredo&oldid=1345031269
+- kind: database
+  text: GBIF.org — occurrence records of Aspredo per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2340543
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []
