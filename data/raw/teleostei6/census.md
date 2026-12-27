@@ -1,28 +1,28 @@
 ## Atlas census: teleostei6 — Siluridae, Doradidae, Auchenipteridae, Sisoridae, Mochokidae, Bagridae, Claroteidae, Schilbeidae, Pangasiidae (2026-12-27)
 
-**556 valid genera** (28 extinct, 528 living; 0 already have an entry), 6 doubtful, 165 rejected, 1 left to other volumes.
+**556 valid genera** (15 extinct, 541 living; 0 already have an entry), 6 doubtful, 165 rejected, 1 left to other volumes.
 
-- Sources: PBDB 0 valid + 0 invalid names; GBIF 330 names (152 accepted); Catalogue of Life 528 living genera; Wikipedia 504 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 0, Wikipedia 15, COL 39.
+- Sources: PBDB 0 valid + 0 invalid names; GBIF 330 names (152 accepted); Catalogue of Life 541 living genera; Wikipedia 504 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 0, Wikipedia 12, COL 39.
 - PBDB base: `Hito,Hildadoras,Balroglanis,Barbeuchiloglanis,Tremeuchiloglanis,Brachysynodontis,Hemisynodontis,Gnathobagrus,Liauchenoglanis,Neotropius,Titanoglanis,Cetopangasius`; COL bases: Siluriformes.
 - Wikipedia categories not found: Category:Siluroidei, Category:Heteropneustidae, Category:Sisorinae, Category:Glyptosterninae, Category:Auchenoglanididae, Category:Ritidae, Category:Austroglanididae, Category:Kryptoglanidae, Category:Phreatobiidae, Category:Conorhynchidae, Category:Andinichthyidae, Category:Prehistoric catfish, Category:Fossil catfish.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
-- *Balroglanis* (owner): GBIF: synonym of Centromochlus Kner, 1858
-- *Barbeuchiloglanis* (owner): GBIF: doubtful
-- *Brachysynodontis* (owner): GBIF: doubtful
-- *Duringlanis* (wikipedia): GBIF: doubtful
-- *Exostoma* (wikipedia): GBIF: doubtful
-- *Gephyromochlus* (wikipedia): GBIF: doubtful
-- *Gnathobagrus* (owner): GBIF: doubtful
-- *Hemisynodontis* (owner): GBIF: doubtful
-- *Hildadoras* (owner): GBIF: doubtful
-- *Hito* (owner): GBIF: doubtful
-- *Liauchenoglanis* (owner): GBIF: doubtful
-- *Neotropius* (owner): GBIF: doubtful
+- *Balroglanis* (col, owner): GBIF: synonym of Centromochlus Kner, 1858
+- *Barbeuchiloglanis* (col, owner): GBIF: doubtful
+- *Brachysynodontis* (col, owner): GBIF: doubtful
+- *Duringlanis* (wikipedia, col): GBIF: doubtful
+- *Exostoma* (wikipedia, col): GBIF: doubtful
+- *Gephyromochlus* (wikipedia, col): GBIF: doubtful
+- *Gnathobagrus* (col, owner): GBIF: doubtful
+- *Hemisynodontis* (col, owner): GBIF: doubtful
+- *Hildadoras* (col, owner): GBIF: doubtful
+- *Hito* (col, owner): GBIF: doubtful
+- *Liauchenoglanis* (col, owner): GBIF: doubtful
+- *Neotropius* (col, owner): GBIF: doubtful
 - *Rhinobagrus* (wikipedia): GBIF: synonym of Tachysurus Lacepède, 1803
-- *Tremeuchiloglanis* (owner): GBIF: doubtful
+- *Tremeuchiloglanis* (col, owner): GBIF: doubtful
 - *Wallagonia* (wikipedia): GBIF: synonym of Wallago Bleeker, 1851
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)

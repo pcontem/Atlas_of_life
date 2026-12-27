@@ -41,20 +41,20 @@
 "built": "2026-12-27",
 "counts": {
 "valid": 384,
-"extinct": 44,
-"living": 340,
+"extinct": 34,
+"living": 350,
 "with_entry": 0,
 "gaps": {
-"authority": 19,
-"type_species": 199,
-"species": 41,
-"age": 31,
-"formations": 34,
+"authority": 9,
+"type_species": 198,
+"species": 38,
+"age": 21,
+"formations": 24,
 "wikipedia": 61,
-"literature": 56,
-"images": 169,
+"literature": 50,
+"images": 167,
 "silhouette": 11,
-"distribution": 10
+"distribution": 20
 }
 },
 "rule": "Every genus here is written, whatever its gaps: a gap becomes a pending item of the entry (owner, 2026-12-02).",
@@ -10105,18 +10105,48 @@
 },
 "Balroglanis": {
 "name": "Balroglanis",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: synonym of Centromochlus Kner, 1858"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Grant 2015",
+"source": "Catalogue of Life"
+},
 "type_species": null,
-"species": [],
-"age": null,
+"species": [
+{
+"name": "Balroglanis carolae",
+"authority": "(Vari & Ferraris 2013)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Balroglanis macracanthus",
+"authority": "(Soares-Porto 2000)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Balroglanis schultzi",
+"authority": "(Rössel 1962)",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -10127,7 +10157,55 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.ptysfy",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 83885 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Awaous nelsoni [Catalogue of Life], Awaous transandeanus [Catalogue of Life], Axelrodia fowleri [Catalogue of Life], Axelrodia lindeae [Catalogue of Life], Axelrodia riesei [Catalogue of Life], Axelrodia stigmatias [Catalogue of Life], Bagrus albicans [Catalogue of Life], Rhinotocinclus britskii [Catalogue of Life], Bario steindachneri [Catalogue of Life], Baryancistrus beggini [Catalogue of Life], Baryancistrus demantoides [Catalogue of Life], Baryancistrus longipinnis [Catalogue of Life], Baryancistrus niveatus [Catalogue of Life], Astyanax multidens [Catalogue of Life], Au"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.c64et4",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 653 species occurrences available in GBIF matching the query: { \"and\" : [ { \"or\" : [ \"VerbatimScientificName ~Auchenipterus maculosum*\", \"VerbatimScientificName ~Auchenipterus magdalenais*\", \"VerbatimScientificName ~Auchenipterus nigripinne*\", \"VerbatimScientificName ~Auchenipterus nuchale*\", \"VerbatimScientificName ~Auchenipterus obscura*\", \"VerbatimScientificName ~Auchenipterus obscurum*\", \"VerbatimScientificName ~Auchenipterus paysanduana*\", \"VerbatimScientificName ~Auchenipterus paysanduanum*\", \"VerbatimScientificName ~Auchenipterus punctata*\", \"VerbatimScientificName ~Auchenipterus punctatum*\", \"VerbatimScientificName ~Auchenipterus striatula*\", \"VerbatimScientificN"
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.x8kmru",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.yd4br4",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2020,
+"authors": "Luísa Maria Sarmento-Soares, Ronaldo Fernando Martins Pinhei",
+"title": "A reappraisal of phylogenetic relationships among auchenipterid catfishes of the subfamily Centromochlinae and diagnosis of its genera (Tele",
+"doi": "10.1635/053.167.0108",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -10141,30 +10219,47 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
-"species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
-"literature",
-"images"
+"images",
+"distribution"
 ]
 },
 "Barbeuchiloglanis": {
 "name": "Barbeuchiloglanis",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
-"type_species": null,
-"species": [],
-"age": null,
+"authority": {
+"value": "Li, Dao & Zhou 2022",
+"source": "Catalogue of Life"
+},
+"type_species": {
+"value": "Barbeuchiloglanis feae",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Barbeuchiloglanis feae",
+"authority": "(Vinciguerra 1890)",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -10175,7 +10270,37 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.semjga",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 1105878 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Bangana decora, Bangana dero, Bangana, Bangana rendahli, Bangana tungting, Banjos banjos, Barathrites iris, Barathronus diaphanus, Barathronus maculatus, Barbatula barbatula, Barbatula leoparda, Barbatula minxianensis, Barbatula nuda, Barbatula oreas, Barbatula quignardi, Barbatula toni, Barbeuchiloglanis, Barbichthys laevis, Barbodes aurotaeniatus, Barbodes binotatus, Barbodes carnaticus, Barbodes semifasciolatus, Barbodes, Barboides gracilis, Barbonymus altus, Barbonymus gonionotus, Barbonymus schwanefeldii, Barbourisia rufa, Barbucca diabolica, Barbulifer antennatus, Bar"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.rjggyd",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 2882152425 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Astrabe fasciata, Astrabe flavimaculata, Astrabe lactisella, Astrapogon alutus, Astrapogon puncticulatus, Astrapogon stellatus, Astrocottus matsubarae, Astrocottus regulus, Astronesthes, Astronesthes chrysophekadion, Astronesthes cyaneus, Astronesthes gemmifer, Astronesthes ijimai, Astronesthes indicus, Astronesthes indopacificus, Astronesthes lucifer, Astronesthes niger, Astronesthes, Astronesthes splendidus, Astronesthes trifibulatus, Astronotus ocellatus, Astroscopus guttatus, Astroscopus sexspinosus, Astyanax, Astyanax altior, Astyanax altiparanae, Astyanax aurocauda"
+},
+{
+"n": 3,
+"year": 2022,
+"authors": "Li Xu, Wei Dao, Zhou Wei",
+"title": "Redefinition of the Glyptonsternine genus Pareuchiloglanis (Teleostei: Sisoridae), with descriptions of three new genera",
+"doi": "10.1111/jfb.15239",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -10189,14 +10314,9 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
-"species",
-"type_species",
-"age",
-"formations",
 "wikipedia",
-"literature",
-"images"
+"images",
+"distribution"
 ]
 },
 "Batasio": {
@@ -12635,18 +12755,29 @@
 },
 "Brachysynodontis": {
 "name": "Brachysynodontis",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Bleeker 1862",
+"source": "Catalogue of Life"
+},
 "type_species": null,
 "species": [],
-"age": null,
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -12677,17 +12808,27 @@
 "oa": false,
 "in_title": false,
 "abstract": "Synodontis (Mochokidae, Siluriformes) is a freshwater catfish endemic to Africa. The 118 extant species are present in almost all hydrographic basins. Some species are restricted to a single stream, whereas others have a vast distribution. Synodontis is known in the fossil record since the Miocene, and its history depends on the connections among African basins through time. The identification of species in the fossil record is essential to reconstruct this historical pattern. Catfish pectoral and dorsal spines are robust, they preserve well and they form most of the fossil remains for the genus Synodontis. Unfortunately, the criteria for the identification of extant Synodontis species are n"
+},
+{
+"n": 3,
+"year": 2006,
+"authors": "Pinton A, Fara E, Otero O.",
+"title": "Spine anatomy reveals the diversity of catfish through time: a case study of Synodontis (Siluriformes).",
+"doi": "10.1007/s00114-005-0051-4",
+"oa": false,
+"in_title": false
 }
 ],
 "images": {
 "candidates": 2,
-"suggested": [],
-"unsure": [
+"suggested": [
 [
 1,
+"photo",
 "Synodontis batensoda.jpg"
 ]
 ],
+"unsure": [],
 "oa_figures": 0,
 "sheet": "sheets/teleostei6: Brachysynodontis.jpg"
 },
@@ -12697,13 +12838,10 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
 "species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
-"images"
+"distribution"
 ]
 },
 "Breitensteinia": {
@@ -28703,18 +28841,29 @@
 },
 "Gnathobagrus": {
 "name": "Gnathobagrus",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Nichols & Griscom 1917",
+"source": "Catalogue of Life"
+},
 "type_species": null,
 "species": [],
-"age": null,
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -28739,14 +28888,12 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
 "species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
 "literature",
-"images"
+"images",
+"distribution"
 ]
 },
 "Gobibagrus": {
@@ -31022,18 +31169,29 @@
 },
 "Hemisynodontis": {
 "name": "Hemisynodontis",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Bleeker 1862",
+"source": "Catalogue of Life"
+},
 "type_species": null,
 "species": [],
-"age": null,
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -31044,7 +31202,82 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2001,
+"authors": "PK Ofori-Danson, C.J. Vanderpuye, G. J. De Graaf",
+"title": "Growth and mortality of the catfish, Hemisynodontis membranaceus (Geoffroy St. Hilaire), in the northern arm of Lake Volta, Ghana",
+"doi": "10.1046/j.1365-2400.2001.00214.x",
+"oa": false,
+"in_title": true,
+"abstract": "Estimates of growth and mortality of the catfish, Hemisynodontis membranaceus (Geoffroy St. Hilaire), in Lake Volta were obtained from length composition data compiled in 1995 and 1996. The von Bertalanffy growth function (VBGF) estimates were: L∞=44.5 cm standard length; K=0.62 year−1; and t0=−0.23 years. Natural mortality rate, M, was 1.20 year−1. Total mortality rate, Z, was computed as 4.39 year−1 and the exploitation ratio (E=F/Z) was 0.72. Although the fish is estimated to have longevity of about 5 years, those exploited are normally less than 2 years of age, which is indicative of growth over‐fishing. In order to arrest over‐exploitation of the species, there is a need to establish ‘l"
+},
+{
+"n": 2,
+"year": 1999,
+"authors": "PK Ofori-Danson",
+"title": "Observations on the population dynamics of Hemisynodontis membranaceus (pisces: mochokidae) in stratum vii of Lake Volta",
+"doi": "10.4314/jgsa.v1i2.17804",
+"oa": false,
+"in_title": true,
+"abstract": "The population dynamics of the mochokid, Hemisynodontis membranaceus (Geoffroy St. Hilaire, 1809), a dominant fish species in purse seine or “winchnet” catches in Stratum VII of Lake Volta, were studied using length frequency data. Using the FAO-ICLARM Stock Assessment (FISAT) Software, the von Bertalanffy growth parameters, L¥, K and to were estimated for the fish as 44.0 cm Standard Length, 0.55 per year, and 0.26 year respectively. The natural mortality coefficient, M was found as 1.12 year-1; fishing mortality coefficient, F= 2.91 year-1; and the total mortality coefficient, Z found as 4.03 year-1. The exploitation rate, E = F/Z was thereby found as 0.72 indicating that the species is ov"
+},
+{
+"n": 3,
+"year": 1990,
+"authors": "Thierry Oberdorff, Catherine Ozouf‐Costaz, Jean‐François Agn",
+"title": "Chromosome Banding in African Catfishes: Nucleolar Organizer Regions in Five Species of the Genus Synodontis and One of the Genus Hemisynodo",
+"doi": "10.1080/00087114.1990.10796982",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2021,
+"authors": "Patrick K Ofori Danson, Berchie Asiedu, Elliot Haruna Alhass",
+"title": "4. Pre-Impoundment Fish Stock Assessment of the Black Volta: A Contribution to Fisheries Management of Bui Reservoir in Ghana",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2012,
+"authors": "Abbas Olagunju, Aliyu Idris Muhammad, Sanusi Bello Mada, Ami",
+"title": "Nutrient Composition of Tilapia zilli, Hemi - synodontis membranacea, Clupea harengus and Scomber scombrus Consumed in Zaria",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2010,
+"authors": "Aurélie Pinton, Olga Otero",
+"title": "The bony anatomy of Chadian Synodontis(Osteichthyes, Teleostei, Siluriformes, Mochokidae): interspecific variations and specific characters",
+"doi": "10.5252/z2010n2a1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2008,
+"authors": "Thomas R. Vigliotta",
+"title": "A phylogenetic study of the African catfish family Mochokidae (Osteichthyes, Ostariophysi, Siluriformes), with a key to genera",
+"doi": "10.1635/0097-3157(2008)157[73:apsota]2.0.co;2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2008,
+"authors": "F. N. Eke, NE Ekechukwu, Ikechukwu Eugene Onah",
+"title": "Arthropod pests of dried fish and fish by product in a tropical urban community market",
+"doi": "10.4314/ari.v5i3.48758",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -31058,14 +31291,11 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
 "species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
-"literature",
-"images"
+"images",
+"distribution"
 ]
 },
 "Heptapterus": {
@@ -32018,18 +32248,29 @@
 },
 "Hildadoras": {
 "name": "Hildadoras",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Fernández-Yépez 1968",
+"source": "Catalogue of Life"
+},
 "type_species": null,
 "species": [],
-"age": null,
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -32054,30 +32295,39 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
 "species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
 "literature",
-"images"
+"images",
+"distribution"
 ]
 },
 "Hito": {
 "name": "Hito",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Herre 1924",
+"source": "Catalogue of Life"
+},
 "type_species": null,
 "species": [],
-"age": null,
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -32177,13 +32427,11 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
 "species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
-"images"
+"images",
+"distribution"
 ]
 },
 "Hoffstetterichthys": {
@@ -36261,18 +36509,29 @@
 },
 "Liauchenoglanis": {
 "name": "Liauchenoglanis",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Boulenger 1916",
+"source": "Catalogue of Life"
+},
 "type_species": null,
 "species": [],
-"age": null,
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -36283,7 +36542,18 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2013,
+"authors": "Tom Geerinckx, Emmanuel Vreven, Manuel Dierick, Luc Van Hoor",
+"title": "Revision of Notoglanidium and related genera (Siluriformes: Claroteidae) based on morphology and osteology",
+"doi": "10.11646/zootaxa.3691.1.7",
+"oa": false,
+"in_title": false,
+"abstract": "Apart from the well-demarcated genera Auchenoglanis and Parauchenoglanis, Auchenoglanidinae, one of the two sub-families of the African catfish family Claroteidae, suffers from poor resolution at the generic level. For the remaining genera, Notoglanidium, Liauchenoglanis, Platyglanis and Anaspidoglanis, generic discriminations are rudimentary. In addition, several included species are poorly defined and barely represented in scientific collections. Until now, no study has included morphological data for all currently known species, and for many species osteological data were non-existent. Molecular data for most species are lacking as well. Here, a comprehensive account of the morphology and"
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -36297,14 +36567,11 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
 "species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
-"literature",
-"images"
+"images",
+"distribution"
 ]
 },
 "Liobagrus": {
@@ -41606,18 +41873,29 @@
 },
 "Neotropius": {
 "name": "Neotropius",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Kulkarni 1952",
+"source": "Catalogue of Life"
+},
 "type_species": null,
 "species": [],
-"age": null,
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -41628,28 +41906,107 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "David Rintu Das, Mahmudul Hasan Mithun, Md. Moniruzzaman, Sh",
+"title": "Reproductive biology and gonadal cycle of Indian Potasi, Neotropius atherinoides (Bloch 1794) in Bangladesh",
+"doi": "10.26832/24566632.2023.0802016",
+"oa": true,
+"in_title": true,
+"abstract": "The present study was conducted to investigate the reproductive biology of Neotropius atherinoides in Bangladesh Fisheries Research Institute, Floodplain Sub-station, Santahar, Bogura, Bangladesh. A total number of 70 fish samples were collected on monthly basis from Atrai River and Jamuna River during the period from September 2021 to August 2022. The highest mean value of the gonado-somatic index (GSI) was recorded in July (12.55±2.50), whereas the lowest was found in January (0.46±0.11). Highest individual fecundity (7000±1900) and ova diameter (0.50±0.07 mm) was also observed in July. From the histological observation of the ovary, early peri-nucleolar stage, late peri-nucleolar stage, y"
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "David Rintu Das",
+"title": "First Record of Induced Breeding of Indian Potasi, Neotropius atherinoides (Bloch 1794) in Bangladesh",
+"doi": "10.21608/ejabf.2022.254330",
+"oa": true,
+"in_title": true,
+"abstract": "This experiment was conducted for the development of induced breeding techniques of Neotropius atherinoides using pituitary gland (PG) extract at the Floodplain Substation, BFRI, Santahar, Bogura, Bangladesh. Three breeding trials were conducted during the months of April, May, and June where fifteen pairs of males and females were used for each trial. During the first trial in April, PG extract was used at a rate of 25, 30, and 35mg PG/ kg body weight of the female fish; however, no fish individual was ovulated. Then, two more breeding trials were conducted in May and June using 12 mg (T1), 13 mg (T2), and 14 mg (T3) PG/ kg body weight of females and 6 mg (T1), 7 mg (T2), and 8 mg (T3) PG/ "
+},
+{
+"n": 3,
+"year": 2021,
+"authors": "Shyamal Kumar Paul, M.A. Habib, Mosab Ali, Priyanka Rani Maj",
+"title": "Meristic and morphometric characteristics relationships, condition factor and breeding biology of Indian potashi (Neotropius atherinoides) i",
+"doi": "10.18331/sfs2021.8.1.4",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2020,
+"authors": "Shajjad Hossian, Sudip Bhattacharya, Md. Atiar Rahman, Md. R",
+"title": "Fecundity estimation of Indian Potasi, Neotropius atherinoides in Bangladesh",
+"doi": "10.3329/ralf.v6i3.44808",
+"oa": true,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.qurth2",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.kuexag",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2025,
+"authors": "Shyamal Kumar Paul, Nusrat Jahan, Debasish Saha, Bhakta Supr",
+"title": "Arsenic bioaccumulation in fish of the lower meghna river: Seasonal dynamics, species sensitivity, and public health implications",
+"doi": "10.1371/journal.pone.0330602",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2022,
+"authors": "Sarita Tripathi, Anita Gopesh, Rashmi Verma, Ashish Sahu, Ma",
+"title": "Creation of Species-specific Molecular Signatures of Schilbeid Fishes from River Ganga by Integrative Taxonomy",
+"doi": "10.9734/ajfar/2022/v20i4499",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 5,
-"suggested": [],
-"unsure": [
+"suggested": [
 [
 1,
+"photo",
 "Neotropius atherinoides.jpg"
 ],
 [
 3,
+"photo",
 "Pseudotropius acutirostris Day 109.jpg"
 ],
 [
 4,
+"photo",
 "Pseudotropius atherinoides - 1700-1880 - Print - Iconographia Zoo"
 ],
 [
 5,
+"photo",
 "Pseudotropius atherinoides Day 109.jpg"
 ]
 ],
+"unsure": [],
 "oa_figures": 2,
 "sheet": "sheets/teleostei6: Neotropius.jpg"
 },
@@ -41659,14 +42016,10 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
 "species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
-"literature",
-"images"
+"distribution"
 ]
 },
 "Netuma": {
@@ -65908,18 +66261,42 @@
 },
 "Tremeuchiloglanis": {
 "name": "Tremeuchiloglanis",
-"extant": false,
+"extant": true,
 "sources": [
+"col",
 "owner"
 ],
 "conflicts": [
 "GBIF: doubtful"
 ],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Li, Dao & Zhou 2022",
+"source": "Catalogue of Life"
+},
 "type_species": null,
-"species": [],
-"age": null,
+"species": [
+{
+"name": "Tremeuchiloglanis baishuiensis",
+"authority": "(Lv, He, Lei & Liu 2026)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Tremeuchiloglanis chishuiensis",
+"authority": "(Lv, He, Lei & Liu 2026)",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
@@ -65930,7 +66307,28 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Wei Dao, Rui Li, Xu Li, Zhen Peng, Ruobing Han",
+"title": "The high-quality Telomere-to-telomere Genome Assembly of the Tremeuchiloglanis macrotrema (Teleostei: Siluriformes)",
+"doi": "10.1038/s41597-026-07840-w",
+"oa": true,
+"in_title": true,
+"abstract": "As a morphologically diverse representative of the Glyptosterninae, Tremeuchiloglanis macrotrema is vital for resolving the subfamily's phylogeny and biogeography. However, limited genomic resources currently restrict research into its functional biology and mechanisms of environmental adaptation. Herein, we constructed the first telomere-to-telomere (T2T) genome assembly of Tremeuchiloglanis macrotrema by integrating Illumina, PacBio, ONT ultra-long reads, and Hi-C data. The assembly represents the first T2T reference genome of Tremeuchiloglanis. The final genome size was 860.15 Mb, with the majority of sequences successfully anchored onto 26 chromosomes. This high-quality genome assembly a"
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Li Xu, Wei Dao, Zhou Wei",
+"title": "Redefinition of the Glyptonsternine genus Pareuchiloglanis (Teleostei: Sisoridae), with descriptions of three new genera",
+"doi": "10.1111/jfb.15239",
+"oa": false,
+"in_title": false,
+"abstract": "The genus Pareuchiloglanis (Sisoridae) contains 20 valid species and 5 species with uncertain taxonomic status. Previous morphological and molecular studies indicated that Pareuchiloglanis was non-monophyletic; nonetheless, no change was made to correct the taxonomy of the genus. Therefore, the authors conducted a systematic morphological comparison and molecular phylogenetic study on Pareuchiloglanis. The results showed that Pareuchiloglanis is a polyphyletic group. Species previously identified as Pareuchiloglanis can be divided into four groups, of which Pareuchiloglanis poilanei alone has the genus name Pareuchiloglanis. The remaining three groups of species are contained within new gene"
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -65944,14 +66342,10 @@
 },
 "distribution": null,
 "gaps": [
-"authority",
-"species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
-"literature",
-"images"
+"images",
+"distribution"
 ]
 },
 "Trogloglanis": {
