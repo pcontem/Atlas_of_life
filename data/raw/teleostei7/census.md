@@ -1,47 +1,50 @@
-## Atlas census: teleostei7 — Lepidogalaxiiformes, Argentiniformes, Galaxiiformes, Salmoniformes, Esociformes, Osmeriformes, Stomiiformes, Ateleopodiformes, Aulopiformes, Myctophiformes (2026-12-26)
+## Atlas census: teleostei7 — Lepidogalaxiidae, Argentinidae, Opisthoproctidae, Bathylagidae, Microstomatidae, Galaxiidae, Salmoniformes, Esociformes, Osmeriformes, Stomiiformes, Ateleopodiformes, Aulopiformes, Myctophiformes (2026-12-27)
 
-**325 valid genera** (117 extinct, 208 living; 0 already have an entry), 19 doubtful, 392 rejected, 42 left to other volumes.
+**347 valid genera** (140 extinct, 207 living; 0 already have an entry), 16 doubtful, 389 rejected, 42 left to other volumes.
 
 - Sources: PBDB 251 valid + 0 invalid names; GBIF 747 names (343 accepted); Catalogue of Life 201 living genera; Wikipedia 241 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 26, Wikipedia 3, COL 2.
+- Valid through one source only: PBDB 21, Wikipedia 1, COL 2.
 - PBDB base: `Lepidogalaxiiformes,Argentiniformes,Galaxiiformes,Salmoniformes,Esociformes,Osmeriformes,Stomiiformes,Ateleopodiformes,Aulopiformes,Myctophiformes`; COL bases: Lepidogalaxiiformes, Argentiniformes, Galaxiiformes, Salmoniformes, Esociformes, Osmeriformes, Stomiiformes, Ateleopodiformes, Aulopiformes, Myctophiformes.
-- **GBIF has no backbone taxon named** Lepidogalaxiiformes, Argentiniformes, Galaxiiformes (give its families or orders as clades).
 - Wikipedia categories not found: Category:Lepidogalaxiidae, Category:Barreleyes, Category:Galaxiiformes, Category:Esociformes, Category:Stomiatiformes, Category:Ateleopodidae, Category:Bathysauridae, Category:Pseudotrichonotidae, Category:Enchodontoidei, Category:Halecoidei, Category:Ichthyotringoidei, Category:Neoscopelidae, Category:Protacanthopterygii, Category:Prehistoric salmoniformes, Category:Prehistoric salmonidae, Category:Prehistoric Protacanthopterygii, Category:Prehistoric stomiiformes, Category:Prehistoric myctophiformes.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
 - *Apatodus* (pbdb): GBIF: doubtful
+- *Atolvorator* (owner): GBIF: doubtful
 - *Barcarenichthys* (pbdb): GBIF: doubtful
+- *Bavariscopelus* (owner): GBIF: doubtful
 - *Casieroides* (pbdb): GBIF: doubtful
 - *Criptostomias* (pbdb): GBIF: doubtful
 - *Ctenoscopelus* (pbdb, wikipedia, col): GBIF: synonym of Myctophum Rafinesque, 1810
 - *Dasyscopelus* (pbdb, wikipedia, col): GBIF: synonym of Myctophum Rafinesque, 1810
 - *Enoplophthalmus* (pbdb, wikipedia): GBIF: doubtful
+- *Garganomyctophum* (owner): GBIF: doubtful
 - *Gharbouria* (pbdb): GBIF: doubtful
 - *Ginsburgia* (pbdb): GBIF: doubtful
 - *Goudkoffia* (pbdb): GBIF: doubtful
+- *Horbatshia* (owner): GBIF: doubtful
+- *Jerzmanskaephos* (owner): GBIF: doubtful
+- *Kermichthys* (owner): GBIF: doubtful
+- *Krumvirichthys* (owner): GBIF: doubtful
 - *Macrostoma* (col): PBDB: subjective synonym of Notoscopelus; GBIF: doubtful
 - *Nardorex* (pbdb, wikipedia): GBIF: doubtful
 - *Natlandia* (pbdb, wikipedia): GBIF: doubtful
 - *Nybelinoides* (pbdb, wikipedia): GBIF: doubtful
 - *Ohuus* (pbdb): GBIF: doubtful
-- *Paralepididarum* (pbdb): GBIF: doubtful
-- *Photichthyidarum* (pbdb): GBIF: doubtful
-- *Photichthys* (pbdb): GBIF: synonym of Phosichthys Hutton, 1872
 - *Praewoodsia* (pbdb): GBIF: doubtful
+- *Proumbra* (owner): GBIF: doubtful
 - *Rhabdofario* (pbdb): GBIF: doubtful
-- *Salmoniformorum* (pbdb): GBIF: doubtful
 - *Smilodonichthys* (pbdb): GBIF: doubtful
-- *Sternoptychidarum* (pbdb): GBIF: doubtful
+- *Speirsaenigma* (owner): GBIF: doubtful
+- *Stompooria* (owner): GBIF: doubtful
 - *Thaumaturus* (wikipedia): GBIF: doubtful
+- *Xenomesopelagia* (owner): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
 - *Alepichthys* Facciolà, 1882 (Evermannellidae)
-- *Archaeolicus* Prokofiev, 2002 (Sternoptychidae)
 - *Bathyembryx* Beebe, 1934 (Stomiidae)
 - *Bathysphaera* Beebe, 1932 (Stomiidae)
-- *Cheirothrix* Pictet & Humbert, 1866 (Cheirothricidae)
 - *Diplostomias* Kotthaus, 1967 (Stomiidae)
 - *Gonostomum* Sterki, 1878 (Gonostomatidae)
 - *Lamprossa* Jordan & Hubbs, 1925 (Myctophidae)
@@ -50,7 +53,6 @@
 - *Neowallackia* Berger, 2011 (Gonostomatidae)
 - *Paracladotricha* Shao, Li, Zhang, Song & Berger, 2017 (Gonostomatidae)
 - *Paragonostomum* Foissner, Agatha & Berger, 2002 (Gonostomatidae)
-- *Parastenodus* David, 1946 (Coregonidae)
 - *Prymnothonoides* Whitley & Phillipps, 1939 (Paralepididae)
 - *Pseudoberyx* Pictet & Humbert, 1866 ()
 - *Scopelarchidae*  (Scopelarchidae)
@@ -64,7 +66,6 @@
 | *Acantholingua* | GBIF: synonym of Salmo Linnaeus, 1758 |
 | *Acanthopolyipnus* | GBIF: synonym of Polyipnus Günther, 1887 |
 | *Achirostomias* | GBIF: synonym of Eustomias Vaillant, 1888 |
-| *Acrognathus* | not_written.yaml: other volume |
 | *Aethoprora* | GBIF: synonym of Diaphus Eigenmann & Eigenmann, 1890 |
 | *Agalaxis* | GBIF: synonym of Galaxias Cuvier, 1816 |
 | *Alcockella* | GBIF: synonym of Narcetes Alcock, 1890 |
@@ -89,7 +90,6 @@
 | *Argyrosomus* | GBIF: synonym of Coregonus Linnaeus, 1758 |
 | *Ariostomias* | GBIF: synonym of Aristostomias Zugmayer, 1913 |
 | *Asquamisceps* | GBIF: synonym of Asquamiceps Zugmayer, 1911 |
-| *Atolvorator* | GBIF: doubtful |
 | *Auchenalepoceps* | GBIF: synonym of Rouleina Jordan, 1923 |
 | *Aulastomomorpha* | GBIF: synonym of Aulastomatomorpha Alcock, 1890 |
 | *Aulostomatomorpha* | GBIF: synonym of Aulastomatomorpha Alcock, 1890 |
@@ -112,8 +112,6 @@
 | *Bathyroctes* | GBIF: synonym of Bathytroctes Günther, 1878 |
 | *Bathysaurops* | GBIF: synonym of Bathysauropsis Regan, 1911 |
 | *Bathysudis* | GBIF: synonym of Paralepis Cuvier, 1816 |
-| *Bavariscopelus* | GBIF: doubtful |
-| *Beckius* | not_written.yaml: other volume |
 | *Bellocia* | GBIF: synonym of Narcetes Alcock, 1890 |
 | *Belonepterois* | GBIF: synonym of Bathypterois Günther, 1878 |
 | *Belonopterois* | GBIF: synonym of Bathypterois Günther, 1878 |
@@ -175,6 +173,7 @@
 | *Eperlanus* | GBIF: synonym of Osmerus Linnaeus, 1758 |
 | *Epitomynis* | GBIF: synonym of Hucho Günther, 1866 |
 | *Ericara* | GBIF: synonym of Conocara Goode & Bean, 1896 |
+| *Esocoidei* | not_written.yaml: not a genus |
 | *Esosynodus* | GBIF: synonym of Synodus Scopoli, 1777 |
 | *Eugnathosaurus* | GBIF: synonym of Anotopterus Zugmayer, 1911 |
 | *Euproserpa* | GBIF: synonym of Nansenia Jordan & Evermann, 1896 |
@@ -182,9 +181,9 @@
 | *Exotirichthys* | GBIF: synonym of Synodus Scopoli, 1777 |
 | *Fario* | GBIF: synonym of Salmo Linnaeus, 1758 |
 | *Farionella* | GBIF: synonym of Aplochiton Jenyns, 1842 |
-| *Garganomyctophum* | GBIF: doubtful |
 | *Gnathostomias* | GBIF: synonym of Bathophilus Giglioli, 1882 |
 | *Goniosoma* | GBIF: synonym of Argentina Linnaeus, 1758 |
+| *Gonostomatidarum* | not_written.yaml: not a genus |
 | *Gonostomia* | GBIF: synonym of Gonostoma Rafinesque, 1810 |
 | *Gonostomus* | GBIF: synonym of Gonostoma Rafinesque, 1810 |
 | *Goodella* | GBIF: synonym of Trachinocephalus Gill, 1861 |
@@ -199,7 +198,6 @@
 | *Harpodon* | GBIF: synonym of Harpadon Lesueur, 1825 |
 | *Hierops* | GBIF: synonym of Protomyctophum Fraser-Brunner, 1949 |
 | *Holbyrnia* | GBIF: doubtful |
-| *Horbatshia* | GBIF: doubtful |
 | *Hyalorhynchus* | GBIF: synonym of Rhynchohyalus Barnard, 1925 |
 | *Hygophym* | GBIF: synonym of Hygophum Bolin, 1939 |
 | *Hyperchoristus* | GBIF: synonym of Echiostoma Lowe, 1843 |
@@ -211,12 +209,9 @@
 | *Ipnoceps* | GBIF: synonym of Ipnops Günther, 1878 |
 | *Ischyrocephalus* | PBDB: subjective synonym of Enchodus |
 | *Jenynsella* | GBIF: synonym of Retropinna Gill, 1862 |
-| *Jerzmanskaephos* | GBIF: doubtful |
 | *Jilingichthys* | GBIF: doubtful |
 | *Kenoza* | GBIF: synonym of Esox Linnaeus, 1758 |
-| *Kermichthys* | GBIF: doubtful |
 | *Krefftia* | GBIF: synonym of Sagamichthys Parr, 1953 |
-| *Krumvirichthys* | GBIF: doubtful |
 | *Lagiacrusichthys* | GBIF: doubtful |
 | *Lampanctus* | GBIF: synonym of Lampanyctus Bonaparte, 1840 |
 | *Lampanictus* | GBIF: synonym of Lampanyctus Bonaparte, 1840 |
@@ -228,6 +223,7 @@
 | *Latropiscus* | GBIF: synonym of Latropiscis Whitley, 1931 |
 | *Laurida* | GBIF: synonym of Synodus Scopoli, 1777 |
 | *Lebianchia* | GBIF: synonym of Lobianchia Gatti, 1904 |
+| *Lenok* | not_written.yaml: not a genus |
 | *Lepogenys* | GBIF: synonym of Bathytroctes Günther, 1878 |
 | *Leptotrachelus* | excluded.yaml: junior synonym |
 | *Lestiolepis* | GBIF: synonym of Lestrolepis Harry, 1953 |
@@ -262,6 +258,7 @@
 | *Mychtophum* | GBIF: synonym of Myctophum Rafinesque, 1810 |
 | *Mychtophus* | PBDB: subjective synonym of Myctophum |
 | *Myctoophum* | GBIF: synonym of Myctophum Rafinesque, 1810 |
+| *Myctophidarum* | not_written.yaml: not a genus |
 | *Myctophus* | PBDB: subjective synonym of Myctophum |
 | *Nannobranchium* | GBIF: synonym of Nannobrachium Günther, 1887 |
 | *Nanobrachium* | GBIF: doubtful |
@@ -290,7 +287,6 @@
 | *Notopodichthys* | GBIF: synonym of Bathophilus Giglioli, 1882 |
 | *Notoscopellus* | GBIF: synonym of Notoscopelus Günther, 1864 |
 | *Notosudis* | GBIF: synonym of Scopelosaurus Bleeker, 1860 |
-| *Nunikuluk* | not_written.yaml: other volume |
 | *Nyctimaster* | PBDB: subjective synonym of Lampanyctus; GBIF: doubtful |
 | *Nyctophus* | GBIF: synonym of Diaphus Eigenmann & Eigenmann, 1890 |
 | *Nyctophys* | GBIF: synonym of Myctophum Rafinesque, 1810 |
@@ -313,13 +309,13 @@
 | *Parabathophilus* | GBIF: doubtful |
 | *Paraholtbyrnia* | GBIF: synonym of Holtbyrnia Parr, 1937 |
 | *Paralampanyctus* | PBDB: subjective synonym of Nannobrachium; GBIF: synonym of Nannobrachium Günther, 1887 |
+| *Paralepididarum* | not_written.yaml: not a genus |
 | *Paraoncorhynchus* | GBIF: doubtful |
 | *Paraphotichthys* | GBIF: doubtful |
 | *Paraprotosalanx* | GBIF: doubtful |
 | *Parasalanx* | GBIF: synonym of Salanx Cuvier, 1816 |
 | *Parasalmo* | GBIF: synonym of Oncorhynchus Suckley, 1861 |
 | *Parastomias* | GBIF: synonym of Eustomias Vaillant, 1888 |
-| *Parawenzichthys* | not_written.yaml: other volume |
 | *Pareiophus* | GBIF: synonym of Notoscopelus Günther, 1864 |
 | *Pareustomias* | GBIF: synonym of Eustomias Vaillant, 1888 |
 | *Pellisolus* | GBIF: synonym of Mentodus Parr, 1951 |
@@ -330,6 +326,8 @@
 | *Phanops* | GBIF: synonym of Scopelarchus Alcock, 1896 |
 | *Phostostomias* | GBIF: synonym of Photostomias Collett, 1889 |
 | *Phothichthys* | GBIF: synonym of Phosichthys Hutton, 1872 |
+| *Photichthyidarum* | not_written.yaml: not a genus |
+| *Photichthys* | not_written.yaml: misspelling |
 | *Photonectoides* | GBIF: synonym of Photonectes Günther, 1887 |
 | *Photonectops* | GBIF: synonym of Tactostoma Bolin, 1939 |
 | *Phylogephyra* | GBIF: synonym of Thymallus Linck, 1790 |
@@ -353,7 +351,6 @@
 | *Prososcopa* | GBIF: synonym of Xenophthalmichthys Regan, 1925 |
 | *Protoargentinolithus* | GBIF: doubtful |
 | *Protobathylagus* | GBIF: doubtful |
-| *Proumbra* | GBIF: doubtful |
 | *Prymnothonus* | GBIF: synonym of Notolepis Dollo, 1908 |
 | *Pseudargentina* | GBIF: doubtful |
 | *Pseudeustomias* | GBIF: synonym of Stomias Cuvier, 1816 |
@@ -371,6 +368,8 @@
 | *Roulenia* | GBIF: synonym of Rouleina Jordan, 1923 |
 | *Roulina* | GBIF: synonym of Rouleina Jordan, 1923 |
 | *Salar* | GBIF: synonym of Salmo Linnaeus, 1758 |
+| *Salmonidarum* | not_written.yaml: not a genus |
+| *Salmoniformorum* | not_written.yaml: not a genus |
 | *Salmono* | GBIF: synonym of Salmo Linnaeus, 1758 |
 | *Salmothymus* | GBIF: synonym of Salmo Linnaeus, 1758; Wikipedia redirects to Salmo |
 | *Salmus* | GBIF: synonym of Salmo Linnaeus, 1758 |
@@ -389,21 +388,21 @@
 | *Skagerakia* | GBIF: synonym of Bathypterois Günther, 1878 |
 | *Snellius* | GBIF: synonym of Margrethia Jespersen & Tåning, 1919 |
 | *Sodis* | GBIF: synonym of Sudis Rafinesque, 1810 |
-| *Speirsaenigma* | GBIF: doubtful |
 | *Spilostomias* | GBIF: synonym of Eustomias Vaillant, 1888 |
 | *Sternopteryx* | GBIF: synonym of Sternoptyx Hermann, 1781 |
 | *Sternoptix* | GBIF: synonym of Sternoptyx Hermann, 1781 |
 | *Sternoptrix* | GBIF: synonym of Sternoptyx Hermann, 1781 |
+| *Sternoptychidarum* | not_written.yaml: not a genus |
 | *Sternoptychides* | GBIF: synonym of Argyropelecus Cocco, 1829 |
 | *Stomia* | GBIF: synonym of Stomias Cuvier, 1816 |
 | *Stomianodon* | GBIF: synonym of Astronesthes Richardson, 1845 |
 | *Stomiasunculus* | GBIF: synonym of Stomias Cuvier, 1816 |
-| *Stompooria* | GBIF: doubtful |
 | *Stylophthalmus* | GBIF: synonym of Idiacanthus Peters, 1877 |
 | *Symproptopterurus* | GBIF: synonym of Paralepis Cuvier, 1816 |
 | *Symproptopterus* | GBIF: synonym of Paralepis Cuvier, 1816 |
 | *Synapteretmus* | GBIF: synonym of Bathypterois Günther, 1878 |
 | *Synodidarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
+| *Synodontidarum* | not_written.yaml: not a genus |
 | *Sytchevskia* | GBIF: doubtful |
 | *Tectosoma* | GBIF: synonym of Tactostoma Bolin, 1939 |
 | *Tetheodus* | PBDB: subjective synonym of Enchodus |
@@ -432,6 +431,7 @@
 | *Trutta* | GBIF: synonym of Salmo Linnaeus, 1758 |
 | *Ultimostomias* | GBIF: synonym of Photostomias Collett, 1889 |
 | *Umbla* | GBIF: synonym of Salvelinus Richardson, 1836 |
+| *Umbridarum* | not_written.yaml: not a genus |
 | *Urostomias* | GBIF: synonym of Eustomias Vaillant, 1888 |
 | *Uteranka* | GBIF: synonym of Galaxias Cuvier, 1816 |
 | *Valencienellus* | GBIF: synonym of Valenciennellus Jordan & Evermann, 1896 |
@@ -446,7 +446,6 @@
 | *Whitleyidea* | GBIF: synonym of Conocara Goode & Bean, 1896 |
 | *Wintera* | GBIF: synonym of Winteria Brauer, 1901 |
 | *Xenognathus* | GBIF: synonym of Conocara Goode & Bean, 1896 |
-| *Xenomesopelagia* | GBIF: doubtful |
 | *Xenopthalmichthys* | GBIF: synonym of Xenophthalmichthys Regan, 1925 |
 | *Xystodus* | GBIF: synonym of Synodus Scopoli, 1777 |
 | *Yarella* | GBIF: synonym of Yarrella Goode & Bean, 1896 |

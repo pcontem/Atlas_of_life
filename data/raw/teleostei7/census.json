@@ -1,9 +1,12 @@
 {
  "volume": "teleostei7",
  "clades": [
-  "Lepidogalaxiiformes",
-  "Argentiniformes",
-  "Galaxiiformes",
+  "Lepidogalaxiidae",
+  "Argentinidae",
+  "Opisthoproctidae",
+  "Bathylagidae",
+  "Microstomatidae",
+  "Galaxiidae",
   "Salmoniformes",
   "Esociformes",
   "Osmeriformes",
@@ -14,7 +17,7 @@
  ],
  "exclude": [],
  "pbdb_base": "Lepidogalaxiiformes,Argentiniformes,Galaxiiformes,Salmoniformes,Esociformes,Osmeriformes,Stomiiformes,Ateleopodiformes,Aulopiformes,Myctophiformes",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "since": 2023,
  "wikipedia_config": {
   "pbdb": "Salmoniformes",
@@ -155,11 +158,7 @@
   "Category:Prehistoric stomiiformes",
   "Category:Prehistoric myctophiformes"
  ],
- "gbif_missing": [
-  "Lepidogalaxiiformes",
-  "Argentiniformes",
-  "Galaxiiformes"
- ],
+ "gbif_missing": [],
  "col_bases": [
   "Lepidogalaxiiformes",
   "Argentiniformes",
@@ -184,6 +183,20 @@
    "family": "Stomiidae",
    "order": "Stomiiformes",
    "wikipedia": null
+  },
+  "Acrognathus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Aulopiformes",
+   "wikipedia": "Acrognathus"
   },
   "Ahliesaurus": {
    "sources": [
@@ -339,6 +352,18 @@
    "order": "Stomiiformes",
    "wikipedia": "Araiophos"
   },
+  "Archaeolicus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sternoptychidae",
+   "order": "Stomiiformes",
+   "wikipedia": null
+  },
   "Archaeosiilik": {
    "sources": [
     "pbdb"
@@ -471,6 +496,19 @@
    "order": "Ateleopodiformes",
    "wikipedia": "Ateleopus"
   },
+  "Atolvorator": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Halecidae",
+   "order": "Aulopiformes",
+   "wikipedia": null
+  },
   "Aulopopsis": {
    "sources": [
     "pbdb",
@@ -508,6 +546,17 @@
    "has_entry": false,
    "family": "Synodontidae",
    "order": "Aulopiformes",
+   "wikipedia": null
+  },
+  "Avitosmerus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
    "wikipedia": null
   },
   "Azemiolestes": {
@@ -680,6 +729,19 @@
    "order": "Aulopiformes",
    "wikipedia": "Bathytyphlops"
   },
+  "Bavariscopelus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Myctophidae",
+   "order": "Myctophiformes",
+   "wikipedia": null
+  },
   "Beckerophotus": {
    "sources": [
     "pbdb",
@@ -691,6 +753,19 @@
    "family": "Neoscopelidae",
    "order": "Myctophiformes",
    "wikipedia": null
+  },
+  "Beckius": {
+   "sources": [
+    "wikipedia",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Coregonidae",
+   "order": "Salmoniformes",
+   "wikipedia": "Beckius"
   },
   "Benthalbella": {
    "sources": [
@@ -910,6 +985,18 @@
    "family": "Stomiidae",
    "order": "Stomiiformes",
    "wikipedia": "Chauliodus"
+  },
+  "Cheirothrix": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cheirothricidae",
+   "order": "Aulopiformes",
+   "wikipedia": null
   },
   "Chirostomias": {
    "sources": [
@@ -1256,6 +1343,17 @@
    "order": "Stomiiformes",
    "wikipedia": "Echiostoma"
   },
+  "Eknomodophos": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Electrona": {
    "sources": [
     "pbdb",
@@ -1359,16 +1457,16 @@
    "order": "Stomiiformes",
    "wikipedia": null
   },
-  "Esocoidei": {
+  "Erichalcis": {
    "sources": [
-    "wikipedia"
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Esocoidei"
+   "wikipedia": null
   },
   "Esox": {
    "sources": [
@@ -1449,6 +1547,28 @@
    "order": "Aulopiformes",
    "wikipedia": "Evermannella"
   },
+  "Exocoetoides": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Ferruaspis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ferruaspis"
+  },
   "Flagellostomias": {
    "sources": [
     "wikipedia",
@@ -1488,6 +1608,19 @@
    "family": "Galaxiidae",
    "order": "Galaxiiformes",
    "wikipedia": "Galaxiella"
+  },
+  "Garganomyctophum": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Myctophidae",
+   "order": "Myctophiformes",
+   "wikipedia": null
   },
   "Gaudryella": {
    "sources": [
@@ -1580,18 +1713,6 @@
    "family": "Gonostomatidae",
    "order": "Stomiiformes",
    "wikipedia": "Gonostoma"
-  },
-  "Gonostomatidarum": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Gonostomatidae",
-   "order": "Stomiiformes",
-   "wikipedia": null
   },
   "Goudkoffia": {
    "sources": [
@@ -1786,6 +1907,19 @@
    "order": "Aulopiformes",
    "wikipedia": "Holosteus"
   },
+  "Horbatshia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Stomiiformes",
+   "wikipedia": null
+  },
   "Hucho": {
    "sources": [
     "pbdb",
@@ -1957,6 +2091,43 @@
    "order": "Aulopiformes",
    "wikipedia": "Ipnops"
   },
+  "Jerzmanskaephos": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Stomiiformes",
+   "wikipedia": null
+  },
+  "Kermichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Salmoniformes",
+   "wikipedia": null
+  },
+  "Kotlarczykia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Krefftichthys": {
    "sources": [
     "pbdb",
@@ -1970,6 +2141,19 @@
    "family": "Myctophidae",
    "order": "Myctophiformes",
    "wikipedia": "Krefftichthys"
+  },
+  "Krumvirichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Bathylagidae",
+   "order": "Osmeriformes",
+   "wikipedia": null
   },
   "Kwangodercetis": {
    "sources": [
@@ -2076,17 +2260,6 @@
    "family": "Dercetidae",
    "order": "Aulopiformes",
    "wikipedia": null
-  },
-  "Lenok": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Lenok"
   },
   "Lepidogalaxias": {
    "sources": [
@@ -2483,18 +2656,6 @@
    "order": "Stomiiformes",
    "wikipedia": null
   },
-  "Myctophidarum": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Myctophidae",
-   "order": "Myctophiformes",
-   "wikipedia": null
-  },
   "Myctophum": {
    "sources": [
     "pbdb",
@@ -2724,6 +2885,19 @@
    "order": "Esociformes",
    "wikipedia": "Novumbra"
   },
+  "Nunikuluk": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Esocidae",
+   "order": "Esociformes",
+   "wikipedia": "Nunikuluk"
+  },
   "Nybelinoides": {
    "sources": [
     "pbdb",
@@ -2894,6 +3068,17 @@
    "order": "Stomiiformes",
    "wikipedia": "Pachystomias"
   },
+  "Palaeoesox": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Palaeolycus": {
    "sources": [
     "pbdb",
@@ -2906,6 +3091,17 @@
    "family": "Enchodontidae",
    "order": "Aulopiformes",
    "wikipedia": "Palaeolycus"
+  },
+  "Paleolox": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Pantopholis": {
    "sources": [
@@ -2969,19 +3165,6 @@
    "order": "Myctophiformes",
    "wikipedia": null
   },
-  "Paralepididarum": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Paralepididae",
-   "order": "Aulopiformes",
-   "wikipedia": null
-  },
   "Paralepis": {
    "sources": [
     "pbdb",
@@ -3008,6 +3191,18 @@
    "family": "Bathysauropsidae",
    "order": "Myctophiformes",
    "wikipedia": "Parascopelus"
+  },
+  "Parastenodus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Coregonidae",
+   "order": "Salmoniformes",
+   "wikipedia": null
   },
   "Parasudis": {
    "sources": [
@@ -3061,6 +3256,18 @@
    "order": "Stomiiformes",
    "wikipedia": null
   },
+  "Parawenzichthys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Parawenzichthys"
+  },
   "Parenchodus": {
    "sources": [
     "pbdb",
@@ -3087,6 +3294,17 @@
    "family": "Myctophidae",
    "order": "Myctophiformes",
    "wikipedia": "Parvilux"
+  },
+  "Pattersonella": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Pavlovichthys": {
    "sources": [
@@ -3126,32 +3344,6 @@
    "family": "Phosichthyidae",
    "order": "Stomiiformes",
    "wikipedia": "Phosichthys"
-  },
-  "Photichthyidarum": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Phosichthyidae",
-   "order": "Stomiiformes",
-   "wikipedia": null
-  },
-  "Photichthys": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": true,
-   "conflicts": [
-    "GBIF: synonym of Phosichthys Hutton, 1872"
-   ],
-   "has_entry": false,
-   "family": "Stomiidae",
-   "order": "Stomiiformes",
-   "wikipedia": null
   },
   "Photonectes": {
    "sources": [
@@ -3294,6 +3486,17 @@
    "order": "Stomiiformes",
    "wikipedia": null
   },
+  "Primaevistomias": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Prionolepis": {
    "sources": [
     "pbdb",
@@ -3384,6 +3587,19 @@
    "order": "Osmeriformes",
    "wikipedia": "Prototroctes"
   },
+  "Proumbra": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Umbridae",
+   "order": "Esociformes",
+   "wikipedia": null
+  },
   "Pseudobathylagus": {
    "sources": [
     "wikipedia",
@@ -3409,6 +3625,17 @@
    "family": "Pseudotrichonotidae",
    "order": "Aulopiformes",
    "wikipedia": "Pseudotrichonotus"
+  },
+  "Pyrenichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Quaesita": {
    "sources": [
@@ -3564,31 +3791,6 @@
    "order": "Salmoniformes",
    "wikipedia": "Salmo"
   },
-  "Salmonidarum": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Salmonidae",
-   "order": "Salmoniformes",
-   "wikipedia": null
-  },
-  "Salmoniformorum": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "NO_FAMILY_SPECIFIED",
-   "order": "Salmoniformes",
-   "wikipedia": null
-  },
   "Salvelinus": {
    "sources": [
     "pbdb",
@@ -3615,6 +3817,17 @@
    "family": "Salmonidae",
    "order": "Salmoniformes",
    "wikipedia": "Salvethymus"
+  },
+  "Santanasalmo": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Sardinioides": {
    "sources": [
@@ -3678,6 +3891,17 @@
    "has_entry": false,
    "family": "Dercetidae",
    "order": "Aulopiformes",
+   "wikipedia": null
+  },
+  "Scombroclupeoides": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
    "wikipedia": null
   },
   "Scopelarchoides": {
@@ -3862,6 +4086,19 @@
    "order": "Osmeriformes",
    "wikipedia": null
   },
+  "Speirsaenigma": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Osmeridae",
+   "order": "Osmeriformes",
+   "wikipedia": null
+  },
   "Spinascutichthys": {
    "sources": [
     "pbdb"
@@ -3927,19 +4164,6 @@
    "order": "Salmoniformes",
    "wikipedia": "Stenodus"
   },
-  "Sternoptychidarum": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Sternoptychidae",
-   "order": "Stomiiformes",
-   "wikipedia": null
-  },
   "Sternoptyx": {
    "sources": [
     "pbdb",
@@ -3980,6 +4204,19 @@
    "order": "Stomiiformes",
    "wikipedia": "Stomias"
   },
+  "Stompooria": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Salmoniformes",
+   "wikipedia": null
+  },
   "Stratodus": {
    "sources": [
     "pbdb",
@@ -4007,6 +4244,17 @@
    "order": "Aulopiformes",
    "wikipedia": "Sudis (fish)"
   },
+  "Surlykus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Symbolophorus": {
    "sources": [
     "pbdb",
@@ -4020,18 +4268,6 @@
    "family": "Myctophidae",
    "order": "Myctophiformes",
    "wikipedia": "Symbolophorus"
-  },
-  "Synodontidarum": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Synodontidae",
-   "order": "Aulopiformes",
-   "wikipedia": null
   },
   "Synodus": {
    "sources": [
@@ -4099,6 +4335,17 @@
    "family": "Myctophidae",
    "order": "Myctophiformes",
    "wikipedia": "Tarletonbeania"
+  },
+  "Tchernovichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Telepholis": {
    "sources": [
@@ -4244,18 +4491,6 @@
    "order": "Esociformes",
    "wikipedia": "Umbra (fish)"
   },
-  "Umbridarum": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Umbridae",
-   "order": "Esociformes",
-   "wikipedia": null
-  },
   "Uncisudis": {
    "sources": [
     "wikipedia",
@@ -4346,6 +4581,17 @@
    "order": "Stomiiformes",
    "wikipedia": "Vinciguerria"
   },
+  "Wenzichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Winteria": {
    "sources": [
     "wikipedia",
@@ -4372,6 +4618,19 @@
    "family": "Phosichthyidae",
    "order": "Stomiiformes",
    "wikipedia": "Woodsia (fish)"
+  },
+  "Xenomesopelagia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Stomiiformes",
+   "wikipedia": null
   },
   "Xenophthalmichthys": {
    "sources": [
@@ -4419,12 +4678,6 @@
    "authority": "Facciolà, 1882",
    "gbif_key": 4836186
   },
-  "Archaeolicus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Sternoptychidae",
-   "authority": "Prokofiev, 2002",
-   "gbif_key": 4839856
-  },
   "Bathyembryx": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Stomiidae",
@@ -4436,12 +4689,6 @@
    "family": "Stomiidae",
    "authority": "Beebe, 1932",
    "gbif_key": 3238023
-  },
-  "Cheirothrix": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Cheirothricidae",
-   "authority": "Pictet & Humbert, 1866",
-   "gbif_key": 3238181
   },
   "Diplostomias": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -4491,12 +4738,6 @@
    "authority": "Foissner, Agatha & Berger, 2002",
    "gbif_key": 4905408
   },
-  "Parastenodus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Coregonidae",
-   "authority": "David, 1946",
-   "gbif_key": 4817293
-  },
   "Prymnothonoides": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Paralepididae",
@@ -4532,7 +4773,6 @@
   "Acantholingua": "GBIF: synonym of Salmo Linnaeus, 1758",
   "Acanthopolyipnus": "GBIF: synonym of Polyipnus Günther, 1887",
   "Achirostomias": "GBIF: synonym of Eustomias Vaillant, 1888",
-  "Acrognathus": "not_written.yaml: other volume",
   "Aethoprora": "GBIF: synonym of Diaphus Eigenmann & Eigenmann, 1890",
   "Agalaxis": "GBIF: synonym of Galaxias Cuvier, 1816",
   "Alcockella": "GBIF: synonym of Narcetes Alcock, 1890",
@@ -4557,7 +4797,6 @@
   "Argyrosomus": "GBIF: synonym of Coregonus Linnaeus, 1758",
   "Ariostomias": "GBIF: synonym of Aristostomias Zugmayer, 1913",
   "Asquamisceps": "GBIF: synonym of Asquamiceps Zugmayer, 1911",
-  "Atolvorator": "GBIF: doubtful",
   "Auchenalepoceps": "GBIF: synonym of Rouleina Jordan, 1923",
   "Aulastomomorpha": "GBIF: synonym of Aulastomatomorpha Alcock, 1890",
   "Aulostomatomorpha": "GBIF: synonym of Aulastomatomorpha Alcock, 1890",
@@ -4580,8 +4819,6 @@
   "Bathyroctes": "GBIF: synonym of Bathytroctes Günther, 1878",
   "Bathysaurops": "GBIF: synonym of Bathysauropsis Regan, 1911",
   "Bathysudis": "GBIF: synonym of Paralepis Cuvier, 1816",
-  "Bavariscopelus": "GBIF: doubtful",
-  "Beckius": "not_written.yaml: other volume",
   "Bellocia": "GBIF: synonym of Narcetes Alcock, 1890",
   "Belonepterois": "GBIF: synonym of Bathypterois Günther, 1878",
   "Belonopterois": "GBIF: synonym of Bathypterois Günther, 1878",
@@ -4643,6 +4880,7 @@
   "Eperlanus": "GBIF: synonym of Osmerus Linnaeus, 1758",
   "Epitomynis": "GBIF: synonym of Hucho Günther, 1866",
   "Ericara": "GBIF: synonym of Conocara Goode & Bean, 1896",
+  "Esocoidei": "not_written.yaml: not a genus",
   "Esosynodus": "GBIF: synonym of Synodus Scopoli, 1777",
   "Eugnathosaurus": "GBIF: synonym of Anotopterus Zugmayer, 1911",
   "Euproserpa": "GBIF: synonym of Nansenia Jordan & Evermann, 1896",
@@ -4650,9 +4888,9 @@
   "Exotirichthys": "GBIF: synonym of Synodus Scopoli, 1777",
   "Fario": "GBIF: synonym of Salmo Linnaeus, 1758",
   "Farionella": "GBIF: synonym of Aplochiton Jenyns, 1842",
-  "Garganomyctophum": "GBIF: doubtful",
   "Gnathostomias": "GBIF: synonym of Bathophilus Giglioli, 1882",
   "Goniosoma": "GBIF: synonym of Argentina Linnaeus, 1758",
+  "Gonostomatidarum": "not_written.yaml: not a genus",
   "Gonostomia": "GBIF: synonym of Gonostoma Rafinesque, 1810",
   "Gonostomus": "GBIF: synonym of Gonostoma Rafinesque, 1810",
   "Goodella": "GBIF: synonym of Trachinocephalus Gill, 1861",
@@ -4667,7 +4905,6 @@
   "Harpodon": "GBIF: synonym of Harpadon Lesueur, 1825",
   "Hierops": "GBIF: synonym of Protomyctophum Fraser-Brunner, 1949",
   "Holbyrnia": "GBIF: doubtful",
-  "Horbatshia": "GBIF: doubtful",
   "Hyalorhynchus": "GBIF: synonym of Rhynchohyalus Barnard, 1925",
   "Hygophym": "GBIF: synonym of Hygophum Bolin, 1939",
   "Hyperchoristus": "GBIF: synonym of Echiostoma Lowe, 1843",
@@ -4679,12 +4916,9 @@
   "Ipnoceps": "GBIF: synonym of Ipnops Günther, 1878",
   "Ischyrocephalus": "PBDB: subjective synonym of Enchodus",
   "Jenynsella": "GBIF: synonym of Retropinna Gill, 1862",
-  "Jerzmanskaephos": "GBIF: doubtful",
   "Jilingichthys": "GBIF: doubtful",
   "Kenoza": "GBIF: synonym of Esox Linnaeus, 1758",
-  "Kermichthys": "GBIF: doubtful",
   "Krefftia": "GBIF: synonym of Sagamichthys Parr, 1953",
-  "Krumvirichthys": "GBIF: doubtful",
   "Lagiacrusichthys": "GBIF: doubtful",
   "Lampanctus": "GBIF: synonym of Lampanyctus Bonaparte, 1840",
   "Lampanictus": "GBIF: synonym of Lampanyctus Bonaparte, 1840",
@@ -4696,6 +4930,7 @@
   "Latropiscus": "GBIF: synonym of Latropiscis Whitley, 1931",
   "Laurida": "GBIF: synonym of Synodus Scopoli, 1777",
   "Lebianchia": "GBIF: synonym of Lobianchia Gatti, 1904",
+  "Lenok": "not_written.yaml: not a genus",
   "Lepogenys": "GBIF: synonym of Bathytroctes Günther, 1878",
   "Leptotrachelus": "excluded.yaml: junior synonym",
   "Lestiolepis": "GBIF: synonym of Lestrolepis Harry, 1953",
@@ -4730,6 +4965,7 @@
   "Mychtophum": "GBIF: synonym of Myctophum Rafinesque, 1810",
   "Mychtophus": "PBDB: subjective synonym of Myctophum",
   "Myctoophum": "GBIF: synonym of Myctophum Rafinesque, 1810",
+  "Myctophidarum": "not_written.yaml: not a genus",
   "Myctophus": "PBDB: subjective synonym of Myctophum",
   "Nannobranchium": "GBIF: synonym of Nannobrachium Günther, 1887",
   "Nanobrachium": "GBIF: doubtful",
@@ -4758,7 +4994,6 @@
   "Notopodichthys": "GBIF: synonym of Bathophilus Giglioli, 1882",
   "Notoscopellus": "GBIF: synonym of Notoscopelus Günther, 1864",
   "Notosudis": "GBIF: synonym of Scopelosaurus Bleeker, 1860",
-  "Nunikuluk": "not_written.yaml: other volume",
   "Nyctimaster": "PBDB: subjective synonym of Lampanyctus; GBIF: doubtful",
   "Nyctophus": "GBIF: synonym of Diaphus Eigenmann & Eigenmann, 1890",
   "Nyctophys": "GBIF: synonym of Myctophum Rafinesque, 1810",
@@ -4781,13 +5016,13 @@
   "Parabathophilus": "GBIF: doubtful",
   "Paraholtbyrnia": "GBIF: synonym of Holtbyrnia Parr, 1937",
   "Paralampanyctus": "PBDB: subjective synonym of Nannobrachium; GBIF: synonym of Nannobrachium Günther, 1887",
+  "Paralepididarum": "not_written.yaml: not a genus",
   "Paraoncorhynchus": "GBIF: doubtful",
   "Paraphotichthys": "GBIF: doubtful",
   "Paraprotosalanx": "GBIF: doubtful",
   "Parasalanx": "GBIF: synonym of Salanx Cuvier, 1816",
   "Parasalmo": "GBIF: synonym of Oncorhynchus Suckley, 1861",
   "Parastomias": "GBIF: synonym of Eustomias Vaillant, 1888",
-  "Parawenzichthys": "not_written.yaml: other volume",
   "Pareiophus": "GBIF: synonym of Notoscopelus Günther, 1864",
   "Pareustomias": "GBIF: synonym of Eustomias Vaillant, 1888",
   "Pellisolus": "GBIF: synonym of Mentodus Parr, 1951",
@@ -4798,6 +5033,8 @@
   "Phanops": "GBIF: synonym of Scopelarchus Alcock, 1896",
   "Phostostomias": "GBIF: synonym of Photostomias Collett, 1889",
   "Phothichthys": "GBIF: synonym of Phosichthys Hutton, 1872",
+  "Photichthyidarum": "not_written.yaml: not a genus",
+  "Photichthys": "not_written.yaml: misspelling",
   "Photonectoides": "GBIF: synonym of Photonectes Günther, 1887",
   "Photonectops": "GBIF: synonym of Tactostoma Bolin, 1939",
   "Phylogephyra": "GBIF: synonym of Thymallus Linck, 1790",
@@ -4821,7 +5058,6 @@
   "Prososcopa": "GBIF: synonym of Xenophthalmichthys Regan, 1925",
   "Protoargentinolithus": "GBIF: doubtful",
   "Protobathylagus": "GBIF: doubtful",
-  "Proumbra": "GBIF: doubtful",
   "Prymnothonus": "GBIF: synonym of Notolepis Dollo, 1908",
   "Pseudargentina": "GBIF: doubtful",
   "Pseudeustomias": "GBIF: synonym of Stomias Cuvier, 1816",
@@ -4839,6 +5075,8 @@
   "Roulenia": "GBIF: synonym of Rouleina Jordan, 1923",
   "Roulina": "GBIF: synonym of Rouleina Jordan, 1923",
   "Salar": "GBIF: synonym of Salmo Linnaeus, 1758",
+  "Salmonidarum": "not_written.yaml: not a genus",
+  "Salmoniformorum": "not_written.yaml: not a genus",
   "Salmono": "GBIF: synonym of Salmo Linnaeus, 1758",
   "Salmothymus": "GBIF: synonym of Salmo Linnaeus, 1758; Wikipedia redirects to Salmo",
   "Salmus": "GBIF: synonym of Salmo Linnaeus, 1758",
@@ -4857,21 +5095,21 @@
   "Skagerakia": "GBIF: synonym of Bathypterois Günther, 1878",
   "Snellius": "GBIF: synonym of Margrethia Jespersen & Tåning, 1919",
   "Sodis": "GBIF: synonym of Sudis Rafinesque, 1810",
-  "Speirsaenigma": "GBIF: doubtful",
   "Spilostomias": "GBIF: synonym of Eustomias Vaillant, 1888",
   "Sternopteryx": "GBIF: synonym of Sternoptyx Hermann, 1781",
   "Sternoptix": "GBIF: synonym of Sternoptyx Hermann, 1781",
   "Sternoptrix": "GBIF: synonym of Sternoptyx Hermann, 1781",
+  "Sternoptychidarum": "not_written.yaml: not a genus",
   "Sternoptychides": "GBIF: synonym of Argyropelecus Cocco, 1829",
   "Stomia": "GBIF: synonym of Stomias Cuvier, 1816",
   "Stomianodon": "GBIF: synonym of Astronesthes Richardson, 1845",
   "Stomiasunculus": "GBIF: synonym of Stomias Cuvier, 1816",
-  "Stompooria": "GBIF: doubtful",
   "Stylophthalmus": "GBIF: synonym of Idiacanthus Peters, 1877",
   "Symproptopterurus": "GBIF: synonym of Paralepis Cuvier, 1816",
   "Symproptopterus": "GBIF: synonym of Paralepis Cuvier, 1816",
   "Synapteretmus": "GBIF: synonym of Bathypterois Günther, 1878",
   "Synodidarum": "form taxon (ichnogenus or oogenus; PBDB flags F)",
+  "Synodontidarum": "not_written.yaml: not a genus",
   "Sytchevskia": "GBIF: doubtful",
   "Tectosoma": "GBIF: synonym of Tactostoma Bolin, 1939",
   "Tetheodus": "PBDB: subjective synonym of Enchodus",
@@ -4900,6 +5138,7 @@
   "Trutta": "GBIF: synonym of Salmo Linnaeus, 1758",
   "Ultimostomias": "GBIF: synonym of Photostomias Collett, 1889",
   "Umbla": "GBIF: synonym of Salvelinus Richardson, 1836",
+  "Umbridarum": "not_written.yaml: not a genus",
   "Urostomias": "GBIF: synonym of Eustomias Vaillant, 1888",
   "Uteranka": "GBIF: synonym of Galaxias Cuvier, 1816",
   "Valencienellus": "GBIF: synonym of Valenciennellus Jordan & Evermann, 1896",
@@ -4914,7 +5153,6 @@
   "Whitleyidea": "GBIF: synonym of Conocara Goode & Bean, 1896",
   "Wintera": "GBIF: synonym of Winteria Brauer, 1901",
   "Xenognathus": "GBIF: synonym of Conocara Goode & Bean, 1896",
-  "Xenomesopelagia": "GBIF: doubtful",
   "Xenopthalmichthys": "GBIF: synonym of Xenophthalmichthys Regan, 1925",
   "Xystodus": "GBIF: synonym of Synodus Scopoli, 1777",
   "Yarella": "GBIF: synonym of Yarrella Goode & Bean, 1896",
