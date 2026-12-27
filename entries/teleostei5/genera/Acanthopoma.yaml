@@ -1,0 +1,79 @@
+name: Acanthopoma
+rank: genus
+parent: stegophilinae
+incertae_sedis: false
+placement_note: ''
+authority: Lütken 1892
+type_species: Acanthopoma annectens
+type_species_note: The only valid species.
+summary: A slender, parasitic pencil catfish of the upper and middle Amazon, about 12 cm long.
+extant: true
+size:
+  length_m: [0.12, 0.12]
+  note: Greatest length (standard length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Acanthopoma annectens
+  authority: Lütken 1892
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2342944
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: 'A parasite: it anchors itself in wounds of other fishes with the spines of its gill cover.'
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/859649a7-c622-42f8-9a3a-6b9f5e480b5e/vector.svg
+  png: https://images.phylopic.org/images/859649a7-c622-42f8-9a3a-6b9f5e480b5e/raster/512x112.png
+  page: https://www.phylopic.org/images/859649a7-c622-42f8-9a3a-6b9f5e480b5e
+  attribution: Grupo de Ictiología de la Universidad de Antioquia
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Trichomycterus mogotensis
+  matched: Trichomycteridae
+  genus_level: false
+  w: 512
+  h: 112
+sources:
+- kind: literature
+  text: 'Ferraris, Carl J. Jr. 2007. Checklist of catfishes, recent and fossil (Osteichthyes: Siluriformes), and
+    catalogue of siluriform primary types. Zootaxa 1418: 1–628. doi:10.11646/zootaxa.1418.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Acanthopoma Lütken, 1892 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KTZWV
+- kind: encyclopedia
+  text: Wikipedia contributors. “Acanthopoma”. English Wikipedia, revision 1355306446.
+  url: https://en.wikipedia.org/w/index.php?title=Acanthopoma&oldid=1355306446
+- kind: database
+  text: GBIF.org — occurrence records of Acanthopoma per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2342944
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

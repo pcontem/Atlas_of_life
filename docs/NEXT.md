@@ -5,6 +5,46 @@
 
 
 
+# Teleostei VII — salmons, pikes, smelts, dragonfishes, lizardfishes and lanternfishes (2026-12-27)
+
+Done: atlas.yml runs 69 and 72, 42 clade entries, 343 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
+present-day distribution filled from the harvested data. Placement in docs/TREE_REVIEW.md. Hangs from Teleostei, like Teleostei I and II.
+
+Open:
+- Validity (M1): Empo (perhaps Cimolichthys), Smilodonichthys and Rhabdofario (usually in Oncorhynchus), Nannobrachium (perhaps Lampanyctus), Planesox.
+- **Ages to check**: the PBDB ranges of Enchodus, Bathylagus and Saurorhamphus include doubtful records.
+- **Ginsburgia** replaces *Humbertia*, a name already in use; PBDB still files the genus under the old one (`pbdb_name`).
+- **Leptosomus** (a synonym of Sardinioides) is not in the excluded names, because the same name belongs to a living bird with an entry (rule G1). Same question as *Cynodon* and *Orthodon*.
+- Genera known only from ear stones are kept when a source treats them as valid; collective otolith names are left out (`data/census/not_written.yaml`).
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets; drawings of living fishes are filed as `life`: check them in the triage page.
+- **Next volume**: Acanthomorpha (spiny-rayed fishes), by far the largest group of fishes: propose a division before the harvest.
+# Teleostei VI — catfishes of the suborder Siluroidei (2026-12-27)
+
+Done: atlas.yml runs 68, 71, 73 and 74, 34 clade entries, 378 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
+present-day distribution filled from the harvested data. Placement in docs/TREE_REVIEW.md. Hangs from Siluriformes, a clade of Teleostei V, which must be merged first.
+
+Open:
+- Validity (M1): Selenaspis, Aspistor, Amissidens, Pelteobagrus, Coreobagrus, Chandramara, Euchiloglanis, Perrunichthys and Cephalosilurus are kept by PBDB or the Catalogue of Life but sunk by English Wikipedia; each has a note.
+- **Batrochoglanis**: the length in the Wikipedia article (80 cm) looks like a slip for 8 cm.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets (plants under Andersonia and Ariopsis, portraits under Arius, food, markets, eggs, maps and buildings taken out); drawings of
+  living fishes are filed as `life`: check them in the triage page.
+- Fossils with no agreed family stand in Siluroidei *incertae sedis*; some lack species, formations or exact ages.
+- **Hito**, **Balroglanis** and **Gnathobagrus** are accepted by the Catalogue of Life but doubtful or synonyms in GBIF: decide (M1). Hildadoras, Brachysynodontis, Hemisynodontis, Liauchenoglanis and Neotropius went to the excluded names.
+- The subfamilies of Heptapteridae and Ariidae are not used yet.
+- Clades marked DEF need a primary diagnosis.
+
+# Teleostei V — armoured, pencil and South American primitive catfishes (2026-12-27)
+
+Done: atlas.yml runs 67 and 70, 19 clade entries, 191 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
+present-day distribution filled from the harvested data. Placement in docs/TREE_REVIEW.md. Hangs from Otophysi, a clade of Teleostei II.
+
+Open:
+- **Macrotocinclus** and **Pseudocambeva** have no species list yet; the genera separated from *Trichomycterus* in 2026 (Mauri, Eremoglanis, Pericambeva, Pseudocambeva, Parascleronema) stand in Trichomycteridae *incertae sedis* until their papers are read.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets; drawings of living fishes are filed as `life`: check them in the triage page.
+- **Stenolicmus**: the length in the Wikipedia article (29.5 cm) looks like a slip for millimetres.
+- Three clipped PNG pictures (Dianema, Hoplosternum, Scleromystax) could not be downloaded and were left out.
+- Clades marked DEF need a primary diagnosis.
+
 # Teleostei IV — characins and Neotropical knifefishes (2026-12-26)
 
 Done: atlas.yml runs 62 and 64, 45 clade entries, 356 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and

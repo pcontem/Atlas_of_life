@@ -1,0 +1,103 @@
+name: Empo
+rank: genus
+parent: enchodontoidei
+incertae_sedis: true
+placement_note: PBDB files it in Dercetidae; most authors since the 1970s treat it as Cimolichthys.
+authority: Cope 1872
+type_species: ''
+type_species_note: ''
+summary: Large Late Cretaceous predators of the American interior sea, usually treated today as Cimolichthys.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  early_interval: Santonian
+  late_interval: Campanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Empo contracta
+  authority: Cope 1874
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Empo lisbonensis
+  authority: Stewart 1899
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Empo merrillii
+  authority: Cope 1874
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Empo semianceps
+  authority: (Cope 1872)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Empo sulcata
+  authority: (Cope 1872)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Pierre Shale
+  group: Montana
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: pierre-shale-united-states
+- formation: Niobrara
+  group: Colorado
+  members: [Smoky Hill Chalk]
+  country: United States
+  regions: [Kansas]
+  interval: Late Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: niobrara-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/06e54e2c-7034-4680-a500-81bd6f21db4c/vector.svg
+  png: https://images.phylopic.org/images/06e54e2c-7034-4680-a500-81bd6f21db4c/raster/512x93.png
+  page: https://www.phylopic.org/images/06e54e2c-7034-4680-a500-81bd6f21db4c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Candelarhynchus padillai
+  matched: Dercetidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'S. P. Applegate. 1970. The vertebrate fauna of the Selma Formation of Alabama, part VIII, the fishes. Fieldiana:
+    Geology Memoires 3(8):385-433'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Empo (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Empo
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'M1: most authors treat the name as a junior synonym of Cimolichthys; PBDB keeps it as valid. Decide with a
+    recent revision.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

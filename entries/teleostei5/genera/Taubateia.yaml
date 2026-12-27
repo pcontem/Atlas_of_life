@@ -1,0 +1,68 @@
+name: Taubateia
+rank: genus
+parent: loricariidae
+incertae_sedis: true
+placement_note: Named as a loricariid; no recent analysis places it in a subfamily.
+authority: Malabarba and Lundberg 2007
+type_species: Taubateia paraiba
+type_species_note: The only valid species.
+summary: An extinct suckermouth catfish from Oligocene lake beds of the Taubaté basin, Brazil.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Taubateia paraiba
+  authority: Malabarba and Lundberg 2007
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Tremembé
+  group: Taubaté
+  members: []
+  country: Brazil
+  regions: [Sao Paulo]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: tremembe-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e557aeed-4adf-4953-ad1b-45490d3d7f3d/vector.svg
+  png: https://images.phylopic.org/images/e557aeed-4adf-4953-ad1b-45490d3d7f3d/raster/657x1536.png
+  page: https://www.phylopic.org/images/e557aeed-4adf-4953-ad1b-45490d3d7f3d
+  attribution: Guillaume Dera
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chaetostoma microps
+  matched: Loricariidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. C. Malabarba and J. G. Lundberg. 2007. A fossil loricariid catfish (Siluriformes: Loricarioidea) from
+    the Taubaté Basin, eastern Brazil. Neotropical Ichthyology 5(3):263-270'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Taubateia (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Taubateia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

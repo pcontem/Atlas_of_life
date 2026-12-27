@@ -1,0 +1,104 @@
+name: Vorhisia
+rank: genus
+parent: siluroidei
+incertae_sedis: true
+placement_note: Known only from ear stones; placed in its own family or in Ariidae.
+authority: Frizzell 1965
+type_species: Vorhisia vulpes
+type_species_note: The only valid species.
+summary: A sea catfish relative known from very common ear stones in the latest Cretaceous of North America.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Vorhisia vulpes
+  authority: Frizzell 1965
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Fox Hills
+  group: Montana
+  members: []
+  country: United States
+  regions: [North Dakota]
+  interval: Late Maastrichtian
+  occurrences: 12
+  ma: [66.0, 72.2]
+  id: fox-hills-united-states
+- formation: Severn
+  group: ''
+  members: []
+  country: United States
+  regions: [Maryland]
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: severn-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Late Cretaceous
+  occurrences: 1
+  ma: [66.0, 100.5]
+  id: fox-hills-sandstone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Chemistry of its ear stones suggests that it spawned in estuaries, spent about three years at sea and came
+  back to spawn.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e/vector.svg
+  png: https://images.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e/raster/512x217.png
+  page: https://www.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e
+  attribution: Maija Karala
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Hoplosternum littorale
+  matched: Siluriformes
+  genus_level: false
+sources:
+- kind: literature
+  text: 'J. W. Hoganson, J. M. Erickson, and F. D. Holland. 2019. Chondrichthyan and osteichthyan paleofaunas from
+    the Cretaceous (Late Maastrichtian) Fox Hills Formation of North Dakota, USA: paleoecology, paleogeography,
+    and extinction. Bulletins of American Paleontology 398:1-94'
+- kind: literature
+  text: Stringer, Gary; Schwarzhans, Werner 2021. Upper Cretaceous teleostean otoliths from the Severn Formation
+    (Maastrichtian) of Maryland, USA, with an unusual occurrence of Siluriformes and Beryciformes and the oldest
+    Atlantic coast Gadiformes. Cretaceous Research 125. doi:10.1016/j.cretres.2021.104867
+- kind: literature
+  text: Stringer, Gary L.; Schwarzhans, Werner; Phillips, George; Lambert, Roger 2020. Highly Diversified Late Cretaceous
+    Fish Assemblage Revealed by Otoliths (Ripley Formation and Owl Creek Formation, Northest Mississippi, USA).
+    Rivista Italiana di Paleontologia e Stratigrafia 126(1). doi:10.13130/2039-4942/13013
+- kind: literature
+  text: Schwarzhans, Werner; Stringer, Gary L. 2020. Fish Otoliths From the Late Maastrchtian Kemp Clay (Texas,
+    USA) and the Early Danian Clayton Formation (Arkansas, USA) and an Assessment of Extinction and Survival of
+    Teleost Lineages Across the K-PG Boundary Based on Otoliths. Rivista Italiana di Paleontologia e Stratigrafia
+    126(2). doi:10.13130/2039-4942/13425
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vorhisia (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vorhisia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Vorhisia”. English Wikipedia, revision 1321602083.
+  url: https://en.wikipedia.org/w/index.php?title=Vorhisia&oldid=1321602083
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

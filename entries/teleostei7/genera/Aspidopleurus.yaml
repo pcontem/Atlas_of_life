@@ -1,0 +1,82 @@
+name: Aspidopleurus
+rank: genus
+parent: enchodontoidei
+incertae_sedis: true
+placement_note: Recent classifications leave it outside the families of Enchodontoidei.
+authority: Pictet and Humbert 1866
+type_species: ''
+type_species_note: ''
+summary: Slender Cretaceous fishes from Lebanon with a row of shield-like scales along each side.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Turonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Aspidopleurus cataphractus
+  authority: (Pictet and Humbert 1866)
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Aspidopleurus kickapoo
+  authority: Alvarado-Ortega and Porras-Múzquiz 2012
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 3
+  ma: [93.9, 100.5]
+  id: unnamed-haqel-lebanon
+- formation: Unnamed unit
+  group: Eagle Ford
+  members: []
+  country: Mexico
+  regions: [Coahuila]
+  interval: Early Turonian–Middle Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: eagle-ford-group-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1/vector.svg
+  png: https://images.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1/raster/512x98.png
+  page: https://www.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Synodus foetens
+  matched: Aulopiformes
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Pictet and A. Humbert. 1866. Nouvelles Recherches sur les Poissons Fossiles du Mont Liban
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aspidopleurus (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aspidopleurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

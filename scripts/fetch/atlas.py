@@ -133,7 +133,7 @@ def wiki_config(vol, clades, families, terms=None):
     return dict(wikipedia=dict(categories=cats, depth=2), literature=terms or clades), "clades and families (automatic)"
 
 
-def run_census(vol, clades, exclude, base, since, atlas, net=NET, living_bases=None, wiki_on=True, lit_on=True):
+def run_census(vol, clades, exclude, base, since, atlas, net=NET, living_bases=None, wiki_on=True, lit_on=True, extra=()):
     print("PBDB…", flush=True)
     gen, species, inv = net.pbdb(base)
     pbv = {r["taxon_name"]: r for r in gen}
@@ -162,7 +162,8 @@ def run_census(vol, clades, exclude, base, since, atlas, net=NET, living_bases=N
     for b in (living_bases or clades):  # a clade COL lacks (superorders, unranked clades) is replaced by its families
         bases += [b] if net.col_has(b) else sorted(f for f in families if f)
     bases = list(dict.fromkeys(bases))
-    skip = set(pbi) | {g for g, v in gb.items() if v["status"] != "ACCEPTED" and g not in pbv}
+    # GBIF "doubtful" does not outweigh COL (2026-12-27: ten catfish genera were lost); its synonyms do, unless named in `extra`.
+    skip = (set(pbi) | {g for g, v in gb.items() if v["status"] not in ("ACCEPTED", "DOUBTFUL") and g not in pbv}) - set(extra or ())
     col = net.col_genera(bases, skip) if bases else {}
     if exclude:
         gone = {g for x in exclude for g in (net.gbif_genera(x) or {})}
@@ -620,7 +621,7 @@ def main():
     only = split(arg(a, "--genera")) or None
     sheet_dir = pathlib.Path(arg(a, "--sheets")) if "--sheets" in a else None
     atlas = load_atlas()
-    c = run_census(vol, clades, exclude, base, since, atlas, living_bases=split(arg(a, "--living")) or None)
+    c = run_census(vol, clades, exclude, base, since, atlas, living_bases=split(arg(a, "--living")) or None, extra=extra)
     t = triage(c, atlas, vol, extra)
     raw.mkdir(parents=True, exist_ok=True)
     cj = dict({k: c[k] for k in ("volume", "clades", "exclude", "pbdb_base", "date", "since", "wikipedia_config",

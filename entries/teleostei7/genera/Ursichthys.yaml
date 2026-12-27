@@ -1,0 +1,69 @@
+name: Ursichthys
+rank: genus
+parent: enchodontoidei
+incertae_sedis: true
+placement_note: Recent classifications leave it outside the families of Enchodontoidei.
+authority: Newbrey and Konishi 2015
+type_species: Ursichthys longiparietalis
+type_species_note: The only valid species.
+summary: A lizardfish relative from the Campanian Bearpaw Formation of Alberta, Canada.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ursichthys longiparietalis
+  authority: Newbrey and Konishi 2015
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Bearpaw Shale
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: bearpaw-shale-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1/vector.svg
+  png: https://images.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1/raster/512x98.png
+  page: https://www.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Synodus foetens
+  matched: Aulopiformes
+  genus_level: false
+sources:
+- kind: original
+  text: M. G. Newbrey and T. Konishi. 2015. A new lizardfish (Teleostei, Aulopiformes) from the Late Cretaceous
+    Bearpaw Formation of Alberta, Canada, with a revised diagnosis of Apateodus (Aulopiformes, Ichthyotringoidei).
+    Journal of Vertebrate Paleontology 35(e918042)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ursichthys (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ursichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

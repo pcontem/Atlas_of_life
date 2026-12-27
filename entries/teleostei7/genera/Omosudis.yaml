@@ -1,0 +1,111 @@
+name: Omosudis
+rank: genus
+parent: alepisauroidei
+incertae_sedis: false
+placement_note: ''
+authority: Günther 1887
+type_species: Omosudis lowii
+type_species_note: The only valid species.
+summary: The hammerjaw, a small deep-sea hunter with a deep lower jaw and one huge fang on each side.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 0
+  early_interval: Langhian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Omosudis lowii
+  authority: Günther 1887
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Yokoo
+  group: ''
+  members: []
+  country: Japan
+  regions: [Nagano]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: yokoo-japan
+distribution:
+  summary: ''
+  countries: [CA, NZ, US]
+  introduced: []
+  records: 51
+  gbif_key: 2401038
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Omosudis noaa.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2b/Omosudis_noaa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Omosudis_noaa.jpg
+  artist: PIRO/NOAA Observer Program
+  license: Public domain
+  license_url: ''
+  date: ''
+  caption: Omosudis noaa
+  width: 518
+  height: 389
+  review: unreviewed
+  local: img/gallery/Omosudis_001.webp
+- kind: life
+  file: Omosudis lowii.png
+  url: https://upload.wikimedia.org/wikipedia/commons/9/93/Omosudis_lowii.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Omosudis_lowii.png
+  artist: Unknown (no author on the Commons page)
+  license: Public domain
+  license_url: ''
+  date: ''
+  caption: Omosudis lowii
+  width: 994
+  height: 276
+  review: unreviewed
+  local: img/gallery/Omosudis_002.webp
+silhouette:
+  src: https://images.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1/vector.svg
+  png: https://images.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1/raster/512x98.png
+  page: https://www.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Synodus foetens
+  matched: Aulopiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: H. Suzuki. 2018. Fossil evidence of the hammerjaw fish, Omosudis sp. (Teleostei, Aulopiformes) from the
+    middle Miocene Yokoo Formation in Nagano Prefecture, central Japan. Paleontological Research 22:210-217
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Omosudis (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Omosudis
+- kind: database
+  text: Catalogue of Life, latest release — Omosudis Günther, 1887 and its accepted living species (downloaded 2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVMK8
+- kind: database
+  text: GBIF.org — occurrence records of Omosudis per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2401038
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

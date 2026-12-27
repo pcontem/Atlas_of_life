@@ -3,19 +3,30 @@ name: Colombacci
 rank: formation
 group: ''
 country: Italy
-regions: [Ravenna]
+regions:
+- Asti
+- Emilia-Romagna
+- Marche
+- Piedmont
+- Ravenna
+- Sardinia
+- Sicily
+- Trentino-South Tyrol
+- Tuscany
+- Veneto
 location:
-  lat: 44.217
-  lng: 11.767
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 44.017
+  lng: 12.133
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 7.246
+  first_ma: 11.63
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: [not reported]
-pbdb_collections: ['144566']
-includes: []
+environment: [fissure fill, terrestrial indet.]
+lithology: [not reported, '"limestone"']
+pbdb_collections: ['144566', '279971']
+includes:
+- PBDB collection “Colombacci Formation” has no formation but is a locality of the Colombacci.
 summary: ''
 paleoenvironment: ''
 sources:

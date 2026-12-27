@@ -1,0 +1,86 @@
+name: Claibornichthys
+rank: genus
+parent: siluroidei
+incertae_sedis: true
+placement_note: Known from ear stones; filed in Bagridae by PBDB.
+authority: Frizzell and Dante 1965
+type_species: Claibornichthys troelli
+type_species_note: The only valid species.
+summary: An Eocene catfish from Texas, described from ear stones.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Claibornichthys troelli
+  authority: Frizzell and Dante 1965
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: original description
+formations:
+- formation: Stone City
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Eocene
+  occurrences: 1
+  ma: [33.9, 56.0]
+  id: stone-city-united-states
+- formation: Cook Mountain
+  group: ''
+  members: [Wheelock]
+  country: United States
+  regions: [Texas]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: cook-mountain-united-states
+- formation: Weches
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: weches-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9d7ceefe-f1e3-4f1d-bec2-0a52271ac236/vector.svg
+  png: https://images.phylopic.org/images/9d7ceefe-f1e3-4f1d-bec2-0a52271ac236/raster/512x243.png
+  page: https://www.phylopic.org/images/9d7ceefe-f1e3-4f1d-bec2-0a52271ac236
+  attribution: Cee Nell
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bagridae
+  matched: Bagridae
+  genus_level: false
+sources:
+- kind: original
+  text: D. L. Frizzell and J. H. Dante. 1965. Otoliths of some early Cenozoic fishes of the Gulf Coast. Journal
+    of Paleontology 39(4):687-718
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Claibornichthys (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Claibornichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

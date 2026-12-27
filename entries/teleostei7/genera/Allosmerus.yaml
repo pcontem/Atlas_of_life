@@ -1,0 +1,90 @@
+name: Allosmerus
+rank: genus
+parent: osmeridae
+incertae_sedis: false
+placement_note: ''
+authority: Hubbs 1925
+type_species: Allosmerus elongatus
+type_species_note: The only valid species.
+summary: The whitebait smelt of the northeastern Pacific coast.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 0.774
+  last_ma: 0
+  early_interval: Chibanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Allosmerus elongatus
+  authority: (Ayres 1854)
+  first_ma: 0.774
+  last_ma: 0.129
+  interval: Chibanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Chibanian
+  occurrences: 1
+  ma: [0.129, 0.774]
+  id: unnamed-crannell-junction-united-states
+distribution:
+  summary: ''
+  countries: [CA, US]
+  introduced: []
+  records: 740
+  gbif_key: 2410864
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Swims in schools and spawns on sandbanks below the tide line.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ebaa4c0-d521-4147-a9e1-5babf3bf2fce/vector.svg
+  png: https://images.phylopic.org/images/9ebaa4c0-d521-4147-a9e1-5babf3bf2fce/raster/512x103.png
+  page: https://www.phylopic.org/images/9ebaa4c0-d521-4147-a9e1-5babf3bf2fce
+  attribution: Tessa Rehill
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Allosmerus elongatus
+  matched: Allosmerus
+  genus_level: true
+  w: 512
+  h: 103
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Allosmerus (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Allosmerus
+- kind: database
+  text: Catalogue of Life, latest release — Allosmerus Hubbs, 1925 and its accepted living species (downloaded 2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KTXMC
+- kind: encyclopedia
+  text: Wikipedia contributors. “Allosmerus”. English Wikipedia, revision 1345031092.
+  url: https://en.wikipedia.org/w/index.php?title=Allosmerus&oldid=1345031092
+- kind: database
+  text: GBIF.org — occurrence records of Allosmerus per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2410864
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []
