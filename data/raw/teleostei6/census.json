@@ -1,21 +1,44 @@
 {
  "volume": "teleostei6",
  "clades": [
-  "Siluriformes"
+  "Siluridae",
+  "Ictaluridae",
+  "Bagridae",
+  "Clariidae",
+  "Heteropneustidae",
+  "Ariidae",
+  "Plotosidae",
+  "Pimelodidae",
+  "Heptapteridae",
+  "Pseudopimelodidae",
+  "Doradidae",
+  "Auchenipteridae",
+  "Aspredinidae",
+  "Sisoridae",
+  "Amblycipitidae",
+  "Akysidae",
+  "Erethistidae",
+  "Schilbeidae",
+  "Pangasiidae",
+  "Mochokidae",
+  "Malapteruridae",
+  "Amphiliidae",
+  "Claroteidae",
+  "Auchenoglanididae",
+  "Chacidae",
+  "Cetopsidae",
+  "Cranoglanididae",
+  "Horabagridae",
+  "Ailiidae",
+  "Ritidae",
+  "Austroglanididae",
+  "Anchariidae",
+  "Lacantuniidae",
+  "Andinichthyidae"
  ],
- "exclude": [
-  "Diplomystidae",
-  "Nematogenyidae",
-  "Trichomycteridae",
-  "Callichthyidae",
-  "Scoloplacidae",
-  "Astroblepidae",
-  "Loricariidae",
-  "Hypsidoridae",
-  "Bachmanniidae"
- ],
+ "exclude": [],
  "pbdb_base": "Siluriformes^Diplomystidae^Nematogenyidae^Trichomycteridae^Callichthyidae^Scoloplacidae^Astroblepidae^Loricariidae^Hypsidoridae^Bachmanniidae",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "since": 2023,
  "wikipedia_config": {
   "pbdb": "Siluriformes",
@@ -148,7 +171,7 @@
   "Category:Fossil catfish"
  ],
  "gbif_missing": [
-  "Siluriformes"
+  "Auchenoglanididae"
  ],
  "col_bases": [
   "Siluriformes"
@@ -156,19 +179,21 @@
  "valid": {
   "Acanthicus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Acanthicus"
   },
   "Acanthobunocephalus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -180,7 +205,8 @@
   "Acanthocleithron": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -192,7 +218,8 @@
   "Acanthodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -201,10 +228,22 @@
    "order": "Siluriformes",
    "wikipedia": "Acanthodoras"
   },
+  "Acanthopoma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Acentronichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -227,19 +266,21 @@
   },
   "Acestridium": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Acestridium"
   },
   "Acrochordonichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -251,7 +292,8 @@
   "Agamyxis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -263,7 +305,8 @@
   "Ageneiosus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -275,7 +318,8 @@
   "Aguarunichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -287,7 +331,8 @@
   "Ailia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -299,7 +344,8 @@
   "Ailiichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -311,7 +357,8 @@
   "Akysis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -323,7 +370,8 @@
   "Amaralia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -335,7 +383,8 @@
   "Amarginops": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -347,7 +396,8 @@
   "Amblyceps": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -359,7 +409,8 @@
   "Amblydoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -372,7 +423,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -383,7 +435,8 @@
   },
   "Amissidens": {
    "sources": [
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -392,32 +445,23 @@
    "order": "Siluriformes",
    "wikipedia": null
   },
-  "Amiurus": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Siluridae",
-   "order": "Siluriformes",
-   "wikipedia": null
-  },
   "Ammoglanis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Ammoglanis"
   },
   "Amphiarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -429,7 +473,8 @@
   "Amphilius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -441,7 +486,8 @@
   "Anadoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -453,7 +499,8 @@
   "Ancharius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -464,30 +511,44 @@
   },
   "Ancistomus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Ancistomus"
   },
   "Ancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Ancistrus"
+  },
+  "Andeancistrus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Andersonia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -498,7 +559,8 @@
   },
   "Andinichthys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -510,7 +572,8 @@
   "Anduzedoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -522,7 +585,8 @@
   "Anodontiglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -533,31 +597,56 @@
   },
   "Aphanotorulus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Aphanotorulus"
   },
   "Apomatoceros": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Apomatoceros"
+  },
+  "Araichthys": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Arhinoglanis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Ariopsis": {
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -570,7 +659,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -581,19 +671,21 @@
   },
   "Aspidoras": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Aspidoras"
   },
   "Aspistor": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -605,7 +697,8 @@
   "Aspredinichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -617,7 +710,8 @@
   "Aspredo": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -626,10 +720,26 @@
    "order": "Siluriformes",
    "wikipedia": "Aspredo"
   },
+  "Astephus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Ictaluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Astephus"
+  },
   "Asterophysus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -640,19 +750,21 @@
   },
   "Astroblepus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Astroblepidae",
+   "order": "Siluriformes",
    "wikipedia": "Astroblepus"
   },
   "Astrodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -664,7 +776,8 @@
   "Atopochilus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -676,7 +789,8 @@
   "Atopodontus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -688,7 +802,8 @@
   "Auchenipterichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -700,7 +815,8 @@
   "Auchenipterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -713,7 +829,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -725,7 +842,8 @@
   "Austroglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -734,10 +852,22 @@
    "order": "Siluriformes",
    "wikipedia": "Austroglanis"
   },
+  "Avalithoxus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Ayarnangra": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -749,7 +879,8 @@
   "Bagarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -762,7 +893,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -774,7 +906,8 @@
   "Bagrichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -786,7 +919,8 @@
   "Bagroides": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -798,7 +932,8 @@
   "Bagropsis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -811,7 +946,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -820,43 +956,23 @@
    "order": "Siluriformes",
    "wikipedia": "Bagrus"
   },
-  "Balroglanis": {
-   "sources": [
-    "col"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Auchenipteridae",
-   "order": "Siluriformes",
-   "wikipedia": null
-  },
-  "Barbeuchiloglanis": {
-   "sources": [
-    "col"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Sisoridae",
-   "order": "Siluriformes",
-   "wikipedia": null
-  },
   "Baryancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Baryancistrus"
   },
   "Batasio": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -867,7 +983,8 @@
   },
   "Bathybagrus": {
    "sources": [
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -879,7 +996,8 @@
   "Bathyclarias": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -891,7 +1009,8 @@
   "Batrachocephalus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -903,7 +1022,8 @@
   "Batrochoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -915,7 +1035,8 @@
   "Belodontichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -927,7 +1048,8 @@
   "Belonoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -939,7 +1061,8 @@
   "Bergiaria": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -974,7 +1097,8 @@
   "Brachyglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -987,7 +1111,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -999,7 +1124,8 @@
   "Brachyrhamdia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1008,21 +1134,11 @@
    "order": "Siluriformes",
    "wikipedia": "Brachyrhamdia"
   },
-  "Brachysynodontis": {
-   "sources": [
-    "col"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Mochokidae",
-   "order": "Siluriformes",
-   "wikipedia": null
-  },
   "Breitensteinia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1033,30 +1149,33 @@
   },
   "Brochiloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Brochiloricaria"
   },
   "Brochis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Brochis"
   },
   "Brustiarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1067,7 +1186,8 @@
   },
   "Bucklandium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -1076,10 +1196,23 @@
    "order": "Siluriformes",
    "wikipedia": null
   },
-  "Bunocephalus": {
+  "Bullockia": {
    "sources": [
     "wikipedia",
     "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Bullockia (fish)"
+  },
+  "Bunocephalus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1091,7 +1224,8 @@
   "Caelatoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1102,18 +1236,20 @@
   },
   "Callichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Callichthys"
   },
   "Calophysus": {
    "sources": [
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1124,18 +1260,20 @@
   },
   "Cambeva": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Cambeva"
   },
   "Cantarius": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -1147,7 +1285,8 @@
   "Carlarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1160,7 +1299,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1172,7 +1312,8 @@
   "Centrochir": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1184,7 +1325,8 @@
   "Centrodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1196,7 +1338,8 @@
   "Centromochlus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1208,7 +1351,8 @@
   "Cephalocassis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1220,7 +1364,8 @@
   "Cephalosilurus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1232,7 +1377,8 @@
   "Ceratoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1244,7 +1390,8 @@
   "Cetopsidium": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1256,7 +1403,8 @@
   "Cetopsis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1268,7 +1416,8 @@
   "Cetopsorhamdia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1280,7 +1429,8 @@
   "Chaca": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1291,19 +1441,21 @@
   },
   "Chaetostoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Chaetostoma"
   },
   "Chandramara": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1315,7 +1467,8 @@
   "Channallabes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1327,7 +1480,8 @@
   "Chasmocranus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1338,13 +1492,14 @@
   },
   "Chauliocheilos": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Chauliocheilos"
   },
   "Cheilonimata": {
@@ -1361,7 +1516,8 @@
   "Cheirocerus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1373,7 +1529,8 @@
   "Chiloglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1385,7 +1542,8 @@
   "Chimarrichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1397,7 +1555,8 @@
   "Chinchaysuyoa": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1410,7 +1569,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1422,7 +1582,8 @@
   "Cinetodus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1433,7 +1594,8 @@
   },
   "Claibornichthys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -1445,7 +1607,8 @@
   "Clariallabes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1458,7 +1621,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1471,7 +1635,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1483,7 +1648,8 @@
   "Clupisoma": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1495,7 +1661,8 @@
   "Cnidoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1507,7 +1674,8 @@
   "Cochlefelis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1516,10 +1684,22 @@
    "order": "Siluriformes",
    "wikipedia": "Cochlefelis"
   },
+  "Colossimystax": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Congoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1531,19 +1711,21 @@
   "Conorhynchos": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
+   "family": "Pimelodidae",
    "order": "Siluriformes",
    "wikipedia": "Conorhynchos"
   },
   "Conta": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1554,29 +1736,32 @@
   },
   "Copionodon": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Copionodon"
   },
   "Cordylancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Cordylancistrus"
   },
   "Coreobagrus": {
    "sources": [
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1587,41 +1772,45 @@
   },
   "Corumbataia": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Corumbataia"
   },
   "Corydoras": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Corydoras"
   },
   "Corymbophanes": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Corymbophanes"
   },
   "Cranoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1633,7 +1822,8 @@
   "Creteuchiloglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1644,19 +1834,21 @@
   },
   "Crossoloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Crossoloricaria"
   },
   "Cruciglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1665,10 +1857,22 @@
    "order": "Siluriformes",
    "wikipedia": "Cruciglanis"
   },
+  "Cryptancistrus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Cryptarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1679,74 +1883,81 @@
   },
   "Cteniloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Cteniloricaria"
   },
   "Curculionichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Curculionichthys"
   },
   "Dasyloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Dasyloricaria"
   },
   "Dekeyseria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Dekeyseria"
   },
   "Delturus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Delturus"
   },
   "Dentectus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Dentectus"
   },
   "Denticetopsis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1757,19 +1968,21 @@
   },
   "Dianema": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Dianema"
   },
   "Dinotopterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1780,19 +1993,34 @@
   },
   "Diplomystes": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Diplomystidae",
+   "order": "Siluriformes",
    "wikipedia": "Diplomystes"
+  },
+  "Doiichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Nedystoma Ogilby, 1898"
+   ],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Doiichthys"
   },
   "Dolichallabes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1804,7 +2032,8 @@
   "Dolichamphilius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1815,19 +2044,21 @@
   },
   "Dolichancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Dolichancistrus"
   },
   "Doraops": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1839,7 +2070,8 @@
   "Doras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1851,7 +2083,8 @@
   "Doumea": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1863,7 +2096,8 @@
   "Duopalatinus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1875,7 +2109,8 @@
   "Dupouyichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1886,11 +2121,12 @@
   },
   "Duringlanis": {
    "sources": [
-    "wikipedia",
-    "col"
+    "wikipedia"
    ],
-   "extant": true,
-   "conflicts": [],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Auchenipteridae",
    "order": "Siluriformes",
@@ -1910,7 +2146,8 @@
   "Encheloclarias": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1922,7 +2159,8 @@
   "Entomocorus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1948,7 +2186,9 @@
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Siluriformes",
@@ -1956,19 +2196,21 @@
   },
   "Epactionotus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Epactionotus"
   },
   "Epapterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1977,10 +2219,33 @@
    "order": "Siluriformes",
    "wikipedia": "Epapterus"
   },
+  "Eremoglanis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Eremophilus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Erethistes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -1992,7 +2257,8 @@
   "Erethistoides": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2004,7 +2270,8 @@
   "Ernstichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2016,7 +2283,8 @@
   "Euchilichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2028,7 +2296,8 @@
   "Euchiloglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2040,7 +2309,8 @@
   "Euristhmus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2051,30 +2321,33 @@
   },
   "Eurycheilichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Eurycheilichthys"
   },
   "Euryochus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Euryochus"
   },
   "Eutropiichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2086,7 +2359,8 @@
   "Exallodontus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2097,22 +2371,24 @@
   },
   "Exastilithoxus": {
    "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Exastilithoxus"
-  },
-  "Exostoma": {
-   "sources": [
     "wikipedia",
     "col"
    ],
    "extant": true,
    "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Exastilithoxus"
+  },
+  "Exostoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Sisoridae",
    "order": "Siluriformes",
@@ -2120,7 +2396,8 @@
   },
   "Fajumia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -2131,19 +2408,21 @@
   },
   "Farlowella": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Farlowella"
   },
   "Ferrarissoaresia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2154,19 +2433,21 @@
   },
   "Fonchiiloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Fonchiiloricaria"
   },
   "Franciscodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2175,10 +2456,22 @@
    "order": "Siluriformes",
    "wikipedia": "Franciscodoras"
   },
+  "Furcodontichthys": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Gagata": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2191,7 +2484,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2202,19 +2496,21 @@
   },
   "Gastrodermus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Gastrodermus"
   },
   "Gelanoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2226,7 +2522,8 @@
   "Genidens": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2238,7 +2535,8 @@
   "Gephyroglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2249,11 +2547,12 @@
   },
   "Gephyromochlus": {
    "sources": [
-    "wikipedia",
-    "col"
+    "wikipedia"
    ],
-   "extant": true,
-   "conflicts": [],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Auchenipteridae",
    "order": "Siluriformes",
@@ -2262,7 +2561,8 @@
   "Gladioglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2273,19 +2573,21 @@
   },
   "Glanapteryx": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Glanapteryx"
   },
   "Glanidium": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2296,19 +2598,21 @@
   },
   "Glaphyropoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Glaphyropoma"
   },
   "Glaridoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2320,7 +2624,8 @@
   "Glyptosternon": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2332,7 +2637,8 @@
   "Glyptothorax": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2341,21 +2647,22 @@
    "order": "Siluriformes",
    "wikipedia": "Glyptothorax"
   },
-  "Gnathobagrus": {
+  "Gobibagrus": {
    "sources": [
-    "col"
+    "owner"
    ],
-   "extant": true,
+   "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Bagridae",
-   "order": "Siluriformes",
+   "family": "",
+   "order": "",
    "wikipedia": null
   },
   "Goeldiella": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2367,7 +2674,8 @@
   "Gogangra": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2379,7 +2687,8 @@
   "Gogo": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2390,19 +2699,21 @@
   },
   "Guyanancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Guyanancistrus"
   },
   "Gymnallabes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2411,32 +2722,57 @@
    "order": "Siluriformes",
    "wikipedia": "Gymnallabes"
   },
-  "Harttia": {
+  "Gymnotocinclus": {
    "sources": [
-    "wikipedia"
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Haemomaster": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Harttia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Harttia"
   },
   "Harttiella": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Harttiella"
   },
   "Hassar": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2445,10 +2781,22 @@
    "order": "Siluriformes",
    "wikipedia": "Hassar (fish)"
   },
+  "Hatcheria": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Helicophagus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2460,7 +2808,8 @@
   "Helogenes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2471,19 +2820,21 @@
   },
   "Hemiancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Hemiancistrus"
   },
   "Hemiarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2495,7 +2846,8 @@
   "Hemibagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2507,7 +2859,8 @@
   "Hemidoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2519,7 +2872,8 @@
   "Hemileiocassis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2530,13 +2884,14 @@
   },
   "Hemiodontichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Hemiodontichthys"
   },
   "Hemipimelodus": {
@@ -2544,27 +2899,31 @@
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: synonym of Cephalocassis Bleeker, 1857"
+   ],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Ariidae",
+   "order": "Siluriformes",
    "wikipedia": "Hemipimelodus"
   },
   "Hemipsilichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Hemipsilichthys"
   },
   "Hemisilurus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2576,7 +2935,8 @@
   "Hemisorubim": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2585,32 +2945,23 @@
    "order": "Siluriformes",
    "wikipedia": "Hemisorubim"
   },
-  "Hemisynodontis": {
+  "Henonemus": {
    "sources": [
+    "wikipedia",
     "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Mochokidae",
+   "family": "Trichomycteridae",
    "order": "Siluriformes",
-   "wikipedia": null
-  },
-  "Henonemus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
    "wikipedia": "Henonemus"
   },
   "Heptapterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2623,7 +2974,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2635,7 +2987,8 @@
   "Heteropneustes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2647,7 +3000,8 @@
   "Hexanematichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2656,76 +3010,82 @@
    "order": "Siluriformes",
    "wikipedia": "Hexanematichthys"
   },
-  "Hildadoras": {
+  "Hirtella": {
    "sources": [
+    "wikipedia",
     "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Doradidae",
+   "family": "Loricariidae",
    "order": "Siluriformes",
-   "wikipedia": null
+   "wikipedia": "Hirtella (fish)"
   },
   "Hisonotus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hisonotus"
+  },
+  "Hoffstetterichthys": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Hisonotus"
-  },
-  "Hito": {
-   "sources": [
-    "col"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Siluridae",
-   "order": "Siluriformes",
    "wikipedia": null
   },
   "Homodiaetus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Homodiaetus"
   },
   "Hopliancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Hopliancistrus"
   },
   "Hoplisoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Hoplisoma"
   },
   "Hoplomyzon": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2737,7 +3097,8 @@
   "Hoplosternum": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
    "extant": true,
    "conflicts": [],
@@ -2749,7 +3110,8 @@
   "Horabagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2761,7 +3123,8 @@
   "Horaglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2773,7 +3136,8 @@
   "Horiomyzon": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2785,7 +3149,8 @@
   "Hyalobagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2796,30 +3161,33 @@
   },
   "Hyaloglanis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Hyaloglanis"
   },
   "Hypancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Hypancistrus"
   },
   "Hypodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2831,7 +3199,8 @@
   "Hypophthalmus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2842,24 +3211,26 @@
   },
   "Hypoptopoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Hypoptopoma"
   },
   "Hypostomus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Hypostomus"
   },
   "Hypsidoris": {
@@ -2877,7 +3248,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2889,7 +3261,8 @@
   "Iheringichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2900,7 +3273,8 @@
   },
   "Imparales": {
    "sources": [
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2912,7 +3286,8 @@
   "Imparfinis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2921,10 +3296,22 @@
    "order": "Siluriformes",
    "wikipedia": "Imparfinis"
   },
+  "Incaichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Irvineia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2935,41 +3322,56 @@
   },
   "Isbrueckerichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Isbrueckerichthys"
   },
   "Isorineloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Isorineloricaria"
   },
   "Ituglanis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Ituglanis"
+  },
+  "Jayaramichthys": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Ituglanis"
+   "wikipedia": "Jayaramichthys"
   },
   "Kalyptodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2981,7 +3383,8 @@
   "Ketengus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -2992,13 +3395,14 @@
   },
   "Kronichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Kronichthys"
   },
   "Kryptoglanis": {
@@ -3016,7 +3420,8 @@
   "Kryptopterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3040,7 +3445,8 @@
   "Lacantunia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3052,7 +3458,8 @@
   "Laides": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3063,41 +3470,45 @@
   },
   "Lamontichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Lamontichthys"
   },
   "Lampiella": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Lampiella"
   },
   "Lasiancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Lasiancistrus"
   },
   "Leiarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3109,7 +3520,8 @@
   "Leiocassis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3120,41 +3532,45 @@
   },
   "Leporacanthicus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Leporacanthicus"
   },
   "Lepthoplosternum": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Lepthoplosternum"
   },
   "Leptoancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Leptoancistrus"
   },
   "Leptodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3166,7 +3582,8 @@
   "Leptoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3178,7 +3595,8 @@
   "Leptorhamdia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3189,41 +3607,33 @@
   },
   "Leptotocinclus": {
    "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Leptotocinclus"
-  },
-  "Liauchenoglanis": {
-   "sources": [
+    "wikipedia",
     "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Claroteidae",
+   "family": "Loricariidae",
    "order": "Siluriformes",
-   "wikipedia": null
+   "wikipedia": "Leptotocinclus"
   },
   "Limatulichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Limatulichthys"
   },
   "Liobagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3235,7 +3645,8 @@
   "Liosomadoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3246,19 +3657,21 @@
   },
   "Listrura": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Listrura"
   },
   "Lithodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3269,30 +3682,44 @@
   },
   "Lithogenes": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Lithogenes"
   },
   "Lithoxancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Lithoxancistrus"
+  },
+  "Lithoxus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Lophiobagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3304,7 +3731,8 @@
   "Lophiosilurus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3315,30 +3743,33 @@
   },
   "Loricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Loricaria"
   },
   "Loricariichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Loricariichthys"
   },
   "Luciopimelodus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3347,16 +3778,16 @@
    "order": "Siluriformes",
    "wikipedia": "Luciopimelodus"
   },
-  "Madtom": {
+  "Macrotocinclus": {
    "sources": [
-    "wikipedia"
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Madtom"
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Magdalenichthys": {
    "sources": [
@@ -3371,19 +3802,21 @@
   },
   "Malacoglanis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Malacoglanis"
   },
   "Malapterurus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3395,7 +3828,8 @@
   "Mastiglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3404,32 +3838,57 @@
    "order": "Siluriformes",
    "wikipedia": "Mastiglanis"
   },
-  "Megalancistrus": {
+  "Mauri": {
    "sources": [
-    "wikipedia"
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Megalancistrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Megalancistrus"
   },
   "Megalechis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Megalechis"
+  },
+  "Megalocentor": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Megalodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3441,7 +3900,8 @@
   "Megalonema": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3465,7 +3925,8 @@
   "Merodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3476,30 +3937,33 @@
   },
   "Metaloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Metaloricaria"
   },
   "Microcambeva": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Microcambeva"
   },
   "Microglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3510,19 +3974,21 @@
   },
   "Microlepidogaster": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Microlepidogaster"
   },
   "Micromyzon": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3534,7 +4000,8 @@
   "Micronema": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3545,19 +4012,21 @@
   },
   "Microplecostomus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Microplecostomus"
   },
   "Microsynodontis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3568,19 +4037,21 @@
   },
   "Miuroglanis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Miuroglanis"
   },
   "Mochokiella": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3592,7 +4063,8 @@
   "Mochokus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3604,7 +4076,8 @@
   "Myersglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3616,7 +4089,8 @@
   "Myoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3628,7 +4102,8 @@
   "Mystus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3640,7 +4115,8 @@
   "Nahangbagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3652,7 +4128,8 @@
   "Nangra": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3664,7 +4141,8 @@
   "Nannoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3675,41 +4153,45 @@
   },
   "Nannoplecostomus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Nannoplecostomus"
   },
   "Nannoptopoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Nannoptopoma"
   },
   "Nannoxyropsis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Nannoxyropsis"
   },
   "Nanobagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3720,19 +4202,21 @@
   },
   "Neblinichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Neblinichthys"
   },
   "Nedystoma": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3744,7 +4228,8 @@
   "Nemadoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3756,7 +4241,8 @@
   "Nemapteryx": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3767,19 +4253,21 @@
   },
   "Nematogenys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Nematogenyidae",
+   "order": "Siluriformes",
    "wikipedia": "Nematogenys"
   },
   "Nemuroglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3791,7 +4279,8 @@
   "Neoarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3802,19 +4291,21 @@
   },
   "Neoplecostomus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Neoplecostomus"
   },
   "Neosiluroides": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3826,7 +4317,8 @@
   "Neosilurus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3835,21 +4327,11 @@
    "order": "Siluriformes",
    "wikipedia": "Neosilurus"
   },
-  "Neotropius": {
-   "sources": [
-    "col"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Schilbeidae",
-   "order": "Siluriformes",
-   "wikipedia": null
-  },
   "Netuma": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3871,19 +4353,32 @@
   },
   "Niobichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Niobichthys"
+  },
+  "Nkondobagrus": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Niobichthys"
+   "wikipedia": null
   },
   "Notarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3895,7 +4390,8 @@
   "Notoglanidium": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3907,7 +4403,8 @@
   "Noturus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3919,7 +4416,8 @@
   "Occidentarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3930,19 +4428,33 @@
   },
   "Ochmacanthus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Ochmacanthus"
+  },
+  "Olivaichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Diplomystidae",
+   "order": "Siluriformes",
+   "wikipedia": "Olivaichthys"
   },
   "Oloplotosus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3966,7 +4478,8 @@
   "Ompok": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3977,7 +4490,8 @@
   },
   "Opsodoras": {
    "sources": [
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -3988,19 +4502,21 @@
   },
   "Oreiadoglanis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Oreiadoglanis"
   },
   "Oreoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4012,7 +4528,8 @@
   "Orinocodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4024,7 +4541,8 @@
   "Ossancora": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4035,19 +4553,21 @@
   },
   "Osteogaster": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Osteogaster"
   },
   "Osteogeneiosus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4058,41 +4578,45 @@
   },
   "Otocinclus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Otocinclus"
   },
   "Otothyris": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Otothyris"
   },
   "Otothyropsis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Otothyropsis"
   },
   "Oxydoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4103,27 +4627,53 @@
   },
   "Oxyropsis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Oxyropsis"
   },
   "Pachypterus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Schilbeidae",
+   "order": "Siluriformes",
    "wikipedia": "Pachypterus"
   },
   "Pachyula": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pachyula"
+  },
+  "Panaqolus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Panaque": {
    "sources": [
     "wikipedia",
     "col"
@@ -4131,25 +4681,15 @@
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Ariidae",
+   "family": "Loricariidae",
    "order": "Siluriformes",
-   "wikipedia": "Pachyula"
-  },
-  "Panaque": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
    "wikipedia": "Panaque"
   },
   "Pangasianodon": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4161,7 +4701,8 @@
   "Pangasius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4184,19 +4725,21 @@
   },
   "Paracanthopoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Paracanthopoma"
   },
   "Paracetopsis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4208,7 +4751,8 @@
   "Parachiloglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4232,7 +4776,8 @@
   "Paradoxoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4243,11 +4788,12 @@
   },
   "Paragenidens": {
    "sources": [
-    "wikipedia",
-    "col"
+    "wikipedia"
    ],
-   "extant": true,
-   "conflicts": [],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Ariidae",
    "order": "Siluriformes",
@@ -4256,7 +4802,8 @@
   "Parailia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4268,7 +4815,8 @@
   "Parakysis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4279,30 +4827,33 @@
   },
   "Paralithoxus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Paralithoxus"
   },
   "Paraloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Paraloricaria"
   },
   "Paramphilius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4313,19 +4864,21 @@
   },
   "Parancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Parancistrus"
   },
   "Parapimelodus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4337,7 +4890,8 @@
   "Paraplotosus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4348,20 +4902,33 @@
   },
   "Pararius": {
    "sources": [
-    "wikipedia",
-    "col"
+    "wikipedia"
    ],
-   "extant": true,
-   "conflicts": [],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Netuma Bleeker, 1858"
+   ],
    "has_entry": false,
    "family": "Ariidae",
    "order": "Siluriformes",
    "wikipedia": "Pararius"
   },
+  "Parascleronema": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Parauchenoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4370,10 +4937,22 @@
    "order": "Siluriformes",
    "wikipedia": "Parauchenoglanis"
   },
+  "Paravandellia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Pardiglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4382,32 +4961,46 @@
    "order": "Siluriformes",
    "wikipedia": "Pardiglanis"
   },
-  "Pareiorhaphis": {
+  "Pareiodon": {
    "sources": [
-    "wikipedia"
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Pareiorhaphis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pareiorhaphis"
   },
   "Pareiorhina": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pareiorhina"
   },
   "Pareuchiloglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4419,7 +5012,8 @@
   "Pareutropius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4431,7 +5025,8 @@
   "Pariolius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4442,30 +5037,55 @@
   },
   "Parotocinclus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Parotocinclus"
+  },
+  "Paulasquama": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Peckoltia": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Peckoltia"
+  },
+  "Peckoltichthys": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Pelteobagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4474,10 +5094,22 @@
    "order": "Siluriformes",
    "wikipedia": "Pelteobagrus"
   },
+  "Pericambeva": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
   "Perrunichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4489,7 +5121,8 @@
   "Phalacronotus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4501,7 +5134,8 @@
   "Phenacorhamdia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4514,7 +5148,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4526,7 +5161,8 @@
   "Phractura": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4538,7 +5174,8 @@
   "Phreatobius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4550,7 +5187,8 @@
   "Phyllonemus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4562,7 +5200,8 @@
   "Physopyxis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4574,7 +5213,8 @@
   "Pimelabditus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4587,7 +5227,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4599,7 +5240,8 @@
   "Pimelodina": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4612,7 +5254,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4624,7 +5267,8 @@
   "Pinirampus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4636,7 +5280,8 @@
   "Pinniwallago": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4647,19 +5292,21 @@
   },
   "Planiloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Planiloricaria"
   },
   "Platyallabes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4671,7 +5318,8 @@
   "Platyclarias": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4683,7 +5331,8 @@
   "Platydoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4695,7 +5344,8 @@
   "Platynematichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4707,7 +5357,8 @@
   "Platysilurus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4719,7 +5370,8 @@
   "Platystacus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4731,7 +5383,8 @@
   "Platystomatichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4743,7 +5396,8 @@
   "Platytropius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4754,30 +5408,33 @@
   },
   "Plectrochilus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Plectrochilus"
   },
   "Plesioptopoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Plesioptopoma"
   },
   "Plicofollis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4790,7 +5447,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4801,19 +5459,21 @@
   },
   "Pogonopoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pogonopoma"
   },
   "Porochilus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4825,7 +5485,8 @@
   "Potamarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4836,19 +5497,21 @@
   },
   "Potamoglanis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Potamoglanis"
   },
   "Potamosilurus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4860,7 +5523,8 @@
   "Prietella": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4872,7 +5536,8 @@
   "Proeutropiichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4894,19 +5559,21 @@
   },
   "Proloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Proloricaria"
   },
   "Propimelodus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4918,7 +5585,8 @@
   "Psammphiletria": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4929,30 +5597,33 @@
   },
   "Pseudacanthicus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pseudacanthicus"
   },
   "Pseudancistrus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pseudancistrus"
   },
   "Pseudauchenipterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4964,7 +5635,8 @@
   "Pseudecheneis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4976,7 +5648,8 @@
   "Pseudepapterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -4989,7 +5662,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5001,7 +5675,8 @@
   "Pseudexostoma": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5013,7 +5688,8 @@
   "Pseudobagarius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5025,7 +5701,8 @@
   "Pseudobagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5037,7 +5714,8 @@
   "Pseudobunocephalus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5046,21 +5724,34 @@
    "order": "Siluriformes",
    "wikipedia": "Pseudobunocephalus"
   },
-  "Pseudohemiodon": {
+  "Pseudocambeva": {
    "sources": [
-    "wikipedia"
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Pseudohemiodon": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pseudohemiodon"
   },
   "Pseudolaguvia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5072,7 +5763,8 @@
   "Pseudolais": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5083,19 +5775,32 @@
   },
   "Pseudolithoxus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pseudolithoxus"
+  },
+  "Pseudoloricaria": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Pseudomystus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5107,7 +5812,8 @@
   "Pseudopimelodus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5119,7 +5825,8 @@
   "Pseudoplatystoma": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5127,6 +5834,28 @@
    "family": "Pimelodidae",
    "order": "Siluriformes",
    "wikipedia": "Pseudoplatystoma"
+  },
+  "Pseudoqolus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Pseudorinelepis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Pseudosciades": {
    "sources": [
@@ -5142,19 +5871,21 @@
   },
   "Pseudostegophilus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Pseudostegophilus"
   },
   "Pseudotanganikallabes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5166,7 +5897,8 @@
   "Pseudotatia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5177,30 +5909,33 @@
   },
   "Pseudotocinclus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pseudotocinclus"
   },
   "Pseudotothyris": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pseudotothyris"
   },
   "Pterobunocephalus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5212,7 +5947,8 @@
   "Pterocryptis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5224,7 +5960,8 @@
   "Pterodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5235,41 +5972,45 @@
   },
   "Pterosturisoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pterosturisoma"
   },
   "Pterygoplichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pterygoplichthys"
   },
   "Pygidianops": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Pygidianops"
   },
   "Pylodictis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5280,19 +6021,21 @@
   },
   "Pyxiloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Pyxiloricaria"
   },
   "Qarmoutus": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -5304,7 +6047,8 @@
   "Rama": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5315,30 +6059,33 @@
   },
   "Reganella": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Reganella"
   },
   "Rhadinoloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Rhadinoloricaria"
   },
   "Rhamdella": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5351,7 +6098,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5363,7 +6111,8 @@
   "Rhamdioglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5375,7 +6124,8 @@
   "Rhamdiopsis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5386,7 +6136,8 @@
   },
   "Rhineastes": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5397,13 +6148,14 @@
   },
   "Rhinelepis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Rhinelepis"
   },
   "Rhinobagrus": {
@@ -5411,16 +6163,19 @@
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: synonym of Tachysurus Lacepède, 1803"
+   ],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Bagridae",
+   "order": "Siluriformes",
    "wikipedia": "Rhinobagrus"
   },
   "Rhinodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5431,41 +6186,56 @@
   },
   "Rhinolekos": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Rhinolekos"
   },
   "Rhinotocinclus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Rhinotocinclus"
   },
   "Rhinotridens": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Rhinotridens"
+  },
+  "Rhizosomichthys": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Rhyacoglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5477,7 +6247,8 @@
   "Rhynchodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5486,21 +6257,35 @@
    "order": "Siluriformes",
    "wikipedia": "Rhynchodoras"
   },
-  "Rineloricaria": {
+  "Ricola": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Ricola (fish)"
+  },
+  "Rineloricaria": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Rineloricaria"
   },
   "Rita": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5511,19 +6296,32 @@
   },
   "Salpynx": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Salpynx"
+  },
+  "Sarcoglanis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Satan": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5535,7 +6333,8 @@
   "Schilbe": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5544,21 +6343,34 @@
    "order": "Siluriformes",
    "wikipedia": "Schilbe"
   },
-  "Schultzichthys": {
+  "Schizolecis": {
    "sources": [
-    "wikipedia"
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Schultzichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Schultzichthys"
   },
   "Sciades": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5569,41 +6381,56 @@
   },
   "Scleromystax": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Callichthyidae",
+   "order": "Siluriformes",
    "wikipedia": "Scleromystax"
   },
   "Scleronema": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Scleronema (fish)"
+  },
+  "Scobinancistrus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Scoloplax": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Scoloplacidae",
+   "order": "Siluriformes",
    "wikipedia": "Scoloplax"
   },
   "Scorpiodoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5617,7 +6444,9 @@
     "pbdb"
    ],
    "extant": true,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: synonym of Sciades Müller & Troschel, 1849"
+   ],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Siluriformes",
@@ -5626,7 +6455,8 @@
   "Silonia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5638,7 +6468,8 @@
   "Siluranodon": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5650,7 +6481,8 @@
   "Silurichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5663,7 +6495,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5674,19 +6507,34 @@
   },
   "Silvinichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Silvinichthys"
+  },
+  "Sineuchiloglanis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": null
   },
   "Sisor": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5697,7 +6545,8 @@
   },
   "Socnopaea": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -5709,7 +6558,8 @@
   "Sorubim": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5721,7 +6571,8 @@
   "Sorubimichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5732,30 +6583,33 @@
   },
   "Spatuloricaria": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Spatuloricaria"
   },
   "Spectracanthicus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Spectracanthicus"
   },
   "Sperata": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5767,7 +6621,8 @@
   "Spinipterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5776,21 +6631,34 @@
    "order": "Siluriformes",
    "wikipedia": "Spinipterus"
   },
-  "Stegophilus": {
+  "Stauroglanis": {
    "sources": [
-    "wikipedia"
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Stegophilus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Stegophilus"
   },
   "Steindachneridion": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5801,52 +6669,57 @@
   },
   "Stellantia": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Stellantia"
   },
   "Stenolicmus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Stenolicmus"
   },
   "Sturisoma": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Sturisoma"
   },
   "Sturisomatichthys": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Loricariidae",
+   "order": "Siluriformes",
    "wikipedia": "Sturisomatichthys"
   },
   "Sundolyra": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5859,7 +6732,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5872,7 +6746,8 @@
    "sources": [
     "pbdb",
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5884,7 +6759,8 @@
   "Tandanus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5896,7 +6772,8 @@
   "Tanganikallabes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5908,7 +6785,8 @@
   "Tatia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5920,7 +6798,8 @@
   "Taunayia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5932,7 +6811,8 @@
   "Tenellus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5944,7 +6824,8 @@
   "Tetracamphilius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5956,7 +6837,8 @@
   "Tetranematichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5968,7 +6850,8 @@
   "Tocantinsia": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5980,7 +6863,8 @@
   "Trachelyichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -5992,7 +6876,8 @@
   "Trachelyopterichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6004,7 +6889,8 @@
   "Trachelyopterus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6016,7 +6902,8 @@
   "Trachycorystes": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6028,7 +6915,8 @@
   "Trachydoras": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6040,7 +6928,8 @@
   "Trachyglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6049,76 +6938,82 @@
    "order": "Siluriformes",
    "wikipedia": "Trachyglanis"
   },
-  "Tremeuchiloglanis": {
+  "Transancistrus": {
    "sources": [
     "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Sisoridae",
+   "family": "Loricariidae",
    "order": "Siluriformes",
    "wikipedia": null
   },
   "Trichogenes": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Trichogenes"
   },
   "Trichomycterus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Trichomycterus"
   },
   "Tridens": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Tridens (fish)"
   },
   "Tridensimilis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Tridensimilis"
   },
   "Tridentopsis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Tridentopsis"
   },
   "Trogloglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6130,7 +7025,8 @@
   "Tympanopleura": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6141,19 +7037,21 @@
   },
   "Typhlobelus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Typhlobelus"
   },
   "Uegitglanis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6164,13 +7062,14 @@
   },
   "Vandellia": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Trichomycteridae",
+   "order": "Siluriformes",
    "wikipedia": "Vandellia (fish)"
   },
   "Vorhisia": {
@@ -6188,7 +7087,8 @@
   "Wallago": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6202,16 +7102,19 @@
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: synonym of Wallago Bleeker, 1851"
+   ],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Siluridae",
+   "order": "Siluriformes",
    "wikipedia": "Wallagonia"
   },
   "Wertheimeria": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6223,7 +7126,8 @@
   "Xenoclarias": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6235,7 +7139,8 @@
   "Xiurenbagrus": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6247,7 +7152,8 @@
   "Xyliphius": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6258,19 +7164,32 @@
   },
   "Yaluwak": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Loricariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Yaluwak"
+  },
+  "Yuskaichthys": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Yaluwak"
+   "wikipedia": null
   },
   "Zaireichthys": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6282,7 +7201,8 @@
   "Zungaro": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6294,7 +7214,8 @@
   "Zungaropsis": {
    "sources": [
     "wikipedia",
-    "col"
+    "col",
+    "gbif"
    ],
    "extant": true,
    "conflicts": [],
@@ -6304,13 +7225,379 @@
    "wikipedia": "Zungaropsis"
   }
  },
- "doubtful": {},
- "rejected": {
-  "Ariidarum": "form taxon (ichnogenus or oogenus; PBDB flags F)",
-  "Astephus": "not_written.yaml: other volume",
-  "Catfish": "not_written.yaml: not a genus"
+ "doubtful": {
+  "Adelopeltis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Bagridae",
+   "authority": "Dabry de Thiersant, 1872",
+   "gbif_key": 7009772
+  },
+  "Hara": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Erethistidae",
+   "authority": "Blyth, 1860",
+   "gbif_key": 2338580
+  },
+  "Laimumena": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Auchenipteridae",
+   "authority": "Sauvage, 1884",
+   "gbif_key": 4814967
+  }
  },
- "other_volume": {},
+ "rejected": {
+  "Acrochorodonichthys": "GBIF: synonym of Acrochordonichthys Bleeker, 1857",
+  "Aelia": "GBIF: synonym of Ailia Gray, 1830",
+  "Aelurichthys": "GBIF: synonym of Bagre Cloquet, 1816",
+  "Ageneios": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Ageneirosus": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Ageneisus": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Agenieosus": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Ageniosus": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Agmus": "GBIF: synonym of Bunocephalus Kner, 1855",
+  "Ailichthys": "GBIF: synonym of Ailiichthys Day, 1872",
+  "Ailiichthya": "GBIF: synonym of Ailiichthys Day, 1872",
+  "Ailurichthys": "GBIF: synonym of Bagre Cloquet, 1816",
+  "Alia": "GBIF: synonym of Ailia Gray, 1830",
+  "Allabenchelys": "GBIF: synonym of Clariallabes Boulenger, 1900",
+  "Amblycetis": "GBIF: synonym of Amblyceps Blyth, 1858",
+  "Ameirus": "GBIF: synonym of Ameiurus Rafinesque, 1820",
+  "Ameurus": "GBIF: synonym of Ameiurus Rafinesque, 1820",
+  "Amiurus": "not_written.yaml: misspelling",
+  "Anacanthus": "GBIF: synonym of Malapterurus Lacepède, 1803",
+  "Anaspidoglanis": "GBIF: doubtful",
+  "Anemanotus": "GBIF: synonym of Bagre Cloquet, 1816",
+  "Anguilloclarias": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Anodontoglanis": "GBIF: synonym of Anodontiglanis Rendahl, 1922",
+  "Anopleutropius": "GBIF: synonym of Cranoglanis Peters, 1881",
+  "Anoplopterus": "GBIF: synonym of Amphilius Günther, 1864",
+  "Ansorgia": "GBIF: synonym of Pareutropius Regan, 1920",
+  "Ansorgiichthys": "GBIF: synonym of Pareutropius Regan, 1920",
+  "Anyperisteus": "GBIF: doubtful",
+  "Anyperistius": "GBIF: synonym of Tandanus Mitchell, 1838",
+  "Aor": "GBIF: synonym of Sperata Holly, 1939",
+  "Aoria": "GBIF: synonym of Sperata Holly, 1939",
+  "Aorichthys": "GBIF: synonym of Sperata Holly, 1939",
+  "Apodoglanis": "GBIF: synonym of Pterocryptis Peters, 1861",
+  "Apuredoras": "GBIF: synonym of Pterodoras Bleeker, 1862",
+  "Argeneiorus": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Argeniosus": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Arias": "GBIF: synonym of Arius Valenciennes, 1840",
+  "Ariidarum": "form taxon (ichnogenus or oogenus; PBDB flags F)",
+  "Ariodes": "GBIF: synonym of Arius Valenciennes, 1840",
+  "Arium": "GBIF: synonym of Arius Valenciennes, 1840",
+  "Aspidobagrus": "GBIF: synonym of Mystus Scopoli, 1777",
+  "Astrophysus": "GBIF: synonym of Asterophysus Kner, 1858",
+  "Auchenaspis": "GBIF: synonym of Auchenoglanis Günther, 1865",
+  "Auchenoglannis": "GBIF: synonym of Auchenoglanis Günther, 1865",
+  "Auchenopterus": "GBIF: synonym of Auchenipterus Valenciennes, 1840",
+  "Autanadoras": "GBIF: synonym of Scorpiodoras Eigenmann, 1925",
+  "Autanodoras": "GBIF: synonym of Scorpiodoras Eigenmann, 1925",
+  "Balroglanis": "GBIF: synonym of Centromochlus Kner, 1858",
+  "Barbeuchiloglanis": "GBIF: doubtful",
+  "Bathycetopsis": "GBIF: synonym of Cetopsis Agassiz, 1829",
+  "Batrachoglanis": "GBIF: synonym of Batrochoglanis Gill, 1858",
+  "Bergiella": "GBIF: synonym of Bergiaria Eigenmann & Norris, 1901",
+  "Brachymystus": "GBIF: synonym of Hemibagrus Bleeker, 1862",
+  "Brachystacus": "GBIF: synonym of Chaca Gray, 1831",
+  "Brachysynodontis": "GBIF: doubtful",
+  "Brevicephaloides": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Breviglanis": "GBIF: synonym of Brachyglanis Eigenmann, 1912",
+  "Bunocephalichthys": "GBIF: synonym of Bunocephalus Kner, 1855",
+  "Caecorhamdella": "GBIF: synonym of Pimelodella Eigenmann & Eigenmann, 1888",
+  "Caecorhamdia": "GBIF: synonym of Rhamdia Bleeker, 1858",
+  "Callichrous": "GBIF: synonym of Ompok Lacepède, 1803",
+  "Callichrus": "GBIF: synonym of Ompok Lacepède, 1803",
+  "Calliphysus": "GBIF: synonym of Calophysus Müller & Troschel, 1843",
+  "Callomystax": "GBIF: synonym of Gagata Bleeker, 1858",
+  "Callophysus": "GBIF: synonym of Calophysus Müller & Troschel, 1843",
+  "Cataphractus": "GBIF: synonym of Acanthodoras Bleeker, 1862",
+  "Catfish": "not_written.yaml: not a genus",
+  "Cephalakompsus": "GBIF: synonym of Pterocryptis Peters, 1861",
+  "Ceratocheilus": "GBIF: synonym of Auchenipterus Valenciennes, 1840",
+  "Ceratorhynchus": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Ceteopsis": "GBIF: synonym of Cetopsis Agassiz, 1829",
+  "Cetopsogiton": "GBIF: synonym of Paracetopsis Bleeker, 1862",
+  "Chamaigenes": "GBIF: synonym of Aspredinichthys Bleeker, 1858",
+  "Channalabes": "GBIF: synonym of Channallabes Günther, 1873",
+  "Chasmocephalus": "GBIF: synonym of Heptapterus Bleeker, 1858",
+  "Chasmocranes": "GBIF: synonym of Chasmocranus Eigenmann, 1912",
+  "Chimarrhoglanis": "GBIF: synonym of Amphilius Günther, 1864",
+  "Chlarias": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Choeroplotosus": "GBIF: synonym of Cnidoglanis Günther, 1864",
+  "Chrysobagrus": "GBIF: synonym of Chrysichthys Bleeker, 1858",
+  "Chysichthys": "GBIF: synonym of Chrysichthys Bleeker, 1858",
+  "Clairas": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Clarasilurus": "GBIF: synonym of Heteropneustes Müller, 1840",
+  "Clarioides": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Clarisilurus": "GBIF: synonym of Heteropneustes Müller, 1840",
+  "Clarius": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Claroides": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Conorhynchus": "GBIF: synonym of Conorhynchos Bleeker, 1858",
+  "Conostomus": "GBIF: doubtful",
+  "Copidoglanis": "GBIF: synonym of Tandanus Mitchell, 1838",
+  "Coraglanis": "GBIF: synonym of Chimarrichthys Sauvage, 1874",
+  "Corglanis": "GBIF: synonym of Chimarrichthys Sauvage, 1874",
+  "Cossyphus": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Cotilephorus": "GBIF: synonym of Platystacus Bloch, 1794",
+  "Cotylephorus": "GBIF: synonym of Aspredo Scopoli, 1777",
+  "Cotylophorus": "GBIF: synonym of Platystacus Bloch, 1794",
+  "Cryptopterus": "excluded.yaml: junior synonym",
+  "Davalla": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Deltadoras": "GBIF: synonym of Megalodoras Eigenmann, 1925",
+  "Dermocassis": "GBIF: synonym of Leiocassis Bleeker, 1857",
+  "Diastatomycter": "GBIF: synonym of Hemisilurus Bleeker, 1857",
+  "Dinopterus": "GBIF: synonym of Dinotopterus Boulenger, 1906",
+  "Dinotopteroides": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Dolichamphilus": "GBIF: doubtful",
+  "Duoplatinus": "GBIF: synonym of Duopalatinus Eigenmann & Eigenmann, 1888",
+  "Dupuoyichthys": "GBIF: synonym of Dupouyichthys Schultz, 1944",
+  "Dysichthys": "GBIF: synonym of Bunocephalus Kner, 1855",
+  "Echiloglanis": "GBIF: synonym of Euchiloglanis Regan, 1907",
+  "Elliops": "GBIF: synonym of Ictalurus Rafinesque, 1820",
+  "Enchelocharias": "GBIF: synonym of Encheloclarias Myers, 1937",
+  "Erethites": "GBIF: synonym of Erethistes Müller & Troschel, 1849",
+  "Eretmomegalonema": "GBIF: synonym of Megalonema Eigenmann, 1912",
+  "Etropiella": "GBIF: synonym of Pareutropius Regan, 1920",
+  "Euanemus": "GBIF: synonym of Auchenipterus Valenciennes, 1840",
+  "Euglyptosternum": "GBIF: synonym of Glyptothorax Blyth, 1860",
+  "Eumeda": "GBIF: synonym of Neosilurus Steindachner, 1867",
+  "Eurithmus": "GBIF: synonym of Euristhmus Ogilby, 1899",
+  "Eutropeillus": "GBIF: synonym of Pareutropius Regan, 1920",
+  "Eutropiella": "GBIF: synonym of Pareutropius Regan, 1920",
+  "Eutropiellus": "GBIF: synonym of Pareutropius Regan, 1920",
+  "Eutropius": "GBIF: synonym of Schilbe Oken, 1817",
+  "Evanemus": "GBIF: synonym of Auchenipterus Valenciennes, 1840",
+  "Exilichthys": "GBIF: synonym of Euristhmus Ogilby, 1899",
+  "Felichthys": "GBIF: synonym of Bagre Cloquet, 1816",
+  "Fluvidraco": "GBIF: synonym of Tachysurus Lacepède, 1803",
+  "Galeichtys": "GBIF: synonym of Galeichthys Valenciennes, 1840",
+  "Gangra": "GBIF: synonym of Gogangra Roberts, 2001",
+  "Ginesia": "GBIF: synonym of Brachyplatystoma Bleeker, 1862",
+  "Glyptosternum": "GBIF: synonym of Glyptosternon McClelland, 1842",
+  "Glyptosteron": "GBIF: synonym of Glyptosternon McClelland, 1842",
+  "Gnathobagrus": "GBIF: doubtful",
+  "Gogrius": "GBIF: synonym of Rita Bleeker, 1853",
+  "Goslinia": "GBIF: synonym of Brachyplatystoma Bleeker, 1862",
+  "Gronias": "GBIF: synonym of Ameiurus Rafinesque, 1820",
+  "Guiritinga": "GBIF: doubtful",
+  "Haustor": "GBIF: synonym of Ictalurus Rafinesque, 1820",
+  "Helicophagys": "GBIF: synonym of Helicophagus Bleeker, 1857",
+  "Hemiarias": "GBIF: synonym of Hemiarius Bleeker, 1862",
+  "Hemicetopsis": "GBIF: synonym of Cetopsis Agassiz, 1829",
+  "Hemisynodontis": "GBIF: doubtful",
+  "Herklostella": "GBIF: synonym of Pterocryptis Peters, 1861",
+  "Heterobagrus": "GBIF: synonym of Mystus Scopoli, 1777",
+  "Heterobranchoides": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Hetrobranchus": "GBIF: synonym of Heterobranchus Geoffroy St.Hilaire, 1809",
+  "Hildadoras": "GBIF: doubtful",
+  "Hito": "GBIF: doubtful",
+  "Hitoichthys": "GBIF: synonym of Pterocryptis Peters, 1861",
+  "Hopladelus": "GBIF: synonym of Pylodictis Rafinesque, 1819",
+  "Hoplodoras": "GBIF: synonym of Megalodoras Eigenmann, 1925",
+  "Hypopthalmus": "GBIF: synonym of Hypophthalmus Cuvier, 1829",
+  "Hypothalmus": "GBIF: synonym of Ageneiosus Lacepède, 1803",
+  "Hypselobagrus": "GBIF: synonym of Mystus Scopoli, 1777",
+  "Ichthaelurus": "GBIF: synonym of Ictalurus Rafinesque, 1820",
+  "Ichthyaelurus": "GBIF: synonym of Ictalurus Rafinesque, 1820",
+  "Ilictis": "GBIF: synonym of Pylodictis Rafinesque, 1819",
+  "Ilyichthys": "GBIF: synonym of Pylodictis Rafinesque, 1819",
+  "Irivineia": "GBIF: synonym of Irvineia Trewavas, 1943",
+  "Istlarius": "GBIF: synonym of Ictalurus Rafinesque, 1820",
+  "Kryptopterichthys": "GBIF: synonym of Kryptopterus Bleeker, 1857",
+  "Ktengus": "GBIF: synonym of Ketengus Bleeker, 1847",
+  "Laguvia": "GBIF: synonym of Erethistes Müller & Troschel, 1849",
+  "Lais": "GBIF: synonym of Laides Jordan, 1919",
+  "Lambertia": "GBIF: synonym of Neosilurus Steindachner, 1867",
+  "Lambertichthys": "GBIF: synonym of Neosilurus Steindachner, 1867",
+  "Lavaichthys": "GBIF: synonym of Helogenes Günther, 1863",
+  "Leiobagrus": "GBIF: synonym of Liobagrus Hilgendorf, 1878",
+  "Leiocassius": "GBIF: synonym of Leiocassis Bleeker, 1857",
+  "Leiosynodontis": "GBIF: synonym of Synodontis Cuvier, 1816",
+  "Leptarius": "GBIF: synonym of Sciades Müller & Troschel, 1849",
+  "Leptops": "GBIF: synonym of Pylodictis Rafinesque, 1819",
+  "Levaichthys": "GBIF: synonym of Helogenes Günther, 1863",
+  "Leyvaichthys": "GBIF: synonym of Helogenes Günther, 1863",
+  "Liauchenoglanis": "GBIF: doubtful",
+  "Liocassis": "GBIF: synonym of Leiocassis Bleeker, 1857",
+  "Liocassus": "GBIF: synonym of Bagroides Bleeker, 1851",
+  "Lisomadoras": "GBIF: synonym of Liosomadoras Fowler, 1940",
+  "Macrones": "GBIF: synonym of Sperata Holly, 1939",
+  "Macronichthys": "GBIF: doubtful",
+  "Macronoides": "GBIF: synonym of Batasio Blyth, 1860",
+  "Macropterobagrus": "GBIF: synonym of Hemibagrus Bleeker, 1862",
+  "Macropteronotus": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Madtom": "not_written.yaml: not a genus",
+  "Malacobagrus": "GBIF: doubtful",
+  "Malapterus": "GBIF: synonym of Malapterurus Lacepède, 1803",
+  "Malapturus": "GBIF: synonym of Malapterurus Lacepède, 1803",
+  "Malopterurus": "GBIF: synonym of Malapterurus Lacepède, 1803",
+  "Medemichthys": "GBIF: synonym of Nemuroglanis Eigenmann & Eigenmann, 1889",
+  "Melanodactylus": "GBIF: synonym of Chrysichthys Bleeker, 1858",
+  "Merodontotus": "GBIF: synonym of Brachyplatystoma Bleeker, 1862",
+  "Mochocus": "GBIF: synonym of Mochokus Joannis, 1835",
+  "Molapterurus": "GBIF: synonym of Malapterurus Lacepède, 1803",
+  "Mormyropsis": "GBIF: synonym of Doras Lacepède, 1803",
+  "Nannobagrus": "GBIF: synonym of Nanobagrus Mo, 1991",
+  "Nannorhamdia": "GBIF: synonym of Imparfinis Eigenmann & Norris, 1900",
+  "Nasocassis": "GBIF: synonym of Leiocassis Bleeker, 1857",
+  "Nemasiluroides": "GBIF: synonym of Platytropius Hora, 1937",
+  "Neopangasius": "GBIF: synonym of Pangasius Valenciennes, 1840",
+  "Neoplotosus": "GBIF: synonym of Cnidoglanis Günther, 1864",
+  "Neotropius": "GBIF: doubtful",
+  "Netuna": "GBIF: synonym of Netuma Bleeker, 1858",
+  "Octonematichthys": "GBIF: synonym of Clarotes Kner, 1855",
+  "Ompak": "GBIF: synonym of Ompok Lacepède, 1803",
+  "Ompock": "GBIF: synonym of Ompok Lacepède, 1803",
+  "Ompocus": "GBIF: synonym of Ompok Lacepède, 1803",
+  "Ompolk": "GBIF: synonym of Ompok Lacepède, 1803",
+  "Opladelus": "GBIF: synonym of Pylodictis Rafinesque, 1819",
+  "Orichthys": "GBIF: synonym of Sperata Holly, 1939",
+  "Ostegeniosus": "GBIF: synonym of Osteogeneiosus Bleeker, 1846",
+  "Osteobagrus": "GBIF: synonym of Sperata Holly, 1939",
+  "Osteogeniosus": "GBIF: synonym of Osteogeneiosus Bleeker, 1846",
+  "Osteomystax": "GBIF: doubtful",
+  "Ostophycephalus": "GBIF: synonym of Cnidoglanis Günther, 1864",
+  "Oxidoras": "GBIF: synonym of Oxydoras Kner, 1855",
+  "Oxyglanis": "GBIF: synonym of Auchenoglanis Günther, 1865",
+  "Pangasia": "GBIF: synonym of Pangasius Valenciennes, 1840",
+  "Paradiplomystes": "GBIF: synonym of Bagre Cloquet, 1816",
+  "Paraglyptothorax": "GBIF: synonym of Glyptothorax Blyth, 1860",
+  "Paraphractura": "GBIF: synonym of Phractura Boulenger, 1900",
+  "Parapseudecheis": "GBIF: synonym of Pseudecheneis Blyth, 1860",
+  "Parapseudecheneis": "GBIF: doubtful",
+  "Parasilurus": "GBIF: synonym of Silurus Linnaeus, 1758",
+  "Parauchenipterus": "GBIF: synonym of Trachelyopterus Valenciennes, 1840",
+  "Paretropius": "GBIF: synonym of Pareutropius Regan, 1920",
+  "Parexostoma": "GBIF: synonym of Glyptosternon McClelland, 1842",
+  "Paroreoglanis": "GBIF: synonym of Oreoglanis Smith, 1933",
+  "Pauchenoglanis": "GBIF: synonym of Parauchenoglanis Boulenger, 1911",
+  "Paulicea": "GBIF: synonym of Zungaro Bleeker, 1858",
+  "Pelodichthys": "GBIF: synonym of Pylodictis Rafinesque, 1819",
+  "Peltura": "GBIF: synonym of Phractura Boulenger, 1900",
+  "Penesilurus": "GBIF: synonym of Pterocryptis Peters, 1861",
+  "Perugia": "GBIF: synonym of Pinirampus Bleeker, 1858",
+  "Petacara": "GBIF: synonym of Pterobunocephalus Fowler, 1943",
+  "Peyeria": "GBIF: synonym of Eopeyeria Whitley, 1947",
+  "Phagorus": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Phagrus": "GBIF: synonym of Bagre Cloquet, 1816",
+  "Phractocephotus": "GBIF: synonym of Phractocephalus Agassiz, 1829",
+  "Physailia": "GBIF: synonym of Parailia Boulenger, 1899",
+  "Physaillia": "GBIF: synonym of Parailia Boulenger, 1899",
+  "Pilodictis": "GBIF: synonym of Pylodictis Rafinesque, 1819",
+  "Pimelenotus": "GBIF: synonym of Rhamdia Bleeker, 1858",
+  "Pimeletropis": "GBIF: synonym of Calophysus Müller & Troschel, 1843",
+  "Pimeletropsis": "GBIF: synonym of Calophysus Müller & Troschel, 1843",
+  "Pimelodela": "GBIF: synonym of Pimelodella Eigenmann & Eigenmann, 1888",
+  "Pimelodes": "GBIF: synonym of Pimelodus Lacepède, 1803",
+  "Pimelodon": "GBIF: synonym of Noturus Rafinesque, 1818",
+  "Pinniwalago": "GBIF: synonym of Pinniwallago Gupta, Jayaram & Hajela, 1981",
+  "Piramutana": "GBIF: synonym of Brachyplatystoma Bleeker, 1862",
+  "Pirarara": "GBIF: synonym of Phractocephalus Agassiz, 1829",
+  "Piratinga": "GBIF: synonym of Brachyplatystoma Bleeker, 1862",
+  "Pirinampus": "GBIF: synonym of Pinirampus Bleeker, 1858",
+  "Pivelodus": "GBIF: synonym of Pimelodus Lacepède, 1803",
+  "Platistacus": "GBIF: synonym of Platystacus Bloch, 1794",
+  "Platycephaloides": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Platyglanis": "GBIF: synonym of Notoglanidium Günther, 1903; Wikipedia redirects to Notoglanidium depierrei",
+  "Platypogon": "GBIF: synonym of Platynematichthys Bleeker, 1858",
+  "Platystachus": "GBIF: synonym of Platystacus Bloch, 1794",
+  "Platystoma": "GBIF: synonym of Sorubim Cuvier, 1829",
+  "Platystomus": "excluded.yaml: junior synonym",
+  "Platytropis": "GBIF: synonym of Platytropius Hora, 1937",
+  "Plotoseus": "GBIF: synonym of Plotosus Lacepède, 1803",
+  "Plotosis": "GBIF: synonym of Plotosus Lacepède, 1803",
+  "Plotosius": "GBIF: synonym of Plotosus Lacepède, 1803",
+  "Plotossus": "GBIF: synonym of Plotosus Lacepède, 1803",
+  "Plutosus": "GBIF: synonym of Plotosus Lacepède, 1803",
+  "Podichthys": "GBIF: synonym of Schilbe Oken, 1817",
+  "Porcus": "GBIF: synonym of Bagrus Bosc, 1816",
+  "Potosus": "GBIF: synonym of Plotosus Lacepède, 1803",
+  "Prajadhipokia": "GBIF: synonym of Mystus Scopoli, 1777",
+  "Precathorops": "GBIF: synonym of Cathorops Jordan & Gilbert, 1883",
+  "Proetropiichthys": "GBIF: synonym of Proeutropiichthys Hora, 1937",
+  "Proeutropius": "GBIF: synonym of Schilbe Oken, 1817",
+  "Prophagorus": "GBIF: synonym of Clarias Scopoli, 1777",
+  "Propseudecheneis": "GBIF: synonym of Pseudecheneis Blyth, 1860",
+  "Protoancylodiscoides": "GBIF: doubtful",
+  "Pseadomystus": "GBIF: synonym of Pseudomystus Jayaram, 1968",
+  "Pseudarius": "GBIF: synonym of Arius Valenciennes, 1840",
+  "Pseudeutropichthys": "GBIF: synonym of Cranoglanis Peters, 1881",
+  "Pseudobagrichthys": "GBIF: synonym of Bagrichthys Bleeker, 1857",
+  "Pseudobargus": "GBIF: synonym of Pseudobagrus Bleeker, 1858",
+  "Pseudocetopsis": "GBIF: synonym of Cetopsis Agassiz, 1829",
+  "Pseudodoras": "GBIF: synonym of Oxydoras Kner, 1855",
+  "Pseudoecheineus": "GBIF: synonym of Pseudecheneis Blyth, 1860",
+  "Pseudopangasius": "GBIF: synonym of Pangasius Valenciennes, 1840",
+  "Pseudorhamdia": "GBIF: synonym of Pimelodus Lacepède, 1803",
+  "Pseudosilurus": "GBIF: synonym of Ompok Lacepède, 1803",
+  "Pseudosynodontis": "GBIF: synonym of Synodontis Cuvier, 1816",
+  "Pseudotropius": "GBIF: synonym of Pseudeutropius Bleeker, 1862",
+  "Pteroglanis": "GBIF: synonym of Glyptothorax Blyth, 1860",
+  "Pteropangasius": "GBIF: synonym of Pseudolais Vaillant, 1902",
+  "Pteropsoglanis": "GBIF: synonym of Glyptothorax Blyth, 1860",
+  "Pusichthys": "GBIF: synonym of Schilbe Oken, 1817",
+  "Pylodictus": "GBIF: synonym of Pylodictis Rafinesque, 1819",
+  "Rabida": "GBIF: synonym of Noturus Rafinesque, 1818",
+  "Rheoglanis": "GBIF: synonym of Chrysichthys Bleeker, 1858",
+  "Rhinoglanis": "GBIF: synonym of Mochokus Joannis, 1835",
+  "Rhyncodoras": "GBIF: synonym of Rhynchodoras Klausewitz & Rössel, 1961",
+  "Saccobranchus": "GBIF: synonym of Heteropneustes Müller, 1840",
+  "Sachsdoras": "GBIF: synonym of Pterodoras Bleeker, 1862",
+  "Scheilbe": "GBIF: synonym of Schilbe Oken, 1817",
+  "Schibeodes": "GBIF: synonym of Noturus Rafinesque, 1818",
+  "Schilba": "GBIF: synonym of Schilbe Oken, 1817",
+  "Schilbea": "GBIF: synonym of Schilbe Oken, 1817",
+  "Schilbeichthys": "GBIF: synonym of Clupisoma Swainson, 1838",
+  "Schilbeodes": "GBIF: synonym of Noturus Rafinesque, 1818",
+  "Schilbichthys": "GBIF: synonym of Clupisoma Swainson, 1838",
+  "Schillee": "GBIF: synonym of Schilbe Oken, 1817",
+  "Sciadeichthys": "GBIF: synonym of Sciades Müller & Troschel, 1849",
+  "Sciadeoides": "GBIF: synonym of Leiarius Bleeker, 1862",
+  "Sciadeops": "GBIF: synonym of Notarius Gill, 1863",
+  "Scilbe": "GBIF: synonym of Schilbe Oken, 1817",
+  "Selenapsis": "GBIF: synonym of Sciades Müller & Troschel, 1849",
+  "Septobranchus": "GBIF: synonym of Cinetodus Ogilby, 1898",
+  "Silondia": "GBIF: synonym of Silonia Swainson, 1838",
+  "Silonopangasius": "GBIF: synonym of Silonia Swainson, 1838",
+  "Silundia": "GBIF: synonym of Silonia Swainson, 1838",
+  "Siluris": "GBIF: synonym of Silurus Linnaeus, 1758",
+  "Silurodes": "GBIF: synonym of Ompok Lacepède, 1803",
+  "Silurodon": "GBIF: synonym of Wallago Bleeker, 1851",
+  "Silvaichthys": "GBIF: synonym of Pseudauchenipterus Bleeker, 1862",
+  "Sinodontis": "GBIF: synonym of Synodontis Cuvier, 1816",
+  "Sinopangasius": "GBIF: synonym of Pangasius Valenciennes, 1840",
+  "Sissor": "GBIF: synonym of Sisor Hamilton, 1822",
+  "Slatinia": "GBIF: synonym of Andersonia Boulenger, 1900",
+  "Sorubium": "GBIF: synonym of Sorubim Cuvier, 1829",
+  "Sosia": "GBIF: synonym of Acrochordonichthys Bleeker, 1857",
+  "Sovichthys": "GBIF: synonym of Cheirocerus Eigenmann, 1917",
+  "Sundagagata": "GBIF: synonym of Glyptothorax Blyth, 1860",
+  "Superglyptothorax": "GBIF: synonym of Glyptothorax Blyth, 1860",
+  "Synechoglanis": "GBIF: synonym of Ictalurus Rafinesque, 1820",
+  "Synodontois": "GBIF: synonym of Synodontis Cuvier, 1816",
+  "Tachisurus": "GBIF: synonym of Tachysurus Lacepède, 1803",
+  "Tachyurus": "GBIF: synonym of Tachysurus Lacepède, 1803",
+  "Taenionema": "GBIF: synonym of Brachyplatystoma Bleeker, 1862",
+  "Tetranesodon": "GBIF: synonym of Cinetodus Ogilby, 1898",
+  "Titanoglanis": "GBIF: doubtful",
+  "Tracheliopterus": "GBIF: synonym of Trachelyopterus Valenciennes, 1840",
+  "Trachelopterus": "GBIF: synonym of Trachelyopterus Valenciennes, 1840",
+  "Trachysurus": "GBIF: synonym of Tachysurus Lacepède, 1803",
+  "Tremeuchiloglanis": "GBIF: doubtful",
+  "Typhlobagrus": "GBIF: synonym of Pimelodella Eigenmann & Eigenmann, 1888",
+  "Vegitglanis": "GBIF: synonym of Uegitglanis Gianferrari, 1923",
+  "Vespaglanis": "GBIF: synonym of Pseudopimelodus Bleeker, 1858",
+  "Villarius": "GBIF: synonym of Ictalurus Rafinesque, 1820",
+  "Waallago": "GBIF: synonym of Wallago Bleeker, 1851",
+  "Wallagu": "GBIF: synonym of Wallago Bleeker, 1851",
+  "Xiliphius": "GBIF: synonym of Xyliphius Eigenmann, 1912",
+  "Zathorax": "GBIF: synonym of Amblydoras Bleeker, 1862"
+ },
+ "other_volume": {
+  "Breviceps": "neobatrachia2",
+  "Gonocephalus": "lepidosauria2"
+ },
  "leads": [
   {
    "name": "Tuberomeba",
