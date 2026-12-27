@@ -1,0 +1,105 @@
+name: Protosalanx
+rank: genus
+parent: salangidae
+incertae_sedis: false
+placement_note: ''
+authority: Regan 1908
+type_species: Protosalanx chinensis
+type_species_note: The only valid species.
+summary: Large, predatory icefishes farmed in Chinese lakes.
+extant: true
+size:
+  length_m: [0.225, 0.225]
+  note: Greatest length (standard length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Protosalanx chinensis
+  authority: (Basilewsky 1855)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+- name: Protosalanx hyalocranius
+  authority: (J. F. Abbott 1901)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations: []
+distribution:
+  summary: ''
+  countries: [CN]
+  introduced: []
+  records: 7
+  gbif_key: 2411032
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: The young eat zooplankton; larger fish also take small fishes, including their own kind. Adults enter estuaries
+  to spawn.
+images:
+- kind: photo
+  file: Clearhead icefish, Protosalanx hyalocranius.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/08/Clearhead_icefish%2C_Protosalanx_hyalocranius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Clearhead_icefish,_Protosalanx_hyalocranius.jpg
+  artist: Liu K, Xu D, Li J, Bian C, Duan J, Zhou Y, Zhang M, You X, You Y, Chen J, Yu H, Xu G, Fang DA, Qiang J,
+    Jiang S, He J, Xu J, Shi Q, Zhang Z, Xu P.
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2017-02-24'
+  caption: Clearhead icefish, Protosalanx hyalocranius
+  width: 1405
+  height: 191
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/98dc249a-b1f2-4795-9fa7-ee0162fa2515/vector.svg
+  png: https://images.phylopic.org/images/98dc249a-b1f2-4795-9fa7-ee0162fa2515/raster/512x168.png
+  page: https://www.phylopic.org/images/98dc249a-b1f2-4795-9fa7-ee0162fa2515
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Retropinna retropinna
+  matched: Osmeriformes
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Liu, K. 2017. Whole genome sequencing of Chinese clearhead icefish, Protosalanx hyalocranius. GigaScience
+    6(4): 1–6. doi:10.1093/gigascience/giw012'
+- kind: literature
+  text: 'Li, Yu-Long; Xing, Teng-Fei; Liu, Jin-Xian 2020. Genome-wide association analyses based on whole-genome
+    sequencing of Protosalanx hyalocranius provide insights into sex determination of Salangid fishes. Molecular
+    Ecology Resources 20(4): 1038–1049. doi:10.1111/1755-0998.13172'
+- kind: literature
+  text: 'Armani, A. 2011. Molecular characterization of icefish, (Salangidae family), using direct sequencing of
+    mitochondrial cytochrome b gene. Food Control 22(6): 888–895. doi:10.1016/j.foodcont.2010.11.020'
+- kind: database
+  text: Catalogue of Life, latest release — Protosalanx Regan, 1908 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVQ25
+- kind: encyclopedia
+  text: Wikipedia contributors. “Protosalanx”. English Wikipedia, revision 1366676079.
+  url: https://en.wikipedia.org/w/index.php?title=Protosalanx&oldid=1366676079
+- kind: database
+  text: GBIF.org — occurrence records of Protosalanx per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2411032
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - Species list from the cited Wikipedia revision (the Catalogue of Life files the species elsewhere).
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

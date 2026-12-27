@@ -1,0 +1,86 @@
+name: Oldmanesox
+rank: genus
+parent: esocidae
+incertae_sedis: false
+placement_note: ''
+authority: Wilson et al. 1992
+type_species: Oldmanesox canadensis
+type_species_note: The only valid species.
+summary: A pike relative from the Late Cretaceous of western North America, known from jaws with teeth.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Oldmanesox canadensis
+  authority: Wilson et al. 1992
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Prince Creek
+  group: ''
+  members: [Kogosukruk Tongue]
+  country: United States
+  regions: [Alaska]
+  interval: Late Campanian
+  occurrences: 4
+  ma: [72.2, 83.6]
+  id: prince-creek-united-states
+- formation: Dinosaur Park
+  group: Belly River
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Late Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: dinosaur-park-canada
+- formation: Horseshoe Canyon
+  group: Edmonton
+  members: [Tolman]
+  country: Canada
+  regions: [Alberta]
+  interval: Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: horseshoe-canyon-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e11a3135-cfe1-4f8a-8e1e-1824fef0e833/vector.svg
+  png: https://images.phylopic.org/images/e11a3135-cfe1-4f8a-8e1e-1824fef0e833/raster/512x144.png
+  page: https://www.phylopic.org/images/e11a3135-cfe1-4f8a-8e1e-1824fef0e833
+  attribution: Timothy Knepp (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Esox lucius
+  matched: Esocidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. V. H. Wilson, D. B. Brinkman, and A. G. Neuman. 1992. Cretaceous Esocoidei (Teleostei): early radiation
+    of the pikes in North American fresh waters. Journal of Paleontology 66(5):839-846'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oldmanesox (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oldmanesox
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

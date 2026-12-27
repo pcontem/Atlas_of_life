@@ -1,0 +1,98 @@
+name: Nannobrachium
+rank: genus
+parent: myctophidae
+incertae_sedis: false
+placement_note: ''
+authority: Günther 1864
+type_species: Nannobrachium lineatus
+type_species_note: The only valid species.
+summary: Lanternfishes with small or missing pectoral fins and soft, dark bodies.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 0
+  early_interval: Zanclean
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Nannobrachium lineatus
+  authority: (Tåning 1928)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Cubagua
+  group: ''
+  members: [Cerro Negro]
+  country: Venezuela
+  regions: []
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: cubagua-venezuela
+distribution:
+  summary: ''
+  countries: [AQ, AU, CA, CL, FM, GS, ID, IS, JP, KI, NC, NZ, PG, PH, PW, US, YE]
+  introduced: []
+  records: 372
+  gbif_key: 2405600
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Nannobrachium nigrum.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nannobrachium_nigrum.jpg/960px-Nannobrachium_nigrum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Nannobrachium_nigrum.jpg
+  artist: R. Mintern
+  license: Public domain
+  license_url: ''
+  date: '1887'
+  caption: Nannobrachium nigrum
+  width: 1602
+  height: 466
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/vector.svg
+  png: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/raster/512x143.png
+  page: https://www.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680
+  attribution: Emma Kissling
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Myctophum punctatum
+  matched: Myctophidae
+  genus_level: false
+sources:
+- kind: literature
+  text: W. Schwarzhans and O. Aguilera. 2013. Otoliths of the Myctophidae from the Neogene of tropical America.
+    Paleo Ichthyologica 13:83-150
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nannobrachium (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nannobrachium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nannobrachium”. English Wikipedia, revision 1180020394.
+  url: https://en.wikipedia.org/w/index.php?title=Nannobrachium&oldid=1180020394
+- kind: database
+  text: GBIF.org — occurrence records of Nannobrachium per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2405600
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'M1: some studies put its species back in Lampanyctus.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

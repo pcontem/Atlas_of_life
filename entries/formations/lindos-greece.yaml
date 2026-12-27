@@ -3,19 +3,20 @@ name: Lindos
 rank: formation
 group: ''
 country: Greece
-regions: [Rhodes]
+regions: [Crete, Gavdos, Greneva, Kephallonia, Peloponnese, Rhodes, Zakynthos]
 location:
-  lat: 36.072
-  lng: 28.053
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 36.084
+  lng: 28.068
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 1.8
-  last_ma: 0.774
+  first_ma: 2.58
+  last_ma: 0.129
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
 lithology: [not reported]
-pbdb_collections: ['224514']
-includes: []
+pbdb_collections: ['207578', '224514']
+includes:
+- PBDB collection “Lindos” has no formation but is a locality of the Lindos.
 summary: ''
 paleoenvironment: ''
 sources:

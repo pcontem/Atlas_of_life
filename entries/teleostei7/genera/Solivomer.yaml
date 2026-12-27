@@ -1,0 +1,85 @@
+name: Solivomer
+rank: genus
+parent: neoscopelidae
+incertae_sedis: false
+placement_note: ''
+authority: Miller 1947
+type_species: Solivomer arenidens
+type_species_note: The only valid species.
+summary: A blackchin known only from the deep basins of the Philippines.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 0
+  early_interval: Langhian
+  late_interval: Serravallian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Solivomer arenidens
+  authority: Miller 1947
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Morozaki
+  members: []
+  country: Japan
+  regions: [Aichi]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: morozaki-group-japan
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2405577
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/vector.svg
+  png: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/raster/512x143.png
+  page: https://www.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680
+  attribution: Emma Kissling
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Myctophum punctatum
+  matched: Myctophiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: F. Ohe. 1993. Deep fish assemblage from the Middle Miocene Morozaki Group, southern part of Chita Penninsula,
+    Aichi Prefecture, central Japan. Fossils from the Miocene Morozaki Group. Nagoya, Japan
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Solivomer (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Solivomer
+- kind: database
+  text: Catalogue of Life, latest release — Solivomer Miller, 1947 and its accepted living species (downloaded 2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVSMJ
+- kind: database
+  text: GBIF.org — occurrence records of Solivomer per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2405577
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

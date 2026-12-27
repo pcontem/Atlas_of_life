@@ -1,0 +1,97 @@
+name: Echiostoma
+rank: genus
+parent: stomiidae
+incertae_sedis: false
+placement_note: ''
+authority: Lowe 1843
+type_species: Echiostoma barbatum
+type_species_note: The only valid species.
+summary: The threadfin dragonfish, found in all warm oceans down to about 2,000 m.
+extant: true
+size:
+  length_m: [0.368, 0.368]
+  note: Greatest length (standard length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Echiostoma barbatum
+  authority: Lowe 1843
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU, JP, US]
+  introduced: []
+  records: 45
+  gbif_key: 2346932
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Attracts prey with its light organs.
+images:
+- kind: photo
+  file: Echiostoma barbatum.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Echiostoma_barbatum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Echiostoma_barbatum.jpg
+  artist: Unknown (no author on the Commons page)
+  license: Public domain
+  license_url: ''
+  date: ''
+  caption: Echiostoma barbatum
+  width: 1166
+  height: 306
+  review: unreviewed
+- kind: photo
+  file: Echiostoma barbatum1.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4c/Echiostoma_barbatum1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Echiostoma_barbatum1.jpg
+  artist: Robert Mintern
+  license: Public domain
+  license_url: ''
+  date: '1887'
+  caption: Echiostoma barbatum1
+  width: 1459
+  height: 330
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/5400612d-8088-470b-a7b0-36ecde18bbaf/vector.svg
+  png: https://images.phylopic.org/images/5400612d-8088-470b-a7b0-36ecde18bbaf/raster/512x142.png
+  page: https://www.phylopic.org/images/5400612d-8088-470b-a7b0-36ecde18bbaf
+  attribution: Yan Wong
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Malacosteus niger
+  matched: Stomiidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Echiostoma Lowe, 1843 and its accepted living species (downloaded 2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KV7PW
+- kind: encyclopedia
+  text: Wikipedia contributors. “Echiostoma”. English Wikipedia, revision 1366329261.
+  url: https://en.wikipedia.org/w/index.php?title=Echiostoma&oldid=1366329261
+- kind: database
+  text: GBIF.org — occurrence records of Echiostoma per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2346932
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

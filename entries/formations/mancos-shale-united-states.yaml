@@ -5,16 +5,21 @@ group: ''
 country: United States
 regions: [Arizona, Colorado, New Mexico, Wyoming]
 location:
-  lat: 39.832
+  lat: 38.902
   lng: -108.887
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 93.9
+  first_ma: 100.5
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet., basinal (siliceous), offshore]
-lithology: ['"shale"', grainstone, sandstone, siltstone]
-pbdb_collections: ['5607', '55986', '84547', '87765', '87781', '87782']
+environment:
+- marine indet.
+- carbonate indet.
+- basinal (siliceous)
+- offshore
+- marginal marine indet.
+lithology: ['"shale"', '"limestone"', sandstone, siltstone]
+pbdb_collections: ['5607', '55986', '84547', '87765', '87781', '87782', '276884']
 includes: []
 summary: ''
 paleoenvironment: ''

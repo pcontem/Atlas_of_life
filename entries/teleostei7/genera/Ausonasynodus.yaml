@@ -1,0 +1,78 @@
+name: Ausonasynodus
+rank: genus
+parent: aulopoidei
+incertae_sedis: false
+placement_note: ''
+authority: Carnevale et al. 2019
+type_species: Ausonasynodus almerai
+type_species_note: The only valid species.
+summary: An extinct lizardfish from the Eocene of northeastern Spain.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 33.9
+  early_interval: Bartonian
+  late_interval: Priabonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Ausonasynodus almerai
+  authority: Carnevale et al. 2019
+  first_ma: 41.03
+  last_ma: 33.9
+  interval: Bartonian–Priabonian
+  reference: original description
+formations:
+- formation: Vic
+  group: ''
+  members: []
+  country: Spain
+  regions: []
+  interval: Priabonian
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: vic-spain
+- formation: Vic-Manlleu Marls
+  group: ''
+  members: [Vespella Marls]
+  country: Spain
+  regions: [Barcelona]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: vic-manlleu-marls-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1/vector.svg
+  png: https://images.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1/raster/512x98.png
+  page: https://www.phylopic.org/images/f2396149-3019-45a6-b87c-9ac5bfeba8b1
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Synodus foetens
+  matched: Synodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Carnevale, F. Farrés, Z. Belaústegui, P. Cabello, F. Colombo, A. Vidal, and J. Martinell. 2019. Fish‐bearing
+    deposits from the Upper Eocene Terminal Complex of the Plana de Vic (Catalonia, NE Spain): Sedimentary context
+    and taphonomy. Geological Journal 54:1638-1652'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ausonasynodus (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ausonasynodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

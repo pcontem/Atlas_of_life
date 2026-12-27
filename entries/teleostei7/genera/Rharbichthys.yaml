@@ -1,0 +1,71 @@
+name: Rharbichthys
+rank: genus
+parent: enchodontoidei
+incertae_sedis: true
+placement_note: Possibly an enchodontid; recent classifications leave it outside the families.
+authority: ''
+type_species: Rharbichthys ferox
+type_species_note: The only valid species.
+summary: Enchodontoids from the Cenomanian of the Mediterranean region.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Rharbichthys ferox
+  authority: Arambourg 1954
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Scaglia Variegata Alpina
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: scaglia-variegata-alpina-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/00ae8a88-2582-4fef-918b-22edaf5dc178/vector.svg
+  png: https://images.phylopic.org/images/00ae8a88-2582-4fef-918b-22edaf5dc178/raster/512x117.png
+  page: https://www.phylopic.org/images/00ae8a88-2582-4fef-918b-22edaf5dc178
+  attribution: Craig Dylke
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Enchodus
+  matched: Enchodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rharbichthys (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rharbichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rharbichthys”. English Wikipedia, revision 1258222173.
+  url: https://en.wikipedia.org/w/index.php?title=Rharbichthys&oldid=1258222173
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,86 @@
+name: Oligophus
+rank: genus
+parent: myctophidae
+incertae_sedis: false
+placement_note: ''
+authority: Gregorova 2004
+type_species: Oligophus moravicus
+type_species_note: The only valid species.
+summary: An extinct lanternfish from late Eocene and Oligocene seas of central Europe.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 27.3
+  early_interval: Priabonian
+  late_interval: Rupelian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Oligophus moravicus
+  authority: (Pauca 1931)
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: original description
+formations:
+- formation: Menelitic
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Late Eocene–Early Oligocene
+  occurrences: 1
+  ma: [27.3, 37.71]
+  id: menelitic-czech-republic
+- formation: Menilite
+  group: ''
+  members: [Dynów]
+  country: Czech Republic
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: menilite-czech-republic
+- formation: Menilite
+  group: ''
+  members: [Rybnytsia]
+  country: Ukraine
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: menilite-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/vector.svg
+  png: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/raster/512x143.png
+  page: https://www.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680
+  attribution: Emma Kissling
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Myctophum punctatum
+  matched: Myctophidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Gregorova. 2004. A new Oligocene genus of lanternfish (family Myctophidae) from the Carpathian Mountains.
+    Revue de Paléobiologie, Genève 9:81-97
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligophus (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligophus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

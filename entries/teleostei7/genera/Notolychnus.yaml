@@ -1,0 +1,77 @@
+name: Notolychnus
+rank: genus
+parent: myctophidae
+incertae_sedis: false
+placement_note: ''
+authority: Fraser-Brunner 1949
+type_species: Notolychnus valdiviae
+type_species_note: The only valid species.
+summary: The topside lampfish, one of the smallest lanternfishes.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Notolychnus valdiviae
+  authority: (Brauer 1904)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU, BR, CR, JP, KI, MX, US]
+  introduced: []
+  records: 347
+  gbif_key: 2405777
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/vector.svg
+  png: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/raster/512x143.png
+  page: https://www.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680
+  attribution: Emma Kissling
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Myctophum punctatum
+  matched: Myctophidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Fraser-Brunner. 1949. A classification of the fishers in the Family Myctophidae. Proceedings of the Zoological
+    Society of London 118(4):1019-1106
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Notolychnus (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notolychnus
+- kind: database
+  text: Catalogue of Life, latest release — Notolychnus Fraser-Brunner, 1949 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVM8B
+- kind: database
+  text: GBIF.org — occurrence records of Notolychnus per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2405777
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

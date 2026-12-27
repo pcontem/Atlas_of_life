@@ -1,0 +1,129 @@
+name: Lepidophanes
+rank: genus
+parent: myctophidae
+incertae_sedis: false
+placement_note: ''
+authority: Fraser-Brunner 1949
+type_species: ''
+type_species_note: ''
+summary: Two lanternfishes of the Atlantic Ocean.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 0
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Lepidophanes brassoensis
+  authority: Schwarzhans and Aguilera 2013
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Lepidophanes gaussi
+  authority: (Brauer 1906)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Lepidophanes guentheri
+  authority: (Goode & Bean 1896)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Lepidophanes inflectus
+  authority: Schwarzhans and Aguilera 2013
+  first_ma: 11.63
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: ''
+formations:
+- formation: Chagres Sandstone
+  group: ''
+  members: [Toro Point]
+  country: Panama
+  regions: [Colon]
+  interval: Tortonian–Messinian
+  occurrences: 2
+  ma: [5.333, 11.63]
+  id: chagres-sandstone-panama
+- formation: Cubagua
+  group: ''
+  members: [Cerro Negro]
+  country: Venezuela
+  regions: []
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: cubagua-venezuela
+distribution:
+  summary: ''
+  countries: [BR, CA, US]
+  introduced: []
+  records: 145
+  gbif_key: 2405709
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Lepidophanes guentheri.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Lepidophanes_guentheri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Lepidophanes_guentheri.jpg
+  artist: Unknown (no author on the Commons page)
+  license: Public domain
+  license_url: ''
+  date: ''
+  caption: Lepidophanes guentheri
+  width: 565
+  height: 225
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/vector.svg
+  png: https://images.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680/raster/512x143.png
+  page: https://www.phylopic.org/images/93b9ea15-3319-4b74-8003-e4a9f25ec680
+  attribution: Emma Kissling
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Myctophum punctatum
+  matched: Myctophidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'R. P. Martin, E. E. Olson, M. G. Girard, W. L. Smith, and M. P. Davis. 2018. Light in the darkness: New
+    perspective on lanternfish relationships and classification using genomic and morphological data. Molecular
+    Phylogenetics and Evolution 121:71-856'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lepidophanes (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepidophanes
+- kind: database
+  text: Catalogue of Life, latest release — Lepidophanes Fraser-Brunner, 1949 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVGZT
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lepidophanes”. English Wikipedia, revision 1173665632.
+  url: https://en.wikipedia.org/w/index.php?title=Lepidophanes&oldid=1173665632
+- kind: database
+  text: GBIF.org — occurrence records of Lepidophanes per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2405709
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
