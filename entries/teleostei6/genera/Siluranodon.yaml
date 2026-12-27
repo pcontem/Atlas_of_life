@@ -1,0 +1,80 @@
+name: Siluranodon
+rank: genus
+parent: schilbeidae
+incertae_sedis: false
+placement_note: ''
+authority: Bleeker 1858
+type_species: Siluranodon auritus
+type_species_note: The only valid species.
+summary: A schilbeid catfish of the Nile, Chad, Niger and Volta basins that filters small food.
+extant: true
+size:
+  length_m: [0.175, 0.175]
+  note: Greatest length (total length) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Siluranodon auritus
+  authority: (Geoffroy Saint-Hilaire 1809)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 4
+  gbif_key: 2341622
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-27: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e/vector.svg
+  png: https://images.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e/raster/512x217.png
+  page: https://www.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e
+  attribution: Maija Karala
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Hoplosternum littorale
+  matched: Siluriformes
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Golubtsov, A. S. 2004. Dentition in the African catfishes Andersonia (Amphiliidae) and Siluranodon (Schilbeidae)
+    previously considered toothless. Journal of Fish Biology 64(1): 146–158. doi:10.1111/j.1095-8649.2004.00291.x'
+- kind: literature
+  text: 'Ferraris, Carl J. Jr.; Miya, M; Azuma, Y; Nishida, M 2007. Checklist of catfishes, recent and fossil (Osteichthyes:
+    Siluriformes), and catalogue of siluriform primary types. Zootaxa 1418(1): 1–628. doi:10.11646/zootaxa.1418.1.1'
+- kind: database
+  text: Catalogue of Life, latest release — Siluranodon Bleeker, 1858 and its accepted living species (downloaded
+    2026-12-27).
+  url: https://www.catalogueoflife.org/data/taxon/KVT7D
+- kind: encyclopedia
+  text: Wikipedia contributors. “Siluranodon”. English Wikipedia, revision 1354738016.
+  url: https://en.wikipedia.org/w/index.php?title=Siluranodon&oldid=1354738016
+- kind: database
+  text: GBIF.org — occurrence records of Siluranodon per country (GBIF occurrence search, downloaded 2026-12-27).
+  url: https://www.gbif.org/species/2341622
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

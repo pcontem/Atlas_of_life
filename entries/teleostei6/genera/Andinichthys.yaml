@@ -1,0 +1,68 @@
+name: Andinichthys
+rank: genus
+parent: andinichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Gayet 1988
+type_species: Andinichthys bolivianensis
+type_species_note: The only valid species.
+summary: An early catfish from the end of the Cretaceous in Bolivia.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Andinichthys bolivianensis
+  authority: Gayet 1988
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: El Molino
+  group: Puca
+  members: [Lower]
+  country: Bolivia
+  regions: [Cochabamba]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: el-molino-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e/vector.svg
+  png: https://images.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e/raster/512x217.png
+  page: https://www.phylopic.org/images/5ea9815b-99cc-4741-98a1-37dbc05fd88e
+  attribution: Maija Karala
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Hoplosternum littorale
+  matched: Siluriformes
+  genus_level: false
+sources:
+- kind: literature
+  text: S. Bogan, F. L. Agnolin, and A. Scanferla. 2018. A new Andinichthyidae catfish (Ostariophysi, Siluriformes)
+    from the Paleogene of northwestern Argentina. Journal of Vertebrate Paleontology 38(3):e1449117
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Andinichthys (downloaded 2026-12-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Andinichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

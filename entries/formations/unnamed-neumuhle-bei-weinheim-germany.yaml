@@ -7,8 +7,10 @@ regions:
 - Alzey
 - Baden-Wurttemberg
 - Baden-Württemberg
+- Baden-Württemberg
 - Bavaria
 - Bayern
+- Lower Saxony,
 - Mainz
 - North Rhine-Westfalia
 - Rheinland-Pfalz
@@ -16,16 +18,16 @@ regions:
 - Sachsen-Anhalt
 - Saxony-Anhalt
 location:
-  lat: 49.552
+  lat: 49.55
   lng: 8.666
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
-  last_ma: 27.3
+  last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [sandstone]
-pbdb_collections: ['189577']
+environment: [marine indet., terrestrial indet.]
+lithology: [sandstone, not reported]
+pbdb_collections: ['189577', '280292']
 includes: []
 summary: ''
 paleoenvironment: ''

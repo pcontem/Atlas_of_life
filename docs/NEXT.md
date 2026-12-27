@@ -5,6 +5,21 @@
 
 
 
+# Teleostei VI — catfishes of the suborder Siluroidei (2026-12-27)
+
+Done: atlas.yml runs 68, 71, 73 and 74, 34 clade entries, 378 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
+present-day distribution filled from the harvested data. Placement in docs/TREE_REVIEW.md. Hangs from Siluriformes, a clade of Teleostei V, which must be merged first.
+
+Open:
+- Validity (M1): Selenaspis, Aspistor, Amissidens, Pelteobagrus, Coreobagrus, Chandramara, Euchiloglanis, Perrunichthys and Cephalosilurus are kept by PBDB or the Catalogue of Life but sunk by English Wikipedia; each has a note.
+- **Batrochoglanis**: the length in the Wikipedia article (80 cm) looks like a slip for 8 cm.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets (plants under Andersonia and Ariopsis, portraits under Arius, food, markets, eggs, maps and buildings taken out); drawings of
+  living fishes are filed as `life`: check them in the triage page.
+- Fossils with no agreed family stand in Siluroidei *incertae sedis*; some lack species, formations or exact ages.
+- **Hito**, **Balroglanis** and **Gnathobagrus** are accepted by the Catalogue of Life but doubtful or synonyms in GBIF: decide (M1). Hildadoras, Brachysynodontis, Hemisynodontis, Liauchenoglanis and Neotropius went to the excluded names.
+- The subfamilies of Heptapteridae and Ariidae are not used yet.
+- Clades marked DEF need a primary diagnosis.
+
 # Teleostei V — armoured, pencil and South American primitive catfishes (2026-12-27)
 
 Done: atlas.yml runs 67 and 70, 19 clade entries, 191 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
