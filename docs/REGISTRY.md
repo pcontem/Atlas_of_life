@@ -82,13 +82,13 @@ Content level: **full** = holotype, material and biology written from the source
 | Teleostei VI — catfishes of the suborder Siluroidei (`teleostei6`) | 2026-12-27 | 378 | 1 | 40 | 337 | 0 | 34 | 172 | 307 | 0 |
 | Teleostei VII — salmons, pikes, smelts, dragonfishes, lizardfishes and lanternfishes (`teleostei7`) | 2026-12-27 | 343 | 0 | 31 | 312 | 0 | 42 | 167 | 425 | 0 |
 | Teleostei X — seahorses, pipefishes, dragonets, goatfishes, tunas, mackerels and cutlassfishes (`teleostei10`) | 2026-12-28 | 299 | 0 | 0 | 299 | 0 | 34 | 133 | 162 | 1 |
-| Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes (`teleostei11`) | 2026-12-28 | 305 | 0 | 0 | 305 | 0 | 51 | 95 | 176 | 0 |
+| Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes (`teleostei11`) | 2026-12-28 | 305 | 0 | 0 | 305 | 0 | 51 | 95 | 176 | 1 |
 | Teleostei XII — mullets, damselfishes, dottybacks, clingfishes and blennies (`teleostei12`) | 2026-12-28 | 349 | 0 | 0 | 349 | 0 | 29 | 106 | 112 | 0 |
-| Teleostei XIII — cichlids, silversides, flyingfishes, killifishes and livebearers (`teleostei13`) | 2026-12-28 | 555 | 0 | 0 | 555 | 0 | 60 | 203 | 198 | 0 |
-| Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (`teleostei8`) | 2026-12-28 | 350 | 0 | 0 | 350 | 0 | 54 | 184 | 318 | 0 |
-| Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (`teleostei9`) | 2026-12-28 | 574 | 0 | 0 | 574 | 0 | 33 | 252 | 416 | 0 |
+| Teleostei XIII — cichlids, silversides, flyingfishes, killifishes and livebearers (`teleostei13`) | 2026-12-28 | 555 | 0 | 0 | 555 | 0 | 60 | 203 | 198 | 1 |
+| Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (`teleostei8`) | 2026-12-28 | 350 | 0 | 0 | 350 | 0 | 54 | 184 | 318 | 1 |
+| Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (`teleostei9`) | 2026-12-28 | 574 | 0 | 0 | 574 | 0 | 33 | 252 | 416 | 1 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
-| **Total** | | **24598** | **1499** | **889** | **22210** | **0** | **2318** | **11746** | **8513** | **14** |
+| **Total** | | **24598** | **1499** | **889** | **22210** | **0** | **2318** | **11746** | **8513** | **18** |
 
 ## NEXT
 
@@ -96,7 +96,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 8 | 14 |
+| Genera to write | 12 | 18 |
 | Thin drafts to rewrite | 871 | 22210 |
 | Partial entries to complete | 52 | 889 |
 | Images | 79 | 11746 |
@@ -122,6 +122,14 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Pseudoellimma
 - [ ] **`write-teleostei10-01`** — Write missing genera of Teleostei X — seahorses, pipefishes, dragonets, goatfishes, tunas, mackerels and cutlassfishes (1)
   Pseudohistiophorus
+- [ ] **`write-teleostei11-01`** — Write missing genera of Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes (1)
+  Platax
+- [ ] **`write-teleostei13-01`** — Write missing genera of Teleostei XIII — cichlids, silversides, flyingfishes, killifishes and livebearers (1)
+  Priscacara
+- [ ] **`write-teleostei8-01`** — Write missing genera of Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (1)
+  Plectroplites
+- [ ] **`write-teleostei9-01`** — Write missing genera of Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (1)
+  Xeneretmus
 
 ### 2. Thin drafts to rewrite
 
@@ -2671,7 +2679,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Polynemidarum | `teleostei11` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Scaldfish | `teleostei11` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Equula | `teleostei11` | other volume | Old name of ponyfishes (Leiognathidae), although PBDB files it in Carangidae; belongs to a later volume of percomorphs. |
-| Platax | `teleostei11` | other volume | Batfish of the family Ephippidae, although PBDB files it in Carangidae; belongs to a later volume of percomorphs. |
 | Unguitrema | `teleostei12` | no source | Clingfish genus accepted only by the GBIF backbone in the harvest; check its validity. |
 | Valamugil | `teleostei12` | no source | Old genus for mullets now in Crenimugil, Osteomugil and Moolgarda; only the GBIF backbone accepts it (no Catalogue of Life, PBDB or Wikipedia genus record). |
 | Blenniidarum | `teleostei12` | not a genus | Collective name for undetermined ear stones, not a genus. |
@@ -2688,7 +2695,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Grunion | `teleostei13` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Hemirhamphidarum | `teleostei13` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Polycentrus | `teleostei13` | other volume | South American leaffish (Polycentridae); has its entry in Teleostei XII. |
-| Priscacara | `teleostei13` | other volume | Extinct perch-like fish of the family Priscacaridae, not a cichlid; belongs to a later volume of percomorphs. |
 | Ellimichthys | `teleostei2` | misspelling | PBDB spelling of Ellimmichthys, a double-armoured herring. |
 | Catfish | `teleostei2` | not a genus | Vernacular name of the order Siluriformes. |
 | Coelogaster | `teleostei2` | replaced name | Name already in use; replaced by Eucoelogaster, which has an entry. |
@@ -2744,8 +2750,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Stephanoberycoidei | `teleostei8` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Trachichthyidarum | `teleostei8` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Zeiformorum | `teleostei8` | not a genus | Collective name for undetermined ear stones, not a genus. |
-| Mesetaichthys | `teleostei8` | other volume | An early notothenioid according to English Wikipedia (Merlucciidae); belongs to a later volume of percomorphs. |
-| Plectroplites | `teleostei8` | other volume | Named for an Australian freshwater perch (Percichthyidae), although PBDB files it in Holocentridae; belongs to a later volume of percomorphs. |
 | Glyptorhynchus | `teleostei8` | replaced name | Beaks of billfish relatives, renamed Aglyptorhynchus because the name was in use; belongs to a later volume of percomorphs. |
 | Microcentrum | `teleostei8` | replaced name | Name in use for katydids; its species melitense stands in Africentrum, which has an entry. |
 | Bellotia | `teleostei9` | misspelling | Spelling of Bellottia, which has an entry. |
@@ -2755,7 +2759,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Lepophidiinorum | `teleostei9` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Serranidarum | `teleostei9` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Sirembinorum | `teleostei9` | not a genus | Collective name for undetermined ear stones, not a genus. |
-| Xeneretmus | `teleostei9` | other volume | Poacher (Agonidae); belongs to a later volume of percomorphs. |
 | Typhlias | `teleostei9` | replaced name | Name of 1938 already in use for another animal; replaced by Typhliasina, which has an entry. The Catalogue of Life still lists Typhlias. |
 | Amblypus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Ancyropus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
