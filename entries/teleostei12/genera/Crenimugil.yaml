@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, EG, FJ, FR, HK, ID, IL, IN, JP, MU, MV, MZ, NC, PF, RE, SA, SC, TW, UM, WF, YE, YT, ZA]
+  introduced: []
+  records: 947
+  gbif_key: 2401006
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -92,6 +102,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Moolgarda”. English Wikipedia, revision 1370489436.
   url: https://en.wikipedia.org/w/index.php?title=Moolgarda&oldid=1370489436
+- kind: database
+  text: GBIF.org — occurrence records of Crenimugil per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2401006
 curation:
   status: draft
   origin: ai-draft

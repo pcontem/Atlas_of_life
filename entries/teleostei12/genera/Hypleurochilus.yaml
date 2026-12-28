@@ -86,6 +86,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BL, BM, BQ, BR, FR, GP, MQ, MR, PR, PT, US]
+  introduced: []
+  records: 1056
+  gbif_key: 2395689
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -158,6 +168,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hypleurochilus”. English Wikipedia, revision 1362847224.
   url: https://en.wikipedia.org/w/index.php?title=Hypleurochilus&oldid=1362847224
+- kind: database
+  text: GBIF.org — occurrence records of Hypleurochilus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2395689
 curation:
   status: draft
   origin: ai-draft

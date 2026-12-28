@@ -41,6 +41,16 @@ formations:
   occurrences: 1
   ma: [2.58, 3.6]
   id: unnamed-amnissos-greece
+distribution:
+  summary: ''
+  countries: [CH, ES, FR, GR, HR, IL, IT, ME, MT, PT, RU, TR, UA]
+  introduced: []
+  records: 17124
+  gbif_key: 2395308
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -124,6 +134,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Salaria”. English Wikipedia, revision 1368194008.
   url: https://en.wikipedia.org/w/index.php?title=Salaria&oldid=1368194008
+- kind: database
+  text: GBIF.org — occurrence records of Salaria per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2395308
 curation:
   status: draft
   origin: ai-draft

@@ -164,6 +164,17 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AS, AU, CC, CK, CX, EG, FJ, FM, GU, ID, JP, KI, MH, MP, MV, MY, NC, NU, PF, PG, PH, PW, SB, TL, TV,
+    TW, UM, US, VU]
+  introduced: []
+  records: 1196
+  gbif_key: 2398614
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -236,6 +247,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Pycnochromis”. English Wikipedia, revision 1362684436.
   url: https://en.wikipedia.org/w/index.php?title=Pycnochromis&oldid=1362684436
+- kind: database
+  text: GBIF.org — occurrence records of Pycnochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2398614
 curation:
   status: draft
   origin: ai-draft

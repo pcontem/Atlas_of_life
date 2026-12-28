@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [CX, FJ, ID, JP, PH]
+  introduced: []
+  records: 212
+  gbif_key: 2395581
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -62,6 +72,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Nannosalarias nativitatis”. English Wikipedia, revision 1314557036.
   url: https://en.wikipedia.org/w/index.php?title=Nannosalarias_nativitatis&oldid=1314557036
+- kind: database
+  text: GBIF.org — occurrence records of Nannosalarias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2395581
 curation:
   status: draft
   origin: ai-draft

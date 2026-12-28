@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [US]
+  introduced: []
+  records: 81590
+  gbif_key: 2389309
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -61,6 +71,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Rainbow surfperch”. English Wikipedia, revision 1358274658.
   url: https://en.wikipedia.org/w/index.php?title=Rainbow_surfperch&oldid=1358274658
+- kind: database
+  text: GBIF.org — occurrence records of Hypsurus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2389309
 curation:
   status: draft
   origin: ai-draft

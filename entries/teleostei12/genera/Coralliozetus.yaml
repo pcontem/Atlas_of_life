@@ -62,6 +62,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BL, CR, GP, MQ, MX, PA]
+  introduced: []
+  records: 435
+  gbif_key: 2381458
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -125,6 +135,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Coralliozetus”. English Wikipedia, revision 1366335612.
   url: https://en.wikipedia.org/w/index.php?title=Coralliozetus&oldid=1366335612
+- kind: database
+  text: GBIF.org — occurrence records of Coralliozetus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2381458
 curation:
   status: draft
   origin: ai-draft

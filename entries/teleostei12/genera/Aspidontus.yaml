@@ -32,6 +32,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AS, AU, EG, FJ, GU, HK, ID, IL, JP, KE, KI, MH, MP, MV, MY, MZ, NC, PF, PG, PH, PW, RE, SB, SC, TF,
+    TO, TW, VU, WF, YE, YT]
+  introduced: []
+  records: 990
+  gbif_key: 2395711
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -104,6 +115,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aspidontus”. English Wikipedia, revision 1375600092.
   url: https://en.wikipedia.org/w/index.php?title=Aspidontus&oldid=1375600092
+- kind: database
+  text: GBIF.org — occurrence records of Aspidontus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2395711
 curation:
   status: draft
   origin: ai-draft

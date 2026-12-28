@@ -200,6 +200,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AS, AU, BQ, BR, BS, BZ, CO, CR, EC, FJ, GP, GU, HN, JM, JP, KY, MP, MQ, MX, NC, PA, PF, PR, RE, SH,
+    TO, UM, US, VI]
+  introduced: []
+  records: 257519
+  gbif_key: 2398767
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -281,6 +292,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Stegastes”. English Wikipedia, revision 1300183719.
   url: https://en.wikipedia.org/w/index.php?title=Stegastes&oldid=1300183719
+- kind: database
+  text: GBIF.org — occurrence records of Stegastes per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2398767
 curation:
   status: draft
   origin: ai-draft

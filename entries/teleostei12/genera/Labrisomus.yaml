@@ -104,6 +104,16 @@ formations:
   occurrences: 1
   ma: [41.03, 48.07]
   id: piney-point-united-states
+distribution:
+  summary: ''
+  countries: [BL, BM, BR, CL, CO, CV, ES, GP, JM, MQ, MX, PE, PR, US, VI]
+  introduced: []
+  records: 12319
+  gbif_key: 2389643
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -182,6 +192,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Labrisomus”. English Wikipedia, revision 1367802598.
   url: https://en.wikipedia.org/w/index.php?title=Labrisomus&oldid=1367802598
+- kind: database
+  text: GBIF.org — occurrence records of Labrisomus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2389643
 curation:
   status: draft
   origin: ai-draft

@@ -98,6 +98,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, CN, EG, FJ, GU, ID, JP, MH, MP, MV, MY, NC, PF, PG, PH, PW, SA, SB, SC, TF, TH, TL, TO, TW, US,
+    VN, VU, WS, YE]
+  introduced: []
+  records: 2997
+  gbif_key: 2396089
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -169,6 +180,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Salarias”. English Wikipedia, revision 1155263000.
   url: https://en.wikipedia.org/w/index.php?title=Salarias&oldid=1155263000
+- kind: database
+  text: GBIF.org — occurrence records of Salarias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2396089
 curation:
   status: draft
   origin: ai-draft
