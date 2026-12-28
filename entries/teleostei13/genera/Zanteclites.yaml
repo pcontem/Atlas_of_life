@@ -1,0 +1,77 @@
+name: Zanteclites
+rank: genus
+parent: atherinopsidae
+incertae_sedis: true
+placement_note: PBDB gives the family only.
+authority: Jordan and Gilbert 1919
+type_species: Zanteclites hubbsi
+type_species_note: The only valid species.
+summary: Late Miocene silverside from the Monterey region of California.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Miocene
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Zanteclites hubbsi
+  authority: Jordan and Gilbert 1919
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Miocene
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Miocene
+  occurrences: 2
+  ma: [5.333, 23.04]
+  id: monterey-united-states
+- formation: Puente
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: puente-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e31c12d-1c23-4a64-bcc6-0730ab6d0617/vector.svg
+  png: https://images.phylopic.org/images/4e31c12d-1c23-4a64-bcc6-0730ab6d0617/raster/512x132.png
+  page: https://www.phylopic.org/images/4e31c12d-1c23-4a64-bcc6-0730ab6d0617
+  attribution: Lily Hughes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Odontesthes
+  matched: Atherinopsidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. S. Jordan and J. Z. Gilbert. 1919. Fossil Fishes of the Miocene (Monterey) Formations. Leland Stanford
+    Junior University Publications, University Series
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Zanteclites (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zanteclites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

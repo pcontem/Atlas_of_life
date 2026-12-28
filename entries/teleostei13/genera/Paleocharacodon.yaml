@@ -1,0 +1,68 @@
+name: Paleocharacodon
+rank: genus
+parent: goodeinae
+incertae_sedis: false
+placement_note: ''
+authority: Caballero-Viñas et al. 2023
+type_species: Paleocharacodon guzmanae
+type_species_note: The only valid species.
+summary: Pliocene splitfin from Hidalgo, Mexico, similar to Characodon.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 2.58
+  early_interval: Pliocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Paleocharacodon guzmanae
+  authority: Caballero-Viñas et al. 2023
+  first_ma: 5.333
+  last_ma: 2.58
+  interval: Pliocene
+  reference: original description
+formations:
+- formation: Atotonilco el Grande
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Hidalgo]
+  interval: Pliocene
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: atotonilco-el-grande-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1b5ad11e-b5a6-4efd-8a21-d035714d9239/vector.svg
+  png: https://images.phylopic.org/images/1b5ad11e-b5a6-4efd-8a21-d035714d9239/raster/512x261.png
+  page: https://www.phylopic.org/images/1b5ad11e-b5a6-4efd-8a21-d035714d9239
+  attribution: seung9park
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Xiphophorus
+  matched: Cyprinodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. Caballero-Viñas, J. Alvarado-Ortega, and K. Magno Cantalice Severiano. 2023. A Pliocene goodeid fish
+    of the Paleolake Amajac, Sanctórum, Hidalgo, Mexico. Palaeontologia Electronica 26(2)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paleocharacodon (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paleocharacodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

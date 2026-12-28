@@ -1,0 +1,90 @@
+name: Heterochromis
+rank: genus
+parent: pseudocrenilabrinae
+incertae_sedis: false
+placement_note: ''
+authority: Regan 1922
+type_species: Heterochromis multidens
+type_species_note: The only valid species.
+summary: Congo cichlid with one species, the sister of all other African cichlids.
+extant: true
+size:
+  length_m: [0.295, 0.295]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Heterochromis multidens
+  authority: (Pellegrin 1900)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2370093
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Heterochromis multidens 14592159.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/42/Heterochromis_multidens_14592159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Heterochromis_multidens_14592159.jpg
+  artist: John P. Friel Ph.D.
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2002-08-10'
+  caption: Heterochromis multidens 14592159
+  width: 1280
+  height: 960
+  review: unreviewed
+  local: img/gallery/Heterochromis_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5/vector.svg
+  png: https://images.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5/raster/512x290.png
+  page: https://www.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5
+  attribution: Milton Tan
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Oreochromis niloticus
+  matched: Cichlidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'Keck, Benjamin P.; Hulsey, C. Darrin 2014. Continental monophyly of cichlid fishes and the phylogenetic
+    position of Heterochromis multidens. Molecular Phylogenetics and Evolution 73: 53–59. doi:10.1016/j.ympev.2014.01.011'
+- kind: database
+  text: Catalogue of Life, latest release — Heterochromis Regan, 1922 and its accepted living species (downloaded
+    2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVBRY
+- kind: encyclopedia
+  text: Wikipedia contributors. “Heterochromis”. English Wikipedia, revision 1345031944.
+  url: https://en.wikipedia.org/w/index.php?title=Heterochromis&oldid=1345031944
+- kind: database
+  text: GBIF.org — occurrence records of Heterochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370093
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

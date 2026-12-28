@@ -1,0 +1,74 @@
+name: Cheilochromis
+rank: genus
+parent: haplochromini
+incertae_sedis: false
+placement_note: ''
+authority: Eccles & Trewavas 1989
+type_species: Cheilochromis euchilus
+type_species_note: The only valid species.
+summary: Big-lipped Lake Malawi cichlid that sucks prey from cracks.
+extant: true
+size:
+  length_m: [0.35, 0.35]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Cheilochromis euchilus
+  authority: (Trewavas 1935)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 3
+  gbif_key: 2370357
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5/vector.svg
+  png: https://images.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5/raster/512x290.png
+  page: https://www.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5
+  attribution: Milton Tan
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Oreochromis niloticus
+  matched: Cichlidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Cheilochromis Eccles & Trewavas, 1989 and its accepted living species
+    (downloaded 2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KV5JH
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cheilochromis”. English Wikipedia, revision 1362668871.
+  url: https://en.wikipedia.org/w/index.php?title=Cheilochromis&oldid=1362668871
+- kind: database
+  text: GBIF.org — occurrence records of Cheilochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370357
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

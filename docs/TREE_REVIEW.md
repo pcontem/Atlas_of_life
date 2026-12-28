@@ -1675,3 +1675,13 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Blennioidei**: the six families of true blennies. *Clinus* and *Tripterygion*, filed in Blenniidae by PBDB, stand in the families named after them. Blenniidae: Blenniinae and Salariinae, as in the cited revisions.
 - **Gobiesocidae** has no subfamilies here: nine were proposed in 2020, but the harvested sources do not list their genera.
 - *Pelecorapis* and *Syllaemus*, Cretaceous fishes PBDB files in Mugilidae, are synonyms of *Apsopelix* (Actinopterygii II) and went to its excluded names.
+
+## 2026-12-28 — Teleostei XIII
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Cichliformes** (Cichlidae and *Pholidichthys*) and **Atherinomorpha** hang from Ovalentaria (Teleostei XII).
+- **Cichlidae**: four subfamilies. **Cichlinae** with four tribes; *Cichla*, *Astronotus* and *Retroculus*, each alone in its tribe, stand directly in it. **Pseudocrenilabrinae** with the tribes that hold two genera or more; *Heterochromis*, *Tylochromis*, *Etia*, *Coptodon*, *Heterotilapia*, *Coelotilapia*, *Gobiocichla*, *Boulengerochromis*, *Benthochromis* and *Cyphotilapia* stand directly in it (M6). The old Tilapiini are split as in the revision of 2013. Tropheini is nested in Haplochromini.
+- *Trematocara* stands in Bathybatini and *Greenwoodochromis* in Limnochromini; some authors give each its own tribe. *Pelmatochromis* and *Trematochromis* are *incertae sedis* in Chromidotilapiini and Haplochromini.
+- Fossil cichlids: *Proterocara* and *Palaeocichla* in Cichlinae, *Tugenchromis* in Pseudocrenilabrinae, *Oreochromimos* in Oreochromini, *Warilochromis* in Haplochromini.
+- **Atheriniformes**: seven families; *Iso*, *Notocheirus*, *Atherion* and *Dentatherina* directly in the order. **Beloniformes**: Hemiramphidae is kept in its usual sense although flyingfishes arose among halfbeaks. The fossils of the PBDB family Cobitopsidae stand in the order *incertae sedis*.
+- **Cyprinodontiformes**: the families hang directly from the order. Procatopodidae, Aphaniidae, Pantanodontidae and Valenciidae are families of their own; *Orestias* and *Pseudorestias* stay in Cyprinodontidae *incertae sedis*, because a family Orestiidae is under discussion. *Aplocheilus* (Cyprinodontidae in PBDB) stands in Aplocheilidae and *Rivulus* in Rivulidae.
+- *Priscacara*, which PBDB files in Cichliformes, is left to the volume of the perch-like fishes.
