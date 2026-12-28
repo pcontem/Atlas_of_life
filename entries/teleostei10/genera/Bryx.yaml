@@ -73,6 +73,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, BZ, GP, MQ, PA, US, VE, VI]
+  introduced: []
+  records: 73
+  gbif_key: 2332868
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -103,8 +113,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'R. A. Fritzsche. 1980. Revision of the eastern Pacific Syngnathidae (Pisces: Syngnathiformes), including both recent
-    and fossil forms. Proceedings of the California Academy of Sciences 42(6):181-227'
+  text: 'R. A. Fritzsche. 1980. Revision of the eastern Pacific Syngnathidae (Pisces: Syngnathiformes), including
+    both recent and fossil forms. Proceedings of the California Academy of Sciences 42(6):181-227'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bryx (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bryx
@@ -114,6 +124,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Bryx”. English Wikipedia, revision 1363066141.
   url: https://en.wikipedia.org/w/index.php?title=Bryx&oldid=1363066141
+- kind: database
+  text: GBIF.org — occurrence records of Bryx per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2332868
 curation:
   status: draft
   origin: ai-draft

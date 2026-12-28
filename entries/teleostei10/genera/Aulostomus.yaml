@@ -53,24 +53,102 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Adygeia
+  regions: [Adygeia]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-belaya-river-upstream-of-abadzekhskaya-russia
+distribution:
+  summary: ''
+  countries:
+  - AI
+  - AS
+  - AU
+  - AW
+  - BB
+  - BL
+  - BM
+  - BQ
+  - BR
+  - BS
+  - BZ
+  - CK
+  - CO
+  - CR
+  - CU
+  - CV
+  - CW
+  - CX
+  - DM
+  - DO
+  - EC
+  - ES
+  - FJ
+  - GD
+  - GP
+  - GU
+  - HN
+  - ID
+  - JM
+  - JP
+  - KE
+  - KN
+  - KY
+  - LC
+  - MF
+  - MG
+  - MP
+  - MQ
+  - MU
+  - MV
+  - MX
+  - MY
+  - MZ
+  - NC
+  - PA
+  - PF
+  - PG
+  - PH
+  - PR
+  - PT
+  - RE
+  - SB
+  - SC
+  - SH
+  - SX
+  - TC
+  - TH
+  - TL
+  - TO
+  - TT
+  - TW
+  - TZ
+  - UM
+  - US
+  - VC
+  - VE
+  - VG
+  - VI
+  - VN
+  - VU
+  - YT
+  - ZA
+  introduced: []
+  records: 17740
+  gbif_key: 2332594
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -149,16 +227,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aulostomus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aulostomus
 - kind: database
-  text: Catalogue of Life, latest release — Aulostomus Lacepède, 1803 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Aulostomus Lacepède, 1803 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTZ2N
 - kind: encyclopedia
   text: Wikipedia contributors. “Trumpetfish”. English Wikipedia, revision 1346795293.
   url: https://en.wikipedia.org/w/index.php?title=Trumpetfish&oldid=1346795293
+- kind: database
+  text: GBIF.org — occurrence records of Aulostomus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2332594
 curation:
   status: draft
   origin: ai-draft

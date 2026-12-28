@@ -68,9 +68,18 @@ formations:
   regions: []
   interval: Burdigalian–Langhian
   occurrences: 2
-  ma:
-  - 13.82
-  - 20.45
+  ma: [13.82, 20.45]
+  id: [unnamed-jean-tic-france, unnamed-saubriges-paleocanyon-langhian-france]
+distribution:
+  summary: ''
+  countries: [AR, AU, BJ, CA, CD, CG, CI, CM, GA, GH, GN, GQ, GW, IE, JP, LR, NC, NG, NZ, SL, TG, US]
+  introduced: []
+  records: 4487
+  gbif_key: 2398142
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -221,16 +230,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hyperoglyphe (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hyperoglyphe
 - kind: database
-  text: Catalogue of Life, latest release — Hyperoglyphe Günther, 1859 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Hyperoglyphe Günther, 1859 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVHDH
 - kind: encyclopedia
   text: Wikipedia contributors. “Hyperoglyphe”. English Wikipedia, revision 1345029580.
   url: https://en.wikipedia.org/w/index.php?title=Hyperoglyphe&oldid=1345029580
+- kind: database
+  text: GBIF.org — occurrence records of Hyperoglyphe per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2398142
 curation:
   status: draft
   origin: ai-draft

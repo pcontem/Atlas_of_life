@@ -47,24 +47,20 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 3
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Romania
-  regions:
-  - Harghita
+  regions: [Harghita]
   interval: Cretaceous–Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 143.1
+  ma: [0.0117, 143.1]
+  id: unnamed-carpathians-romania
 - formation: Unnamed unit
   group: ''
   members: []
@@ -72,9 +68,18 @@ formations:
   regions: []
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-androlikou-cyprus
+distribution:
+  summary: ''
+  countries: [AU, EG, ID, JP, KE, MG, MY, MZ, NC, PG, PH, PW, SB, SC, SG, TH, TW, TZ, VN, ZA]
+  introduced: []
+  records: 840
+  gbif_key: 8041936
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -158,9 +163,10 @@ images:
   file: Aeoliscus strigatus.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/1/12/Aeoliscus_strigatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Aeoliscus_strigatus.jpg
-  artist: This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are
-    free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the
-    licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture.
+  artist: This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below.
+    You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow
+    the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your
+    use of this picture.
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   date: '2009-02-14'
@@ -215,16 +221,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aeoliscus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aeoliscus
 - kind: database
-  text: Catalogue of Life, latest release — Aeoliscus Jordan & Starks, 1902 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Aeoliscus Jordan & Starks, 1902 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTWRF
 - kind: encyclopedia
   text: Wikipedia contributors. “Aeoliscus”. English Wikipedia, revision 1386254589.
   url: https://en.wikipedia.org/w/index.php?title=Aeoliscus&oldid=1386254589
+- kind: database
+  text: GBIF.org — occurrence records of Aeoliscus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/8041936
 curation:
   status: draft
   origin: ai-draft

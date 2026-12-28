@@ -50,9 +50,18 @@ formations:
   regions: []
   interval: Zanclean–Gelasian
   occurrences: 2
-  ma:
-  - 1.8
-  - 5.333
+  ma: [1.8, 5.333]
+  id: unnamed-poggio-berni-italy
+distribution:
+  summary: ''
+  countries: [AU, JP, MX, NZ, US]
+  introduced: []
+  records: 1619
+  gbif_key: 2380540
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -83,16 +92,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tetragonurus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tetragonurus
 - kind: database
-  text: Catalogue of Life, latest release — Tetragonurus Risso, 1810 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Tetragonurus Risso, 1810 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVV7F
 - kind: encyclopedia
   text: Wikipedia contributors. “Squaretail”. English Wikipedia, revision 1256173347.
   url: https://en.wikipedia.org/w/index.php?title=Squaretail&oldid=1256173347
+- kind: database
+  text: GBIF.org — occurrence records of Tetragonurus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2380540
 curation:
   status: draft
   origin: ai-draft

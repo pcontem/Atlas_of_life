@@ -35,35 +35,74 @@ formations:
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Zanclean
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: yorktown-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-curracurrang-1-rockshelter-australia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Portugal
-  regions:
-  - Faro
+  regions: [Faro]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-silves-portugal
+distribution:
+  summary: ''
+  countries:
+  - AL
+  - AR
+  - AU
+  - BJ
+  - BR
+  - CA
+  - CD
+  - CG
+  - CI
+  - CM
+  - CO
+  - ES
+  - FR
+  - GA
+  - GH
+  - GN
+  - GQ
+  - GR
+  - GW
+  - HR
+  - IL
+  - IT
+  - LR
+  - MR
+  - MZ
+  - NA
+  - NG
+  - PT
+  - RU
+  - SL
+  - TG
+  - TR
+  - UA
+  - US
+  - ZA
+  introduced: []
+  records: 9657
+  gbif_key: 2369654
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -166,17 +205,22 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: R. W. Purdy, V. P. Schneider, S. P. Applegate, J. H. McLellan, R. L. Meyer, and B. H. Slaughter. 2001. The Neogene
-    sharks, rays, and bony fishes from Lee Creek Mine, Aurora, North Carolina. Smithsonian Contributions to Paleobiology 90:71-202
+  text: R. W. Purdy, V. P. Schneider, S. P. Applegate, J. H. McLellan, R. L. Meyer, and B. H. Slaughter. 2001. The
+    Neogene sharks, rays, and bony fishes from Lee Creek Mine, Aurora, North Carolina. Smithsonian Contributions
+    to Paleobiology 90:71-202
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pomatomus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pomatomus
 - kind: database
-  text: Catalogue of Life, latest release — Pomatomus Lacepède, 1802 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Pomatomus Lacepède, 1802 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVP6Q
 - kind: encyclopedia
   text: Wikipedia contributors. “Bluefish”. English Wikipedia, revision 1391201041.
   url: https://en.wikipedia.org/w/index.php?title=Bluefish&oldid=1391201041
+- kind: database
+  text: GBIF.org — occurrence records of Pomatomus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369654
 curation:
   status: draft
   origin: ai-draft

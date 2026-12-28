@@ -8,9 +8,7 @@ type_species: Euzaphleges longurio
 type_species_note: The only valid species.
 summary: The type genus of its family, a mackerel-like hunter of the late Miocene seas of California.
 size:
-  length_m:
-  - 0.65
-  - 0.65
+  length_m: [0.65, 0.65]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 0
@@ -36,13 +34,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: monterey-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -73,8 +69,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California: A
-    systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
+  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California:
+    A systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Euzaphleges (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Euzaphleges

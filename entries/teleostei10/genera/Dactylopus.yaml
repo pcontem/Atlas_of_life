@@ -37,6 +37,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, HK, ID, JP, MY, PH, PW, SG, TW]
+  introduced: []
+  records: 789
+  gbif_key: 2386593
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -84,8 +94,8 @@ images:
   file: Dactylopus dactylopus by Vincent C Chen.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Dactylopus_dactylopus_by_Vincent_C_Chen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Dactylopus_dactylopus_by_Vincent_C_Chen.jpg
-  artist: '"Vincent C. Chen is a Taiwanese recreational diver and free diver who dedicate to underwater photography and the
-    marine lives protection. He is also one of the contributors to EZDive magazine since 2008."'
+  artist: '"Vincent C. Chen is a Taiwanese recreational diver and free diver who dedicate to underwater photography
+    and the marine lives protection. He is also one of the contributors to EZDive magazine since 2008."'
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   date: '2010-09-11'
@@ -241,6 +251,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Dactylopus”. English Wikipedia, revision 1367802387.
   url: https://en.wikipedia.org/w/index.php?title=Dactylopus&oldid=1367802387
+- kind: database
+  text: GBIF.org — occurrence records of Dactylopus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2386593
 curation:
   status: draft
   origin: ai-draft

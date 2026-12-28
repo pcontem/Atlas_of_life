@@ -85,44 +85,38 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 6
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id:
+  - unnamed-cozla-romania
+  - unnamed-pietricica-romania
+  - unnamed-suslanesti-romania
 - formation: Menilite
   group: ''
-  members:
-  - Dynów
-  - Dynów
+  members: [Dynów, Dynów]
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Rupelian
   occurrences: 3
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: menilite-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: unnamed-paraskevi-greece
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Dabakhana Svita
   group: ''
   members: []
@@ -130,31 +124,26 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: dabakhana-svita-georgia
 - formation: Glarner Schiefer
   group: ''
   members: []
   country: Switzerland
-  regions:
-  - Glarus
+  regions: [Glarus]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: glarner-schiefer-switzerland
 - formation: Khadum
   group: ''
   members: []
   country: Russia
-  regions:
-  - Adygeia
+  regions: [Adygeia]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: khadum-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -162,54 +151,44 @@ formations:
   regions: []
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: unnamed-apsheron-peninsula-baku-region-azerbaijan
 - formation: Menelite
   group: ''
-  members:
-  - Rudawka Tractionite
+  members: [Rudawka Tractionite]
   country: Poland
-  regions:
-  - Subcarpathian Voivodeship
+  regions: [Subcarpathian Voivodeship]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: menelite-poland
 - formation: Chiusole
   group: ''
   members: []
   country: Italy
-  regions:
-  - Verona
+  regions: [Verona]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: chiusole-italy
 - formation: Makrilia
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: makrilia-greece
 - formation: Zdanice-Hustopece
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: zdanice-hustopece-czech-republic
 - formation: Pshekha Horizon
   group: ''
   members: []
@@ -217,9 +196,8 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: pshekha-horizon-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -238,20 +216,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: K. A. Monsch and A. F. Bannikov. 2011. New taxonomic synopses and revision of the scombroid fishes (Scombroidei, Perciformes),
-    including billfishes, from the Cenozoic of territories of the former USSR. Earth and Environmental Science Transactions
-    of the Royal Society of Edinburgh 102(4):253-300
+  text: K. A. Monsch and A. F. Bannikov. 2011. New taxonomic synopses and revision of the scombroid fishes (Scombroidei,
+    Perciformes), including billfishes, from the Cenozoic of territories of the former USSR. Earth and Environmental
+    Science Transactions of the Royal Society of Edinburgh 102(4):253-300
 - kind: literature
-  text: 'Calzoni, Pietro; Giusberti, Luca; Fornaciari, Eliana; Luciani, Valeria; Boscolo-Galazzo, Flavia; Bernardi, Massimo;
-    Tomasoni, Riccardo; Carnevale, Giorgio 2026. The Ypresian ichthyofauna of the Monte Solane Lagerstätte (Verona, northern
-    Italy): A deep dive into the western Tethys early Eocene mesopelagic setting. PLOS ONE 21(3). doi:10.1371/journal.pone.0338490'
+  text: 'Calzoni, Pietro; Giusberti, Luca; Fornaciari, Eliana; Luciani, Valeria; Boscolo-Galazzo, Flavia; Bernardi,
+    Massimo; Tomasoni, Riccardo; Carnevale, Giorgio 2026. The Ypresian ichthyofauna of the Monte Solane Lagerstätte
+    (Verona, northern Italy): A deep dive into the western Tethys early Eocene mesopelagic setting. PLOS ONE 21(3).
+    doi:10.1371/journal.pone.0338490'
 - kind: literature
   text: 'Přikryl, T.; Novosad, B. 2009. Direct evidence of cannibalism in the Oligocene cutlassfish Anenchelum glarisianum
     Blainville, 1818 (Perciformes: Trichiuridae). Bulletin of Geosciences: 569–572. doi:10.3140/bull.geosci.1114'
 - kind: literature
-  text: 'Mironenko, Aleksandr A.; Boiko, Maxim S.; Bannikov, Alexandre F.; Arkhipkin, Alexander I.; Bizikov, Viacheslav A.;
-    Košťák, Martin 2021. First discovery of the soft-body imprint of an Oligocene fossil squid indicates its piscivorous diet.
-    Lethaia 54(5): 793–805. doi:10.1111/let.12440'
+  text: 'Mironenko, Aleksandr A.; Boiko, Maxim S.; Bannikov, Alexandre F.; Arkhipkin, Alexander I.; Bizikov, Viacheslav
+    A.; Košťák, Martin 2021. First discovery of the soft-body imprint of an Oligocene fossil squid indicates its
+    piscivorous diet. Lethaia 54(5): 793–805. doi:10.1111/let.12440'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Anenchelum (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anenchelum

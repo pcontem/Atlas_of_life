@@ -41,83 +41,65 @@ formations:
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Zanclean
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: yorktown-united-states
 - formation: Nanjemoy
   group: ''
-  members:
-  - Potapaco
+  members: [Potapaco]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
 - formation: Rosarito Beach
   group: ''
-  members:
-  - Los Indios
+  members: [Los Indios]
   country: Mexico
-  regions:
-  - Baja California
+  regions: [Baja California]
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: rosarito-beach-mexico
 - formation: Castillo
   group: ''
   members: []
   country: Venezuela
-  regions:
-  - Lara
+  regions: [Lara]
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: castillo-venezuela
 - formation: Calvert
   group: Chesapeake
-  members:
-  - Plum Point
+  members: [Plum Point]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Serravallian
   occurrences: 1
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: calvert-united-states
 - formation: Eastover
   group: Chesapeake
-  members:
-  - Claremont Manor
+  members: [Claremont Manor]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: eastover-united-states
 - formation: Berchem
   group: ''
-  members:
-  - Kiel Sand
+  members: [Kiel Sand]
   country: Belgium
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: berchem-belgium
 - formation: London Clay
   group: Thames
   members: []
@@ -125,31 +107,37 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Catahoula
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: catahoula-united-states
 - formation: Pietra Leccese
   group: ''
   members: []
   country: Italy
-  regions:
-  - Apulia
+  regions: [Apulia]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: pietra-leccese-italy
+distribution:
+  summary: ''
+  countries: [AU, BR, BS, CI, CO, CU, CV, ES, FO, GB, GH, GQ, HT, IO, JP, LR, MG, MU, MX, PR, SB, SC, US, VE, VI,
+    YT]
+  introduced: []
+  records: 26315
+  gbif_key: 2374068
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -216,17 +204,22 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: R. W. Purdy, V. P. Schneider, S. P. Applegate, J. H. McLellan, R. L. Meyer, and B. H. Slaughter. 2001. The Neogene
-    sharks, rays, and bony fishes from Lee Creek Mine, Aurora, North Carolina. Smithsonian Contributions to Paleobiology 90:71-202
+  text: R. W. Purdy, V. P. Schneider, S. P. Applegate, J. H. McLellan, R. L. Meyer, and B. H. Slaughter. 2001. The
+    Neogene sharks, rays, and bony fishes from Lee Creek Mine, Aurora, North Carolina. Smithsonian Contributions
+    to Paleobiology 90:71-202
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Acanthocybium (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acanthocybium
 - kind: database
-  text: Catalogue of Life, latest release — Acanthocybium Gill, 1862 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Acanthocybium Gill, 1862 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTZPF
 - kind: encyclopedia
   text: Wikipedia contributors. “Wahoo”. English Wikipedia, revision 1378914785.
   url: https://en.wikipedia.org/w/index.php?title=Wahoo&oldid=1378914785
+- kind: database
+  text: GBIF.org — occurrence records of Acanthocybium per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2374068
 curation:
   status: draft
   origin: ai-draft

@@ -61,6 +61,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, CN, JP, MZ, NZ, TW]
+  introduced: []
+  records: 724
+  gbif_key: 2398095
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -81,16 +91,16 @@ images:
   height: 2740
   review: unreviewed
 - kind: life
-  file: Naturalis Biodiversity Center - RMNH.ART.570 - Psenopsis anomala (Temminck and Schlegel) - Kawahara Keiga - 1823 -
-    1829 - Siebold Collection - pencil drawing - water colour.jpeg
+  file: Naturalis Biodiversity Center - RMNH.ART.570 - Psenopsis anomala (Temminck and Schlegel) - Kawahara Keiga
+    - 1823 - 1829 - Siebold Collection - pencil drawing - water colour.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Naturalis_Biodiversity_Center_-_RMNH.ART.570_-_Psenopsis_anomala_%28Temminck_and_Schlegel%29_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg/960px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.570_-_Psenopsis_anomala_(Temminck_and_Schlegel)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg
   artist: (Temminck and Schlegel)
   license: Public domain
   license_url: ''
   date: ''
-  caption: Naturalis Biodiversity Center - RMNH.ART.570 - Psenopsis anomala (Temminck and Schlegel) - Kawahara Keiga - 1823
-    - 1829 - Siebold Collection
+  caption: Naturalis Biodiversity Center - RMNH.ART.570 - Psenopsis anomala (Temminck and Schlegel) - Kawahara Keiga
+    - 1823 - 1829 - Siebold Collection
   width: 1920
   height: 1636
   review: unreviewed
@@ -110,6 +120,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Psenopsis”. English Wikipedia, revision 1386250427.
   url: https://en.wikipedia.org/w/index.php?title=Psenopsis&oldid=1386250427
+- kind: database
+  text: GBIF.org — occurrence records of Psenopsis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2398095
 curation:
   status: draft
   origin: ai-draft

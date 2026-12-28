@@ -67,6 +67,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, EG, FJ, HK, ID, IL, JP, KE, MG, MH, MM, MV, MY, NC, PG, PH, RE, SB, SC, TH, TL, TW, TZ, YT, ZA]
+  introduced: []
+  records: 3114
+  gbif_key: 5200910
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -193,19 +203,25 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Short, Graham; Harasti, David 2026. Solenostomus snuffleupagus sp. nov., a hairy ghost pipefish (Teleostei: Solenostomidae)
-    from the Southwest Pacific, with an integrative comparison to S. paegnius. Journal of Fish Biology. doi:10.1111/jfb.70497'
+  text: 'Short, Graham; Harasti, David 2026. Solenostomus snuffleupagus sp. nov., a hairy ghost pipefish (Teleostei:
+    Solenostomidae) from the Southwest Pacific, with an integrative comparison to S. paegnius. Journal of Fish Biology.
+    doi:10.1111/jfb.70497'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Solenostomus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Solenostomus
 - kind: database
-  text: Catalogue of Life, latest release — Solenostomus Lacepède, 1803 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Solenostomus Lacepède, 1803 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVSJJ
 - kind: encyclopedia
   text: Wikipedia contributors. “Solenostomus”. English Wikipedia, revision 1360737641.
   url: https://en.wikipedia.org/w/index.php?title=Solenostomus&oldid=1360737641
+- kind: database
+  text: GBIF.org — occurrence records of Solenostomus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/5200910
 curation:
   status: draft
   origin: ai-draft

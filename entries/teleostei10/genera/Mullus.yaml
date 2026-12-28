@@ -77,14 +77,11 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Greneva
-  - Rhodes
+  regions: [Greneva, Rhodes]
   interval: Chattian–Gelasian
   occurrences: 3
-  ma:
-  - 1.8
-  - 27.3
+  ma: [1.8, 27.3]
+  id: [unnamed-faliraki-south-greece, unnamed-felli-section-greece]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -92,9 +89,8 @@ formations:
   regions: []
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: unnamed-gravina-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -102,20 +98,28 @@ formations:
   regions: []
   interval: Serravallian
   occurrences: 1
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: unnamed-karagaily-section-level-10-kazakhstan
 - formation: Tsurevsky
   group: ''
   members: []
   country: Russia
-  regions:
-  - Goryachii
+  regions: [Goryachii]
   interval: Sarmatian
   occurrences: 1
-  ma:
-  - 11.63
-  - 12.8
+  ma: [11.63, 12.8]
+  id: tsurevsky-russia
+distribution:
+  summary: ''
+  countries: [AL, DE, DK, DZ, ES, FR, GB, GE, GR, HR, IE, IL, IT, JE, ME, MT, NL, 'NO', PT, RU, SE, TN, TR, UA,
+    US]
+  introduced: []
+  records: 15689
+  gbif_key: 2396859
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -266,22 +270,22 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: literature
-  text: 'Schwarzhans, Werner; Carnevale, Giorgio; Bratishko, Andriy; Japundžić, Sanja; Bradić, Katarina 2017. Otoliths in
-    situ from Sarmatian (Middle Miocene) fishes of the Paratethys. Part II: Gadidae and Lotidae. Swiss Journal of Palaeontology
-    136(1): 19–43. doi:10.1007/s13358-016-0114-5'
+  text: 'Schwarzhans, Werner; Carnevale, Giorgio; Bratishko, Andriy; Japundžić, Sanja; Bradić, Katarina 2017. Otoliths
+    in situ from Sarmatian (Middle Miocene) fishes of the Paratethys. Part II: Gadidae and Lotidae. Swiss Journal
+    of Palaeontology 136(1): 19–43. doi:10.1007/s13358-016-0114-5'
 - kind: literature
-  text: 'Bratishko, Andriy; Schwarzhans, Werner; Reichenbacher, Bettina; Vernyhorova, Yuliia; Ćorić, Stjepan 2015. Fish otoliths
-    from the Konkian (Miocene, early Serravallian) of Mangyshlak (Kazakhstan): testimony to an early endemic evolution in
-    the Eastern Paratethys. Paläontologische Zeitschrift 89(4): 839–889. doi:10.1007/s12542-015-0274-4'
+  text: 'Bratishko, Andriy; Schwarzhans, Werner; Reichenbacher, Bettina; Vernyhorova, Yuliia; Ćorić, Stjepan 2015.
+    Fish otoliths from the Konkian (Miocene, early Serravallian) of Mangyshlak (Kazakhstan): testimony to an early
+    endemic evolution in the Eastern Paratethys. Paläontologische Zeitschrift 89(4): 839–889. doi:10.1007/s12542-015-0274-4'
 - kind: literature
-  text: 'Agiadi, Konstantina; Koskeridou, Efterpi; Thivaiou, Danae 2021. At the crossroads: early Miocene marine fishes of
-    the proto-Mediterranean Sea. Fossil Record 24(2): 233–246. doi:10.5194/fr-24-233-2021'
+  text: 'Agiadi, Konstantina; Koskeridou, Efterpi; Thivaiou, Danae 2021. At the crossroads: early Miocene marine
+    fishes of the proto-Mediterranean Sea. Fossil Record 24(2): 233–246. doi:10.5194/fr-24-233-2021'
 - kind: literature
-  text: 'Bannikov, A. F. 2009. On early Sarmatian fishes from the Eastern Paratethys. Paleontological Journal 43(5): 569–573.
-    doi:10.1134/S003103010905013X'
+  text: 'Bannikov, A. F. 2009. On early Sarmatian fishes from the Eastern Paratethys. Paleontological Journal 43(5):
+    569–573. doi:10.1134/S003103010905013X'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Mullus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mullus
@@ -291,6 +295,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Mullus”. English Wikipedia, revision 1387142908.
   url: https://en.wikipedia.org/w/index.php?title=Mullus&oldid=1387142908
+- kind: database
+  text: GBIF.org — occurrence records of Mullus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2396859
 curation:
   status: draft
   origin: ai-draft

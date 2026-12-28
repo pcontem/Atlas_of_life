@@ -9,9 +9,7 @@ type_species_note: ''
 summary: 'Bellowsfishes: round-bodied snipefishes of cool southern waters.'
 extant: true
 size:
-  length_m:
-  - 0.34
-  - 0.34
+  length_m: [0.34, 0.34]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 1
@@ -57,6 +55,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, NC, NZ, ZA]
+  introduced: []
+  records: 1367
+  gbif_key: 2333536
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -128,6 +136,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Notopogon”. English Wikipedia, revision 1374664144.
   url: https://en.wikipedia.org/w/index.php?title=Notopogon&oldid=1374664144
+- kind: database
+  text: GBIF.org — occurrence records of Notopogon per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2333536
 curation:
   status: draft
   origin: ai-draft

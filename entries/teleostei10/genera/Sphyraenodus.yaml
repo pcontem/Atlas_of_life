@@ -2,8 +2,8 @@ name: Sphyraenodus
 rank: genus
 parent: scombriformes
 incertae_sedis: true
-placement_note: 'The sources read place it within Scombriformes (PBDB or GBIF: Scombroidei), but no recent analysis read here
-  settles its closer relationships.'
+placement_note: 'The sources read place it within Scombriformes (PBDB or GBIF: Scombroidei), but no recent analysis
+  read here settles its closer relationships.'
 authority: Agassiz 1839
 type_species: ''
 type_species_note: ''
@@ -77,71 +77,56 @@ formations:
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 8
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 3
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
 - formation: Calvert
   group: Chesapeake
-  members:
-  - Calvert Beach
+  members: [Calvert Beach]
   country: United States
-  regions:
-  - Maryland
+  regions: [Maryland]
   interval: Serravallian
   occurrences: 2
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: calvert-united-states
 - formation: Kirkwood
   group: ''
-  members:
-  - Alloway Clay
+  members: [Alloway Clay]
   country: United States
-  regions:
-  - New Jersey
+  regions: [New Jersey]
   interval: Burdigalian
   occurrences: 2
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: kirkwood-united-states
 - formation: London Clay
   group: Thames
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Dry Branch
   group: ''
-  members:
-  - Griffins Landing
+  members: [Griffins Landing]
   country: United States
-  regions:
-  - Georgia
+  regions: [Georgia]
   interval: Late Eocene
   occurrences: 2
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: dry-branch-united-states
 - formation: Unnamed unit
   group: Ieper
   members: []
@@ -149,42 +134,35 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Vincentown
   group: ''
   members: []
   country: United States
-  regions:
-  - New Jersey
+  regions: [New Jersey]
   interval: Thanetian
   occurrences: 1
-  ma:
-  - 56.0
-  - 59.24
+  ma: [56.0, 59.24]
+  id: vincentown-united-states
 - formation: Earnley
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: earnley-united-kingdom
 - formation: Pietra Leccese
   group: ''
   members: []
   country: Italy
-  regions:
-  - Apulia
+  regions: [Apulia]
   interval: Burdigalian–Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 20.45
+  ma: [5.333, 20.45]
+  id: pietra-leccese-italy
 - formation: Libano Sandstone
   group: ''
   members: []
@@ -192,9 +170,8 @@ formations:
   regions: []
   interval: Aquitanian
   occurrences: 1
-  ma:
-  - 20.45
-  - 23.04
+  ma: [20.45, 23.04]
+  id: libano-sandstone-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -202,42 +179,35 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-vayres-sure-essone-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Langental Beds
   group: ''
   members: []
   country: Namibia
-  regions:
-  - Sperrgebiet
+  regions: [Sperrgebiet]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: langental-beds-namibia
 - formation: Takli
   group: ''
   members: []
   country: India
-  regions:
-  - Manharashtra
+  regions: [Manharashtra]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: takli-india
 - formation: Unnamed unit
   group: ''
   members: []
@@ -245,9 +215,8 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: unnamed-prolom-ukraine
 - formation: Argile des Flandres
   group: ''
   members: []
@@ -255,9 +224,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Unnamed unit
   group: ''
   members: []
@@ -265,32 +233,26 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: unnamed-damba-alves-bastos-angola
 - formation: Alai Beds
   group: ''
   members: []
   country: Kyrgyzstan
-  regions:
-  - Osh
+  regions: [Osh]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: alai-beds-kyrgyzstan
 - formation: Tupelo Bay
   group: ''
-  members:
-  - Pregnall
+  members: [Pregnall]
   country: United States
-  regions:
-  - South Carolina
+  regions: [South Carolina]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: tupelo-bay-united-states
 fossil_material:
   holotype: ''
   material: ''

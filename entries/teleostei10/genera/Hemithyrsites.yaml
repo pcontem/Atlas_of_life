@@ -2,8 +2,8 @@ name: Hemithyrsites
 rank: genus
 parent: gempylidae
 incertae_sedis: true
-placement_note: 'The sources read place it within Gempylidae (PBDB or GBIF: Trichiuroidea), but no recent analysis read here
-  settles its closer relationships.'
+placement_note: 'The sources read place it within Gempylidae (PBDB or GBIF: Trichiuroidea), but no recent analysis
+  read here settles its closer relationships.'
 authority: Sauvage 1873
 type_species: ''
 type_species_note: ''
@@ -50,9 +50,8 @@ formations:
   regions: []
   interval: Oligocene–Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 33.9
+  ma: [5.333, 33.9]
+  id: [unnamed-dagestanskaya-russia, unnamed-kurdzhips-river-russia]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -60,9 +59,8 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 2
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: unnamed-licata-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -70,9 +68,8 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: unnamed-sidi-brahim-algeria
 fossil_material:
   holotype: ''
   material: ''
@@ -91,8 +88,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: H. E. Sauvage. 1873. Memoire sur la faune ichthyologigue de la periode Tertiare et plus specialement sur les poissons
-    fossiles d'Oran et de Licata. Annales des Sciences Geologiques 4:1-272
+  text: H. E. Sauvage. 1873. Memoire sur la faune ichthyologigue de la periode Tertiare et plus specialement sur
+    les poissons fossiles d'Oran et de Licata. Annales des Sciences Geologiques 4:1-272
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hemithyrsites (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hemithyrsites

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Frigate and bullet tunas, the smallest and most abundant tunas.
 extant: true
 size:
-  length_m:
-  - 0.65
-  - 0.65
+  length_m: [0.65, 0.65]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 0
@@ -55,24 +53,82 @@ formations:
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Zanclean
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: yorktown-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Bologna
+  regions: [Bologna]
   interval: Gelasian
   occurrences: 1
-  ma:
-  - 1.8
-  - 2.58
+  ma: [1.8, 2.58]
+  id: unnamed-torrente-samoggia-italy
+distribution:
+  summary: ''
+  countries:
+  - AO
+  - AU
+  - BR
+  - CG
+  - CI
+  - CO
+  - CR
+  - CV
+  - DZ
+  - EC
+  - ES
+  - FO
+  - FR
+  - GA
+  - GB
+  - GF
+  - GH
+  - GN
+  - GP
+  - GQ
+  - GT
+  - GW
+  - ID
+  - IE
+  - IN
+  - IO
+  - JP
+  - KE
+  - KM
+  - LR
+  - MG
+  - MQ
+  - MR
+  - MX
+  - MZ
+  - NC
+  - NG
+  - NI
+  - NZ
+  - PA
+  - PT
+  - RE
+  - SC
+  - SL
+  - SN
+  - SO
+  - ST
+  - SV
+  - TF
+  - TZ
+  - US
+  - YT
+  introduced: []
+  records: 5110
+  gbif_key: 2374231
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -84,8 +140,8 @@ images:
   file: Auxide (Auxis thazard) (Ifremer 00763-87516).jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Auxide_%28Auxis_thazard%29_%28Ifremer_00763-87516%29.jpg/960px-Auxide_%28Auxis_thazard%29_%28Ifremer_00763-87516%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Auxide_(Auxis_thazard)_(Ifremer_00763-87516).jpg
-  artist: Louis Wambergue (IFREMER, Délégation océan Indien (DOI), Département Ressources Biologiques et Environnement (RBE),
-    F-97420 Le Port, France)
+  artist: Louis Wambergue (IFREMER, Délégation océan Indien (DOI), Département Ressources Biologiques et Environnement
+    (RBE), F-97420 Le Port, France)
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '1 January '
@@ -164,14 +220,15 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: R. W. Purdy, V. P. Schneider, S. P. Applegate, J. H. McLellan, R. L. Meyer, and B. H. Slaughter. 2001. The Neogene
-    sharks, rays, and bony fishes from Lee Creek Mine, Aurora, North Carolina. Smithsonian Contributions to Paleobiology 90:71-202
+  text: R. W. Purdy, V. P. Schneider, S. P. Applegate, J. H. McLellan, R. L. Meyer, and B. H. Slaughter. 2001. The
+    Neogene sharks, rays, and bony fishes from Lee Creek Mine, Aurora, North Carolina. Smithsonian Contributions
+    to Paleobiology 90:71-202
 - kind: literature
-  text: 'Nam, G.; Nazarkin, M. V.; Bannikov, A. F. 2021. First discovery of the genus ''''Auxis'''' (Actinopterygii: Scombridae)
-    in the Neogene of South Korea. Bollettino della Società Paleontologica Italiana 60(1): 61–67. doi:10.4435/BSPI.2021.05'
+  text: 'Nam, G.; Nazarkin, M. V.; Bannikov, A. F. 2021. First discovery of the genus ''''Auxis'''' (Actinopterygii:
+    Scombridae) in the Neogene of South Korea. Bollettino della Società Paleontologica Italiana 60(1): 61–67. doi:10.4435/BSPI.2021.05'
 - kind: literature
-  text: Suh, D. 2025. A new tuna specimen (Genus ''Auxis'') from the Duho Formation (Miocene) of South Korea. Peer Community
-    Journal 5. doi:10.24072/pcjournal.585
+  text: Suh, D. 2025. A new tuna specimen (Genus ''Auxis'') from the Duho Formation (Miocene) of South Korea. Peer
+    Community Journal 5. doi:10.24072/pcjournal.585
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Auxis (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Auxis
@@ -181,6 +238,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Auxis”. English Wikipedia, revision 1393362063.
   url: https://en.wikipedia.org/w/index.php?title=Auxis&oldid=1393362063
+- kind: database
+  text: GBIF.org — occurrence records of Auxis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2374231
 curation:
   status: draft
   origin: ai-draft

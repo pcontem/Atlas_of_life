@@ -38,27 +38,22 @@ species:
 formations:
 - formation: Fur
   group: ''
-  members:
-  - Knudeklint
+  members: [Knudeklint]
   country: Denmark
-  regions:
-  - Central Denmark Region
+  regions: [Central Denmark Region]
   interval: Ypresian
   occurrences: 4
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: fur-denmark
 - formation: Abazinka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Kabardino-Balkarian
+  regions: [Kabardino-Balkarian]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: abazinka-russia
 - formation: Ølst
   group: ''
   members: []
@@ -66,9 +61,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: lst-denmark
 fossil_material:
   holotype: ''
   material: ''

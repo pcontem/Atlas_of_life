@@ -307,6 +307,55 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries:
+  - AU
+  - BJ
+  - CD
+  - CG
+  - CI
+  - CM
+  - CO
+  - CR
+  - ES
+  - FJ
+  - FM
+  - FR
+  - GA
+  - GH
+  - GN
+  - GQ
+  - GR
+  - GW
+  - ID
+  - JP
+  - KE
+  - LR
+  - MH
+  - MV
+  - MY
+  - NC
+  - NG
+  - PA
+  - PF
+  - PG
+  - PH
+  - PW
+  - RE
+  - SB
+  - SL
+  - TG
+  - TR
+  - US
+  - ZA
+  introduced: []
+  records: 2537
+  gbif_key: 2386631
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -534,7 +583,8 @@ images:
   file: Synchiropus atrilabiatus;.png
   url: https://upload.wikimedia.org/wikipedia/commons/9/90/Synchiropus_atrilabiatus%3B.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Synchiropus_atrilabiatus;.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
+    NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -567,30 +617,30 @@ images:
   height: 632
   review: unreviewed
 - kind: life
-  file: Naturalis Biodiversity Center - RMNH.ART.826 - Callionymus altivelis Temminck and Schlegel - Kawahara Keiga - 1823
-    - 1829 - Siebold Collection - pencil drawing - water colour 1.jpeg
+  file: Naturalis Biodiversity Center - RMNH.ART.826 - Callionymus altivelis Temminck and Schlegel - Kawahara Keiga
+    - 1823 - 1829 - Siebold Collection - pencil drawing - water colour 1.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Naturalis_Biodiversity_Center_-_RMNH.ART.826_-_Callionymus_altivelis_Temminck_and_Schlegel_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour_1.jpeg/960px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.826_-_Callionymus_altivelis_Temminck_and_Schlegel_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour_1.jpeg
   artist: Temminck and Schlegel
   license: Public domain
   license_url: ''
   date: ''
-  caption: Naturalis Biodiversity Center - RMNH.ART.826 - Callionymus altivelis Temminck and Schlegel - Kawahara Keiga - 1823
-    - 1829 - Siebold Collecti
+  caption: Naturalis Biodiversity Center - RMNH.ART.826 - Callionymus altivelis Temminck and Schlegel - Kawahara
+    Keiga - 1823 - 1829 - Siebold Collecti
   width: 4993
   height: 2809
   review: unreviewed
 - kind: life
-  file: Naturalis Biodiversity Center - RMNH.ART.826 - Callionymus altivelis Temminck and Schlegel - Kawahara Keiga - 1823
-    - 1829 - Siebold Collection - pencil drawing - water colour.jpeg
+  file: Naturalis Biodiversity Center - RMNH.ART.826 - Callionymus altivelis Temminck and Schlegel - Kawahara Keiga
+    - 1823 - 1829 - Siebold Collection - pencil drawing - water colour.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Naturalis_Biodiversity_Center_-_RMNH.ART.826_-_Callionymus_altivelis_Temminck_and_Schlegel_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg/960px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.826_-_Callionymus_altivelis_Temminck_and_Schlegel_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg
   artist: Temminck and Schlegel
   license: Public domain
   license_url: ''
   date: ''
-  caption: Naturalis Biodiversity Center - RMNH.ART.826 - Callionymus altivelis Temminck and Schlegel - Kawahara Keiga - 1823
-    - 1829 - Siebold Collecti
+  caption: Naturalis Biodiversity Center - RMNH.ART.826 - Callionymus altivelis Temminck and Schlegel - Kawahara
+    Keiga - 1823 - 1829 - Siebold Collecti
   width: 1920
   height: 1557
   review: unreviewed
@@ -605,14 +655,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Ronald Fricke 2022. ''''Synchiropus flavistrigatus'''', A New Species of Dragonet from the tropical eastern Atlantic
-    (Teleostei: Callionymidae). Integrative Systematics: Stuttgart Contributions to Natural History 5(2): 87-101. doi:10.18476/2022.874590'
+  text: 'Ronald Fricke 2022. ''''Synchiropus flavistrigatus'''', A New Species of Dragonet from the tropical eastern
+    Atlantic (Teleostei: Callionymidae). Integrative Systematics: Stuttgart Contributions to Natural History 5(2):
+    87-101. doi:10.18476/2022.874590'
 - kind: database
   text: Catalogue of Life, latest release — Synchiropus Gill, 1859 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWDP
 - kind: encyclopedia
   text: Wikipedia contributors. “Synchiropus”. English Wikipedia, revision 1389807117.
   url: https://en.wikipedia.org/w/index.php?title=Synchiropus&oldid=1389807117
+- kind: database
+  text: GBIF.org — occurrence records of Synchiropus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2386631
 curation:
   status: draft
   origin: ai-draft

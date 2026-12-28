@@ -9,9 +9,7 @@ type_species_note: ''
 summary: The black snoek, a long snake mackerel of the Indo-West Pacific.
 extant: true
 size:
-  length_m:
-  - 2.0
-  - 2.0
+  length_m: [2.0, 2.0]
   note: Greatest length given in the cited Wikipedia revision (total length).
 spotlight:
   oddity: 0
@@ -49,24 +47,20 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Verona
+  regions: [Verona]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: chiusole-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -74,9 +68,18 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-cozla-romania
+distribution:
+  summary: ''
+  countries: [AU, ID, JP]
+  introduced: []
+  records: 44
+  gbif_key: 2397822
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -97,26 +100,32 @@ sources:
 - kind: literature
   text: M. Ciobanu. 1977. Fauna Fosila din Oligocenul de la Piatra Neamt.
 - kind: literature
-  text: 'Calzoni, Pietro; Giusberti, Luca; Fornaciari, Eliana; Luciani, Valeria; Boscolo-Galazzo, Flavia; Bernardi, Massimo;
-    Tomasoni, Riccardo; Carnevale, Giorgio 2026. The Ypresian ichthyofauna of the Monte Solane Lagerstätte (Verona, northern
-    Italy): A deep dive into the western Tethys early Eocene mesopelagic setting. PLOS One 21(3). doi:10.1371/journal.pone.0338490'
+  text: 'Calzoni, Pietro; Giusberti, Luca; Fornaciari, Eliana; Luciani, Valeria; Boscolo-Galazzo, Flavia; Bernardi,
+    Massimo; Tomasoni, Riccardo; Carnevale, Giorgio 2026. The Ypresian ichthyofauna of the Monte Solane Lagerstätte
+    (Verona, northern Italy): A deep dive into the western Tethys early Eocene mesopelagic setting. PLOS One 21(3).
+    doi:10.1371/journal.pone.0338490'
 - kind: literature
-  text: 'Nakamura, Izumi 1980. New Record of a Rare Gempylid, ''''Thyrsitoides marleyi'''', from the Sea of Japan. Japanese
-    Journal of Ichthyology 26(4): 357–360. doi:10.11369/jji1950.26.357'
+  text: 'Nakamura, Izumi 1980. New Record of a Rare Gempylid, ''''Thyrsitoides marleyi'''', from the Sea of Japan.
+    Japanese Journal of Ichthyology 26(4): 357–360. doi:10.11369/jji1950.26.357'
 - kind: literature
-  text: 'Kim, Maeng Jin; Choi, Jung Hwa; Kim, Jung Nyun; Oh, Taeg Yun; Lee, Dong Woo 2012. First Record of the Black Snoek
-    ''''Thyrsitoides marleyi'''' (Pisces: Gempylidae) from Korea. Fisheries and Aquatic Sciences 15(3): 251–253. doi:10.5657/FAS.2012.0251'
+  text: 'Kim, Maeng Jin; Choi, Jung Hwa; Kim, Jung Nyun; Oh, Taeg Yun; Lee, Dong Woo 2012. First Record of the Black
+    Snoek ''''Thyrsitoides marleyi'''' (Pisces: Gempylidae) from Korea. Fisheries and Aquatic Sciences 15(3): 251–253.
+    doi:10.5657/FAS.2012.0251'
 - kind: literature
   text: Gon, Ofer 1987. New Records of Three Fish Species from Hawaii. Japanese Journal of Ichthyology 34(1). doi:10.11369/jji1950.34.100
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thyrsitoides (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thyrsitoides
 - kind: database
-  text: Catalogue of Life, latest release — Thyrsitoides Fowler, 1929 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Thyrsitoides Fowler, 1929 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWJV
 - kind: encyclopedia
   text: Wikipedia contributors. “Blacksail snake mackerel”. English Wikipedia, revision 1368917663.
   url: https://en.wikipedia.org/w/index.php?title=Blacksail_snake_mackerel&oldid=1368917663
+- kind: database
+  text: GBIF.org — occurrence records of Thyrsitoides per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2397822
 curation:
   status: draft
   origin: ai-draft

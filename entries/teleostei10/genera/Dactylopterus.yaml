@@ -38,9 +38,8 @@ formations:
   regions: []
   interval: Zanclean–Gelasian
   occurrences: 3
-  ma:
-  - 1.8
-  - 5.333
+  ma: [1.8, 5.333]
+  id: [unnamed-fiume-metauro-italy, unnamed-poggio-berni-italy]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -48,20 +47,80 @@ formations:
   regions: []
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-androlikou-cyprus
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: unnamed-amnissos-greece
+distribution:
+  summary: ''
+  countries:
+  - AL
+  - AU
+  - AW
+  - BB
+  - BJ
+  - BL
+  - BQ
+  - BR
+  - BS
+  - CA
+  - CD
+  - CG
+  - CI
+  - CM
+  - CO
+  - CU
+  - CW
+  - CY
+  - DZ
+  - ES
+  - FR
+  - GA
+  - GD
+  - GH
+  - GN
+  - GP
+  - GQ
+  - GR
+  - GW
+  - HR
+  - IE
+  - IL
+  - IT
+  - JM
+  - KY
+  - LC
+  - LR
+  - ME
+  - MQ
+  - MT
+  - MX
+  - NG
+  - PA
+  - SL
+  - ST
+  - SX
+  - TC
+  - TG
+  - TR
+  - TT
+  - US
+  - UY
+  - VC
+  introduced: []
+  records: 2728
+  gbif_key: 2333604
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -209,8 +268,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Dactylopterus on iNaturalist ((c) Pauline Walsh Jacobson, some rights reserved (CC BY), uploaded
-    by Pauline Walsh Jacobson)
+  caption: Photograph of Dactylopterus on iNaturalist ((c) Pauline Walsh Jacobson, some rights reserved (CC BY),
+    uploaded by Pauline Walsh Jacobson)
   width: 960
   height: 720
   review: unreviewed
@@ -222,8 +281,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Dactylopterus on iNaturalist ((c) Pauline Walsh Jacobson, some rights reserved (CC BY), uploaded
-    by Pauline Walsh Jacobson)
+  caption: Photograph of Dactylopterus on iNaturalist ((c) Pauline Walsh Jacobson, some rights reserved (CC BY),
+    uploaded by Pauline Walsh Jacobson)
   width: 960
   height: 720
   review: unreviewed
@@ -235,8 +294,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Dactylopterus volitans on iNaturalist ((c) Falk Viczian Solarboot-Projekte gGmbH, some rights reserved
-    (CC BY), uploaded by Fa
+  caption: Photograph of Dactylopterus volitans on iNaturalist ((c) Falk Viczian Solarboot-Projekte gGmbH, some
+    rights reserved (CC BY), uploaded by Fa
   width: 1024
   height: 576
   review: unreviewed
@@ -263,20 +322,25 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: Aguilera, O.; De Gracia, C.; Rodríguez, F.; Araújo, O. M. O.; Béarez, P.; Buckup, P. A.; Añino, Y.; Xing, Y.; Andrade
-    Rodrigues, M.; Silveira, C. S.; Lopes, R. T. 2026. Vicariant establishment of ''Dactylopterus'' in the western Atlantic
-    linked to shallowing of Central American Seaway (CAS). Scientific Reports. doi:10.1038/s41598-026-47283-2
+  text: Aguilera, O.; De Gracia, C.; Rodríguez, F.; Araújo, O. M. O.; Béarez, P.; Buckup, P. A.; Añino, Y.; Xing,
+    Y.; Andrade Rodrigues, M.; Silveira, C. S.; Lopes, R. T. 2026. Vicariant establishment of ''Dactylopterus''
+    in the western Atlantic linked to shallowing of Central American Seaway (CAS). Scientific Reports. doi:10.1038/s41598-026-47283-2
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Dactylopterus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dactylopterus
 - kind: database
-  text: Catalogue of Life, latest release — Dactylopterus Lacepède, 1801 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Dactylopterus Lacepède, 1801 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV89W
 - kind: encyclopedia
   text: Wikipedia contributors. “Dactylopterus”. English Wikipedia, revision 1386040531.
   url: https://en.wikipedia.org/w/index.php?title=Dactylopterus&oldid=1386040531
+- kind: database
+  text: GBIF.org — occurrence records of Dactylopterus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2333604
 curation:
   status: draft
   origin: ai-draft

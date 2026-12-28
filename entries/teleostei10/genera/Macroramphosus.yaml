@@ -9,9 +9,7 @@ type_species_note: ''
 summary: 'Snipefishes: small red and silver fishes with a tube snout and one long, saw-edged spine.'
 extant: true
 size:
-  length_m:
-  - 0.2
-  - 0.2
+  length_m: [0.2, 0.2]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 1
@@ -45,6 +43,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BR, ES, FR, GB, HR, IL, IT, JP, MX, NC, NZ, PT, US, ZA]
+  introduced: []
+  records: 5806
+  gbif_key: 2333512
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -183,11 +191,15 @@ silhouette:
   genus_level: true
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Macroramphosus Lacepède, 1803 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Macroramphosus Lacepède, 1803 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVHVS
 - kind: encyclopedia
   text: Wikipedia contributors. “Macroramphosus”. English Wikipedia, revision 1386045108.
   url: https://en.wikipedia.org/w/index.php?title=Macroramphosus&oldid=1386045108
+- kind: database
+  text: GBIF.org — occurrence records of Macroramphosus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2333512
 curation:
   status: draft
   origin: ai-draft

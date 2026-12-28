@@ -73,6 +73,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, FJ, ID, JP, NC, NF, TW, US]
+  introduced: []
+  records: 2523
+  gbif_key: 2386599
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -148,7 +158,8 @@ images:
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
   date: ''
-  caption: "Photograph of Diplogrammus infulatus on iNaturalist ((c) \nChristophe Cadet, some rights reserved (CC BY-SA))"
+  caption: "Photograph of Diplogrammus infulatus on iNaturalist ((c) \nChristophe Cadet, some rights reserved (CC\
+    \ BY-SA))"
   width: 1024
   height: 759
   review: unreviewed
@@ -163,11 +174,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Diplogrammus Gill, 1865 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Diplogrammus Gill, 1865 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV8LN
 - kind: encyclopedia
   text: Wikipedia contributors. “Diplogrammus”. English Wikipedia, revision 1366882177.
   url: https://en.wikipedia.org/w/index.php?title=Diplogrammus&oldid=1366882177
+- kind: database
+  text: GBIF.org — occurrence records of Diplogrammus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2386599
 curation:
   status: draft
   origin: ai-draft

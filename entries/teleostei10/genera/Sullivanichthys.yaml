@@ -32,16 +32,13 @@ species:
 formations:
 - formation: Nanjemoy
   group: ''
-  members:
-  - Potapaco
+  members: [Potapaco]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -60,8 +57,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. E. Weems. 1999. Part 4. Actinopterygian Fishes from the Fisher/Sullivan Site. Virginia Division of Mineral Resources
-    Publication 152
+  text: R. E. Weems. 1999. Part 4. Actinopterygian Fishes from the Fisher/Sullivan Site. Virginia Division of Mineral
+    Resources Publication 152
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sullivanichthys (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sullivanichthys

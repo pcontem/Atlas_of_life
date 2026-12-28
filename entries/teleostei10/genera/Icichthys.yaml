@@ -41,13 +41,21 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Chibanian
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: san-pedro-united-states
+distribution:
+  summary: ''
+  countries: [CA, MX, NZ, US]
+  introduced: []
+  records: 2792
+  gbif_key: 2398045
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -63,7 +71,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Icichthys on iNaturalist ((c) Sean Vanderluit, some rights reserved (CC BY), uploaded by Sean Vanderluit)
+  caption: Photograph of Icichthys on iNaturalist ((c) Sean Vanderluit, some rights reserved (CC BY), uploaded by
+    Sean Vanderluit)
   width: 768
   height: 1024
   review: unreviewed
@@ -90,17 +99,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. E. Fitch. 1967. The marine fish fauna, based primarily on otoliths, of a Lower Pleistocene deposit at San Pedro,
-    California (LACMIP 332, San Pedro Sand). Contributions in Science, Los Angeles County Museum 128:1-23
+  text: J. E. Fitch. 1967. The marine fish fauna, based primarily on otoliths, of a Lower Pleistocene deposit at
+    San Pedro, California (LACMIP 332, San Pedro Sand). Contributions in Science, Los Angeles County Museum 128:1-23
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Icichthys (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Icichthys
 - kind: database
-  text: Catalogue of Life, latest release — Icichthys Jordan & Gilbert, 1880 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Icichthys Jordan & Gilbert, 1880 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVG77
 - kind: encyclopedia
   text: Wikipedia contributors. “Icichthys”. English Wikipedia, revision 1256167139.
   url: https://en.wikipedia.org/w/index.php?title=Icichthys&oldid=1256167139
+- kind: database
+  text: GBIF.org — occurrence records of Icichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2398045
 curation:
   status: draft
   origin: ai-draft

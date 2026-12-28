@@ -44,16 +44,13 @@ species:
 formations:
 - formation: London Clay
   group: Thames
-  members:
-  - Middle Clay
+  members: [Middle Clay]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 5
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Unnamed unit
   group: Ieper
   members: []
@@ -61,9 +58,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Kithar
   group: ''
   members: []
@@ -71,9 +67,8 @@ formations:
   regions: []
   interval: Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 56.0
+  ma: [33.9, 56.0]
+  id: kithar-pakistan
 - formation: Unnamed unit
   group: ''
   members: []
@@ -81,9 +76,8 @@ formations:
   regions: []
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-oosterschelde-pleistocene-netherlands
 - formation: Unnamed unit
   group: ''
   members: []
@@ -91,20 +85,17 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: unnamed-prolom-ukraine
 - formation: Buchak
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Luhansk
+  regions: [Luhansk]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: buchak-ukraine
 - formation: Bissex Hill
   group: ''
   members: []
@@ -112,65 +103,53 @@ formations:
   regions: []
   interval: Late Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: bissex-hill-bb
 - formation: Cambay Shale
   group: ''
   members: []
   country: India
-  regions:
-  - Gujarat
+  regions: [Gujarat]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: cambay-shale-india
 - formation: Argiles d'lignite du Soissonnais
   group: ''
   members: []
   country: France
-  regions:
-  - Oise
+  regions: [Oise]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argiles-d-lignite-du-soissonnais-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Oise
+  regions: [Oise]
   interval: Thanetian
   occurrences: 1
-  ma:
-  - 56.0
-  - 59.24
+  ma: [56.0, 59.24]
+  id: unnamed-petit-patis-rivecourt-france
 - formation: Khuiala
   group: ''
-  members:
-  - Te Takkar
+  members: [Te Takkar]
   country: India
-  regions:
-  - Rajasthan
+  regions: [Rajasthan]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: khuiala-india
 - formation: Heers
   group: ''
-  members:
-  - Orp Sand
+  members: [Orp Sand]
   country: Belgium
   regions: []
   interval: Selandian
   occurrences: 1
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: heers-belgium
 fossil_material:
   holotype: ''
   material: ''
@@ -201,21 +180,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Murray, A.m. 2000. The Palaeozoic, Mesozoic and Early Cenozoic fishes of Africa. Fish and Fisheries 1(2): 111–145.
-    doi:10.1046/j.1467-2979.2000.00015.x'
+  text: 'Murray, A.m. 2000. The Palaeozoic, Mesozoic and Early Cenozoic fishes of Africa. Fish and Fisheries 1(2):
+    111–145. doi:10.1046/j.1467-2979.2000.00015.x'
 - kind: literature
   text: 'Beckett, Hermione T.; Giles, Sam; Johanson, Zerina; Friedman, Matt 2018. Morphology and phylogenetic relationships
-    of fossil snake mackerels and cutlassfishes (Trichiuroidea) from the Eocene (Ypresian) London Clay Formation. Papers in
-    Palaeontology 4(4): 577–603. doi:10.1002/spp2.1221'
+    of fossil snake mackerels and cutlassfishes (Trichiuroidea) from the Eocene (Ypresian) London Clay Formation.
+    Papers in Palaeontology 4(4): 577–603. doi:10.1002/spp2.1221'
 - kind: literature
-  text: 'Cvancara, Alan M.; Hoganson, John W. 1993. Vertebrates of the Cannonball Formation (Paleocene) in North and South
-    Dakota. Journal of Vertebrate Paleontology 13(1): 1–23. doi:10.1080/02724634.1993.10011484'
+  text: 'Cvancara, Alan M.; Hoganson, John W. 1993. Vertebrates of the Cannonball Formation (Paleocene) in North
+    and South Dakota. Journal of Vertebrate Paleontology 13(1): 1–23. doi:10.1080/02724634.1993.10011484'
 - kind: literature
-  text: Ebersole, Jun A.; Cicimurri, David J.; Stringer, Gary L. 2019. Taxonomy and biostratigraphy of the elasmobranchs and
-    bony fishes (Chondrichthyes and Osteichthyes) of the lower-to-middle Eocene (Ypresian to Bartonian) Claiborne Group in
-    Alabama, USA, including an analysis of otoliths. European Journal of Taxonomy(585). doi:10.5852/ejt.2019.585
+  text: Ebersole, Jun A.; Cicimurri, David J.; Stringer, Gary L. 2019. Taxonomy and biostratigraphy of the elasmobranchs
+    and bony fishes (Chondrichthyes and Osteichthyes) of the lower-to-middle Eocene (Ypresian to Bartonian) Claiborne
+    Group in Alabama, USA, including an analysis of otoliths. European Journal of Taxonomy(585). doi:10.5852/ejt.2019.585
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eutrichiurides (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eutrichiurides

@@ -40,24 +40,20 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Tortonian
   occurrences: 2
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: monterey-united-states
 - formation: Modelo
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: modelo-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -76,11 +72,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. S. Jordan and J. Z. Gilbert. 1920. Fossil Fishes of Diatom Beds of Lompoc, California. Leland Stanford Junior University
-    Publications University Series
+  text: D. S. Jordan and J. Z. Gilbert. 1920. Fossil Fishes of Diatom Beds of Lompoc, California. Leland Stanford
+    Junior University Publications University Series
 - kind: literature
-  text: 'Stewart, J.D.; Hunter, Stephen B. 1997. ''''DEPRANDUS LESTES'''' JORDAN IS A SYNONYM OF ''''THYRSOCLES VELOX''''
-    (JORDAN) (TELEOSTEI: PERCIFORMES) AND IS NOT AN EEL. Journal of Vertebrate Paleontology 17(sup003): 79A. doi:10.1080/02724634.1997.10011028'
+  text: 'Stewart, J.D.; Hunter, Stephen B. 1997. ''''DEPRANDUS LESTES'''' JORDAN IS A SYNONYM OF ''''THYRSOCLES
+    VELOX'''' (JORDAN) (TELEOSTEI: PERCIFORMES) AND IS NOT AN EEL. Journal of Vertebrate Paleontology 17(sup003):
+    79A. doi:10.1080/02724634.1997.10011028'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thyrsocles (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thyrsocles

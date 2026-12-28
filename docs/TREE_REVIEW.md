@@ -1647,3 +1647,12 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Gobiiformes** in the wide sense: Apogonoidei (Apogonidae and *Kurtus*, the only genus of Kurtidae) and Gobioidei, with *Trichonotus* directly in the order. PBDB splits them into Kurtiformes and Gobiiformes.
 - **Gobioidei**: Rhyacichthyidae, Odontobutidae, Milyeringidae, Eleotridae, Xenisthmidae, Butidae, Thalasseleotrididae, Oxudercidae and Gobiidae. Oxudercidae holds the mudskippers, eel gobies and Sicydiinae; the wormfishes and dartfishes stand in Gobiidae.
 - *Paralates*, *Pirskenius*, *Laubeichthys* and *Simpsonigobius* stand in Gobioidei *incertae sedis*; *Carlomonnius* in Butidae *incertae sedis*.
+
+## 2026-12-28 — Teleostei X
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- Two roots, **Syngnathiformes** and **Scombriformes**, hang side by side from Percomorpha (Teleostei IX): analyses disagree on whether they are sister groups.
+- **Syngnathiformes**: Syngnathoidei (Aulostomidae, Fistulariidae, Centriscidae, Solenostomidae, Syngnathidae), Callionymoidei, Mullidae, Dactylopteridae, Pegasidae and the extinct Aulorhamphidae; the relations between these branches differ between analyses, so the last four hang directly from the order.
+- **Scombriformes** in the wide sense: Scombridae (with four tribes), Gempylidae, Trichiuridae, Euzaphlegidae, Bramidae, Caristiidae, Centrolophidae, Chiasmodontidae, Nomeidae, Pomatomidae and Stromateidae; the order of the families is not settled, so no suborder is used.
+- The billfishes and Palaeorhynchidae are left to the volume of Carangaria.
+- Fossils that no analysis places stand in the order or family they share, *incertae sedis*.
+- The backbone nodes of the first prototype for Syngnathiformes and its families are removed: the entries of this volume replace them. *Aulostomoidea* and *Draconettidae* get no clade (M6). *Rhamphosus* was a misspelling of *Ramphosus*, which has an entry.

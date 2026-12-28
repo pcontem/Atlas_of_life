@@ -9,9 +9,7 @@ type_species_note: ''
 summary: A pygmy pipehorse genus named in 2026 from deeper reefs of southern Australia.
 extant: true
 size:
-  length_m:
-  - 0.065
-  - 0.065
+  length_m: [0.065, 0.065]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 spotlight:
   oddity: 1
@@ -39,6 +37,14 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-28
+  note: 'Not mapped: no exact genus match (NONE).'
 fossil_material:
   holotype: ''
   material: ''
@@ -66,8 +72,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: "Photograph of Australyichthys on iNaturalist ((c) \nPublished by Short, G., Foster, R., Gomon, M., Bassham, S.,\
-    \ Small, C., Hamilton, H., DuTo"
+  caption: "Photograph of Australyichthys on iNaturalist ((c) \nPublished by Short, G., Foster, R., Gomon, M., Bassham,\
+    \ S., Small, C., Hamilton, H., DuTo"
   width: 1024
   height: 894
   review: unreviewed
@@ -87,8 +93,8 @@ images:
   file: Australyichthys aegis SAMA F14993.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Australyichthys_aegis_SAMA_F14993.jpg/960px-Australyichthys_aegis_SAMA_F14993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Australyichthys_aegis_SAMA_F14993.jpg
-  artist: Published by Short, G., Foster, R., Gomon, M., Bassham, S., Small, C., Hamilton, H., DuToit, A., Biggs, C., Harasti,
-    D., Parkinson, K., & Hay, A.
+  artist: Published by Short, G., Foster, R., Gomon, M., Bassham, S., Small, C., Hamilton, H., DuToit, A., Biggs,
+    C., Harasti, D., Parkinson, K., & Hay, A.
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2026-07-29'
@@ -131,23 +137,24 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Gomon, M.F. 1997. A remarkable new pygmy seahorse (Syngnathidae: ''''Hippocampus'''') from south-eastern Australia,
-    with a redescription of ''''H. bargibanti'''' Whitley from New Caledonia. Memoirs of Museum Victoria 56(1): 245–253. doi:10.24199/j.mmv.1997.56.10'
+  text: 'Gomon, M.F. 1997. A remarkable new pygmy seahorse (Syngnathidae: ''''Hippocampus'''') from south-eastern
+    Australia, with a redescription of ''''H. bargibanti'''' Whitley from New Caledonia. Memoirs of Museum Victoria
+    56(1): 245–253. doi:10.24199/j.mmv.1997.56.10'
 - kind: literature
-  text: 'Foster, R.; Gomon, M.F. 2010. A new seahorse (Teleostei: Syngnathidae: ''''Hippocampus'''') from south-western Australia.
-    Zootaxa 2613: 61–68. doi:10.11646/zootaxa.2613.1.6'
+  text: 'Foster, R.; Gomon, M.F. 2010. A new seahorse (Teleostei: Syngnathidae: ''''Hippocampus'''') from south-western
+    Australia. Zootaxa 2613: 61–68. doi:10.11646/zootaxa.2613.1.6'
 - kind: literature
-  text: Short, Graham; Foster, Ralph; Gomon, Martin; Bassham, Susan; Small, Clayton; Hamilton, Healy; DuToit, Alexander; Biggs,
-    Christina; Harasti, David; Parkinson, Kerryn; Hay, Amanda 2026. ''Australyichthys'' gen. nov. (Teleostei, Syngnathidae),
-    a lost mesophotic lineage from southern Australia, with description of ''A. aegis'' sp. nov. and reclassification of ''Hippocampus
-    minotaur'' and ''H. paradoxus''. Journal of Lost Species. doi:10.66264/y1ffbcwb
+  text: Short, Graham; Foster, Ralph; Gomon, Martin; Bassham, Susan; Small, Clayton; Hamilton, Healy; DuToit, Alexander;
+    Biggs, Christina; Harasti, David; Parkinson, Kerryn; Hay, Amanda 2026. ''Australyichthys'' gen. nov. (Teleostei,
+    Syngnathidae), a lost mesophotic lineage from southern Australia, with description of ''A. aegis'' sp. nov.
+    and reclassification of ''Hippocampus minotaur'' and ''H. paradoxus''. Journal of Lost Species. doi:10.66264/y1ffbcwb
 - kind: literature
-  text: 'Hamilton, H.; Saarman, N.; Short, G.; Sellas, A.B.; Moore, B.; Hoang, T.; Grace, C.L.; Gomon, M.; Crow, K.; Simison,
-    W.B. 2017. Molecular phylogeny and patterns of diversification in syngnathid fishes. Molecular Phylogenetics and Evolution
-    107: 388–403. doi:10.1016/j.ympev.2016.12.003'
+  text: 'Hamilton, H.; Saarman, N.; Short, G.; Sellas, A.B.; Moore, B.; Hoang, T.; Grace, C.L.; Gomon, M.; Crow,
+    K.; Simison, W.B. 2017. Molecular phylogeny and patterns of diversification in syngnathid fishes. Molecular
+    Phylogenetics and Evolution 107: 388–403. doi:10.1016/j.ympev.2016.12.003'
 - kind: database
-  text: Catalogue of Life, latest release — Australyichthys Short, Foster & Gomon, 2026 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Australyichthys Short, Foster & Gomon, 2026 and its accepted living
+    species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/VSDVL
 - kind: encyclopedia
   text: Wikipedia contributors. “Australyichthys”. English Wikipedia, revision 1369796704.

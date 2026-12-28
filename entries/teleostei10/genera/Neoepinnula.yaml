@@ -43,6 +43,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 54
+  gbif_key: 2397762
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -82,7 +92,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Neoepinnula on iNaturalist ((c) NOAANMFSMississippi Laboratory, some rights reserved (CC BY))
+  caption: Photograph of Neoepinnula on iNaturalist ((c) NOAANMFSMississippi Laboratory, some rights reserved (CC
+    BY))
   width: 640
   height: 308
   review: unreviewed
@@ -103,6 +114,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Neoepinnula”. English Wikipedia, revision 1367822489.
   url: https://en.wikipedia.org/w/index.php?title=Neoepinnula&oldid=1367822489
+- kind: database
+  text: GBIF.org — occurrence records of Neoepinnula per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2397762
 curation:
   status: draft
   origin: ai-draft

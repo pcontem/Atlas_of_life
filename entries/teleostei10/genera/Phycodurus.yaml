@@ -31,6 +31,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 1192
+  gbif_key: 2332985
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -51,14 +61,17 @@ sources:
 - kind: literature
   text: 'Groves, Paul 1998. Leafy Sea Dragons. Scientific American 279(6): 84–89. doi:10.1038/scientificamerican1298-84'
 - kind: literature
-  text: 'Connolly, R. M.; Melville, A. J.; Preston, K. M. 2002. Patterns of movement and habitat use by leafy seadragons tracked
-    ultrasonically. Journal of Fish Biology 61(3): 684–695. doi:10.1111/j.1095-8649.2002.tb00904.x'
+  text: 'Connolly, R. M.; Melville, A. J.; Preston, K. M. 2002. Patterns of movement and habitat use by leafy seadragons
+    tracked ultrasonically. Journal of Fish Biology 61(3): 684–695. doi:10.1111/j.1095-8649.2002.tb00904.x'
 - kind: database
   text: Catalogue of Life, latest release — Phycodurus Gill, 1896 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVNTW
 - kind: encyclopedia
   text: Wikipedia contributors. “Leafy seadragon”. English Wikipedia, revision 1393269382.
   url: https://en.wikipedia.org/w/index.php?title=Leafy_seadragon&oldid=1393269382
+- kind: database
+  text: GBIF.org — occurrence records of Phycodurus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2332985
 curation:
   status: draft
   origin: ai-draft

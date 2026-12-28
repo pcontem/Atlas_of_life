@@ -2,8 +2,8 @@ name: Argestichthys
 rank: genus
 parent: scombriformes
 incertae_sedis: true
-placement_note: 'The sources read place it within Scombriformes (PBDB or GBIF: Trichiuroidea), but no recent analysis read
-  here settles its closer relationships.'
+placement_note: 'The sources read place it within Scombriformes (PBDB or GBIF: Trichiuroidea), but no recent analysis
+  read here settles its closer relationships.'
 authority: Prokofiev 2002
 type_species: Argestichthys vysotzkyi
 type_species_note: The only valid species.
@@ -38,20 +38,17 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: danata-turkmenistan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Turkmenistan
-  regions:
-  - Balkan Region
+  regions: [Balkan Region]
   interval: Paleocene
   occurrences: 1
-  ma:
-  - 56.0
-  - 66.0
+  ma: [56.0, 66.0]
+  id: unnamed-uylya-kushlyuk-village-northeast-turkmenistan
 fossil_material:
   holotype: ''
   material: ''
@@ -70,8 +67,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'A. M. Prokofiev. 2002. A new genus of cutlassfish from the Upper Paleocene of Turkmenistan (Scombroidei: Trichiuroidea).
-    Zoosystematica Rossica 11(1):229-233'
+  text: 'A. M. Prokofiev. 2002. A new genus of cutlassfish from the Upper Paleocene of Turkmenistan (Scombroidei:
+    Trichiuroidea). Zoosystematica Rossica 11(1):229-233'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Argestichthys (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Argestichthys

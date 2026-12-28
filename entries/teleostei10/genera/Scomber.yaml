@@ -99,28 +99,22 @@ species:
 formations:
 - formation: Modelo
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Miocene
   occurrences: 7
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: modelo-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Bologna
-  - Veneto
+  regions: [Bologna, Veneto]
   interval: Early Miocene–Gelasian
   occurrences: 6
-  ma:
-  - 1.8
-  - 23.04
+  ma: [1.8, 23.04]
+  id: [unnamed-monte-bolca-italy, unnamed-torrente-samoggia-italy]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -128,9 +122,8 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 3
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: [unnamed-oran-ravin-blanc-algeria, unnamed-saint-denis-du-sig-algeria]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -138,21 +131,19 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-suslanesti-romania
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Adygeya
-  - Chechnya
+  regions: [Adygeya, Chechnya]
   interval: Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id:
+  - unnamed-groznyy-miocene-russia
+  - unnamed-khadyzhenskaya-rr-station-russia
 - formation: Unnamed unit
   group: Ieper
   members: []
@@ -160,54 +151,44 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Unnamed unit
   group: Maikop
-  members:
-  - a2; 5
+  members: [a2; 5]
   country: Azerbaijan
   regions: []
   interval: Aquitanian
   occurrences: 1
-  ma:
-  - 20.45
-  - 23.04
+  ma: [20.45, 23.04]
+  id: maikop-group-azerbaijan
 - formation: Rosarito Beach
   group: ''
-  members:
-  - Los Indios
+  members: [Los Indios]
   country: Mexico
-  regions:
-  - Baja California
+  regions: [Baja California]
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: rosarito-beach-mexico
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Unnamed unit
   group: Morozaki
   members: []
   country: Japan
-  regions:
-  - Aichi
+  regions: [Aichi]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: morozaki-group-japan
 - formation: Sakaraul Horizon
   group: ''
   members: []
@@ -215,53 +196,44 @@ formations:
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: sakaraul-horizon-russia
 - formation: Raz-el-Ain
   group: ''
   members: []
   country: Algeria
-  regions:
-  - Oran
+  regions: [Oran]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: raz-el-ain-algeria
 - formation: Menilite
   group: ''
-  members:
-  - Dynów
+  members: [Dynów]
   country: Czech Republic
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: menilite-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: unnamed-amnissos-greece
 - formation: Tsurevsky
   group: ''
   members: []
   country: Russia
-  regions:
-  - Goryachii
+  regions: [Goryachii]
   interval: Sarmatian
   occurrences: 1
-  ma:
-  - 11.63
-  - 12.8
+  ma: [11.63, 12.8]
+  id: tsurevsky-russia
 - formation: Kurasi
   group: ''
   members: []
@@ -269,9 +241,8 @@ formations:
   regions: []
   interval: Middle Miocene–Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 15.98
+  ma: [5.333, 15.98]
+  id: kurasi-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -279,9 +250,18 @@ formations:
   regions: []
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-saubriges-paleocanyon-chattian-france
+distribution:
+  summary: ''
+  countries: [AU, CA, CL, ES, FR, GB, GQ, IE, MX, NL, 'NO', NZ, PT, SE, SJ, US, ZA]
+  introduced: []
+  records: 278157
+  gbif_key: 2374148
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -309,7 +289,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Scomber colias on iNaturalist ((c) Ben Jobson, some rights reserved (CC BY), uploaded by Ben Jobson)
+  caption: Photograph of Scomber colias on iNaturalist ((c) Ben Jobson, some rights reserved (CC BY), uploaded by
+    Ben Jobson)
   width: 1024
   height: 768
   review: unreviewed
@@ -336,22 +317,23 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: literature
   text: 'Abdussamad, E. M.; Sukumaran, Sandhya; K. O. Ratheesh, Arun; Koya, K. Mohamed; Koya, K. P. S.; Rohit, Prathibha;
-    Reader, Sally; Akhilesh, K. V.; Gopalakrishnan, A. 2016. ''''Scomber indicus'''', a new species of mackerel (Scombridae:
-    Scombrini) from Eastern Arabian Sea. Indian Journal of Fisheries 63(3): 1–10. doi:10.21077/ijf.2016.63.3.59184-01'
+    Reader, Sally; Akhilesh, K. V.; Gopalakrishnan, A. 2016. ''''Scomber indicus'''', a new species of mackerel
+    (Scombridae: Scombrini) from Eastern Arabian Sea. Indian Journal of Fisheries 63(3): 1–10. doi:10.21077/ijf.2016.63.3.59184-01'
 - kind: literature
-  text: 'Monsch, Kenneth A.; Bannikov, Alexandre F. 2011. New taxonomic synopses and revision of the scombroid fishes (Scombroidei,
-    Perciformes), including billfishes, from the Cenozoic of territories of the former USSR. Earth and Environmental Science
-    Transactions of the Royal Society of Edinburgh 102(4): 253–300. doi:10.1017/S1755691011010085'
+  text: 'Monsch, Kenneth A.; Bannikov, Alexandre F. 2011. New taxonomic synopses and revision of the scombroid fishes
+    (Scombroidei, Perciformes), including billfishes, from the Cenozoic of territories of the former USSR. Earth
+    and Environmental Science Transactions of the Royal Society of Edinburgh 102(4): 253–300. doi:10.1017/S1755691011010085'
 - kind: literature
-  text: 'Bannikov, A. F.; Erebakan, I. G. 2022. A new species of mackerel (''''Scomber'''', Scombroidei) from the Tarkhanian
-    (Lowermost Middle Miocene) of the Northwestern Caucasus. Paleontological Journal 56(5): 574–582. doi:10.1134/S0031030122050057'
+  text: 'Bannikov, A. F.; Erebakan, I. G. 2022. A new species of mackerel (''''Scomber'''', Scombroidei) from the
+    Tarkhanian (Lowermost Middle Miocene) of the Northwestern Caucasus. Paleontological Journal 56(5): 574–582.
+    doi:10.1134/S0031030122050057'
 - kind: literature
-  text: 'Bannikov, A. F.; Erebakan, I. G. 2023. On the evolution of some groups of marine bony fishes in the Cenozoic of the
-    Tethys and Paratethys. Paleontological Journal 57(5): 475–490. doi:10.1134/S0031030123050015'
+  text: 'Bannikov, A. F.; Erebakan, I. G. 2023. On the evolution of some groups of marine bony fishes in the Cenozoic
+    of the Tethys and Paratethys. Paleontological Journal 57(5): 475–490. doi:10.1134/S0031030123050015'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Scomber (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scomber
@@ -361,6 +343,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Scomber”. English Wikipedia, revision 1387143911.
   url: https://en.wikipedia.org/w/index.php?title=Scomber&oldid=1387143911
+- kind: database
+  text: GBIF.org — occurrence records of Scomber per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2374148
 curation:
   status: draft
   origin: ai-draft

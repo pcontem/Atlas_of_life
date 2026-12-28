@@ -82,13 +82,11 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Osetiya
+  regions: [Osetiya]
   interval: Rupelian
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: pshekha-horizon-russia
 - formation: Dabakhana Svita
   group: ''
   members: []
@@ -96,9 +94,8 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: dabakhana-svita-georgia
 - formation: Danata
   group: ''
   members: []
@@ -106,9 +103,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: danata-turkmenistan
 - formation: Kuma Horizon
   group: ''
   members: []
@@ -116,20 +112,17 @@ formations:
   regions: []
   interval: Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: kuma-horizon-russia
 - formation: Menilite
   group: ''
-  members:
-  - Dynów
+  members: [Dynów]
   country: Czech Republic
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: menilite-czech-republic
 fossil_material:
   holotype: ''
   material: ''
@@ -162,15 +155,15 @@ sources:
 - kind: original
   text: L. Agassiz. 1835. Recherches Sur Les Poissons Fossiles. Tome V (4me livraison)
 - kind: literature
-  text: 'Monsch, Kenneth A.; Bannikov, Alexandre F. 2011. New taxonomic synopses and revision of the scombroid fishes (Scombroidei,
-    Perciformes), including billfishes, from the Cenozoic of territories of the former USSR. Earth and Environmental Science
-    Transactions of the Royal Society of Edinburgh 102(4): 253–300. doi:10.1017/S1755691011010085'
+  text: 'Monsch, Kenneth A.; Bannikov, Alexandre F. 2011. New taxonomic synopses and revision of the scombroid fishes
+    (Scombroidei, Perciformes), including billfishes, from the Cenozoic of territories of the former USSR. Earth
+    and Environmental Science Transactions of the Royal Society of Edinburgh 102(4): 253–300. doi:10.1017/S1755691011010085'
 - kind: literature
-  text: 'Bannikov, A. F.; Erebakan, I. G. 2023. On the Evolution of Some Groups of Marine Bony Fishes in the Cenozoic of the
-    Tethys and Paratethys. Paleontological Journal 57(5): 475–490. doi:10.1134/S0031030123050015'
+  text: 'Bannikov, A. F.; Erebakan, I. G. 2023. On the Evolution of Some Groups of Marine Bony Fishes in the Cenozoic
+    of the Tethys and Paratethys. Paleontological Journal 57(5): 475–490. doi:10.1134/S0031030123050015'
 - kind: literature
-  text: 'Bratishko, A.; Udovychenko, M. 2013. Fish otoliths from the Early Oligocene of Mangyshlak, Kazakhstan. N. Jb. Geol.
-    Palaeont. Abh. 270(2): 195–208. doi:10.1127/0077-7749/2013/0366'
+  text: 'Bratishko, A.; Udovychenko, M. 2013. Fish otoliths from the Early Oligocene of Mangyshlak, Kazakhstan.
+    N. Jb. Geol. Palaeont. Abh. 270(2): 195–208. doi:10.1127/0077-7749/2013/0366'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Palimphyes (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palimphyes

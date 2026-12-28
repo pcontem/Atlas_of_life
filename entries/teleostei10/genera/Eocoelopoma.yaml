@@ -56,16 +56,13 @@ species:
 formations:
 - formation: London Clay
   group: Thames
-  members:
-  - Middle Clay
+  members: [Middle Clay]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 7
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Danata
   group: ''
   members: []
@@ -73,9 +70,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: danata-turkmenistan
 fossil_material:
   holotype: ''
   material: ''
@@ -96,19 +92,20 @@ sources:
 - kind: original
   text: A. S. Woodward. 1901. Catalogue of Fossil Fishes in the British Museum (Natural History), Part IV
 - kind: literature
-  text: 'Monsch, Kenneth A.; Bannikov, Alexandre F. 2011. New taxonomic synopses and revision of the scombroid fishes (Scombroidei,
-    Perciformes), including billfishes, from the Cenozoic of territories of the former USSR. Earth and Environmental Science
-    Transactions of the Royal Society of Edinburgh 102(4): 253–300. doi:10.1017/S1755691011010085'
+  text: 'Monsch, Kenneth A.; Bannikov, Alexandre F. 2011. New taxonomic synopses and revision of the scombroid fishes
+    (Scombroidei, Perciformes), including billfishes, from the Cenozoic of territories of the former USSR. Earth
+    and Environmental Science Transactions of the Royal Society of Edinburgh 102(4): 253–300. doi:10.1017/S1755691011010085'
 - kind: literature
-  text: 'Beckett, Hermione T.; Friedman, Matt 2016. The one that got away from Smith Woodward: cranial anatomy of Micrornatus
-    (Acanthomorpha: Scombridae) revealed using computed microtomography. Geological Society, London, Special Publications
-    430(1): 337–353. doi:10.1144/SP430.16'
+  text: 'Beckett, Hermione T.; Friedman, Matt 2016. The one that got away from Smith Woodward: cranial anatomy of
+    Micrornatus (Acanthomorpha: Scombridae) revealed using computed microtomography. Geological Society, London,
+    Special Publications 430(1): 337–353. doi:10.1144/SP430.16'
 - kind: literature
-  text: 'Monsch, Kenneth A. 2004. Revision of the scombroid fishes from the Cenozoic of England. Earth and Environmental Science
-    Transactions of the Royal Society of Edinburgh 95(3–4): 445–489. doi:10.1017/S0263593300001164'
+  text: 'Monsch, Kenneth A. 2004. Revision of the scombroid fishes from the Cenozoic of England. Earth and Environmental
+    Science Transactions of the Royal Society of Edinburgh 95(3–4): 445–489. doi:10.1017/S0263593300001164'
 - kind: literature
-  text: 'Friedman, Matt; Beckett, Hermione T.; Close, Roger A.; Johanson, Zerina 2016. The English Chalk and London Clay:
-    two remarkable British bony fish Lagerstätten. Geological Society, London, Special Publications 430(1): 165–200. doi:10.1144/SP430.18'
+  text: 'Friedman, Matt; Beckett, Hermione T.; Close, Roger A.; Johanson, Zerina 2016. The English Chalk and London
+    Clay: two remarkable British bony fish Lagerstätten. Geological Society, London, Special Publications 430(1):
+    165–200. doi:10.1144/SP430.18'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eocoelopoma (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocoelopoma

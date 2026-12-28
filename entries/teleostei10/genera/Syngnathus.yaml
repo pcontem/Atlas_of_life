@@ -293,39 +293,33 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Bologna
-  - Sicile
-  - Sicily
-  - Tuscany
+  regions: [Bologna, Sicile, Sicily, Tuscany]
   interval: Middle Miocene–Gelasian
   occurrences: 19
-  ma:
-  - 1.8
-  - 15.98
+  ma: [1.8, 15.98]
+  id:
+  - unnamed-bessima-italy
+  - unnamed-masseria-il-salto-italy
+  - unnamed-orciano-pisano-italy
+  - unnamed-torrente-samoggia-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Tortonian–Piacenzian
   occurrences: 6
-  ma:
-  - 2.58
-  - 11.63
+  ma: [2.58, 11.63]
+  id: [unnamed-amnissos-greece, unnamed-roufas-greece, unnamed-voutes-greece]
 - formation: Monterey
   group: ''
-  members:
-  - Altamira Shale
+  members: [Altamira Shale]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Miocene
   occurrences: 3
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: monterey-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -333,9 +327,11 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 3
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id:
+  - unnamed-oran-ravin-blanc-algeria
+  - unnamed-sidi-brahim-algeria
+  - unnamed-tripoli-of-gambetta-algeria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -343,67 +339,53 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 3
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-cozla-romania
 - formation: Puente
   group: ''
-  members:
-  - Yorba
+  members: [Yorba]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: puente-united-states
 - formation: Unnamed unit
   group: Maikop
-  members:
-  - 3 & 4
-  - c; 6-8
+  members: [3 & 4, c; 6-8]
   country: Azerbaijan
   regions: []
   interval: Aquitanian–Burdigalian
   occurrences: 2
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: maikop-group-azerbaijan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Modelo
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: modelo-united-states
 - formation: Makrilia
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Tortonian
   occurrences: 2
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: makrilia-greece
 - formation: Finikia
   group: ''
   members: []
@@ -411,20 +393,17 @@ formations:
   regions: []
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: finikia-greece
 - formation: Pakhna
   group: ''
-  members:
-  - Lophos
+  members: [Lophos]
   country: Cyprus
   regions: []
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: pakhna-cyprus
 - formation: Unnamed unit
   group: ''
   members: []
@@ -432,20 +411,17 @@ formations:
   regions: []
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-androlikou-cyprus
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Adygeia
+  regions: [Adygeia]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-belaya-river-upstream-of-abadzekhskaya-russia
 - formation: Zuramakent horizon
   group: ''
   members: []
@@ -453,42 +429,45 @@ formations:
   regions: []
   interval: Oligocene–Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 33.9
+  ma: [5.333, 33.9]
+  id: zuramakent-horizon-russia
 - formation: Raz-el-Ain
   group: ''
   members: []
   country: Algeria
-  regions:
-  - Oran
+  regions: [Oran]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: raz-el-ain-algeria
 - formation: Coraline Limestone
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Malta
   regions: []
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: coraline-limestone-malta
 - formation: Zdanice-Hustopece
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: zdanice-hustopece-czech-republic
+distribution:
+  summary: ''
+  countries: [BE, CA, DE, DK, ES, FI, FR, GB, IE, IT, JP, MR, NL, 'NO', PL, RU, SE, UA, US, ZA]
+  introduced: []
+  records: 104052
+  gbif_key: 2332887
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -689,16 +668,16 @@ images:
   height: 455
   review: unreviewed
 - kind: life
-  file: Illustration from The Natural History of British Fishes (1802) by Edward Donovan, digitally enhanced by rawpixel-com
-    51.jpg
+  file: Illustration from The Natural History of British Fishes (1802) by Edward Donovan, digitally enhanced by
+    rawpixel-com 51.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Illustration_from_The_Natural_History_of_British_Fishes_%281802%29_by_Edward_Donovan%2C_digitally_enhanced_by_rawpixel-com_51.jpg/960px-Illustration_from_The_Natural_History_of_British_Fishes_%281802%29_by_Edward_Donovan%2C_digitally_enhanced_by_rawpixel-com_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Illustration_from_The_Natural_History_of_British_Fishes_(1802)_by_Edward_Donovan,_digitally_enhanced_by_rawpixel-com_51.jpg
   artist: Rawpixel
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   date: '2017-10-31'
-  caption: Illustration from The Natural History of British Fishes (1802) by Edward Donovan, digitally enhanced by rawpixel-com
-    51
+  caption: Illustration from The Natural History of British Fishes (1802) by Edward Donovan, digitally enhanced
+    by rawpixel-com 51
   width: 2500
   height: 1125
   review: unreviewed
@@ -737,17 +716,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Syngnathus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Syngnathus
 - kind: database
-  text: Catalogue of Life, latest release — Syngnathus Linnaeus, 1758 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Syngnathus Linnaeus, 1758 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWGX
 - kind: encyclopedia
   text: Wikipedia contributors. “Syngnathus”. English Wikipedia, revision 1387169880.
   url: https://en.wikipedia.org/w/index.php?title=Syngnathus&oldid=1387169880
+- kind: database
+  text: GBIF.org — occurrence records of Syngnathus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2332887
 curation:
   status: draft
   origin: ai-draft

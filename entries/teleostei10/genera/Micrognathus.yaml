@@ -48,12 +48,6 @@ species:
   last_ma: null
   interval: ''
   reference: ''
-- name: Micrognathus edmonsoni
-  authority: (Pietschmann)
-  first_ma: null
-  last_ma: null
-  interval: ''
-  reference: ''
 - name: Micrognathus erugatus
   authority: Herald & Dawson 1974
   first_ma: null
@@ -79,6 +73,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BQ, BR, GP, ID, JP, KY, MQ, MX, NC, PF, VI]
+  introduced: []
+  records: 189
+  gbif_key: 2333168
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -133,11 +137,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Micrognathus Duncker, 1912 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Micrognathus Duncker, 1912 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVJQR
 - kind: encyclopedia
   text: Wikipedia contributors. “Micrognathus”. English Wikipedia, revision 1386057362.
   url: https://en.wikipedia.org/w/index.php?title=Micrognathus&oldid=1386057362
+- kind: database
+  text: GBIF.org — occurrence records of Micrognathus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2333168
 curation:
   status: draft
   origin: ai-draft
@@ -146,4 +154,6 @@ curation:
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - Micrognathus edmonsoni, listed by the Catalogue of Life without a year of publication, is left out of the species
+    until its authority is checked.
   reviews: []

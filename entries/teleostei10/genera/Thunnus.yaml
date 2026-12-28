@@ -9,9 +9,7 @@ type_species_note: ''
 summary: 'True tunas: warm-bodied ocean giants, from the albacore to the Atlantic bluefin.'
 extant: true
 size:
-  length_m:
-  - 4.6
-  - 4.6
+  length_m: [4.6, 4.6]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 2
@@ -115,37 +113,29 @@ formations:
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Zanclean
   occurrences: 2
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: yorktown-united-states
 - formation: Monterey
   group: ''
-  members:
-  - Altamira Shale
+  members: [Altamira Shale]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Barstovian–Tortonian
   occurrences: 2
-  ma:
-  - 7.246
-  - 16.3
+  ma: [7.246, 16.3]
+  id: monterey-united-states
 - formation: Rosarito Beach
   group: ''
-  members:
-  - Los Indios
+  members: [Los Indios]
   country: Mexico
-  regions:
-  - Baja California
+  regions: [Baja California]
   interval: Langhian
   occurrences: 2
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: rosarito-beach-mexico
 - formation: Unnamed unit
   group: ''
   members: []
@@ -153,20 +143,17 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: unnamed-monte-bolca-italy
 - formation: Pungo River
   group: ''
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Aquitanian–Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 23.04
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
 - formation: Bahía Inglesa
   group: ''
   members: []
@@ -174,76 +161,62 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: bahia-inglesa-chile
 - formation: Unnamed unit
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-walthamstow-united-kingdom
 - formation: Cromer Forest Bed
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: cromer-forest-bed-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Argolida
+  regions: [Argolida]
   interval: Late Pleistocene–Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.129
+  ma: [0.0, 0.129]
+  id: unnamed-franchthi-cave-greece
 - formation: Purisima
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: purisima-united-states
 - formation: Calvert
   group: Chesapeake
-  members:
-  - Plum Point
+  members: [Plum Point]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Serravallian
   occurrences: 1
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: calvert-united-states
 - formation: Kuma Horizon
   group: ''
   members: []
   country: Georgia
-  regions:
-  - Abkhazia
+  regions: [Abkhazia]
   interval: Middle Eocene
   occurrences: 1
-  ma:
-  - 37.71
-  - 48.07
+  ma: [37.71, 48.07]
+  id: kuma-horizon-georgia
 - formation: Krosno Series
   group: ''
   members: []
@@ -251,9 +224,8 @@ formations:
   regions: []
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: krosno-series-ukraine
 - formation: Unnamed unit
   group: Maikop
   members: []
@@ -261,31 +233,26 @@ formations:
   regions: []
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: maikop-group-azerbaijan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Tschechien
+  regions: [Tschechien]
   interval: Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: unnamed-nikoltschitz-czech-republic
 - formation: Kievskaya
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Dnipropetrovska Oblast
+  regions: [Dnipropetrovska Oblast]
   interval: Late Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: kievskaya-ukraine
 - formation: Pshekha Horizon
   group: ''
   members: []
@@ -293,20 +260,17 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: pshekha-horizon-russia
 - formation: Pisco
   group: ''
-  members:
-  - P0
+  members: [P0]
   country: Peru
   regions: []
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: pisco-peru
 - formation: Unnamed unit
   group: ''
   members: []
@@ -314,9 +278,8 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-jortveit-norway
 - formation: Chilcatay
   group: ''
   members: []
@@ -324,20 +287,64 @@ formations:
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: chilcatay-peru
 - formation: Coquimbo
   group: ''
   members: []
   country: Chile
-  regions:
-  - Coquimbo Region
+  regions: [Coquimbo Region]
   interval: Late Miocene–Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 11.63
+  ma: [2.58, 11.63]
+  id: coquimbo-chile
+distribution:
+  summary: ''
+  countries:
+  - AT
+  - AU
+  - BR
+  - BS
+  - CL
+  - CO
+  - CR
+  - CU
+  - DE
+  - DK
+  - ES
+  - FO
+  - FR
+  - GA
+  - GB
+  - GH
+  - GL
+  - HT
+  - IE
+  - IO
+  - IS
+  - IT
+  - MR
+  - MX
+  - NL
+  - 'NO'
+  - NZ
+  - PR
+  - PT
+  - SB
+  - SC
+  - SE
+  - SJ
+  - US
+  - VE
+  - VI
+  - YT
+  introduced: []
+  records: 239400
+  gbif_key: 2373932
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -488,20 +495,23 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Bernal, Diego; Brill, Richard W.; Dickson, Kathryn A.; Shiels, Holly A. 2017. Sharing the water column: physiological
-    mechanisms underlying species-specific habitat use in tunas. Reviews in Fish Biology and Fisheries 27(4): 843–880. doi:10.1007/s11160-017-9497-7'
+  text: 'Bernal, Diego; Brill, Richard W.; Dickson, Kathryn A.; Shiels, Holly A. 2017. Sharing the water column:
+    physiological mechanisms underlying species-specific habitat use in tunas. Reviews in Fish Biology and Fisheries
+    27(4): 843–880. doi:10.1007/s11160-017-9497-7'
 - kind: literature
-  text: 'Alvarado Bremer, J.R.; Naseri, I.; Ely, B. 2016. ROrthodox and unorthodox phylogenetic relationships among tunas
-    revealed by the nucleotide sequence analysis of the mitochondrial DNA control region. Journal of Fish Biology 50(3): 540–554.
-    doi:10.1111/j.1095-8649.1997.tb01948.x'
+  text: 'Alvarado Bremer, J.R.; Naseri, I.; Ely, B. 2016. ROrthodox and unorthodox phylogenetic relationships among
+    tunas revealed by the nucleotide sequence analysis of the mitochondrial DNA control region. Journal of Fish
+    Biology 50(3): 540–554. doi:10.1111/j.1095-8649.1997.tb01948.x'
 - kind: literature
-  text: 'Graham, Jeffrey B. 2004. Tuna Comparative Physiology. The Journal of Experimental Biology 207(23): 4015–4024. doi:10.1242/jeb.01267'
+  text: 'Graham, Jeffrey B. 2004. Tuna Comparative Physiology. The Journal of Experimental Biology 207(23): 4015–4024.
+    doi:10.1242/jeb.01267'
 - kind: literature
-  text: 'Díaz-Arce, Natalia; Arrizabalaga, Haritz; Murua, Hilario; Irigoien, Xabier; Rodríguez-Ezpelata, Naiara 2016. RAD-seq
-    derived genome-wide nuclear markers resolve the phylogeny of tunas. Molecular Phylogenetics and Evolution 102: 202–207.
-    doi:10.1016/j.ympev.2016.06.002'
+  text: 'Díaz-Arce, Natalia; Arrizabalaga, Haritz; Murua, Hilario; Irigoien, Xabier; Rodríguez-Ezpelata, Naiara
+    2016. RAD-seq derived genome-wide nuclear markers resolve the phylogeny of tunas. Molecular Phylogenetics and
+    Evolution 102: 202–207. doi:10.1016/j.ympev.2016.06.002'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thunnus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thunnus
@@ -511,6 +521,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Thunnus”. English Wikipedia, revision 1384825082.
   url: https://en.wikipedia.org/w/index.php?title=Thunnus&oldid=1384825082
+- kind: database
+  text: GBIF.org — occurrence records of Thunnus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2373932
 curation:
   status: draft
   origin: ai-draft

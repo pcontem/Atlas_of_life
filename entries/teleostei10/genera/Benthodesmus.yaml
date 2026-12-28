@@ -95,25 +95,20 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sicily
-  - Tuscany
+  regions: [Sicily, Tuscany]
   interval: Middle Miocene–Messinian
   occurrences: 5
-  ma:
-  - 5.333
-  - 15.98
+  ma: [5.333, 15.98]
+  id: [unnamed-bessima-italy, unnamed-orciano-pisano-italy]
 - formation: Unnamed unit
   group: Morozaki
   members: []
   country: Japan
-  regions:
-  - Aichi
+  regions: [Aichi]
   interval: Middle Miocene
   occurrences: 2
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: morozaki-group-japan
 - formation: Unnamed unit
   group: ''
   members: []
@@ -121,9 +116,18 @@ formations:
   regions: []
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-saubriges-paleocanyon-chattian-france
+distribution:
+  summary: ''
+  countries: [AU, BJ, BR, CA, CD, CG, CI, CM, ES, GA, GH, GN, GQ, GW, JP, LR, NC, NG, NZ, PF, PH, SL, TG, TW, US]
+  introduced: []
+  records: 1377
+  gbif_key: 2389329
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -202,17 +206,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: F. Ohe. 1993. Deep fish assemblage from the Middle Miocene Morozaki Group, southern part of Chita Penninsula, Aichi
-    Prefecture, central Japan. Fossils from the Miocene Morozaki Group. Nagoya, Japan
+  text: F. Ohe. 1993. Deep fish assemblage from the Middle Miocene Morozaki Group, southern part of Chita Penninsula,
+    Aichi Prefecture, central Japan. Fossils from the Miocene Morozaki Group. Nagoya, Japan
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Benthodesmus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Benthodesmus
 - kind: database
-  text: Catalogue of Life, latest release — Benthodesmus Goode & Bean, 1882 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Benthodesmus Goode & Bean, 1882 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTZKD
 - kind: encyclopedia
   text: Wikipedia contributors. “Benthodesmus”. English Wikipedia, revision 1202675705.
   url: https://en.wikipedia.org/w/index.php?title=Benthodesmus&oldid=1202675705
+- kind: database
+  text: GBIF.org — occurrence records of Benthodesmus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2389329
 curation:
   status: draft
   origin: ai-draft

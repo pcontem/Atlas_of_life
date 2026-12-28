@@ -115,6 +115,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [FM, GB, TF, US]
+  introduced: []
+  records: 93
+  gbif_key: 2394654
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -126,7 +136,8 @@ images:
   file: Pseudoscopelus lavenbergi.png
   url: https://upload.wikimedia.org/wikipedia/commons/1/13/Pseudoscopelus_lavenbergi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Pseudoscopelus_lavenbergi.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
+    NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -154,8 +165,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: "Photograph of Pseudoscopelus on iNaturalist ((c) \nUnspecified, Texas A&M Universtiy at Galveston, some rights\
-    \ reserved (CC BY))"
+  caption: "Photograph of Pseudoscopelus on iNaturalist ((c) \nUnspecified, Texas A&M Universtiy at Galveston, some\
+    \ rights reserved (CC BY))"
   width: 364
   height: 406
   review: unreviewed
@@ -182,16 +193,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pseudoscopelus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudoscopelus
 - kind: database
-  text: Catalogue of Life, latest release — Pseudoscopelus Lütken, 1892 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Pseudoscopelus Lütken, 1892 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVQLP
 - kind: encyclopedia
   text: Wikipedia contributors. “Pseudoscopelus”. English Wikipedia, revision 1256183494.
   url: https://en.wikipedia.org/w/index.php?title=Pseudoscopelus&oldid=1256183494
+- kind: database
+  text: GBIF.org — occurrence records of Pseudoscopelus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2394654
 curation:
   status: draft
   origin: ai-draft

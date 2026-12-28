@@ -5,6 +5,19 @@
 
 
 
+# Teleostei X — seahorses, gurnards, goatfishes, dragonets, mackerels and tunas (2026-12-28)
+
+Done: atlas.yml runs 77 and 80, 34 clade entries, 299 genus drafts, 24 excluded names. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths
+filled from the harvested text; present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Percomorpha, the root of Teleostei IX, which must be merged first.
+
+Open:
+- **Bare names**: Cariniceps, Eucynodus, Toxopoma (Owen 1854), Scomberodon, Trichiurichthys, Pinulothunnus and Xestias are little-studied fossils; some may be nomina dubia.
+- **Eutrichiurides**: PBDB gives a wider range than the text; ear stones reach up to the Pleistocene.
+- **Uylyakushlyukia** (Bannikov 2026) has no age or species in the harvested sources.
+- Agarcia and Petrodavia are only tentatively medusafishes; Gasterorhamphosus is read as the oldest syngnathiform.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets; drawings of living fishes are filed as `life`: check them in the triage page.
+- **Next volumes**: the other percomorphs: Anabantaria and Carangaria, Ovalentaria, Eupercaria (propose a division).
+
 # Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (2026-12-28)
 
 Done: atlas.yml runs 76 and 79, 33 clade entries, 574 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths filled from
@@ -31,7 +44,6 @@ Open:
 - Genera known only from fossil scales (David 1956) or ear stones are kept when PBDB or another source treats them as valid.
 - The ranges of fossil genera that PBDB flags as living (Berycopsis, Hoplopteryx, Caproberyx…) were corrected by hand.
 - Most genera still lack holotype, material and biology. The images were looked at on contact sheets (the town of Mora, people at Sio, maps, charts and plates taken out); drawings of living fishes are filed as `life`: check them in the triage page.
-- **Next volumes**: the percomorphs after Teleostei X: Anabantaria and Carangaria, Ovalentaria, Eupercaria (propose a division).
 
 # Teleostei VII — salmons, pikes, smelts, dragonfishes, lizardfishes and lanternfishes (2026-12-27)
 

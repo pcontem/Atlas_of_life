@@ -61,9 +61,8 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: dabakhana-svita-georgia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -71,42 +70,35 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-cozla-romania
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Monterey
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: monterey-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: soledad-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -114,9 +106,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: pesciara-italy
 - formation: Danata
   group: ''
   members: []
@@ -124,20 +115,17 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: danata-turkmenistan
 - formation: Thies
   group: ''
-  members:
-  - Ngazobil
+  members: [Ngazobil]
   country: Senegal
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: thies-senegal
 fossil_material:
   holotype: ''
   material: ''
@@ -168,8 +156,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. S. Jordan. 1919. Fossil fishes from the Soledad deposits of Southern California. Leland Stanford Junior University,
-    University Series
+  text: D. S. Jordan. 1919. Fossil fishes from the Soledad deposits of Southern California. Leland Stanford Junior
+    University, University Series
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Auxides (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Auxides

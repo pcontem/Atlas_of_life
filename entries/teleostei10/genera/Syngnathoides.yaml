@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The alligator pipefish, a green, grasping-tailed pipefish of Indo-Pacific seagrass.
 extant: true
 size:
-  length_m:
-  - 0.29
-  - 0.29
+  length_m: [0.29, 0.29]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 1
@@ -33,6 +31,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, ID, JP, KE, NC, PH, SG, TZ]
+  introduced: []
+  records: 215
+  gbif_key: 2333299
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -171,14 +179,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Takahashi, Eri 2003. Growth and Reproduction of Double-Ended Pipefish, ''''Syngnathoides biaculeatus'''', in Moreton
-    Bay, Queensland, Australia. Environmental Biology of Fishes 67(1): 23–33. doi:10.1023/A:1024416031274'
+  text: 'Takahashi, Eri 2003. Growth and Reproduction of Double-Ended Pipefish, ''''Syngnathoides biaculeatus'''',
+    in Moreton Bay, Queensland, Australia. Environmental Biology of Fishes 67(1): 23–33. doi:10.1023/A:1024416031274'
 - kind: database
-  text: Catalogue of Life, latest release — Syngnathoides Bleeker, 1851 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Syngnathoides Bleeker, 1851 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWGW
 - kind: encyclopedia
   text: Wikipedia contributors. “Alligator pipefish”. English Wikipedia, revision 1313909610.
   url: https://en.wikipedia.org/w/index.php?title=Alligator_pipefish&oldid=1313909610
+- kind: database
+  text: GBIF.org — occurrence records of Syngnathoides per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2333299
 curation:
   status: draft
   origin: ai-draft

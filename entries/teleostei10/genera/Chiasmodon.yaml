@@ -67,6 +67,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, CA, CI, GL, IS, MX, NZ, US, ZA]
+  introduced: []
+  records: 944
+  gbif_key: 2394674
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -78,7 +88,8 @@ images:
   file: Chiasmodon subniger;.png
   url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Chiasmodon_subniger%3B.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Chiasmodon_subniger;.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
+    NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -94,8 +105,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Chiasmodon harteli on iNaturalist ((c) Julien Savoie, some rights reserved (CC BY), uploaded by Julien
-    Savoie)
+  caption: Photograph of Chiasmodon harteli on iNaturalist ((c) Julien Savoie, some rights reserved (CC BY), uploaded
+    by Julien Savoie)
   width: 1024
   height: 768
   review: unreviewed
@@ -158,11 +169,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Chiasmodon Johnson, 1864 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Chiasmodon Johnson, 1864 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV5XK
 - kind: encyclopedia
   text: Wikipedia contributors. “Chiasmodon”. English Wikipedia, revision 1369157847.
   url: https://en.wikipedia.org/w/index.php?title=Chiasmodon&oldid=1369157847
+- kind: database
+  text: GBIF.org — occurrence records of Chiasmodon per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2394674
 curation:
   status: draft
   origin: ai-draft

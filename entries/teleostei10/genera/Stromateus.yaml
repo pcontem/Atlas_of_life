@@ -43,6 +43,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, CI, CL, CM, ES, GA, GH, GN, GQ, GW, LR, NG, SL, ZA]
+  introduced: []
+  records: 12217
+  gbif_key: 2391111
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -145,17 +155,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Stromateus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stromateus
 - kind: database
-  text: Catalogue of Life, latest release — Stromateus Linnaeus, 1758 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Stromateus Linnaeus, 1758 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVVF3
 - kind: encyclopedia
   text: Wikipedia contributors. “Stromateus”. English Wikipedia, revision 1387144366.
   url: https://en.wikipedia.org/w/index.php?title=Stromateus&oldid=1387144366
+- kind: database
+  text: GBIF.org — occurrence records of Stromateus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2391111
 curation:
   status: draft
   origin: ai-draft

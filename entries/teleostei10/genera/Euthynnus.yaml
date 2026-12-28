@@ -50,21 +50,90 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 2
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: [unnamed-oran-ravin-blanc-algeria, unnamed-tripoli-of-gambetta-algeria]
 - formation: Rosarito Beach
   group: ''
-  members:
-  - Los Indios
+  members: [Los Indios]
   country: Mexico
-  regions:
-  - Baja California
+  regions: [Baja California]
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: rosarito-beach-mexico
+distribution:
+  summary: ''
+  countries:
+  - AE
+  - AL
+  - AO
+  - AU
+  - BJ
+  - BM
+  - BR
+  - CG
+  - CI
+  - CM
+  - CN
+  - CO
+  - CR
+  - CV
+  - DZ
+  - EC
+  - ES
+  - FO
+  - FR
+  - GA
+  - GB
+  - GH
+  - GN
+  - GP
+  - GQ
+  - GR
+  - GT
+  - GW
+  - HN
+  - HR
+  - ID
+  - IL
+  - IN
+  - IO
+  - IT
+  - JP
+  - LK
+  - LR
+  - ME
+  - MG
+  - MR
+  - MV
+  - MX
+  - MY
+  - MZ
+  - NC
+  - PA
+  - PF
+  - RE
+  - SB
+  - SC
+  - SL
+  - SN
+  - ST
+  - TF
+  - TH
+  - TR
+  - TW
+  - TZ
+  - UM
+  - US
+  - YT
+  - ZA
+  introduced: []
+  records: 4097
+  gbif_key: 5208560
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -227,7 +296,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Euthynnus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Euthynnus
@@ -237,6 +307,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Euthynnus”. English Wikipedia, revision 1354864822.
   url: https://en.wikipedia.org/w/index.php?title=Euthynnus&oldid=1354864822
+- kind: database
+  text: GBIF.org — occurrence records of Euthynnus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/5208560
 curation:
   status: draft
   origin: ai-draft

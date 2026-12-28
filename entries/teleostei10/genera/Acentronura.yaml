@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Pygmy pipehorses of the Indo-Pacific, halfway in looks between pipefishes and seahorses.
 extant: true
 size:
-  length_m:
-  - 0.08
-  - 0.08
+  length_m: [0.08, 0.08]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 1
@@ -38,12 +36,6 @@ species:
   last_ma: null
   interval: ''
   reference: ''
-- name: Acentronura gracillima
-  authority: Kaup
-  first_ma: null
-  last_ma: null
-  interval: ''
-  reference: ''
 - name: Acentronura tentaculata
   authority: Günther 1870
   first_ma: null
@@ -51,6 +43,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [ID, IL, JP, NC, PG, PH, TL]
+  introduced: []
+  records: 371
+  gbif_key: 2332968
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -222,7 +224,8 @@ images:
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
   date: ''
-  caption: Photograph of Acentronura tentaculata on iNaturalist ((c) Ewout Knoester，保留部分权利（CC BY-SA）, 由 Ewout Knoester 上传)
+  caption: Photograph of Acentronura tentaculata on iNaturalist ((c) Ewout Knoester，保留部分权利（CC BY-SA）, 由 Ewout Knoester
+    上传)
   width: 1024
   height: 684
   review: unreviewed
@@ -242,6 +245,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Acentronura”. English Wikipedia, revision 1386249996.
   url: https://en.wikipedia.org/w/index.php?title=Acentronura&oldid=1386249996
+- kind: database
+  text: GBIF.org — occurrence records of Acentronura per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2332968
 curation:
   status: draft
   origin: ai-draft
@@ -250,4 +256,6 @@ curation:
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - Acentronura gracillima, listed by the Catalogue of Life without a year of publication, is left out of the species
+    until its authority is checked.
   reviews: []

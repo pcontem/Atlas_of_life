@@ -320,9 +320,11 @@ formations:
   regions: []
   interval: Zanclean–Gelasian
   occurrences: 4
-  ma:
-  - 1.8
-  - 5.333
+  ma: [1.8, 5.333]
+  id:
+  - unnamed-fiume-metauro-italy
+  - unnamed-poggio-berni-italy
+  - unnamed-villa-potenza-italy
 - formation: Dol
   group: ''
   members: []
@@ -330,9 +332,75 @@ formations:
   regions: []
   interval: Sarmatian
   occurrences: 2
-  ma:
-  - 11.63
-  - 12.8
+  ma: [11.63, 12.8]
+  id: dol-slovenia
+distribution:
+  summary: ''
+  countries:
+  - AU
+  - BM
+  - BQ
+  - BR
+  - BZ
+  - CA
+  - CI
+  - CM
+  - CN
+  - CR
+  - CW
+  - DE
+  - DK
+  - EC
+  - EG
+  - ES
+  - FJ
+  - FR
+  - GA
+  - GB
+  - GH
+  - GN
+  - GP
+  - GR
+  - HK
+  - HN
+  - HR
+  - ID
+  - IL
+  - IT
+  - JP
+  - KE
+  - KY
+  - LR
+  - MQ
+  - MX
+  - MY
+  - MZ
+  - NC
+  - NG
+  - NL
+  - NZ
+  - PA
+  - PG
+  - PH
+  - PT
+  - SG
+  - SL
+  - TH
+  - TL
+  - TW
+  - TZ
+  - UA
+  - US
+  - VI
+  - VN
+  - ZA
+  introduced: []
+  records: 25340
+  gbif_key: 8156547
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -543,32 +611,37 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Žalohar J. 2009. Two new species of seahorses (Syngnathidae, ''''Hippocampus'''') from the Middle Miocene (Sarmatian)
-    Coprolitic Horizon in Tunjice Hills, Slovenia: The oldest fossil record of seahorses. Annales de Paléontologie 95(2):
-    71–96. doi:10.1016/j.annpal.2009.03.002'
+  text: 'Žalohar J. 2009. Two new species of seahorses (Syngnathidae, ''''Hippocampus'''') from the Middle Miocene
+    (Sarmatian) Coprolitic Horizon in Tunjice Hills, Slovenia: The oldest fossil record of seahorses. Annales de
+    Paléontologie 95(2): 71–96. doi:10.1016/j.annpal.2009.03.002'
 - kind: literature
-  text: 'Teske PR 2009. Evolution of seahorses'' upright posture was linked to Oligocene expansion of seagrass habitats. Biol.
-    Lett. 5(4): 521–3. doi:10.1098/rsbl.2009.0152'
+  text: 'Teske PR 2009. Evolution of seahorses'' upright posture was linked to Oligocene expansion of seagrass habitats.
+    Biol. Lett. 5(4): 521–3. doi:10.1098/rsbl.2009.0152'
 - kind: literature
-  text: 'Teske PR 2004. The evolutionary history of seahorses (Syngnathidae: Hippocampus): molecular data suggest a West Pacific
-    origin and two invasions of the Atlantic Ocean. Mol Phylogenet Evol 30(2): 273–86. doi:10.1016/S1055-7903(03)00214-8'
+  text: 'Teske PR 2004. The evolutionary history of seahorses (Syngnathidae: Hippocampus): molecular data suggest
+    a West Pacific origin and two invasions of the Atlantic Ocean. Mol Phylogenet Evol 30(2): 273–86. doi:10.1016/S1055-7903(03)00214-8'
 - kind: literature
-  text: 'Lin, Qiang; Fan, Shaohua; Zhang, Yanhong; Xu, Meng; Zhang, Huixian; Yang, Yulan; Lee, Alison P; Woltering, Joost
-    M; Ravi, Vydianathan; Gunter, Helen M; Luo, Wei; Gao, Zexia; Lim, Zhi Wei; Qin, Geng; Schneider, Ralf F; Wang, Xin; Xiong,
-    Peiwen; Li, Gang; Wang, Kai; Min, Jiumeng; Zhang, Chi; Qiu, Ying; Bai, Jie; He, Weiming; Bian, Chao; Zhang, Xinhui; Shan,
-    Dai; Qu, Hongyue; Sun, Ying 2016. The seahorse genome and the evolution of its specialized morphology. Nature 540(7633):
-    395–399. doi:10.1038/nature20595'
+  text: 'Lin, Qiang; Fan, Shaohua; Zhang, Yanhong; Xu, Meng; Zhang, Huixian; Yang, Yulan; Lee, Alison P; Woltering,
+    Joost M; Ravi, Vydianathan; Gunter, Helen M; Luo, Wei; Gao, Zexia; Lim, Zhi Wei; Qin, Geng; Schneider, Ralf
+    F; Wang, Xin; Xiong, Peiwen; Li, Gang; Wang, Kai; Min, Jiumeng; Zhang, Chi; Qiu, Ying; Bai, Jie; He, Weiming;
+    Bian, Chao; Zhang, Xinhui; Shan, Dai; Qu, Hongyue; Sun, Ying 2016. The seahorse genome and the evolution of
+    its specialized morphology. Nature 540(7633): 395–399. doi:10.1038/nature20595'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hippocampus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hippocampus
 - kind: database
-  text: Catalogue of Life, latest release — Hippocampus Rafinesque, 1810 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Hippocampus Rafinesque, 1810 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVFWZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Seahorse”. English Wikipedia, revision 1393229420.
   url: https://en.wikipedia.org/w/index.php?title=Seahorse&oldid=1393229420
+- kind: database
+  text: GBIF.org — occurrence records of Hippocampus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/8156547
 curation:
   status: draft
   origin: ai-draft

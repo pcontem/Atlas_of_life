@@ -235,6 +235,57 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries:
+  - AS
+  - AU
+  - CK
+  - CY
+  - EG
+  - FJ
+  - FM
+  - GR
+  - GU
+  - HK
+  - ID
+  - IL
+  - IN
+  - JP
+  - KE
+  - KI
+  - MH
+  - MP
+  - MU
+  - MV
+  - MZ
+  - NC
+  - NU
+  - PF
+  - PG
+  - PH
+  - PW
+  - RE
+  - SB
+  - SC
+  - TO
+  - TR
+  - TV
+  - TW
+  - UM
+  - US
+  - VU
+  - WF
+  - WS
+  - YT
+  - ZA
+  introduced: []
+  records: 152011
+  gbif_key: 2396603
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -315,26 +366,30 @@ images:
   height: 1761
   review: unreviewed
 - kind: photo
-  file: Grupo de salmonetes amarillos (Parupeneus cyclostomus), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 114.jpg
+  file: Grupo de salmonetes amarillos (Parupeneus cyclostomus), parque nacional Ras Muhammad, Egipto, 2022-03-28,
+    DD 114.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Grupo_de_salmonetes_amarillos_%28Parupeneus_cyclostomus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-28%2C_DD_114.jpg/960px-Grupo_de_salmonetes_amarillos_%28Parupeneus_cyclostomus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-28%2C_DD_114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Grupo_de_salmonetes_amarillos_(Parupeneus_cyclostomus),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-28,_DD_114.jpg
   artist: Diego Delso
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   date: '2022-03-28'
-  caption: Grupo de salmonetes amarillos (Parupeneus cyclostomus), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 114
+  caption: Grupo de salmonetes amarillos (Parupeneus cyclostomus), parque nacional Ras Muhammad, Egipto, 2022-03-28,
+    DD 114
   width: 5193
   height: 3462
   review: unreviewed
 - kind: photo
-  file: Grupo de salmonetes amarillos (Parupeneus cyclostomus), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 82.jpg
+  file: Grupo de salmonetes amarillos (Parupeneus cyclostomus), parque nacional Ras Muhammad, Egipto, 2022-03-28,
+    DD 82.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Grupo_de_salmonetes_amarillos_%28Parupeneus_cyclostomus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-28%2C_DD_82.jpg/960px-Grupo_de_salmonetes_amarillos_%28Parupeneus_cyclostomus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-28%2C_DD_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Grupo_de_salmonetes_amarillos_(Parupeneus_cyclostomus),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-28,_DD_82.jpg
   artist: Diego Delso
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   date: '2022-03-28'
-  caption: Grupo de salmonetes amarillos (Parupeneus cyclostomus), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 82
+  caption: Grupo de salmonetes amarillos (Parupeneus cyclostomus), parque nacional Ras Muhammad, Egipto, 2022-03-28,
+    DD 82
   width: 5227
   height: 5227
   review: unreviewed
@@ -433,11 +488,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Parupeneus Bleeker, 1863 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Parupeneus Bleeker, 1863 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVMQX
 - kind: encyclopedia
   text: Wikipedia contributors. “Parupeneus”. English Wikipedia, revision 1366882570.
   url: https://en.wikipedia.org/w/index.php?title=Parupeneus&oldid=1366882570
+- kind: database
+  text: GBIF.org — occurrence records of Parupeneus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2396603
 curation:
   status: draft
   origin: ai-draft

@@ -95,37 +95,29 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Bologna
+  regions: [Bologna]
   interval: Messinian–Gelasian
   occurrences: 5
-  ma:
-  - 1.8
-  - 7.246
+  ma: [1.8, 7.246]
+  id: unnamed-torrente-samoggia-italy
 - formation: Nanjemoy
   group: Pamunkey
-  members:
-  - Potapaco
+  members: [Potapaco]
   country: United States
-  regions:
-  - 'Maryland '
-  - Virginia
+  regions: ['Maryland ', Virginia]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
 - formation: Khadum
   group: ''
   members: []
   country: Russia
-  regions:
-  - Adygeia
+  regions: [Adygeia]
   interval: Early Oligocene
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: khadum-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -133,31 +125,26 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 2
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: [unnamed-oran-ravin-blanc-algeria, unnamed-tripoli-of-gambetta-algeria]
 - formation: Yorktown
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Zanclean
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: yorktown-united-states
 - formation: Pungo River
   group: ''
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Aquitanian–Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 23.04
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
 - formation: Adaev
   group: ''
   members: []
@@ -165,75 +152,62 @@ formations:
   regions: []
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: adaev-kazakhstan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Modelo
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: modelo-united-states
 - formation: Monterey
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: monterey-united-states
 - formation: Unnamed unit
   group: Maikop
-  members:
-  - c; 10
+  members: [c; 10]
   country: Azerbaijan
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: maikop-group-azerbaijan
 - formation: Raz-el-Ain
   group: ''
   members: []
   country: Algeria
-  regions:
-  - Oran
+  regions: [Oran]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: raz-el-ain-algeria
 - formation: Wilson Grove
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Tortonian–Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 11.63
+  ma: [2.58, 11.63]
+  id: wilson-grove-united-states
 - formation: Pshekha Horizon
   group: ''
   members: []
@@ -241,9 +215,8 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: pshekha-horizon-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -251,20 +224,17 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-sozopol-bulgaria
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-carpinteria-asphalt-pit-united-states
 - formation: Bahía Inglesa
   group: ''
   members: []
@@ -272,9 +242,18 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: bahia-inglesa-chile
+distribution:
+  summary: ''
+  countries: [AU, CL, CO, EC, ES, FR, GA, GH, MX, NG, US]
+  introduced: []
+  records: 75257
+  gbif_key: 2374344
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -355,16 +334,16 @@ images:
   height: 176
   review: unreviewed
 - kind: life
-  file: Naturalis Biodiversity Center - RMNH.ART.567 - Sarda orientalis (Temminck and Schlegel) - Kawahara Keiga - 1823 -
-    1829 - Siebold Collection - pencil drawing - water colour.jpeg
+  file: Naturalis Biodiversity Center - RMNH.ART.567 - Sarda orientalis (Temminck and Schlegel) - Kawahara Keiga
+    - 1823 - 1829 - Siebold Collection - pencil drawing - water colour.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Naturalis_Biodiversity_Center_-_RMNH.ART.567_-_Sarda_orientalis_%28Temminck_and_Schlegel%29_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg/960px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.567_-_Sarda_orientalis_(Temminck_and_Schlegel)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg
   artist: (Temminck and Schlegel)
   license: Public domain
   license_url: ''
   date: ''
-  caption: Naturalis Biodiversity Center - RMNH.ART.567 - Sarda orientalis (Temminck and Schlegel) - Kawahara Keiga - 1823
-    - 1829 - Siebold Collection
+  caption: Naturalis Biodiversity Center - RMNH.ART.567 - Sarda orientalis (Temminck and Schlegel) - Kawahara Keiga
+    - 1823 - 1829 - Siebold Collection
   width: 1920
   height: 1177
   review: unreviewed
@@ -379,7 +358,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sarda (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sarda
@@ -389,6 +369,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Sarda (fish)”. English Wikipedia, revision 1354864893.
   url: https://en.wikipedia.org/w/index.php?title=Sarda_(fish)&oldid=1354864893
+- kind: database
+  text: GBIF.org — occurrence records of Sarda per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2374344
 curation:
   status: draft
   origin: ai-draft

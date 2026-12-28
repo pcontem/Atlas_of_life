@@ -80,9 +80,18 @@ formations:
   regions: []
   interval: Zanclean–Gelasian
   occurrences: 2
-  ma:
-  - 1.8
-  - 5.333
+  ma: [1.8, 5.333]
+  id: unnamed-poggio-berni-italy
+distribution:
+  summary: ''
+  countries: [AU, CL, GB, IE, NL, NZ]
+  introduced: []
+  records: 221200
+  gbif_key: 5208069
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -190,8 +199,8 @@ images:
   file: Brama japonica (Pacific pomfret), by Andrew Grygus, 2019.png
   url: https://upload.wikimedia.org/wikipedia/commons/2/24/Brama_japonica_%28Pacific_pomfret%29%2C_by_Andrew_Grygus%2C_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Brama_japonica_(Pacific_pomfret),_by_Andrew_Grygus,_2019.png
-  artist: Image taken by Andrew Grygus at the Philippines Fish Market, Los Angeles, CA on 7-15-2019. A. Grygus uploaded to
-    fishbase and made the image to be freely shared and altered, with the assumption that he was acknowledged.
+  artist: Image taken by Andrew Grygus at the Philippines Fish Market, Los Angeles, CA on 7-15-2019. A. Grygus uploaded
+    to fishbase and made the image to be freely shared and altered, with the assumption that he was acknowledged.
   license: Public domain
   license_url: ''
   date: '2019-07-15'
@@ -219,8 +228,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: "Photograph of Brama caribbea on iNaturalist ((c) \nUnspecified, Texas A&M University at Galveston, some rights\
-    \ reserved (CC BY))"
+  caption: "Photograph of Brama caribbea on iNaturalist ((c) \nUnspecified, Texas A&M University at Galveston, some\
+    \ rights reserved (CC BY))"
   width: 608
   height: 456
   review: unreviewed
@@ -259,16 +268,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Brama (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brama
 - kind: database
-  text: Catalogue of Life, latest release — Brama Bloch & Schneider, 1801 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Brama Bloch & Schneider, 1801 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV2MF
 - kind: encyclopedia
   text: Wikipedia contributors. “Brama (fish)”. English Wikipedia, revision 1383496945.
   url: https://en.wikipedia.org/w/index.php?title=Brama_(fish)&oldid=1383496945
+- kind: database
+  text: GBIF.org — occurrence records of Brama per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/5208069
 curation:
   status: draft
   origin: ai-draft

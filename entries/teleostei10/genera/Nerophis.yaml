@@ -53,13 +53,21 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
+distribution:
+  summary: ''
+  countries: [DE, DK, EE, ES, FI, FR, GB, IE, JE, NL, 'NO', PL, PT, SE, UA]
+  introduced: []
+  records: 5002
+  gbif_key: 8311309
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -183,35 +191,36 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Nerophis on iNaturalist ((c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult)
+  caption: Photograph of Nerophis on iNaturalist ((c) Julien Renoult, some rights reserved (CC BY), uploaded by
+    Julien Renoult)
   width: 1024
   height: 684
   review: unreviewed
 - kind: life
-  file: Nerophis papacinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ14500021.tif
+  file: Nerophis papacinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ14500021.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Nerophis_papacinus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14500021.tif/lossy-page1-960px-Nerophis_papacinus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14500021.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Nerophis_papacinus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14500021.tif
   artist: Unknown (no author on the Commons page)
   license: Public domain
   license_url: ''
   date: between 17
-  caption: Nerophis papacinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam -
-    UBA01 IZ14500021
+  caption: Nerophis papacinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ14500021
   width: 2992
   height: 2347
   review: unreviewed
 - kind: life
-  file: Nerophis papacinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ14500023.tif
+  file: Nerophis papacinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ14500023.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nerophis_papacinus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14500023.tif/lossy-page1-960px-Nerophis_papacinus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14500023.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Nerophis_papacinus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14500023.tif
   artist: Unknown (no author on the Commons page)
   license: Public domain
   license_url: ''
   date: between 17
-  caption: Nerophis papacinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam -
-    UBA01 IZ14500023
+  caption: Nerophis papacinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ14500023
   width: 3030
   height: 2302
   review: unreviewed
@@ -238,16 +247,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nerophis (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nerophis
 - kind: database
-  text: Catalogue of Life, latest release — Nerophis Rafinesque, 1810 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Nerophis Rafinesque, 1810 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVK74
 - kind: encyclopedia
   text: Wikipedia contributors. “Nerophis”. English Wikipedia, revision 1010530237.
   url: https://en.wikipedia.org/w/index.php?title=Nerophis&oldid=1010530237
+- kind: database
+  text: GBIF.org — occurrence records of Nerophis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/8311309
 curation:
   status: draft
   origin: ai-draft

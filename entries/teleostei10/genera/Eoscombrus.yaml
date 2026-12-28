@@ -34,13 +34,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Middle Eocene–Late Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 48.07
+  ma: [33.9, 48.07]
+  id: tumey-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -59,8 +57,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: L. R. David. 1946. Some typical Upper Eocene fish scales from California. Contributions to Paleontology, Carnegie
-    Institute of Washington Publication 551:47-112
+  text: L. R. David. 1946. Some typical Upper Eocene fish scales from California. Contributions to Paleontology,
+    Carnegie Institute of Washington Publication 551:47-112
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eoscombrus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eoscombrus

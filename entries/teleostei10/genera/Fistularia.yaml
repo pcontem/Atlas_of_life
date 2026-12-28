@@ -77,25 +77,92 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sicile
-  - Tuscany
+  regions: [Sicile, Tuscany]
   interval: Messinian
   occurrences: 3
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: [unnamed-masseria-il-salto-italy, unnamed-orciano-pisano-italy]
 - formation: Pietra Leccese
   group: ''
   members: []
   country: Italy
-  regions:
-  - Apulia
+  regions: [Apulia]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: pietra-leccese-italy
+distribution:
+  summary: ''
+  countries:
+  - AS
+  - AU
+  - BJ
+  - BR
+  - CD
+  - CG
+  - CI
+  - CK
+  - CM
+  - CO
+  - CR
+  - CY
+  - EC
+  - EG
+  - ES
+  - FJ
+  - FR
+  - GA
+  - GH
+  - GN
+  - GQ
+  - GR
+  - GU
+  - GW
+  - HK
+  - ID
+  - IL
+  - IT
+  - JP
+  - KE
+  - LR
+  - LY
+  - MP
+  - MQ
+  - MR
+  - MT
+  - MU
+  - MV
+  - MX
+  - MY
+  - MZ
+  - NC
+  - NF
+  - NG
+  - OM
+  - PA
+  - PF
+  - PH
+  - PW
+  - RE
+  - SA
+  - SC
+  - SL
+  - TG
+  - TH
+  - TN
+  - TR
+  - TW
+  - UM
+  - US
+  - VU
+  - ZA
+  introduced: []
+  records: 18369
+  gbif_key: 9720698
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -258,17 +325,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Fistularia (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fistularia
 - kind: database
-  text: Catalogue of Life, latest release — Fistularia Linnaeus, 1758 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Fistularia Linnaeus, 1758 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVB83
 - kind: encyclopedia
   text: Wikipedia contributors. “Cornetfish”. English Wikipedia, revision 1387132697.
   url: https://en.wikipedia.org/w/index.php?title=Cornetfish&oldid=1387132697
+- kind: database
+  text: GBIF.org — occurrence records of Fistularia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/9720698
 curation:
   status: draft
   origin: ai-draft

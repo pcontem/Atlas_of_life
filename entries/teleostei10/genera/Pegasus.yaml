@@ -55,6 +55,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, ID, JP, MY, PH, SG, TH, TW]
+  introduced: []
+  records: 690
+  gbif_key: 2356568
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -97,14 +107,18 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Zhang, Ying-Yi; Zhang, Rong-Rong; Ma, Shao-Bo; Liu, Shuai-Shuai; Lin, Qiang; Wang, Xin 2022. A new seamoth ''''species
-    of Pegasus'''' (Syngnathiformes: Pegasidae) from the East China Sea. Zoological Research 43(4): 675–678. doi:10.24272/j.issn.2095-8137.2022.109'
+  text: 'Zhang, Ying-Yi; Zhang, Rong-Rong; Ma, Shao-Bo; Liu, Shuai-Shuai; Lin, Qiang; Wang, Xin 2022. A new seamoth
+    ''''species of Pegasus'''' (Syngnathiformes: Pegasidae) from the East China Sea. Zoological Research 43(4):
+    675–678. doi:10.24272/j.issn.2095-8137.2022.109'
 - kind: database
   text: Catalogue of Life, latest release — Pegasus Linnaeus, 1758 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVNPL
 - kind: encyclopedia
   text: Wikipedia contributors. “Pegasus (fish)”. English Wikipedia, revision 1390198071.
   url: https://en.wikipedia.org/w/index.php?title=Pegasus_(fish)&oldid=1390198071
+- kind: database
+  text: GBIF.org — occurrence records of Pegasus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2356568
 curation:
   status: draft
   origin: ai-draft

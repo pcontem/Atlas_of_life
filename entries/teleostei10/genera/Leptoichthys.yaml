@@ -31,6 +31,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 205
+  gbif_key: 2333213
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -58,8 +68,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Leptoichthys on iNaturalist ((c) Christopher Mark, some rights reserved (CC BY), uploaded by Christopher
-    Mark)
+  caption: Photograph of Leptoichthys on iNaturalist ((c) Christopher Mark, some rights reserved (CC BY), uploaded
+    by Christopher Mark)
   width: 1024
   height: 576
   review: unreviewed
@@ -86,18 +96,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. Stiller, G. Short, H. Hamilton, N. Saarman, S. Longo, P. Wainwright, G. W. Rouse, and W. B. Simison. 2022. Phylogenomic
-    analysis of Syngnathidae reveals novel relationships, origins of endemic diversity and variable diversification rates.
-    BMC Biology 20(1):1-21
+  text: J. Stiller, G. Short, H. Hamilton, N. Saarman, S. Longo, P. Wainwright, G. W. Rouse, and W. B. Simison.
+    2022. Phylogenomic analysis of Syngnathidae reveals novel relationships, origins of endemic diversity and variable
+    diversification rates. BMC Biology 20(1):1-21
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Leptoichthys (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leptoichthys
 - kind: database
-  text: Catalogue of Life, latest release — Leptoichthys Kaup, 1853 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Leptoichthys Kaup, 1853 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVJ6L
 - kind: encyclopedia
   text: Wikipedia contributors. “Leptoichthys fistularius”. English Wikipedia, revision 1363219635.
   url: https://en.wikipedia.org/w/index.php?title=Leptoichthys_fistularius&oldid=1363219635
+- kind: database
+  text: GBIF.org — occurrence records of Leptoichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2333213
 curation:
   status: draft
   origin: ai-draft

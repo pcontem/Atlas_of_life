@@ -61,6 +61,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, NZ]
+  introduced: []
+  records: 692
+  gbif_key: 2332682
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -163,11 +173,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Solegnathus Swainson, 1839 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Solegnathus Swainson, 1839 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVSH4
 - kind: encyclopedia
   text: Wikipedia contributors. “Solegnathus”. English Wikipedia, revision 1269409368.
   url: https://en.wikipedia.org/w/index.php?title=Solegnathus&oldid=1269409368
+- kind: database
+  text: GBIF.org — occurrence records of Solegnathus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2332682
 curation:
   status: draft
   origin: ai-draft

@@ -191,13 +191,21 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
+distribution:
+  summary: ''
+  countries: [AU, BR, CI, CR, FJ, GF, GP, ID, JP, MQ, MY, NC, PF, RE, TW, US]
+  introduced: []
+  records: 598
+  gbif_key: 2333216
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -285,8 +293,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Microphis fluviatilis on iNaturalist ((c) Mahomed Desai, some rights reserved (CC BY), uploaded by
-    Mahomed Desai)
+  caption: Photograph of Microphis fluviatilis on iNaturalist ((c) Mahomed Desai, some rights reserved (CC BY),
+    uploaded by Mahomed Desai)
   width: 1024
   height: 768
   review: unreviewed
@@ -397,9 +405,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. Stiller, G. Short, H. Hamilton, N. Saarman, S. Longo, P. Wainwright, G. W. Rouse, and W. B. Simison. 2022. Phylogenomic
-    analysis of Syngnathidae reveals novel relationships, origins of endemic diversity and variable diversification rates.
-    BMC Biology 20(1):1-21
+  text: J. Stiller, G. Short, H. Hamilton, N. Saarman, S. Longo, P. Wainwright, G. W. Rouse, and W. B. Simison.
+    2022. Phylogenomic analysis of Syngnathidae reveals novel relationships, origins of endemic diversity and variable
+    diversification rates. BMC Biology 20(1):1-21
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Microphis (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microphis
@@ -409,6 +417,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Microphis”. English Wikipedia, revision 1362664502.
   url: https://en.wikipedia.org/w/index.php?title=Microphis&oldid=1362664502
+- kind: database
+  text: GBIF.org — occurrence records of Microphis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2333216
 curation:
   status: draft
   origin: ai-draft

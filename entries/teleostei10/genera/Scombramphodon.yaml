@@ -2,8 +2,8 @@ name: Scombramphodon
 rank: genus
 parent: scombriformes
 incertae_sedis: true
-placement_note: 'The sources read place it within Scombriformes (PBDB or GBIF: Scombroidei), but no recent analysis read here
-  settles its closer relationships.'
+placement_note: 'The sources read place it within Scombriformes (PBDB or GBIF: Scombroidei), but no recent analysis
+  read here settles its closer relationships.'
 authority: Woodward 1901
 type_species: ''
 type_species_note: ''
@@ -47,13 +47,11 @@ formations:
   group: Thames
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 3
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Ameki
   group: Bende-Ameki
   members: []
@@ -61,9 +59,8 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: ameki-nigeria
 fossil_material:
   holotype: ''
   material: ''
@@ -82,7 +79,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Scombramphodon (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scombramphodon

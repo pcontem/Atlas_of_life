@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The skipjack tuna, the most heavily fished tuna in the world.
 extant: true
 size:
-  length_m:
-  - 1.1
-  - 1.1
+  length_m: [1.1, 1.1]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 0
@@ -33,6 +31,55 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries:
+  - AO
+  - AU
+  - BR
+  - CI
+  - CL
+  - CO
+  - CU
+  - DE
+  - ES
+  - FO
+  - FR
+  - GA
+  - GB
+  - GH
+  - GN
+  - GQ
+  - GW
+  - IE
+  - IO
+  - KM
+  - LR
+  - MG
+  - MR
+  - MX
+  - MZ
+  - NG
+  - NL
+  - 'NO'
+  - PT
+  - SB
+  - SC
+  - SL
+  - SN
+  - SO
+  - ST
+  - TF
+  - TZ
+  - US
+  - YT
+  introduced: []
+  records: 24554
+  gbif_key: 2374190
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -75,23 +122,27 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'A. Serdy. 2004. One fin, two fins, red fins, bluefins: some problems of nomenclature and taxonomy affecting legal
-    instruments governing tuna and other highly migratory species. Marine Policy 28:235-247'
+  text: 'A. Serdy. 2004. One fin, two fins, red fins, bluefins: some problems of nomenclature and taxonomy affecting
+    legal instruments governing tuna and other highly migratory species. Marine Policy 28:235-247'
 - kind: literature
-  text: Yen, Kuo-Wei; Su, Nan-Jay; Teemari, Tooreka; Lee, Min-An; Lu, Hsueh-Jung 2016. Predicting the Catch Potential of Skipjack
-    Tuna in the Western and Central Pacific Ocean Under Different Climate Change Scenarios. Journal of Marine Science and
-    Technology 24(6). doi:10.6119/JMST-016-0713-1
+  text: Yen, Kuo-Wei; Su, Nan-Jay; Teemari, Tooreka; Lee, Min-An; Lu, Hsueh-Jung 2016. Predicting the Catch Potential
+    of Skipjack Tuna in the Western and Central Pacific Ocean Under Different Climate Change Scenarios. Journal
+    of Marine Science and Technology 24(6). doi:10.6119/JMST-016-0713-1
 - kind: literature
   text: 2022. The State of World Fisheries and Aquaculture 2020. Food and Agriculture Organization. doi:10.4060/cc0461en
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Katsuwonus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Katsuwonus
 - kind: database
-  text: Catalogue of Life, latest release — Katsuwonus Kishinouye, 1915 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Katsuwonus Kishinouye, 1915 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVHX5
 - kind: encyclopedia
   text: Wikipedia contributors. “Skipjack tuna”. English Wikipedia, revision 1390528016.
   url: https://en.wikipedia.org/w/index.php?title=Skipjack_tuna&oldid=1390528016
+- kind: database
+  text: GBIF.org — occurrence records of Katsuwonus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2374190
 curation:
   status: draft
   origin: ai-draft

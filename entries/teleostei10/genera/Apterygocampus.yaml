@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: A tiny Indo-Pacific pipefish that lacks a dorsal fin.
 extant: true
 size:
-  length_m:
-  - 0.03
-  - 0.03
+  length_m: [0.03, 0.03]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 spotlight:
   oddity: 1
@@ -33,6 +31,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 5
+  gbif_key: 2332703
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -63,11 +71,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Apterygocampus Weber, 1913 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Apterygocampus Weber, 1913 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTYQP
 - kind: encyclopedia
   text: Wikipedia contributors. “Apterygocampus”. English Wikipedia, revision 1367831449.
   url: https://en.wikipedia.org/w/index.php?title=Apterygocampus&oldid=1367831449
+- kind: database
+  text: GBIF.org — occurrence records of Apterygocampus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2332703
 curation:
   status: draft
   origin: ai-draft

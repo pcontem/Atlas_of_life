@@ -92,54 +92,54 @@ formations:
   regions: []
   interval: Zanclean–Gelasian
   occurrences: 2
-  ma:
-  - 1.8
-  - 5.333
+  ma: [1.8, 5.333]
+  id: unnamed-poggio-berni-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - North Island
-  - South Island
+  regions: [North Island, South Island]
   interval: Altonian
   occurrences: 2
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: [unnamed-pareora-river-new-zealand, unnamed-te-piki-outcrop-new-zealand]
 - formation: Rifle Butts Siltstone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: rifle-butts-siltstone-new-zealand
 - formation: Southburn Sand
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: southburn-sand-new-zealand
 - formation: Mount Harris
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: mount-harris-new-zealand
+distribution:
+  summary: ''
+  countries: [AU, BM, BR, CA, CL, CO, CR, EC, FR, IE, JP, MX, NC, NI, NZ, PA, RE, SV, TW, US, ZA]
+  introduced: []
+  records: 1343
+  gbif_key: 2381898
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -151,7 +151,8 @@ images:
   file: Cubiceps pauciradiatus.png
   url: https://upload.wikimedia.org/wikipedia/commons/6/69/Cubiceps_pauciradiatus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Cubiceps_pauciradiatus.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
+    NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -163,8 +164,8 @@ images:
   file: Dérivant (Cubiceps) (Ifremer 00763-87547).jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/D%C3%A9rivant_%28Cubiceps%29_%28Ifremer_00763-87547%29.jpg/960px-D%C3%A9rivant_%28Cubiceps%29_%28Ifremer_00763-87547%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:D%C3%A9rivant_(Cubiceps)_(Ifremer_00763-87547).jpg
-  artist: Hugues Evano (IFREMER, Délégation océan Indien (DOI), Département Ressources Biologiques et Environnement (RBE),
-    F-97420 Le Port, France)
+  artist: Hugues Evano (IFREMER, Délégation océan Indien (DOI), Département Ressources Biologiques et Environnement
+    (RBE), F-97420 Le Port, France)
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '1 January '
@@ -243,7 +244,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cubiceps (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cubiceps
@@ -253,6 +255,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cubiceps”. English Wikipedia, revision 1366329257.
   url: https://en.wikipedia.org/w/index.php?title=Cubiceps&oldid=1366329257
+- kind: database
+  text: GBIF.org — occurrence records of Cubiceps per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2381898
 curation:
   status: draft
   origin: ai-draft

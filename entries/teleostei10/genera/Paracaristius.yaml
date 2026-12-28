@@ -49,6 +49,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 28
+  gbif_key: 2392043
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -67,12 +77,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Paracaristius Trunov, Kukuev & Parin, 2006 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Paracaristius Trunov, Kukuev & Parin, 2006 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVMS7
 - kind: encyclopedia
   text: Wikipedia contributors. “Paracaristius”. English Wikipedia, revision 1366508972.
   url: https://en.wikipedia.org/w/index.php?title=Paracaristius&oldid=1366508972
+- kind: database
+  text: GBIF.org — occurrence records of Paracaristius per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2392043
 curation:
   status: draft
   origin: ai-draft

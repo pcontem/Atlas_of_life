@@ -55,6 +55,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [ZA]
+  introduced: []
+  records: 12
+  gbif_key: 2332673
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -70,8 +80,8 @@ images:
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
   date: ''
-  caption: Photograph of Nannocampus pictus on iNaturalist ((c) Ewout Knoester, some rights reserved (CC BY-SA), uploaded
-    by Ewout Knoester)
+  caption: Photograph of Nannocampus pictus on iNaturalist ((c) Ewout Knoester, some rights reserved (CC BY-SA),
+    uploaded by Ewout Knoester)
   width: 1024
   height: 768
   review: unreviewed
@@ -86,11 +96,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Nannocampus Günther, 1870 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Nannocampus Günther, 1870 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVJY2
 - kind: encyclopedia
   text: Wikipedia contributors. “Nannocampus”. English Wikipedia, revision 1362664506.
   url: https://en.wikipedia.org/w/index.php?title=Nannocampus&oldid=1362664506
+- kind: database
+  text: GBIF.org — occurrence records of Nannocampus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2332673
 curation:
   status: draft
   origin: ai-draft

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Very small dragonets of the Pacific, including one from Japan and Hawaii, separated from Synchiropus.
 extant: true
 size:
-  length_m:
-  - 0.02
-  - 0.02
+  length_m: [0.02, 0.02]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 spotlight:
   oddity: 0
@@ -27,6 +25,14 @@ age:
   note: Age from living genus without fossil record in PBDB.
 species: []
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-28
+  note: 'Not mapped: GBIF treats it as doubtful.'
 fossil_material:
   holotype: ''
   material: ''
@@ -81,7 +87,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Minysynchiropus Nakabo, 1982 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Minysynchiropus Nakabo, 1982 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/D586F
 - kind: encyclopedia
   text: Wikipedia contributors. “Synchiropus kiyoae”. English Wikipedia, revision 1136821307.

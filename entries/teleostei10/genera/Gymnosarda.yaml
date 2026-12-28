@@ -9,9 +9,7 @@ type_species_note: ''
 summary: The dogtooth tuna, a big-toothed hunter of Indo-Pacific reef edges, closer to the bonitos.
 extant: true
 size:
-  length_m:
-  - 2.48
-  - 2.48
+  length_m: [2.48, 2.48]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 spotlight:
   oddity: 0
@@ -55,13 +53,11 @@ formations:
   group: Thames
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 4
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
@@ -69,9 +65,8 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-budapest-ujlaki-teglagyar-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -79,21 +74,17 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-cozla-romania
 - formation: Tallahatta
   group: Claiborne
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Ypresian–Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 56.0
+  ma: [41.03, 56.0]
+  id: tallahatta-united-states
 - formation: Bahía Inglesa
   group: ''
   members: []
@@ -101,9 +92,19 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: bahia-inglesa-chile
+distribution:
+  summary: ''
+  countries: [AS, AU, CC, EG, FJ, GU, ID, IN, JP, MH, MP, MV, MY, NC, PF, PG, PH, PW, RE, SA, SB, SC, TH, TZ, UM,
+    VU, YT]
+  introduced: []
+  records: 1041
+  gbif_key: 2374085
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -146,21 +147,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Monsch, Kenneth A. 2000. A new fossil bonito (Sardini, Teleostei) from the Eocene of England and the Caucasus, and
-    evolution of tail region characters of its Recent relatives. Paleontological Research 4(1): 75–80. doi:10.2517/prpsj.4.75'
+  text: 'Monsch, Kenneth A. 2000. A new fossil bonito (Sardini, Teleostei) from the Eocene of England and the Caucasus,
+    and evolution of tail region characters of its Recent relatives. Paleontological Research 4(1): 75–80. doi:10.2517/prpsj.4.75'
 - kind: literature
-  text: 'Monsch, Kenneth A. 2004. Revision of the scombroid fishes from the Cenozoic of England. Earth and Environmental Science
-    Transactions of the Royal Society of Edinburgh 95(3-4): 445–489. doi:10.1017/S0263593300001164'
+  text: 'Monsch, Kenneth A. 2004. Revision of the scombroid fishes from the Cenozoic of England. Earth and Environmental
+    Science Transactions of the Royal Society of Edinburgh 95(3-4): 445–489. doi:10.1017/S0263593300001164'
 - kind: literature
-  text: Oyanadel-Urbina, Pablo; De Gracia, Carlos; Carrillo-Briceño, Jorge D.; Nielsen, Sven N.; Flores, Héctor; Casteletto,
-    Víctor; Kriwet, Jürgen; Rivadeneira, Marcelo M.; Villafaña, Jaime A. 2021. Neogene Bony Fishes from the Bahía Inglesa
-    Formation, Northern Chile. Ameghiniana 58(4). doi:10.5710/AMGH.26.05.2021.3375
+  text: Oyanadel-Urbina, Pablo; De Gracia, Carlos; Carrillo-Briceño, Jorge D.; Nielsen, Sven N.; Flores, Héctor;
+    Casteletto, Víctor; Kriwet, Jürgen; Rivadeneira, Marcelo M.; Villafaña, Jaime A. 2021. Neogene Bony Fishes from
+    the Bahía Inglesa Formation, Northern Chile. Ameghiniana 58(4). doi:10.5710/AMGH.26.05.2021.3375
 - kind: literature
-  text: 'Welch, David J.; Smith, Adam K.; Krusic-Golub, Kyne; Erdmann, Sandra; Newman, Stephen J. 2023. Welch et al (2021).
-    Preliminary age-based life history characteristics of the dogtooth tuna, ''''Gymnosarda unicolor'''' (Ruppell, 1838),
-    in the southwest Pacific Ocean. Aquaculture and Fisheries 8(3): 323–331. doi:10.1016/j.aaf.2021.12.004'
+  text: 'Welch, David J.; Smith, Adam K.; Krusic-Golub, Kyne; Erdmann, Sandra; Newman, Stephen J. 2023. Welch et
+    al (2021). Preliminary age-based life history characteristics of the dogtooth tuna, ''''Gymnosarda unicolor''''
+    (Ruppell, 1838), in the southwest Pacific Ocean. Aquaculture and Fisheries 8(3): 323–331. doi:10.1016/j.aaf.2021.12.004'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gymnosarda (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gymnosarda
@@ -170,6 +172,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Dogtooth tuna”. English Wikipedia, revision 1388628340.
   url: https://en.wikipedia.org/w/index.php?title=Dogtooth_tuna&oldid=1388628340
+- kind: database
+  text: GBIF.org — occurrence records of Gymnosarda per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2374085
 curation:
   status: draft
   origin: ai-draft

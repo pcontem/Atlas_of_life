@@ -725,35 +725,31 @@ formations:
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 4
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Tuscany
+  regions: [Tuscany]
   interval: Messinian
   occurrences: 2
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: unnamed-orciano-pisano-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Waitakian–Altonian
   occurrences: 2
-  ma:
-  - 15.9
-  - 25.2
+  ma: [15.9, 25.2]
+  id:
+  - unnamed-pareora-river-new-zealand
+  - unnamed-sisters-creek-north-branch-new-zealand
 - formation: Quilon
   group: ''
   members: []
@@ -761,42 +757,35 @@ formations:
   regions: []
   interval: Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: quilon-india
 - formation: Unnamed unit
   group: ''
   members: []
   country: India
-  regions:
-  - Kerala
+  regions: [Kerala]
   interval: Early Miocene–Middle Miocene
   occurrences: 2
-  ma:
-  - 11.63
-  - 23.04
+  ma: [11.63, 23.04]
+  id: unnamed-kerala-basin-india
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
 - formation: Tsurevsky
   group: ''
   members: []
   country: Russia
-  regions:
-  - Goryachii
+  regions: [Goryachii]
   interval: Sarmatian
   occurrences: 1
-  ma:
-  - 11.63
-  - 12.8
+  ma: [11.63, 12.8]
+  id: tsurevsky-russia
 - formation: Unnamed unit
   group: Ieper
   members: []
@@ -804,20 +793,27 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Unnamed unit
   group: ''
   members: []
   country: Serbia
-  regions:
-  - Belgrade
+  regions: [Belgrade]
   interval: Sarmatian
   occurrences: 1
-  ma:
-  - 11.63
-  - 12.8
+  ma: [11.63, 12.8]
+  id: unnamed-red-stadium-renovation-serbia
+distribution:
+  summary: ''
+  countries: [AU, BE, BR, DE, DK, ES, FR, GB, GG, GR, HR, IE, IL, IM, IT, JE, JP, NC, NL, 'NO', PT, SE, TW, US]
+  introduced: []
+  records: 25780
+  gbif_key: 2333601
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -841,9 +837,10 @@ images:
   file: Callionimus lyra - Carantec.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Callionimus_lyra_-_Carantec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Callionimus_lyra_-_Carantec.jpg
-  artist: This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are
-    free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the
-    licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture.
+  artist: This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below.
+    You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow
+    the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your
+    use of this picture.
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: '2013-09-29'
@@ -1083,7 +1080,8 @@ images:
   file: Callionymus maculatus illustration.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/6/68/Callionymus_maculatus_illustration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Callionymus_maculatus_illustration.jpg
-  artist: Ekström, Carl Ulrik; Fries, Bengt Fredrik; Smitt, Fredrik Adam; Sundevall, Carl Jacob; Wright, Wilhelm von
+  artist: Ekström, Carl Ulrik; Fries, Bengt Fredrik; Smitt, Fredrik Adam; Sundevall, Carl Jacob; Wright, Wilhelm
+    von
   license: Public domain
   license_url: ''
   date: '1892'
@@ -1102,31 +1100,35 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: literature
-  text: 'Sytchevskaya, E. K.; Prokofiev, A. M. 2007. A dragonet (Perciformes: Callionymidae) from the Middle Miocene of southern
-    Russia. Journal of Ichthyology 47(9): 708–714. doi:10.1134/S0032945207090044'
+  text: 'Sytchevskaya, E. K.; Prokofiev, A. M. 2007. A dragonet (Perciformes: Callionymidae) from the Middle Miocene
+    of southern Russia. Journal of Ichthyology 47(9): 708–714. doi:10.1134/S0032945207090044'
 - kind: literature
-  text: 'Carnevale, Giorgio; Bannikov, Alexandre F.; Landini, Walter; Sorbini, Chiara 2006. VOLHYNIAN (EARLY SARMATIAN SENSU
-    LATO) FISHES FROM TSUREVSKY, NORTH CAUCASUS, RUSSIA. Journal of Paleontology 80(4): 684–699. doi:10.1666/0022-3360(2006)80[684:VESSLF]2.0.CO;2'
+  text: 'Carnevale, Giorgio; Bannikov, Alexandre F.; Landini, Walter; Sorbini, Chiara 2006. VOLHYNIAN (EARLY SARMATIAN
+    SENSU LATO) FISHES FROM TSUREVSKY, NORTH CAUCASUS, RUSSIA. Journal of Paleontology 80(4): 684–699. doi:10.1666/0022-3360(2006)80[684:VESSLF]2.0.CO;2'
 - kind: literature
-  text: 'Bratishko, Andriy; Schwarzhans, Werner; Reichenbacher, Bettina; Vernyhorova, Yuliia; Ćorić, Stjepan 2015. Fish otoliths
-    from the Konkian (Miocene, early Serravallian) of Mangyshlak (Kazakhstan): testimony to an early endemic evolution in
-    the Eastern Paratethys. Paläontologische Zeitschrift 89(4): 839–889. doi:10.1007/s12542-015-0274-4'
+  text: 'Bratishko, Andriy; Schwarzhans, Werner; Reichenbacher, Bettina; Vernyhorova, Yuliia; Ćorić, Stjepan 2015.
+    Fish otoliths from the Konkian (Miocene, early Serravallian) of Mangyshlak (Kazakhstan): testimony to an early
+    endemic evolution in the Eastern Paratethys. Paläontologische Zeitschrift 89(4): 839–889. doi:10.1007/s12542-015-0274-4'
 - kind: literature
-  text: 'Carolin, Nora; Bajpai, Sunil; Maurya, Abhayanand Singh; Schwarzhans, Werner 2022. New perspectives on late Tethyan
-    Neogene biodiversity development of fishes based on Miocene (~ 17 Ma) otoliths from southwestern India. PalZ 97: 43–80.
-    doi:10.1007/s12542-022-00623-9'
+  text: 'Carolin, Nora; Bajpai, Sunil; Maurya, Abhayanand Singh; Schwarzhans, Werner 2022. New perspectives on late
+    Tethyan Neogene biodiversity development of fishes based on Miocene (~ 17 Ma) otoliths from southwestern India.
+    PalZ 97: 43–80. doi:10.1007/s12542-022-00623-9'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Callionymus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Callionymus
 - kind: database
-  text: Catalogue of Life, latest release — Callionymus Linnaeus, 1758 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Callionymus Linnaeus, 1758 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV3FL
 - kind: encyclopedia
   text: Wikipedia contributors. “Callionymus”. English Wikipedia, revision 1387169537.
   url: https://en.wikipedia.org/w/index.php?title=Callionymus&oldid=1387169537
+- kind: database
+  text: GBIF.org — occurrence records of Callionymus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2333601
 curation:
   status: draft
   origin: ai-draft

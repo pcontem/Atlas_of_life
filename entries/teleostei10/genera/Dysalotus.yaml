@@ -43,6 +43,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [NC]
+  introduced: []
+  records: 13
+  gbif_key: 2394706
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -73,11 +83,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Dysalotus MacGilchrist, 1905 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Dysalotus MacGilchrist, 1905 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV9MS
 - kind: encyclopedia
   text: Wikipedia contributors. “Dysalotus”. English Wikipedia, revision 1354876251.
   url: https://en.wikipedia.org/w/index.php?title=Dysalotus&oldid=1354876251
+- kind: database
+  text: GBIF.org — occurrence records of Dysalotus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2394706
 curation:
   status: draft
   origin: ai-draft

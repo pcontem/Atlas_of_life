@@ -101,29 +101,31 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Bologna
-  - Piedmont
-  - Sicile
-  - Trentino-South Tyrol
-  - Tuscany
+  regions: [Bologna, Piedmont, Sicile, Trentino-South Tyrol, Tuscany]
   interval: Middle Miocene–Middle Pleistocene
   occurrences: 20
-  ma:
-  - 0.129
-  - 15.98
+  ma: [0.129, 15.98]
+  id:
+  - unnamed-alba-italy
+  - unnamed-masseria-il-salto-italy
+  - unnamed-moncucco-gypsum-quarry-italy
+  - unnamed-orciano-pisano-italy
+  - unnamed-torrente-samoggia-italy
+  - unnamed-verduno-tanaro-left-bank-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
-  - Zakynthos
+  regions: [Crete, Zakynthos]
   interval: Tortonian–Piacenzian
   occurrences: 8
-  ma:
-  - 2.58
-  - 11.63
+  ma: [2.58, 11.63]
+  id:
+  - unnamed-amnissos-greece
+  - unnamed-kalamaki-section-greece
+  - unnamed-roufas-greece
+  - unnamed-stavromenos-greece
+  - unnamed-voutes-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -131,31 +133,30 @@ formations:
   regions: []
   interval: Rupelian–Langhian
   occurrences: 4
-  ma:
-  - 13.82
-  - 33.9
+  ma: [13.82, 33.9]
+  id:
+  - unnamed-jean-tic-france
+  - unnamed-lobsann-france
+  - unnamed-saubriges-paleocanyon-burdigalian-france
+  - unnamed-saubriges-paleocanyon-langhian-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Romania
-  regions:
-  - Harghita
+  regions: [Harghita]
   interval: Cretaceous–Pleistocene
   occurrences: 4
-  ma:
-  - 0.0117
-  - 143.1
+  ma: [0.0117, 143.1]
+  id: unnamed-carpathians-romania
 - formation: Unnamed unit
   group: Maikop
-  members:
-  - '12'
+  members: ['12']
   country: Azerbaijan
   regions: []
   interval: Rupelian–Langhian
   occurrences: 2
-  ma:
-  - 13.82
-  - 33.9
+  ma: [13.82, 33.9]
+  id: [maikop-group-azerbaijan, unnamed-perekishkyul-miocene-azerbaijan]
 - formation: Finikia
   group: ''
   members: []
@@ -163,31 +164,26 @@ formations:
   regions: []
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: finikia-greece
 - formation: Pakhna
   group: ''
-  members:
-  - Lophos
+  members: [Lophos]
   country: Cyprus
   regions: []
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: pakhna-cyprus
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -195,20 +191,17 @@ formations:
   regions: []
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-androlikou-cyprus
 - formation: Unnamed unit
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Tschechien
+  regions: [Tschechien]
   interval: Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: unnamed-nikoltschitz-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -216,20 +209,17 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-budapest-ujlaki-teglagyar-hungary
 - formation: Raz-el-Ain
   group: ''
   members: []
   country: Algeria
-  regions:
-  - Oran
+  regions: [Oran]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: raz-el-ain-algeria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -237,9 +227,8 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: unnamed-sidi-brahim-algeria
 - formation: Pshekha Horizon
   group: ''
   members: []
@@ -247,20 +236,17 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: pshekha-horizon-russia
 - formation: Makrilia
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: makrilia-greece
 - formation: Bissex Hill
   group: ''
   members: []
@@ -268,31 +254,36 @@ formations:
   regions: []
   interval: Late Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: bissex-hill-bb
 - formation: El Mene
   group: ''
   members: []
   country: Venezuela
-  regions:
-  - Falcon
+  regions: [Falcon]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: el-mene-venezuela
 - formation: Sant’Agata Fossili
   group: ''
   members: []
   country: Italy
-  regions:
-  - Asti
+  regions: [Asti]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: santagata-fossili-italy
+distribution:
+  summary: ''
+  countries: [AU, ES, FR, HR, IL, IT, MA, MX, NC, NZ, US, ZA]
+  introduced: []
+  records: 5587
+  gbif_key: 7609446
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -383,7 +374,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lepidopus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepidopus
@@ -393,6 +385,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Lepidopus”. English Wikipedia, revision 1386045066.
   url: https://en.wikipedia.org/w/index.php?title=Lepidopus&oldid=1386045066
+- kind: database
+  text: GBIF.org — occurrence records of Lepidopus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/7609446
 curation:
   status: draft
   origin: ai-draft

@@ -43,6 +43,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BL, BQ, BR, BS, BZ, CI, CM, CO, CU, CV, CW, GA, GH, GN, GP, JM, KY, LR, MQ, MX, NG, PA, PR, SL, SX,
+    US, VI]
+  introduced: []
+  records: 22355
+  gbif_key: 2396809
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -111,14 +122,16 @@ images:
   height: 622
   review: unreviewed
 - kind: photo
-  file: Pseudupeneus maculatus, Armação dos Búzios, Rio de Janeiro, Brazil imported from iNaturalist photo 110709361 (cropped).jpg
+  file: Pseudupeneus maculatus, Armação dos Búzios, Rio de Janeiro, Brazil imported from iNaturalist photo 110709361
+    (cropped).jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pseudupeneus_maculatus%2C_Arma%C3%A7%C3%A3o_dos_B%C3%BAzios%2C_Rio_de_Janeiro%2C_Brazil_imported_from_iNaturalist_photo_110709361_%28cropped%29.jpg/960px-Pseudupeneus_maculatus%2C_Arma%C3%A7%C3%A3o_dos_B%C3%BAzios%2C_Rio_de_Janeiro%2C_Brazil_imported_from_iNaturalist_photo_110709361_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Pseudupeneus_maculatus,_Arma%C3%A7%C3%A3o_dos_B%C3%BAzios,_Rio_de_Janeiro,_Brazil_imported_from_iNaturalist_photo_110709361_(cropped).jpg
   artist: (c) Bernard Picton, some rights reserved (CC BY)
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2006-05-13'
-  caption: Pseudupeneus maculatus, Armação dos Búzios, Rio de Janeiro, Brazil imported from iNaturalist photo 110709361 (cropped)
+  caption: Pseudupeneus maculatus, Armação dos Búzios, Rio de Janeiro, Brazil imported from iNaturalist photo 110709361
+    (cropped)
   width: 1821
   height: 866
   review: unreviewed
@@ -166,8 +179,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Pseudupeneus maculatus on iNaturalist ((c) Bernard Picton, some rights reserved (CC BY), uploaded
-    by Bernard Picton)
+  caption: Photograph of Pseudupeneus maculatus on iNaturalist ((c) Bernard Picton, some rights reserved (CC BY),
+    uploaded by Bernard Picton)
   width: 1024
   height: 681
   review: unreviewed
@@ -179,8 +192,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
   date: ''
-  caption: Photograph of Pseudupeneus grandisquamis on iNaturalist ((c) Alberto Alcalá, some rights reserved (CC BY), uploaded
-    by Alberto Alcalá)
+  caption: Photograph of Pseudupeneus grandisquamis on iNaturalist ((c) Alberto Alcalá, some rights reserved (CC
+    BY), uploaded by Alberto Alcalá)
   width: 1024
   height: 688
   review: unreviewed
@@ -231,11 +244,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Pseudupeneus Bleeker, 1862 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Pseudupeneus Bleeker, 1862 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVQWF
 - kind: encyclopedia
   text: Wikipedia contributors. “Pseudupeneus”. English Wikipedia, revision 1345030491.
   url: https://en.wikipedia.org/w/index.php?title=Pseudupeneus&oldid=1345030491
+- kind: database
+  text: GBIF.org — occurrence records of Pseudupeneus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2396809
 curation:
   status: draft
   origin: ai-draft

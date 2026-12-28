@@ -5,16 +5,20 @@ group: Claiborne
 country: United States
 regions: [Alabama, Louisiana, Mississippi, Texas]
 location:
-  lat: 31.525
-  lng: -87.904
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 31.5
+  lng: -87.909
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 41.03
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., marginal marine indet., offshore]
-lithology: [sandstone, not reported, '"carbonate"']
-pbdb_collections: ['16848', '81266', '209520', '237138']
+environment:
+- shallow subtidal indet.
+- marginal marine indet.
+- terrestrial indet.
+- offshore
+lithology: [not reported, sandstone, '"carbonate"']
+pbdb_collections: ['16848', '81266', '176944', '209520', '237138']
 includes:
 - PBDB collection “Gosport Sand, Alabama” has no formation but is a locality of the Gosport Sand.
 summary: ''
