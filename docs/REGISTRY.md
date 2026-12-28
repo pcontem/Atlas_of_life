@@ -94,7 +94,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 777 | 19778 |
 | Partial entries to complete | 52 | 889 |
 | Images | 73 | 10773 |
-| Scope checks | 28 | 475 |
+| Scope checks | 28 | 418 |
 
 ### 1. Genera to write
 
@@ -1984,10 +1984,10 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Anaconda
 - [ ] **`scope-lepidosauria7-01`** — Check scope: harvested with Lepidosauria VII — colubrid snakes, family outside its clades (2)
   Dromophis, Ophidium
-- [ ] **`scope-actinopterygii1-01`** — Check scope: harvested with Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes, family outside its clades (66)
-  Acrogaster, Aipichthyoides, Aipichthys, Alloberyx, Ampheristus, Berycopsis, Bichir, Caproberyx, Clidoderma, Congorhynchus, Contemptor, Cretazeus, Cryptoberyx, Ctenocephalichthys, Ctenothrissa, Cylindracanthus, Dalmatichthys, Danatinia, Diaphyodus, Dinopteryx, Eclipes, Eophycis, Eotrigonodon, Goniocranion, Hemilampronites, Homonotichthys, Hoplopteryx, Indotrigonodon, Libotonius, Lissoberyx, Naseus, Natgeosocus, Nolfophidion, Oligodiodon, Ombilinichthys, Omosoma, Omosomopsis, Palaeoatherina, Palaeogadus, Palaeomolva, Palimphyes, Pepemkay, Pharmacichthys, Plectocretacicus, Plectrypops, Plesiolithus, Pranesus, Prevolitans, Progymnodon, Protosyngnathus, Protriacanthus, Pseudogadus, Pseudoraniceps, Pycnosterinx, Rhinocephalus, Sciaenuropsis, Stephanodus, Trichiurichthys, Trichiurides, Trigonodon, Tylerichthys, Wetherellus, Xiphiorhynchoides, Xiphiorhynchus, Zenopsis, Zorzinichthys
-- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (177)
-  Abadzekhia, Acanthopleurus, Acanthopygaeus, Acestrus, Achrestogrammus, Adriacentrus, Aeoliscoides, Africentrum, Afrocascudo, Aglyptorhynchus, Amphiperca, Amphiplaga, Anenchelum, Aotearichthys, Araeosteus, Aramichthys, Archaeozeus, Archaephippus, Archaeus, Argilloberyx, Asineops, Aulostomoides, Austromola, Avitolabrax, Avitoluvarus, Babelichthys, Balistomorphus, Bathysoma, Beaumontoperca, Beerichthys, Berybolcensis, Berycomorus, Berycopsia, Blabe, Blochius, Boreiohydrias, Bradyurus, Bramoides, Bregmacerina, Burtinia, Callipteryx, Carangodes, Caucasichthys, Ceratoichthys, Chalcidichthys, Chiarachromis, Cockerellites, Cretatriacanthus, Cristigerina, Cryptobalistes, Ctenodentex, Dapalis, Dapaloides, Diaphantes, Enniskillenus, Eoanabas, Eoaulostomus, Eobothus, Eobuglossus, Eochanna, Eocoelopoma, Eocottus, Eodiodon, Eoholocentrum, Eolactoria, Eolamprogrammus, Eolates, Eolophotes, Eoluvarus, Eomola, Eoplatax, Eoplectus, Eoscatophagus, Eoserranus, Eosynanceja, Eotetraodon, Eothyrsites, Eozanclus, Eriquius, Erismatopterus, Erugocentrus, Eutrichiurides, Euzaphleges, Evesthes, Exellia, Exeomastix, Gasterorhamphosus, Gnathoberyx, Hagionella, Hemingwaya, Hemirhabdorhynchus, Heterothrissa, Holocentrites, Homorhynchus, Humilichthys, Hypsocephalus, Imhoffius, Isurichthys, Izuus, Jefitchia, Joleaudichthys, Judeoberyx, Jungersenichthys, Kansius, Kushlukia, Kyrtogymnodon, Landanichthys, Lednevia, Lepidocottus, Libanoberyx, Lirosceles, Lobopterus, Lompoquia, Lophar, Malacopygaeus, Marosichthys, Mataichthys, Nardoichthys, Neocybium, Neodapalis, Ocystias, Odonteobolca, Opisthomyzon, Palaeopercichthys, Palaeothunnus, Paracalamus, Paraplatax, Parapygaeus, Pararhenanoperca, Parasphyraena, Parastylephorus, Paratrachinotus, Pasaichthys, Percostoma, Phosphichthys, Pinichthys, Pirskenius, Plagioholocentrum, Platylaemus, Platylates, Plesioheros, Priacanthopsis, Priscacara, Prolates, Properca, Propercarina, Proserranus, Protanthias, Protautoga, Psenicubiceps, Pseudoseriola, Pseudosphaerodon, Pseudoumbrina, Pygaeus, Ramphosus, Rhenanoperca, Rhythmias, Sakhalinia, Scombramphodon, Scombrosarda, Scombrosphyraena, Serranopsis, Siganopygaeus, Sorbinicapros, Sparnodus, Sphyraenodus, Stromerichthys, Thalattorhynchus, Thyrsitocephalus, Tungtingichthys, Tunita, Vomeropsis, Wangia, Warilochromis, Xiphopterus, Zaphlegulus, Zealandorhynchus
+- [ ] **`scope-actinopterygii1-01`** — Check scope: harvested with Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes, family outside its clades (34)
+  Ampheristus, Bichir, Clidoderma, Congorhynchus, Contemptor, Cylindracanthus, Diaphyodus, Eotrigonodon, Goniocranion, Hemilampronites, Indotrigonodon, Naseus, Nolfophidion, Oligodiodon, Ombilinichthys, Palaeoatherina, Palimphyes, Plectocretacicus, Plesiolithus, Pranesus, Prevolitans, Progymnodon, Protosyngnathus, Protriacanthus, Pseudogadus, Stephanodus, Trebiciania, Trichiurides, Trigonodon, Tylerichthys, Wetherellus, Xiphiorhynchoides, Xiphiorhynchus, Zorzinichthys
+- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (152)
+  Abadzekhia, Acanthopleurus, Acanthopygaeus, Acestrus, Achrestogrammus, Aeoliscoides, Afrocascudo, Aglyptorhynchus, Amphiperca, Anenchelum, Aotearichthys, Araeosteus, Aramichthys, Archaephippus, Archaeus, Aulostomoides, Austromola, Avitolabrax, Avitoluvarus, Balistomorphus, Beaumontoperca, Beerichthys, Blabe, Blochius, Bradyurus, Bramoides, Burtinia, Callipteryx, Carangodes, Caucasichthys, Ceratoichthys, Chalcidichthys, Chiarachromis, Cockerellites, Cretatriacanthus, Cristigerina, Cryptobalistes, Ctenodentex, Dapalis, Dapaloides, Diaphantes, Enniskillenus, Eoanabas, Eoaulostomus, Eobothus, Eobuglossus, Eochanna, Eocoelopoma, Eocottus, Eodiodon, Eolactoria, Eolamprogrammus, Eolates, Eoluvarus, Eomola, Eoplatax, Eoplectus, Eoscatophagus, Eoserranus, Eosynanceja, Eotetraodon, Eothyrsites, Eozanclus, Eriquius, Eutrichiurides, Euzaphleges, Evesthes, Exellia, Exeomastix, Freigichthys, Gasterorhamphosus, Hagionella, Hemingwaya, Hemirhabdorhynchus, Homorhynchus, Hypsocephalus, Imhoffius, Isurichthys, Izuus, Jefitchia, Joleaudichthys, Jungersenichthys, Kushlukia, Kyrtogymnodon, Landanichthys, Lednevia, Lepidocottus, Lirosceles, Lompoquia, Lophar, Malacopygaeus, Marosichthys, Mataichthys, Nardoichthys, Neocybium, Neodapalis, Ocystias, Odonteobolca, Opisthomyzon, Palaeopercichthys, Palaeothunnus, Paracalamus, Paraplatax, Parapygaeus, Pararhenanoperca, Parasphyraena, Paratrachinotus, Pasaichthys, Percostoma, Phosphichthys, Pinichthys, Pirskenius, Plagioholocentrum, Platylaemus, Platylates, Plesioheros, Priacanthopsis, Priscacara, Prolates, Properca, Propercarina, Proserranus, Protanthias, Protautoga, Psenicubiceps, Pseudoseriola, Pseudosphaerodon, Pseudoumbrina, Pygaeus, Ramphosus, Rhenanoperca, Rhythmias, Sakhalinia, Scombramphodon, Scombrosarda, Scombrosphyraena, Serranopsis, Siganopygaeus, Sorbinicapros, Sparnodus, Sphyraenodus, Stromerichthys, Thalattorhynchus, Thyrsitocephalus, Tungtingichthys, Tunita, Vomeropsis, Wangia, Warilochromis, Xiphopterus, Zaphlegulus, Zealandorhynchus
 - [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (38)
   Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Eospinus, Guntherichthys, Heteronectes, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
@@ -2009,7 +2009,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Denticopsis | `actinopterygii1` | no source | Bare compendium or PBDB record that does not say what kind of ray-finned fish it is. |
 | Nothosoma | `actinopterygii1` | no source | Bare PBDB record; no harvested source describes it. |
 | Pingolepis | `actinopterygii1` | no source | Bare compendium or PBDB record that does not say what kind of ray-finned fish it is. |
-| Trebiciania | `actinopterygii1` | no source | Bare compendium or PBDB record that does not say what kind of ray-finned fish it is. |
 | Tythonichthys | `actinopterygii1` | no source | Bare compendium or PBDB record that does not say what kind of ray-finned fish it is. |
 | Cyclolepoides | `actinopterygii1` | other volume | Teleost according to its source; belongs to a later volume. |
 | Gigapteryx | `actinopterygii1` | other volume | Teleost according to its source; belongs to a later volume. |
@@ -2029,14 +2028,10 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Siyuichthys | `actinopterygii2` | no source | Name tried from classification lists or a bare PBDB record; no harvested source says what kind of fish it is. |
 | Steurbautichthys | `actinopterygii2` | no source | Name tried from classification lists or a bare PBDB record; no harvested source says what kind of fish it is. |
 | Ammutichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Bolbocara | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Chandlerichthys | `actinopterygii2` | other volume | Elopomorph or osteoglossomorph; written in the Teleostei I volume. |
-| Cumbaaichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Dalgoichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Eoprotelops | `actinopterygii2` | other volume | Elopomorph or osteoglossomorph; written in the Teleostei I volume. |
 | Errachidia | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Freigichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Gondwanacanthus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Gordichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Haplospondylus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Holcodon | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
@@ -2044,12 +2039,9 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Nivchia | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Oncolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Palaeolabrus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Pattersonichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Phoenicolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Pseudoleptolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Saldenioichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Spinocaudichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Stichopteryx | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Uydenia | `actinopterygii2` | other volume | Early Permian fish of Kazakhstan; belongs to Actinopterygii I, to be placed there after its source is read. |
 | Callodus | `actinopterygii2` | replaced name | Thurmond 1974, a preoccupied name replaced by Texasensis, which has the entry. |
 | Camposichthys | `actinopterygii2` | replaced name | A preoccupied name replaced by Mercediella, which has the entry. |
@@ -2487,6 +2479,21 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Synodontidarum | `teleostei7` | not a genus | PBDB collective name for undetermined ear stones or bones. |
 | Umbridarum | `teleostei7` | not a genus | PBDB collective name for undetermined ear stones or bones. |
 | Humbertia | `teleostei7` | replaced name | Name already in use; replaced by Ginsburgia, which has an entry. |
+| Coelorhynchus | `teleostei8` | misspelling | Spelling of Coelorinchus, which has an entry. |
+| Macruroides | `teleostei8` | misspelling | Spelling of Macrouroides, which has an entry. |
+| Scianenuropsis | `teleostei8` | misspelling | Spelling of Sciaenuropsis, which has an entry. |
+| Trachyrhynchus | `teleostei8` | misspelling | Spelling of Trachyrincus, which has an entry. |
+| Beardfish | `teleostei8` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Holocentridarum | `teleostei8` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Percopsiformorum | `teleostei8` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Physiculinorum | `teleostei8` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Pollock | `teleostei8` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Stephanoberycoidei | `teleostei8` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Trachichthyidarum | `teleostei8` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Zeiformorum | `teleostei8` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Aenigmachanna | `teleostei8` | other volume | Spiny-rayed fish of a later volume (snakeheads, swamp eels or flatfishes). |
+| Rakthamichthys | `teleostei8` | other volume | Spiny-rayed fish of a later volume (snakeheads, swamp eels or flatfishes). |
+| Verasper | `teleostei8` | other volume | Spiny-rayed fish of a later volume (snakeheads, swamp eels or flatfishes). |
 | Amblypus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Ancyropus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Chelonipus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
