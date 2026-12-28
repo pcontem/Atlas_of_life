@@ -1,0 +1,85 @@
+name: Rhinocephalus
+rank: genus
+parent: gadoidei
+incertae_sedis: true
+placement_note: 'The sources read place it within Gadoidei (PBDB or GBIF: Merlucciidae), but no recent analysis
+  read here settles its closer relationships.'
+authority: Casier 1966
+type_species: Rhinocephalus planiceps
+type_species_note: The only valid species.
+summary: An early codfish known from skulls of the Eocene London Clay.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Rhinocephalus planiceps
+  authority: Casier 1966
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: London Clay
+  group: Thames
+  members: [Middle Clay]
+  country: United Kingdom
+  regions: [England]
+  interval: Ypresian
+  occurrences: 5
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-prolom-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d80b49ff-1b32-4ace-9dc3-4e7875bee8cb/vector.svg
+  png: https://images.phylopic.org/images/d80b49ff-1b32-4ace-9dc3-4e7875bee8cb/raster/512x89.png
+  page: https://www.phylopic.org/images/d80b49ff-1b32-4ace-9dc3-4e7875bee8cb
+  attribution: Javiera Constanzo
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Macruronus magellanicus
+  matched: Merlucciidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. Casier. 1966. Faune ichthyologique du London Clay
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhinocephalus (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhinocephalus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rhinocephalus”. English Wikipedia, revision 1386233013.
+  url: https://en.wikipedia.org/w/index.php?title=Rhinocephalus&oldid=1386233013
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

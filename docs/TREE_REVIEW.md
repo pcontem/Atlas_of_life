@@ -1629,3 +1629,12 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Neoteleostei** holds Ateleopodidae, Aulopiformes and Myctophiformes; Acanthomorpha will have volumes of its own.
 - **Enchodontoidei** is used as a suborder of Aulopiformes; some studies scatter its members. Eurypholidae stand in Enchodontidae.
 - Fossils once filed in Salmoniformes or Clupeiformes without a modern placement (Gaudryella, Gharbouria, Goudkoffia, Wenzichthys, Erichalcis...) stand in Euteleostei *incertae sedis*.
+
+## 2026-12-28 — Teleostei VIII
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Acanthomorpha** hangs from Neoteleostei and holds Lampriformes, Paracanthopterygii, Polymixiiformes and Acanthopterygii; the order of these branches is debated, so no group joins two of them. **Ctenothrissiformes** stand beside it: they are usually read as its near relatives.
+- **Lampriformes** without *Stylephorus*, which stands with *Parastylephorus* in Paracanthopterygii next to the cods. Bathysomidae and Palaeocentrotidae get no clade (one or two genera, M6).
+- **Aipichthyoidea** = Aipichthyidae + Aipichthyoididae; the wider group Lamprimorpha is not used. *Pharmacichthys*, *Pycnosteroides* and *Magrebichthys* stand in Acanthomorpha *incertae sedis*.
+- **Gadiformes**: suborders Gadoidei (Phycidae, Gaidropsaridae, Lotidae, Gadidae) and Macrouroidei in the wide sense of the cited classification; *Raniceps*, *Steindachneria* and Merlucciidae directly in the order. *Mirapinna*, *Megalomycter* and their kin, larvae and males of whalefishes, stand in Cetomimidae.
+- **Polymixiiformes**: only Polymixiidae is a clade; the other Cretaceous families have one or two genera.
+- **Acanthopterygii**: Beryciformes, Trachichthyiformes and Holocentriformes are three orders (PBDB files their fossils together in Beryciformes). *Hoplopteryx*, *Acrogaster*, *Lissoberyx* and other Cretaceous genera stand in Trachichthyiformes.

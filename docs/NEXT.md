@@ -5,6 +5,21 @@
 
 
 
+# Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (2026-12-28)
+
+Done: atlas.yml runs 75 and 78, 54 clade entries, 350 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths filled from
+the harvested text; present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Neoteleostei, a clade of Teleostei VII.
+
+Open:
+- Validity (M1): Ataxolepis, Cetomimoides, Eutaeniophorus, Megalomycter, Mirapinna, Parataeniophorus and Vitiaziella rest on larvae or males of whalefishes; Strinsia has no species in the Catalogue of Life; Arnoldites, Inocentrus, Paratichthys and Rankinian are bare PBDB names.
+- **No description harvested**: Aspesaipichthys, Freigichthys, Iratusichthys and Trichophanes; find their naming papers.
+- **Protobrotula** (PBDB: Phycidae; older works: a brotula) stands in Gadoidei *incertae sedis*.
+- **Gondwanacanthus** (Barremian–Aptian of Brazil) would be the oldest acanthomorph: read the naming paper.
+- Genera known only from fossil scales (David 1956) or ear stones are kept when PBDB or another source treats them as valid.
+- The ranges of fossil genera that PBDB flags as living (Berycopsis, Hoplopteryx, Caproberyx…) were corrected by hand.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets (the town of Mora, people at Sio, maps, charts and plates taken out); drawings of living fishes are filed as `life`: check them in the triage page.
+- **Next volumes**: the percomorphs after Teleostei X: Anabantaria and Carangaria, Ovalentaria, Eupercaria (propose a division).
+
 # Teleostei VII — salmons, pikes, smelts, dragonfishes, lizardfishes and lanternfishes (2026-12-27)
 
 Done: atlas.yml runs 69 and 72, 42 clade entries, 343 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
