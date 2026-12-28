@@ -3,19 +3,20 @@ name: Tokyo
 rank: formation
 group: ''
 country: Japan
-regions: [Saitama Prefecture]
+regions: [Chiba Prefecture, Kanagawa Prefecture, Saitama Prefecture]
 location:
-  lat: 35.735
+  lat: 35.748
   lng: 139.726
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.774
   last_ma: 0.129
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., terrestrial indet.]
+environment: [terrestrial indet., coastal indet.]
 lithology: [not reported]
-pbdb_collections: ['102982', '279925']
-includes: []
+pbdb_collections: ['102982', '279925', '279986']
+includes:
+- PBDB collection “Tokyo Formation (Asaka)” has no formation but is a locality of the Tokyo.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -1,0 +1,83 @@
+name: Quaesitoberyx
+rank: genus
+parent: acanthopterygii
+incertae_sedis: true
+placement_note: 'The sources read place it within Acanthopterygii (PBDB or GBIF: Quaesitoberycidae), but no recent
+  analysis read here settles its closer relationships.'
+authority: Bannikov and Sorbini 2005
+type_species: Quaesitoberyx minutus
+type_species_note: The only valid species.
+summary: A tiny Cenomanian spiny-rayed fish from Lebanon.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 1
+  size_rank_why: Large or small for its family.
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Quaesitoberyx minutus
+  authority: Bannikov and Sorbini 2005
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Sannine Limestone
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: sannine-limestone-lebanon
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-haqel-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd/vector.svg
+  png: https://images.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd/raster/512x250.png
+  page: https://www.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Beryx splendens
+  matched: Beryciformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. F. Bannikov and C. Sorbini. 2005. A new beryciform genus and family from the Cenomanian of Hajula (Lebanon).  In
+    F. J. Poyato-Ariza (ed.), Fourth International Meeting on Mesozoic Fishes - Systematics, Homology, and Nomenclature
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Quaesitoberyx (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Quaesitoberyx
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

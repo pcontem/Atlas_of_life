@@ -20,13 +20,13 @@ regions:
 location:
   lat: 42.4
   lng: -103.8
-  basis: median of 364 PBDB collections that yielded the atlas genera
+  basis: median of 365 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.0
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet., '"channel"']
-lithology: [not reported, '"siliciclastic"', sandstone, claystone]
+environment: [terrestrial indet., fluvial indet., '"channel"', fluvial-lacustrine indet.]
+lithology: [not reported, sandstone, '"siliciclastic"', claystone]
 pbdb_collections:
 - '16943'
 - '17046'
@@ -391,6 +391,7 @@ pbdb_collections:
 - '232919'
 - '232923'
 - '232924'
+- '281034'
 - '281367'
 includes:
 - PBDB collection “Head of Indian Creek (Brule/Wyoming)” has no formation but is a locality of the Brule.

@@ -1,0 +1,77 @@
+name: Protobrotula
+rank: genus
+parent: gadoidei
+incertae_sedis: true
+placement_note: 'The sources read place it within Gadoidei (PBDB or GBIF: Phycidae), but no recent analysis read
+  here settles its closer relationships.'
+authority: Danil'chenko 1960
+type_species: Protobrotula sobijevi
+type_species_note: The only valid species.
+summary: An early Oligocene fish of Germany and the Caucasus, first named as a brotula and now read as a hake relative.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Protobrotula sobijevi
+  authority: (Daniltshenko 1953)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8727cdac-ecdb-4eef-99f2-cd8705130d9c/vector.svg
+  png: https://images.phylopic.org/images/8727cdac-ecdb-4eef-99f2-cd8705130d9c/raster/512x196.png
+  page: https://www.phylopic.org/images/8727cdac-ecdb-4eef-99f2-cd8705130d9c
+  attribution: Nathan Hermann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Urophycis regia
+  matched: Phycidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. G. Danil'chenko. 1960. Bony fishes of the Maikop deposits of the Caucasus. Trudy Paleontologicheskogo
+    Instituta 78:1-247
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protobrotula (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protobrotula
+- kind: encyclopedia
+  text: Wikipedia contributors. “Protobrotula”. English Wikipedia, revision 1241398548.
+  url: https://en.wikipedia.org/w/index.php?title=Protobrotula&oldid=1241398548
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,97 @@
+name: Egregioberyx
+rank: genus
+parent: trachichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Schwarzhans 1980
+type_species: ''
+type_species_note: ''
+summary: A roughy of New Zealand and Australia, from the Eocene to the Pliocene, known from ear stones.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 42.6
+  last_ma: 2.58
+  early_interval: Eocene
+  late_interval: Pliocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Egregioberyx erectus
+  authority: Schwarzhans 1980
+  first_ma: 42.6
+  last_ma: 36.7
+  interval: Eocene
+  reference: ''
+- name: Egregioberyx sphaeroides
+  authority: (Stinton 1957)
+  first_ma: 5.333
+  last_ma: 2.58
+  interval: Pliocene
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Australia
+  regions: [South Australia]
+  interval: Pliocene
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: unnamed-aldinga-pliocene-australia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Bortonian
+  occurrences: 1
+  ma: [39.1, 42.6]
+  id: unnamed-raincliff-stream-new-zealand
+- formation: Waihao Greensand
+  group: ''
+  members: [upper]
+  country: New Zealand
+  regions: [South Island]
+  interval: Kaiatan
+  occurrences: 1
+  ma: [36.7, 39.1]
+  id: waihao-greensand-new-zealand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d85fb440-292e-4f71-8166-09d1a1328a64/vector.svg
+  png: https://images.phylopic.org/images/d85fb440-292e-4f71-8166-09d1a1328a64/raster/512x251.png
+  page: https://www.phylopic.org/images/d85fb440-292e-4f71-8166-09d1a1328a64
+  attribution: Mathieu Pélissié
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Hoplostethus atlanticus
+  matched: Trachichthyidae
+  genus_level: false
+sources:
+- kind: literature
+  text: W. Schwarzhans. 1985. Tertiäre Otolithen aus South Australia und Victoria (Australien). Palaeo Ichthyology
+    3:1-60
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Egregioberyx (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Egregioberyx
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

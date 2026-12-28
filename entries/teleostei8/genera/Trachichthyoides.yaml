@@ -1,0 +1,84 @@
+name: Trachichthyoides
+rank: genus
+parent: trachichthyiformes
+incertae_sedis: true
+placement_note: 'The sources read place it within Trachichthyiformes (PBDB or GBIF: Holocentroidei), but no recent
+  analysis read here settles its closer relationships.'
+authority: Woodward 1902
+type_species: Trachichthyoides ornatus
+type_species_note: The only valid species.
+summary: A small spiny-rayed fish of the English Chalk.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Late Cretaceous
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Trachichthyoides ornatus
+  authority: Woodward 1902
+  first_ma: 100.5
+  last_ma: 89.8
+  interval: Cenomanian–Late Cretaceous
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Middle Cenomanian–Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-bromley-united-kingdom
+- formation: Holleywell, New Pit, Lewes
+  group: White Chalk
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Cenomanian–Turonian
+  occurrences: 1
+  ma: [89.8, 100.5]
+  id: holleywell-new-pit-lewes-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd/vector.svg
+  png: https://images.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd/raster/512x250.png
+  page: https://www.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Beryx splendens
+  matched: Beryciformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. S. Woodward. 1902. The fossil fishes of the English Chalk, Part I. Palaeontographical Society Monograph
+    56:1-56
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trachichthyoides (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trachichthyoides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'Sources disagree on validity: GBIF: synonym of Centroberyx Gill, 1862.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1164,3 +1164,13 @@ Pictures of more than 15 per kind are cut to the limit of I1 when the batch is b
 ## 2026-12-27 — GBIF "doubtful" does not remove a Catalogue of Life genus
 `scripts/fetch/atlas.py` left out living genera that the Catalogue of Life accepts when GBIF listed the name as doubtful, against the rule that COL is enough. Ten catfish genera were lost this way.
 Now only GBIF synonyms are skipped, and not even those when the name is given in `extra`. A genus COL accepts without any species is checked by hand: excluded when Wikipedia files its species elsewhere, written with a note otherwise.
+
+## 2026-12-28 — The spiny-rayed fishes begin: Teleostei VIII, IX and X
+The owner asked for three more volumes without naming them; the tree goes on with Acanthomorpha, divided along its branches (after Near and colleagues 2012 and Betancur-R and colleagues 2017, as summarised in the cited Wikipedia revisions):
+**Teleostei VIII** = all acanthomorphs outside Percomorpha, with Ctenothrissiformes (about 350 genera); **Teleostei IX** = the first percomorphs, Ophidiiformes, Batrachoididae and Gobiiformes in the wide sense (about 560);
+**Teleostei X** = Syngnathiformes and Scombriformes (about 300). Volume IX hangs from Acanthopterygii of volume VIII, volume X from Percomorpha of volume IX: merge in that order.
+Left for later volumes of percomorphs: Anabantaria and Carangaria (with the billfishes and Palaeorhynchidae), Ovalentaria, and Eupercaria, which needs a division of its own.
+
+## 2026-12-28 — PBDB "form taxon" flags on living genera
+PBDB flags some living genera with an ear-stone record as form taxa (*Trachipterus*, *Amblyeleotris*, *Gobiosoma*, *Ostorhinchus*…), and the triage rejects them. They were put back with `extra`; check the "form taxon" list of every census
+for living genera.

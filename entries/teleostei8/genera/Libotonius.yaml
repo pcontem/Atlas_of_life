@@ -1,0 +1,128 @@
+name: Libotonius
+rank: genus
+parent: percopsiformes
+incertae_sedis: true
+placement_note: 'The sources read place it within Percopsiformes (PBDB or GBIF: Percopsidae), but no recent analysis
+  read here settles its closer relationships.'
+authority: Wilson 1977
+type_species: ''
+type_species_note: ''
+summary: A small Eocene lake fish of British Columbia and Washington State, near the trout-perches.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Libotonius blakeburnensis
+  authority: Wilson 1977
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Libotonius pearsoni
+  authority: Wilson 1979
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: ''
+formations:
+- formation: Allenby
+  group: Princeton
+  members: [Vermilion Bluffs]
+  country: Canada
+  regions: [British Columbia]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: allenby-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-ashnola-chert-site-canada
+- formation: Klondike Mountain
+  group: ''
+  members: []
+  country: United States
+  regions: [Washington]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: klondike-mountain-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Libotonius pearsoni SRIC SR 95-26-19 img1.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4a/Libotonius_pearsoni_SRIC_SR_95-26-19_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Libotonius_pearsoni_SRIC_SR_95-26-19_img1.jpg
+  artist: Kevmin
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2020-09-19'
+  caption: Libotonius pearsoni SRIC SR 95-26-19 img1
+  width: 1272
+  height: 860
+  review: unreviewed
+  local: img/gallery/Libotonius_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/e88bb918-37fe-42a1-8cac-3381f7066035/vector.svg
+  png: https://images.phylopic.org/images/e88bb918-37fe-42a1-8cac-3381f7066035/raster/512x188.png
+  page: https://www.phylopic.org/images/e88bb918-37fe-42a1-8cac-3381f7066035
+  attribution: Ellen Edmonson and Hugh Chrisp (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Percopsis omiscomaycus
+  matched: Percopsidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Ewing, T.E. 1981. Regional stratigraphy and structural setting of the Kamloops Group, south-central British
+    Columbia. Canadian Journal of Earth Sciences 18(9): 1464–1477. doi:10.1139/e81-137'
+- kind: literature
+  text: 'Moss, PT; Greenwood, DR; Archibald, SB 2005. Regional and local vegetation community dynamics of the Eocene
+    Okanagan Highlands (British Columbia – Washington State) from palynology. Canadian Journal of Earth Sciences
+    42(2): 187–204. doi:10.1139/E04-095'
+- kind: literature
+  text: 'Archibald, S.B.; Bossert, W.H.; Greenwood, D.R.; Farrell, B.D. 2010. Seasonality, the latitudinal gradient
+    of diversity, and Eocene insects. Paleobiology 36(3): 374–398. doi:10.1666/09021.1'
+- kind: literature
+  text: 'Wilson, M.V.H. 1979. A second species of ''''Libotonius'''' (Pisces: Percopsidae) from the Eocene of Washington
+    State. Copeia 1979(3): 400–405. doi:10.2307/1443214'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Libotonius (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Libotonius
+- kind: encyclopedia
+  text: Wikipedia contributors. “Libotonius”. English Wikipedia, revision 1387287278.
+  url: https://en.wikipedia.org/w/index.php?title=Libotonius&oldid=1387287278
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
