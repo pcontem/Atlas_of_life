@@ -1638,3 +1638,12 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Gadiformes**: suborders Gadoidei (Phycidae, Gaidropsaridae, Lotidae, Gadidae) and Macrouroidei in the wide sense of the cited classification; *Raniceps*, *Steindachneria* and Merlucciidae directly in the order. *Mirapinna*, *Megalomycter* and their kin, larvae and males of whalefishes, stand in Cetomimidae.
 - **Polymixiiformes**: only Polymixiidae is a clade; the other Cretaceous families have one or two genera.
 - **Acanthopterygii**: Beryciformes, Trachichthyiformes and Holocentriformes are three orders (PBDB files their fossils together in Beryciformes). *Hoplopteryx*, *Acrogaster*, *Lissoberyx* and other Cretaceous genera stand in Trachichthyiformes.
+
+## 2026-12-28 — Teleostei IX
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Percomorpha** hangs from Acanthopterygii (Teleostei VIII) and holds, in this volume, Ophidiiformes, Batrachoididae and Gobiiformes; the next percomorph volumes hang from it. The order of the first branches differs between analyses, so none of them is joined in a wider clade.
+- **Ophidiiformes**: Ophidiidae (with Ophidiinae), Carapidae and Bythitoidei (Bythitidae, Dinematichthyidae). *Acanthonus* and the other deep-sea cusk-eels stay in Ophidiidae in the wide sense. *Pastorius* stands in the order *incertae sedis*.
+- **Batrachoididae**: four subfamilies; the order Batrachoidiformes adds nothing (M6).
+- **Gobiiformes** in the wide sense: Apogonoidei (Apogonidae and *Kurtus*, the only genus of Kurtidae) and Gobioidei, with *Trichonotus* directly in the order. PBDB splits them into Kurtiformes and Gobiiformes.
+- **Gobioidei**: Rhyacichthyidae, Odontobutidae, Milyeringidae, Eleotridae, Xenisthmidae, Butidae, Thalasseleotrididae, Oxudercidae and Gobiidae. Oxudercidae holds the mudskippers, eel gobies and Sicydiinae; the wormfishes and dartfishes stand in Gobiidae.
+- *Paralates*, *Pirskenius*, *Laubeichthys* and *Simpsonigobius* stand in Gobioidei *incertae sedis*; *Carlomonnius* in Butidae *incertae sedis*.
