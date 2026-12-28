@@ -1,9 +1,9 @@
 ## Atlas census: teleostei11 — Synbranchidae, Mastacembelidae, Chaudhuriidae, Indostomidae, Anabantidae, Helostomatidae, Osphronemidae, Channidae, Nandidae, Badidae, Pristolepididae, Aenigmachannidae, Centropomidae, Latidae, Lactariidae, Sphyraenidae, Polynemidae, Menidae, Leptobramidae, Toxotidae, Nematistiidae, Carangidae, Echeneidae, Rachycentridae, Coryphaenidae, Istiophoridae, Xiphiidae, Psettodidae, Citharidae, Scophthalmidae, Bothidae, Paralichthyidae, Cyclopsettidae, Pleuronectidae, Paralichthodidae, Oncopteridae, Rhombosoleidae, Achiropsettidae, Samaridae, Poecilopsettidae, Achiridae, Soleidae, Cynoglossidae, Palaeorhynchidae, Blochiidae, Hemingwayidae, Amphistiidae, Joleaudichthyidae, Eobothidae, Ductoridae, Opisthomyzonidae, Carangopsidae, Exelliidae, Quasimullidae (2026-12-28)
 
-**314 valid genera** (75 extinct, 239 living; 0 already have an entry), 15 doubtful, 479 rejected, 9 left to other volumes.
+**316 valid genera** (77 extinct, 239 living; 0 already have an entry), 9 doubtful, 484 rejected, 9 left to other volumes.
 
-- Sources: PBDB 134 valid + 0 invalid names; GBIF 786 names (284 accepted); Catalogue of Life 233 living genera; Wikipedia 236 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 14, Wikipedia 14, COL 6.
+- Sources: PBDB 134 valid + 0 invalid names; GBIF 786 names (284 accepted); Catalogue of Life 234 living genera; Wikipedia 236 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 12, Wikipedia 10, COL 6.
 - PBDB base: `Synbranchiformes,Anabantiformes,Carangiformes,Istiophoriformes,Pleuronectiformes,Synbranchidae,Mastacembelidae,Chaudhuriidae,Indostomidae,Anabantidae,Helostomatidae,Osphronemidae,Channidae,Nandidae,Badidae,Pristolepididae,Aenigmachannidae,Centropomidae,Latidae,Lactariidae,Sphyraenidae,Polynemidae,Menidae,Leptobramidae,Toxotidae,Nematistiidae,Carangidae,Echeneidae,Rachycentridae,Coryphaenidae,Istiophoridae,Xiphiidae,Psettodidae,Citharidae,Scophthalmidae,Bothidae,Paralichthyidae,Cyclopsettidae,Pleuronectidae,Paralichthodidae,Oncopteridae,Rhombosoleidae,Achiropsettidae,Samaridae,Poecilopsettidae,Achiridae,Soleidae,Cynoglossidae,Palaeorhynchidae,Blochiidae,Hemingwayidae,Amphistiidae,Joleaudichthyidae,Eobothidae,Ductoridae,Opisthomyzonidae,Carangopsidae,Exelliidae,Quasimullidae`; COL bases: Synbranchidae, Mastacembelidae, Chaudhuriidae, Indostomidae, Anabantidae, Helostomatidae, Osphronemidae, Channidae, Nandidae, Badidae, Pristolepididae, Aenigmachannidae, Centropomidae, Latidae, Lactariidae, Sphyraenidae, Polynemidae, Menidae, Leptobramidae, Toxotidae, Nematistiidae, Carangidae, Echeneidae, Rachycentridae, Coryphaenidae, Istiophoridae, Xiphiidae, Psettodidae, Citharidae, Scophthalmidae, Bothidae, Paralichthyidae, Cyclopsettidae, Pleuronectidae, Paralichthodidae, Oncopteridae, Rhombosoleidae, Achiropsettidae, Samaridae, Poecilopsettidae, Achiridae, Soleidae, Cynoglossidae, Amphistiidae, Blochiidae, Ductoridae, Exelliidae, Hemingwayidae, Joleaudichthyidae, Nardoichthyidae, Opisthomyzonidae, Palaeorhynchidae, Quasimullidae.
 - **GBIF has no backbone taxon named** Joleaudichthyidae, Eobothidae, Carangopsidae (give its families or orders as clades).
 - Wikipedia categories not found: Category:Istiophoriformes, Category:Pleuronectiformes, Category:Indostomidae, Category:Aenigmachannidae, Category:Lactariidae, Category:Leptobramidae, Category:Toxotidae, Category:Psettodidae, Category:Citharidae, Category:Cyclopsettidae, Category:Paralichthodidae, Category:Oncopteridae, Category:Rhombosoleidae, Category:Poecilopsettidae, Category:Achiridae, Category:Palaeorhynchidae, Category:Blochiidae, Category:Hemingwayidae, Category:Amphistiidae, Category:Joleaudichthyidae, Category:Eobothidae, Category:Ductoridae, Category:Opisthomyzonidae, Category:Carangopsidae, Category:Exelliidae, Category:Quasimullidae, Category:Labyrinth fish, Category:Channoidei, Category:Nandoidei, Category:Spiny eels.
@@ -16,12 +16,15 @@
 - *Carangichthys* (wikipedia): GBIF: synonym of Carangoides Bleeker, 1851
 - *Caulopsetta* (pbdb): GBIF: synonym of Arnoglossus Bleeker, 1862
 - *Congorhynchus* (pbdb): GBIF: doubtful
+- *Coryphaesopia* (owner): GBIF: synonym of Aesopia Kaup, 1858
 - *Eochanna* (pbdb, wikipedia): GBIF: doubtful
 - *Eucitharus* (pbdb): GBIF: synonym of Citharus Artedi, 1793
 - *Euprepocaranx* (col): GBIF: doubtful
 - *Ferdauia* (wikipedia): GBIF: synonym of Carangoides Bleeker, 1851
+- *Kaiwarinus* (owner): GBIF: synonym of Carangoides Bleeker, 1851
 - *Macrotrema* (col): GBIF: doubtful
 - *Marlina* (pbdb): GBIF: synonym of Makaira Lacepède, 1802
+- *Myzopsetta* (col, owner): GBIF: synonym of Limanda Gottsche, 1835
 - *Ophichthys* (wikipedia): GBIF: synonym of Monopterus Lacepède, 1800
 - *Paraselene* (col): GBIF: doubtful
 - *Paratrachinotus* (pbdb): GBIF: doubtful
@@ -36,19 +39,13 @@
 
 - *Afronandus* Meinken, 1955 (Nandidae)
 - *Compsomidiama* Chabanaud, 1951 (Cynoglossidae)
-- *Cyclopoma* Agassiz, 1833 (Centropomidae)
 - *Gyrinostomus* Rochebrune, 1885 (Mastacembelidae)
-- *Hypsopsetta* Gill, 1862 (Pleuronectidae)
 - *Juvenella* Whitley, 1948 (Carangidae)
-- *Kareius* Jordan & Snyder, 1900 (Pleuronectidae)
 - *Macrurus*  (Pleuronectidae)
 - *Ophidium* Bloch, 1786 (Mastacembelidae)
-- *Perissias* Jordan & Evermann, 1898 (Bothidae)
 - *Polycentropsis* Boulenger, 1901 (Nandidae)
 - *Pomanotis* Guichenot, 1847 (Nandidae)
-- *Protoxotes* Whitley, 1950 (Toxotidae)
 - *Pseudaustroglossus* Chabanaud, 1937 (Soleidae)
-- *Tanakius* Hubbs, 1918 (Pleuronectidae)
 
 ### Rejected
 
@@ -90,6 +87,7 @@
 | *Apterygopectus* | GBIF: synonym of Neoachiropsetta Kotlyar, 1978 |
 | *Araias* | GBIF: synonym of Dexistes Jordan & Starks, 1904 |
 | *Aramaca* | GBIF: synonym of Syacium Ranzani, 1842 |
+| *Archerfish* | not_written.yaml: not a genus |
 | *Archirus* | GBIF: synonym of Achirus Lacepède, 1802 |
 | *Arelia* | GBIF: synonym of Cynoglossus Hamilton, 1822 |
 | *Areliscus* | GBIF: synonym of Cynoglossus Hamilton, 1822 |
@@ -108,6 +106,7 @@
 | *Azevia* | GBIF: synonym of Cyclopsetta Gill, 1889 |
 | *Baeostoma* | GBIF: synonym of Achirus Lacepède, 1802 |
 | *Baiostoma* | GBIF: synonym of Achirus Lacepède, 1802 |
+| *Barracuda* | not_written.yaml: not a genus |
 | *Bascanius* | GBIF: synonym of Arnoglossus Bleeker, 1862 |
 | *Bassetina* | GBIF: synonym of Uraspis Bleeker, 1855 |
 | *Bdellorhynchus* | GBIF: doubtful |
@@ -169,7 +168,6 @@
 | *Coriphaena* | GBIF: synonym of Coryphaena Linnaeus, 1758 |
 | *Corypaena* | GBIF: synonym of Coryphaena Linnaeus, 1758 |
 | *Coryphaea* | GBIF: synonym of Coryphaena Linnaeus, 1758 |
-| *Coryphaesopia* | GBIF: synonym of Aesopia Kaup, 1858 |
 | *Coryphena* | GBIF: synonym of Coryphaena Linnaeus, 1758 |
 | *Coryphillus* | GBIF: synonym of Aseraggodes Kaup, 1858 |
 | *Coryphoena* | GBIF: synonym of Coryphaena Linnaeus, 1758 |
@@ -213,6 +211,7 @@
 | *Encheiziphius* | PBDB: subjective synonym of Istiophorus |
 | *Engyroprosopon* | GBIF: synonym of Engyprosopon Günther, 1862 |
 | *Eopsetia* | GBIF: synonym of Eopsetta Jordan & Goss, 1885 |
+| *Equula* | not_written.yaml: other volume |
 | *Errex* | GBIF: synonym of Glyptocephalus Gottsche, 1835 |
 | *Euchalarodus* | GBIF: synonym of Liopsetta Gill, 1864 |
 | *Eumakaira* | GBIF: synonym of Makaira Lacepède, 1802 |
@@ -225,6 +224,7 @@
 | *Eustomatodus* | GBIF: synonym of Decapterus Bleeker, 1851 |
 | *Evepigymnus* | GBIF: synonym of Decapterus Bleeker, 1851 |
 | *Falconeria* | GBIF: synonym of Synbranchus Bloch, 1795 |
+| *Flatfish* | not_written.yaml: not a genus |
 | *Flesus* | GBIF: synonym of Platichthys Girard, 1854 |
 | *Fluta* | GBIF: synonym of Monopterus Lacepède, 1800 |
 | *Formio* | GBIF: synonym of Parastromateus Bleeker, 1864 |
@@ -268,7 +268,6 @@
 | *Irex* | GBIF: synonym of Elagatis Bennett, 1840 |
 | *Istiomax* | GBIF: synonym of Istiompax Whitley, 1931 |
 | *Istiorhombus* | GBIF: synonym of Pseudorhombus Bleeker, 1862 |
-| *Kaiwarinus* | GBIF: synonym of Carangoides Bleeker, 1851 |
 | *Konopickia* | GBIF: doubtful |
 | *Kyleia* | GBIF: synonym of Arnoglossus Bleeker, 1862 |
 | *Laeoptichthys* | GBIF: synonym of Laeops Günther, 1880 |
@@ -321,7 +320,6 @@
 | *Mischommatus* | GBIF: synonym of Dexillus Chabanaud, 1930 |
 | *Monochir* | GBIF: synonym of Microchirus Bonaparte, 1833 |
 | *Monodichthys* | GBIF: synonym of Heteromycteris Kaup, 1858 |
-| *Myzopsetta* | GBIF: synonym of Limanda Gottsche, 1835 |
 | *Nandopsis* | GBIF: doubtful |
 | *Nauclerus* | GBIF: synonym of Naucrates Rafinesque, 1810 |
 | *Naucratopsis* | GBIF: synonym of Seriola Cuvier, 1816 |
@@ -374,6 +372,7 @@
 | *Phthierichthys* | GBIF: synonym of Phtheirichthys Gill, 1862 |
 | *Plagiusa* | GBIF: synonym of Symphurus Rafinesque, 1810 |
 | *Plagusia* | GBIF: synonym of Symphurus Rafinesque, 1810 |
+| *Platax* | not_written.yaml: other volume |
 | *Platessa* | GBIF: synonym of Pleuronectes Linnaeus, 1758 |
 | *Plathophrys* | GBIF: synonym of Bothus Rafinesque, 1810 |
 | *Platiclothus* | GBIF: synonym of Platichthys Girard, 1854 |
@@ -385,6 +384,7 @@
 | *Platysomatichthys* | GBIF: synonym of Reinhardtius Gill, 1861 |
 | *Platyuraspis* | GBIF: doubtful |
 | *Pleuroncetes* | GBIF: synonym of Pleuronectes Linnaeus, 1758 |
+| *Pleuronectidarum* | not_written.yaml: not a genus |
 | *Pleuronectus* | GBIF: synonym of Pleuronectes Linnaeus, 1758 |
 | *Pluto* | GBIF: synonym of Ophisternon McClelland, 1844 |
 | *Pneumabranchus* | GBIF: synonym of Monopterus Lacepède, 1800 |
@@ -396,6 +396,7 @@
 | *Polyactylus* | GBIF: synonym of Polydactylus Lacepède, 1803 |
 | *Polycanthus* | GBIF: proparte synonym of Macropodus Lacepède, 1801 |
 | *Polydactilus* | GBIF: synonym of Polydactylus Lacepède, 1803 |
+| *Polynemidarum* | not_written.yaml: not a genus |
 | *Polystonemus* | GBIF: synonym of Polynemus Linnaeus, 1758 |
 | *Pomatopsetta* | GBIF: synonym of Hippoglossoides Gottsche, 1835 |
 | *Pordachirus* | GBIF: synonym of Pardachirus Günther, 1862 |
@@ -447,13 +448,9 @@
 | *Sardelia* | GBIF: synonym of Sandelia Castelnau, 1861 |
 | *Saurus* | GBIF: doubtful |
 | *Scaeops* | GBIF: synonym of Engyprosopon Günther, 1862 |
+| *Scaldfish* | not_written.yaml: not a genus |
 | *Scheponopodus* | GBIF: synonym of Tetrapturus Rafinesque, 1810 |
 | *Scianectes* | GBIF: synonym of Laeops Günther, 1880 |
-| *Scidorhombus* | GBIF: synonym of Arnoglossus Bleeker, 1862 |
-| *Scolops* | GBIF: doubtful |
-| *Scomeroides* | GBIF: synonym of Scomberoides Lacepède, 1801 |
-| *Scophtalmus* | GBIF: synonym of Scophthalmus Rafinesque, 1810 |
-| *Scopophthalmus* | GBIF: synonym of Scophthalmus Rafinesque, 1810 |
 
 ### Left to the volume that already has them
 
