@@ -1,0 +1,91 @@
+name: Parazen
+rank: genus
+parent: parazenidae
+incertae_sedis: false
+placement_note: ''
+authority: Kamohara 1935
+type_species: Parazen pacificus
+type_species_note: The only valid species.
+summary: A slender, reddish dory of tropical slopes with a very protrusible mouth.
+extant: true
+size:
+  length_m: [0.14, 0.14]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Parazen pacificus
+  authority: Kamohara 1935
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU, JP, NC]
+  introduced: []
+  records: 57
+  gbif_key: 2415295
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Spikefish Mona Passage April 2015.png
+  url: https://upload.wikimedia.org/wikipedia/commons/5/59/Spikefish_Mona_Passage_April_2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Spikefish_Mona_Passage_April_2015.png
+  artist: NOAA Office of Ocean Exploration and Research, Exploring Puerto Rico’s Seamounts, Trenches, and Troughs
+  license: Public domain
+  license_url: ''
+  date: '2015-04-15'
+  caption: Spikefish Mona Passage April 2015
+  width: 1551
+  height: 869
+  review: unreviewed
+  local: img/gallery/Parazen_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/1cc605fb-013f-4997-b88c-6d2c71952e8d/vector.svg
+  png: https://images.phylopic.org/images/1cc605fb-013f-4997-b88c-6d2c71952e8d/raster/512x347.png
+  page: https://www.phylopic.org/images/1cc605fb-013f-4997-b88c-6d2c71952e8d
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Cyttus traversi
+  matched: Zeiformes
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Parazen Kamohara, 1935 and its accepted living species (downloaded 2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVPKW
+- kind: encyclopedia
+  text: Wikipedia contributors. “Parazen pacificus”. English Wikipedia, revision 1390425758.
+  url: https://en.wikipedia.org/w/index.php?title=Parazen_pacificus&oldid=1390425758
+- kind: database
+  text: GBIF.org — occurrence records of Parazen per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2415295
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

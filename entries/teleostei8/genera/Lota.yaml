@@ -1,0 +1,115 @@
+name: Lota
+rank: genus
+parent: lotidae
+incertae_sedis: false
+placement_note: ''
+authority: Oken 1817
+type_species: Lota lota
+type_species_note: The only valid species.
+summary: The burbot, the only freshwater member of the cod order, which spawns under winter ice.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: The only gadiform living in fresh water.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 0.774
+  last_ma: 0
+  early_interval: Chibanian
+  late_interval: Holocene
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Lota lota
+  authority: (Linnaeus 1758)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories, Quebec, Yukon]
+  interval: Holocene
+  occurrences: 4
+  ma: [0.0, 0.0117]
+  id:
+  - unnamed-hector-trudel-site-pointe-du-buisson-canada
+  - unnamed-kuukpak-canada
+  - unnamed-pauline-cove-herschell-island-canada
+  - unnamed-tiktalik-site-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Middle Pleistocene
+  occurrences: 1
+  ma: [0.129, 0.774]
+  id: unnamed-harkstead-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-sagan-zaba-ii-russia
+distribution:
+  summary: ''
+  countries: [BE, CA, CH, DE, DK, FI, FR, NL, 'NO', RU, SE, US]
+  introduced: []
+  records: 83637
+  gbif_key: 2415459
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9e87f9e3-a1a6-49e0-9037-924d81ab53a3/vector.svg
+  png: https://images.phylopic.org/images/9e87f9e3-a1a6-49e0-9037-924d81ab53a3/raster/512x110.png
+  page: https://www.phylopic.org/images/9e87f9e3-a1a6-49e0-9037-924d81ab53a3
+  attribution: Ellen Edmonson (illustration) and Timothy J. Bartley (silhouette)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Lota lota
+  matched: Lota
+  genus_level: true
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lota (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lota
+- kind: database
+  text: Catalogue of Life, latest release — Lota Oken, 1817 and its accepted living species (downloaded 2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVHQR
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lota”. English Wikipedia, revision 1340849604.
+  url: https://en.wikipedia.org/w/index.php?title=Lota&oldid=1340849604
+- kind: database
+  text: GBIF.org — occurrence records of Lota per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2415459
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

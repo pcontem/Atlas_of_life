@@ -1,0 +1,107 @@
+name: Maorigadus
+rank: genus
+parent: gadiformes
+incertae_sedis: true
+placement_note: The sources read place it within Gadiformes, but no recent analysis read here settles its closer
+  relationships.
+authority: Schwarzhans 1980
+type_species: ''
+type_species_note: ''
+summary: An early codfish of Paleocene and Eocene New Zealand and Ukraine known from ear stones.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 61.66
+  last_ma: 39.1
+  early_interval: Paleocene
+  late_interval: Eocene
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Maorigadus anarchicus
+  authority: Schwarzhans 1980
+  first_ma: 56
+  last_ma: 39.1
+  interval: Ypresian–Eocene
+  reference: ''
+- name: Maorigadus delicatulus
+  authority: Schwarzhans 1980
+  first_ma: 56
+  last_ma: 39.1
+  interval: Ypresian–Eocene
+  reference: ''
+- name: Maorigadus ukrainicus
+  authority: Schwarzhans and Bratischko 2011
+  first_ma: 61.66
+  last_ma: 56
+  interval: Paleocene
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Mangaorapan–Bortonian
+  occurrences: 6
+  ma: [39.1, 52.0]
+  id:
+  - unnamed-meyers-creek-new-zealand
+  - unnamed-pentland-hills-new-zealand
+  - unnamed-waihao-river-south-branch-new-zealand
+- formation: Tashlik
+  group: Luzanovka
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Selandian–Thanetian
+  occurrences: 1
+  ma: [56.0, 61.66]
+  id: tashlik-ukraine
+- formation: Otaio Gorge Sandstone
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Waipawan–Mangaorapan
+  occurrences: 1
+  ma: [48.9, 56.0]
+  id: otaio-gorge-sandstone-new-zealand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9e87f9e3-a1a6-49e0-9037-924d81ab53a3/vector.svg
+  png: https://images.phylopic.org/images/9e87f9e3-a1a6-49e0-9037-924d81ab53a3/raster/512x110.png
+  page: https://www.phylopic.org/images/9e87f9e3-a1a6-49e0-9037-924d81ab53a3
+  attribution: Ellen Edmonson (illustration) and Timothy J. Bartley (silhouette)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Lota lota
+  matched: Gadiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: W. Schwarzhans and A. Bratischko. 2011. The otoliths from the middle Paleocene of Luzanivka (Cherkasy district,
+    Ukraine). Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen 261(1):83-110
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Maorigadus (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Maorigadus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
