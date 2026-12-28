@@ -1,0 +1,88 @@
+name: Pseudotetrapturus
+rank: genus
+parent: istiophoriformes
+incertae_sedis: true
+placement_note: Usually in Palaeorhynchidae; possibly closer to Xiphiorhynchus (Palaeorhynchidae, cited revision).
+authority: ''
+type_species: Pseudotetrapturus luteus
+type_species_note: The only valid species.
+summary: Oligocene billfish of the Caucasus, about four metres long and shaped like a marlin.
+size:
+  length_m: [4.0, 4.0]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 33.9
+  last_ma: 5.333
+  early_interval: Oligocene
+  late_interval: Oligocene-Miocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pseudotetrapturus luteus
+  authority: Danil'chenko 1960
+  first_ma: 33.9
+  last_ma: 5.333
+  interval: Oligocene–Oligocene-Miocene
+  reference: original description
+formations:
+- formation: Maykop
+  group: ''
+  members: []
+  country: Russia
+  regions: [Dagestan]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: maykop-russia
+- formation: Kuma Horizon
+  group: ''
+  members: []
+  country: Georgia
+  regions: [Abkhazia]
+  interval: Oligocene–Miocene
+  occurrences: 1
+  ma: [5.333, 33.9]
+  id: kuma-horizon-georgia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2/vector.svg
+  png: https://images.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2/raster/512x221.png
+  page: https://www.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2
+  attribution: Cee Nell
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Centropomidae
+  matched: Istiophoriformes
+  genus_level: false
+sources:
+- kind: original
+  text: P. G. Danil'chenko. 1960. Bony fishes of the Maikop deposits of the Caucasus. Trudy Paleontologicheskogo
+    Instituta 78:1-247
+- kind: literature
+  text: 'Monsch, Kenneth A.; Bannikov, Alexandre F. 2011. New taxonomic synopses and revision of the scombroid fishes
+    (Scombroidei, Perciformes), including billfishes, from the Cenozoic of territories of the former USSR. Earth
+    and Environmental Science Transactions of the Royal Society of Edinburgh 102(4): 253–300. doi:10.1017/S1755691011010085'
+- kind: literature
+  text: 'Bechtel, Achim; Movsumova, Ulviyya; Pross, Jörg; Gratzer, Reinhard; Ćorić, Stjepan; Sachsenhofer, Reinhard
+    F. 2014. The Oligocene Maikop series of Lahich (eastern Azerbaijan): Paleoenvironment and oil–source rock correlation.
+    Organic Geochemistry 71: 43–59. doi:10.1016/j.orggeochem.2014.04.005'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudotetrapturus (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudotetrapturus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pseudotetrapturus”. English Wikipedia, revision 1326834048.
+  url: https://en.wikipedia.org/w/index.php?title=Pseudotetrapturus&oldid=1326834048
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

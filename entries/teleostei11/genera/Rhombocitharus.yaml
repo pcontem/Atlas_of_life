@@ -1,0 +1,104 @@
+name: Rhombocitharus
+rank: genus
+parent: citharidae
+incertae_sedis: false
+placement_note: ''
+authority: Schwarzhans 1994
+type_species: Rhombocitharus novaezeelandiae
+type_species_note: The only valid species.
+summary: Oligocene to Miocene flatfish of New Zealand, known mainly from ear stones.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 15.9
+  early_interval: Rupelian
+  late_interval: Miocene
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Rhombocitharus novaezeelandiae
+  authority: Schwarzhans 1999
+  first_ma: 25.2
+  last_ma: 15.9
+  interval: Oligocene-Miocene–Miocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Waitakian–Altonian
+  occurrences: 2
+  ma: [15.9, 25.2]
+  id: [unnamed-brothers-stream-new-zealand, unnamed-pareora-river-new-zealand]
+- formation: Alzey
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: alzey-germany
+- formation: Rifle Butts Siltstone
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Altonian
+  occurrences: 1
+  ma: [15.9, 18.7]
+  id: rifle-butts-siltstone-new-zealand
+- formation: Mount Harris
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Otaian
+  occurrences: 1
+  ma: [18.7, 21.7]
+  id: mount-harris-new-zealand
+- formation: Southburn Sand
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Altonian
+  occurrences: 1
+  ma: [15.9, 18.7]
+  id: southburn-sand-new-zealand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2f31392b-b45b-4971-8e70-1592b9554da8/vector.svg
+  png: https://images.phylopic.org/images/2f31392b-b45b-4971-8e70-1592b9554da8/raster/512x229.png
+  page: https://www.phylopic.org/images/2f31392b-b45b-4971-8e70-1592b9554da8
+  attribution: Haplochromis
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Citharoides macrolepis
+  matched: Citharidae
+  genus_level: false
+sources:
+- kind: literature
+  text: W. Schwarzhans. 2007. The otoliths from the middle Eocene of Osteroden near Bramsche, north-western Germany.
+    Neues Jahrbuch für Geologie und Paläontologie 244(3):299-369
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhombocitharus (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhombocitharus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

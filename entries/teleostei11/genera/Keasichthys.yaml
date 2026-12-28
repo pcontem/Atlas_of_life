@@ -1,0 +1,68 @@
+name: Keasichthys
+rank: genus
+parent: pleuronectiformes
+incertae_sedis: true
+placement_note: PBDB places it in Pleuronectoidea without a family.
+authority: Murray and Champagne 2025
+type_species: Keasichthys oregonensis
+type_species_note: The only valid species.
+summary: Flatfish from the Eocene–Oligocene Keasey Formation of Oregon, named in 2025.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 27.3
+  early_interval: Eocene-Oligocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Keasichthys oregonensis
+  authority: Murray and Champagne 2025
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Eocene-Oligocene
+  reference: original description
+formations:
+- formation: Keasey
+  group: ''
+  members: []
+  country: United States
+  regions: [Washington]
+  interval: Priabonian–Rupelian
+  occurrences: 1
+  ma: [27.3, 37.71]
+  id: keasey-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4c2220b9-68a8-4594-8dd8-229643e11c84/vector.svg
+  png: https://images.phylopic.org/images/4c2220b9-68a8-4594-8dd8-229643e11c84/raster/512x305.png
+  page: https://www.phylopic.org/images/4c2220b9-68a8-4594-8dd8-229643e11c84
+  attribution: Birgit Lang
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pleuronectes platessa
+  matched: Pleuronectoidea
+  genus_level: false
+sources:
+- kind: original
+  text: A. M. Murray and D. E. Champagne. 2025. A new species of early Oligocene flatfish (Pleuronectiformes) from
+    Oregon, USA. Geological Magazine 162(56):1-8
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Keasichthys (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Keasichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
