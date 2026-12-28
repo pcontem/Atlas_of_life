@@ -1,0 +1,86 @@
+name: Alloclinus
+rank: genus
+parent: labrisomidae
+incertae_sedis: false
+placement_note: ''
+authority: Hubbs 1927
+type_species: Alloclinus holderi
+type_species_note: The only valid species.
+summary: The island kelpfish of California and Mexico.
+extant: true
+size:
+  length_m: [0.1, 0.1]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Alloclinus holderi
+  authority: (Lauderbach 1907)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 172
+  gbif_key: 2389597
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Alloclinus holderi.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/42/Alloclinus_holderi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Alloclinus_holderi.jpg
+  artist: Chris Teague
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2017-08-31'
+  caption: Alloclinus holderi
+  width: 507
+  height: 380
+  review: unreviewed
+  local: img/gallery/Alloclinus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/85158918-ac63-4f3b-b23d-5a6a4e6dd5ca/vector.svg
+  png: https://images.phylopic.org/images/85158918-ac63-4f3b-b23d-5a6a4e6dd5ca/raster/512x208.png
+  page: https://www.phylopic.org/images/85158918-ac63-4f3b-b23d-5a6a4e6dd5ca
+  attribution: Richard J. Harris
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Meiacanthus grammistes
+  matched: Blenniiformes
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Alloclinus Hubbs, 1927 and its accepted living species (downloaded 2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KTXDK
+- kind: encyclopedia
+  text: Wikipedia contributors. “Alloclinus”. English Wikipedia, revision 1366387485.
+  url: https://en.wikipedia.org/w/index.php?title=Alloclinus&oldid=1366387485
+- kind: database
+  text: GBIF.org — occurrence records of Alloclinus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2389597
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
