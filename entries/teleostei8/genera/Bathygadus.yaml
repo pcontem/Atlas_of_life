@@ -219,6 +219,16 @@ formations:
   occurrences: 1
   ma: [2.58, 3.6]
   id: argille-azzurre-italy
+distribution:
+  summary: ''
+  countries: [AU, BJ, CA, CD, CG, CI, CM, CO, GA, GH, GN, GQ, GW, LR, NG, NZ, PW, SL, TG, US, ZA]
+  introduced: []
+  records: 1003
+  gbif_key: 2416414
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -314,6 +324,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Bathygadus”. English Wikipedia, revision 1367725968.
   url: https://en.wikipedia.org/w/index.php?title=Bathygadus&oldid=1367725968
+- kind: database
+  text: GBIF.org — occurrence records of Bathygadus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2416414
 curation:
   status: draft
   origin: ai-draft

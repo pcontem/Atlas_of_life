@@ -304,6 +304,16 @@ formations:
   occurrences: 1
   ma: [5.333, 33.9]
   id: unnamed-crag-suffolk-united-kingdom
+distribution:
+  summary: ''
+  countries: [BE, CA, DK, GB, NL, 'NO', PL, PM, SE, SJ, US]
+  introduced: []
+  records: 2724426
+  gbif_key: 2335052
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -422,6 +432,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Gadiformes”. English Wikipedia, revision 1345033169.
   url: https://en.wikipedia.org/w/index.php?title=Gadiformes&oldid=1345033169
+- kind: database
+  text: GBIF.org — occurrence records of Gadus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2335052
 curation:
   status: draft
   origin: ai-draft

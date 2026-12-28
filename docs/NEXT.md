@@ -16,7 +16,7 @@ Open:
 - **Protobrotula** (PBDB: Phycidae; older works: a brotula) stands in Gadoidei *incertae sedis*.
 - **Gondwanacanthus** (Barremian–Aptian of Brazil) would be the oldest acanthomorph: read the naming paper.
 - Genera known only from fossil scales (David 1956) or ear stones are kept when PBDB or another source treats them as valid.
-- The living genera of Amblyopsidae and the ages PBDB flags as living for fossil genera (Berycopsis, Hoplopteryx, Caproberyx…) were corrected by hand.
+- The ranges of fossil genera that PBDB flags as living (Berycopsis, Hoplopteryx, Caproberyx…) were corrected by hand.
 - Most genera still lack holotype, material and biology. The images were looked at on contact sheets (the town of Mora, people at Sio, maps, charts and plates taken out); drawings of living fishes are filed as `life`: check them in the triage page.
 - **Next volumes**: the percomorphs after Teleostei X: Anabantaria and Carangaria, Ovalentaria, Eupercaria (propose a division).
 
