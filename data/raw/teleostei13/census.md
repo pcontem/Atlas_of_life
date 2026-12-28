@@ -1,40 +1,51 @@
 ## Atlas census: teleostei13 — Cichlidae, Pholidichthyidae, Atherinopsidae, Notocheiridae, Isonidae, Melanotaeniidae, Bedotiidae, Pseudomugilidae, Telmatherinidae, Atherionidae, Dentatherinidae, Phallostethidae, Atherinidae, Cairnsichthyidae, Adrianichthyidae, Exocoetidae, Hemiramphidae, Zenarchopteridae, Belonidae, Scomberesocidae, Forficidae, Aplocheilidae, Nothobranchiidae, Rivulidae, Profundulidae, Goodeidae, Fundulidae, Fluviphylacidae, Cyprinodontidae, Aphaniidae, Anablepidae, Poeciliidae, Procatopodidae, Valenciidae, Pantanodontidae, Orestiidae, Cubanichthyidae, Rhamphognathidae, Cobitopsidae (2026-12-28)
 
-**548 valid genera** (43 extinct, 505 living; 0 already have an entry), 10 doubtful, 425 rejected, 5 left to other volumes.
+**571 valid genera** (64 extinct, 507 living; 0 already have an entry), 3 doubtful, 409 rejected, 5 left to other volumes.
 
-- Sources: PBDB 72 valid + 0 invalid names; GBIF 960 names (488 accepted); Catalogue of Life 500 living genera; Wikipedia 454 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 18, Wikipedia 7, COL 32.
+- Sources: PBDB 72 valid + 0 invalid names; GBIF 960 names (488 accepted); Catalogue of Life 504 living genera; Wikipedia 454 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 17, Wikipedia 5, COL 30.
 - PBDB base: `Cichliformes,Atheriniformes,Beloniformes,Cyprinodontiformes,Cichlidae,Pholidichthyidae,Atherinopsidae,Notocheiridae,Isonidae,Melanotaeniidae,Bedotiidae,Pseudomugilidae,Telmatherinidae,Atherionidae,Dentatherinidae,Phallostethidae,Atherinidae,Cairnsichthyidae,Adrianichthyidae,Exocoetidae,Hemiramphidae,Zenarchopteridae,Belonidae,Scomberesocidae,Forficidae,Aplocheilidae,Nothobranchiidae,Rivulidae,Profundulidae,Goodeidae,Fundulidae,Fluviphylacidae,Cyprinodontidae,Aphaniidae,Anablepidae,Poeciliidae,Procatopodidae,Valenciidae,Pantanodontidae,Orestiidae,Cubanichthyidae,Rhamphognathidae,Cobitopsidae`; COL bases: Cichlidae, Pholidichthyidae, Atherinopsidae, Notocheiridae, Isonidae, Melanotaeniidae, Bedotiidae, Pseudomugilidae, Telmatherinidae, Atherionidae, Dentatherinidae, Phallostethidae, Atherinidae, Adrianichthyidae, Anablepidae, Aphaniidae, Aplocheilidae, Belonidae, Cobitopsidae, Cyprinodontidae, Exocoetidae, Forficidae, Fundulidae, Goodeidae, Hemiramphidae, Kenyaichthyidae, Nothobranchiidae, Poeciliidae, Priscacaridae, Profundulidae, Rhamphognathidae, Rivulidae, Scomberesocidae, Valenciidae, Zenarchopteridae, Fluviphylacidae, Procatopodidae, Pantanodontidae.
 - **GBIF has no backbone taxon named** Cairnsichthyidae, Cubanichthyidae (give its families or orders as clades).
 - Wikipedia categories not found: Category:Pholidichthyidae, Category:Notocheiridae, Category:Isonidae, Category:Bedotiidae, Category:Pseudomugilidae, Category:Telmatherinidae, Category:Atherionidae, Category:Dentatherinidae, Category:Cairnsichthyidae, Category:Forficidae, Category:Fluviphylacidae, Category:Aphaniidae, Category:Valenciidae, Category:Orestiidae, Category:Cubanichthyidae, Category:Rhamphognathidae, Category:Cobitopsidae, Category:Pelmatochromini, Category:Killifish, Category:Rainbowfish, Category:Silversides, Category:Flying fish, Category:Flying fishes, Category:Halfbeaks, Category:Needlefish, Category:Ricefish, Category:Splitfins, Category:Poeciliinae, Category:Atherinopsinae, Category:Menidiinae.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
+- *Acantholebias* (col, owner): GBIF: synonym of Austrolebias Costa, 1998
+- *Acrolebias* (col, owner): GBIF: synonym of Austrolebias Costa, 1998
 - *Adinia* (col): GBIF: doubtful
 - *Allochromis* (col): GBIF: doubtful
 - *Aphaniops* (wikipedia): GBIF: synonym of Aphanius Nardo, 1827
 - *Aphyoplatys* (col): GBIF: doubtful
+- *Argolebias* (col, owner): GBIF: synonym of Austrolebias Costa, 1998
 - *Asprotilapia* (col): GBIF: doubtful
 - *Chuco* (wikipedia, col): GBIF: doubtful
 - *Congopanchax* (col): GBIF: doubtful
 - *Cynopanchax* (col): GBIF: doubtful
+- *Cypholebias* (owner): GBIF: synonym of Austrolebias Costa, 1998
 - *Diapteron* (col): GBIF: doubtful
 - *Enantiopus* (col): GBIF: doubtful
+- *Enterochromis* (owner): GBIF: synonym of Haplochromis Hilgendorf, 1888
+- *Eurystole* (owner): GBIF: synonym of Atherinella Steindachner, 1875
+- *Evolantia* (owner): GBIF: synonym of Oxyporhamphus Gill, 1864
 - *Fundulosoma* (col): GBIF: doubtful
 - *Gaurochromis* (col): GBIF: doubtful
 - *Gnatholebias* (wikipedia, col): GBIF: doubtful
+- *Gymnolebias* (col, owner): GBIF: synonym of Austrolebias Costa, 1998
 - *Halocypselus* (pbdb): GBIF: synonym of Exocoetus Linnaeus, 1758
+- *Harpagochromis* (owner): GBIF: synonym of Haplochromis Hilgendorf, 1888
 - *Hiatirhaphis* (col): GBIF: doubtful
 - *Hoplotilapia* (wikipedia, col): GBIF: doubtful
 - *Ivanacara* (wikipedia, col): GBIF: doubtful
 - *Kosswigichthys* (col): GBIF: doubtful
+- *Labrochromis* (owner): GBIF: synonym of Haplochromis Hilgendorf, 1888
+- *Lipochromis* (owner): GBIF: synonym of Haplochromis Hilgendorf, 1888
 - *Lithochromis* (wikipedia, col): GBIF: doubtful
 - *Macropleurodus* (col): GBIF: doubtful
 - *Maravichromis* (col): GBIF: doubtful
 - *Mbipia* (wikipedia, col): GBIF: doubtful
 - *Megalebias* (col): GBIF: doubtful
 - *Microdontochromis* (wikipedia): GBIF: synonym of Xenotilapia Boulenger, 1899
-- *Microgeophagus* (col): GBIF: doubtful
+- *Neetroplus* (owner): GBIF: synonym of Hypsophrys Agassiz, 1859
 - *Neochromis* (wikipedia, col): GBIF: doubtful
 - *Neotoca* (col): GBIF: doubtful
 - *Palaeochromis* (pbdb): GBIF: doubtful
@@ -43,13 +54,18 @@
 - *Paragobiocichla* (col): GBIF: doubtful
 - *Paralabidochromis* (wikipedia, col): GBIF: doubtful
 - *Paralebias* (pbdb): GBIF: doubtful
+- *Paratheraps* (owner): GBIF: synonym of Vieja Fernández-Yépez, 1969
 - *Platytaeniodus* (col): GBIF: doubtful
 - *Pranesus* (pbdb): GBIF: synonym of Atherinomorus Fowler, 1903
+- *Prognathochromis* (owner): GBIF: synonym of Haplochromis Hilgendorf, 1888
+- *Psammochromis* (owner): GBIF: synonym of Haplochromis Hilgendorf, 1888
+- *Pseudepiplatys* (owner): GBIF: synonym of Epiplatys Gill, 1862
 - *Pseudetroplus* (wikipedia, col): GBIF: doubtful
 - *Ptenonotus* (col): GBIF: doubtful
-- *Pterophillum* (col): GBIF: doubtful
+- *Ptyochromis* (owner): GBIF: synonym of Haplochromis Hilgendorf, 1888
 - *Pundamilia* (wikipedia, col): GBIF: doubtful
 - *Pyxichromis* (wikipedia, col): GBIF: doubtful
+- *Quirichthys* (owner): GBIF: synonym of Craterocephalus McCulloch, 1912
 - *Raddaella* (col): GBIF: doubtful
 - *Rogenites* (pbdb): GBIF: doubtful
 - *Rubricatochromis* (col): GBIF: doubtful
@@ -58,21 +74,15 @@
 - *Shuja* (col): GBIF: doubtful
 - *Tlaloc* (wikipedia, col): GBIF: doubtful
 - *Warilochromis* (wikipedia): GBIF: doubtful
+- *Xystichromis* (owner): GBIF: synonym of Haplochromis Hilgendorf, 1888
 - *Yssichromis* (col): GBIF: doubtful
 - *Zelosis* (pbdb): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
-- *Alepidomus* Hubbs, 1944 (Atherinidae)
 - *Baiodon* Agassiz, 1859 (Cichlidae)
-- *Bleheratherina* Aarn & Ivantsoff, 2009 (Atherinidae)
-- *Garmanella* Hubbs, 1936 (Cyprinodontidae)
 - *Gephyura* Cope, 1891 (Poeciliidae)
-- *Herotilapia* Pellegrin, 1904 (Cichlidae)
-- *Hubbsina* de Buen, 1940 (Goodeidae)
 - *Metriaclima* Stauffer, Bowers, Kellogg & McKaye, 1997 (Cichlidae)
-- *Sashatherina* Ivantsoff & Allen, 2011 (Atherinidae)
-- *Tugenchromis* Altner, Schliewen, Penk & Reichenbacher, 2017 (Cichlidae)
 
 ### Rejected
 
@@ -80,12 +90,10 @@
 |---|---|
 | *Abeichthys* | GBIF: synonym of Cheilopogon Lowe, 1841 |
 | *Ablenes* | GBIF: synonym of Ablennes Jordan & Fordice, 1887 |
-| *Acantholebias* | GBIF: synonym of Austrolebias Costa, 1998 |
 | *Acanthostethus* | GBIF: synonym of Gulaphallus Herre, 1925 |
 | *Acara* | GBIF: synonym of Astronotus Swainson, 1839 |
 | *Acaropsis* | GBIF: synonym of Acaronia Myers, 1940 |
 | *Acharnes* | GBIF: synonym of Cichla Bloch & Schneider, 1801 |
-| *Acrolebias* | GBIF: synonym of Austrolebias Costa, 1998 |
 | *Acropoecilia* | GBIF: synonym of Limia Poey, 1854 |
 | *Adamans* | GBIF: synonym of Fenerbahce Özdikmen, Polat, Yilmaz & Yazicioglu, 2006 |
 | *Adamas* | GBIF: synonym of Fenerbahce Özdikmen, Polat, Yilmaz & Yazicioglu, 2006 |
@@ -119,7 +127,6 @@
 | *Apocheilichthys* | GBIF: synonym of Aplocheilichthys Bleeker, 1863 |
 | *Archomenidia* | GBIF: synonym of Atherinella Steindachner, 1875 |
 | *Ardeapiscis* | GBIF: doubtful |
-| *Argolebias* | GBIF: synonym of Austrolebias Costa, 1998 |
 | *Aristeus* | GBIF: synonym of Melanotaenia Gill, 1862 |
 | *Arizonichthys* | GBIF: doubtful |
 | *Arthamalopteryx* | GBIF: synonym of Exocoetus Linnaeus, 1758 |
@@ -193,7 +200,6 @@
 | *Cychla* | GBIF: synonym of Cichla Bloch & Schneider, 1801 |
 | *Cychlasoma* | GBIF: synonym of Cichlasoma Swainson, 1839 |
 | *Cycla* | GBIF: synonym of Cichla Bloch & Schneider, 1801 |
-| *Cypholebias* | GBIF: synonym of Austrolebias Costa, 1998 |
 | *Cyprilurus* | GBIF: synonym of Cypselurus Swainson, 1838 |
 | *Cyprinodontidarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Cyprinoides* | GBIF: doubtful |
@@ -214,15 +220,12 @@
 | *Djulongius* | GBIF: doubtful |
 | *Dorybelone* | GBIF: doubtful |
 | *Elassichthys* | GBIF: synonym of Cololabis Gill, 1896 |
-| *Enterochromis* | GBIF: synonym of Haplochromis Hilgendorf, 1888 |
 | *Eslopsarum* | GBIF: synonym of Chirostoma Swainson, 1839 |
 | *Eucypsilurus* | GBIF: synonym of Cheilopogon Lowe, 1841 |
 | *Eulepidorhamphus* | GBIF: synonym of Hyporhamphus Gill, 1859 |
 | *Eurolebias* | GBIF: doubtful |
 | *Euryarges* | GBIF: synonym of Atherinella Steindachner, 1875 |
 | *Eurycaulus* | GBIF: synonym of Platybelone Fowler, 1919 |
-| *Eurystole* | GBIF: synonym of Atherinella Steindachner, 1875 |
-| *Evolantia* | GBIF: synonym of Oxyporhamphus Gill, 1864 |
 | *Exocaetus* | GBIF: synonym of Exocoetus Linnaeus, 1758 |
 | *Exocetus* | GBIF: synonym of Exocoetus Linnaeus, 1758 |
 | *Exocilus* | GBIF: synonym of Exocoetus Linnaeus, 1758 |
@@ -246,8 +249,8 @@
 | *Gobiochromis* | GBIF: synonym of Steatocranus Boulenger, 1899 |
 | *Grammiconotus* | GBIF: synonym of Scomberesox Lacepède, 1803 |
 | *Grecarchopterus* | GBIF: doubtful |
+| *Grunion* | not_written.yaml: not a genus |
 | *Gularopanchax* | GBIF: synonym of Fundulopanchax Myers, 1924 |
-| *Gymnolebias* | GBIF: synonym of Austrolebias Costa, 1998 |
 | *Gynopoecilus* | GBIF: synonym of Cynopoecilus Regan, 1912 |
 | *Halacypselurus* | GBIF: synonym of Exocoetus Linnaeus, 1758 |
 | *Haligenes* | GBIF: synonym of Tilapia Smith, 1840 |
@@ -259,7 +262,6 @@
 | *Hapsetia* | GBIF: synonym of Atherina Linnaeus, 1758 |
 | *Haridichthys* | GBIF: synonym of Girardinus Poey, 1854 |
 | *Harpagchromis* | GBIF: synonym of Haplochromis Hilgendorf, 1888 |
-| *Harpagochromis* | GBIF: synonym of Haplochromis Hilgendorf, 1888 |
 | *Hemiexocoetus* | PBDB: replaced by Eoexocoetus |
 | *Hemihaplochromis* | GBIF: synonym of Pseudocrenilabrus Fowler, 1934 |
 | *Heminothobranchius* | GBIF: synonym of Fundulopanchax Myers, 1924 |
@@ -290,7 +292,6 @@
 | *Kathetys* | GBIF: doubtful |
 | *Kirtlandia* | GBIF: synonym of Membras Bonaparte, 1836 |
 | *Kronia* | GBIF: synonym of Odontesthes Evermann & Kendall, 1906 |
-| *Labrochromis* | GBIF: synonym of Haplochromis Hilgendorf, 1888 |
 | *Lacrusticola* | GBIF: synonym of Lacustricola Myers, 1924 |
 | *Lamena* | GBIF: synonym of Paretroplus Bleeker, 1868 |
 | *Laruwiala* | GBIF: synonym of Oreochromis Günther, 1889 |
@@ -305,7 +306,6 @@
 | *Lewinichthys* | GBIF: doubtful |
 | *Lhotskia* | GBIF: synonym of Tylosurus Cocco, 1833 |
 | *Limnurgus* | GBIF: synonym of Girardinichthys Bleeker, 1860 |
-| *Lipochromis* | GBIF: synonym of Haplochromis Hilgendorf, 1888 |
 | *Loligorhamphus* | GBIF: synonym of Rhynchorhamphus Fowler, 1928 |
 | *Lomanetia* | GBIF: doubtful |
 | *Loruwiala* | GBIF: synonym of Oreochromis Günther, 1889 |
@@ -322,6 +322,7 @@
 | *Mesoaphyosemion* | GBIF: doubtful |
 | *Mesops* | GBIF: synonym of Biotodoma Eigenmann & Kennedy, 1903 |
 | *Micristius* | GBIF: synonym of Fundulus Lacepède, 1803 |
+| *Microgeophagus* | not_written.yaml: misspelling |
 | *Micromugil* | GBIF: synonym of Aphanius Nardo, 1827 |
 | *Mirophallus* | GBIF: synonym of Gulaphallus Herre, 1925 |
 | *Mohanga* | GBIF: synonym of Lamprichthys Regan, 1911 |
@@ -332,7 +333,6 @@
 | *Nannochromis* | GBIF: doubtful |
 | *Nathobranchius* | GBIF: synonym of Nothobranchius Peters, 1868 |
 | *Nectarges* | GBIF: synonym of Atherinella Steindachner, 1875 |
-| *Neetroplus* | GBIF: synonym of Hypsophrys Agassiz, 1859; Wikipedia redirects to Poor man's tropheus |
 | *Nematocentris* | GBIF: synonym of Melanotaenia Gill, 1862 |
 | *Nematocentrus* | GBIF: synonym of Melanotaenia Gill, 1862 |
 | *Neoatherina* | GBIF: synonym of Melanotaenia Gill, 1862 |
@@ -373,7 +373,6 @@
 | *Paranothobranchius* | GBIF: synonym of Nothobranchius Peters, 1868 |
 | *Parapetenia* | GBIF: synonym of Nandopsis Gill, 1862 |
 | *Paraphyosemion* | GBIF: synonym of Fundulopanchax Myers, 1924 |
-| *Paratheraps* | GBIF: synonym of Vieja Fernández-Yépez, 1969 |
 | *Paraxocoetus* | GBIF: synonym of Parexocoetus Bleeker, 1865 |
 | *Parectodus* | GBIF: synonym of Xenotilapia Boulenger, 1899 |
 | *Parepiplatys* | GBIF: synonym of Epiplatys Gill, 1862 |
@@ -407,6 +406,7 @@
 | *Poecilistes* | GBIF: doubtful |
 | *Poecilocypselurus* | GBIF: doubtful |
 | *Poecilocypsilurus* | GBIF: synonym of Cypselurus Swainson, 1838 |
+| *Polycentrus* | not_written.yaml: other volume |
 | *Popondetta* | GBIF: synonym of Pseudomugil Kner, 1866 |
 | *Popondichthys* | GBIF: doubtful |
 | *Potamophylax* | GBIF: synonym of Fluviphylax Whitley, 1965 |
@@ -414,19 +414,14 @@
 | *Potamorrhapis* | GBIF: synonym of Potamorrhaphis Günther, 1866 |
 | *Pranesella* | GBIF: synonym of Atherinosoma Castelnau, 1872 |
 | *Priodon* | GBIF: synonym of Cyprinodon Lacepède, 1803 |
+| *Priscacara* | not_written.yaml: other volume |
 | *Procypsilurus* | GBIF: synonym of Cheilopogon Lowe, 1841 |
-| *Prognathochromis* | GBIF: synonym of Haplochromis Hilgendorf, 1888 |
-| *Prolebias* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Proterocara* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Protistius* | GBIF: synonym of Basilichthys Girard, 1855 |
-| *Psammochromis* | GBIF: synonym of Haplochromis Hilgendorf, 1888 |
-| *Pseudepiplatys* | GBIF: synonym of Epiplatys Gill, 1862 |
 | *Pseudohaplochromis* | GBIF: synonym of Cheilochromis Eccles & Trewavas, 1989 |
 | *Pseudothyrina* | GBIF: synonym of Odontesthes Evermann & Kendall, 1906 |
 | *Pseudotylusurus* | GBIF: synonym of Pseudotylosurus Fernández-Yépez, 1948 |
 | *Pterichthys* | GBIF: synonym of Millerichthys Miller, 1892 |
-| *Ptyochromis* | GBIF: synonym of Haplochromis Hilgendorf, 1888 |
-| *Quirichthys* | GBIF: synonym of Craterocephalus McCulloch, 1912 |
+| *Pterophillum* | not_written.yaml: misspelling |
 | *Quiris* | GBIF: synonym of Craterocephalus McCulloch, 1912 |
 | *Quitana* | GBIF: synonym of Quintana Hubbs, 1934 |
 | *Ramphistoma* | GBIF: synonym of Belone Cuvier, 1816 |
@@ -478,6 +473,21 @@
 | *Trigonophallus* | GBIF: synonym of Brachyrhaphis Regan, 1913 |
 | *Tritamella* | GBIF: synonym of Tristramella Trewavas, 1942 |
 | *Tropidocaulus* | GBIF: doubtful |
+| *Tropidostethops* | GBIF: synonym of Iso Jordan & Starks, 1901 |
+| *Tropidostethus* | GBIF: synonym of Iso Jordan & Starks, 1901 |
+| *Tupa* | GBIF: synonym of Odontesthes Evermann & Kendall, 1906 |
+| *Turkichthys* | GBIF: synonym of Anatolichthys Kosswig & Sözer, 1945 |
+| *Tyloschromis* | GBIF: doubtful |
+| *Tylurus* | GBIF: synonym of Tylosurus Cocco, 1833 |
+| *Uarus* | GBIF: synonym of Uaru Heckel, 1840 |
+| *Vallicola* | GBIF: synonym of Oreochromis Günther, 1889 |
+| *Vomerivulus* | GBIF: synonym of Cynodonichthys Meek, 1904 |
+| *Wileyichthys* | GBIF: synonym of Fundulus Lacepède, 1803 |
+| *Xenatherina* | GBIF: synonym of Atherinella Steindachner, 1875 |
+| *Xenendum* | GBIF: synonym of Goodea Jordan, 1880 |
+| *Xenenthodon* | GBIF: synonym of Xenentodon Regan, 1911 |
+| *Xenisma* | GBIF: synonym of Fundulus Lacepède, 1803 |
+| *Xenomelaniris* | GBIF: synonym of Atherinella Steindachner, 1875 |
 
 ### Left to the volume that already has them
 
