@@ -1,0 +1,86 @@
+name: Heteronectes
+rank: genus
+parent: pleuronectiformes
+incertae_sedis: false
+placement_note: ''
+authority: Friedman 2008
+type_species: Heteronectes chaneti
+type_species_note: The only valid species.
+summary: Eocene flatfish from Italy with one eye halfway across the head, a famous transitional fossil.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Heteronectes chaneti
+  authority: Friedman 2008
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Calcari nummulitici
+  group: ''
+  members: []
+  country: Italy
+  regions: [Veneto]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: calcari-nummulitici-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: pesciara-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2/vector.svg
+  png: https://images.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2/raster/512x221.png
+  page: https://www.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2
+  attribution: Cee Nell
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Centropomidae
+  matched: Pleuronectiformes
+  genus_level: false
+sources:
+- kind: original
+  text: M. Friedman. 2008. The evolutionary origin of flatfish asymmetry. Nature 454:209-212
+- kind: literature
+  text: 'Matt Friedman 2012. Osteology of ''''Heteronectes chantey'''' (Acanthomorpha, Pleuronectiformes), an Eocene
+    stem flatfish, with a discussion of flatfish sister-group relationships. Journal of Vertebrate Paleontology
+    21(4): 735–756. doi:10.1080/02724634.2012.661352'
+- kind: literature
+  text: 'Zimmer, Carl 2008. The Evolution of Extraordinary Eyes: The Cases of Flatfishes and Stalk-eyed Flies. Evolution:
+    Education and Outreach 1(4). doi:10.1007/s12052-008-0089-9'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heteronectes (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heteronectes
+- kind: encyclopedia
+  text: Wikipedia contributors. “Heteronectes”. English Wikipedia, revision 1369014045.
+  url: https://en.wikipedia.org/w/index.php?title=Heteronectes&oldid=1369014045
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

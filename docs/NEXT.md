@@ -5,6 +5,32 @@
 
 
 
+# Teleostei XII — mullets, damselfishes, dottybacks, clingfishes and blennies (2026-12-28)
+
+Done: atlas.yml runs 82 and 85, 29 clade entries, 349 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths filled from
+the harvested text; present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Percomorpha, the root of Teleostei IX. Opens Ovalentaria: Teleostei XIII hangs from it.
+
+Open:
+- **Gobiesocidae** (55 genera) needs its subfamilies: read the revision of 2020 (Conway and colleagues) for their genera.
+- Validity (M1): Moolgarda (a disputed name, used by the most recent work), Liza, Premnas (often in Amphiprion), Pseudoambassis, Hypocritichthys, Minimugil. Damalichthys went to the excluded names on the word of GBIF: PBDB keeps it.
+- **Unguitrema** and **Valamugil** are accepted only by GBIF and were not written; Unguitrema may be valid.
+- **Paranarrhichas** (Eocene, Namibia) is a doubtful blenny.
+- Pseudoplesiops occasus and P. rubiceps lack a usable authority in the harvest.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets (the country of Oman, plants and butterflies under Gouania, a monument at Los Arcos, X-rays and plates of many species taken out); drawings of living fishes are filed as `life`: check them in the triage page.
+
+# Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes (2026-12-28)
+
+Done: atlas.yml runs 81 and 84, 51 clade entries, 305 genus drafts, 9 excluded names. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths
+filled from the harvested text; present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Percomorpha, the root of Teleostei IX.
+
+Open:
+- Validity (M1): the trevallies split from Carangoides (Carangichthys, Ferdauia, Turrum, Kaiwarinus...), Scyris, Myzopsetta, Ophichthys and Typhlosynbranchus are recognised by English Wikipedia, while GBIF sinks them (note in each entry).
+- **Hypsopsetta, Kareius, Perissias and Tanakius** are accepted only by GBIF and were not written; Perissias is probably valid.
+- **Rhombus**: PBDB files Miocene soles of Croatia under this old name of Scophthalmus; find where these species belong now.
+- **Nardoichthys**, **Quasimullus**, **Exellia** and **Cyclopoma** have no settled place in Percomorpha.
+- Hemirhabdorhynchus, Embalorhynchus, Rotundorhynchus and Thalattorhynchus rest on pieces of the bill; some may be nomina dubia.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets (milk-cap mushrooms named Lactarius, a band called Samaris, snake eels under Ophichthys, portraits, plates and jars taken out); drawings of living fishes are filed as `life`: check them in the triage page.
+
 # Teleostei X — seahorses, gurnards, goatfishes, dragonets, mackerels and tunas (2026-12-28)
 
 Done: atlas.yml runs 77 and 80, 34 clade entries, 299 genus drafts, 24 excluded names. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths

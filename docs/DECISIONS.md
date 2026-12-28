@@ -1174,3 +1174,9 @@ Left for later volumes of percomorphs: Anabantaria and Carangaria (with the bill
 ## 2026-12-28 — PBDB "form taxon" flags on living genera
 PBDB flags some living genera with an ear-stone record as form taxa (*Trachipterus*, *Amblyeleotris*, *Gobiosoma*, *Ostorhinchus*…), and the triage rejects them. They were put back with `extra`; check the "form taxon" list of every census
 for living genera.
+
+## 2026-12-28 — The other percomorphs: Teleostei XI, XII and XIII
+The owner asked for the next three volumes without naming them; the tree goes on along Percomorpha. **Teleostei XI** = Anabantaria and Carangaria (about 305 genera); **Teleostei XII** = Ovalentaria without the cichlids and
+Atherinomorpha (about 350); **Teleostei XIII** = Cichliformes and Atherinomorpha (about 540). XI and XII hang from Percomorpha of volume IX, XIII from Ovalentaria of volume XII: merge XII before XIII.
+Eupercaria, the last and largest branch of the percomorphs, is left for later and needs a division of its own.
+Names that only the GBIF backbone accepts were tested with `extra` and written only when the Catalogue of Life, Wikipedia or PBDB supports them; the others are in `data/census/not_written.yaml`.

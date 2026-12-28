@@ -1,0 +1,129 @@
+name: Lyopsetta
+rank: genus
+parent: hippoglossinae
+incertae_sedis: false
+placement_note: ''
+authority: Jordan and Goss 1887
+type_species: Lyopsetta exilis
+type_species_note: The only valid species.
+summary: The slender sole of the northeastern Pacific.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 3.6
+  last_ma: 0
+  early_interval: Piacenzian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Lyopsetta exilis
+  authority: (Jordan and Gilbert 1880)
+  first_ma: 3.6
+  last_ma: 0.129
+  interval: Piacenzian–Chibanian
+  reference: original description
+formations:
+- formation: Palos Verdes Sand
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.129]
+  id: palos-verdes-sand-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Piacenzian
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: unnamed-signal-hill-united-states
+- formation: San Pedro
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Chibanian
+  occurrences: 1
+  ma: [0.129, 0.774]
+  id: san-pedro-united-states
+- formation: Niguel
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Piacenzian–Gelasian
+  occurrences: 1
+  ma: [1.8, 3.6]
+  id: niguel-united-states
+distribution:
+  summary: ''
+  countries: [CA, MX, US]
+  introduced: []
+  records: 44259
+  gbif_key: 2409225
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Slenderdors small.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/41/Slenderdors_small.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Slenderdors_small.jpg
+  artist: Alaska Fisheries Science Center
+  license: Public domain
+  license_url: ''
+  date: '2018-03-23'
+  caption: Slenderdors small
+  width: 200
+  height: 82
+  review: unreviewed
+  local: img/gallery/Lyopsetta_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/4c2220b9-68a8-4594-8dd8-229643e11c84/vector.svg
+  png: https://images.phylopic.org/images/4c2220b9-68a8-4594-8dd8-229643e11c84/raster/512x305.png
+  page: https://www.phylopic.org/images/4c2220b9-68a8-4594-8dd8-229643e11c84
+  attribution: Birgit Lang
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pleuronectes platessa
+  matched: Pleuronectidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lyopsetta (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lyopsetta
+- kind: database
+  text: Catalogue of Life, latest release — Lyopsetta Jordan & Goss, 1885 and its accepted living species (downloaded
+    2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVFY3
+- kind: encyclopedia
+  text: Wikipedia contributors. “Slender sole”. English Wikipedia, revision 1345154243.
+  url: https://en.wikipedia.org/w/index.php?title=Slender_sole&oldid=1345154243
+- kind: database
+  text: GBIF.org — occurrence records of Lyopsetta per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2409225
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

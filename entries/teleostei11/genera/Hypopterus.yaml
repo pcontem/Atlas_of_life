@@ -1,0 +1,73 @@
+name: Hypopterus
+rank: genus
+parent: latidae
+incertae_sedis: false
+placement_note: ''
+authority: Gill 1861
+type_species: Hypopterus macropterus
+type_species_note: The only valid species.
+summary: The spikey bass, a small lates perch found only off Western Australia.
+extant: true
+size:
+  length_m: [0.138, 0.138]
+  note: Greatest length given in the cited Wikipedia revision (standard length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Hypopterus macropterus
+  authority: (Günther 1859)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 8
+  gbif_key: 2393164
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/08915a93-1ea3-4373-8ff0-72d05324537f/vector.svg
+  png: https://images.phylopic.org/images/08915a93-1ea3-4373-8ff0-72d05324537f/raster/512x272.png
+  page: https://www.phylopic.org/images/08915a93-1ea3-4373-8ff0-72d05324537f
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Lates niloticus
+  matched: Latidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Hypopterus Gill, 1861 and its accepted living species (downloaded 2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVF9C
+- kind: encyclopedia
+  text: Wikipedia contributors. “Spikey bass”. English Wikipedia, revision 1367498837.
+  url: https://en.wikipedia.org/w/index.php?title=Spikey_bass&oldid=1367498837
+- kind: database
+  text: GBIF.org — occurrence records of Hypopterus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2393164
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

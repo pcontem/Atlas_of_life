@@ -1656,3 +1656,22 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - The billfishes and Palaeorhynchidae are left to the volume of Carangaria.
 - Fossils that no analysis places stand in the order or family they share, *incertae sedis*.
 - The backbone nodes of the first prototype for Syngnathiformes and its families are removed: the entries of this volume replace them. *Aulostomoidea* and *Draconettidae* get no clade (M6). *Rhamphosus* was a misspelling of *Ramphosus*, which has an entry.
+
+## 2026-12-28 — Teleostei XI
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- Two roots, **Anabantaria** and **Carangaria**, hang side by side from Percomorpha (Teleostei IX). Recent studies read them as sister groups; no joint clade is used because it has no settled name.
+- **Carangaria** is used for the group that Eschmeyer's Catalog of Fishes calls Carangiformes in the wide sense. **Carangiformes** is kept for Carangidae, Echeneidae and their single-genus relatives (*Coryphaena*, *Rachycentron*, *Nematistius*); **Istiophoriformes** and **Pleuronectiformes** stand beside it. The other families hang directly from Carangaria, since their order is not settled.
+- **Synbranchiformes** includes *Indostomus*, once placed with the sticklebacks. **Anabantiformes**: Anabantoidei, Channoidei and Nandoidei.
+- Families and subfamilies of one genus get no clade (M6): *Aenigmachanna*, *Helostoma*, *Centropomus*, *Leptobrama*, *Mene*, *Paralichthodes*, *Oncopterus* and others stand in the group above. Trachinotinae is kept for symmetry with the other jack subfamilies.
+- **Bothidae** without *Grammatobothus*, *Monolene* and *Taeniopsetta*, which stand in Pleuronectiformes *incertae sedis*: studies of 2025 give each its own family. *Citharichthys*, *Etropus*, *Cyclopsetta* and *Syacium* form **Cyclopsettidae**; *Peltorhamphus* (Bothidae in PBDB) stands in Rhombosoleidae.
+- **Billfishes**: *Aglyptorhynchus* and *Pseudotetrapturus* (Palaeorhynchidae in PBDB) and *Hemirhabdorhynchus* (Istiophoridae in PBDB) stand in Istiophoriformes *incertae sedis*.
+- Against PBDB: *Congorhynchus* (Blochiidae) and *Nardoichthys* (Anabantiformes) stand in Percomorpha *incertae sedis*, with *Cyclopoma*, *Exellia* and *Quasimullus*. *Opisthomyzon* is a stem remora in Echeneidae.
+
+## 2026-12-28 — Teleostei XII
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Ovalentaria** hangs from Percomorpha (Teleostei IX) and opens the group; Cichliformes and Atherinomorpha are in Teleostei XIII. The families hang directly from it, because the wide Blenniiformes of the Catalog of Fishes (with damselfishes, clingfishes, dottybacks and others) and the place of Ambassidae and Mugilidae are not settled between analyses.
+- **Polycentridae** stands directly in Ovalentaria: some classifications put it in Cichliformes, others do not. *Afronandus* and *Polycentropsis* belong to it, not to the Asian leaffishes (GBIF: Nandidae).
+- **Pomacentridae** follows the four subfamilies of recent phylogenies: clownfishes are the tribe Amphiprionini inside Pomacentrinae, and *Acanthochromis* and *Altrichthys* stand in Pomacentrinae. *Abudefduf*, alone in Glyphisodontinae, stands directly in the family; the Eocene and Miocene fossils and *Lepidozygus* stand there *incertae sedis*.
+- **Blennioidei**: the six families of true blennies. *Clinus* and *Tripterygion*, filed in Blenniidae by PBDB, stand in the families named after them. Blenniidae: Blenniinae and Salariinae, as in the cited revisions.
+- **Gobiesocidae** has no subfamilies here: nine were proposed in 2020, but the harvested sources do not list their genera.
+- *Pelecorapis* and *Syllaemus*, Cretaceous fishes PBDB files in Mugilidae, are synonyms of *Apsopelix* (Actinopterygii II) and went to its excluded names.
