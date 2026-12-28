@@ -1,0 +1,74 @@
+name: Paralichthodes
+rank: genus
+parent: pleuronectiformes
+incertae_sedis: false
+placement_note: ''
+authority: Gilchrist 1902
+type_species: Paralichthodes algoensis
+type_species_note: The only valid species.
+summary: The peppered flounder of southern Africa, the only member of its family.
+extant: true
+size:
+  length_m: [0.5, 0.5]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Paralichthodes algoensis
+  authority: Gilchrist 1902
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [MZ, ZA]
+  introduced: []
+  records: 16
+  gbif_key: 2409301
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2/vector.svg
+  png: https://images.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2/raster/512x221.png
+  page: https://www.phylopic.org/images/e0cd6df8-23c0-4973-aa3a-8ec042a4cea2
+  attribution: Cee Nell
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Centropomidae
+  matched: Pleuronectiformes
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Paralichthodes Gilchrist, 1902 and its accepted living species (downloaded
+    2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVNFM
+- kind: encyclopedia
+  text: Wikipedia contributors. “Peppered flounder”. English Wikipedia, revision 1366676001.
+  url: https://en.wikipedia.org/w/index.php?title=Peppered_flounder&oldid=1366676001
+- kind: database
+  text: GBIF.org — occurrence records of Paralichthodes per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2409301
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
