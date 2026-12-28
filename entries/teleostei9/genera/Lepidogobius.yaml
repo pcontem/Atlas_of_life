@@ -1,0 +1,118 @@
+name: Lepidogobius
+rank: genus
+parent: gobiidae
+incertae_sedis: false
+placement_note: ''
+authority: Gill 1859
+type_species: ''
+type_species_note: ''
+summary: The bay goby of the Pacific coast of North America.
+extant: true
+size:
+  length_m: [0.1, 0.1]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 23.04
+  last_ma: 0
+  early_interval: Miocene
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Lepidogobius gatunensis
+  authority: (Schubert 1909)
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Miocene
+  reference: ''
+- name: Lepidogobius lepidus
+  authority: (Girard 1858)
+  first_ma: 3.6
+  last_ma: 0.0117
+  interval: Piacenzian–Late Pleistocene
+  reference: ''
+formations:
+- formation: Palos Verdes Sand
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Pleistocene
+  occurrences: 4
+  ma: [0.0117, 0.129]
+  id: palos-verdes-sand-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Piacenzian
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: unnamed-signal-hill-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Veracruz]
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: unnamed-pablo-2-borehole-mexico
+distribution:
+  summary: ''
+  countries: [CA, MX, US]
+  introduced: []
+  records: 790
+  gbif_key: 2379181
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8b9076a1-07ae-4723-ae93-7b27d9c590d2/vector.svg
+  png: https://images.phylopic.org/images/8b9076a1-07ae-4723-ae93-7b27d9c590d2/raster/512x186.png
+  page: https://www.phylopic.org/images/8b9076a1-07ae-4723-ae93-7b27d9c590d2
+  attribution: tmccraney
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bathygobius fuscus
+  matched: Gobiidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lepidogobius (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepidogobius
+- kind: database
+  text: Catalogue of Life, latest release — Lepidogobius Gill, 1859 and its accepted living species (downloaded
+    2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVHJC
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bay goby”. English Wikipedia, revision 1377878638.
+  url: https://en.wikipedia.org/w/index.php?title=Bay_goby&oldid=1377878638
+- kind: database
+  text: GBIF.org — occurrence records of Lepidogobius per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2379181
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

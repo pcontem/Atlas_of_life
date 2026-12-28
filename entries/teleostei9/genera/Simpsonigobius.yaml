@@ -1,0 +1,66 @@
+name: Simpsonigobius
+rank: genus
+parent: gobioidei
+incertae_sedis: true
+placement_note: 'The sources read place it within Gobioidei (PBDB or GBIF: Oxudercidae), but no recent analysis
+  read here settles its closer relationships.'
+authority: Dirnberger et al. 2024
+type_species: Simpsonigobius nerimanae
+type_species_note: The only valid species.
+summary: An early Miocene goby relative from Turkey.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 23.04
+  last_ma: 15.98
+  early_interval: Miocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Simpsonigobius nerimanae
+  authority: Dirnberger et al. 2024
+  first_ma: 23.04
+  last_ma: 15.98
+  interval: Miocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Zeytindağ
+  members: []
+  country: Turkey
+  regions: [Busra]
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: zeytindag-group-turkey
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. Dirnberger, E. Bauer, and B. Reichenbacher. 2024. A new freshwater gobioid from the Lower Miocene of
+    Turkey in a significantly amended total evidence phylogenetic framework. Journal of Systematic Palaeontology
+    22(1)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Simpsonigobius (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Simpsonigobius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

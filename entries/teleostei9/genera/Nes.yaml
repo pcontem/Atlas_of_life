@@ -1,0 +1,93 @@
+name: Nes
+rank: genus
+parent: gobiidae
+incertae_sedis: false
+placement_note: ''
+authority: Ginsburg 1933
+type_species: Nes longus
+type_species_note: The only valid species.
+summary: The orangespotted goby, an Atlantic partner of snapping shrimps.
+extant: true
+size:
+  length_m: [0.1, 0.1]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+spotlight:
+  oddity: 1
+  oddity_why: One notable trait, named in the summary.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Nes longus
+  authority: (Nichols 1914)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [BZ, DM, GP, MQ, US]
+  introduced: []
+  records: 166
+  gbif_key: 2376809
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Nes longus.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Nes_longus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Nes_longus.jpg
+  artist: 'iNaturalist user: craigjhowe'
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2020-12-10'
+  caption: Nes longus
+  width: 800
+  height: 454
+  review: unreviewed
+  local: img/gallery/Nes_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/8b9076a1-07ae-4723-ae93-7b27d9c590d2/vector.svg
+  png: https://images.phylopic.org/images/8b9076a1-07ae-4723-ae93-7b27d9c590d2/raster/512x186.png
+  page: https://www.phylopic.org/images/8b9076a1-07ae-4723-ae93-7b27d9c590d2
+  attribution: tmccraney
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bathygobius fuscus
+  matched: Gobiidae
+  genus_level: false
+sources:
+- kind: literature
+  text: Pezold, F. 2015. ''Nes longus''. The IUCN Red List of Threatened Species 2015. doi:10.2305/IUCN.UK.2015-2.RLTS.T185885A1785779.en
+- kind: database
+  text: Catalogue of Life, latest release — Nes Ginsburg, 1933 and its accepted living species (downloaded 2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVBJG
+- kind: encyclopedia
+  text: Wikipedia contributors. “Orangespotted goby”. English Wikipedia, revision 1366355653.
+  url: https://en.wikipedia.org/w/index.php?title=Orangespotted_goby&oldid=1366355653
+- kind: database
+  text: GBIF.org — occurrence records of Nes per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2376809
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
