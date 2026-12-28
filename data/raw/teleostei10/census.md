@@ -1,9 +1,9 @@
 ## Atlas census: teleostei10 — Syngnathidae, Solenostomidae, Aulostomidae, Fistulariidae, Centriscidae, Macroramphosidae, Dactylopteridae, Pegasidae, Mullidae, Callionymidae, Draconettidae, Paraeoliscidae, Paraeoliscus, Gerpegezhidae, Protosyngnathidae, Urosphenidae, Parasynarcualidae, Eekaulostomidae, Aulorhamphidae, Rhamphosidae, Gasterorhamphosidae, Pterygocephalidae, Scombridae, Trichiuridae, Gempylidae, Pomatomidae, Icosteidae, Arripidae, Chiasmodontidae, Scombrolabracidae, Scombropidae, Bramidae, Caristiidae, Centrolophidae, Nomeidae, Ariommatidae, Stromateidae, Tetragonuridae, Amarsipidae, Euzaphlegidae, Palaeorhynchidae, Propercarinidae, Ductoridae (2026-12-28)
 
-**311 valid genera** (129 extinct, 182 living; 0 already have an entry), 8 doubtful, 404 rejected, 1 left to other volumes.
+**312 valid genera** (131 extinct, 181 living; 0 already have an entry), 7 doubtful, 414 rejected, 1 left to other volumes.
 
 - Sources: PBDB 201 valid + 1 invalid names; GBIF 645 names (230 accepted); Catalogue of Life 173 living genera; Wikipedia 195 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 61, Wikipedia 12, COL 1.
+- Valid through one source only: PBDB 58, Wikipedia 6, COL 1.
 - PBDB base: `Syngnathiformes,Callionymiformes,Scombriformes,Icosteiformes,Syngnathidae,Solenostomidae,Aulostomidae,Fistulariidae,Centriscidae,Macroramphosidae,Dactylopteridae,Pegasidae,Mullidae,Callionymidae,Draconettidae,Paraeoliscidae,Paraeoliscus,Gerpegezhidae,Protosyngnathidae,Urosphenidae,Parasynarcualidae,Eekaulostomidae,Aulorhamphidae,Rhamphosidae,Gasterorhamphosidae,Pterygocephalidae,Scombridae,Trichiuridae,Gempylidae,Pomatomidae,Icosteidae,Arripidae,Chiasmodontidae,Scombrolabracidae,Scombropidae,Bramidae,Caristiidae,Centrolophidae,Nomeidae,Ariommatidae,Stromateidae,Tetragonuridae,Amarsipidae,Euzaphlegidae,Palaeorhynchidae,Propercarinidae,Ductoridae`; COL bases: Syngnathidae, Solenostomidae, Aulostomidae, Fistulariidae, Centriscidae, Amarsipidae, Ariommatidae, Arripidae, Aulorhamphidae, Bramidae, Callionymidae, Carangodidae, Caristiidae, Centrolophidae, Chiasmodontidae, Cybiidae, Dactylopteridae, Draconettidae, Ductoridae, Eekaulostomidae, Euzaphlegidae, Gempylidae, Gerpegezhidae, Icosteidae, Macrorhamphosidae, Mullidae, Nomeidae, Palaeorhynchidae, Paraeoliscidae, Pegasidae, Pomatomidae, Propercarinidae, Protosyngnathidae, Pterygocephalidae, Rhamphosidae, Scombridae, Scombrolabracidae, Scombropidae, Stromateidae, Tetragonuridae, Tetrapturidae, Thunnidae, Trichiuridae, Urosphenidae.
 - **GBIF has no backbone taxon named** Gasterorhamphosidae (give its families or orders as clades).
 - Wikipedia categories not found: Category:Callionymiformes, Category:Icosteiformes, Category:Solenostomidae, Category:Macroramphosidae, Category:Paraeoliscidae, Category:Paraeoliscus, Category:Gerpegezhidae, Category:Protosyngnathidae, Category:Urosphenidae, Category:Parasynarcualidae, Category:Eekaulostomidae, Category:Aulorhamphidae, Category:Rhamphosidae, Category:Gasterorhamphosidae, Category:Pterygocephalidae, Category:Amarsipidae, Category:Palaeorhynchidae, Category:Propercarinidae, Category:Ductoridae, Category:Pipefish, Category:Syngnathinae, Category:Nerophinae, Category:Hippocampinae, Category:Goatfish, Category:Dragonets, Category:Scombrinae, Category:Thunnini, Category:Scombroidea, Category:Stromateoidea, Category:Prehistoric scombridae.
@@ -12,11 +12,14 @@
 
 - *Acanthognathus* (pbdb): GBIF: synonym of Doryrhamphus Kaup, 1856
 - *Acanthonotos* (pbdb): GBIF: synonym of Hemithyrsites Sauvage, 1873
+- *Agarcia* (owner): GBIF: doubtful
 - *Amphisile* (pbdb): GBIF: synonym of Centriscus Linnaeus, 1758
 - *Calamostoma* (pbdb): GBIF: synonym of Aulorhamphus Zigno, 1890
 - *Chalinops* (col): GBIF: doubtful
 - *Cybium* (pbdb): GBIF: synonym of Scomberomorus Lacepède, 1801
 - *Eothyrsites* (pbdb, wikipedia): GBIF: doubtful
+- *Hippohaliichthys* (owner): GBIF: doubtful
+- *Hippotropiscis* (owner): GBIF: doubtful
 - *Lednevia* (pbdb, wikipedia): GBIF: doubtful
 - *Minysynchiropus* (wikipedia, col): GBIF: doubtful
 - *Mupus* (pbdb): GBIF: synonym of Schedophilus Cocco, 1839
@@ -26,7 +29,7 @@
 - *Rybapina* (pbdb): GBIF: doubtful
 - *Schedophilus* (wikipedia, col, gbif): PBDB: subjective synonym of Mupus
 - *Solenognathus* (pbdb): GBIF: synonym of Solegnathus Swainson, 1839
-- *Trichiuridarum* (pbdb): GBIF: doubtful
+- *Thyrsitocephalus* (owner): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
@@ -36,7 +39,6 @@
 - *Lophocampus* Dawson, 1984 (Syngnathidae)
 - *Nannocampichthys* Hora & Mukerji, 1936 (Syngnathidae)
 - *Oostethus* Hubbs, 1929 (Syngnathidae)
-- *Trichiurichthys* Sauvage, 1873 (Trichiuridae)
 - *Upenoides* Bleeker, 1849 (Mullidae)
 
 ### Rejected
@@ -55,7 +57,7 @@
 | *Acmonotus* | GBIF: synonym of Leptonotus Kaup, 1853 |
 | *Acrotus* | GBIF: synonym of Icosteus Lockington, 1880 |
 | *Acus* | GBIF: synonym of Entelurus Duméril, 1870 |
-| *Agarcia* | GBIF: doubtful |
+| *Aglyptorhynchus* | not_written.yaml: other volume |
 | *Albacora* | PBDB: subjective synonym of Thunnus; GBIF: synonym of Thunnus South, 1845 |
 | *Amora* | GBIF: synonym of Anaora Gray, 1835 |
 | *Amphelickturus* | GBIF: synonym of Acentronura Kaup, 1853 |
@@ -65,7 +67,6 @@
 | *Anaoroides* | GBIF: synonym of Synchiropus Gill, 1859 |
 | *Apolectus* | GBIF: synonym of Scomberomorus Lacepède, 1801 |
 | *Arambourgella* | PBDB: objective synonym of Carangodes |
-| *Ardiodus* | not_written.yaml: other volume |
 | *Argo* | GBIF: synonym of Taractichthys Mead & Maul, 1958 |
 | *Arioma* | GBIF: synonym of Ariomma Jordan & Snyder, 1904 |
 | *Arrhipis* | GBIF: synonym of Arripis Jenyns, 1840 |
@@ -88,6 +89,7 @@
 | *Callionimus* | GBIF: synonym of Callionymus Linnaeus, 1758 |
 | *Callionymidarum* | GBIF: doubtful |
 | *Callionymnus* | GBIF: synonym of Callionymus Linnaeus, 1758 |
+| *Callionymoidei* | not_written.yaml: not a genus |
 | *Callyonimus* | GBIF: synonym of Callionymus Linnaeus, 1758 |
 | *Callyonymus* | GBIF: synonym of Callionymus Linnaeus, 1758 |
 | *Calymmichthys* | GBIF: synonym of Diplogrammus Gill, 1865 |
@@ -155,11 +157,14 @@
 | *Doryichthis* | GBIF: synonym of Doryichthys Kaup, 1856 |
 | *Doryramphus* | GBIF: synonym of Doryrhamphus Kaup, 1856 |
 | *Doryrhamhus* | GBIF: synonym of Doryrhamphus Kaup, 1856 |
+| *Dragonet* | not_written.yaml: not a genus |
+| *Ductor* | not_written.yaml: other volume |
 | *Dunckerocamphus* | GBIF: synonym of Dunckerocampus Whitley, 1933 |
 | *Ebisinus* | GBIF: synonym of Dactyloptena Jordan & Richardson, 1908 |
 | *Elephenor* | GBIF: synonym of Caristius Gill & Smith, 1905 |
 | *Encheliopus* | GBIF: synonym of Trichiurus Linnaeus, 1758 |
 | *Enchelyocampus* | GBIF: synonym of Bulbonaricus Herald, 1953 |
+| *Enniskillenus* | not_written.yaml: other volume |
 | *Eothyrstites* | GBIF: synonym of Eothyrsites Chapman, 1934 |
 | *Escolar* | GBIF: synonym of Nesiarchus Johnson, 1862 |
 | *Eucrotus* | GBIF: synonym of Schedophilus Cocco, 1839 |
@@ -186,8 +191,10 @@
 | *Gastroschisma* | GBIF: synonym of Gasterochisma Richardson, 1845 |
 | *Gastrotokeus* | GBIF: synonym of Syngnathoides Bleeker, 1851 |
 | *Gemphylus* | GBIF: synonym of Gempylus Cuvier, 1829 |
+| *Gempylidarum* | not_written.yaml: not a genus |
 | *Germo* | GBIF: synonym of Thunnus South, 1845 |
 | *Glyptorhynchus* | GBIF: synonym of Aglyptorhynchus Casier, 1966 |
+| *Gnomefish* | not_written.yaml: not a genus |
 | *Gonenion* | GBIF: synonym of Pomatomus Lacepède, 1802 |
 | *Gonenium* | GBIF: synonym of Pomatomus Lacepède, 1802 |
 | *Grammatocrynus* | GBIF: synonym of Grammatorcynus Gill, 1862 |
@@ -202,10 +209,9 @@
 | *Hemithylacus* | GBIF: synonym of Microphis Kaup, 1853 |
 | *Hippicthys* | GBIF: synonym of Hippichthys Bleeker, 1849 |
 | *Hippocamphus* | GBIF: synonym of Hippocampus Rafinesque, 1810 |
-| *Hippohaliichthys* | GBIF: doubtful |
 | *Hippohystrix* | PBDB: subjective synonym of Hippocampus; GBIF: doubtful |
-| *Hippotropiscis* | GBIF: doubtful |
 | *Hogbinia* | GBIF: synonym of Parupeneus Bleeker, 1863 |
+| *Homorhynchus* | not_written.yaml: other volume |
 | *Hoplocoryphis* | GBIF: synonym of Schedophilus Cocco, 1839 |
 | *Hymenelomus* | GBIF: synonym of Entelurus Duméril, 1870 |
 | *Hypeneichthys* | GBIF: synonym of Upeneichthys Bleeker, 1855 |
@@ -281,6 +287,7 @@
 | *Orycnus* | GBIF: synonym of Thunnus South, 1845 |
 | *Oxleyana* | GBIF: synonym of Hippichthys Bleeker, 1849 |
 | *Palaeorhynchum* | GBIF: synonym of Palaeorhynchus Blainville, 1818 |
+| *Palaeorhynchus* | not_written.yaml: other volume |
 | *Palamita* | GBIF: synonym of Sarda Cuvier, 1829 |
 | *Palimphes* | GBIF: synonym of Palimphyes Agassiz, 1834 |
 | *Palinurichthyes* | GBIF: synonym of Hyperoglyphe Günther, 1859 |
@@ -329,11 +336,13 @@
 | *Prometichthys* | GBIF: synonym of Promethichthys Gill, 1893 |
 | *Psedupeneus* | GBIF: synonym of Pseudupeneus Bleeker, 1862 |
 | *Psennes* | GBIF: synonym of Psenes Valenciennes, 1833 |
+| *Pseudohistiophorus* | not_written.yaml: other volume |
 | *Pseudoicichthys* | GBIF: synonym of Icichthys Jordan & Gilbert, 1880; Wikipedia redirects to Southern driftfish |
 | *Pseudopeneus* | GBIF: synonym of Pseudupeneus Bleeker, 1862 |
 | *Pseudosawara* | GBIF: synonym of Scomberomorus Lacepède, 1801 |
 | *Pseudotaractes* | GBIF: synonym of Eumegistus Jordan & Jordan, 1922 |
 | *Pseudotetrapterus* | GBIF: synonym of Pseudotetrapturus Danil'chenko, 1960 |
+| *Pseudotetrapturus* | not_written.yaml: other volume |
 | *Pseudoxymetopon* | GBIF: synonym of Tentoriceps Whitley, 1948 |
 | *Ptax* | GBIF: doubtful |
 | *Pteracles* | GBIF: synonym of Pteraclis Gronow, 1772 |
@@ -363,6 +372,7 @@
 | *Scomerommorus* | GBIF: synonym of Scomberomorus Lacepède, 1801 |
 | *Scyphicus* | GBIF: synonym of Nerophis Rafinesque, 1810 |
 | *Scyphius* | GBIF: synonym of Nerophis Rafinesque, 1810 |
+| *Seahorse* | not_written.yaml: not a genus |
 | *Semathunnus* | GBIF: synonym of Thunnus South, 1845 |
 | *Sephostoma* | GBIF: synonym of Syngnathus Linnaeus, 1758 |
 | *Sesarinus* | GBIF: synonym of Stromateus Linnaeus, 1758 |
@@ -382,6 +392,7 @@
 | *Solenostomatichthys* | GBIF: synonym of Solenostomus Lacepède, 1803 |
 | *Sparactodon* | GBIF: synonym of Pomatomus Lacepède, 1802 |
 | *Spinipegasus* | GBIF: synonym of Pegasus Linnaeus, 1758 |
+| *Squaretail* | not_written.yaml: not a genus |
 | *Steinegeria* | GBIF: synonym of Taractes Lowe, 1843 |
 | *Stigmatophora* | GBIF: synonym of Stigmatopora Kaup, 1853 |
 | *Stomateus* | GBIF: synonym of Stromateus Linnaeus, 1758 |
@@ -418,7 +429,6 @@
 | *Thyrisitoides* | GBIF: synonym of Thyrsitoides Fowler, 1929 |
 | *Thyristoides* | GBIF: synonym of Thyrsitoides Fowler, 1929 |
 | *Thyrsion* | PBDB: subjective synonym of Thyrsocles |
-| *Thyrsitocephalus* | GBIF: doubtful |
 | *Tiphle* | GBIF: synonym of Syngnathus Linnaeus, 1758 |
 | *Toledia* | GBIF: synonym of Hyperoglyphe Günther, 1859 |
 | *Trachelocirrhus* | GBIF: synonym of Cubiceps Lowe, 1843 |
@@ -428,21 +438,13 @@
 | *Trachyrrhamphus* | GBIF: synonym of Trachyrhamphus Kaup, 1853 |
 | *Tractes* | GBIF: synonym of Taractes Lowe, 1843 |
 | *Tractichthys* | GBIF: synonym of Taractichthys Mead & Maul, 1958 |
+| *Trichiuridarum* | not_written.yaml: not a genus |
 | *Trichiuris* | GBIF: synonym of Trichiurus Linnaeus, 1758 |
 | *Trichurides* | GBIF: synonym of Trichiurides Winkler, 1876 |
 | *Trichurus* | GBIF: synonym of Trichiurus Linnaeus, 1758 |
 | *Trichyurus* | GBIF: synonym of Trichiurus Linnaeus, 1758 |
+| *Trumpetfish* | not_written.yaml: not a genus |
 | *Tylometopon* | GBIF: synonym of Brama Bloch & Schneider, 1801 |
-| *Typhle* | GBIF: synonym of Syngnathus Linnaeus, 1758 |
-| *Upeneoides* | GBIF: synonym of Upeneus Cuvier, 1829 |
-| *Vandellius* | GBIF: synonym of Lepidopus Goüan, 1770 |
-| *Velesionymus* | GBIF: doubtful |
-| *Wanderer* | GBIF: synonym of Euthynnus Lütken, 1883 |
-| *Xenogramma* | GBIF: synonym of Lepidocybium Gill, 1862 |
-| *Xiphotheca* | GBIF: synonym of Lepidopus Goüan, 1770 |
-| *Xystra* | GBIF: synonym of Pegasus Linnaeus, 1758 |
-| *Yerutius* | GBIF: doubtful |
-| *Yozia* | GBIF: synonym of Trachyrhamphus Kaup, 1853 |
 
 ### Left to the volume that already has them
 
