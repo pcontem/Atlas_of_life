@@ -12,12 +12,13 @@ size:
   length_m: null
   note: No size taken from the harvested sources (pending).
 age:
-  first_ma: 125.77
+  first_ma: 41.03
   last_ma: 0
-  early_interval: Barremian
+  early_interval: Bartonian
   late_interval: Pleistocene
-  pbdb_occurrences: 40
-  note: ''
+  pbdb_occurrences: 38
+  note: From the Bartonian records of S. approximata. PBDB also lists a doubtful Barremian "? Solea sp." from France
+    (far older than any flatfish) and S. eocenica, now the genus Eobuglossus; both are left out.
 species:
 - name: Solea aegyptiaca
   authority: Chabanaud 1927
@@ -48,12 +49,6 @@ species:
   first_ma: null
   last_ma: null
   interval: ''
-  reference: ''
-- name: Solea eocenica
-  authority: Woodward 1910
-  first_ma: 48.07
-  last_ma: 37.71
-  interval: Eocene
   reference: ''
 - name: Solea glabber
   authority: Koken 1888
@@ -190,15 +185,6 @@ formations:
   occurrences: 4
   ma: [5.333, 27.3]
   id: [sternberg-germany, unnamed-bunde-germany, unnamed-langenfelde-germany]
-- formation: Unnamed unit
-  group: ''
-  members: []
-  country: France
-  regions: [Drôme]
-  interval: Late Barremian–Langhian
-  occurrences: 3
-  ma: [13.82, 125.77]
-  id: unnamed-locality-2-serre-de-bleyton-france
 - formation: Barton Beds
   group: ''
   members: [Lower, Middle]
@@ -253,15 +239,6 @@ formations:
   occurrences: 1
   ma: [27.3, 33.9]
   id: unnamed-cozla-romania
-- formation: Mokattam
-  group: ''
-  members: []
-  country: Egypt
-  regions: []
-  interval: Middle Eocene
-  occurrences: 1
-  ma: [37.71, 48.07]
-  id: mokattam-egypt
 - formation: Hrušky
   group: ''
   members: []
@@ -379,4 +356,6 @@ curation:
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - PBDB also has early and middle Miocene records from Aquitaine, France (Solea aff. senegalensis), not listed
+    among the formations because they were linked to a doubtful Barremian locality.
   reviews: []
