@@ -1,9 +1,9 @@
 ## Atlas census: teleostei9 — Ophidiidae, Carapidae, Bythitidae, Dinematichthyidae, Aphyonidae, Parabrotulidae, Batrachoididae, Kurtidae, Apogonidae, Pseudaminae, Trichonotidae, Rhyacichthyidae, Odontobutidae, Milyeringidae, Eleotridae, Eleotrididae, Butidae, Thalasseleotrididae, Oxudercidae, Gobiidae, Gobionellidae, Microdesmidae, Ptereleotridae, Schindleriidae, Kraemeriidae, Xenisthmidae, Amblyopidae, Pirskeniidae (2026-12-28)
 
-**563 valid genera** (45 extinct, 518 living; 0 already have an entry), 18 doubtful, 552 rejected, 5 left to other volumes.
+**582 valid genera** (55 extinct, 527 living; 0 already have an entry), 13 doubtful, 548 rejected, 5 left to other volumes.
 
 - Sources: PBDB 130 valid + 0 invalid names; GBIF 1116 names (554 accepted); Catalogue of Life 524 living genera; Wikipedia 434 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 13, Wikipedia 7, COL 18.
+- Valid through one source only: PBDB 9, Wikipedia 6, COL 18.
 - PBDB base: `Ophidiiformes,Batrachoidiformes,Kurtiformes,Gobiiformes,Gobioidei,Trichonotiformes,Ophidiidae,Carapidae,Bythitidae,Dinematichthyidae,Aphyonidae,Parabrotulidae,Batrachoididae,Kurtidae,Apogonidae,Pseudaminae,Trichonotidae,Rhyacichthyidae,Odontobutidae,Milyeringidae,Eleotridae,Eleotrididae,Butidae,Thalasseleotrididae,Oxudercidae,Gobiidae,Gobionellidae,Microdesmidae,Ptereleotridae,Schindleriidae,Kraemeriidae,Xenisthmidae,Amblyopidae,Pirskeniidae`; COL bases: Ophidiidae, Carapidae, Bythitidae, Dinematichthyidae, Aphyonidae, Parabrotulidae, Batrachoididae, Kurtidae, Apogonidae, Pseudaminae, Trichonotidae, Rhyacichthyidae, Odontobutidae, Milyeringidae, Eleotridae, Butidae, Denticidae, Gobiidae, Kraemeriidae, Microdesmidae, Ophididae, Oxudercidae, Schindleriidae, Thalasseleotrididae, Xenisthmidae, Ptereleotridae.
 - **GBIF has no backbone taxon named** Pseudaminae, Eleotrididae, Gobionellidae, Amblyopidae, Pirskeniidae (give its families or orders as clades).
 - Wikipedia categories not found: Category:Batrachoidiformes, Category:Kurtiformes, Category:Gobioidei, Category:Trichonotiformes, Category:Dinematichthyidae, Category:Trichonotidae, Category:Eleotrididae, Category:Gobionellidae, Category:Amblyopidae, Category:Pirskeniidae, Category:Oxudercinae, Category:Cardinalfish, Category:Toadfish, Category:Batrachoidinae, Category:Halophryninae, Category:Thalassophryninae, Category:Porichthyinae, Category:Cusk-eels, Category:Viviparous brotulas, Category:Prehistoric gobies, Category:Prehistoric gobiiformes, Category:Prehistoric ophidiiformes, Category:Prehistoric Gobiiformes.
@@ -43,17 +43,12 @@
 - *Lindemanella* Whitley, 1935 (Eleotridae)
 - *Mugilostoma* Hildebrand & Schroeder, 1928 (Gobiidae)
 - *Opua* Jordan, 1925 (Gobiidae)
-- *Paroncheilus* Smith, 1964 (Apogonidae)
 - *Perulibatarchus*  (Batrachoididae)
 - *Philypnus* Valenciennes, 1837 (Eleotridae)
 - *Pseudabdounia* Ebersole, Cicimurri & Stringer, 2019 (Gobiidae)
-- *Quinca* Mees, 1966 (Apogonidae)
 - *Rewa* Whitley, 1950 (Gobiidae)
 - *Rictugobius* Koumans, 1932 (Gobiidae)
-- *Tauredophidium* Alcock, 1890 (Ophidiidae)
 - *Tenuicephalus* Schwarzhans & Møller, 2021 (Ophidiidae)
-- *Typhliasina* Whitley, 1951 (Bythitidae)
-- *Xyelacyba* Cohen, 1961 (Ophidiidae)
 
 ### Rejected
 
@@ -73,16 +68,13 @@
 | *Ambligobius* | GBIF: synonym of Amblygobius Bleeker, 1874 |
 | *Amblycentrus* | GBIF: synonym of Cryptocentroides Popta, 1922 |
 | *Amblychaeturichthus* | GBIF: synonym of Amblychaeturichthys Bleeker, 1874 |
-| *Amblyeleotris* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Amblyopus* | GBIF: synonym of Taenioides Lacepède, 1800 |
-| *Ancistrogobius* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Andameleotris* | GBIF: synonym of Parioglossus Regan, 1912 |
 | *Aparrius* | GBIF: synonym of Oligolepis Bleeker, 1874 |
 | *Aphya* | GBIF: synonym of Aphia Risso, 1827 |
 | *Aphyogobius* | GBIF: doubtful |
 | *Apocroptodon* | GBIF: synonym of Apocryptodon Bleeker, 1874 |
 | *Apogonichthyes* | GBIF: synonym of Apogonichthys Bleeker, 1854 |
-| *Apogonichthyoides* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Apogonichtyes* | GBIF: synonym of Apogonichthys Bleeker, 1854 |
 | *Apogonichtys* | GBIF: synonym of Apogonichthys Bleeker, 1854 |
 | *Apogonicthyes* | GBIF: synonym of Apogonichthys Bleeker, 1854 |
@@ -112,9 +104,11 @@
 | *Batman* | GBIF: synonym of Cryptocentrus Valenciennes, 1837 |
 | *Batrachichthys* | GBIF: synonym of Batrachoides Lacepède, 1800 |
 | *Batrachoididarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
+| *Batrachoidiformorum* | not_written.yaml: not a genus |
 | *Batrachus* | GBIF: synonym of Batrachoides Lacepède, 1800 |
 | *Batracoides* | GBIF: synonym of Batrachoides Lacepède, 1800 |
 | *Beanea* | GBIF: synonym of Siphamia Weber, 1909 |
+| *Bellotia* | not_written.yaml: misspelling |
 | *Benthocomectes* | GBIF: synonym of Benthocometes Goode & Bean, 1896 |
 | *Bentophilus* | GBIF: synonym of Benthophilus Eichwald, 1831 |
 | *Bentuviaichthys* | GBIF: synonym of Rhabdamia Weber, 1909 |
@@ -220,7 +214,6 @@
 | *Doliichthys* | GBIF: synonym of Benthophilus Eichwald, 1831 |
 | *Doryptena* | GBIF: synonym of Callogobius Bleeker, 1874 |
 | *Draemeria* | GBIF: synonym of Kraemeria Steindachner, 1906 |
-| *Drombus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Echeliophis* | GBIF: synonym of Encheliophis Müller, 1842 |
 | *Eichwaldia* | GBIF: synonym of Neogobius Iljin, 1927 |
 | *Eichwaldiella* | GBIF: synonym of Neogobius Iljin, 1927 |
@@ -252,11 +245,9 @@
 | *Exyrius* | GBIF: synonym of Exyrias Jordan & Seale, 1906 |
 | *Fagea* | GBIF: doubtful |
 | *Fereleotris* | GBIF: synonym of Amblyeleotris Bleeker, 1874 |
-| *Fibramia* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Flaballigobius* | GBIF: doubtful |
 | *Flabelligobius* | GBIF: synonym of Tomiyamichthys Smith, 1956 |
 | *Flabellogobius* | GBIF: synonym of Tomiyamichthys Smith, 1956 |
-| *Fusigobius* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Gergobius* | GBIF: synonym of Valenciennea Bleeker, 1856 |
 | *Gerhardia* | GBIF: synonym of Thermichthys Nielsen & Cohen, 2005 |
 | *Gigantogobius* | GBIF: synonym of Oxyeleotris Bleeker, 1874 |
@@ -276,14 +267,15 @@
 | *Gobiella* | GBIF: synonym of Gobiopterus Bleeker, 1874 |
 | *Gobiex* | GBIF: synonym of Gobionellus Girard, 1858 |
 | *Gobiichthys* | GBIF: synonym of Oxyurichthys Bleeker, 1857 |
+| *Gobiidarum* | not_written.yaml: not a genus |
 | *Gobileptes* | GBIF: synonym of Apocryptes Valenciennes, 1837 |
 | *Gobiodonella* | GBIF: synonym of Lubricogobius Tanaka, 1915 |
 | *Gobiohelpis* | GBIF: synonym of Gobiosoma Girard, 1858 |
+| *Gobioidei* | not_written.yaml: not a genus |
 | *Gobioidus* | GBIF: synonym of Gobioides Lacepède, 1800 |
 | *Gobiolepis* | GBIF: synonym of Gobiosoma Girard, 1858 |
 | *Gobiomoroide* | GBIF: synonym of Gobioides Lacepède, 1800 |
 | *Gobionellis* | GBIF: synonym of Gobionellus Girard, 1858 |
-| *Gobiosoma* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Gobitrichonotus* | GBIF: synonym of Gobitrichinotus Fowler, 1943 |
 | *Gracileotris* | GBIF: synonym of Ptereleotris Gill, 1863 |
 | *Grammonoides* | GBIF: synonym of Grammonus Gill, 1896 |
@@ -325,7 +317,6 @@
 | *Isthmogobius* | GBIF: synonym of Arcygobius Larson & Wright, 2003 |
 | *Itatius* | GBIF: synonym of Pycnocraspedum Alcock, 1889 |
 | *Itbaya* | GBIF: synonym of Kelloggella Jordan & Seale, 1905 |
-| *Jaydia* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Juxtastiphodon* | GBIF: synonym of Sicyopus Gill, 1863 |
 | *Katyagobius* | GBIF: doubtful |
 | *Kellogella* | GBIF: synonym of Kelloggella Jordan & Seale, 1905 |
@@ -413,7 +404,6 @@
 | *Opolomus* | GBIF: synonym of Oplopomus Valenciennes, 1837 |
 | *Oreogobius* | GBIF: synonym of Sicydium Valenciennes, 1837 |
 | *Orissagobius* | GBIF: doubtful |
-| *Ostorhinchus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Ostorhynchus* | GBIF: synonym of Ostorhinchus Lacepède, 1802 |
 | *Ostorincus* | GBIF: synonym of Apogon Lacepède, 1801 |
 | *Ostorynchus* | GBIF: synonym of Apogon Lacepède, 1801 |
@@ -459,6 +449,11 @@
 | *Paroxyurichthys* | GBIF: synonym of Gobionellus Girard, 1858 |
 | *Parvigobius* | GBIF: synonym of Redigobius Herre, 1927 |
 | *Peiophthalmus* | GBIF: synonym of Periophthalmus Bloch & Schneider, 1801 |
+| *Pelophiletor* | GBIF: synonym of Batrachomoeus Ogilby, 1908 |
+| *Percottus* | GBIF: synonym of Perccottus Dybowski, 1877 |
+| *Perioglossus* | GBIF: synonym of Parioglossus Regan, 1912 |
+| *Periophtalmus* | GBIF: synonym of Periophthalmus Bloch & Schneider, 1801 |
+| *Periopthalmus* | GBIF: synonym of Periophthalmus Bloch & Schneider, 1801 |
 
 ### Left to the volume that already has them
 
