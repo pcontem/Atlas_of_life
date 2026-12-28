@@ -1,0 +1,74 @@
+name: Austrocentris
+rank: genus
+parent: acanthopterygii
+incertae_sedis: true
+placement_note: 'The sources read place it within Acanthopterygii (PBDB or GBIF: Berycoidei), but no recent analysis
+  read here settles its closer relationships.'
+authority: Schwarzhans 1980
+type_species: Austrocentris cavernosus
+type_species_note: The only valid species.
+summary: An Oligocene spiny-rayed fish of Australia known from ear stones.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Austrocentris cavernosus
+  authority: (Stinton 1957)
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Chattian
+  occurrences: 2
+  ma: [23.04, 27.3]
+  id: unnamed-bells-beach-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd/vector.svg
+  png: https://images.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd/raster/512x250.png
+  page: https://www.phylopic.org/images/820b392c-570d-440c-a75b-570c6a4d4dbd
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Beryx splendens
+  matched: Beryciformes
+  genus_level: false
+sources:
+- kind: original
+  text: W. W. Schwarzhans. 1980. Fish otoliths from the New Zealand Tertiary. New Zealand Geological Survey Report
+    113:1-269
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Austrocentris (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Austrocentris
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

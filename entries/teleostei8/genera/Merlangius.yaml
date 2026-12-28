@@ -1,0 +1,99 @@
+name: Merlangius
+rank: genus
+parent: gadidae
+incertae_sedis: false
+placement_note: ''
+authority: Geoffroy 1767
+type_species: Merlangius merlangus
+type_species_note: The only valid species.
+summary: The whiting, a slender cod of European coasts and a common food fish.
+extant: true
+size:
+  length_m: [0.7, 0.7]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 27.3
+  last_ma: 0
+  early_interval: Chattian
+  late_interval: Miocene
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Merlangius merlangus
+  authority: (Linnaeus 1758)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Mecklenburg-Vorpommern]
+  interval: Chattian–Late Miocene
+  occurrences: 3
+  ma: [5.333, 27.3]
+  id: sternberg-germany
+- formation: Berchem
+  group: ''
+  members: [Kiel Sand]
+  country: Belgium
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: berchem-belgium
+- formation: Studienka
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: studienka-slovakia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bba1800a-dd86-451d-a79b-c5944cfe5231/vector.svg
+  png: https://images.phylopic.org/images/bba1800a-dd86-451d-a79b-c5944cfe5231/raster/512x204.png
+  page: https://www.phylopic.org/images/bba1800a-dd86-451d-a79b-c5944cfe5231
+  attribution: Milton Tan
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gadus morhua
+  matched: Gadidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Merlangius (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Merlangius
+- kind: database
+  text: Catalogue of Life, latest release — Merlangius Garsault, 1764 and its accepted living species (downloaded
+    2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KVK2D
+- kind: encyclopedia
+  text: Wikipedia contributors. “Merlangius”. English Wikipedia, revision 1387134058.
+  url: https://en.wikipedia.org/w/index.php?title=Merlangius&oldid=1387134058
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

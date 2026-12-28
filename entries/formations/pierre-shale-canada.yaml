@@ -6,14 +6,19 @@ country: Canada
 regions: [Manitoba, Saskatchewan]
 location:
   lat: 49.183
-  lng: -98.244
-  basis: median of 50 PBDB collections that yielded the atlas genera
+  lng: -98.276
+  basis: median of 57 PBDB collections that yielded the atlas genera
 age:
   first_ma: 89.8
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., basinal (siliciclastic), offshore indet.]
-lithology: ['"shale"', not reported, claystone, '"siliciclastic"']
+environment:
+- marine indet.
+- basinal (siliciclastic)
+- deep-water indet.
+- offshore
+- offshore indet.
+lithology: ['"shale"', not reported, '"siliciclastic"', claystone]
 pbdb_collections:
 - '23307'
 - '23321'
@@ -21,15 +26,21 @@ pbdb_collections:
 - '23337'
 - '23338'
 - '23366'
+- '25692'
 - '36446'
 - '36707'
 - '36746'
+- '36748'
 - '36749'
+- '36750'
 - '36752'
 - '36754'
 - '39388'
 - '77316'
+- '77321'
 - '85236'
+- '94638'
+- '94645'
 - '96685'
 - '99710'
 - '105717'
@@ -64,6 +75,7 @@ pbdb_collections:
 - '193937'
 - '241439'
 - '241440'
+- '241442'
 - '241444'
 includes: []
 summary: ''

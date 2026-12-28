@@ -5,9 +5,9 @@ group: Thames
 country: United Kingdom
 regions: [England, Kent, Sussex, United Kingdom]
 location:
-  lat: 51.413
+  lat: 51.412
   lng: 0.833
-  basis: median of 24 PBDB collections that yielded the atlas genera
+  basis: median of 26 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 48.07
@@ -15,11 +15,12 @@ age:
 environment:
 - marine indet.
 - offshore
-- terrestrial indet.
-- marginal marine indet.
 - deep subtidal shelf
-lithology: [claystone, not reported, '"siliciclastic"']
+- marginal marine indet.
+- terrestrial indet.
+lithology: [claystone, not reported, '"siliciclastic"', '"shale"']
 pbdb_collections:
+- '3262'
 - '8050'
 - '13298'
 - '13299'
@@ -30,6 +31,7 @@ pbdb_collections:
 - '85229'
 - '87930'
 - '143487'
+- '160682'
 - '165976'
 - '165978'
 - '167274'

@@ -1,0 +1,89 @@
+name: Bolbocara
+rank: genus
+parent: macrouroidei
+incertae_sedis: true
+placement_note: 'The sources read place it within Macrouroidei (PBDB or GBIF: Macrouridae), but no recent analysis
+  read here settles its closer relationships.'
+authority: Jordan 1927
+type_species: Bolbocara gyrinus
+type_species_note: The only valid species.
+summary: A rattail from the late Miocene Monterey beds of California, perhaps close to Bathygadus.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 11.63
+  last_ma: 7.246
+  early_interval: Tortonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bolbocara gyrinus
+  authority: Jordan 1927
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: monterey-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Bolbocara.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/19/Bolbocara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Bolbocara.jpg
+  artist: David Starr Jordan
+  license: Public domain
+  license_url: ''
+  date: '1927'
+  caption: Bolbocara
+  width: 613
+  height: 239
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/2dc03e34-234e-4b64-b6cb-e7e2d2a513b2/vector.svg
+  png: https://images.phylopic.org/images/2dc03e34-234e-4b64-b6cb-e7e2d2a513b2/raster/512x230.png
+  page: https://www.phylopic.org/images/2dc03e34-234e-4b64-b6cb-e7e2d2a513b2
+  attribution: Sarah Alewijnse
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Coryphaenoides armatus
+  matched: Macrouridae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bolbocara (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bolbocara
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bolbocara”. English Wikipedia, revision 1345151213.
+  url: https://en.wikipedia.org/w/index.php?title=Bolbocara&oldid=1345151213
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

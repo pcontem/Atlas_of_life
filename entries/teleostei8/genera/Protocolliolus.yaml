@@ -1,0 +1,97 @@
+name: Protocolliolus
+rank: genus
+parent: gadidae
+incertae_sedis: true
+placement_note: The sources read place it within Gadidae, but no recent analysis read here settles its closer relationships.
+authority: Gaemers 1976
+type_species: ''
+type_species_note: ''
+summary: An early codfish of the Paleocene North Atlantic known from ear stones.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 66
+  last_ma: 59.24
+  early_interval: Danian
+  late_interval: Selandian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Protocolliolus amorphus
+  authority: Schwarzhans 2003
+  first_ma: 66
+  last_ma: 59.24
+  interval: Danian–Selandian
+  reference: ''
+- name: Protocolliolus eocenicus
+  authority: (Frost 1931)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Lellinge Greensand
+  group: ''
+  members: []
+  country: Denmark
+  regions: []
+  interval: Selandian
+  occurrences: 2
+  ma: [59.24, 61.66]
+  id: lellinge-greensand-denmark
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Denmark
+  regions: []
+  interval: Selandian
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: unnamed-vestre-gasvrk-denmark
+- formation: Agatdal
+  group: ''
+  members: [Sonja]
+  country: Greenland
+  regions: []
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: agatdal-greenland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bba1800a-dd86-451d-a79b-c5944cfe5231/vector.svg
+  png: https://images.phylopic.org/images/bba1800a-dd86-451d-a79b-c5944cfe5231/raster/512x204.png
+  page: https://www.phylopic.org/images/bba1800a-dd86-451d-a79b-c5944cfe5231
+  attribution: Milton Tan
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gadus morhua
+  matched: Gadidae
+  genus_level: false
+sources:
+- kind: literature
+  text: W. Schwarzhans. 2003. Fish otoliths from the Paleocene of Denmark. Geological Survey of Denmark and Greenland
+    Bulletin 2:1-94
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protocolliolus (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protocolliolus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
