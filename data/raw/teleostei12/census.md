@@ -1,9 +1,9 @@
 ## Atlas census: teleostei12 — Ambassidae, Mugilidae, Pomacentridae, Embiotocidae, Grammatidae, Plesiopidae, Acanthoclinidae, Opistognathidae, Polycentridae, Pseudochromidae, Congrogadidae, Gobiesocidae, Blenniidae, Chaenopsidae, Clinidae, Dactyloscopidae, Labrisomidae, Tripterygiidae (2026-12-28)
 
-**364 valid genera** (30 extinct, 334 living; 0 already have an entry), 20 doubtful, 401 rejected, 2 left to other volumes.
+**354 valid genera** (19 extinct, 335 living; 0 already have an entry), 18 doubtful, 404 rejected, 2 left to other volumes.
 
-- Sources: PBDB 47 valid + 0 invalid names; GBIF 765 names (359 accepted); Catalogue of Life 333 living genera; Wikipedia 272 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 4, Wikipedia 13, COL 4.
+- Sources: PBDB 47 valid + 0 invalid names; GBIF 765 names (359 accepted); Catalogue of Life 333 living genera; Wikipedia 263 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 3, Wikipedia 1, COL 4.
 - PBDB base: `Mugiliformes,Blenniiformes,Gobiesociformes,Ambassidae,Mugilidae,Pomacentridae,Embiotocidae,Grammatidae,Plesiopidae,Acanthoclinidae,Opistognathidae,Polycentridae,Pseudochromidae,Congrogadidae,Gobiesocidae,Blenniidae,Chaenopsidae,Clinidae,Dactyloscopidae,Labrisomidae,Tripterygiidae`; COL bases: Ambassidae, Mugilidae, Pomacentridae, Embiotocidae, Grammatidae, Plesiopidae, Acanthoclinidae, Opistognathidae, Polycentridae, Pseudochromidae, Congrogadidae, Gobiesocidae, Blenniidae, Chaenopsidae, Clinidae, Dactyloscopidae, Labrisomidae, Tripterygiidae.
 - **GBIF has no backbone taxon named** Acanthoclinidae, Congrogadidae (give its families or orders as clades).
 - Wikipedia categories not found: Category:Gobiesociformes, Category:Acanthoclinidae, Category:Congrogadidae, Category:Blennioidei, Category:Blennies, Category:Mullet, Category:Damselfish, Category:Amphiprioninae, Category:Clownfish, Category:Clingfish, Category:Clingfishes, Category:Surfperch, Category:Jawfish, Category:Asiatic glassfish, Category:Parablenniinae, Category:Prehistoric perciformes, Category:Prehistoric blenniiformes, Category:Prehistoric Blenniiformes, Category:Prehistoric mugiliformes.
@@ -13,7 +13,6 @@
 - *Damalichthys* (pbdb): GBIF: synonym of Rhacochilus Agassiz, 1854
 - *Hypocritichthys* (wikipedia, col): GBIF: doubtful
 - *Minimugil* (wikipedia, col): GBIF: doubtful
-- *Mugilidarum* (pbdb): GBIF: doubtful
 - *Pseudoambassis* (wikipedia): GBIF: synonym of Ambassis Cuvier, 1828
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
@@ -36,8 +35,6 @@
 - *Semablennius* Fowler, 1954 (Blenniidae)
 - *Spinoblennius* Herre, 1935 (Blenniidae)
 - *Tagusa* Herre, 1935 (Blenniidae)
-- *Unguitrema* Fricke, 2014 (Gobiesocidae)
-- *Valamugil* Smith, 1948 (Mugilidae)
 
 ### Rejected
 
@@ -95,6 +92,8 @@
 | *Blenitrachus* | GBIF: synonym of Chasmodes Valenciennes, 1836 |
 | *Blennechis* | GBIF: synonym of Aspidontus Cuvier, 1834 |
 | *Blennichis* | GBIF: synonym of Aspidontus Cuvier, 1834 |
+| *Blenniidarum* | not_written.yaml: not a genus |
+| *Blennioidei* | not_written.yaml: not a genus |
 | *Blenniolus* | GBIF: synonym of Hypsoblennius Gill, 1861 |
 | *Blenniomimus* | GBIF: synonym of Clinus Cuvier, 1816 |
 | *Blenniominus* | GBIF: synonym of Clinus Cuvier, 1816 |
@@ -117,7 +116,7 @@
 | *Cestreus* | GBIF: synonym of Mugil Linnaeus, 1758 |
 | *Chalacoclinus* | GBIF: synonym of Auchenionchus Gill, 1860 |
 | *Chamba* | GBIF: synonym of Chanda Hamilton, 1822 |
-| *Chandidarum* | GBIF: doubtful |
+| *Chandidarum* | not_written.yaml: not a genus |
 | *Cheilobranchus* | GBIF: synonym of Alabes Cloquet, 1816 |
 | *Chilobranchus* | GBIF: synonym of Alabes Cloquet, 1816 |
 | *Christiceps* | GBIF: synonym of Cristiceps Valenciennes, 1836 |
@@ -129,7 +128,6 @@
 | *Chryspetera* | GBIF: synonym of Chrysiptera Swainson, 1839 |
 | *Cichlops* | GBIF: synonym of Labracinus Schlegel, 1858 |
 | *Cirrhipectes* | GBIF: synonym of Cirripectes Swainson, 1839 |
-| *Cirripectes* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Cirripectus* | GBIF: synonym of Cirripectes Swainson, 1839 |
 | *Clinetrachus* | GBIF: synonym of Clinitrachus Swainson, 1839 |
 | *Clinoides* | GBIF: doubtful |
@@ -280,7 +278,9 @@
 | *Mnierpes* | GBIF: synonym of Dialommus Gilbert, 1891 |
 | *Mugie* | GBIF: synonym of Mugil Linnaeus, 1758 |
 | *Mugile* | GBIF: synonym of Mugil Linnaeus, 1758 |
+| *Mugilidarum* | not_written.yaml: not a genus |
 | *Mugis* | GBIF: synonym of Mugil Linnaeus, 1758 |
+| *Mullet* | not_written.yaml: not a genus |
 | *Musgravius* | GBIF: synonym of Plagiotremus Gill, 1865 |
 | *Myersichthys* | GBIF: doubtful |
 | *Mytilophagus* | GBIF: synonym of Amphistichus Agassiz, 1854 |
@@ -425,7 +425,7 @@
 | *Tripterygium* | GBIF: synonym of Tripterygion Risso, 1827 |
 | *Trypterigion* | GBIF: synonym of Tripterygion Risso, 1827 |
 | *Trypterigium* | GBIF: synonym of Tripterygion Risso, 1827 |
-| *Trypterigyidarum* | GBIF: doubtful |
+| *Trypterigyidarum* | not_written.yaml: not a genus |
 | *Trypterygion* | GBIF: synonym of Tripterygion Risso, 1827 |
 | *Trypterygium* | GBIF: synonym of Tripterygion Risso, 1827 |
 | *Upsilonognathus* | GBIF: synonym of Opistognathus Cuvier, 1816 |
@@ -440,9 +440,6 @@
 | *Williamsichthys* | GBIF: doubtful |
 | *Xenambassis* | GBIF: synonym of Tetracentrum Macleay, 1883 |
 | *Xenomugil* | GBIF: synonym of Mugil Linnaeus, 1758 |
-| *Xenopoclinops* | GBIF: synonym of Xenopoclinus Smith, 1948 |
-| *Xenorhynchichthys* | GBIF: doubtful |
-| *Zacalles* | GBIF: synonym of Neoclinus Girard, 1858 |
 
 ### Left to the volume that already has them
 

@@ -49,7 +49,6 @@
     "Dactyloscopidae",
     "Labrisomidae",
     "Tripterygiidae",
-    "Ovalentaria",
     "Blennioidei",
     "Blennies",
     "Mullet",
@@ -651,17 +650,6 @@
    "order": "Perciformes",
    "wikipedia": "Assiculus"
   },
-  "Atherion": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Atherion"
-  },
   "Atrosalarias": {
    "sources": [
     "wikipedia",
@@ -789,18 +777,6 @@
    "order": "Blenniiformes",
    "wikipedia": "Blenniella"
   },
-  "Blenniidarum": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Blenniidae",
-   "order": "Blenniiformes",
-   "wikipedia": null
-  },
   "Blennioclinus": {
    "sources": [
     "wikipedia",
@@ -813,17 +789,6 @@
    "family": "Clinidae",
    "order": "Blenniiformes",
    "wikipedia": "Blennioclinus"
-  },
-  "Blennioidei": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Blennioidei"
   },
   "Blennius": {
    "sources": [
@@ -1185,6 +1150,21 @@
    "family": "Chaenopsidae",
    "order": "Blenniiformes",
    "wikipedia": "Cirriemblemaria"
+  },
+  "Cirripectes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Blenniidae",
+   "order": "Blenniiformes",
+   "wikipedia": "Cirripectes"
   },
   "Cirrisalarias": {
    "sources": [
@@ -1670,17 +1650,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Ditrema"
   },
-  "Doboatherina": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Doboatherina"
-  },
   "Dodekablennos": {
    "sources": [
     "wikipedia",
@@ -1935,17 +1904,6 @@
    "family": "Gobiesocidae",
    "order": "Gobiesociformes",
    "wikipedia": null
-  },
-  "Fluviphylax": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Fluviphylax"
   },
   "Forsterygion": {
    "sources": [
@@ -2305,17 +2263,6 @@
    "order": "Perciformes",
    "wikipedia": null
   },
-  "Hemilampronites": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Hemilampronites"
-  },
   "Heteristius": {
    "sources": [
     "wikipedia",
@@ -2456,17 +2403,6 @@
    "family": "Embiotocidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Hysterocarpus"
-  },
-  "Iso": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Iso (fish)"
   },
   "Istiblennius": {
    "sources": [
@@ -2660,17 +2596,6 @@
    "family": "Pomacentridae",
    "order": "Perciformes",
    "wikipedia": null
-  },
-  "Leptopanchax": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Leptopanchax"
   },
   "Leurochilus": {
    "sources": [
@@ -2964,17 +2889,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Micrometrus"
   },
-  "Micropoecilia": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Micropoecilia"
-  },
   "Microspathodon": {
    "sources": [
     "wikipedia",
@@ -3065,30 +2979,6 @@
    "family": "Mugilidae",
    "order": "Mugiliformes",
    "wikipedia": "Mugil"
-  },
-  "Mugilidarum": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Mugilidae",
-   "order": "Mugiliformes",
-   "wikipedia": null
-  },
-  "Mullet": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Mullet (fish)"
   },
   "Muraenoclinus": {
    "sources": [
@@ -3205,7 +3095,8 @@
   },
   "Neodapalis": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
@@ -3817,17 +3708,6 @@
    "order": "Gobiesociformes",
    "wikipedia": "Pherallodus"
   },
-  "Pholidichthys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Pholidichthys"
-  },
   "Pholidochromis": {
    "sources": [
     "wikipedia",
@@ -4031,17 +3911,6 @@
    "family": "Pomacentridae",
    "order": "Perciformes",
    "wikipedia": "Pristotis"
-  },
-  "Profundulus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Profundulus"
   },
   "Propherallodus": {
    "sources": [
@@ -4734,6 +4603,30 @@
    "order": "Blenniiformes",
    "wikipedia": "Ucla (fish)"
   },
+  "Unguitrema": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gobiesocidae",
+   "order": "Gobiesociformes",
+   "wikipedia": null
+  },
+  "Valamugil": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mugilidae",
+   "order": "Mugiliformes",
+   "wikipedia": null
+  },
   "Xenomedea": {
    "sources": [
     "col",
@@ -4893,18 +4786,6 @@
    "family": "Blenniidae",
    "authority": "Herre, 1935",
    "gbif_key": 4840642
-  },
-  "Unguitrema": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Gobiesocidae",
-   "authority": "Fricke, 2014",
-   "gbif_key": 7758032
-  },
-  "Valamugil": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Mugilidae",
-   "authority": "Smith, 1948",
-   "gbif_key": 2400954
   }
  },
  "rejected": {
@@ -4960,6 +4841,8 @@
   "Blenitrachus": "GBIF: synonym of Chasmodes Valenciennes, 1836",
   "Blennechis": "GBIF: synonym of Aspidontus Cuvier, 1834",
   "Blennichis": "GBIF: synonym of Aspidontus Cuvier, 1834",
+  "Blenniidarum": "not_written.yaml: not a genus",
+  "Blennioidei": "not_written.yaml: not a genus",
   "Blenniolus": "GBIF: synonym of Hypsoblennius Gill, 1861",
   "Blenniomimus": "GBIF: synonym of Clinus Cuvier, 1816",
   "Blenniominus": "GBIF: synonym of Clinus Cuvier, 1816",
@@ -4982,7 +4865,7 @@
   "Cestreus": "GBIF: synonym of Mugil Linnaeus, 1758",
   "Chalacoclinus": "GBIF: synonym of Auchenionchus Gill, 1860",
   "Chamba": "GBIF: synonym of Chanda Hamilton, 1822",
-  "Chandidarum": "GBIF: doubtful",
+  "Chandidarum": "not_written.yaml: not a genus",
   "Cheilobranchus": "GBIF: synonym of Alabes Cloquet, 1816",
   "Chilobranchus": "GBIF: synonym of Alabes Cloquet, 1816",
   "Christiceps": "GBIF: synonym of Cristiceps Valenciennes, 1836",
@@ -4994,7 +4877,6 @@
   "Chryspetera": "GBIF: synonym of Chrysiptera Swainson, 1839",
   "Cichlops": "GBIF: synonym of Labracinus Schlegel, 1858",
   "Cirrhipectes": "GBIF: synonym of Cirripectes Swainson, 1839",
-  "Cirripectes": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Cirripectus": "GBIF: synonym of Cirripectes Swainson, 1839",
   "Clinetrachus": "GBIF: synonym of Clinitrachus Swainson, 1839",
   "Clinoides": "GBIF: doubtful",
@@ -5145,7 +5027,9 @@
   "Mnierpes": "GBIF: synonym of Dialommus Gilbert, 1891",
   "Mugie": "GBIF: synonym of Mugil Linnaeus, 1758",
   "Mugile": "GBIF: synonym of Mugil Linnaeus, 1758",
+  "Mugilidarum": "not_written.yaml: not a genus",
   "Mugis": "GBIF: synonym of Mugil Linnaeus, 1758",
+  "Mullet": "not_written.yaml: not a genus",
   "Musgravius": "GBIF: synonym of Plagiotremus Gill, 1865",
   "Myersichthys": "GBIF: doubtful",
   "Mytilophagus": "GBIF: synonym of Amphistichus Agassiz, 1854",
@@ -5290,7 +5174,7 @@
   "Tripterygium": "GBIF: synonym of Tripterygion Risso, 1827",
   "Trypterigion": "GBIF: synonym of Tripterygion Risso, 1827",
   "Trypterigium": "GBIF: synonym of Tripterygion Risso, 1827",
-  "Trypterigyidarum": "GBIF: doubtful",
+  "Trypterigyidarum": "not_written.yaml: not a genus",
   "Trypterygion": "GBIF: synonym of Tripterygion Risso, 1827",
   "Trypterygium": "GBIF: synonym of Tripterygion Risso, 1827",
   "Upsilonognathus": "GBIF: synonym of Opistognathus Cuvier, 1816",

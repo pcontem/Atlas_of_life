@@ -97,7 +97,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 824 | 21001 |
 | Partial entries to complete | 52 | 889 |
 | Images | 76 | 11342 |
-| Scope checks | 29 | 371 |
+| Scope checks | 29 | 366 |
 
 ### 1. Genera to write
 
@@ -2091,8 +2091,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Dromophis, Ophidium
 - [ ] **`scope-actinopterygii1-01`** — Check scope: harvested with Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes, family outside its clades (25)
   Bichir, Clidoderma, Congorhynchus, Cylindracanthus, Diaphyodus, Eotrigonodon, Hemilampronites, Indotrigonodon, Naseus, Oligodiodon, Ombilinichthys, Palaeoatherina, Plectocretacicus, Plesiolithus, Pranesus, Prevolitans, Progymnodon, Protriacanthus, Pseudogadus, Stephanodus, Trigonodon, Tylerichthys, Xiphiorhynchoides, Xiphiorhynchus, Zorzinichthys
-- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (108)
-  Acanthopleurus, Acanthopygaeus, Acestrus, Achrestogrammus, Afrocascudo, Amphiperca, Araeosteus, Archaephippus, Archaeus, Austromola, Avitolabrax, Avitoluvarus, Balistomorphus, Beaumontoperca, Beerichthys, Blabe, Blochius, Bradyurus, Burtinia, Callipteryx, Caucasichthys, Ceratoichthys, Chiarachromis, Cockerellites, Cretatriacanthus, Cristigerina, Cryptobalistes, Ctenodentex, Dapalis, Dapaloides, Diaphantes, Eoanabas, Eobothus, Eobuglossus, Eochanna, Eocottus, Eodiodon, Eolactoria, Eolates, Eoluvarus, Eomola, Eoplatax, Eoplectus, Eoscatophagus, Eoserranus, Eosynanceja, Eotetraodon, Eozanclus, Eriquius, Evesthes, Exellia, Hagionella, Hemingwaya, Hemirhabdorhynchus, Hypsocephalus, Imhoffius, Izuus, Jefitchia, Joleaudichthys, Kushlukia, Kyrtogymnodon, Lirosceles, Lompoquia, Malacopygaeus, Marosichthys, Nardoichthys, Neodapalis, Odonteobolca, Opisthomyzon, Palaeopercichthys, Paracalamus, Paraplatax, Parapygaeus, Pararhenanoperca, Parasphyraena, Paratrachinotus, Pasaichthys, Percostoma, Phosphichthys, Plagioholocentrum, Platylaemus, Platylates, Plesioheros, Priacanthopsis, Priscacara, Prolates, Properca, Proserranus, Protanthias, Protautoga, Pseudosphaerodon, Pseudoumbrina, Pygaeus, Rhenanoperca, Rhythmias, Sakhalinia, Scombrosphyraena, Serranopsis, Siganopygaeus, Sorbinicapros, Sparnodus, Stromerichthys, Thalattorhynchus, Tungtingichthys, Vomeropsis, Wangia, Warilochromis, Zealandorhynchus
+- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (103)
+  Acanthopleurus, Acanthopygaeus, Acestrus, Achrestogrammus, Afrocascudo, Amphiperca, Araeosteus, Archaephippus, Archaeus, Austromola, Avitolabrax, Avitoluvarus, Balistomorphus, Beaumontoperca, Beerichthys, Blabe, Blochius, Bradyurus, Burtinia, Callipteryx, Caucasichthys, Ceratoichthys, Cockerellites, Cretatriacanthus, Cristigerina, Cryptobalistes, Ctenodentex, Dapaloides, Diaphantes, Eoanabas, Eobothus, Eobuglossus, Eochanna, Eocottus, Eodiodon, Eolactoria, Eolates, Eoluvarus, Eomola, Eoplatax, Eoplectus, Eoscatophagus, Eoserranus, Eosynanceja, Eotetraodon, Eozanclus, Evesthes, Exellia, Hagionella, Hemingwaya, Hemirhabdorhynchus, Hypsocephalus, Imhoffius, Jefitchia, Joleaudichthys, Kushlukia, Kyrtogymnodon, Lirosceles, Lompoquia, Malacopygaeus, Marosichthys, Nardoichthys, Odonteobolca, Opisthomyzon, Palaeopercichthys, Paracalamus, Paraplatax, Parapygaeus, Pararhenanoperca, Parasphyraena, Paratrachinotus, Pasaichthys, Percostoma, Phosphichthys, Plagioholocentrum, Platylaemus, Platylates, Plesioheros, Priacanthopsis, Priscacara, Prolates, Properca, Proserranus, Protanthias, Protautoga, Pseudosphaerodon, Pseudoumbrina, Pygaeus, Rhenanoperca, Rhythmias, Sakhalinia, Scombrosphyraena, Serranopsis, Siganopygaeus, Sorbinicapros, Sparnodus, Stromerichthys, Thalattorhynchus, Tungtingichthys, Vomeropsis, Wangia, Warilochromis, Zealandorhynchus
 - [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (38)
   Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Eospinus, Guntherichthys, Heteronectes, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
@@ -2556,6 +2556,12 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Trumpetfish | `teleostei10` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Gasteronemus | `teleostei10` | other volume | Old name of the fossil moonfishes of Monte Bolca (Mene), although PBDB files it in Scombridae; belongs to a later volume of percomorphs. |
 | Eomastix | `teleostei10` | replaced name | Name in use for a genus of midges; replaced by Exeomastix, which has an entry. |
+| Blenniidarum | `teleostei12` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Blennioidei | `teleostei12` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Chandidarum | `teleostei12` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Mugilidarum | `teleostei12` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Mullet | `teleostei12` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Trypterigyidarum | `teleostei12` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Ellimichthys | `teleostei2` | misspelling | PBDB spelling of Ellimmichthys, a double-armoured herring. |
 | Catfish | `teleostei2` | not a genus | Vernacular name of the order Siluriformes. |
 | Coelogaster | `teleostei2` | replaced name | Name already in use; replaced by Eucoelogaster, which has an entry. |
