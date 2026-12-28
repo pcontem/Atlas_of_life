@@ -158,6 +158,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MX]
+  introduced: []
+  records: 23
+  gbif_key: 2412431
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -224,25 +234,31 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Urbina-Sánchez, I. 2016. Intraspecific karyotypic variation in the silverside fish Chirostoma humboldtianum (Atheriniformes:
-    Atherinopsidae). Hidrobiológica 26(1): 93–101. doi:10.24275/uam/izt/dcbs/hidro/2016v26n1/barriga'
+  text: 'Urbina-Sánchez, I. 2016. Intraspecific karyotypic variation in the silverside fish Chirostoma humboldtianum
+    (Atheriniformes: Atherinopsidae). Hidrobiológica 26(1): 93–101. doi:10.24275/uam/izt/dcbs/hidro/2016v26n1/barriga'
 - kind: literature
-  text: 'Burkhead, N.M. 2012. Extinction Rates in North American Freshwater Fishes, 1900–2010. BioScience 62(9): 798–808.
-    doi:10.1525/bio.2012.62.9.5'
+  text: 'Burkhead, N.M. 2012. Extinction Rates in North American Freshwater Fishes, 1900–2010. BioScience 62(9):
+    798–808. doi:10.1525/bio.2012.62.9.5'
 - kind: literature
-  text: 'Blancas-Arroyo, G.A. 2004. Effects of an artificial photothermal cycle on the reproduction of the shortfin silverside,
-    Chirostoma humboldtianum, Valenciennes, 1835 (Pisces : Atherinopsidae). Aquaculture 241(1–4): 575–585. doi:10.1016/j.aquaculture.2004.08.014'
+  text: 'Blancas-Arroyo, G.A. 2004. Effects of an artificial photothermal cycle on the reproduction of the shortfin
+    silverside, Chirostoma humboldtianum, Valenciennes, 1835 (Pisces : Atherinopsidae). Aquaculture 241(1–4): 575–585.
+    doi:10.1016/j.aquaculture.2004.08.014'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Chirostoma (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chirostoma
 - kind: database
-  text: Catalogue of Life, latest release — Chirostoma Swainson, 1839 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Chirostoma Swainson, 1839 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV3TD
 - kind: encyclopedia
   text: Wikipedia contributors. “Chirostoma”. English Wikipedia, revision 1374146350.
   url: https://en.wikipedia.org/w/index.php?title=Chirostoma&oldid=1374146350
+- kind: database
+  text: GBIF.org — occurrence records of Chirostoma per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2412431
 curation:
   status: draft
   origin: ai-draft

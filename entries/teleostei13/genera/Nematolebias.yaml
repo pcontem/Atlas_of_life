@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Annual killifishes of coastal pools near Rio de Janeiro.
 extant: true
 size:
-  length_m:
-  - 0.08
-  - 0.08
+  length_m: [0.08, 0.08]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -40,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 6
+  gbif_key: 2349542
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -58,11 +66,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Nematolebias Costa, 1998 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Nematolebias Costa, 1998 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVL6C
 - kind: encyclopedia
   text: Wikipedia contributors. “Nematolebias”. English Wikipedia, revision 1366345999.
   url: https://en.wikipedia.org/w/index.php?title=Nematolebias&oldid=1366345999
+- kind: database
+  text: GBIF.org — occurrence records of Nematolebias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349542
 curation:
   status: draft
   origin: ai-draft

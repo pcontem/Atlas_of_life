@@ -116,6 +116,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CR, HK, HU, ID, MY, NI, PR, SG, TH, TW, US]
+  introduced: []
+  records: 806
+  gbif_key: 2370101
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -182,20 +192,24 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with revised
-    classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
+  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with
+    revised classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
 - kind: literature
   text: 'Stauffer 2008. Three new species of cichlid fishes (Teleostei: Cichlidae) from Lake Apoyo, Nicaragua. Proceedings
     of the Biological Society of Washington 121(1): 117–129. doi:10.2988/06-37.1'
 - kind: literature
-  text: 'Geiger 2010. Description of two new species of the Midas cichlid complex (Teleostei: Cichlidae) from Lake Apoyo,
-    Nicaragua. Proceedings of the Biological Society of Washington 123(2): 159–173. doi:10.2988/09-20.1'
+  text: 'Geiger 2010. Description of two new species of the Midas cichlid complex (Teleostei: Cichlidae) from Lake
+    Apoyo, Nicaragua. Proceedings of the Biological Society of Washington 123(2): 159–173. doi:10.2988/09-20.1'
 - kind: database
-  text: Catalogue of Life, latest release — Amphilophus Agassiz, 1859 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Amphilophus Agassiz, 1859 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTXGM
 - kind: encyclopedia
   text: Wikipedia contributors. “Amphilophus”. English Wikipedia, revision 1359475503.
   url: https://en.wikipedia.org/w/index.php?title=Amphilophus&oldid=1359475503
+- kind: database
+  text: GBIF.org — occurrence records of Amphilophus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370101
 curation:
   status: draft
   origin: ai-draft

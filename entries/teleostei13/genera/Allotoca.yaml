@@ -68,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MX]
+  introduced: []
+  records: 8
+  gbif_key: 2347648
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -122,14 +132,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Corona-Santiago, D.K. 2015. Evolutionary History of the Live-Bearing Endemic Allotoca diazi Species Complex (Actinopterygii,
-    Goodeinae): Evidence of Founder Effect Events in the Mexican Pre-Hispanic Period. PLOS ONE 10(5). doi:10.1371/journal.pone.0124138'
+  text: 'Corona-Santiago, D.K. 2015. Evolutionary History of the Live-Bearing Endemic Allotoca diazi Species Complex
+    (Actinopterygii, Goodeinae): Evidence of Founder Effect Events in the Mexican Pre-Hispanic Period. PLOS ONE
+    10(5). doi:10.1371/journal.pone.0124138'
 - kind: database
-  text: Catalogue of Life, latest release — Allotoca Hubbs & Turner, 1939 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Allotoca Hubbs & Turner, 1939 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTXMT
 - kind: encyclopedia
   text: Wikipedia contributors. “Allotoca”. English Wikipedia, revision 1367721583.
   url: https://en.wikipedia.org/w/index.php?title=Allotoca&oldid=1367721583
+- kind: database
+  text: GBIF.org — occurrence records of Allotoca per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347648
 curation:
   status: draft
   origin: ai-draft

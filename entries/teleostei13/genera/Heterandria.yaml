@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [US]
+  introduced: []
+  records: 1280
+  gbif_key: 2349551
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -56,14 +66,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'John D. Mceachran & Thomas J. Dewitt 2008. A new livebearing fish, ''''Heterandria tuxtlaensis'''', from Lake Catemaco,
-    Veracruz, Mexico (Cyprinodontiformes: Poeciliidae). Zootaxa 1824: 45–54. doi:10.11646/zootaxa.1824.1.5'
+  text: 'John D. Mceachran & Thomas J. Dewitt 2008. A new livebearing fish, ''''Heterandria tuxtlaensis'''', from
+    Lake Catemaco, Veracruz, Mexico (Cyprinodontiformes: Poeciliidae). Zootaxa 1824: 45–54. doi:10.11646/zootaxa.1824.1.5'
 - kind: database
-  text: Catalogue of Life, latest release — Heterandria Agassiz, 1853 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Heterandria Agassiz, 1853 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVBQ8
 - kind: encyclopedia
   text: Wikipedia contributors. “Heterandria”. English Wikipedia, revision 1387533964.
   url: https://en.wikipedia.org/w/index.php?title=Heterandria&oldid=1387533964
+- kind: database
+  text: GBIF.org — occurrence records of Heterandria per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349551
 curation:
   status: draft
   origin: ai-draft

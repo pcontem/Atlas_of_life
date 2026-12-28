@@ -86,6 +86,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [GT, MX]
+  introduced: []
+  records: 49
+  gbif_key: 2347749
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -152,15 +162,19 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Morcillo, F. 2015. Phylogenetic relationships and evolutionary history of the Mesoamerican endemic freshwater fish
-    family Profundulidae (Cyprinodontiformes: Actinopterygii). Molecular Phylogenetics and Evolution 94(Part. A): 242–251.
-    doi:10.1016/j.ympev.2015.09.002'
+  text: 'Morcillo, F. 2015. Phylogenetic relationships and evolutionary history of the Mesoamerican endemic freshwater
+    fish family Profundulidae (Cyprinodontiformes: Actinopterygii). Molecular Phylogenetics and Evolution 94(Part.
+    A): 242–251. doi:10.1016/j.ympev.2015.09.002'
 - kind: database
-  text: Catalogue of Life, latest release — Profundulus Hubbs, 1924 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Profundulus Hubbs, 1924 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVP3C
 - kind: encyclopedia
   text: Wikipedia contributors. “Profundulus”. English Wikipedia, revision 1386254926.
   url: https://en.wikipedia.org/w/index.php?title=Profundulus&oldid=1386254926
+- kind: database
+  text: GBIF.org — occurrence records of Profundulus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347749
 curation:
   status: draft
   origin: ai-draft

@@ -60,28 +60,24 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Cuneo
-  - Emilia-Romagna
-  - Piedmont
-  - Tuscany
+  regions: [Cuneo, Emilia-Romagna, Piedmont, Tuscany]
   interval: Late Miocene
   occurrences: 26
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id:
+  - unnamed-alba-italy
+  - unnamed-cherasco-italy
+  - unnamed-orciano-pisano-italy
+  - unnamed-verduno-tanaro-river-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
-  - Rhodes
+  regions: [Crete, Rhodes]
   interval: Messinian–Gelasian
   occurrences: 3
-  ma:
-  - 1.8
-  - 7.246
+  ma: [1.8, 7.246]
+  id: [unnamed-kritika-north-greece, unnamed-voukolies-greece]
 - formation: Sorbas
   group: ''
   members: []
@@ -89,9 +85,8 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 2
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: sorbas-spain
 - formation: Yesares
   group: ''
   members: []
@@ -99,31 +94,36 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: yesares-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: Armenia
-  regions:
-  - Kotayk
+  regions: [Kotayk]
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: unnamed-hrazdan-1-armenia
 - formation: Colombacci
   group: ''
   members: []
   country: Italy
-  regions:
-  - Ravenna
+  regions: [Ravenna]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: colombacci-italy
+distribution:
+  summary: ''
+  countries: [AE, EG, ES, FR, GR, HR, IL, IQ, IT, OM, QA, SA, SI, YE]
+  introduced: []
+  records: 1907
+  gbif_key: 2348038
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -178,12 +178,13 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'S. Colombero, C. Angelone, E. Bonelli, G. Carnevale, O. Cavallo, M. Delfino, P. Giuntelli, P. Mazza, G. Pavia, M.
-    Pavia, and G. Repetto. 2014. The upper Messinian assemblages of fossil vertebrate remains of Verduno (NW Italy): Another
-    brick for a latest Miocene bridge acress the Mediterranean. Neues Jahrbuch für Geologie und Paläontologie 272(3):287-234'
+  text: 'S. Colombero, C. Angelone, E. Bonelli, G. Carnevale, O. Cavallo, M. Delfino, P. Giuntelli, P. Mazza, G.
+    Pavia, M. Pavia, and G. Repetto. 2014. The upper Messinian assemblages of fossil vertebrate remains of Verduno
+    (NW Italy): Another brick for a latest Miocene bridge acress the Mediterranean. Neues Jahrbuch für Geologie
+    und Paläontologie 272(3):287-234'
 - kind: literature
-  text: 'Jörg Freyhof 2020. A proposal for a new generic structure of the killifish family Aphaniidae, with the description
-    of ''''Aphaniops teimorii'''' (Teleostei: Cyprinodontiformes). Zootaxa 4810(3): 421–451. doi:10.11646/zootaxa.4810.3.2'
+  text: 'Jörg Freyhof 2020. A proposal for a new generic structure of the killifish family Aphaniidae, with the
+    description of ''''Aphaniops teimorii'''' (Teleostei: Cyprinodontiformes). Zootaxa 4810(3): 421–451. doi:10.11646/zootaxa.4810.3.2'
 - kind: literature
   text: 'Reichenbacher, Bettina; Kowalke, Thorsten 2009. Neogene and present-day zoogeography of killifishes (''''Aphanius''''
     and ''''Aphanolebias'''') in the Mediterranean and Paratethys areas. Palaeogeography, Palaeoclimatology, Palaeoecology
@@ -197,6 +198,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aphanius”. English Wikipedia, revision 1291890972.
   url: https://en.wikipedia.org/w/index.php?title=Aphanius&oldid=1291890972
+- kind: database
+  text: GBIF.org — occurrence records of Aphanius per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2348038
 curation:
   status: draft
   origin: ai-draft

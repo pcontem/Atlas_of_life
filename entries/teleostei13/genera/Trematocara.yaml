@@ -74,6 +74,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CD]
+  introduced: []
+  records: 10
+  gbif_key: 2371062
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -106,16 +116,16 @@ images:
   height: 774
   review: unreviewed
 - kind: photo
-  file: Gnathochromis permaxillaris (top), Trematocara unimaculatum (middle), Xenotilapia sima (bottom) - Royal Museum for
-    Central Africa - DSC06855.JPG
+  file: Gnathochromis permaxillaris (top), Trematocara unimaculatum (middle), Xenotilapia sima (bottom) - Royal
+    Museum for Central Africa - DSC06855.JPG
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gnathochromis_permaxillaris_%28top%29%2C_Trematocara_unimaculatum_%28middle%29%2C_Xenotilapia_sima_%28bottom%29_-_Royal_Museum_for_Central_Africa_-_DSC06855.JPG/960px-Gnathochromis_permaxillaris_%28top%29%2C_Trematocara_unimaculatum_%28middle%29%2C_Xenotilapia_sima_%28bottom%29_-_Royal_Museum_for_Central_Africa_-_DSC06855.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Gnathochromis_permaxillaris_(top),_Trematocara_unimaculatum_(middle),_Xenotilapia_sima_(bottom)_-_Royal_Museum_for_Central_Africa_-_DSC06855.JPG
   artist: Daderot
   license: CC0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
   date: '2013-10-13'
-  caption: Gnathochromis permaxillaris (top), Trematocara unimaculatum (middle), Xenotilapia sima (bottom) - Royal Museum
-    for Central Africa - DSC06855
+  caption: Gnathochromis permaxillaris (top), Trematocara unimaculatum (middle), Xenotilapia sima (bottom) - Royal
+    Museum for Central Africa - DSC06855
   width: 3648
   height: 4174
   review: unreviewed
@@ -130,11 +140,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Trematocara Boulenger, 1899 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Trematocara Boulenger, 1899 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWHG
 - kind: encyclopedia
   text: Wikipedia contributors. “Trematocara”. English Wikipedia, revision 1367803601.
   url: https://en.wikipedia.org/w/index.php?title=Trematocara&oldid=1367803601
+- kind: database
+  text: GBIF.org — occurrence records of Trematocara per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371062
 curation:
   status: draft
   origin: ai-draft

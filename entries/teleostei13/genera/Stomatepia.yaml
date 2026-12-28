@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2370015
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -104,19 +114,23 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Martin, Christopher H.; Cutler, Joseph S.; Friel, John P.; Dening Touokong, Cyrille; Coop, Graham; Wainwright, Peter
-    C. 2015. Complex histories of repeated gene flow in Cameroon crater lake cichlids cast doubt on one of the clearest examples
-    of sympatric speciation. Evolution 69(6): 1406–1422. doi:10.1111/evo.12674'
+  text: 'Martin, Christopher H.; Cutler, Joseph S.; Friel, John P.; Dening Touokong, Cyrille; Coop, Graham; Wainwright,
+    Peter C. 2015. Complex histories of repeated gene flow in Cameroon crater lake cichlids cast doubt on one of
+    the clearest examples of sympatric speciation. Evolution 69(6): 1406–1422. doi:10.1111/evo.12674'
 - kind: literature
-  text: 'Musilová, Zuzana; Indermaur, Adrian; Nyom, Arnold Roger Bitja; Tropek, Robert; Martin, Christopher; Schliewen, Ulrich
-    K. 2014. Persistence of Stomatepia mongo, an Endemic Cichlid Fish of the Barombi Mbo Crater Lake, Southwestern Cameroon,
-    with Notes on Its Life History and Behavior. Copeia 2014(3): 556–560. doi:10.1643/CI-14-021'
+  text: 'Musilová, Zuzana; Indermaur, Adrian; Nyom, Arnold Roger Bitja; Tropek, Robert; Martin, Christopher; Schliewen,
+    Ulrich K. 2014. Persistence of Stomatepia mongo, an Endemic Cichlid Fish of the Barombi Mbo Crater Lake, Southwestern
+    Cameroon, with Notes on Its Life History and Behavior. Copeia 2014(3): 556–560. doi:10.1643/CI-14-021'
 - kind: database
-  text: Catalogue of Life, latest release — Stomatepia Trewavas, 1962 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Stomatepia Trewavas, 1962 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVTTF
 - kind: encyclopedia
   text: Wikipedia contributors. “Stomatepia”. English Wikipedia, revision 1382750186.
   url: https://en.wikipedia.org/w/index.php?title=Stomatepia&oldid=1382750186
+- kind: database
+  text: GBIF.org — occurrence records of Stomatepia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370015
 curation:
   status: draft
   origin: ai-draft

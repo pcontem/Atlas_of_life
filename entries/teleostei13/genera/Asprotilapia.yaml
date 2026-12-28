@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Slender Lake Tanganyika cichlid that grazes algae from rocks with a downturned mouth.
 extant: true
 size:
-  length_m:
-  - 0.11
-  - 0.11
+  length_m: [0.11, 0.11]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -22,6 +20,14 @@ age:
   note: Age from living genus without fossil record in PBDB.
 species: []
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-28
+  note: 'Not mapped: GBIF treats it as doubtful.'
 fossil_material:
   holotype: ''
   material: ''
@@ -40,7 +46,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Asprotilapia Boulenger, 1901 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Asprotilapia Boulenger, 1901 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/D59JJ
 - kind: encyclopedia
   text: Wikipedia contributors. “Asprotilapia leptura”. English Wikipedia, revision 1345139546.

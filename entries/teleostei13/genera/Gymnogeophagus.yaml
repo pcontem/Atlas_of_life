@@ -148,16 +148,23 @@ species:
 formations:
 - formation: Lumbrera
   group: Salta
-  members:
-  - Faja Verde II
+  members: [Faja Verde II]
   country: Argentina
-  regions:
-  - Salta
+  regions: [Salta]
   interval: Ypresian–Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 56.0
+  ma: [41.03, 56.0]
+  id: lumbrera-argentina
+distribution:
+  summary: ''
+  countries: [AR, BR, UY]
+  introduced: []
+  records: 620
+  gbif_key: 2371112
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -188,30 +195,34 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'M. C. Malabarba, L. R. Malabarba, and C. Del Papa. 2010. Gymnogeophagus eocenicus, n. sp. (Perciformes: Cichlidae),
-    an Eocene Cichlid from the Lumbrera Formation in Argentina. Journal of Vertebrate Paleontology 30(2):341-350'
+  text: 'M. C. Malabarba, L. R. Malabarba, and C. Del Papa. 2010. Gymnogeophagus eocenicus, n. sp. (Perciformes:
+    Cichlidae), an Eocene Cichlid from the Lumbrera Formation in Argentina. Journal of Vertebrate Paleontology 30(2):341-350'
 - kind: literature
-  text: 'Malabarba, L.R. 2015. Descriptions of five new species of the Neotropical cichlid genus ''''Gymnogeophagus'''' Miranda
-    Ribeiro, 1918 (Teleostei: Cichliformes) from the rio Uruguay drainage. Neotropical Ichthyology 13(4): 637–662. doi:10.1590/1982-0224-20140188'
+  text: 'Malabarba, L.R. 2015. Descriptions of five new species of the Neotropical cichlid genus ''''Gymnogeophagus''''
+    Miranda Ribeiro, 1918 (Teleostei: Cichliformes) from the rio Uruguay drainage. Neotropical Ichthyology 13(4):
+    637–662. doi:10.1590/1982-0224-20140188'
 - kind: literature
-  text: 'Alonso, F. 2019. Description of A New Species of the Neotropical Cichlid Genus ''''Gymnogeophagus'''' Miranda Ribeiro,
-    1918 (Teleostei: Cichliformes) from the Middle Paraná Basin, Misiones, Argentina. PLOS ONE 14(2). doi:10.1371/journal.pone.0210166'
+  text: 'Alonso, F. 2019. Description of A New Species of the Neotropical Cichlid Genus ''''Gymnogeophagus'''' Miranda
+    Ribeiro, 1918 (Teleostei: Cichliformes) from the Middle Paraná Basin, Misiones, Argentina. PLOS ONE 14(2). doi:10.1371/journal.pone.0210166'
 - kind: literature
   text: 'Loureiro, M. 2016. A new species of ''''Gymnogeophagus'''' Miranda Ribeiro from Uruguay (Teleostei: Cichliformes).
     Neotropical Ichthyology 14(1). doi:10.1590/1982-0224-20150082'
 - kind: literature
-  text: 'González-Bergonzoni, I. 2009. A new species of ''''Gymnogeophagus'''' from the río Negro and río Tacuarí basins,
-    Uruguay (Teleostei: Perciformes). Neotropical Ichthyology 7(1): 19–24. doi:10.1590/s1679-62252009000100003'
+  text: 'González-Bergonzoni, I. 2009. A new species of ''''Gymnogeophagus'''' from the río Negro and río Tacuarí
+    basins, Uruguay (Teleostei: Perciformes). Neotropical Ichthyology 7(1): 19–24. doi:10.1590/s1679-62252009000100003'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gymnogeophagus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gymnogeophagus
 - kind: database
-  text: Catalogue of Life, latest release — Gymnogeophagus Miranda Ribeiro, 1918 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Gymnogeophagus Miranda Ribeiro, 1918 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVB5J
 - kind: encyclopedia
   text: Wikipedia contributors. “Gymnogeophagus”. English Wikipedia, revision 1366721362.
   url: https://en.wikipedia.org/w/index.php?title=Gymnogeophagus&oldid=1366721362
+- kind: database
+  text: GBIF.org — occurrence records of Gymnogeophagus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371112
 curation:
   status: draft
   origin: ai-draft

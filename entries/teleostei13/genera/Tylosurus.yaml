@@ -90,24 +90,90 @@ formations:
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Mikulov
+  regions: [Mikulov]
   interval: Badenian
   occurrences: 1
-  ma:
-  - 12.8
-  - 13.82
+  ma: [12.8, 13.82]
+  id: hrusky-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions:
-  - Styria
+  regions: [Styria]
   interval: Badenian
   occurrences: 1
-  ma:
-  - 12.8
-  - 13.82
+  ma: [12.8, 13.82]
+  id: unnamed-wetzelsdorf-austria
+distribution:
+  summary: ''
+  countries:
+  - AE
+  - AG
+  - AS
+  - AU
+  - AW
+  - BL
+  - BQ
+  - BR
+  - BS
+  - BZ
+  - CO
+  - CR
+  - CU
+  - CW
+  - CX
+  - DO
+  - EG
+  - ES
+  - FJ
+  - GF
+  - GP
+  - HN
+  - ID
+  - IL
+  - IN
+  - JM
+  - JP
+  - KE
+  - KY
+  - MF
+  - MG
+  - MP
+  - MQ
+  - MR
+  - MU
+  - MV
+  - MX
+  - MY
+  - MZ
+  - NC
+  - PA
+  - PF
+  - PH
+  - PR
+  - RE
+  - SA
+  - SB
+  - SC
+  - SG
+  - SN
+  - TC
+  - TH
+  - TW
+  - TZ
+  - UM
+  - US
+  - VI
+  - VU
+  - WF
+  - ZA
+  introduced: []
+  records: 7653
+  gbif_key: 2369225
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -123,7 +189,8 @@ images:
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   date: '2024-12-18'
-  caption: Agujón lisero oriental (Tylosurus fodiator), Cabo San Lucas, Baja California, México, 2024-12-18, DD 103
+  caption: Agujón lisero oriental (Tylosurus fodiator), Cabo San Lucas, Baja California, México, 2024-12-18, DD
+    103
   width: 8688
   height: 5792
   review: unreviewed
@@ -174,9 +241,9 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: G. A. Frost. 1926. LX.— A comparative study of the otoliths of the Neopterygian fishes (continued).— Orders Haplomi,
-    Heteromi, Iniomi, Lyomeri, Hypostomides, Salmopercæ, Synentognathi, Microcyprini, Solenichthyes. Annals and Magazine of
-    Natural History 18(107):465-482
+  text: G. A. Frost. 1926. LX.— A comparative study of the otoliths of the Neopterygian fishes (continued).— Orders
+    Haplomi, Heteromi, Iniomi, Lyomeri, Hypostomides, Salmopercæ, Synentognathi, Microcyprini, Solenichthyes. Annals
+    and Magazine of Natural History 18(107):465-482
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tylosurus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tylosurus
@@ -186,6 +253,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Tylosurus”. English Wikipedia, revision 1379991030.
   url: https://en.wikipedia.org/w/index.php?title=Tylosurus&oldid=1379991030
+- kind: database
+  text: GBIF.org — occurrence records of Tylosurus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369225
 curation:
   status: draft
   origin: ai-draft

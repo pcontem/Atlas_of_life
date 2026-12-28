@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BW, CO, CR, EC, FR, GT, JP, MR, MX, NI, PA, SV, US]
+  introduced: []
+  records: 636
+  gbif_key: 2368726
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -77,11 +87,15 @@ images:
   review: unreviewed
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Oxyporhamphus Gill, 1864 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Oxyporhamphus Gill, 1864 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVM6L
 - kind: encyclopedia
   text: Wikipedia contributors. “Oxyporhamphus”. English Wikipedia, revision 1372533125.
   url: https://en.wikipedia.org/w/index.php?title=Oxyporhamphus&oldid=1372533125
+- kind: database
+  text: GBIF.org — occurrence records of Oxyporhamphus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2368726
 curation:
   status: draft
   origin: ai-draft

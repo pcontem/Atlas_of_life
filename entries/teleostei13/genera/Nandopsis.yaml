@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CU, DO, HT]
+  introduced: []
+  records: 35
+  gbif_key: 2370527
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -104,15 +114,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Říčan, Oldřich; Piálek, Lubomír; Zardoya, Rafael; Doadrio, Ignacio; Zrzavy, Jan 2013. Biogeography of the Mesoamerican
-    Cichlidae (Teleostei: Heroini): Colonization through the GAARlandia land bridge and early diversification. Journal of
-    Biogeography 40(3): 579–593. doi:10.1111/jbi.12023'
+  text: 'Říčan, Oldřich; Piálek, Lubomír; Zardoya, Rafael; Doadrio, Ignacio; Zrzavy, Jan 2013. Biogeography of the
+    Mesoamerican Cichlidae (Teleostei: Heroini): Colonization through the GAARlandia land bridge and early diversification.
+    Journal of Biogeography 40(3): 579–593. doi:10.1111/jbi.12023'
 - kind: database
   text: Catalogue of Life, latest release — Nandopsis Gill, 1862 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV5ZC
 - kind: encyclopedia
   text: Wikipedia contributors. “Nandopsis”. English Wikipedia, revision 1367802704.
   url: https://en.wikipedia.org/w/index.php?title=Nandopsis&oldid=1367802704
+- kind: database
+  text: GBIF.org — occurrence records of Nandopsis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370527
 curation:
   status: draft
   origin: ai-draft

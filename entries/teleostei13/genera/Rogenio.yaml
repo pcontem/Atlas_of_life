@@ -35,13 +35,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: monterey-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -60,8 +58,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. S. Jordan. 1907. The fossil fishes of California, with supplementary notes on other species of extinct fishes.
-    University of California Publications, Bulletin of the Department of Geology 5(7):95-144
+  text: D. S. Jordan. 1907. The fossil fishes of California, with supplementary notes on other species of extinct
+    fishes. University of California Publications, Bulletin of the Department of Geology 5(7):95-144
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rogenio (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rogenio

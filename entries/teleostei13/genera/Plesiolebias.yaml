@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Tiny annual killifishes of central Brazil and the Paraguay basin.
 extant: true
 size:
-  length_m:
-  - 0.05
-  - 0.05
+  length_m: [0.05, 0.05]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -70,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 24
+  gbif_key: 2349273
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -100,14 +108,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Costa, W.J.E.M. 2007. Taxonomy of the plesiolebiasine killifish genera Pituna, Plesiolebias and Maratecoara (Teleostei:
-    Cyprinodontiformes: Rivulidae), with descriptions of nine new species. Zootaxa 1410: 1–41. doi:10.11646/zootaxa.1410.1.1'
+  text: 'Costa, W.J.E.M. 2007. Taxonomy of the plesiolebiasine killifish genera Pituna, Plesiolebias and Maratecoara
+    (Teleostei: Cyprinodontiformes: Rivulidae), with descriptions of nine new species. Zootaxa 1410: 1–41. doi:10.11646/zootaxa.1410.1.1'
 - kind: database
-  text: Catalogue of Life, latest release — Plesiolebias Costa, 1989 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Plesiolebias Costa, 1989 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVN8N
 - kind: encyclopedia
   text: Wikipedia contributors. “Plesiolebias”. English Wikipedia, revision 1362638114.
   url: https://en.wikipedia.org/w/index.php?title=Plesiolebias&oldid=1362638114
+- kind: database
+  text: GBIF.org — occurrence records of Plesiolebias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349273
 curation:
   status: draft
   origin: ai-draft

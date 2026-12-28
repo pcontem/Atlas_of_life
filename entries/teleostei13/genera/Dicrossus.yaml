@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, CO, VE]
+  introduced: []
+  records: 96
+  gbif_key: 3240847
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -104,18 +114,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Römer, U. 2010. Description of ''''Dicrossus foirni'''' sp. n. and ''''Dicrossus warzeli'''' sp. n. (Teleostei: Perciformes:
-    Cichlidae), two new cichlid species from the Rio Negro and the Rio Tapajos, Amazon drainage, Brazil. Vertebrate Zoology
-    60(2): 123–138. doi:10.3897/vz.60.e30998'
+  text: 'Römer, U. 2010. Description of ''''Dicrossus foirni'''' sp. n. and ''''Dicrossus warzeli'''' sp. n. (Teleostei:
+    Perciformes: Cichlidae), two new cichlid species from the Rio Negro and the Rio Tapajos, Amazon drainage, Brazil.
+    Vertebrate Zoology 60(2): 123–138. doi:10.3897/vz.60.e30998'
 - kind: literature
   text: 'Schindler, I. 2008. ''''Dicrossus gladicauda'''' sp. n. - a new species of crenicarine dwarf cichlids (Teleostei:
     Perciformes: Cichlidae) from Colombia, South-America. Vertebrate Zoology 58(1): 67–73. doi:10.3897/vz.58.e30909'
 - kind: database
-  text: Catalogue of Life, latest release — Dicrossus Steindachner, 1875 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Dicrossus Steindachner, 1875 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV737
 - kind: encyclopedia
   text: Wikipedia contributors. “Dicrossus”. English Wikipedia, revision 1285382745.
   url: https://en.wikipedia.org/w/index.php?title=Dicrossus&oldid=1285382745
+- kind: database
+  text: GBIF.org — occurrence records of Dicrossus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/3240847
 curation:
   status: draft
   origin: ai-draft

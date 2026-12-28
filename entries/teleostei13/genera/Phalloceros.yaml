@@ -170,6 +170,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, AU, BR]
+  introduced: []
+  records: 1916
+  gbif_key: 2350096
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -212,14 +222,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Paulo Henrique Franco Lucinda 2005. Systematics of the subfamily Poeciliinae Bonaparte (Cyprinodontiformes: Poeciliidae),
-    with an emphasis on the tribe Cnesterodontini Hubbs. Neotropical Ichthyology 3(1): 1–60. doi:10.1590/S1679-62252005000100001'
+  text: 'Paulo Henrique Franco Lucinda 2005. Systematics of the subfamily Poeciliinae Bonaparte (Cyprinodontiformes:
+    Poeciliidae), with an emphasis on the tribe Cnesterodontini Hubbs. Neotropical Ichthyology 3(1): 1–60. doi:10.1590/S1679-62252005000100001'
 - kind: database
-  text: Catalogue of Life, latest release — Phalloceros Eigenmann, 1907 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Phalloceros Eigenmann, 1907 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVP96
 - kind: encyclopedia
   text: Wikipedia contributors. “Phalloceros”. English Wikipedia, revision 1379859078.
   url: https://en.wikipedia.org/w/index.php?title=Phalloceros&oldid=1379859078
+- kind: database
+  text: GBIF.org — occurrence records of Phalloceros per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2350096
 curation:
   status: draft
   origin: ai-draft

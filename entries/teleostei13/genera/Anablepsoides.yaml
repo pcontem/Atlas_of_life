@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Rivulines of the Amazon, Guianas and Caribbean region, separated from Rivulus.
 extant: true
 size:
-  length_m:
-  - 0.15
-  - 0.15
+  length_m: [0.15, 0.15]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -382,6 +380,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, CO, EC, GF, MQ, PE, SR, TT, VE]
+  introduced: []
+  records: 808
+  gbif_key: 4839887
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -448,17 +456,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Costa, W.J.E.M. 2013. Five new species of the killifish genus ''''Anablepsoides'''' from the Brazilian Amazon (Cyprinodontiformes:
-    Rivulidae). Vertebrate Zoology 63(3): 283–293. doi:10.3897/vz.63.e31446'
+  text: 'Costa, W.J.E.M. 2013. Five new species of the killifish genus ''''Anablepsoides'''' from the Brazilian
+    Amazon (Cyprinodontiformes: Rivulidae). Vertebrate Zoology 63(3): 283–293. doi:10.3897/vz.63.e31446'
 - kind: literature
-  text: 'Valdesalici, S. 2013. ''''Anablepsoides lineasoppilatae'''', a new killifish (Teleostei: Rivulidae) from south-eastern
-    Peru. Vertebrate Zoology 63(3): 295–300. doi:10.3897/vz.63.e31449'
+  text: 'Valdesalici, S. 2013. ''''Anablepsoides lineasoppilatae'''', a new killifish (Teleostei: Rivulidae) from
+    south-eastern Peru. Vertebrate Zoology 63(3): 295–300. doi:10.3897/vz.63.e31449'
 - kind: database
-  text: Catalogue of Life, latest release — Anablepsoides Huber, 1992 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Anablepsoides Huber, 1992 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTY3D
 - kind: encyclopedia
   text: Wikipedia contributors. “Anablepsoides”. English Wikipedia, revision 1366346142.
   url: https://en.wikipedia.org/w/index.php?title=Anablepsoides&oldid=1366346142
+- kind: database
+  text: GBIF.org — occurrence records of Anablepsoides per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/4839887
 curation:
   status: draft
   origin: ai-draft

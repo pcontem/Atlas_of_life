@@ -300,58 +300,60 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Calabrian
   occurrences: 4
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: bermont-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - California
-  - Georgia
+  regions: [California, Georgia]
   interval: Tertiary–Late Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 66.0
+  ma: [0.0117, 66.0]
+  id:
+  - unnamed-furnace-creek-united-states
+  - unnamed-isle-of-hope-united-states
+  - unnamed-red-mountain-united-states
 - formation: Ogallala
   group: ''
   members: []
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Clarendonian–Hemphillian
   occurrences: 2
-  ma:
-  - 4.7
-  - 12.5
+  ma: [4.7, 12.5]
+  id: ogallala-united-states
 - formation: Fort Thompson
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
+  id: fort-thompson-united-states
 - formation: Titus Canyon
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: titus-canyon-united-states
+distribution:
+  summary: ''
+  countries: [CA, ES, US]
+  introduced: []
+  records: 58433
+  gbif_key: 2347676
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -406,35 +408,42 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: C. W. Hibbard and D. H. Dunkle. 1942. A New Species of Cyprinidontid Fish from the Middle Pliocene of Kansas. Kansas
-    Geological Survey Bulletin 41(7)
+  text: C. W. Hibbard and D. H. Dunkle. 1942. A New Species of Cyprinidontid Fish from the Middle Pliocene of Kansas.
+    Kansas Geological Survey Bulletin 41(7)
 - kind: literature
-  text: 'Burnett, Karen G.; Bain, Lisa J.; Baldwin, William S.; Callard, Gloria V.; Cohen, Sarah; Di Giulio, Richard T.; Evans,
-    David H.; Gómez-Chiarri, Marta; Hahn, Mark E.; Hoover, Cindi A.; Karchner, Sibel I. 2007. Fundulus as the premier teleost
-    model in environmental biology: Opportunities for new insights using genomics. Comparative Biochemistry and Physiology
-    Part D: Genomics and Proteomics 2(4): 257–286. doi:10.1016/j.cbd.2007.09.001'
+  text: 'Burnett, Karen G.; Bain, Lisa J.; Baldwin, William S.; Callard, Gloria V.; Cohen, Sarah; Di Giulio, Richard
+    T.; Evans, David H.; Gómez-Chiarri, Marta; Hahn, Mark E.; Hoover, Cindi A.; Karchner, Sibel I. 2007. Fundulus
+    as the premier teleost model in environmental biology: Opportunities for new insights using genomics. Comparative
+    Biochemistry and Physiology Part D: Genomics and Proteomics 2(4): 257–286. doi:10.1016/j.cbd.2007.09.001'
 - kind: literature
-  text: Johnson, Lisa K.; Sahasrabudhe, Ruta; Gill, James Anthony; Roach, Jennifer L.; Froenicke, Lutz; Brown, C. Titus; Whitehead,
-    Andrew 2020. Draft genome assemblies using sequencing reads from Oxford Nanopore Technology and Illumina platforms for
-    four species of North American Fundulus killifish. GigaScience 9(6). doi:10.1093/gigascience/giaa067
+  text: Johnson, Lisa K.; Sahasrabudhe, Ruta; Gill, James Anthony; Roach, Jennifer L.; Froenicke, Lutz; Brown, C.
+    Titus; Whitehead, Andrew 2020. Draft genome assemblies using sequencing reads from Oxford Nanopore Technology
+    and Illumina platforms for four species of North American Fundulus killifish. GigaScience 9(6). doi:10.1093/gigascience/giaa067
 - kind: literature
-  text: 'Ghedotti, Michael J.; Davis, Matthew P. 2017. The taxonomic placement of three fossil Fundulus species and the timing
-    of divergence within the North American topminnows (Teleostei: Fundulidae). Zootaxa 4250(6): 577–586. doi:10.11646/zootaxa.4250.6.5'
+  text: 'Ghedotti, Michael J.; Davis, Matthew P. 2017. The taxonomic placement of three fossil Fundulus species
+    and the timing of divergence within the North American topminnows (Teleostei: Fundulidae). Zootaxa 4250(6):
+    577–586. doi:10.11646/zootaxa.4250.6.5'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Fundulus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fundulus
 - kind: database
-  text: Catalogue of Life, latest release — Fundulus Lacepède, 1803 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Fundulus Lacepède, 1803 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVD7C
 - kind: encyclopedia
   text: Wikipedia contributors. “Fundulus”. English Wikipedia, revision 1367726045.
   url: https://en.wikipedia.org/w/index.php?title=Fundulus&oldid=1367726045
+- kind: database
+  text: GBIF.org — occurrence records of Fundulus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347676
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
+  - Fundulus eulepis comes from beds that PBDB dates only as Tertiary (66 to 2.58 Ma); find the real age of the
+    Furnace Creek beds.
   - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

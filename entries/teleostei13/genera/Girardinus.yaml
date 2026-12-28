@@ -62,6 +62,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CU]
+  introduced: []
+  records: 8
+  gbif_key: 2350344
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -116,8 +126,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Hrbek, Tomas; Seckinger, Jens; Meyer, Axel 2007. A phylogenetic and biogeographic perspective on the evolution of
-    poeciliid fishes. Molecular Phylogenetics and Evolution 43(3): 986–998. doi:10.1016/j.ympev.2006.06.009'
+  text: 'Hrbek, Tomas; Seckinger, Jens; Meyer, Axel 2007. A phylogenetic and biogeographic perspective on the evolution
+    of poeciliid fishes. Molecular Phylogenetics and Evolution 43(3): 986–998. doi:10.1016/j.ympev.2006.06.009'
 - kind: literature
   text: 'Doadrio, Ignacio; Perea, Silvia; Alcaraz, Lourdes; Hernandez, Natividad 2009. Molecular phylogeny and biogeography
     of the Cuban genus Girardinus Poey, 1854 and relationships within the tribe Girardinini (Actinopterygii, Poeciliidae).
@@ -128,6 +138,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Girardinus”. English Wikipedia, revision 1370106292.
   url: https://en.wikipedia.org/w/index.php?title=Girardinus&oldid=1370106292
+- kind: database
+  text: GBIF.org — occurrence records of Girardinus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2350344
 curation:
   status: draft
   origin: ai-draft

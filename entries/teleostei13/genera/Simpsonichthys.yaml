@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1362835717.
 summary: Annual killifishes of the central Brazilian highlands.
 extant: true
 size:
-  length_m:
-  - 0.055
-  - 0.055
+  length_m: [0.055, 0.055]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -184,6 +182,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 11
+  gbif_key: 2349169
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -250,23 +258,27 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: Loureiro, M. 2018. Review of the family Rivulidae (Cyprinodontiformes, Aplocheiloidei) and a molecular and morphological
-    phylogeny of the annual fish genus Austrolebias Costa 1998. Neotropical Ichthyology 16(3). doi:10.1590/1982-0224-20180007
+  text: Loureiro, M. 2018. Review of the family Rivulidae (Cyprinodontiformes, Aplocheiloidei) and a molecular and
+    morphological phylogeny of the annual fish genus Austrolebias Costa 1998. Neotropical Ichthyology 16(3). doi:10.1590/1982-0224-20180007
 - kind: literature
-  text: 'Dalton Tavares Bressane Nielsen 2017. A new annual fish of the genus Simpsonichthys (Cyprinodontiformes: Cynolebiidae)
-    from the upper Rio Jequitinhonha basin, Brazil. Zootaxa 4263(1): 165–172. doi:10.11646/zootaxa.4263.1.8'
+  text: 'Dalton Tavares Bressane Nielsen 2017. A new annual fish of the genus Simpsonichthys (Cyprinodontiformes:
+    Cynolebiidae) from the upper Rio Jequitinhonha basin, Brazil. Zootaxa 4263(1): 165–172. doi:10.11646/zootaxa.4263.1.8'
 - kind: literature
   text: 'Costa, W.J.E.M. 2010. Historical biogeography of cynolebiasine annual killifishes inferred from dispersal–vicariance
     analysis. Journal of Biogeography 37(10): 1995–2004. doi:10.1111/j.1365-2699.2010.02339.x'
 - kind: literature
-  text: 'Costa, W.J.E.M. 2017. Molecular phylogeny and timing of diversification in South American Cynolebiini seasonal killifishes.
-    Mol Phylogenet Evol 116: 61–68. doi:10.1016/j.ympev.2017.07.020'
+  text: 'Costa, W.J.E.M. 2017. Molecular phylogeny and timing of diversification in South American Cynolebiini seasonal
+    killifishes. Mol Phylogenet Evol 116: 61–68. doi:10.1016/j.ympev.2017.07.020'
 - kind: database
-  text: Catalogue of Life, latest release — Simpsonichthys Carvalho, 1959 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Simpsonichthys Carvalho, 1959 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVT8X
 - kind: encyclopedia
   text: Wikipedia contributors. “Simpsonichthys”. English Wikipedia, revision 1362835717.
   url: https://en.wikipedia.org/w/index.php?title=Simpsonichthys&oldid=1362835717
+- kind: database
+  text: GBIF.org — occurrence records of Simpsonichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349169
 curation:
   status: draft
   origin: ai-draft

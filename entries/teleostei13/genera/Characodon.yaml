@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 4
+  gbif_key: 2347669
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -104,11 +114,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Characodon Günther, 1866 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Characodon Günther, 1866 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV52M
 - kind: encyclopedia
   text: Wikipedia contributors. “Characodon”. English Wikipedia, revision 1345029092.
   url: https://en.wikipedia.org/w/index.php?title=Characodon&oldid=1345029092
+- kind: database
+  text: GBIF.org — occurrence records of Characodon per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347669
 curation:
   status: draft
   origin: ai-draft

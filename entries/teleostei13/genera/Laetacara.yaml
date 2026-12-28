@@ -62,6 +62,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, CO, VE]
+  introduced: []
+  records: 179
+  gbif_key: 2370398
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -128,14 +138,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Ottoni, F.P. 2018. Update of diagnoses, information on distribution, species, and key for identification of Laetacara
-    species (Teleostei, Cichlidae, Cichlasomatini). Vertebrate Zoology 68(1): 47–63. doi:10.3897/vz.68.e32224'
+  text: 'Ottoni, F.P. 2018. Update of diagnoses, information on distribution, species, and key for identification
+    of Laetacara species (Teleostei, Cichlidae, Cichlasomatini). Vertebrate Zoology 68(1): 47–63. doi:10.3897/vz.68.e32224'
 - kind: database
-  text: Catalogue of Life, latest release — Laetacara Kullander, 1986 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Laetacara Kullander, 1986 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVGNZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Laetacara”. English Wikipedia, revision 1383489737.
   url: https://en.wikipedia.org/w/index.php?title=Laetacara&oldid=1383489737
+- kind: database
+  text: GBIF.org — occurrence records of Laetacara per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370398
 curation:
   status: draft
   origin: ai-draft

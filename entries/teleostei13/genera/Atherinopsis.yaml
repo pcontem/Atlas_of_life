@@ -30,24 +30,32 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: palos-verdes-sand-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Piacenzian
   occurrences: 2
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id:
+  - unnamed-carpinteria-asphalt-pit-united-states
+  - unnamed-signal-hill-united-states
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 1163
+  gbif_key: 2412223
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -114,16 +122,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Atherinopsis (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Atherinopsis
 - kind: database
-  text: Catalogue of Life, latest release — Atherinopsis Girard, 1854 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Atherinopsis Girard, 1854 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTYBM
 - kind: encyclopedia
   text: Wikipedia contributors. “Jack silverside”. English Wikipedia, revision 1393676846.
   url: https://en.wikipedia.org/w/index.php?title=Jack_silverside&oldid=1393676846
+- kind: database
+  text: GBIF.org — occurrence records of Atherinopsis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2412223
 curation:
   status: draft
   origin: ai-draft

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: A large genus of dwarf cichlids of South American leaf litter, with colourful males.
 extant: true
 size:
-  length_m:
-  - 0.08
-  - 0.08
+  length_m: [0.08, 0.08]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -586,6 +584,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, CO, GF, PE, PY, SR, VE]
+  introduced: []
+  records: 1448
+  gbif_key: 2371221
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -652,14 +660,19 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Römer, U. 2017. Description of a new maternal larvophilic mouth-brooding cichlid species, Apistogramma megastoma
-    sp. n. (Teleostei: Perciformes: Geophaginae), from Loreto, Peru. Vertebrate Zoology 467(2): 151–171. doi:10.3897/vz.67.e31580'
+  text: 'Römer, U. 2017. Description of a new maternal larvophilic mouth-brooding cichlid species, Apistogramma
+    megastoma sp. n. (Teleostei: Perciformes: Geophaginae), from Loreto, Peru. Vertebrate Zoology 467(2): 151–171.
+    doi:10.3897/vz.67.e31580'
 - kind: database
-  text: Catalogue of Life, latest release — Apistogramma Regan, 1913 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Apistogramma Regan, 1913 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTXTL
 - kind: encyclopedia
   text: Wikipedia contributors. “Apistogramma”. English Wikipedia, revision 1386254610.
   url: https://en.wikipedia.org/w/index.php?title=Apistogramma&oldid=1386254610
+- kind: database
+  text: GBIF.org — occurrence records of Apistogramma per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371221
 curation:
   status: draft
   origin: ai-draft

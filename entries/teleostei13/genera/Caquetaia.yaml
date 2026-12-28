@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CO]
+  introduced: []
+  records: 62141
+  gbif_key: 2371466
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -104,17 +114,20 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'C. P. Röpke 2014. Seasonal changes in the use of feeding resources by fish in stands of aquatic macrophytes in an
-    Amazonian floodplain, Brazil. Environmental Biology of Fishes 97(4): 401–414. doi:10.1007/s10641-013-0160-4'
+  text: 'C. P. Röpke 2014. Seasonal changes in the use of feeding resources by fish in stands of aquatic macrophytes
+    in an Amazonian floodplain, Brazil. Environmental Biology of Fishes 97(4): 401–414. doi:10.1007/s10641-013-0160-4'
 - kind: literature
-  text: 'T. B. Waltzek 2003. Functional Morphology of Extreme Jaw Protrusion in Neotropical Cichlids. Journal of Morphology
-    257(1): 96–106. doi:10.1002/jmor.10111'
+  text: 'T. B. Waltzek 2003. Functional Morphology of Extreme Jaw Protrusion in Neotropical Cichlids. Journal of
+    Morphology 257(1): 96–106. doi:10.1002/jmor.10111'
 - kind: database
   text: Catalogue of Life, latest release — Caquetaia Fowler, 1945 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV397
 - kind: encyclopedia
   text: Wikipedia contributors. “Caquetaia”. English Wikipedia, revision 1285382051.
   url: https://en.wikipedia.org/w/index.php?title=Caquetaia&oldid=1285382051
+- kind: database
+  text: GBIF.org — occurrence records of Caquetaia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371466
 curation:
   status: draft
   origin: ai-draft

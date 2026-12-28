@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1390610994.
 summary: Sailfin silversides of Lake Matano and nearby waters, a small radiation of its own.
 extant: true
 size:
-  length_m:
-  - 0.084
-  - 0.084
+  length_m: [0.084, 0.084]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -82,6 +80,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [ID]
+  introduced: []
+  records: 17
+  gbif_key: 2412060
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -112,11 +120,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Telmatherina Boulenger, 1897 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Telmatherina Boulenger, 1897 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVW8G
 - kind: encyclopedia
   text: Wikipedia contributors. “Telmatherina”. English Wikipedia, revision 1390610994.
   url: https://en.wikipedia.org/w/index.php?title=Telmatherina&oldid=1390610994
+- kind: database
+  text: GBIF.org — occurrence records of Telmatherina per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2412060
 curation:
   status: draft
   origin: ai-draft

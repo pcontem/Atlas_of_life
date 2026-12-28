@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Mouthbrooding tilapias of the Jordan and Damascus basins, one of them extinct.
 extant: true
 size:
-  length_m:
-  - 0.28
-  - 0.28
+  length_m: [0.28, 0.28]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -34,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [IL]
+  introduced: []
+  records: 24
+  gbif_key: 2370448
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -45,11 +53,11 @@ images:
   file: Cichlidae (10.3897-zse.96.55837) Figure 9 Tristramella simonis.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/6/62/Cichlidae_%2810.3897-zse.96.55837%29_Figure_9_Tristramella_simonis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Cichlidae_(10.3897-zse.96.55837)_Figure_9_Tristramella_simonis.jpg
-  artist: 'Bayçelebi E (2020) Distribution and diversity of fish from Seyhan, Ceyhan and Orontes river systems. Zoosystematics
-    and Evolution 96(2): 747-767. https://doi.org/10.3897/zse.96.55837 | permission = This file is licensed under the Creative
-    Commons Attribution 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix
-    – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to
-    the license, and ind'
+  artist: 'Bayçelebi E (2020) Distribution and diversity of fish from Seyhan, Ceyhan and Orontes river systems.
+    Zoosystematics and Evolution 96(2): 747-767. https://doi.org/10.3897/zse.96.55837 | permission = This file is
+    licensed under the Creative Commons Attribution 4.0 International license. You are free: to share – to copy,
+    distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution –
+    You must give appropriate credit, provide a link to the license, and ind'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-11-19'
@@ -92,23 +100,27 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Shapiro, J. 1997. The effect of the 1991/1992 winter upon the fishing industry of Lake Kinneret, Israel. Fisheries
-    Management and Ecology 4(3): 249–252. doi:10.1046/j.1365-2400.1997.00122.x'
+  text: 'Shapiro, J. 1997. The effect of the 1991/1992 winter upon the fishing industry of Lake Kinneret, Israel.
+    Fisheries Management and Ecology 4(3): 249–252. doi:10.1046/j.1365-2400.1997.00122.x'
 - kind: literature
-  text: 'Werner, N.Y. 2004. Swimming out of Africa: mitochondrial DNA evidence for late Pliocene dispersal of a cichlid from
-    Central Africa to the Levant. Biological Journal of the Linnean Society 82(1): 103–109. doi:10.1111/j.1095-8312.2004.00321.x'
+  text: 'Werner, N.Y. 2004. Swimming out of Africa: mitochondrial DNA evidence for late Pliocene dispersal of a
+    cichlid from Central Africa to the Levant. Biological Journal of the Linnean Society 82(1): 103–109. doi:10.1111/j.1095-8312.2004.00321.x'
 - kind: literature
-  text: 'Steinitz, H. 1960. The Cichlid fishes of the genus Tristramella Trewavas. Annals and Magazine of Natural History
-    27(3): 161–175. doi:10.1080/00222936008650912'
+  text: 'Steinitz, H. 1960. The Cichlid fishes of the genus Tristramella Trewavas. Annals and Magazine of Natural
+    History 27(3): 161–175. doi:10.1080/00222936008650912'
 - kind: literature
-  text: 'Kornfield, I.L. 1979. Biochemical and Cytological Differentiation Among Cichlid Fishes of the Sea of Galilee. Evolution
-    33(1): 1–14. doi:10.2307/2407360'
+  text: 'Kornfield, I.L. 1979. Biochemical and Cytological Differentiation Among Cichlid Fishes of the Sea of Galilee.
+    Evolution 33(1): 1–14. doi:10.2307/2407360'
 - kind: database
-  text: Catalogue of Life, latest release — Tristramella Trewavas, 1942 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Tristramella Trewavas, 1942 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVX3L
 - kind: encyclopedia
   text: Wikipedia contributors. “Tristramella”. English Wikipedia, revision 1315180250.
   url: https://en.wikipedia.org/w/index.php?title=Tristramella&oldid=1315180250
+- kind: database
+  text: GBIF.org — occurrence records of Tristramella per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370448
 curation:
   status: draft
   origin: ai-draft

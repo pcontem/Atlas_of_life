@@ -146,6 +146,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, AU, BD, BR, CL, CR, DE, JP, MR, MX, NC, PA, PE, PH, SC, TF, US]
+  introduced: []
+  records: 9395
+  gbif_key: 2412318
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -212,18 +222,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: García, G. 2014. Promiscuous Speciation with Gene Flow in Silverside Fish Genus Odontesthes (Atheriniformes, Atherinopsidae)
-    from South Western Atlantic Ocean Basins. PLOS ONE 9(8). doi:10.1371/journal.pone.0104659
+  text: García, G. 2014. Promiscuous Speciation with Gene Flow in Silverside Fish Genus Odontesthes (Atheriniformes,
+    Atherinopsidae) from South Western Atlantic Ocean Basins. PLOS ONE 9(8). doi:10.1371/journal.pone.0104659
 - kind: literature
-  text: 'Mancini, M. 2006. Main diseases of pejerrey (Odontesthes bonariensis) in central Argentina. Pesq. Vet. Bras. 26(4):
-    205–210. doi:10.1590/S0100-736X2006000400004'
+  text: 'Mancini, M. 2006. Main diseases of pejerrey (Odontesthes bonariensis) in central Argentina. Pesq. Vet.
+    Bras. 26(4): 205–210. doi:10.1590/S0100-736X2006000400004'
 - kind: database
-  text: Catalogue of Life, latest release — Odontesthes Evermann & Kendall, 1906 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Odontesthes Evermann & Kendall, 1906 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVL5S
 - kind: encyclopedia
   text: Wikipedia contributors. “Odontesthes”. English Wikipedia, revision 1386057376.
   url: https://en.wikipedia.org/w/index.php?title=Odontesthes&oldid=1386057376
+- kind: database
+  text: GBIF.org — occurrence records of Odontesthes per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2412318
 curation:
   status: draft
   origin: ai-draft

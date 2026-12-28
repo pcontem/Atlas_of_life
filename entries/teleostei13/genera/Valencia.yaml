@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [ES]
+  introduced: []
+  records: 1089
+  gbif_key: 2349564
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -69,8 +79,8 @@ silhouette:
 sources:
 - kind: literature
   text: 'Bragança, Pedro H. N.; Amorim, Pedro F.; Costa, Wilson J. E. M. 2018. Pantanodontidae (Teleostei, Cyprinodontiformes),
-    the sister group to all other cyprinodontoid killifishes as inferred by molecular data. Zoosystematics and Evolution 94(1):
-    137–145. doi:10.3897/zse.94.22173'
+    the sister group to all other cyprinodontoid killifishes as inferred by molecular data. Zoosystematics and Evolution
+    94(1): 137–145. doi:10.3897/zse.94.22173'
 - kind: literature
   text: 'Herbert Mainero, Andrea; Vasilyan, Davit; Reichenbacher, Bettina 2024. Two new genera of killifish (Cyprinodontiformes)
     from the Middle Miocene of the Bugojno Basin, Bosnia and Herzegovina: insights into the lost diversity of Valenciidae.
@@ -81,6 +91,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Valencia (fish)”. English Wikipedia, revision 1367803050.
   url: https://en.wikipedia.org/w/index.php?title=Valencia_(fish)&oldid=1367803050
+- kind: database
+  text: GBIF.org — occurrence records of Valencia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349564
 curation:
   status: draft
   origin: ai-draft

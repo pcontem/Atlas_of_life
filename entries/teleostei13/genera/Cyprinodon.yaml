@@ -336,35 +336,39 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Jujuy
+  regions: [Jujuy]
   interval: Late Paleocene
   occurrences: 1
-  ma:
-  - 56.0
-  - 59.24
+  ma: [56.0, 59.24]
+  id: maiz-gordo-argentina
 - formation: Titus Canyon
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: titus-canyon-united-states
 - formation: Bermont
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: bermont-united-states
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 22210
+  gbif_key: 2346622
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -419,31 +423,35 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: T. D. A. Cockerell. 1936. The Fauna of the Sunchal (or Margas Verdes) formation, Northern Argentina. American Museum
-    Novitates 886:1-9
+  text: T. D. A. Cockerell. 1936. The Fauna of the Sunchal (or Margas Verdes) formation, Northern Argentina. American
+    Museum Novitates 886:1-9
 - kind: literature
-  text: 'Martin, Christopher H.; Crawford, Jacob E.; Turner, Bruce J.; Simons, Lee H. 2016. Diabolical survival in Death Valley:
-    recent pupfish colonization, gene flow and genetic assimilation in the smallest species range on earth. Proceedings of
-    the Royal Society B: Biological Sciences 283(1823). doi:10.1098/rspb.2015.2334'
+  text: 'Martin, Christopher H.; Crawford, Jacob E.; Turner, Bruce J.; Simons, Lee H. 2016. Diabolical survival
+    in Death Valley: recent pupfish colonization, gene flow and genetic assimilation in the smallest species range
+    on earth. Proceedings of the Royal Society B: Biological Sciences 283(1823). doi:10.1098/rspb.2015.2334'
 - kind: literature
-  text: 'Echelle, Anthony A.; Carson, Evan W.; Echelle, Alice F.; Van Den Bussche, R. A.; Dowling, Thomas E.; Meyer, Axel
-    2005. Historical Biogeography of the New-World Pupfish Genus Cyprinodon (Teleostei: Cyprinodontidae). Copeia 2005(2):
-    320–339. doi:10.1643/CG-03-093R3'
+  text: 'Echelle, Anthony A.; Carson, Evan W.; Echelle, Alice F.; Van Den Bussche, R. A.; Dowling, Thomas E.; Meyer,
+    Axel 2005. Historical Biogeography of the New-World Pupfish Genus Cyprinodon (Teleostei: Cyprinodontidae). Copeia
+    2005(2): 320–339. doi:10.1643/CG-03-093R3'
 - kind: literature
-  text: 'Strecker, U. 2006. The impact of invasive fish on an endemic Cyprinodon species flock (Teleostei) from Laguna Chichancanab,
-    Yucatan, Mexico. Ecology of Freshwater Fish 15(4): 408–418. doi:10.1111/j.1600-0633.2006.00159.x'
+  text: 'Strecker, U. 2006. The impact of invasive fish on an endemic Cyprinodon species flock (Teleostei) from
+    Laguna Chichancanab, Yucatan, Mexico. Ecology of Freshwater Fish 15(4): 408–418. doi:10.1111/j.1600-0633.2006.00159.x'
 - kind: literature
-  text: 'Otto, R.G. 1973. Heat Tolerance of a Death Valley Pupfish (Genus Cyprinodon). Physiological Zoology 46(1): 43–49.
-    doi:10.1086/physzool.46.1.30152515'
+  text: 'Otto, R.G. 1973. Heat Tolerance of a Death Valley Pupfish (Genus Cyprinodon). Physiological Zoology 46(1):
+    43–49. doi:10.1086/physzool.46.1.30152515'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cyprinodon (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyprinodon
 - kind: database
-  text: Catalogue of Life, latest release — Cyprinodon Lacepède, 1803 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Cyprinodon Lacepède, 1803 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV7CW
 - kind: encyclopedia
   text: Wikipedia contributors. “Cyprinodon”. English Wikipedia, revision 1379969372.
   url: https://en.wikipedia.org/w/index.php?title=Cyprinodon&oldid=1379969372
+- kind: database
+  text: GBIF.org — occurrence records of Cyprinodon per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2346622
 curation:
   status: draft
   origin: ai-draft

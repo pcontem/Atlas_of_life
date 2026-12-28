@@ -98,6 +98,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BZ, GT, HN, ID, LK, MX, MY, SG, TH, TW, US]
+  introduced: []
+  records: 4306
+  gbif_key: 9596916
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -152,24 +162,29 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with revised
-    classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
+  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with
+    revised classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
 - kind: literature
-  text: 'Bergmann, G.T.; Motta, P.J. 2005. Diet and morphology through ontogeny of the nonindigenous Mayan cichlid ''Cichlasoma
-    (Nandopsis)'' urophthalmus (Günther 1862) in southern Florida. Environmental Biology of Fishes 72(2): 205–211. doi:10.1007/s10641-004-1480-1'
+  text: 'Bergmann, G.T.; Motta, P.J. 2005. Diet and morphology through ontogeny of the nonindigenous Mayan cichlid
+    ''Cichlasoma (Nandopsis)'' urophthalmus (Günther 1862) in southern Florida. Environmental Biology of Fishes
+    72(2): 205–211. doi:10.1007/s10641-004-1480-1'
 - kind: literature
-  text: 'Martinez-Cardenas, L.; Valdez-Hernández, E.F.; González-Díaz, A.A.; Soria-Barreto, M.; Castañeda-Chavez, M.R.; Ruiz-Velazco,
-    J.M.; Peña-Messina, E.; Robles-Bermudez, A. 2014. Preliminary observations on Cichlasoma beani in culture conditions.
-    Lat. Am. J. Aquat. Res. 43(3): 639–643. doi:10.3856/vol42-issue3-fulltext-20'
+  text: 'Martinez-Cardenas, L.; Valdez-Hernández, E.F.; González-Díaz, A.A.; Soria-Barreto, M.; Castañeda-Chavez,
+    M.R.; Ruiz-Velazco, J.M.; Peña-Messina, E.; Robles-Bermudez, A. 2014. Preliminary observations on Cichlasoma
+    beani in culture conditions. Lat. Am. J. Aquat. Res. 43(3): 639–643. doi:10.3856/vol42-issue3-fulltext-20'
 - kind: literature
-  text: 'Burkhead, N.M. 2012. Extinction Rates in North American Freshwater Fishes, 1900–2010. BioScience 62(9): 798–808.
-    doi:10.1525/bio.2012.62.9.5'
+  text: 'Burkhead, N.M. 2012. Extinction Rates in North American Freshwater Fishes, 1900–2010. BioScience 62(9):
+    798–808. doi:10.1525/bio.2012.62.9.5'
 - kind: database
-  text: Catalogue of Life, latest release — Mayaheros Říčan & Piálek, 2016 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Mayaheros Říčan & Piálek, 2016 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVJC7
 - kind: encyclopedia
   text: Wikipedia contributors. “Mayaheros”. English Wikipedia, revision 1366725753.
   url: https://en.wikipedia.org/w/index.php?title=Mayaheros&oldid=1366725753
+- kind: database
+  text: GBIF.org — occurrence records of Mayaheros per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/9596916
 curation:
   status: draft
   origin: ai-draft

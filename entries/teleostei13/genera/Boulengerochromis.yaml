@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The emperor cichlid of Lake Tanganyika, among the largest of all cichlids.
 extant: true
 size:
-  length_m:
-  - 0.9
-  - 0.9
+  length_m: [0.9, 0.9]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [CD, TZ, ZM]
+  introduced: []
+  records: 32
+  gbif_key: 2369857
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -94,8 +102,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Meyer, Matchiner, Salburger, Britta, Michael, Walter 2015. A tribal level phylogeny of Lake Tanganyika cichlid fishes
-    based on a genomic multi-marker approach. Molecular Phylogenetics and Evolution 83: 56–71. doi:10.1016/j.ympev.2014.10.009'
+  text: 'Meyer, Matchiner, Salburger, Britta, Michael, Walter 2015. A tribal level phylogeny of Lake Tanganyika
+    cichlid fishes based on a genomic multi-marker approach. Molecular Phylogenetics and Evolution 83: 56–71. doi:10.1016/j.ympev.2014.10.009'
 - kind: database
   text: Catalogue of Life, latest release — Boulengerochromis Pellegrin, 1904 and its accepted living species (downloaded
     2026-12-28).
@@ -103,6 +111,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Giant cichlid”. English Wikipedia, revision 1314951309.
   url: https://en.wikipedia.org/w/index.php?title=Giant_cichlid&oldid=1314951309
+- kind: database
+  text: GBIF.org — occurrence records of Boulengerochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369857
 curation:
   status: draft
   origin: ai-draft

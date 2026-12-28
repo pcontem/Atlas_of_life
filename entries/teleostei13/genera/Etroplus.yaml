@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [IN, LK, MY, SG]
+  introduced: []
+  records: 555
+  gbif_key: 2372829
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,14 +108,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Pethiyagoda, R. 2014. Validation of the South Asian cichlid genus ''''Pseudetroplus'''' Bleeker (Pisces: Cichlidae).
-    Zootaxa 3838(5): 595–600. doi:10.11646/zootaxa.3838.5.9'
+  text: 'Pethiyagoda, R. 2014. Validation of the South Asian cichlid genus ''''Pseudetroplus'''' Bleeker (Pisces:
+    Cichlidae). Zootaxa 3838(5): 595–600. doi:10.11646/zootaxa.3838.5.9'
 - kind: database
   text: Catalogue of Life, latest release — Etroplus Cuvier, 1830 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV9RN
 - kind: encyclopedia
   text: Wikipedia contributors. “Etroplus”. English Wikipedia, revision 1321416141.
   url: https://en.wikipedia.org/w/index.php?title=Etroplus&oldid=1321416141
+- kind: database
+  text: GBIF.org — occurrence records of Etroplus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372829
 curation:
   status: draft
   origin: ai-draft

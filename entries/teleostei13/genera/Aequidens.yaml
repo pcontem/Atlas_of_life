@@ -138,13 +138,21 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Southeast
+  regions: [Southeast]
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: unnamed-taubate-and-tremembe-exposed-beds-brazil
+distribution:
+  summary: ''
+  countries: [BO, BR, CO, EC, GF, SR, VE]
+  introduced: []
+  records: 1765
+  gbif_key: 5208282
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -211,17 +219,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: B. Schaeffer. 1947. Cretaceous and Tertiary actinopterygian fishes from Brazil. Bulletin of the American Museum of
-    Natural History 89(1):1-39
+  text: B. Schaeffer. 1947. Cretaceous and Tertiary actinopterygian fishes from Brazil. Bulletin of the American
+    Museum of Natural History 89(1):1-39
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aequidens (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aequidens
 - kind: database
-  text: Catalogue of Life, latest release — Aequidens Eigenmann & Bray, 1894 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Aequidens Eigenmann & Bray, 1894 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTWS4
 - kind: encyclopedia
   text: Wikipedia contributors. “Aequidens”. English Wikipedia, revision 1386252798.
   url: https://en.wikipedia.org/w/index.php?title=Aequidens&oldid=1386252798
+- kind: database
+  text: GBIF.org — occurrence records of Aequidens per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/5208282
 curation:
   status: draft
   origin: ai-draft

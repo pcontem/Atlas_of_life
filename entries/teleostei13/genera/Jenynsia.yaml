@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Onesided livebearers of southern South America.
 extant: true
 size:
-  length_m:
-  - 0.12
-  - 0.12
+  length_m: [0.12, 0.12]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 11.63
@@ -134,13 +132,21 @@ formations:
   group: Santa María
   members: []
   country: Argentina
-  regions:
-  - Catamarca
+  regions: [Catamarca]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: san-jose-argentina
+distribution:
+  summary: ''
+  countries: [AR, BR, CL, UY]
+  introduced: []
+  records: 4637
+  gbif_key: 2350694
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -195,23 +201,24 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: E. Sverco, G. Aguilera,  J. M. Góngora, and J. M. Mirande. 2022. The eldest grandmother, late Miocene †Jenynsia herbsti
-    sp. nov. (Teleostei, Cyprinodontiformes) and the early diversification of the Anablepidae. Journal of Vertebrate Paleontology
-    41(6):e2039168
+  text: E. Sverco, G. Aguilera,  J. M. Góngora, and J. M. Mirande. 2022. The eldest grandmother, late Miocene †Jenynsia
+    herbsti sp. nov. (Teleostei, Cyprinodontiformes) and the early diversification of the Anablepidae. Journal of
+    Vertebrate Paleontology 41(6):e2039168
 - kind: literature
-  text: 'Bisazza, Angelo 2000. Sexual Competition, Coercive Mating and Mate Assessment in the One-Sided Livebearer, ''''Jenynsia
-    multidentata'''': Are They Predictive of Sexual Dimorphism?. Ethology 106(11): 961–978. doi:10.1046/j.1439-0310.2000.00620.x'
+  text: 'Bisazza, Angelo 2000. Sexual Competition, Coercive Mating and Mate Assessment in the One-Sided Livebearer,
+    ''''Jenynsia multidentata'''': Are They Predictive of Sexual Dimorphism?. Ethology 106(11): 961–978. doi:10.1046/j.1439-0310.2000.00620.x'
 - kind: literature
-  text: 'Lucinda, Paulo H. F. 2006. A New ''''Jenynsia'''' Species (Teleostei, Cyprinodontiformes, Anablepidae) from Southern
-    Brazil and its Phylogenetic Position. Copeia 2006(4): 613–622. doi:10.1643/0045-8511(2006)6[613:ANJSTC]2.0.CO;2'
+  text: 'Lucinda, Paulo H. F. 2006. A New ''''Jenynsia'''' Species (Teleostei, Cyprinodontiformes, Anablepidae)
+    from Southern Brazil and its Phylogenetic Position. Copeia 2006(4): 613–622. doi:10.1643/0045-8511(2006)6[613:ANJSTC]2.0.CO;2'
 - kind: literature
-  text: 'Aguilera, G. 2013. ''''Jenynsia luxata'''', a new species from Northwestern Argentina, with additional observations
-    of ''''J. maculata'''' Regan and phylogeny of the genus (Cyprinodontiformes: Anablepidae). Neotropical Ichthyology 11(3):
-    565–572. doi:10.1590/S1679-62252013000300009'
+  text: 'Aguilera, G. 2013. ''''Jenynsia luxata'''', a new species from Northwestern Argentina, with additional
+    observations of ''''J. maculata'''' Regan and phylogeny of the genus (Cyprinodontiformes: Anablepidae). Neotropical
+    Ichthyology 11(3): 565–572. doi:10.1590/S1679-62252013000300009'
 - kind: literature
-  text: 'Aguilera, Gastón; Terán, Guillermo Enrique; Mirande, Juan Marcos; Alonso, Felipe; Rometsch, Sina; Meyer, Axel; Torres-Dowdall,
-    Julian 2019. Molecular and morphological convergence to sulfide-tolerant fishes in a new species of Jenynsia (Cyprinodontiformes:
-    Anablepidae), the first extremophile member of the family. PLOS ONE 14(7). doi:10.1371/journal.pone.0218810'
+  text: 'Aguilera, Gastón; Terán, Guillermo Enrique; Mirande, Juan Marcos; Alonso, Felipe; Rometsch, Sina; Meyer,
+    Axel; Torres-Dowdall, Julian 2019. Molecular and morphological convergence to sulfide-tolerant fishes in a new
+    species of Jenynsia (Cyprinodontiformes: Anablepidae), the first extremophile member of the family. PLOS ONE
+    14(7). doi:10.1371/journal.pone.0218810'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Jenynsia (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jenynsia
@@ -221,6 +228,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Onesided livebearer”. English Wikipedia, revision 1386057733.
   url: https://en.wikipedia.org/w/index.php?title=Onesided_livebearer&oldid=1386057733
+- kind: database
+  text: GBIF.org — occurrence records of Jenynsia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2350694
 curation:
   status: draft
   origin: ai-draft

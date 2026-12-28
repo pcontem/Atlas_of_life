@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Tiny, sand-dwelling cichlids of the Amazon and Orinoco.
 extant: true
 size:
-  length_m:
-  - 0.1
-  - 0.1
+  length_m: [0.1, 0.1]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -34,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 18
+  gbif_key: 2370392
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -64,12 +72,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Biotoecus Eigenmann & Kennedy, 1903 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Biotoecus Eigenmann & Kennedy, 1903 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV2CT
 - kind: encyclopedia
   text: Wikipedia contributors. “Biotoecus”. English Wikipedia, revision 1363688440.
   url: https://en.wikipedia.org/w/index.php?title=Biotoecus&oldid=1363688440
+- kind: database
+  text: GBIF.org — occurrence records of Biotoecus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370392
 curation:
   status: draft
   origin: ai-draft

@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1386244464.
 summary: Eartheaters, which take mouthfuls of sand and sift out their food.
 extant: true
 size:
-  length_m:
-  - 0.28
-  - 0.28
+  length_m: [0.28, 0.28]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -166,6 +164,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BO, BR, CO, GF, PA, SG, SR, TW, VE]
+  introduced: []
+  records: 6197
+  gbif_key: 2372429
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -232,23 +240,26 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'López-Fernández, H.. 2004. ''''Geophagus abalios'''', ''''G. dicrozoster'''' and ''''G. winemilleri'''' (Perciformes:
-    Cichlidae), three new species from Venezuela. Zootaxa 439: 1–27. doi:10.5281/zenodo.157563'
+  text: 'López-Fernández, H.. 2004. ''''Geophagus abalios'''', ''''G. dicrozoster'''' and ''''G. winemilleri''''
+    (Perciformes: Cichlidae), three new species from Venezuela. Zootaxa 439: 1–27. doi:10.5281/zenodo.157563'
 - kind: literature
-  text: 'López-Fernández, H. 2005. Morphology, molecules, and character congruence in the phylogeny of South American geophagine
-    cichlids (Perciformes, Labroidei). Zoologica Scripta 34(6): 627–651. doi:10.1111/j.1463-6409.2005.00209.x'
+  text: 'López-Fernández, H. 2005. Morphology, molecules, and character congruence in the phylogeny of South American
+    geophagine cichlids (Perciformes, Labroidei). Zoologica Scripta 34(6): 627–651. doi:10.1111/j.1463-6409.2005.00209.x'
 - kind: literature
-  text: 'Mattos, J.L.O. 2018. Three new species of the ''Geophagus'' brasiliensis species group from the northeast Brazil
-    (Cichlidae, Geophagini). Zoosystematics and Evolution 94(2): 325–337. doi:10.3897/zse.94.22685'
+  text: 'Mattos, J.L.O. 2018. Three new species of the ''Geophagus'' brasiliensis species group from the northeast
+    Brazil (Cichlidae, Geophagini). Zoosystematics and Evolution 94(2): 325–337. doi:10.3897/zse.94.22685'
 - kind: literature
-  text: 'Hauser, F.E. 2013. ''''Geophagus crocatus'''', a new species of geophagine cichlid from the Berbice River, Guyana,
-    South America (Teleostei: Cichlidae). Zootaxa 3731(2): 279–286. doi:10.11646/zootaxa.3731.2.8'
+  text: 'Hauser, F.E. 2013. ''''Geophagus crocatus'''', a new species of geophagine cichlid from the Berbice River,
+    Guyana, South America (Teleostei: Cichlidae). Zootaxa 3731(2): 279–286. doi:10.11646/zootaxa.3731.2.8'
 - kind: database
   text: Catalogue of Life, latest release — Geophagus Heckel, 1840 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVCBN
 - kind: encyclopedia
   text: Wikipedia contributors. “Geophagus”. English Wikipedia, revision 1386244464.
   url: https://en.wikipedia.org/w/index.php?title=Geophagus&oldid=1386244464
+- kind: database
+  text: GBIF.org — occurrence records of Geophagus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372429
 curation:
   status: draft
   origin: ai-draft

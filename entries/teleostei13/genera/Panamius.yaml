@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Stream cichlid of Panama.
 extant: true
 size:
-  length_m:
-  - 0.13
-  - 0.13
+  length_m: [0.13, 0.13]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -28,6 +26,14 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-28
+  note: 'Not mapped: GBIF treats it as doubtful.'
 fossil_material:
   holotype: ''
   material: ''
@@ -58,10 +64,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with revised
-    classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
+  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with
+    revised classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
 - kind: database
-  text: Catalogue of Life, latest release — Panamius Schmitter-Soto, 2007 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Panamius Schmitter-Soto, 2007 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/D59F8
 - kind: encyclopedia
   text: Wikipedia contributors. “Panamius”. English Wikipedia, revision 1314891078.

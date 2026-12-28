@@ -56,6 +56,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [TZ, ZM]
+  introduced: []
+  records: 18
+  gbif_key: 2372477
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -122,20 +132,25 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Julia J. Day, Simona Santini & Jaime Garcia-Moreno 2007. Phylogenetic relationships of the Lake Tanganyika cichlid
-    tribe Lamprologini: The story from mitochondrial DNA. Molecular Phylogenetics and Evolution 45(2): 629–642. doi:10.1016/j.ympev.2007.02.025'
+  text: 'Julia J. Day, Simona Santini & Jaime Garcia-Moreno 2007. Phylogenetic relationships of the Lake Tanganyika
+    cichlid tribe Lamprologini: The story from mitochondrial DNA. Molecular Phylogenetics and Evolution 45(2): 629–642.
+    doi:10.1016/j.ympev.2007.02.025'
 - kind: literature
-  text: 'Satoshi Yamagishi & Masanori Kohda 1996. Is the cichlid fish ''''Julidochromis marlieri'''' polyandrous?. Ichthyological
-    Research 43(4): 469–471. doi:10.1007/BF02347645'
+  text: 'Satoshi Yamagishi & Masanori Kohda 1996. Is the cichlid fish ''''Julidochromis marlieri'''' polyandrous?.
+    Ichthyological Research 43(4): 469–471. doi:10.1007/BF02347645'
 - kind: literature
-  text: 'Satoshi Awata & Masanori Kohda 2004. Parental roles and the amount of care in a bi-parental substrate brooding cichlid:
-    the effect of size differences within pairs. [[Behaviour (journal) 141(9): 1135–1149. doi:10.1163/1568539042664623'
+  text: 'Satoshi Awata & Masanori Kohda 2004. Parental roles and the amount of care in a bi-parental substrate brooding
+    cichlid: the effect of size differences within pairs. [[Behaviour (journal) 141(9): 1135–1149. doi:10.1163/1568539042664623'
 - kind: database
-  text: Catalogue of Life, latest release — Julidochromis Boulenger, 1898 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Julidochromis Boulenger, 1898 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVH66
 - kind: encyclopedia
   text: Wikipedia contributors. “Julidochromis”. English Wikipedia, revision 1388417193.
   url: https://en.wikipedia.org/w/index.php?title=Julidochromis&oldid=1388417193
+- kind: database
+  text: GBIF.org — occurrence records of Julidochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372477
 curation:
   status: draft
   origin: ai-draft

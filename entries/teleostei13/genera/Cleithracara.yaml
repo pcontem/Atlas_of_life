@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [GF]
+  introduced: []
+  records: 234
+  gbif_key: 2373114
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -92,12 +102,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Cleithracara Kullander & Nijssen, 1989 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Cleithracara Kullander & Nijssen, 1989 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV52D
 - kind: encyclopedia
   text: Wikipedia contributors. “Keyhole cichlid”. English Wikipedia, revision 1352697881.
   url: https://en.wikipedia.org/w/index.php?title=Keyhole_cichlid&oldid=1352697881
+- kind: database
+  text: GBIF.org — occurrence records of Cleithracara per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2373114
 curation:
   status: draft
   origin: ai-draft

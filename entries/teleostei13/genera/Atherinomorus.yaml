@@ -33,9 +33,11 @@ formations:
   regions: []
   interval: Chattian–Langhian
   occurrences: 3
-  ma:
-  - 13.82
-  - 27.3
+  ma: [13.82, 27.3]
+  id:
+  - unnamed-saubriges-paleocanyon-burdigalian-france
+  - unnamed-saubriges-paleocanyon-chattian-france
+  - unnamed-saubriges-paleocanyon-langhian-france
 - formation: Bowden
   group: ''
   members: []
@@ -43,20 +45,28 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: bowden-jamaica
 - formation: Santa Cruz
   group: ''
   members: []
   country: Philippines
-  regions:
-  - Pangasinan
+  regions: [Pangasinan]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: santa-cruz-philippines
+distribution:
+  summary: ''
+  countries: [AU, BD, BL, BS, BZ, CY, EG, FR, GP, GR, HN, IL, JP, LY, MQ, MX, MZ, NC, PA, PH, PR, RE, SC, SG, TR,
+    TW, US, VE, VI, YE, ZA]
+  introduced: []
+  records: 4900
+  gbif_key: 2411792
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -123,14 +133,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'G. L. Stringer. 1998. Otolith-based fishes form the Bowden Shell Bed (Pliocene) of Jamaica: Systematics and Palaeoecology.
-    Contributions to Tertiary and Quaternary Geology 35(1-4):147-160'
+  text: 'G. L. Stringer. 1998. Otolith-based fishes form the Bowden Shell Bed (Pliocene) of Jamaica: Systematics
+    and Palaeoecology. Contributions to Tertiary and Quaternary Geology 35(1-4):147-160'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Atherinomorus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Atherinomorus
 - kind: encyclopedia
   text: Wikipedia contributors. “Atherinomorus”. English Wikipedia, revision 1362811033.
   url: https://en.wikipedia.org/w/index.php?title=Atherinomorus&oldid=1362811033
+- kind: database
+  text: GBIF.org — occurrence records of Atherinomorus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2411792
 curation:
   status: draft
   origin: ai-draft

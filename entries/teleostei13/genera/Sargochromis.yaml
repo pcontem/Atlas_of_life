@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Bream-like cichlids of southern African rivers with crushing throat teeth.
 extant: true
 size:
-  length_m:
-  - 0.48
-  - 0.48
+  length_m: [0.48, 0.48]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -70,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BW, NA, ZM, ZW]
+  introduced: []
+  records: 137
+  gbif_key: 2372767
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -136,23 +144,27 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Winemiller, K.O. 1991. Comparative ecology of Serranochromis species (Teleostei: Cichlidae) in the Upper Zambezi
-    River floodplain. Journal of Fish Biology 39(5): 617–639. doi:10.1111/j.1095-8649.1991.tb04393.x'
+  text: 'Winemiller, K.O. 1991. Comparative ecology of Serranochromis species (Teleostei: Cichlidae) in the Upper
+    Zambezi River floodplain. Journal of Fish Biology 39(5): 617–639. doi:10.1111/j.1095-8649.1991.tb04393.x'
 - kind: literature
-  text: 'Joyce, D.A. 2005. An extant cichlid fish radiation emerged in an extinct Pleistocene lake. Nature 435(7038): 90–95.
-    doi:10.1038/nature03489'
+  text: 'Joyce, D.A. 2005. An extant cichlid fish radiation emerged in an extinct Pleistocene lake. Nature 435(7038):
+    90–95. doi:10.1038/nature03489'
 - kind: literature
-  text: 'Bouckaert, R. 2017. Bayesian Phylogenetic Estimation of Clade Ages Supports Trans-Atlantic Dispersal of Cichlid Fishes.
-    Systematic Biology 66(1): 3–22. doi:10.1093/sysbio/syw076'
+  text: 'Bouckaert, R. 2017. Bayesian Phylogenetic Estimation of Clade Ages Supports Trans-Atlantic Dispersal of
+    Cichlid Fishes. Systematic Biology 66(1): 3–22. doi:10.1093/sysbio/syw076'
 - kind: literature
-  text: 'Musilová, Z. 2013. Cichlid Fishes in the Angolan Headwaters Region: Molecular Evidence of the Ichthyofaunal Contact
-    between the Cuanza and Okavango-Zambezi Systems. PLOS ONE 8(5). doi:10.1371/journal.pone.0065047'
+  text: 'Musilová, Z. 2013. Cichlid Fishes in the Angolan Headwaters Region: Molecular Evidence of the Ichthyofaunal
+    Contact between the Cuanza and Okavango-Zambezi Systems. PLOS ONE 8(5). doi:10.1371/journal.pone.0065047'
 - kind: database
-  text: Catalogue of Life, latest release — Sargochromis Regan, 1920 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Sargochromis Regan, 1920 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVSDN
 - kind: encyclopedia
   text: Wikipedia contributors. “Sargochromis”. English Wikipedia, revision 1393255340.
   url: https://en.wikipedia.org/w/index.php?title=Sargochromis&oldid=1393255340
+- kind: database
+  text: GBIF.org — occurrence records of Sargochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372767
 curation:
   status: draft
   origin: ai-draft

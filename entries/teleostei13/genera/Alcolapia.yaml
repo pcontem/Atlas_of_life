@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Small tilapias of the hot, caustic soda lakes Natron and Magadi.
 extant: true
 size:
-  length_m:
-  - 0.2
-  - 0.2
+  length_m: [0.2, 0.2]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -22,6 +20,16 @@ age:
   note: Age from living genus without fossil record in PBDB.
 species: []
 formations: []
+distribution:
+  summary: ''
+  countries: [KE]
+  introduced: []
+  records: 14
+  gbif_key: 2369986
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -64,18 +72,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Ford, A.G.P. 2016. Niche divergence facilitated by fine-scale ecological partitioning in a recent cichlid fish adaptive
-    radiation. Evolution 70(12): 2718–2735. doi:10.1111/evo.13072'
+  text: 'Ford, A.G.P. 2016. Niche divergence facilitated by fine-scale ecological partitioning in a recent cichlid
+    fish adaptive radiation. Evolution 70(12): 2718–2735. doi:10.1111/evo.13072'
 - kind: literature
   text: 'Ford, A.G.P. 2019. Molecular phylogeny of Oreochromis (Cichlidae: Oreochromini) reveals mito-nuclear discordance
     and multiple colonisation of adverse aquatic environments. Mol. Phylogenet. Evol. 136: 215–226. doi:10.1016/j.ympev.2019.04.008'
 - kind: database
-  text: Catalogue of Life, latest release — Alcolapia Thys van den Audenaerde, 1969 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Alcolapia Thys van den Audenaerde, 1969 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTWYQ
 - kind: encyclopedia
   text: Wikipedia contributors. “Alcolapia”. English Wikipedia, revision 1367803836.
   url: https://en.wikipedia.org/w/index.php?title=Alcolapia&oldid=1367803836
+- kind: database
+  text: GBIF.org — occurrence records of Alcolapia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369986
 curation:
   status: draft
   origin: ai-draft

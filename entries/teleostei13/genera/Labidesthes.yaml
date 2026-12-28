@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CA, US]
+  introduced: []
+  records: 6271
+  gbif_key: 2412270
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,14 +108,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Werneke, D.C. 2015. Silversides of the genus ''''Labidesthes'''' (Atheriniformes: Atherinopsidae). Zootaxa 4032(5):
-    535–550. doi:10.11646/zootaxa.4032.5.4'
+  text: 'Werneke, D.C. 2015. Silversides of the genus ''''Labidesthes'''' (Atheriniformes: Atherinopsidae). Zootaxa
+    4032(5): 535–550. doi:10.11646/zootaxa.4032.5.4'
 - kind: database
   text: Catalogue of Life, latest release — Labidesthes Cope, 1870 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVFXC
 - kind: encyclopedia
   text: Wikipedia contributors. “Labidesthes”. English Wikipedia, revision 1153329307.
   url: https://en.wikipedia.org/w/index.php?title=Labidesthes&oldid=1153329307
+- kind: database
+  text: GBIF.org — occurrence records of Labidesthes per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2412270
 curation:
   status: draft
   origin: ai-draft

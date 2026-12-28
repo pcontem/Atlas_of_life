@@ -68,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2371074
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -134,22 +144,27 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Dunz, A.R. 2013. Molecular phylogeny and revised classification of the haplotilapiine cichlid fishes formerly referred
-    to as "Tilapia". Molecular Phylogenetics and Evolution 68(1): 64–80. doi:10.1016/j.ympev.2013.03.015'
+  text: 'Dunz, A.R. 2013. Molecular phylogeny and revised classification of the haplotilapiine cichlid fishes formerly
+    referred to as "Tilapia". Molecular Phylogenetics and Evolution 68(1): 64–80. doi:10.1016/j.ympev.2013.03.015'
 - kind: literature
   text: Schwarzer, J. 2011. Time and Origin of Cichlid Colonization of the Lower Congo Rapids. PLOS ONE 6(7). doi:10.1371/journal.pone.0022380
 - kind: literature
-  text: 'Schwarzer, J. 2011. Speciation within genomic networks: a case study based on ''''Steatocranus'''' cichlids of the
-    lower Congo rapids. Journal of Evolutionary Biology 25(1): 138–148. doi:10.1111/j.1420-9101.2011.02409.x'
+  text: 'Schwarzer, J. 2011. Speciation within genomic networks: a case study based on ''''Steatocranus'''' cichlids
+    of the lower Congo rapids. Journal of Evolutionary Biology 25(1): 138–148. doi:10.1111/j.1420-9101.2011.02409.x'
 - kind: literature
-  text: 'Zamba, A.I. 2022. ''''Steatocranus masalamasoso'''', a new species of lionhead cichlid from the Léfini River basin,
-    Congo basin, Africa (Teleostei: Cichlidae). Ichthyological Exploration of Freshwaters in press. doi:10.23788/IEF-1130'
+  text: 'Zamba, A.I. 2022. ''''Steatocranus masalamasoso'''', a new species of lionhead cichlid from the Léfini
+    River basin, Congo basin, Africa (Teleostei: Cichlidae). Ichthyological Exploration of Freshwaters in press.
+    doi:10.23788/IEF-1130'
 - kind: database
-  text: Catalogue of Life, latest release — Steatocranus Boulenger, 1899 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Steatocranus Boulenger, 1899 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVV2M
 - kind: encyclopedia
   text: Wikipedia contributors. “Steatocranus”. English Wikipedia, revision 1366796478.
   url: https://en.wikipedia.org/w/index.php?title=Steatocranus&oldid=1366796478
+- kind: database
+  text: GBIF.org — occurrence records of Steatocranus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371074
 curation:
   status: draft
   origin: ai-draft

@@ -110,6 +110,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BD, BR, BS, BZ, CI, CN, CO, DO, GF, GM, HK, HN, ID, IN, JP, MV, MX, MY, MZ, NC, PH, RU, SG, SN,
+    TH, US, VE]
+  introduced: []
+  records: 9129
+  gbif_key: 2369083
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -167,11 +178,15 @@ sources:
   text: 'Lovejoy, Nathan R. 2007. REINTERPRETING RECAPITULATION: SYSTEMATICS OF NEEDLEFISHES AND THEIR ALLIES (TELEOSTEI:
     BELONIFORMES). Society for the Study of Evolution. doi:10.1111/j.0014-3820.2000.tb00567.x'
 - kind: database
-  text: Catalogue of Life, latest release — Strongylura van Hasselt, 1824 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Strongylura van Hasselt, 1824 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVVGS
 - kind: encyclopedia
   text: Wikipedia contributors. “Strongylura”. English Wikipedia, revision 1371081589.
   url: https://en.wikipedia.org/w/index.php?title=Strongylura&oldid=1371081589
+- kind: database
+  text: GBIF.org — occurrence records of Strongylura per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369083
 curation:
   status: draft
   origin: ai-draft

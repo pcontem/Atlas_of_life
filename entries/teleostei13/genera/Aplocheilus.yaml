@@ -62,6 +62,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BD, ID, IN, LK, MM, MY, SG, TH, VN]
+  introduced: []
+  records: 1088
+  gbif_key: 2347803
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -128,22 +138,26 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: G. A. Frost. 1926. LX.— A comparative study of the otoliths of the Neopterygian fishes (continued).— Orders Haplomi,
-    Heteromi, Iniomi, Lyomeri, Hypostomides, Salmopercæ, Synentognathi, Microcyprini, Solenichthyes. Annals and Magazine of
-    Natural History 18(107):465-482
+  text: G. A. Frost. 1926. LX.— A comparative study of the otoliths of the Neopterygian fishes (continued).— Orders
+    Haplomi, Heteromi, Iniomi, Lyomeri, Hypostomides, Salmopercæ, Synentognathi, Microcyprini, Solenichthyes. Annals
+    and Magazine of Natural History 18(107):465-482
 - kind: literature
   text: 'Katwate, U. 2018. The identity of ''''Aplocheilus andamanicus'''' (Köhler, 1906) (Teleostei: Cyprinodontiformes),
-    an endemic Killifish from the Andaman Islands, with notes on ''''Odontopsis armata'''' van Hasselt. Zootaxa 4382(1): 159–174.
-    doi:10.11646/zootaxa.4382.1.6'
+    an endemic Killifish from the Andaman Islands, with notes on ''''Odontopsis armata'''' van Hasselt. Zootaxa
+    4382(1): 159–174. doi:10.11646/zootaxa.4382.1.6'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aplocheilus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aplocheilus
 - kind: database
-  text: Catalogue of Life, latest release — Aplocheilus McClelland, 1839 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Aplocheilus McClelland, 1839 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTY22
 - kind: encyclopedia
   text: Wikipedia contributors. “Aplocheilus”. English Wikipedia, revision 1381228389.
   url: https://en.wikipedia.org/w/index.php?title=Aplocheilus&oldid=1381228389
+- kind: database
+  text: GBIF.org — occurrence records of Aplocheilus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347803
 curation:
   status: draft
   origin: ai-draft

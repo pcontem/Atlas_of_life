@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Annual killifishes of Colombia and Venezuela.
 extant: true
 size:
-  length_m:
-  - 0.06
-  - 0.06
+  length_m: [0.06, 0.06]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -52,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CO]
+  introduced: []
+  records: 25
+  gbif_key: 2349065
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -70,19 +78,23 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Hrbek, T. 2008. Description of a new annual rivulid killifish genus from Venezuela. Zootaxa 1734: 27–42. doi:10.5281/zenodo.181425'
+  text: 'Hrbek, T. 2008. Description of a new annual rivulid killifish genus from Venezuela. Zootaxa 1734: 27–42.
+    doi:10.5281/zenodo.181425'
 - kind: literature
-  text: 'Hrbek, Y. 2005. Molecular phylogeny of ''''Austrofundulus'''' Myers (Cyprinodontiformes: Rivulidae), with revision
-    of the genus and the description of four new species. Zootaxa 825: 1–39. doi:10.11646/zootaxa.825.1.1'
+  text: 'Hrbek, Y. 2005. Molecular phylogeny of ''''Austrofundulus'''' Myers (Cyprinodontiformes: Rivulidae), with
+    revision of the genus and the description of four new species. Zootaxa 825: 1–39. doi:10.11646/zootaxa.825.1.1'
 - kind: literature
-  text: 'Costa, W.J.E.M. 2014. Phylogeny and evolutionary radiation in seasonal rachovine killifishes: biogeographical and
-    taxonomical implications. Vertebrate Zoology 64(2): 177–192. doi:10.3897/vz.64.e31478'
+  text: 'Costa, W.J.E.M. 2014. Phylogeny and evolutionary radiation in seasonal rachovine killifishes: biogeographical
+    and taxonomical implications. Vertebrate Zoology 64(2): 177–192. doi:10.3897/vz.64.e31478'
 - kind: database
   text: Catalogue of Life, latest release — Rachovia Myers, 1927 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVR9C
 - kind: encyclopedia
   text: Wikipedia contributors. “Rachovia”. English Wikipedia, revision 1366676086.
   url: https://en.wikipedia.org/w/index.php?title=Rachovia&oldid=1366676086
+- kind: database
+  text: GBIF.org — occurrence records of Rachovia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349065
 curation:
   status: draft
   origin: ai-draft

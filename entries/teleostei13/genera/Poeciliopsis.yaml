@@ -170,6 +170,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CO, CR, MX, NI, PA, US]
+  introduced: []
+  records: 3715
+  gbif_key: 2350457
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -215,11 +225,15 @@ sources:
   text: 'Quattro JM, Avise JC, Vrijenhoek RC 1992. An ancient clonal lineage in the fish genus Poeciliopsis (Atheriniformes:
     Poeciliidae). Proc. Natl. Acad. Sci. U.S.A. 89(1): 348–52. doi:10.1073/pnas.89.1.348'
 - kind: database
-  text: Catalogue of Life, latest release — Poeciliopsis Regan, 1913 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Poeciliopsis Regan, 1913 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVPDB
 - kind: encyclopedia
   text: Wikipedia contributors. “Poeciliopsis”. English Wikipedia, revision 1387107403.
   url: https://en.wikipedia.org/w/index.php?title=Poeciliopsis&oldid=1387107403
+- kind: database
+  text: GBIF.org — occurrence records of Poeciliopsis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2350457
 curation:
   status: draft
   origin: ai-draft

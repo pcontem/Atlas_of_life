@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 32
+  gbif_key: 2370187
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -104,24 +114,28 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Chong, K.; Ying, T. S.; Foo, J.; Jin, L. J.; Chong, A. 2005. Characterisation of proteins in epidermal mucus of discus
-    fish (''''Symphysodon'''' spp.) during parental phase. Aquaculture 249(1–4): 469–476. doi:10.1016/j.aquaculture.2005.02.045'
+  text: 'Chong, K.; Ying, T. S.; Foo, J.; Jin, L. J.; Chong, A. 2005. Characterisation of proteins in epidermal
+    mucus of discus fish (''''Symphysodon'''' spp.) during parental phase. Aquaculture 249(1–4): 469–476. doi:10.1016/j.aquaculture.2005.02.045'
 - kind: literature
   text: 'Ready, J.S.; Ferreira, E.J.G.; Kullander, S.O. 2006. Discus fishes: mitochondrial DNA evidence for a phylogeographic
     barrier in the Amazonian genus Symphysodon (Teleostei: Cichlidae). Fish Biology 69: 200–211. doi:10.1111/j.1095-8649.2006.01232.x'
 - kind: literature
-  text: Amado, M.V.; Farias, I.P.; Hrbek, T. 2011. A Molecular Perspective on Systematics, Taxonomy and Classification Amazonian
-    Discus Fishes of the Genus Symphysodon. International Journal of Evolutionary Biology 2011. doi:10.4061/2011/360654
+  text: Amado, M.V.; Farias, I.P.; Hrbek, T. 2011. A Molecular Perspective on Systematics, Taxonomy and Classification
+    Amazonian Discus Fishes of the Genus Symphysodon. International Journal of Evolutionary Biology 2011. doi:10.4061/2011/360654
 - kind: literature
-  text: 'Koh, T.L.; Khoo, G.; Fan, L.Q.; Phang, V.P.E. 1999. Genetic diversity among wild forms and cultivated varieties of
-    Discus (Symphysodon spp.) as revealed by Random Amplified Polymorphic DNA (RAPD) fingerprinting. Aquaculture 173(1): 485–497.
-    doi:10.1016/S0044-8486(98)00478-5'
+  text: 'Koh, T.L.; Khoo, G.; Fan, L.Q.; Phang, V.P.E. 1999. Genetic diversity among wild forms and cultivated varieties
+    of Discus (Symphysodon spp.) as revealed by Random Amplified Polymorphic DNA (RAPD) fingerprinting. Aquaculture
+    173(1): 485–497. doi:10.1016/S0044-8486(98)00478-5'
 - kind: database
-  text: Catalogue of Life, latest release — Symphysodon Heckel, 1840 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Symphysodon Heckel, 1840 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVW9L
 - kind: encyclopedia
   text: Wikipedia contributors. “Discus (fish)”. English Wikipedia, revision 1388043830.
   url: https://en.wikipedia.org/w/index.php?title=Discus_(fish)&oldid=1388043830
+- kind: database
+  text: GBIF.org — occurrence records of Symphysodon per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370187
 curation:
   status: draft
   origin: ai-draft

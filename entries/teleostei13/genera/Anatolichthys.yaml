@@ -98,6 +98,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [TR]
+  introduced: []
+  records: 14
+  gbif_key: 9108070
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -140,21 +150,27 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Pfleiderer, S. Johannes; Geiger, Matthias F.; Herder, Fabian 2014. ''''Aphanius marassantensis'''', a new toothcarp
-    from the Kızılırmak drainage in northern Anatolia (Cyprinodontiformes: Cyprinodontidae). Zootaxa 3887(5): 569–582. doi:10.11646/Zootaxa.3887.5.4'
+  text: 'Pfleiderer, S. Johannes; Geiger, Matthias F.; Herder, Fabian 2014. ''''Aphanius marassantensis'''', a new
+    toothcarp from the Kızılırmak drainage in northern Anatolia (Cyprinodontiformes: Cyprinodontidae). Zootaxa 3887(5):
+    569–582. doi:10.11646/Zootaxa.3887.5.4'
 - kind: literature
-  text: 'Esmaeili, Hamid Reza; Teimori, Azad; Zarei, Fatah; Sayyadzadeh, Golnaz 2020. DNA barcoding and species delimitation
-    of the Old World tooth-carps, family Aphaniidae Hoedeman, 1949 (Teleostei: Cyprinodontiformes). PLOS ONE 15(4). doi:10.1371/journal.pone.0231717'
+  text: 'Esmaeili, Hamid Reza; Teimori, Azad; Zarei, Fatah; Sayyadzadeh, Golnaz 2020. DNA barcoding and species
+    delimitation of the Old World tooth-carps, family Aphaniidae Hoedeman, 1949 (Teleostei: Cyprinodontiformes).
+    PLOS ONE 15(4). doi:10.1371/journal.pone.0231717'
 - kind: literature
-  text: 'Freyhof, Jörg; Yoğurtçuoğlu, Baran 2020. A proposal for a new generic structure of the killifish family Aphaniidae,
-    with the description of ''''Aphaniops teimorii'''' (Teleostei: Cyprinodontiformes). Zootaxa 4810(3): 421–451. doi:10.11646/zootaxa.4810.3.2'
+  text: 'Freyhof, Jörg; Yoğurtçuoğlu, Baran 2020. A proposal for a new generic structure of the killifish family
+    Aphaniidae, with the description of ''''Aphaniops teimorii'''' (Teleostei: Cyprinodontiformes). Zootaxa 4810(3):
+    421–451. doi:10.11646/zootaxa.4810.3.2'
 - kind: database
-  text: Catalogue of Life, latest release — Anatolichthys Kosswig & Sözer, 1945 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Anatolichthys Kosswig & Sözer, 1945 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/D558R
 - kind: encyclopedia
   text: Wikipedia contributors. “Anatolichthys”. English Wikipedia, revision 1341544406.
   url: https://en.wikipedia.org/w/index.php?title=Anatolichthys&oldid=1341544406
+- kind: database
+  text: GBIF.org — occurrence records of Anatolichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/9108070
 curation:
   status: draft
   origin: ai-draft

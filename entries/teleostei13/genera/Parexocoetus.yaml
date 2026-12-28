@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BZ, CO, GF, JP, MQ, NC, PA, RE, US, VI]
+  introduced: []
+  records: 236
+  gbif_key: 2368597
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -46,12 +56,13 @@ fossil_material:
 biology: ''
 images:
 - kind: life
-  file: D. Marcus Elieser Bloch's, ausübenden Arztes zu Berlin ... Oeconomische Naturgeschichte der Fische Deutschlands (20919769672).jpg
+  file: D. Marcus Elieser Bloch's, ausübenden Arztes zu Berlin ... Oeconomische Naturgeschichte der Fische Deutschlands
+    (20919769672).jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/D._Marcus_Elieser_Bloch%27s%2C_aus%C3%BCbenden_Arztes_zu_Berlin_..._Oeconomische_Naturgeschichte_der_Fische_Deutschlands_%2820919769672%29.jpg/960px-D._Marcus_Elieser_Bloch%27s%2C_aus%C3%BCbenden_Arztes_zu_Berlin_..._Oeconomische_Naturgeschichte_der_Fische_Deutschlands_%2820919769672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:D._Marcus_Elieser_Bloch%27s,_aus%C3%BCbenden_Arztes_zu_Berlin_..._Oeconomische_Naturgeschichte_der_Fische_Deutschlands_(20919769672).jpg
-  artist: Berger, Daniel; Berger, F. G.; Bloch, Marcus Elieser; Bodenehr, G.; Bodenehr, George; Buchhandlung der Realschule;
-    Darchow, C.; Gursch, C. F.; Hesse; Krüger; Rosenberg, F. C. W.; Schmidt, A. F.; Schmidt, F. G.; Schmidt, Friedrich Wilhelm;
-    Schmidt, Johann Gottlieb; Schmidt, Ludwig
+  artist: Berger, Daniel; Berger, F. G.; Bloch, Marcus Elieser; Bodenehr, G.; Bodenehr, George; Buchhandlung der
+    Realschule; Darchow, C.; Gursch, C. F.; Hesse; Krüger; Rosenberg, F. C. W.; Schmidt, A. F.; Schmidt, F. G.;
+    Schmidt, Friedrich Wilhelm; Schmidt, Johann Gottlieb; Schmidt, Ludwig
   license: Public domain
   license_url: ''
   date: between 17
@@ -61,16 +72,16 @@ images:
   height: 1540
   review: unreviewed
 - kind: life
-  file: Exocoetus hillianus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ14800121.tif
+  file: Exocoetus hillianus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ14800121.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Exocoetus_hillianus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14800121.tif/lossy-page1-960px-Exocoetus_hillianus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14800121.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Exocoetus_hillianus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ14800121.tif
   artist: Unknown (no author on the Commons page)
   license: Public domain
   license_url: ''
   date: between 17
-  caption: Exocoetus hillianus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
-    - UBA01 IZ14800121
+  caption: Exocoetus hillianus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of
+    Amsterdam - UBA01 IZ14800121
   width: 3284
   height: 2535
   review: unreviewed
@@ -109,11 +120,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Parexocoetus Bleeker, 1865 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Parexocoetus Bleeker, 1865 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVLZR
 - kind: encyclopedia
   text: Wikipedia contributors. “Parexocoetus”. English Wikipedia, revision 1367802775.
   url: https://en.wikipedia.org/w/index.php?title=Parexocoetus&oldid=1367802775
+- kind: database
+  text: GBIF.org — occurrence records of Parexocoetus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2368597
 curation:
   status: draft
   origin: ai-draft

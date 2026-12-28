@@ -86,6 +86,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MW]
+  introduced: []
+  records: 12
+  gbif_key: 2371386
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -104,11 +114,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Petrotilapia Trewavas, 1935 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Petrotilapia Trewavas, 1935 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVNGV
 - kind: encyclopedia
   text: Wikipedia contributors. “Petrotilapia”. English Wikipedia, revision 1330646089.
   url: https://en.wikipedia.org/w/index.php?title=Petrotilapia&oldid=1330646089
+- kind: database
+  text: GBIF.org — occurrence records of Petrotilapia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371386
 curation:
   status: draft
   origin: ai-draft

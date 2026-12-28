@@ -9,9 +9,7 @@ type_species_note: ''
 summary: River cichlids of Costa Rica and western Panama.
 extant: true
 size:
-  length_m:
-  - 0.25
-  - 0.25
+  length_m: [0.25, 0.25]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -34,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CR, PA]
+  introduced: []
+  records: 42
+  gbif_key: 9502467
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -64,8 +72,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with revised
-    classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
+  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with
+    revised classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
 - kind: literature
   text: 'McMahan, C.D. 2015. Taxonomy and systematics of the herichthyins (Cichlidae: Tribe Heroini), with the description
     of eight new Middle American Genera. Zootaxa 3999(2): 211–234. doi:10.11646/zootaxa.3999.2.3'
@@ -76,6 +84,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Talamancaheros”. English Wikipedia, revision 1366725759.
   url: https://en.wikipedia.org/w/index.php?title=Talamancaheros&oldid=1366725759
+- kind: database
+  text: GBIF.org — occurrence records of Talamancaheros per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/9502467
 curation:
   status: draft
   origin: ai-draft

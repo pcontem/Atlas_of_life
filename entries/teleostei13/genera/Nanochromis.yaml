@@ -68,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2372695
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -124,11 +134,15 @@ sources:
 - kind: literature
   text: Schwarzer, J. 2011. Time and Origin of Cichlid Colonization of the Lower Congo Rapids. PLOS ONE 6(7). doi:10.1371/journal.pone.0022380
 - kind: database
-  text: Catalogue of Life, latest release — Nanochromis Pellegrin, 1904 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Nanochromis Pellegrin, 1904 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVK2N
 - kind: encyclopedia
   text: Wikipedia contributors. “Nanochromis”. English Wikipedia, revision 1345140343.
   url: https://en.wikipedia.org/w/index.php?title=Nanochromis&oldid=1345140343
+- kind: database
+  text: GBIF.org — occurrence records of Nanochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372695
 curation:
   status: draft
   origin: ai-draft

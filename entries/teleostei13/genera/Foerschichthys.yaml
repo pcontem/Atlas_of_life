@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BJ]
+  introduced: []
+  records: 16
+  gbif_key: 2348963
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -35,12 +45,15 @@ biology: ''
 images: []
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Foerschichthys Scheel & Romand, 1981 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Foerschichthys Scheel & Romand, 1981 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVBQX
 - kind: encyclopedia
   text: Wikipedia contributors. “Foerschichthys”. English Wikipedia, revision 1354873643.
   url: https://en.wikipedia.org/w/index.php?title=Foerschichthys&oldid=1354873643
+- kind: database
+  text: GBIF.org — occurrence records of Foerschichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2348963
 curation:
   status: draft
   origin: ai-draft

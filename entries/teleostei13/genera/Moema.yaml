@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1367463425.
 summary: Large annual killifishes of the Amazon.
 extant: true
 size:
-  length_m:
-  - 0.18
-  - 0.18
+  length_m: [0.18, 0.18]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -118,6 +116,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 14
+  gbif_key: 2349073
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -184,14 +192,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Costa, W.J.E.M. 2014. Phylogeny and evolutionary radiation in seasonal rachovine killifishes: biogeographical and
-    taxonomical implications. Vertebrate Zoology 64(2): 177–192. doi:10.3897/vz.64.e31478'
+  text: 'Costa, W.J.E.M. 2014. Phylogeny and evolutionary radiation in seasonal rachovine killifishes: biogeographical
+    and taxonomical implications. Vertebrate Zoology 64(2): 177–192. doi:10.3897/vz.64.e31478'
 - kind: database
   text: Catalogue of Life, latest release — Moema Costa, 1989 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVLHK
 - kind: encyclopedia
   text: Wikipedia contributors. “Moema (fish)”. English Wikipedia, revision 1367463425.
   url: https://en.wikipedia.org/w/index.php?title=Moema_(fish)&oldid=1367463425
+- kind: database
+  text: GBIF.org — occurrence records of Moema per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349073
 curation:
   status: draft
   origin: ai-draft

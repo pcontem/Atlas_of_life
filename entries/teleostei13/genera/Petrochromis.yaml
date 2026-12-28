@@ -68,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CD, TZ, ZM]
+  introduced: []
+  records: 30
+  gbif_key: 2370287
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -122,14 +132,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Takahashi, T. 2014. A new species of ''''Petrochromis'''' (Perciformes: Cichlidae) from Lake Tanganyika. Ichthyological
-    Research 61(3): 252–264. doi:10.1007/s10228-014-0396-9'
+  text: 'Takahashi, T. 2014. A new species of ''''Petrochromis'''' (Perciformes: Cichlidae) from Lake Tanganyika.
+    Ichthyological Research 61(3): 252–264. doi:10.1007/s10228-014-0396-9'
 - kind: database
-  text: Catalogue of Life, latest release — Petrochromis Boulenger, 1898 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Petrochromis Boulenger, 1898 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVNFD
 - kind: encyclopedia
   text: Wikipedia contributors. “Petrochromis”. English Wikipedia, revision 1355994357.
   url: https://en.wikipedia.org/w/index.php?title=Petrochromis&oldid=1355994357
+- kind: database
+  text: GBIF.org — occurrence records of Petrochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370287
 curation:
   status: draft
   origin: ai-draft

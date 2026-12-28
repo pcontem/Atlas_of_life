@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Includes the mangrove rivulus, a fish that can fertilise its own eggs and live for weeks out of water.
 extant: true
 size:
-  length_m:
-  - 0.075
-  - 0.075
+  length_m: [0.075, 0.075]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -70,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, GF, GP, US]
+  introduced: []
+  records: 746
+  gbif_key: 2349288
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -81,8 +89,8 @@ images:
   file: Kryptolebias hermaphroditus.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/44/Kryptolebias_hermaphroditus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Kryptolebias_hermaphroditus.jpg
-  artist: Nathalia Kaluana Rodrigues da Costa, Roney Emanuel Costa de Paiva, Márcio Joaquim da Silva, Telton Pedro Anselmo
-    Ramos, Sergio Maia Queiroz Lima
+  artist: Nathalia Kaluana Rodrigues da Costa, Roney Emanuel Costa de Paiva, Márcio Joaquim da Silva, Telton Pedro
+    Anselmo Ramos, Sergio Maia Queiroz Lima
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   date: '2017-11-13'
@@ -113,11 +121,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Kryptolebias Costa, 2004 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Kryptolebias Costa, 2004 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVFNL
 - kind: encyclopedia
   text: Wikipedia contributors. “Kryptolebias”. English Wikipedia, revision 1367802571.
   url: https://en.wikipedia.org/w/index.php?title=Kryptolebias&oldid=1367802571
+- kind: database
+  text: GBIF.org — occurrence records of Kryptolebias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349288
 curation:
   status: draft
   origin: ai-draft

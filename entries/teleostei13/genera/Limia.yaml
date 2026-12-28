@@ -146,6 +146,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CU, DO, HT, KY]
+  introduced: []
+  records: 50
+  gbif_key: 2349550
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -200,26 +210,31 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Spikes, Montrai; Rodríguez-Silva, Rodet; Bennett, Kerri-Ann; Bräger, Stefan; Josaphat, James; Torres-Pineda, Patricia;
-    Ernst, Anja; Havenstein, Katja; Schlupp, Ingo; Tiedemann, Ralph 2021. A phylogeny of the genus Limia (Teleostei: Poeciliidae)
-    suggests a single-lake radiation nested in a Caribbean-wide allopatric speciation scenario. BMC Research Notes 14. doi:10.1186/s13104-021-05843-x'
+  text: 'Spikes, Montrai; Rodríguez-Silva, Rodet; Bennett, Kerri-Ann; Bräger, Stefan; Josaphat, James; Torres-Pineda,
+    Patricia; Ernst, Anja; Havenstein, Katja; Schlupp, Ingo; Tiedemann, Ralph 2021. A phylogeny of the genus Limia
+    (Teleostei: Poeciliidae) suggests a single-lake radiation nested in a Caribbean-wide allopatric speciation scenario.
+    BMC Research Notes 14. doi:10.1186/s13104-021-05843-x'
 - kind: literature
-  text: 'Rodriguez-Silva, Rodet; Torres-Pineda, Patricia; Josaphat, James 2020. Limia mandibularis, a new livebearing fish
-    (Cyprinodontiformes: Poeciliidae) from Lake Miragoane, Haiti. Zootaxa 4768(3): 395–404. doi:10.11646/zootaxa.4768.3.6'
+  text: 'Rodriguez-Silva, Rodet; Torres-Pineda, Patricia; Josaphat, James 2020. Limia mandibularis, a new livebearing
+    fish (Cyprinodontiformes: Poeciliidae) from Lake Miragoane, Haiti. Zootaxa 4768(3): 395–404. doi:10.11646/zootaxa.4768.3.6'
 - kind: literature
-  text: 'Weaver, Pablo; Cruz, Alexander; Johnson, Steven Euston; Dupin, Julia; Weaver, Kathleen 2016. Colonizing the Caribbean:
-    Biogeography and evolution of livebearing fishes of the genus Limia (Poeciliidae). Journal of Biogeography 43(9): 1808–1819.
-    doi:10.1111/jbi.12798'
+  text: 'Weaver, Pablo; Cruz, Alexander; Johnson, Steven Euston; Dupin, Julia; Weaver, Kathleen 2016. Colonizing
+    the Caribbean: Biogeography and evolution of livebearing fishes of the genus Limia (Poeciliidae). Journal of
+    Biogeography 43(9): 1808–1819. doi:10.1111/jbi.12798'
 - kind: literature
-  text: 'Rodriguez-Silva, Rodet; Spikes, Montrai; Iturriaga, Manuel; Bennett, Kerri-Ann; Josaphat, James; Torres-Pineda, Patricia;
-    Bräger, Stefan; Schlupp, Ingo 2021. Feeding strategies and diet variation in livebearing fishes of the genus ''''Limia''''
-    (Cyprinodontiformes: Poeciliidae) in the Greater Antilles. Ecology of Freshwater Fish 31(2): 389–400. doi:10.1111/eff.12638'
+  text: 'Rodriguez-Silva, Rodet; Spikes, Montrai; Iturriaga, Manuel; Bennett, Kerri-Ann; Josaphat, James; Torres-Pineda,
+    Patricia; Bräger, Stefan; Schlupp, Ingo 2021. Feeding strategies and diet variation in livebearing fishes of
+    the genus ''''Limia'''' (Cyprinodontiformes: Poeciliidae) in the Greater Antilles. Ecology of Freshwater Fish
+    31(2): 389–400. doi:10.1111/eff.12638'
 - kind: database
   text: Catalogue of Life, latest release — Limia Poey, 1854 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVHJS
 - kind: encyclopedia
   text: Wikipedia contributors. “Limia”. English Wikipedia, revision 1362971117.
   url: https://en.wikipedia.org/w/index.php?title=Limia&oldid=1362971117
+- kind: database
+  text: GBIF.org — occurrence records of Limia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349550
 curation:
   status: draft
   origin: ai-draft

@@ -69,9 +69,18 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: bowden-jamaica
+distribution:
+  summary: ''
+  countries: [AU, BL, BM, BQ, BR, CO, CV, CW, EG, ES, GF, IL, JP, MQ, MV, MX, NC, NF, PF, RE, SC, UM, US, ZA]
+  introduced: []
+  records: 1352
+  gbif_key: 2369255
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -138,16 +147,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: D. P. Domning and J. M. Clark. 1993. Jamaican Tertiary marine Vertebratra. Geological Society of America Memoir 182:413-415
+  text: D. P. Domning and J. M. Clark. 1993. Jamaican Tertiary marine Vertebratra. Geological Society of America
+    Memoir 182:413-415
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Platybelone (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platybelone
 - kind: database
-  text: Catalogue of Life, latest release — Platybelone Fowler, 1919 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Platybelone Fowler, 1919 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVPV4
 - kind: encyclopedia
   text: Wikipedia contributors. “Platybelone”. English Wikipedia, revision 1362811433.
   url: https://en.wikipedia.org/w/index.php?title=Platybelone&oldid=1362811433
+- kind: database
+  text: GBIF.org — occurrence records of Platybelone per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369255
 curation:
   status: draft
   origin: ai-draft

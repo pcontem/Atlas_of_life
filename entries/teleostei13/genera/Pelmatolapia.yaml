@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, CI, PF, US]
+  introduced: []
+  records: 1356
+  gbif_key: 7009702
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,15 +108,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Andreas R.Dunz 2013. Molecular phylogeny and revised classification of the haplotilapiine cichlid fishes formerly
-    referred to as ''''Tilapia''''. Molecular Phylogenetics and Evolution 68(1): 64–80. doi:10.1016/j.ympev.2013.03.015'
+  text: 'Andreas R.Dunz 2013. Molecular phylogeny and revised classification of the haplotilapiine cichlid fishes
+    formerly referred to as ''''Tilapia''''. Molecular Phylogenetics and Evolution 68(1): 64–80. doi:10.1016/j.ympev.2013.03.015'
 - kind: database
-  text: Catalogue of Life, latest release — Pelmatolapia Thys van den Audenaerde, 1969 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Pelmatolapia Thys van den Audenaerde, 1969 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVP33
 - kind: encyclopedia
   text: Wikipedia contributors. “Pelmatolapia”. English Wikipedia, revision 1367803901.
   url: https://en.wikipedia.org/w/index.php?title=Pelmatolapia&oldid=1367803901
+- kind: database
+  text: GBIF.org — occurrence records of Pelmatolapia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/7009702
 curation:
   status: draft
   origin: ai-draft

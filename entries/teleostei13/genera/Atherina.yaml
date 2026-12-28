@@ -96,27 +96,27 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Emilia-Romagna
-  - Piedmont
-  - Tuscany
+  regions: [Emilia-Romagna, Piedmont, Tuscany]
   interval: Ypresian–Messinian
   occurrences: 12
-  ma:
-  - 5.333
-  - 56.0
+  ma: [5.333, 56.0]
+  id:
+  - unnamed-alba-italy
+  - unnamed-cherasco-italy
+  - unnamed-orciano-pisano-italy
+  - unnamed-verduno-tanaro-left-bank-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
-  - Rhodes
+  regions: [Crete, Rhodes]
   interval: Tortonian–Gelasian
   occurrences: 4
-  ma:
-  - 1.8
-  - 11.63
+  ma: [1.8, 11.63]
+  id:
+  - unnamed-faliraki-south-greece
+  - unnamed-potamida-section-sample-pota12-13-greece
+  - unnamed-voutes-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -124,20 +124,17 @@ formations:
   regions: []
   interval: Serravallian
   occurrences: 3
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: unnamed-karagaily-section-level-10-kazakhstan
 - formation: Lindos Bay
   group: ''
   members: []
   country: Greece
-  regions:
-  - Rhodes
+  regions: [Rhodes]
   interval: Gelasian–Ionian
   occurrences: 3
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id: lindos-bay-greece
 - formation: Rifle Butts
   group: Kaierero
   members: []
@@ -145,44 +142,35 @@ formations:
   regions: []
   interval: Altonian
   occurrences: 2
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: rifle-butts-new-zealand
 - formation: Hrušky
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Mikulov
+  regions: [Mikulov]
   interval: Badenian
   occurrences: 2
-  ma:
-  - 12.8
-  - 13.82
+  ma: [12.8, 13.82]
+  id: hrusky-czech-republic
 - formation: Unnamed unit
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Louisiana
-  - Texas
+  regions: [Louisiana, Texas]
   interval: Lutetian–Priabonian
   occurrences: 2
-  ma:
-  - 33.9
-  - 48.07
+  ma: [33.9, 48.07]
+  id: [stone-city-united-states, yazoo-clay-united-states]
 - formation: Moodys Branch
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Mississippi
+  regions: [Alabama, Mississippi]
   interval: Bartonian
   occurrences: 2
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: moodys-branch-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -190,9 +178,8 @@ formations:
   regions: []
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-saubriges-paleocanyon-chattian-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -200,9 +187,8 @@ formations:
   regions: []
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: unnamed-baghmishehmarzdaran-iran
 - formation: Unnamed unit
   group: ''
   members: []
@@ -210,42 +196,45 @@ formations:
   regions: []
   interval: Sarmatian
   occurrences: 1
-  ma:
-  - 11.63
-  - 12.8
+  ma: [11.63, 12.8]
+  id: unnamed-naslavcea-moldova
 - formation: Unnamed unit
   group: ''
   members: []
   country: Indonesia
-  regions:
-  - Aceh
+  regions: [Aceh]
   interval: Neogene
   occurrences: 1
-  ma:
-  - 2.58
-  - 23.04
+  ma: [2.58, 23.04]
+  id: unnamed-peudada-indonesia
 - formation: Sant’Agata Fossili
   group: ''
   members: []
   country: Italy
-  regions:
-  - Asti
+  regions: [Asti]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: santagata-fossili-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Mecklenburg-Vorpommern
+  regions: [Mecklenburg-Vorpommern]
   interval: Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: unnamed-sternberger-gestein-germany
+distribution:
+  summary: ''
+  countries: [BE, DE, ES, FR, GB, GR, HR, IE, IL, IT, JE, MR, NL, NZ, PT, RU, SE, SI, SN, TR, UA, ZA]
+  introduced: []
+  records: 14430
+  gbif_key: 2348168
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -290,16 +279,16 @@ images:
   height: 1024
   review: unreviewed
 - kind: life
-  file: Atherina presbyter - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ13800021.tif
+  file: Atherina presbyter - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ13800021.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Atherina_presbyter_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ13800021.tif/lossy-page1-960px-Atherina_presbyter_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ13800021.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Atherina_presbyter_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ13800021.tif
   artist: Unknown (no author on the Commons page)
   license: Public domain
   license_url: ''
   date: between 17
-  caption: Atherina presbyter - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam -
-    UBA01 IZ13800021
+  caption: Atherina presbyter - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ13800021
   width: 2556
   height: 3225
   review: unreviewed
@@ -314,17 +303,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Atherina (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Atherina
 - kind: database
-  text: Catalogue of Life, latest release — Atherina Linnaeus, 1758 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Atherina Linnaeus, 1758 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTY9L
 - kind: encyclopedia
   text: Wikipedia contributors. “Atherina”. English Wikipedia, revision 1387646030.
   url: https://en.wikipedia.org/w/index.php?title=Atherina&oldid=1387646030
+- kind: database
+  text: GBIF.org — occurrence records of Atherina per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2348168
 curation:
   status: draft
   origin: ai-draft

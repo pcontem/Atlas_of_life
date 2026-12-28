@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Killifishes of seasonal pools in the Paraguay and nearby basins.
 extant: true
 size:
-  length_m:
-  - 0.075
-  - 0.075
+  length_m: [0.075, 0.075]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -70,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 15
+  gbif_key: 2349055
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -112,14 +120,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Costa, W.J.E.M. 2015. Taxonomy of the seasonal killifish genus ''''Neofundulus'''' in the Brazilian Pantanal (Cyprinodontiformes:
-    Rivulidae). Vertebrate Zoology 65(1): 15–25. doi:10.3897/vz.65.e31500'
+  text: 'Costa, W.J.E.M. 2015. Taxonomy of the seasonal killifish genus ''''Neofundulus'''' in the Brazilian Pantanal
+    (Cyprinodontiformes: Rivulidae). Vertebrate Zoology 65(1): 15–25. doi:10.3897/vz.65.e31500'
 - kind: database
-  text: Catalogue of Life, latest release — Neofundulus Myers, 1924 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Neofundulus Myers, 1924 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVLRB
 - kind: encyclopedia
   text: Wikipedia contributors. “Neofundulus”. English Wikipedia, revision 1363688460.
   url: https://en.wikipedia.org/w/index.php?title=Neofundulus&oldid=1363688460
+- kind: database
+  text: GBIF.org — occurrence records of Neofundulus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349055
 curation:
   status: draft
   origin: ai-draft

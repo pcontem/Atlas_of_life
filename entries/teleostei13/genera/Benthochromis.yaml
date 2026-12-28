@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CD]
+  introduced: []
+  records: 12
+  gbif_key: 2373770
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -68,14 +78,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Takahashi, T. 2008. Description of a new cichlid fish species of the genus Benthochromis (Perciformes: Cichlidae)
-    from Lake Tanganyika. Journal of Fish Biology 72(3): 603–613. doi:10.1111/j.1095-8649.2007.01727.x'
+  text: 'Takahashi, T. 2008. Description of a new cichlid fish species of the genus Benthochromis (Perciformes:
+    Cichlidae) from Lake Tanganyika. Journal of Fish Biology 72(3): 603–613. doi:10.1111/j.1095-8649.2007.01727.x'
 - kind: database
-  text: Catalogue of Life, latest release — Benthochromis Poll, 1986 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Benthochromis Poll, 1986 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTZK7
 - kind: encyclopedia
   text: Wikipedia contributors. “Benthochromis”. English Wikipedia, revision 1285384274.
   url: https://en.wikipedia.org/w/index.php?title=Benthochromis&oldid=1285384274
+- kind: database
+  text: GBIF.org — occurrence records of Benthochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2373770
 curation:
   status: draft
   origin: ai-draft

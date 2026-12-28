@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The Mexican rivulus, the only annual killifish of North America.
 extant: true
 size:
-  length_m:
-  - 0.04
-  - 0.04
+  length_m: [0.04, 0.04]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 7871863
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -46,11 +54,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Millerichthys Costa, 1995 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Millerichthys Costa, 1995 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVKNC
 - kind: encyclopedia
   text: Wikipedia contributors. “Mexican rivulus”. English Wikipedia, revision 1354665093.
   url: https://en.wikipedia.org/w/index.php?title=Mexican_rivulus&oldid=1354665093
+- kind: database
+  text: GBIF.org — occurrence records of Millerichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/7871863
 curation:
   status: draft
   origin: ai-draft

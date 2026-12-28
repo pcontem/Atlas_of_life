@@ -72,13 +72,21 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: bermont-united-states
+distribution:
+  summary: ''
+  countries: [CA, US]
+  introduced: []
+  records: 29021
+  gbif_key: 2412291
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -145,16 +153,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Menidia (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Menidia
 - kind: database
-  text: Catalogue of Life, latest release — Menidia Bonaparte, 1836 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Menidia Bonaparte, 1836 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVJQJ
 - kind: encyclopedia
   text: Wikipedia contributors. “Menidia”. English Wikipedia, revision 1366283952.
   url: https://en.wikipedia.org/w/index.php?title=Menidia&oldid=1366283952
+- kind: database
+  text: GBIF.org — occurrence records of Menidia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2412291
 curation:
   status: draft
   origin: ai-draft

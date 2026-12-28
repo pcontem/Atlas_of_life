@@ -56,6 +56,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CM]
+  introduced: []
+  records: 9
+  gbif_key: 2370869
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,14 +108,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Böhne A, Oğuzhan Z, Chrysostomakis I, Vitt S, Meuthen D, Martin S, Kukowka S, Thünken T 2023. Evidence for selfing
-    in a vertebrate from whole-genome sequencing. Genome Res 33(12): 2133–42. doi:10.1101/gr.277368.122'
+  text: 'Böhne A, Oğuzhan Z, Chrysostomakis I, Vitt S, Meuthen D, Martin S, Kukowka S, Thünken T 2023. Evidence
+    for selfing in a vertebrate from whole-genome sequencing. Genome Res 33(12): 2133–42. doi:10.1101/gr.277368.122'
 - kind: database
-  text: Catalogue of Life, latest release — Benitochromis Lamboj, 2001 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Benitochromis Lamboj, 2001 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTZHP
 - kind: encyclopedia
   text: Wikipedia contributors. “Benitochromis”. English Wikipedia, revision 1367803452.
   url: https://en.wikipedia.org/w/index.php?title=Benitochromis&oldid=1367803452
+- kind: database
+  text: GBIF.org — occurrence records of Benitochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370869
 curation:
   status: draft
   origin: ai-draft

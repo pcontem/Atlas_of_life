@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [CD, TZ, ZM]
+  introduced: []
+  records: 24
+  gbif_key: 2371668
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,14 +108,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Takahashi, R.; Watanabe, K.; Nishida, M.; Hori, M. 2007. Evolution of feeding specialization in Tanganyikan scale-eating
-    cichlids: A molecular phylogenetic approach. BMC Evolutionary Biology 7(1): 195. doi:10.1186/1471-2148-7-195'
+  text: 'Takahashi, R.; Watanabe, K.; Nishida, M.; Hori, M. 2007. Evolution of feeding specialization in Tanganyikan
+    scale-eating cichlids: A molecular phylogenetic approach. BMC Evolutionary Biology 7(1): 195. doi:10.1186/1471-2148-7-195'
 - kind: database
-  text: Catalogue of Life, latest release — Perissodus Boulenger, 1898 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Perissodus Boulenger, 1898 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVMT2
 - kind: encyclopedia
   text: Wikipedia contributors. “Perissodus”. English Wikipedia, revision 1321735763.
   url: https://en.wikipedia.org/w/index.php?title=Perissodus&oldid=1321735763
+- kind: database
+  text: GBIF.org — occurrence records of Perissodus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371668
 curation:
   status: draft
   origin: ai-draft

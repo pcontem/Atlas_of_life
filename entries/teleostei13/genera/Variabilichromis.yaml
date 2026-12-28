@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The black lamprologus of Lake Tanganyika, whose yellow young turn dark.
 extant: true
 size:
-  length_m:
-  - 0.103
-  - 0.103
+  length_m: [0.103, 0.103]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [TZ, ZM]
+  introduced: []
+  records: 11
+  gbif_key: 2371138
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -82,23 +90,26 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Takeuchi, Y.; Ochi, H.; Kohda, M.; Sinyinza, D.; Hori, M. 2010. A 20-year census of a rocky littoral fish community
-    in Lake Tanganyika. Ecology of Freshwater Fish 19(2): 239–248. doi:10.1111/j.1600-0633.2010.00408.x'
+  text: 'Takeuchi, Y.; Ochi, H.; Kohda, M.; Sinyinza, D.; Hori, M. 2010. A 20-year census of a rocky littoral fish
+    community in Lake Tanganyika. Ecology of Freshwater Fish 19(2): 239–248. doi:10.1111/j.1600-0633.2010.00408.x'
 - kind: literature
   text: Sturmbauer, Christian 2008. Patterns and Processes of Speciation in Ancient Lakes. doi:10.1007/978-1-4020-9582-5_5
 - kind: literature
-  text: 'Ota, Kazutaka 2012. Testes Investment along a Vertical Depth Gradient in an Herbivorous Fish. Ethology 118(7): 683–693.
-    doi:10.1111/j.1439-0310.2012.02056.x'
+  text: 'Ota, Kazutaka 2012. Testes Investment along a Vertical Depth Gradient in an Herbivorous Fish. Ethology
+    118(7): 683–693. doi:10.1111/j.1439-0310.2012.02056.x'
 - kind: literature
-  text: 'Sturmbauer, Christian 1994. Mitochondrial Phylogeny of the Lamprologini, the Major Substrate Spawning Lineage of
-    Cichild Fishes from Lake Tanganyika in Eastern Africa. Molecular Biology and Evolution 11(4): 691–703. doi:10.1093/oxfordjournals.molbev.a040148'
+  text: 'Sturmbauer, Christian 1994. Mitochondrial Phylogeny of the Lamprologini, the Major Substrate Spawning Lineage
+    of Cichild Fishes from Lake Tanganyika in Eastern Africa. Molecular Biology and Evolution 11(4): 691–703. doi:10.1093/oxfordjournals.molbev.a040148'
 - kind: database
-  text: Catalogue of Life, latest release — Variabilichromis Colombé & Allgayer, 1985 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Variabilichromis Colombé & Allgayer, 1985 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVXXM
 - kind: encyclopedia
   text: Wikipedia contributors. “Variabilichromis moorii”. English Wikipedia, revision 1392218972.
   url: https://en.wikipedia.org/w/index.php?title=Variabilichromis_moorii&oldid=1392218972
+- kind: database
+  text: GBIF.org — occurrence records of Variabilichromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371138
 curation:
   status: draft
   origin: ai-draft

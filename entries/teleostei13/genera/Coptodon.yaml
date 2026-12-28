@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Redbelly tilapia and relatives, plant-eating tilapias that guard eggs on the bottom.
 extant: true
 size:
-  length_m:
-  - 0.45
-  - 0.45
+  length_m: [0.45, 0.45]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -208,6 +206,59 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries:
+  - AO
+  - AR
+  - BD
+  - BR
+  - BW
+  - CI
+  - CM
+  - CN
+  - CO
+  - EG
+  - GA
+  - GM
+  - GN
+  - HK
+  - IL
+  - JO
+  - JP
+  - KE
+  - MA
+  - MG
+  - ML
+  - MO
+  - MR
+  - MU
+  - MW
+  - MX
+  - MZ
+  - NC
+  - NG
+  - PR
+  - SL
+  - SN
+  - SZ
+  - TD
+  - TR
+  - TW
+  - TZ
+  - UG
+  - US
+  - VN
+  - ZA
+  - ZM
+  - ZW
+  introduced: []
+  records: 5629
+  gbif_key: 9619538
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -219,11 +270,11 @@ images:
   file: Cichlidae (10.3897-zse.96.55837) Figure 9 Coptodon zillii.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Cichlidae_%2810.3897-zse.96.55837%29_Figure_9_Coptodon_zillii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Cichlidae_(10.3897-zse.96.55837)_Figure_9_Coptodon_zillii.jpg
-  artist: 'Bayçelebi E (2020) Distribution and diversity of fish from Seyhan, Ceyhan and Orontes river systems. Zoosystematics
-    and Evolution 96(2): 747-767. https://doi.org/10.3897/zse.96.55837 | permission = This file is licensed under the Creative
-    Commons Attribution 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix
-    – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to
-    the license, and ind'
+  artist: 'Bayçelebi E (2020) Distribution and diversity of fish from Seyhan, Ceyhan and Orontes river systems.
+    Zoosystematics and Evolution 96(2): 747-767. https://doi.org/10.3897/zse.96.55837 | permission = This file is
+    licensed under the Creative Commons Attribution 4.0 International license. You are free: to share – to copy,
+    distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution –
+    You must give appropriate credit, provide a link to the license, and ind'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-11-19'
@@ -280,8 +331,8 @@ sources:
 - kind: literature
   text: Azeroual, A. 2014. ''Tilapia ismailiaensis''. The IUCN Red List of Threatened Species 2010. doi:10.2305/IUCN.UK.2010-3.RLTS.T182491A7897184.en
 - kind: literature
-  text: 'Neumann, D. 2016. Annotated checklist for fishes of the Main Nile Basin in the Sudan and Egypt based on recent specimen
-    records (2006-2015). Cybium 40(4): 287–317. doi:10.26028/cybium/2016-404-004'
+  text: 'Neumann, D. 2016. Annotated checklist for fishes of the Main Nile Basin in the Sudan and Egypt based on
+    recent specimen records (2006-2015). Cybium 40(4): 287–317. doi:10.26028/cybium/2016-404-004'
 - kind: literature
   text: 'Ford, A.G.P. 2019. Molecular phylogeny of Oreochromis (Cichlidae: Oreochromini) reveals mito-nuclear discordance
     and multiple colonisation of adverse aquatic environments. Mol. Phylogenet. Evol. 136: 215–226. doi:10.1016/j.ympev.2019.04.008'
@@ -291,6 +342,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Coptodon”. English Wikipedia, revision 1367803468.
   url: https://en.wikipedia.org/w/index.php?title=Coptodon&oldid=1367803468
+- kind: database
+  text: GBIF.org — occurrence records of Coptodon per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/9619538
 curation:
   status: draft
   origin: ai-draft

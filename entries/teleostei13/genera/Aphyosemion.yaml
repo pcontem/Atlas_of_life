@@ -680,6 +680,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BJ, CG, CM, GA]
+  introduced: []
+  records: 57
+  gbif_key: 2348195
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -737,17 +747,21 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: 'Valdesalici, Stefano; Eberl, Wolfgang 2013. ''''Aphyosemion grelli'''' (Cyprinodontiformes: Nothobranchiidae), a
-    new species from the Massif du Chaillu, southern Gabon. Vertebrate Zoology 63(2): 155–160. doi:10.3897/vz.63.e31422'
+  text: 'Valdesalici, Stefano; Eberl, Wolfgang 2013. ''''Aphyosemion grelli'''' (Cyprinodontiformes: Nothobranchiidae),
+    a new species from the Massif du Chaillu, southern Gabon. Vertebrate Zoology 63(2): 155–160. doi:10.3897/vz.63.e31422'
 - kind: literature
-  text: 'Agnese, Jean-François; Legros, Olivier; Cazaux, Benoite; Estivals, Guillain 2013. ''''Aphyosemion pamaense'''', a
-    new killifish species (Cyprinodontiformes: Nothobranchiidae) from Cameroon. Zootaxa 3670(4): 516–530. doi:10.11646/zootaxa.3670.4.6'
+  text: 'Agnese, Jean-François; Legros, Olivier; Cazaux, Benoite; Estivals, Guillain 2013. ''''Aphyosemion pamaense'''',
+    a new killifish species (Cyprinodontiformes: Nothobranchiidae) from Cameroon. Zootaxa 3670(4): 516–530. doi:10.11646/zootaxa.3670.4.6'
 - kind: database
-  text: Catalogue of Life, latest release — Aphyosemion Myers, 1924 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Aphyosemion Myers, 1924 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTXPZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Aphyosemion”. English Wikipedia, revision 1390199027.
   url: https://en.wikipedia.org/w/index.php?title=Aphyosemion&oldid=1390199027
+- kind: database
+  text: GBIF.org — occurrence records of Aphyosemion per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2348195
 curation:
   status: draft
   origin: ai-draft

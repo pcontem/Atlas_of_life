@@ -176,6 +176,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BW, NA, TZ, UG, ZA, ZM]
+  introduced: []
+  records: 193
+  gbif_key: 2350279
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -187,9 +197,9 @@ images:
   file: Lacustricola johnstoni (10.3897-zookeys.923.48420) Figure 3.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Lacustricola_johnstoni_%2810.3897-zookeys.923.48420%29_Figure_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Lacustricola_johnstoni_(10.3897-zookeys.923.48420)_Figure_3.jpg
-  artist: 'Bragança PHN, van Zeeventer RM, Bills R, Tweddle D, Chakona A (2020) Diversity of the southern Africa Lacustricola
-    Myers, 1924 and redescription of Lacustricola johnstoni (Günther, 1894) and Lacustricola myaposae (Boulenger, 1908) (Cyprinodontiformes,
-    Procatopodidae). ZooKeys 923: 91-113. https://doi.org/10.3897/zookeys.923.48420'
+  artist: 'Bragança PHN, van Zeeventer RM, Bills R, Tweddle D, Chakona A (2020) Diversity of the southern Africa
+    Lacustricola Myers, 1924 and redescription of Lacustricola johnstoni (Günther, 1894) and Lacustricola myaposae
+    (Boulenger, 1908) (Cyprinodontiformes, Procatopodidae). ZooKeys 923: 91-113. https://doi.org/10.3897/zookeys.923.48420'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-04-01'
@@ -201,9 +211,9 @@ images:
   file: Lacustricola myaposae (10.3897-zookeys.923.48420) Figure 7.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Lacustricola_myaposae_%2810.3897-zookeys.923.48420%29_Figure_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Lacustricola_myaposae_(10.3897-zookeys.923.48420)_Figure_7.jpg
-  artist: 'Bragança PHN, van Zeeventer RM, Bills R, Tweddle D, Chakona A (2020) Diversity of the southern Africa Lacustricola
-    Myers, 1924 and redescription of Lacustricola johnstoni (Günther, 1894) and Lacustricola myaposae (Boulenger, 1908) (Cyprinodontiformes,
-    Procatopodidae). ZooKeys 923: 91-113. https://doi.org/10.3897/zookeys.923.48420'
+  artist: 'Bragança PHN, van Zeeventer RM, Bills R, Tweddle D, Chakona A (2020) Diversity of the southern Africa
+    Lacustricola Myers, 1924 and redescription of Lacustricola johnstoni (Günther, 1894) and Lacustricola myaposae
+    (Boulenger, 1908) (Cyprinodontiformes, Procatopodidae). ZooKeys 923: 91-113. https://doi.org/10.3897/zookeys.923.48420'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-04-01'
@@ -246,11 +256,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Lacustricola Myers, 1924 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Lacustricola Myers, 1924 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVGL9
 - kind: encyclopedia
   text: Wikipedia contributors. “Lacustricola”. English Wikipedia, revision 1387456437.
   url: https://en.wikipedia.org/w/index.php?title=Lacustricola&oldid=1387456437
+- kind: database
+  text: GBIF.org — occurrence records of Lacustricola per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2350279
 curation:
   status: draft
   origin: ai-draft

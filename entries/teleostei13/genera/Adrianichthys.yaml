@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1367832451.
 summary: Duckbilled ricefishes of the ancient lakes of Sulawesi, some perhaps extinct.
 extant: true
 size:
-  length_m:
-  - 0.171
-  - 0.171
+  length_m: [0.171, 0.171]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -46,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [ID]
+  introduced: []
+  records: 7
+  gbif_key: 2368371
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -88,11 +96,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Adrianichthys Weber, 1913 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Adrianichthys Weber, 1913 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTWPH
 - kind: encyclopedia
   text: Wikipedia contributors. “Adrianichthys”. English Wikipedia, revision 1367832451.
   url: https://en.wikipedia.org/w/index.php?title=Adrianichthys&oldid=1367832451
+- kind: database
+  text: GBIF.org — occurrence records of Adrianichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2368371
 curation:
   status: draft
   origin: ai-draft

@@ -29,24 +29,20 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: monterey-united-states
 - formation: Puente
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: puente-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -65,8 +61,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. S. Jordan and J. Z. Gilbert. 1919. Fossil Fishes of the Miocene (Monterey) Formations. Leland Stanford Junior University
-    Publications, University Series
+  text: D. S. Jordan and J. Z. Gilbert. 1919. Fossil Fishes of the Miocene (Monterey) Formations. Leland Stanford
+    Junior University Publications, University Series
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Zanteclites (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zanteclites

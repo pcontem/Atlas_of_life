@@ -74,6 +74,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AT, AU, CR, HN, ID, MX, NI, PA, PR, RE, SV, TW, US]
+  introduced: []
+  records: 843
+  gbif_key: 2370023
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -140,17 +150,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: Valdez, Jose W.; Mandrekar, Kapil 2019. Assessing the Species in the CARES Preservation Program and the Role of Aquarium
-    Hobbyists in Freshwater Fish Conservation. Fishes 4(4). doi:10.3390/fishes4040049
+  text: Valdez, Jose W.; Mandrekar, Kapil 2019. Assessing the Species in the CARES Preservation Program and the
+    Role of Aquarium Hobbyists in Freshwater Fish Conservation. Fishes 4(4). doi:10.3390/fishes4040049
 - kind: literature
-  text: 'McMahan, C.D.; Matamoros, W.A.; Barraza, E.; Kutz, K.; Chakrabarty, P. 2014. Taxonomic Status of the Lago Coatepeque
-    Endemic Convict Cichlid Amatitlania coatepeque (Teleostei: Cichlidae). Copeia 2014(4): 633–638. doi:10.1643/CI-13-153'
+  text: 'McMahan, C.D.; Matamoros, W.A.; Barraza, E.; Kutz, K.; Chakrabarty, P. 2014. Taxonomic Status of the Lago
+    Coatepeque Endemic Convict Cichlid Amatitlania coatepeque (Teleostei: Cichlidae). Copeia 2014(4): 633–638. doi:10.1643/CI-13-153'
 - kind: database
-  text: Catalogue of Life, latest release — Amatitlania Schmitter-Soto, 2007 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Amatitlania Schmitter-Soto, 2007 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTWSX
 - kind: encyclopedia
   text: Wikipedia contributors. “Amatitlania”. English Wikipedia, revision 1386254601.
   url: https://en.wikipedia.org/w/index.php?title=Amatitlania&oldid=1386254601
+- kind: database
+  text: GBIF.org — occurrence records of Amatitlania per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370023
 curation:
   status: draft
   origin: ai-draft

@@ -30,46 +30,48 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: palos-verdes-sand-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-carpinteria-asphalt-pit-united-states
 - formation: San Pedro
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Chibanian
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: san-pedro-united-states
 - formation: Timms Point Silt
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Chibanian
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: timms-point-silt-united-states
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 1318
+  gbif_key: 2412418
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -136,17 +138,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California: A
-    systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
+  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California:
+    A systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Atherinops (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Atherinops
 - kind: database
-  text: Catalogue of Life, latest release — Atherinops Steindachner, 1876 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Atherinops Steindachner, 1876 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTYBB
 - kind: encyclopedia
   text: Wikipedia contributors. “Topsmelt silverside”. English Wikipedia, revision 1358983569.
   url: https://en.wikipedia.org/w/index.php?title=Topsmelt_silverside&oldid=1358983569
+- kind: database
+  text: GBIF.org — occurrence records of Atherinops per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2412418
 curation:
   status: draft
   origin: ai-draft

@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1366346195.
 summary: Rivulines of Central America and northwestern South America.
 extant: true
 size:
-  length_m:
-  - 0.09
-  - 0.09
+  length_m: [0.09, 0.09]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -190,6 +188,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CO, CR, MX, PA]
+  introduced: []
+  records: 238
+  gbif_key: 2349287
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -244,11 +252,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Cynodonichthys Meek, 1904 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Cynodonichthys Meek, 1904 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV6VB
 - kind: encyclopedia
   text: Wikipedia contributors. “Cynodonichthys”. English Wikipedia, revision 1366346195.
   url: https://en.wikipedia.org/w/index.php?title=Cynodonichthys&oldid=1366346195
+- kind: database
+  text: GBIF.org — occurrence records of Cynodonichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349287
 curation:
   status: draft
   origin: ai-draft

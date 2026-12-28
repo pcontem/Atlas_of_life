@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, CO]
+  introduced: []
+  records: 64
+  gbif_key: 2369216
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -50,12 +60,15 @@ silhouette:
   genus_level: true
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Pseudotylosurus Fernández-Yépez, 1948 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Pseudotylosurus Fernández-Yépez, 1948 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVQV5
 - kind: encyclopedia
   text: Wikipedia contributors. “Pseudotylosurus”. English Wikipedia, revision 1010551554.
   url: https://en.wikipedia.org/w/index.php?title=Pseudotylosurus&oldid=1010551554
+- kind: database
+  text: GBIF.org — occurrence records of Pseudotylosurus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369216
 curation:
   status: draft
   origin: ai-draft

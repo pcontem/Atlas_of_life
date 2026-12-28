@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Congo cichlid with one species, the sister of all other African cichlids.
 extant: true
 size:
-  length_m:
-  - 0.295
-  - 0.295
+  length_m: [0.295, 0.295]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2370093
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -58,14 +66,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Keck, Benjamin P.; Hulsey, C. Darrin 2014. Continental monophyly of cichlid fishes and the phylogenetic position
-    of Heterochromis multidens. Molecular Phylogenetics and Evolution 73: 53–59. doi:10.1016/j.ympev.2014.01.011'
+  text: 'Keck, Benjamin P.; Hulsey, C. Darrin 2014. Continental monophyly of cichlid fishes and the phylogenetic
+    position of Heterochromis multidens. Molecular Phylogenetics and Evolution 73: 53–59. doi:10.1016/j.ympev.2014.01.011'
 - kind: database
-  text: Catalogue of Life, latest release — Heterochromis Regan, 1922 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Heterochromis Regan, 1922 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVBRY
 - kind: encyclopedia
   text: Wikipedia contributors. “Heterochromis”. English Wikipedia, revision 1345031944.
   url: https://en.wikipedia.org/w/index.php?title=Heterochromis&oldid=1345031944
+- kind: database
+  text: GBIF.org — occurrence records of Heterochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370093
 curation:
   status: draft
   origin: ai-draft

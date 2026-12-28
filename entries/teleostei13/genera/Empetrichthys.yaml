@@ -42,13 +42,21 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: labontan-beds-united-states
+distribution:
+  summary: ''
+  countries: [US]
+  introduced: []
+  records: 29
+  gbif_key: 2347667
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -103,28 +111,32 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California: A
-    systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
+  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California:
+    A systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
 - kind: literature
-  text: 'Webb, Shane A.; Graves, Jefferson A.; Macias-Garcia, Constantino; Magurran, Anne E.; Foighil, Diarmaid Ó; Ritchie,
-    Michael G. 2004. Molecular phylogeny of the livebearing Goodeidae (Cyprinodontiformes). Molecular Phylogenetics and Evolution
-    30(3): 527–544. doi:10.1016/S1055-7903(03)00257-4'
+  text: 'Webb, Shane A.; Graves, Jefferson A.; Macias-Garcia, Constantino; Magurran, Anne E.; Foighil, Diarmaid
+    Ó; Ritchie, Michael G. 2004. Molecular phylogeny of the livebearing Goodeidae (Cyprinodontiformes). Molecular
+    Phylogenetics and Evolution 30(3): 527–544. doi:10.1016/S1055-7903(03)00257-4'
 - kind: literature
   text: 'Jimenez, Miguel; Goodchild, Shawn C.; Stockwell, Craig A.; Lema, Sean C. 2017. Characterization and phylogenetic
-    analysis of complete mitochondrial genomes for two desert cyprinodontoid fishes, ''''Empetrichthys latos'''' and ''''Crenichthys
-    baileyi''''. Gene 626: 163–172. doi:10.1016/j.gene.2017.05.023'
+    analysis of complete mitochondrial genomes for two desert cyprinodontoid fishes, ''''Empetrichthys latos''''
+    and ''''Crenichthys baileyi''''. Gene 626: 163–172. doi:10.1016/j.gene.2017.05.023'
 - kind: literature
-  text: 'Williams, Jack 1996. Threatened fishes of the world: Empetrichthys latos Miller, 1948 (Cyprinodontidae). Environmental
-    Biology of Fishes 45(3). doi:10.1007/BF00003095'
+  text: 'Williams, Jack 1996. Threatened fishes of the world: Empetrichthys latos Miller, 1948 (Cyprinodontidae).
+    Environmental Biology of Fishes 45(3). doi:10.1007/BF00003095'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Empetrichthys (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Empetrichthys
 - kind: database
-  text: Catalogue of Life, latest release — Empetrichthys Gilbert, 1893 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Empetrichthys Gilbert, 1893 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV9JX
 - kind: encyclopedia
   text: Wikipedia contributors. “Empetrichthys”. English Wikipedia, revision 1346068475.
   url: https://en.wikipedia.org/w/index.php?title=Empetrichthys&oldid=1346068475
+- kind: database
+  text: GBIF.org — occurrence records of Empetrichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347667
 curation:
   status: draft
   origin: ai-draft

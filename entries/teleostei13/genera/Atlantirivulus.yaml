@@ -128,6 +128,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 96
+  gbif_key: 4839878
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -146,14 +156,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Costa, W.J.E.M. 2014. Four new species of the genus ''''Atlantirivulus'''' (Cyprinodontiformes: Rivulidae) from the
-    Brazilian Atlantic Forest. Vertebrate Zoology 64(1): 9–21. doi:10.3897/vz.64.e31458'
+  text: 'Costa, W.J.E.M. 2014. Four new species of the genus ''''Atlantirivulus'''' (Cyprinodontiformes: Rivulidae)
+    from the Brazilian Atlantic Forest. Vertebrate Zoology 64(1): 9–21. doi:10.3897/vz.64.e31458'
 - kind: database
-  text: Catalogue of Life, latest release — Atlantirivulus Costa, 2008 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Atlantirivulus Costa, 2008 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTYL9
 - kind: encyclopedia
   text: Wikipedia contributors. “Atlantirivulus”. English Wikipedia, revision 1362638075.
   url: https://en.wikipedia.org/w/index.php?title=Atlantirivulus&oldid=1362638075
+- kind: database
+  text: GBIF.org — occurrence records of Atlantirivulus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/4839878
 curation:
   status: draft
   origin: ai-draft

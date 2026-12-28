@@ -206,6 +206,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BR, CL, ES, PT, UY]
+  introduced: []
+  records: 878
+  gbif_key: 2370755
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -272,23 +282,26 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Ottoni, Felipe; Costa, Wilson 2008. Taxonomic revision of the genus ''''Australoheros'''' RICAN & KULLANDER, 2006
-    (Teleostei: Cichlidae) with descriptions of nine new species from southeastern Brazil. Vertebrate Zoology 58(2): 207–232.
-    doi:10.3897/vz.58.e30934'
+  text: 'Ottoni, Felipe; Costa, Wilson 2008. Taxonomic revision of the genus ''''Australoheros'''' RICAN & KULLANDER,
+    2006 (Teleostei: Cichlidae) with descriptions of nine new species from southeastern Brazil. Vertebrate Zoology
+    58(2): 207–232. doi:10.3897/vz.58.e30934'
 - kind: literature
-  text: 'Ottoni, Felipe P. 2012. Three new species of ''''Australoheros'''' from southeastern Brazil, with taxonomic notes
-    on ''''Chromys oblonga'''', ''''Heros autochton'''' and ''''H. jenynsii'''' (Teleostei: Labroidei: Cichlidae). Vertebrate
-    Zoology 62(1): 83–96. doi:10.3897/vz.62.e31369'
+  text: 'Ottoni, Felipe P. 2012. Three new species of ''''Australoheros'''' from southeastern Brazil, with taxonomic
+    notes on ''''Chromys oblonga'''', ''''Heros autochton'''' and ''''H. jenynsii'''' (Teleostei: Labroidei: Cichlidae).
+    Vertebrate Zoology 62(1): 83–96. doi:10.3897/vz.62.e31369'
 - kind: literature
-  text: 'Ottoni, Felipe 2013. ''''Australoheros sanguineus'''' sp. n. – a new cichlid species from the rio Cubatão basin,
-    southern Brazil (Cichlidae: Heroini). Vertebrate Zoology 63(2): 161–169. doi:10.3897/vz.63.e31423'
+  text: 'Ottoni, Felipe 2013. ''''Australoheros sanguineus'''' sp. n. – a new cichlid species from the rio Cubatão
+    basin, southern Brazil (Cichlidae: Heroini). Vertebrate Zoology 63(2): 161–169. doi:10.3897/vz.63.e31423'
 - kind: database
-  text: Catalogue of Life, latest release — Australoheros Rícan & Kullander, 2006 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Australoheros Rícan & Kullander, 2006 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTZ59
 - kind: encyclopedia
   text: Wikipedia contributors. “Australoheros”. English Wikipedia, revision 1386057651.
   url: https://en.wikipedia.org/w/index.php?title=Australoheros&oldid=1386057651
+- kind: database
+  text: GBIF.org — occurrence records of Australoheros per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370755
 curation:
   status: draft
   origin: ai-draft

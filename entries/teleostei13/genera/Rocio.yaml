@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BZ, GT, MX, US]
+  introduced: []
+  records: 257
+  gbif_key: 2369702
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -86,16 +96,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with revised
-    classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
+  text: 'Říčan, O. 2016. Diversity and evolution of the Middle American cichlid fishes (Teleostei: Cichlidae) with
+    revised classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
 - kind: literature
-  text: 'Schmitter-Soto, Juan J. 2021. Validity of Rocio gemmata (Teleostei: Cichlidae). Zootaxa 4991(1): 195–200. doi:10.11646/zootaxa.4991.1.13'
+  text: 'Schmitter-Soto, Juan J. 2021. Validity of Rocio gemmata (Teleostei: Cichlidae). Zootaxa 4991(1): 195–200.
+    doi:10.11646/zootaxa.4991.1.13'
 - kind: database
-  text: Catalogue of Life, latest release — Rocio Schmitter-Soto, 2007 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Rocio Schmitter-Soto, 2007 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVQKY
 - kind: encyclopedia
   text: Wikipedia contributors. “Rocio”. English Wikipedia, revision 1366676114.
   url: https://en.wikipedia.org/w/index.php?title=Rocio&oldid=1366676114
+- kind: database
+  text: GBIF.org — occurrence records of Rocio per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369702
 curation:
   status: draft
   origin: ai-draft

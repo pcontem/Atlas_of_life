@@ -128,6 +128,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 10
+  gbif_key: 2371640
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -182,11 +192,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Labidochromis Trewavas, 1935 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Labidochromis Trewavas, 1935 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVFXK
 - kind: encyclopedia
   text: Wikipedia contributors. “Labidochromis”. English Wikipedia, revision 1288321622.
   url: https://en.wikipedia.org/w/index.php?title=Labidochromis&oldid=1288321622
+- kind: database
+  text: GBIF.org — occurrence records of Labidochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371640
 curation:
   status: draft
   origin: ai-draft

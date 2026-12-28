@@ -128,6 +128,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CD, CI, GN]
+  introduced: []
+  records: 244
+  gbif_key: 2371977
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -194,17 +204,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: O. Otero, A. Pinton, H. Cappetta, S. Adnet, X. Valentin, M. Salem, and J.-J. Jaeger. 2015. A Fish Assemblage from
-    the Middle Eocene from Libya (Dur At-Talah) and the Earliest Record of Modern African Fish Genera. PLoS One 10(12):e0144358
+  text: O. Otero, A. Pinton, H. Cappetta, S. Adnet, X. Valentin, M. Salem, and J.-J. Jaeger. 2015. A Fish Assemblage
+    from the Middle Eocene from Libya (Dur At-Talah) and the Earliest Record of Modern African Fish Genera. PLoS
+    One 10(12):e0144358
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tylochromis (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tylochromis
 - kind: database
-  text: Catalogue of Life, latest release — Tylochromis Regan, 1920 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Tylochromis Regan, 1920 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWT9
 - kind: encyclopedia
   text: Wikipedia contributors. “Tylochromis”. English Wikipedia, revision 1352698196.
   url: https://en.wikipedia.org/w/index.php?title=Tylochromis&oldid=1352698196
+- kind: database
+  text: GBIF.org — occurrence records of Tylochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371977
 curation:
   status: draft
   origin: ai-draft

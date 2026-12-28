@@ -224,6 +224,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MW, US]
+  introduced: []
+  records: 41
+  gbif_key: 2372983
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -290,17 +300,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Li, S. 2016. A revision of the ''''Pseudotropheus elongatus'''' species group (Teleostei: Cichlidae) with description
-    of a new genus and seven new species. Zootaxa 4168(2): 353–381. doi:10.11646/zootaxa.4168.2.9'
+  text: 'Li, S. 2016. A revision of the ''''Pseudotropheus elongatus'''' species group (Teleostei: Cichlidae) with
+    description of a new genus and seven new species. Zootaxa 4168(2): 353–381. doi:10.11646/zootaxa.4168.2.9'
 - kind: literature
-  text: 'Stauffer Jr., J. R. 2018. Description of ''''Metriaclima koningsi'''', a new species (Teleostei: Cichlidae) from
-    Lake Malaŵi, Malaŵi, Africa. Zootaxa 4370(1): 95–100. doi:10.11646/zootaxa.4370.1.7'
+  text: 'Stauffer Jr., J. R. 2018. Description of ''''Metriaclima koningsi'''', a new species (Teleostei: Cichlidae)
+    from Lake Malaŵi, Malaŵi, Africa. Zootaxa 4370(1): 95–100. doi:10.11646/zootaxa.4370.1.7'
 - kind: database
-  text: Catalogue of Life, latest release — Maylandia Meyer & Foerster, 1984 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Maylandia Meyer & Foerster, 1984 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVJCH
 - kind: encyclopedia
   text: Wikipedia contributors. “Maylandia”. English Wikipedia, revision 1380727640.
   url: https://en.wikipedia.org/w/index.php?title=Maylandia&oldid=1380727640
+- kind: database
+  text: GBIF.org — occurrence records of Maylandia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372983
 curation:
   status: draft
   origin: ai-draft

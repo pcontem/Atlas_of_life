@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Lake Victoria cichlid with broad tooth bands, often placed in Haplochromis.
 extant: true
 size:
-  length_m:
-  - 0.154
-  - 0.154
+  length_m: [0.154, 0.154]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -22,6 +20,14 @@ age:
   note: Age from living genus without fossil record in PBDB.
 species: []
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-28
+  note: 'Not mapped: GBIF treats it as doubtful.'
 fossil_material:
   holotype: ''
   material: ''
@@ -52,7 +58,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Platytaeniodus Boulenger, 1906 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Platytaeniodus Boulenger, 1906 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/D59MQ
 - kind: encyclopedia
   text: Wikipedia contributors. “Haplochromis degeni”. English Wikipedia, revision 1315068927.

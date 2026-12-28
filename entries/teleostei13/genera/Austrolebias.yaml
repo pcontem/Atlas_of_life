@@ -332,6 +332,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BR, UY]
+  introduced: []
+  records: 332
+  gbif_key: 2348983
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -350,11 +360,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Austrolebias Costa, 1998 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Austrolebias Costa, 1998 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTZ7W
 - kind: encyclopedia
   text: Wikipedia contributors. “Austrolebias”. English Wikipedia, revision 1366346166.
   url: https://en.wikipedia.org/w/index.php?title=Austrolebias&oldid=1366346166
+- kind: database
+  text: GBIF.org — occurrence records of Austrolebias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2348983
 curation:
   status: draft
   origin: ai-draft

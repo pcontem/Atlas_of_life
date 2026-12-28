@@ -58,27 +58,22 @@ species:
 formations:
 - formation: Modelo
   group: ''
-  members:
-  - lower
+  members: [lower]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: modelo-united-states
 - formation: Monterey
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: monterey-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -86,20 +81,17 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: unnamed-licata-italy
 - formation: Raz-el-Ain
   group: ''
   members: []
   country: Algeria
-  regions:
-  - Oran
+  regions: [Oran]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: raz-el-ain-algeria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -107,20 +99,27 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: unnamed-sidi-brahim-algeria
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: unnamed-amnissos-greece
+distribution:
+  summary: ''
+  countries: [AU, CA, CL, ES, GB, IE, NL, NZ, US]
+  introduced: []
+  records: 8763
+  gbif_key: 2369268
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -187,16 +186,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Scomberesox (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scomberesox
 - kind: database
-  text: Catalogue of Life, latest release — Scomberesox Lacepède, 1803 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Scomberesox Lacepède, 1803 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVSXY
 - kind: encyclopedia
   text: Wikipedia contributors. “Scomberesox”. English Wikipedia, revision 1386046983.
   url: https://en.wikipedia.org/w/index.php?title=Scomberesox&oldid=1386046983
+- kind: database
+  text: GBIF.org — occurrence records of Scomberesox per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369268
 curation:
   status: draft
   origin: ai-draft

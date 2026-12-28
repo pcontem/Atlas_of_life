@@ -66,37 +66,32 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Piedmont
-  - Sicile
+  regions: [Piedmont, Sicile]
   interval: Messinian–Gelasian
   occurrences: 12
-  ma:
-  - 1.8
-  - 7.246
+  ma: [1.8, 7.246]
+  id:
+  - unnamed-alba-italy
+  - unnamed-masseria-il-salto-italy
+  - unnamed-verduno-tanaro-left-bank-italy
 - formation: Yazoo
   group: Jackson
-  members:
-  - Tullos
+  members: [Tullos]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 2
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Piacenzian
   occurrences: 2
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: [unnamed-amnissos-greece, unnamed-voutes-greece]
 - formation: Finikia
   group: ''
   members: []
@@ -104,9 +99,18 @@ formations:
   regions: []
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: finikia-greece
+distribution:
+  summary: ''
+  countries: [BR, DE, DK, ES, FR, GB, GR, HR, IT, MR, NL, 'NO', PL, SE, TR, UA, US]
+  introduced: []
+  records: 16099
+  gbif_key: 2369177
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -173,7 +177,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Belone (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Belone
@@ -183,6 +188,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Belone”. English Wikipedia, revision 1345028960.
   url: https://en.wikipedia.org/w/index.php?title=Belone&oldid=1345028960
+- kind: database
+  text: GBIF.org — occurrence records of Belone per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369177
 curation:
   status: draft
   origin: ai-draft

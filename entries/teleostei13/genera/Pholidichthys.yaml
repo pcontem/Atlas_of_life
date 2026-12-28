@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [ID, MY, PG, PH, SB]
+  introduced: []
+  records: 211
+  gbif_key: 2384689
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -103,11 +113,15 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Pholidichthys (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pholidichthys
 - kind: database
-  text: Catalogue of Life, latest release — Pholidichthys Bleeker, 1856 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Pholidichthys Bleeker, 1856 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVN4F
 - kind: encyclopedia
   text: Wikipedia contributors. “Pholidichthys”. English Wikipedia, revision 1354742854.
   url: https://en.wikipedia.org/w/index.php?title=Pholidichthys&oldid=1354742854
+- kind: database
+  text: GBIF.org — occurrence records of Pholidichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2384689
 curation:
   status: draft
   origin: ai-draft

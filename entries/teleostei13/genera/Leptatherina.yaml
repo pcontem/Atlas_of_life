@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 9572
+  gbif_key: 2411876
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -62,12 +72,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Leptatherina Pavlov, Ivantsoff, Last & Crowley, 1988 and its accepted living species
-    (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Leptatherina Pavlov, Ivantsoff, Last & Crowley, 1988 and its accepted
+    living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVHTV
 - kind: encyclopedia
   text: Wikipedia contributors. “Leptatherina”. English Wikipedia, revision 1366727045.
   url: https://en.wikipedia.org/w/index.php?title=Leptatherina&oldid=1366727045
+- kind: database
+  text: GBIF.org — occurrence records of Leptatherina per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2411876
 curation:
   status: draft
   origin: ai-draft

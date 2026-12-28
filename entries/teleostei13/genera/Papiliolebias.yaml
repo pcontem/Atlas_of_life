@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Butterfly-finned annual killifishes of Bolivia, Paraguay and Argentina.
 extant: true
 size:
-  length_m:
-  - 0.05
-  - 0.05
+  length_m: [0.05, 0.05]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -52,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2349532
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -70,14 +78,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Costa, W.J.E.M. 2007. Taxonomy of the plesiolebiasine killifish genera Pituna, Plesiolebias and Maratecoara (Teleostei:
-    Cyprinodontiformes: Rivulidae), with descriptions of nine new species. Zootaxa 1410: 1–41. doi:10.11646/zootaxa.1410.1.1'
+  text: 'Costa, W.J.E.M. 2007. Taxonomy of the plesiolebiasine killifish genera Pituna, Plesiolebias and Maratecoara
+    (Teleostei: Cyprinodontiformes: Rivulidae), with descriptions of nine new species. Zootaxa 1410: 1–41. doi:10.11646/zootaxa.1410.1.1'
 - kind: database
-  text: Catalogue of Life, latest release — Papiliolebias Costa, 1998 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Papiliolebias Costa, 1998 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVML6
 - kind: encyclopedia
   text: Wikipedia contributors. “Papiliolebias”. English Wikipedia, revision 1362638111.
   url: https://en.wikipedia.org/w/index.php?title=Papiliolebias&oldid=1362638111
+- kind: database
+  text: GBIF.org — occurrence records of Papiliolebias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349532
 curation:
   status: draft
   origin: ai-draft

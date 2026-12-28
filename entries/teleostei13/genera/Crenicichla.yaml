@@ -9,9 +9,7 @@ type_species_note: ''
 summary: 'Pike cichlids: long, fast-striking hunters of South American rivers.'
 extant: true
 size:
-  length_m:
-  - 0.5
-  - 0.5
+  length_m: [0.5, 0.5]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -610,6 +608,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, CO, EC, GF, PY, SR, UY, VE]
+  introduced: []
+  records: 3690
+  gbif_key: 2370916
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -676,26 +684,30 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Kullander, Sven O.; Lucena, Carlos A. Santos de 2006. A review of the species of Crenicichla (Teleostei: Cichlidae)
-    from the Atlantic coastal rivers of southeastern Brazil from Bahia to Rio Grande do Sul States, with descriptions of three
-    new species. Neotropical Ichthyology 4(2): 127–146. doi:10.1590/s1679-62252006000200001'
+  text: 'Kullander, Sven O.; Lucena, Carlos A. Santos de 2006. A review of the species of Crenicichla (Teleostei:
+    Cichlidae) from the Atlantic coastal rivers of southeastern Brazil from Bahia to Rio Grande do Sul States, with
+    descriptions of three new species. Neotropical Ichthyology 4(2): 127–146. doi:10.1590/s1679-62252006000200001'
 - kind: literature
-  text: 'Piálek, Lubomír; Říčan, Oldřich; Casciotta, Jorge; Almirón, Adriana; Zrzavý, Jan 2012. Multilocus phylogeny of Crenicichla
-    (Teleostei: Cichlidae), with biogeography of the C. lacustris group: Species flocks as a model for sympatric speciation
-    in rivers. Molecular Phylogenetics and Evolution 62(1): 46–61. doi:10.1016/j.ympev.2011.09.006'
+  text: 'Piálek, Lubomír; Říčan, Oldřich; Casciotta, Jorge; Almirón, Adriana; Zrzavý, Jan 2012. Multilocus phylogeny
+    of Crenicichla (Teleostei: Cichlidae), with biogeography of the C. lacustris group: Species flocks as a model
+    for sympatric speciation in rivers. Molecular Phylogenetics and Evolution 62(1): 46–61. doi:10.1016/j.ympev.2011.09.006'
 - kind: literature
-  text: 'Henrique Rosa Varella 2023. Revision of the generic classification of pike cichlids using an integrative phylogenetic
-    approach (Cichlidae: tribe Geophagini: subtribe Crenicichlina). Zoological Journal of the Linnean Society 198(4): 982–1034.
-    doi:10.1093/zoolinnean/zlad021'
+  text: 'Henrique Rosa Varella 2023. Revision of the generic classification of pike cichlids using an integrative
+    phylogenetic approach (Cichlidae: tribe Geophagini: subtribe Crenicichlina). Zoological Journal of the Linnean
+    Society 198(4): 982–1034. doi:10.1093/zoolinnean/zlad021'
 - kind: literature
-  text: 'KULLANDER, SVEN O.; DE LUCENA, CARLOS A. SANTOS 2013. ''''Crenicichla gillmorlisi'''', a new species of cichlid fish
-    (Teleostei: Cichlidae) from the Paraná river drainage in Paraguay. Zootaxa 3641(2): 149–64. doi:10.11646/zootaxa.3641.2.3'
+  text: 'KULLANDER, SVEN O.; DE LUCENA, CARLOS A. SANTOS 2013. ''''Crenicichla gillmorlisi'''', a new species of
+    cichlid fish (Teleostei: Cichlidae) from the Paraná river drainage in Paraguay. Zootaxa 3641(2): 149–64. doi:10.11646/zootaxa.3641.2.3'
 - kind: database
-  text: Catalogue of Life, latest release — Crenicichla Heckel, 1840 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Crenicichla Heckel, 1840 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV6YS
 - kind: encyclopedia
   text: Wikipedia contributors. “Crenicichla”. English Wikipedia, revision 1392645055.
   url: https://en.wikipedia.org/w/index.php?title=Crenicichla&oldid=1392645055
+- kind: database
+  text: GBIF.org — occurrence records of Crenicichla per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370916
 curation:
   status: draft
   origin: ai-draft

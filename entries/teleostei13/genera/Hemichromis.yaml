@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1393147263.
 summary: Jewel cichlids and five-spot cichlids of African rivers.
 extant: true
 size:
-  length_m:
-  - 0.265
-  - 0.265
+  length_m: [0.265, 0.265]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -52,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BJ, BW, CD, CG, CI, CM, GA, GM, GN, HK, ML, MX, NG, PR, SL, SN, TD, US, ZM]
+  introduced: []
+  records: 959
+  gbif_key: 2371361
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -118,21 +126,25 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Lamboj, A.; Koblmüller, S. 2022. Molecular phylogeny and taxonomic revision of the cichlid genus Hemichromis (Teleostei,
-    Cichliformes, Cichlidae), with description of a new genus and revalidation of H. angolensis. Hydrobiologia 850(10–11):
-    2177–2198. doi:10.1007/s10750-022-05060-y'
+  text: 'Lamboj, A.; Koblmüller, S. 2022. Molecular phylogeny and taxonomic revision of the cichlid genus Hemichromis
+    (Teleostei, Cichliformes, Cichlidae), with description of a new genus and revalidation of H. angolensis. Hydrobiologia
+    850(10–11): 2177–2198. doi:10.1007/s10750-022-05060-y'
 - kind: literature
-  text: 'Neumann, D. 2016. Annotated checklist for fishes of the Main Nile Basin in the Sudan and Egypt based on recent specimen
-    records (2006-2015). Cybium 40(4): 287–317. doi:10.26028/cybium/2016-404-004'
+  text: 'Neumann, D. 2016. Annotated checklist for fishes of the Main Nile Basin in the Sudan and Egypt based on
+    recent specimen records (2006-2015). Cybium 40(4): 287–317. doi:10.26028/cybium/2016-404-004'
 - kind: literature
-  text: 'Geiger, M.F. 2014. Spatial heterogeneity in the Mediterranean Biodiversity Hotspot affects barcoding accuracy of
-    its freshwater fishes. Molecular Ecology Resources 14(6): 1210–1221. doi:10.1111/1755-0998.12257'
+  text: 'Geiger, M.F. 2014. Spatial heterogeneity in the Mediterranean Biodiversity Hotspot affects barcoding accuracy
+    of its freshwater fishes. Molecular Ecology Resources 14(6): 1210–1221. doi:10.1111/1755-0998.12257'
 - kind: database
-  text: Catalogue of Life, latest release — Hemichromis Peters, 1857 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Hemichromis Peters, 1857 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVCYK
 - kind: encyclopedia
   text: Wikipedia contributors. “Jewel cichlid”. English Wikipedia, revision 1393147263.
   url: https://en.wikipedia.org/w/index.php?title=Jewel_cichlid&oldid=1393147263
+- kind: database
+  text: GBIF.org — occurrence records of Hemichromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371361
 curation:
   status: draft
   origin: ai-draft

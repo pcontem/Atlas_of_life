@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, PE]
+  introduced: []
+  records: 142
+  gbif_key: 2373891
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -106,14 +116,18 @@ sources:
 - kind: literature
   text: Neethu, Sahadevan; Jyothis, Mathew 2023. Recent Advances in Aquaculture Microbial Technology. doi:10.1016/B978-0-323-90261-8.00004-3
 - kind: literature
-  text: Zaheen, Zarka; War, Aadil Farooq; Ali, Shafat; Yatoo, Ali Mohd; Ali, Md. Niamat; Ahmad, Sheikh Bilal; Rehman, Muneeb
-    U.; Paray, Bilal Ahmad 2022. Bacterial Fish Diseases. doi:10.1016/B978-0-323-85624-9.00006-3
+  text: Zaheen, Zarka; War, Aadil Farooq; Ali, Shafat; Yatoo, Ali Mohd; Ali, Md. Niamat; Ahmad, Sheikh Bilal; Rehman,
+    Muneeb U.; Paray, Bilal Ahmad 2022. Bacterial Fish Diseases. doi:10.1016/B978-0-323-85624-9.00006-3
 - kind: database
-  text: Catalogue of Life, latest release — Pterophyllum Heckel, 1840 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Pterophyllum Heckel, 1840 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTWXJ
 - kind: encyclopedia
   text: Wikipedia contributors. “Pterophyllum”. English Wikipedia, revision 1382139346.
   url: https://en.wikipedia.org/w/index.php?title=Pterophyllum&oldid=1382139346
+- kind: database
+  text: GBIF.org — occurrence records of Pterophyllum per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2373891
 curation:
   status: draft
   origin: ai-draft

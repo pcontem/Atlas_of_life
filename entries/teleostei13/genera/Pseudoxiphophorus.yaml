@@ -74,6 +74,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BZ, GT, HN, MX]
+  introduced: []
+  records: 707
+  gbif_key: 2349707
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -116,14 +126,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Morales-Cazan, A. 2012. Monophyly of Heterandriini (Teleostei: Poeciliidae) revisited: a critical review of the data.
-    Neotropical Ichthyology 10(1): 19–44. doi:10.1590/S1679-62252012000100003'
+  text: 'Morales-Cazan, A. 2012. Monophyly of Heterandriini (Teleostei: Poeciliidae) revisited: a critical review
+    of the data. Neotropical Ichthyology 10(1): 19–44. doi:10.1590/S1679-62252012000100003'
 - kind: database
-  text: Catalogue of Life, latest release — Pseudoxiphophorus Bleeker, 1860 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Pseudoxiphophorus Bleeker, 1860 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVQVV
 - kind: encyclopedia
   text: Wikipedia contributors. “Pseudoxiphophorus”. English Wikipedia, revision 1354676481.
   url: https://en.wikipedia.org/w/index.php?title=Pseudoxiphophorus&oldid=1354676481
+- kind: database
+  text: GBIF.org — occurrence records of Pseudoxiphophorus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349707
 curation:
   status: draft
   origin: ai-draft

@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 213
+  gbif_key: 2368725
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -71,17 +81,22 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2014'
-  caption: Arrhamphus sclerolepis, Machans Beach, Queensland, Australia imported from iNaturalist photo 2570388 (cropped)
+  caption: Arrhamphus sclerolepis, Machans Beach, Queensland, Australia imported from iNaturalist photo 2570388
+    (cropped)
   width: 1669
   height: 1067
   review: unreviewed
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Arrhamphus Günther, 1866 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Arrhamphus Günther, 1866 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTXRV
 - kind: encyclopedia
   text: Wikipedia contributors. “Arrhamphus”. English Wikipedia, revision 1355285159.
   url: https://en.wikipedia.org/w/index.php?title=Arrhamphus&oldid=1355285159
+- kind: database
+  text: GBIF.org — occurrence records of Arrhamphus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2368725
 curation:
   status: draft
   origin: ai-draft

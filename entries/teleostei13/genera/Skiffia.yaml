@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1345030674.
 summary: Small splitfins, among them the golden skiffia, returned to the wild after aquarium breeding.
 extant: true
 size:
-  length_m:
-  - 0.07
-  - 0.07
+  length_m: [0.07, 0.07]
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -46,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MX]
+  introduced: []
+  records: 39
+  gbif_key: 2347683
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -114,14 +122,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'De la Vega-Salazar, M.Y. 2003. Ecological evaluation of local extinction: the case of two genera of endemic Mexican
-    fish, ''''Zoogoneticus'''' and ''''Skiffia''''. Biodiversity and Conservation 12(10): 2043–2056. doi:10.1023/A:1024155731112'
+  text: 'De la Vega-Salazar, M.Y. 2003. Ecological evaluation of local extinction: the case of two genera of endemic
+    Mexican fish, ''''Zoogoneticus'''' and ''''Skiffia''''. Biodiversity and Conservation 12(10): 2043–2056. doi:10.1023/A:1024155731112'
 - kind: database
   text: Catalogue of Life, latest release — Skiffia Meek, 1902 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVTQT
 - kind: encyclopedia
   text: Wikipedia contributors. “Skiffia”. English Wikipedia, revision 1345030674.
   url: https://en.wikipedia.org/w/index.php?title=Skiffia&oldid=1345030674
+- kind: database
+  text: GBIF.org — occurrence records of Skiffia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347683
 curation:
   status: draft
   origin: ai-draft

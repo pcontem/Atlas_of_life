@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2412248
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -50,16 +60,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Colpichthys (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Colpichthys
 - kind: database
-  text: Catalogue of Life, latest release — Colpichthys Hubbs, 1918 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Colpichthys Hubbs, 1918 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV55X
 - kind: encyclopedia
   text: Wikipedia contributors. “Colpichthys”. English Wikipedia, revision 1363215026.
   url: https://en.wikipedia.org/w/index.php?title=Colpichthys&oldid=1363215026
+- kind: database
+  text: GBIF.org — occurrence records of Colpichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2412248
 curation:
   status: draft
   origin: ai-draft

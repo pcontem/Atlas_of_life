@@ -104,6 +104,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 3774
+  gbif_key: 2373119
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -171,25 +181,31 @@ silhouette:
 sources:
 - kind: literature
   text: 'De la Maza-Benignos, Mauricio; Ornelas-García, Claudia Patricia; Lozano-Vilano, María de Lourdes; García-Ramírez,
-    María Elena; Doadrio, Ignacio 2015. Phylogeographic analysis of genus ''''Herichthys'''' (Perciformes: Cichlidae), with
-    descriptions of ''''Nosferatu'''' new genus and ''''H. tepehua'''' n. sp. Hydrobiologia 748(1): 201–231. doi:10.1007/s10750-014-1891-8'
+    María Elena; Doadrio, Ignacio 2015. Phylogeographic analysis of genus ''''Herichthys'''' (Perciformes: Cichlidae),
+    with descriptions of ''''Nosferatu'''' new genus and ''''H. tepehua'''' n. sp. Hydrobiologia 748(1): 201–231.
+    doi:10.1007/s10750-014-1891-8'
 - kind: literature
   text: 'Mejía, Omar; Pérez-Miranda, Fabián; León-Romero, Yatzil; Soto-Galera, Eduardo; de Luna, Efraín 2015. Morphometric
-    variation of the ''''Herichthys bartoni'''' (Bean, 1892) species group (Teleostei: Cichlidae): How many species comprise
-    ''''H. labridens'''' (Pellegrin, 1903)?. Neotropical Ichthyology 13(1): 61–76. doi:10.1590/1982-0224-20140067'
+    variation of the ''''Herichthys bartoni'''' (Bean, 1892) species group (Teleostei: Cichlidae): How many species
+    comprise ''''H. labridens'''' (Pellegrin, 1903)?. Neotropical Ichthyology 13(1): 61–76. doi:10.1590/1982-0224-20140067'
 - kind: literature
   text: 'Pérez-Miranda, Fabián; Mejía, Omar; López, Benjamin; Soto-Galera, Eduardo; Bernal-Portillo, Amairany; Matamoros,
     Wilfredo A. 2023. Comparative phylogeography of two codistributed species of the genus ''''Herichthys'''' (Actinopterygii:
     Cichliformes: Cichlidae) in northeastern Mexico. Acta Ichthyologica et Piscatoria 53: 227–242. doi:10.3897/aiep.53.112183'
 - kind: literature
-  text: 'Říčan, Oldřich; Piálek, Lubomír; Dragová, Klára; Novák, Jindřich 2016. Diversity and evolution of the Middle American
-    cichlid fishes (Teleostei: Cichlidae) with revised classification. Vertebrate Zoology 66(1): 1–102. doi:10.3897/vz.66.e31534'
+  text: 'Říčan, Oldřich; Piálek, Lubomír; Dragová, Klára; Novák, Jindřich 2016. Diversity and evolution of the Middle
+    American cichlid fishes (Teleostei: Cichlidae) with revised classification. Vertebrate Zoology 66(1): 1–102.
+    doi:10.3897/vz.66.e31534'
 - kind: database
-  text: Catalogue of Life, latest release — Herichthys Baird & Girard, 1854 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Herichthys Baird & Girard, 1854 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVFKL
 - kind: encyclopedia
   text: Wikipedia contributors. “Herichthys”. English Wikipedia, revision 1371816984.
   url: https://en.wikipedia.org/w/index.php?title=Herichthys&oldid=1371816984
+- kind: database
+  text: GBIF.org — occurrence records of Herichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2373119
 curation:
   status: draft
   origin: ai-draft

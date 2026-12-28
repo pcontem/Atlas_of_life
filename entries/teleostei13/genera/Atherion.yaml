@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1367470493.
 summary: Pricklenose silversides, tiny fishes with rows of small spines on the head.
 extant: true
 size:
-  length_m:
-  - 0.055
-  - 0.055
+  length_m: [0.055, 0.055]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -40,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [JP, MZ]
+  introduced: []
+  records: 51
+  gbif_key: 2411782
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -63,11 +71,15 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Atherion (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Atherion
 - kind: database
-  text: Catalogue of Life, latest release — Atherion Jordan & Starks, 1901 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Atherion Jordan & Starks, 1901 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTYBS
 - kind: encyclopedia
   text: Wikipedia contributors. “Atherion”. English Wikipedia, revision 1367470493.
   url: https://en.wikipedia.org/w/index.php?title=Atherion&oldid=1367470493
+- kind: database
+  text: GBIF.org — occurrence records of Atherion per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2411782
 curation:
   status: draft
   origin: ai-draft

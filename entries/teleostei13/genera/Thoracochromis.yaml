@@ -92,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 5
+  gbif_key: 2372128
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -158,14 +168,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Neumann, D. 2016. Annotated checklist for fishes of the Main Nile Basin in the Sudan and Egypt based on recent specimen
-    records (2006-2015). Cybium 40(4): 287–317. doi:10.26028/cybium/2016-404-004'
+  text: 'Neumann, D. 2016. Annotated checklist for fishes of the Main Nile Basin in the Sudan and Egypt based on
+    recent specimen records (2006-2015). Cybium 40(4): 287–317. doi:10.26028/cybium/2016-404-004'
 - kind: database
-  text: Catalogue of Life, latest release — Thoracochromis Greenwood, 1979 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Thoracochromis Greenwood, 1979 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWBK
 - kind: encyclopedia
   text: Wikipedia contributors. “Thoracochromis”. English Wikipedia, revision 1389994204.
   url: https://en.wikipedia.org/w/index.php?title=Thoracochromis&oldid=1389994204
+- kind: database
+  text: GBIF.org — occurrence records of Thoracochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372128
 curation:
   status: draft
   origin: ai-draft

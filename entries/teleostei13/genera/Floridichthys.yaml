@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BZ, MX, US]
+  introduced: []
+  records: 4979
+  gbif_key: 2348012
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,11 +108,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Floridichthys Hubbs, 1926 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Floridichthys Hubbs, 1926 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVBP9
 - kind: encyclopedia
   text: Wikipedia contributors. “Floridichthys”. English Wikipedia, revision 1386254759.
   url: https://en.wikipedia.org/w/index.php?title=Floridichthys&oldid=1386254759
+- kind: database
+  text: GBIF.org — occurrence records of Floridichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2348012
 curation:
   status: draft
   origin: ai-draft

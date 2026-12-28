@@ -74,6 +74,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BO, BR, CO, GF, PE, VE]
+  introduced: []
+  records: 848
+  gbif_key: 3241106
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -116,19 +126,23 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Ota, Renata Rúbia; Deprá, Gabriel de Carvalho; Kullander, Sven O.; Júnio da Graça, Weferson; Pavanelli, Carla Simone
-    2021. Satanoperca curupira, a new cichlid species from the rio Madeira basin in Brazil (Teleostei: Cichlidae). Neotropical
-    Ichthyology 19(4). doi:10.1590/1982-0224-2021-0116'
+  text: 'Ota, Renata Rúbia; Deprá, Gabriel de Carvalho; Kullander, Sven O.; Júnio da Graça, Weferson; Pavanelli,
+    Carla Simone 2021. Satanoperca curupira, a new cichlid species from the rio Madeira basin in Brazil (Teleostei:
+    Cichlidae). Neotropical Ichthyology 19(4). doi:10.1590/1982-0224-2021-0116'
 - kind: literature
-  text: 'Willis, Stuart C.; López-Fernández, Hernán; Montaña, Carmen G.; Farias, Izeni P.; Ortí, Guillermo 2012. Species-level
-    phylogeny of ''Satan''s perches'' based on discordant gene trees (Teleostei: Cichlidae: ''''Satanoperca'''' Günther 1862).
-    Molecular Phylogenetics and Evolution 63(3): 798–808. doi:10.1016/j.ympev.2012.02.018'
+  text: 'Willis, Stuart C.; López-Fernández, Hernán; Montaña, Carmen G.; Farias, Izeni P.; Ortí, Guillermo 2012.
+    Species-level phylogeny of ''Satan''s perches'' based on discordant gene trees (Teleostei: Cichlidae: ''''Satanoperca''''
+    Günther 1862). Molecular Phylogenetics and Evolution 63(3): 798–808. doi:10.1016/j.ympev.2012.02.018'
 - kind: database
-  text: Catalogue of Life, latest release — Satanoperca Günther, 1862 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Satanoperca Günther, 1862 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVCBP
 - kind: encyclopedia
   text: Wikipedia contributors. “Satanoperca”. English Wikipedia, revision 1386252989.
   url: https://en.wikipedia.org/w/index.php?title=Satanoperca&oldid=1386252989
+- kind: database
+  text: GBIF.org — occurrence records of Satanoperca per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/3241106
 curation:
   status: draft
   origin: ai-draft

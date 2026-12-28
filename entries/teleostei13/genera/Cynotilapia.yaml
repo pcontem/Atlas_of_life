@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2372857
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -117,14 +127,18 @@ silhouette:
 sources:
 - kind: literature
   text: 'Li, Shan; Konings, Adrianus F.; Stauffer Jr., Jay Richard 2016. A Revision of the ''''Pseudotropheus elongatus''''
-    species group (Teleostei: Cichlidae) With Description of a New Genus and Seven New Species. Zootaxa 15(4168(2)): 353–381.
-    doi:10.11646/zootaxa.4168.2.9'
+    species group (Teleostei: Cichlidae) With Description of a New Genus and Seven New Species. Zootaxa 15(4168(2)):
+    353–381. doi:10.11646/zootaxa.4168.2.9'
 - kind: database
-  text: Catalogue of Life, latest release — Cynotilapia Regan, 1922 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Cynotilapia Regan, 1922 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV6YH
 - kind: encyclopedia
   text: Wikipedia contributors. “Cynotilapia”. English Wikipedia, revision 1386254722.
   url: https://en.wikipedia.org/w/index.php?title=Cynotilapia&oldid=1386254722
+- kind: database
+  text: GBIF.org — occurrence records of Cynotilapia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372857
 curation:
   status: draft
   origin: ai-draft

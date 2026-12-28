@@ -176,6 +176,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MW, MZ]
+  introduced: []
+  records: 977
+  gbif_key: 2372722
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -242,17 +252,20 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Tweddle, D. 1992. Conservation and threats to the resources of Lake Malawi. Sil Communications, 1953-1996 23(1):
-    17–24. doi:10.1080/05384680.1992.11904004'
+  text: 'Tweddle, D. 1992. Conservation and threats to the resources of Lake Malawi. Sil Communications, 1953-1996
+    23(1): 17–24. doi:10.1080/05384680.1992.11904004'
 - kind: literature
-  text: 'George F. Turner 2022. A New Species of Deep-water ''''Lethrinops'''' (Cichlidae) from Lake Malawi. Journal of Fish
-    Biology 101(6): 1405–1410. doi:10.1111/jfb.15208'
+  text: 'George F. Turner 2022. A New Species of Deep-water ''''Lethrinops'''' (Cichlidae) from Lake Malawi. Journal
+    of Fish Biology 101(6): 1405–1410. doi:10.1111/jfb.15208'
 - kind: database
   text: Catalogue of Life, latest release — Lethrinops Regan, 1922 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVG7Z
 - kind: encyclopedia
   text: Wikipedia contributors. “Lethrinops”. English Wikipedia, revision 1386254827.
   url: https://en.wikipedia.org/w/index.php?title=Lethrinops&oldid=1386254827
+- kind: database
+  text: GBIF.org — occurrence records of Lethrinops per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372722
 curation:
   status: draft
   origin: ai-draft

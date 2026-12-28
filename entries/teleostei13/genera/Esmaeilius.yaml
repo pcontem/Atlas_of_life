@@ -56,6 +56,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 11343398
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -86,22 +96,26 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Jörg Freyhof 2020. A proposal for a new generic structure of the killifish family Aphaniidae, with the description
-    of ''''Aphaniops teimorii'''' (Teleostei: Cyprinodontiformes). Zootaxa 4810(3): 421–451. doi:10.11646/zootaxa.4810.3.2'
+  text: 'Jörg Freyhof 2020. A proposal for a new generic structure of the killifish family Aphaniidae, with the
+    description of ''''Aphaniops teimorii'''' (Teleostei: Cyprinodontiformes). Zootaxa 4810(3): 421–451. doi:10.11646/zootaxa.4810.3.2'
 - kind: literature
-  text: 'Esmaeili, H.R. 2014. Two new species of the tooth-carp ''''Aphanius'''' (Teleostei: Cyprinodontidae) and the evolutionary
-    history of the Iranian inland and inland-related ''''Aphanius'''' species. Zootaxa 3786(3): 246–268. doi:10.11646/zootaxa.3786.3.2'
+  text: 'Esmaeili, H.R. 2014. Two new species of the tooth-carp ''''Aphanius'''' (Teleostei: Cyprinodontidae) and
+    the evolutionary history of the Iranian inland and inland-related ''''Aphanius'''' species. Zootaxa 3786(3):
+    246–268. doi:10.11646/zootaxa.3786.3.2'
 - kind: literature
-  text: 'Gholami, Z. 2014. Phylogenetic analysis of ''''Aphanius'''' from the endorheic Kor River Basin in the Zagros Mountains,
-    South-western Iran (Teleostei: Cyprinodontiformes: Cyprinodontidae). Journal of Zoological Systematics and Evolutionary
-    Research 52(2): 130–141. doi:10.1111/jzs.12052'
+  text: 'Gholami, Z. 2014. Phylogenetic analysis of ''''Aphanius'''' from the endorheic Kor River Basin in the Zagros
+    Mountains, South-western Iran (Teleostei: Cyprinodontiformes: Cyprinodontidae). Journal of Zoological Systematics
+    and Evolutionary Research 52(2): 130–141. doi:10.1111/jzs.12052'
 - kind: database
-  text: Catalogue of Life, latest release — Esmaeilius Freyhof & Yoğurtçuoğlu, 2020 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Esmaeilius Freyhof & Yoğurtçuoğlu, 2020 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/D559G
 - kind: encyclopedia
   text: Wikipedia contributors. “Esmaeilius”. English Wikipedia, revision 1281355752.
   url: https://en.wikipedia.org/w/index.php?title=Esmaeilius&oldid=1281355752
+- kind: database
+  text: GBIF.org — occurrence records of Esmaeilius per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/11343398
 curation:
   status: draft
   origin: ai-draft

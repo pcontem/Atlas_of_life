@@ -140,6 +140,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MW, MZ]
+  introduced: []
+  records: 606
+  gbif_key: 2372517
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -206,14 +216,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Oliver, M.K. 2018. Six new species of the Cichlid genus ''''Otopharynx'''' from Lake Malaŵi (Teleostei: Cichlidae).
-    Bulletin of the Peabody Museum of Natural History 59(2): 159–197. doi:10.3374/014.059.0204'
+  text: 'Oliver, M.K. 2018. Six new species of the Cichlid genus ''''Otopharynx'''' from Lake Malaŵi (Teleostei:
+    Cichlidae). Bulletin of the Peabody Museum of Natural History 59(2): 159–197. doi:10.3374/014.059.0204'
 - kind: database
   text: Catalogue of Life, latest release — Otopharynx Regan, 1920 and its accepted living species (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVLMF
 - kind: encyclopedia
   text: Wikipedia contributors. “Otopharynx”. English Wikipedia, revision 1345140468.
   url: https://en.wikipedia.org/w/index.php?title=Otopharynx&oldid=1345140468
+- kind: database
+  text: GBIF.org — occurrence records of Otopharynx per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372517
 curation:
   status: draft
   origin: ai-draft

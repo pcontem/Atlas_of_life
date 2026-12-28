@@ -188,6 +188,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AT, AU, BR, BZ, CN, CO, CR, EC, ES, GP, HK, ID, IL, JM, JP, MG, MQ, MU, MX, NC, PR, RE, SG, TH, TW,
+    US, ZA]
+  introduced: []
+  records: 2579
+  gbif_key: 2350152
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -254,24 +265,28 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Kang, J.H. 2013. Comprehensive phylogenetic analysis of all species of swordtails and platies (Pisces: Genus Xiphophorus)
-    uncovers a hybrid origin of a swordtail fish, Xiphophorus monticolus, and demonstrates that the sexually selected sword
-    originated in the ancestral lineage of the genus, but was lost again secondarily. BMC Evolutionary Biology 13(25): 25.
-    doi:10.1186/1471-2148-13-25'
+  text: 'Kang, J.H. 2013. Comprehensive phylogenetic analysis of all species of swordtails and platies (Pisces:
+    Genus Xiphophorus) uncovers a hybrid origin of a swordtail fish, Xiphophorus monticolus, and demonstrates that
+    the sexually selected sword originated in the ancestral lineage of the genus, but was lost again secondarily.
+    BMC Evolutionary Biology 13(25): 25. doi:10.1186/1471-2148-13-25'
 - kind: literature
-  text: 'Meyer, A. 2006. Hybrid origin of a swordtail species (Teleostei: Xiphophorus clemenciae) driven by sexual selection.
-    Molecular Ecology 15(3): 721–730. doi:10.1111/j.1365-294X.2006.02810.x'
+  text: 'Meyer, A. 2006. Hybrid origin of a swordtail species (Teleostei: Xiphophorus clemenciae) driven by sexual
+    selection. Molecular Ecology 15(3): 721–730. doi:10.1111/j.1365-294X.2006.02810.x'
 - kind: literature
-  text: 'Patton, E Elizabeth; Mitchell, David L; Nairn, Rodney S 2010. Genetic and environmental melanoma models in fish.
-    Pigment Cell & Melanoma Research 23(3): 314–337. doi:10.1111/j.1755-148X.2010.00693.x'
+  text: 'Patton, E Elizabeth; Mitchell, David L; Nairn, Rodney S 2010. Genetic and environmental melanoma models
+    in fish. Pigment Cell & Melanoma Research 23(3): 314–337. doi:10.1111/j.1755-148X.2010.00693.x'
 - kind: literature
   text: 'Kallman, K.D. 2006. The genus Xiphophorus in Mexico and Central America. Zebrafish 3(3): 271–285. doi:10.1089/zeb.2006.3.271'
 - kind: database
-  text: Catalogue of Life, latest release — Xiphophorus Heckel, 1848 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Xiphophorus Heckel, 1848 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWYD
 - kind: encyclopedia
   text: Wikipedia contributors. “Xiphophorus”. English Wikipedia, revision 1386253035.
   url: https://en.wikipedia.org/w/index.php?title=Xiphophorus&oldid=1386253035
+- kind: database
+  text: GBIF.org — occurrence records of Xiphophorus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2350152
 curation:
   status: draft
   origin: ai-draft

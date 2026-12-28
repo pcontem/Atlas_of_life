@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2373248
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -62,14 +72,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Takahashi T. 2014. Greenwoodochromini Takahashi from Lake Tanganyika is a junior synonym of Limnochromini Poll (Perciformes:
-    Cichlidae). Journal of Fish Biology 84(4): 929–936. doi:10.1111/jfb.12309'
+  text: 'Takahashi T. 2014. Greenwoodochromini Takahashi from Lake Tanganyika is a junior synonym of Limnochromini
+    Poll (Perciformes: Cichlidae). Journal of Fish Biology 84(4): 929–936. doi:10.1111/jfb.12309'
 - kind: database
-  text: Catalogue of Life, latest release — Greenwoodochromis Poll, 1983 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Greenwoodochromis Poll, 1983 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVDN5
 - kind: encyclopedia
   text: Wikipedia contributors. “Greenwoodochromis”. English Wikipedia, revision 1368304359.
   url: https://en.wikipedia.org/w/index.php?title=Greenwoodochromis&oldid=1368304359
+- kind: database
+  text: GBIF.org — occurrence records of Greenwoodochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2373248
 curation:
   status: draft
   origin: ai-draft

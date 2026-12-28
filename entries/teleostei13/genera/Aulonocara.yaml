@@ -152,6 +152,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MW]
+  introduced: []
+  records: 55
+  gbif_key: 2370478
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -223,6 +233,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aulonocara”. English Wikipedia, revision 1389902022.
   url: https://en.wikipedia.org/w/index.php?title=Aulonocara&oldid=1389902022
+- kind: database
+  text: GBIF.org — occurrence records of Aulonocara per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370478
 curation:
   status: draft
   origin: ai-draft

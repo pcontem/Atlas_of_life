@@ -266,6 +266,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BD, CN, HK, ID, IN, JP, KR, MO, MY, SG, TH, TW]
+  introduced: []
+  records: 4701
+  gbif_key: 2347774
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -308,24 +318,28 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Parenti, L.R. 2008. A phylogenetic analysis and taxonomic revision of ricefishes, ''''Oryzias'''' and relatives (Beloniformes,
-    Adrianichthyidae). Zoological Journal of the Linnean Society 154: 494–610. doi:10.1111/j.1096-3642.2008.00417.x'
+  text: 'Parenti, L.R. 2008. A phylogenetic analysis and taxonomic revision of ricefishes, ''''Oryzias'''' and relatives
+    (Beloniformes, Adrianichthyidae). Zoological Journal of the Linnean Society 154: 494–610. doi:10.1111/j.1096-3642.2008.00417.x'
 - kind: literature
   text: 'Parenti, L.R.; Hadiaty, R.K.; Lumbantobing, D.; Herder, F. 2013. Two New Ricefishes of the Genus ''''Oryzias''''
-    (Atherinomorpha: Beloniformes: Adrianichthyidae) Augment the Endemic Freshwater Fish Fauna of Southeastern Sulawesi, Indonesia.
-    Copeia 2013(3): 403–414. doi:10.1643/ci-12-114'
+    (Atherinomorpha: Beloniformes: Adrianichthyidae) Augment the Endemic Freshwater Fish Fauna of Southeastern Sulawesi,
+    Indonesia. Copeia 2013(3): 403–414. doi:10.1643/ci-12-114'
 - kind: literature
-  text: 'Chen, I-Shiung; Yeh, Ming-Fon; Lai, Hong-Thih 2025. A new freshwater ricefish of genus Oryzias (Teleostei: Adrianichthyidae)
-    from northern Taiwan. Zootaxa 5738(1): 190–196. doi:10.11646/zootaxa.5738.1.23'
+  text: 'Chen, I-Shiung; Yeh, Ming-Fon; Lai, Hong-Thih 2025. A new freshwater ricefish of genus Oryzias (Teleostei:
+    Adrianichthyidae) from northern Taiwan. Zootaxa 5738(1): 190–196. doi:10.11646/zootaxa.5738.1.23'
 - kind: literature
-  text: 'Mandagi, I.F.; Mokodongan, D.F.; Tanaka, R.; Yamahira, K. 2018. A New Riverine Ricefish of the Genus Oryzias (Beloniformes,
-    Adrianichthyidae) from Malili, Central Sulawesi, Indonesia. Copeia 2018(106): 297–304. doi:10.1643/CI-17-704'
+  text: 'Mandagi, I.F.; Mokodongan, D.F.; Tanaka, R.; Yamahira, K. 2018. A New Riverine Ricefish of the Genus Oryzias
+    (Beloniformes, Adrianichthyidae) from Malili, Central Sulawesi, Indonesia. Copeia 2018(106): 297–304. doi:10.1643/CI-17-704'
 - kind: database
-  text: Catalogue of Life, latest release — Oryzias Jordan & Snyder, 1906 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Oryzias Jordan & Snyder, 1906 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVL2W
 - kind: encyclopedia
   text: Wikipedia contributors. “Oryzias”. English Wikipedia, revision 1359011300.
   url: https://en.wikipedia.org/w/index.php?title=Oryzias&oldid=1359011300
+- kind: database
+  text: GBIF.org — occurrence records of Oryzias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347774
 curation:
   status: draft
   origin: ai-draft

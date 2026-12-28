@@ -73,12 +73,6 @@ species:
   last_ma: null
   interval: ''
   reference: ''
-- name: Sarotherodon niger
-  authority: ''
-  first_ma: null
-  last_ma: null
-  interval: ''
-  reference: ''
 - name: Sarotherodon nigripinnis
   authority: (Guichenot 1861)
   first_ma: null
@@ -104,6 +98,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BJ, CI, CM, CN, GH, GM, IL, ML, MR, NC, NG, PH, SN, TH, TW, UG, US]
+  introduced: []
+  records: 2452
+  gbif_key: 2372885
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -170,20 +174,25 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Andreas R.Dunz 2013. Molecular phylogeny and revised classification of the haplotilapiine cichlid fishes formerly
-    referred to as ''''Tilapia''''. Molecular Phylogenetics and Evolution 68(1): 64–80. doi:10.1016/j.ympev.2013.03.015'
+  text: 'Andreas R.Dunz 2013. Molecular phylogeny and revised classification of the haplotilapiine cichlid fishes
+    formerly referred to as ''''Tilapia''''. Molecular Phylogenetics and Evolution 68(1): 64–80. doi:10.1016/j.ympev.2013.03.015'
 - kind: database
-  text: Catalogue of Life, latest release — Sarotherodon Rüppell, 1852 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Sarotherodon Rüppell, 1852 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVSDV
 - kind: encyclopedia
   text: Wikipedia contributors. “Sarotherodon”. English Wikipedia, revision 1367803588.
   url: https://en.wikipedia.org/w/index.php?title=Sarotherodon&oldid=1367803588
+- kind: database
+  text: GBIF.org — occurrence records of Sarotherodon per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372885
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
+  - PBDB also lists Sarotherodon niger without an authority; left out of the species list until its status is checked.
   - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

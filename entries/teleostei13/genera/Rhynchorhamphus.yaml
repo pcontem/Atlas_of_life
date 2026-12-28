@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [PH]
+  introduced: []
+  records: 18
+  gbif_key: 2368933
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -101,11 +111,15 @@ images:
   review: unreviewed
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Rhynchorhamphus Fowler, 1928 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Rhynchorhamphus Fowler, 1928 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVDHP
 - kind: encyclopedia
   text: Wikipedia contributors. “Rhynchorhamphus”. English Wikipedia, revision 1367802901.
   url: https://en.wikipedia.org/w/index.php?title=Rhynchorhamphus&oldid=1367802901
+- kind: database
+  text: GBIF.org — occurrence records of Rhynchorhamphus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2368933
 curation:
   status: draft
   origin: ai-draft

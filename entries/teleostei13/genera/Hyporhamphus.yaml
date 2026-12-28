@@ -261,9 +261,8 @@ formations:
   regions: []
   interval: Zanclean–Gelasian
   occurrences: 3
-  ma:
-  - 1.8
-  - 5.333
+  ma: [1.8, 5.333]
+  id: [unnamed-fiume-metauro-italy, unnamed-poggio-berni-italy]
 - formation: Bowden
   group: ''
   members: []
@@ -271,31 +270,74 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: bowden-jamaica
 - formation: Tsurevsky
   group: ''
   members: []
   country: Russia
-  regions:
-  - Goryachii
+  regions: [Goryachii]
   interval: Sarmatian
   occurrences: 1
-  ma:
-  - 11.63
-  - 12.8
+  ma: [11.63, 12.8]
+  id: tsurevsky-russia
 - formation: Bermont
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: bermont-united-states
+distribution:
+  summary: ''
+  countries:
+  - AU
+  - BL
+  - BR
+  - CI
+  - CN
+  - CO
+  - CR
+  - CU
+  - EC
+  - EG
+  - FJ
+  - GB
+  - GF
+  - GU
+  - HK
+  - HN
+  - ID
+  - IN
+  - JP
+  - KR
+  - MH
+  - MR
+  - MX
+  - NC
+  - NZ
+  - PA
+  - PF
+  - PH
+  - RU
+  - SC
+  - SG
+  - TH
+  - TW
+  - US
+  - VE
+  - WF
+  - YE
+  - ZA
+  introduced: []
+  records: 4556
+  gbif_key: 2368819
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -353,19 +395,24 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Bannikov, A. F.; Carnevale, G.; Kotlyar, A. N. 2016. A new halfbeak species (Beloniformes, Hemiramphidae) from the
-    Lower Sarmatian of the Krasnodar Region. Paleontological Journal 50(6): 616–622. doi:10.1134/S0031030116060034'
+  text: 'Bannikov, A. F.; Carnevale, G.; Kotlyar, A. N. 2016. A new halfbeak species (Beloniformes, Hemiramphidae)
+    from the Lower Sarmatian of the Krasnodar Region. Paleontological Journal 50(6): 616–622. doi:10.1134/S0031030116060034'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hyporhamphus (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hyporhamphus
 - kind: database
-  text: Catalogue of Life, latest release — Hyporhamphus Gill, 1859 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Hyporhamphus Gill, 1859 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVDHX
 - kind: encyclopedia
   text: Wikipedia contributors. “Hyporhamphus”. English Wikipedia, revision 1358240985.
   url: https://en.wikipedia.org/w/index.php?title=Hyporhamphus&oldid=1358240985
+- kind: database
+  text: GBIF.org — occurrence records of Hyporhamphus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2368819
 curation:
   status: draft
   origin: ai-draft

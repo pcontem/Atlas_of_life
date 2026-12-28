@@ -5,6 +5,22 @@
 
 
 
+# Teleostei XIII — cichlids, silversides, flyingfishes, killifishes and livebearers (2026-12-28)
+
+Done: atlas.yml runs 83 and 86, 60 clade entries, 555 genus drafts, 17 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest lengths
+filled from the harvested text; present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Ovalentaria, the root of Teleostei XII, which must be merged first.
+
+Open:
+- **Missing fossils**: Mahengechromis (Eocene, Tanzania) and Baringochromis (Miocene, Kenya) are named in the harvested texts but neither PBDB, GBIF nor a Wikipedia article gave them to the census. Harvest them with `extra`, together with a search for other African fossil cichlids.
+- **Lake Victoria cichlids**: the genera split from Haplochromis are written only when the Catalogue of Life or Wikipedia recognises them (Pundamilia, Yssichromis, Gaurochromis...); Harpagochromis, Lipochromis, Prognathochromis, Ptyochromis and others went to the excluded names on the word of GBIF. For the owner: one large genus, or all of them?
+- **Cypholebias** (excluded, GBIF) has the same status as Acantholebias, Argolebias and Gymnolebias, which the Catalogue of Life accepts: check the revision of 2023.
+- Lebias, Prolebias, Paralebias and Parafundulus need a recent revision of the fossil killifishes.
+- Hemilampronites (Cretaceous scales), Rogenites, Zelosis, Scomberessus and Gephyrura may be nomina dubia.
+- Bare names without a description in the harvest: Allochromis, Ptenonotus, Hiatirhaphis, Nasutoryzias, Eremodon, Jabarichromis, Shuja, Raddaella.
+- **No distribution yet** for 16 living genera missing from the GBIF harvest (Alepidomus, Aphaniops, Bleheratherina, Craterocephalus, Doboatherina, Garmanella, Herotilapia, Heterotilapia, Hubbsina, Hypoatherina, Microdontochromis, Neetroplus, Nosferatu, Sashatherina, Teramulus, Trigonectes): the monthly gbif.yml run fills them.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets (stills of the film Nosferatu, the god Tlaloc, coats of arms of Quintana, insects of Kiunga, maps and plates of many species taken out); drawings of living fishes are filed as `life`: check them in the triage page.
+- **Next volumes**: Eupercaria, the last branch of the percomorphs (wrasses, perches, sea breams, sculpins, pufferfishes, anglerfishes...), more than a thousand genera: propose a division before the harvest.
+
 # Teleostei XII — mullets, damselfishes, dottybacks, clingfishes and blennies (2026-12-28)
 
 Done: atlas.yml runs 82 and 85, 29 clade entries, 349 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths filled from

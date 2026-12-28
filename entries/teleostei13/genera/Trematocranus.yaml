@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MW]
+  introduced: []
+  records: 19
+  gbif_key: 2370437
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -67,8 +77,8 @@ images:
   file: Trematocranus (10.3897-zookeys.743.22814) Figure 5.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Trematocranus_%2810.3897-zookeys.743.22814%29_Figure_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Trematocranus_(10.3897-zookeys.743.22814)_Figure_5.jpg
-  artist: 'Dierickx K, Hanssens M, Rusuwa B, Snoeks J (2018) Trematocranus pachychilus, a new endemic cichlid from Lake Malawi
-    (Teleostei, Cichlidae). ZooKeys 743: 153-166. https://doi.org/10.3897/zookeys.743.22814'
+  artist: 'Dierickx K, Hanssens M, Rusuwa B, Snoeks J (2018) Trematocranus pachychilus, a new endemic cichlid from
+    Lake Malawi (Teleostei, Cichlidae). ZooKeys 743: 153-166. https://doi.org/10.3897/zookeys.743.22814'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2018-03-14'
@@ -80,8 +90,8 @@ images:
   file: Trematocranus microstoma (10.3897-zookeys.743.22814) Figure 5 (cropped).jpg
   url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Trematocranus_microstoma_%2810.3897-zookeys.743.22814%29_Figure_5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Trematocranus_microstoma_(10.3897-zookeys.743.22814)_Figure_5_(cropped).jpg
-  artist: 'Dierickx K, Hanssens M, Rusuwa B, Snoeks J (2018) Trematocranus pachychilus, a new endemic cichlid from Lake Malawi
-    (Teleostei, Cichlidae). ZooKeys 743: 153-166. https://doi.org/10.3897/zookeys.743.22814'
+  artist: 'Dierickx K, Hanssens M, Rusuwa B, Snoeks J (2018) Trematocranus pachychilus, a new endemic cichlid from
+    Lake Malawi (Teleostei, Cichlidae). ZooKeys 743: 153-166. https://doi.org/10.3897/zookeys.743.22814'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2018-03-14'
@@ -100,14 +110,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Dierickx, K.; Hanssens, M.; Rusuwa, B.; Snoeks, J. 2018. ''''Trematocranus pachychilus'''', a new endemic cichlid
-    from Lake Malawi. ZooKeys(743): 153–166. doi:10.3897/zookeys.743.22814'
+  text: 'Dierickx, K.; Hanssens, M.; Rusuwa, B.; Snoeks, J. 2018. ''''Trematocranus pachychilus'''', a new endemic
+    cichlid from Lake Malawi. ZooKeys(743): 153–166. doi:10.3897/zookeys.743.22814'
 - kind: database
-  text: Catalogue of Life, latest release — Trematocranus Trewavas, 1935 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Trematocranus Trewavas, 1935 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWHL
 - kind: encyclopedia
   text: Wikipedia contributors. “Trematocranus”. English Wikipedia, revision 1330646503.
   url: https://en.wikipedia.org/w/index.php?title=Trematocranus&oldid=1330646503
+- kind: database
+  text: GBIF.org — occurrence records of Trematocranus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370437
 curation:
   status: draft
   origin: ai-draft

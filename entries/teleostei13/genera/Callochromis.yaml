@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Sand-dwelling cichlids of Lake Tanganyika with glossy, territorial males.
 extant: true
 size:
-  length_m:
-  - 0.16
-  - 0.16
+  length_m: [0.16, 0.16]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -40,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CD]
+  introduced: []
+  records: 9
+  gbif_key: 2369715
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -106,11 +114,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Callochromis Regan, 1920 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Callochromis Regan, 1920 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV3NQ
 - kind: encyclopedia
   text: Wikipedia contributors. “Callochromis”. English Wikipedia, revision 1345139602.
   url: https://en.wikipedia.org/w/index.php?title=Callochromis&oldid=1345139602
+- kind: database
+  text: GBIF.org — occurrence records of Callochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2369715
 curation:
   status: draft
   origin: ai-draft

@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1367803570.
 summary: Nile, Mozambique and blue tilapias, mouthbrooders farmed and introduced around the world.
 extant: true
 size:
-  length_m:
-  - 0.61
-  - 0.61
+  length_m: [0.61, 0.61]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 23.04
@@ -252,16 +250,23 @@ species:
 formations:
 - formation: Unnamed unit
   group: ''
-  members:
-  - Gessoso-Solfifera
+  members: [Gessoso-Solfifera]
   country: Italy
-  regions:
-  - Emilia-Romagna
+  regions: [Emilia-Romagna]
   interval: Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: unnamed-oreochromis-lorenzoi-italy
+distribution:
+  summary: ''
+  countries: [AU, BR, BW, CN, CO, HK, ID, IL, IN, JP, KE, MX, MZ, RE, SG, TH, TW, TZ, UG, US, ZA]
+  introduced: []
+  records: 107765
+  gbif_key: 2372271
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -328,8 +333,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: G. Carnevale, C. Sorbini, and W. Landini. 2003. †Oreochromis lorenzoi, a New Species of Tilapiine Cichlid from the
-    Late Miocene of Central Italy. Journal of Vertebrate Paleontology 23(3):508-516
+  text: G. Carnevale, C. Sorbini, and W. Landini. 2003. †Oreochromis lorenzoi, a New Species of Tilapiine Cichlid
+    from the Late Miocene of Central Italy. Journal of Vertebrate Paleontology 23(3):508-516
 - kind: literature
   text: 'Ford, A.G.P. 2019. Molecular phylogeny of Oreochromis (Cichlidae: Oreochromini) reveals mito-nuclear discordance
     and multiple colonisation of adverse aquatic environments. Mol. Phylogenet. Evol. 136: 215–226. doi:10.1016/j.ympev.2019.04.008'
@@ -337,11 +342,15 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Oreochromis (downloaded 2026-12-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oreochromis
 - kind: database
-  text: Catalogue of Life, latest release — Oreochromis Günther, 1889 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Oreochromis Günther, 1889 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVM5V
 - kind: encyclopedia
   text: Wikipedia contributors. “Oreochromis”. English Wikipedia, revision 1367803570.
   url: https://en.wikipedia.org/w/index.php?title=Oreochromis&oldid=1367803570
+- kind: database
+  text: GBIF.org — occurrence records of Oreochromis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2372271
 curation:
   status: draft
   origin: ai-draft

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Colourful annual killifishes of the São Francisco region and nearby Brazil.
 extant: true
 size:
-  length_m:
-  - 0.07
-  - 0.07
+  length_m: [0.07, 0.07]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -286,6 +284,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 35
+  gbif_key: 4839882
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -297,9 +305,10 @@ images:
   file: Hypsolebias fulminantis (10.3897-zse.94.29718) Figure 5.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hypsolebias_fulminantis_%2810.3897-zse.94.29718%29_Figure_5.jpg/960px-Hypsolebias_fulminantis_%2810.3897-zse.94.29718%29_Figure_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Hypsolebias_fulminantis_(10.3897-zse.94.29718)_Figure_5.jpg
-  artist: '(Photograph by W.J.E.M. Costa) Costa WJEN, Amorim PF, Mattos JLO (2018) Diversity and conservation of seasonal
-    killifishes of the Hypsolebias fulminantis complex from a Caatinga semiarid upland plateau, São Francisco River basin,
-    northeastern Brazil (Cyprinodontiformes, Aplocheilidae). Zoosystematics and Evolution 94(2): 495-504. https://doi.org/10.3897/zse.94.29718'
+  artist: '(Photograph by W.J.E.M. Costa) Costa WJEN, Amorim PF, Mattos JLO (2018) Diversity and conservation of
+    seasonal killifishes of the Hypsolebias fulminantis complex from a Caatinga semiarid upland plateau, São Francisco
+    River basin, northeastern Brazil (Cyprinodontiformes, Aplocheilidae). Zoosystematics and Evolution 94(2): 495-504.
+    https://doi.org/10.3897/zse.94.29718'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2018-11-15'
@@ -357,14 +366,18 @@ sources:
   text: 'Costa, W.J.E.M. 2010. Historical biogeography of cynolebiasine annual killifishes inferred from dispersal–vicariance
     analysis. Journal of Biogeography 37(10): 1995–2004. doi:10.1111/j.1365-2699.2010.02339.x'
 - kind: literature
-  text: 'Ponzetto, J.M. 2016. Phylogenetic relationships of Simpsonichthys subgenera (Cyprinodontiformes, Rivulidae), including
-    a proposal for a new genus. Zoologica Scripta 45(4): 394–406. doi:10.1111/zsc.12159'
+  text: 'Ponzetto, J.M. 2016. Phylogenetic relationships of Simpsonichthys subgenera (Cyprinodontiformes, Rivulidae),
+    including a proposal for a new genus. Zoologica Scripta 45(4): 394–406. doi:10.1111/zsc.12159'
 - kind: database
-  text: Catalogue of Life, latest release — Hypsolebias Costa, 2006 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Hypsolebias Costa, 2006 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVFQS
 - kind: encyclopedia
   text: Wikipedia contributors. “Hypsolebias”. English Wikipedia, revision 1366365357.
   url: https://en.wikipedia.org/w/index.php?title=Hypsolebias&oldid=1366365357
+- kind: database
+  text: GBIF.org — occurrence records of Hypsolebias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/4839882
 curation:
   status: draft
   origin: ai-draft

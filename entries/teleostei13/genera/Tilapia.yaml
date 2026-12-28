@@ -43,12 +43,6 @@ species:
   last_ma: null
   interval: ''
   reference: ''
-- name: Tilapia multifasciata
-  authority: ''
-  first_ma: null
-  last_ma: null
-  interval: ''
-  reference: ''
 - name: Tilapia pra
   authority: Dunz & Schliewen 2010
   first_ma: null
@@ -67,13 +61,17 @@ species:
   last_ma: null
   interval: ''
   reference: original description
-- name: Tilapia spilurus
-  authority: ''
-  first_ma: null
-  last_ma: null
-  interval: ''
-  reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BJ, BR, BW, CI, MW, NA, US, ZA, ZM, ZW]
+  introduced: []
+  records: 882
+  gbif_key: 2370578
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -121,12 +119,18 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Tilapia (genus)”. English Wikipedia, revision 1367803599.
   url: https://en.wikipedia.org/w/index.php?title=Tilapia_(genus)&oldid=1367803599
+- kind: database
+  text: GBIF.org — occurrence records of Tilapia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2370578
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
+  - PBDB also lists Tilapia spilurus without an authority; left out of the species list until its status is checked.
+  - PBDB also lists Tilapia multifasciata without an authority; left out of the species list until its status is
+    checked.
   - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

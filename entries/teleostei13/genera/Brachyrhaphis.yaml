@@ -86,6 +86,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CR, NI, PA]
+  introduced: []
+  records: 316
+  gbif_key: 2350281
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -152,15 +162,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Ingley, Spencer J.; Reina, Ruth G.; Bermingham, Eldredge; Johnson, Jerald B. 2015. Phylogenetic analyses provide
-    insights into the historical biogeography and evolution of Brachyrhaphis fishes. Molecular Phylogenetics and Evolution
-    89: 104–114. doi:10.1016/j.ympev.2015.04.013'
+  text: 'Ingley, Spencer J.; Reina, Ruth G.; Bermingham, Eldredge; Johnson, Jerald B. 2015. Phylogenetic analyses
+    provide insights into the historical biogeography and evolution of Brachyrhaphis fishes. Molecular Phylogenetics
+    and Evolution 89: 104–114. doi:10.1016/j.ympev.2015.04.013'
 - kind: database
-  text: Catalogue of Life, latest release — Brachyrhaphis Regan, 1913 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Brachyrhaphis Regan, 1913 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KV2B2
 - kind: encyclopedia
   text: Wikipedia contributors. “Brachyrhaphis”. English Wikipedia, revision 1362515017.
   url: https://en.wikipedia.org/w/index.php?title=Brachyrhaphis&oldid=1362515017
+- kind: database
+  text: GBIF.org — occurrence records of Brachyrhaphis per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2350281
 curation:
   status: draft
   origin: ai-draft

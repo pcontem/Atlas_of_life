@@ -74,6 +74,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [IL, MW, TZ, UG, US]
+  introduced: []
+  records: 465
+  gbif_key: 2371403
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -140,14 +150,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Werner, N.Y. 2004. Swimming out of Africa: mitochondrial DNA evidence for late Pliocene dispersal of a cichlid from
-    Central Africa to the Levant. Biological Journal of the Linnean Society 82(1): 103–109. doi:10.1111/j.1095-8312.2004.00321.x'
+  text: 'Werner, N.Y. 2004. Swimming out of Africa: mitochondrial DNA evidence for late Pliocene dispersal of a
+    cichlid from Central Africa to the Levant. Biological Journal of the Linnean Society 82(1): 103–109. doi:10.1111/j.1095-8312.2004.00321.x'
 - kind: database
-  text: Catalogue of Life, latest release — Astatotilapia Pellegrin, 1904 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Astatotilapia Pellegrin, 1904 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KTZFN
 - kind: encyclopedia
   text: Wikipedia contributors. “Astatotilapia”. English Wikipedia, revision 1386040481.
   url: https://en.wikipedia.org/w/index.php?title=Astatotilapia&oldid=1386040481
+- kind: database
+  text: GBIF.org — occurrence records of Astatotilapia per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371403
 curation:
   status: draft
   origin: ai-draft

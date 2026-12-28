@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Plant-eating river cichlids of Costa Rica and Panama.
 extant: true
 size:
-  length_m:
-  - 0.3
-  - 0.3
+  length_m: [0.3, 0.3]
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 0.0117
@@ -34,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CR, NI]
+  introduced: []
+  records: 105
+  gbif_key: 2371340
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -84,6 +92,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Tomocichla”. English Wikipedia, revision 1285382288.
   url: https://en.wikipedia.org/w/index.php?title=Tomocichla&oldid=1285382288
+- kind: database
+  text: GBIF.org — occurrence records of Tomocichla per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2371340
 curation:
   status: draft
   origin: ai-draft

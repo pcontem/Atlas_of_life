@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1362638134.
 summary: Tiny annual killifishes with glittering males, from Brazil and Bolivia.
 extant: true
 size:
-  length_m:
-  - 0.06
-  - 0.06
+  length_m: [0.06, 0.06]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -94,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 3
+  gbif_key: 2349263
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -105,9 +113,9 @@ images:
   file: Spectrolebias gracilis (10.3897-zse.94.28085) Figure 4.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Spectrolebias_gracilis_%2810.3897-zse.94.28085%29_Figure_4.jpg/960px-Spectrolebias_gracilis_%2810.3897-zse.94.28085%29_Figure_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Spectrolebias_gracilis_(10.3897-zse.94.28085)_Figure_4.jpg
-  artist: 'Costa WJEM, Amorim PF (2018) A new miniature cryptic species of the seasonal killifish genus Spectrolebias from
-    the Tocantins River basin, central Brazil (Cyprinodontiformes, Aplocheilidae). Zoosystematics and Evolution 94(2): 359-368.
-    https://doi.org/10.3897/zse.94.28085'
+  artist: 'Costa WJEM, Amorim PF (2018) A new miniature cryptic species of the seasonal killifish genus Spectrolebias
+    from the Tocantins River basin, central Brazil (Cyprinodontiformes, Aplocheilidae). Zoosystematics and Evolution
+    94(2): 359-368. https://doi.org/10.3897/zse.94.28085'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2018-07-17'
@@ -119,9 +127,9 @@ images:
   file: Spectrolebias gracilis (10.3897-zse.94.28085) Figure 5.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Spectrolebias_gracilis_%2810.3897-zse.94.28085%29_Figure_5.jpg/960px-Spectrolebias_gracilis_%2810.3897-zse.94.28085%29_Figure_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Spectrolebias_gracilis_(10.3897-zse.94.28085)_Figure_5.jpg
-  artist: 'Costa WJEM, Amorim PF (2018) A new miniature cryptic species of the seasonal killifish genus Spectrolebias from
-    the Tocantins River basin, central Brazil (Cyprinodontiformes, Aplocheilidae). Zoosystematics and Evolution 94(2): 359-368.
-    https://doi.org/10.3897/zse.94.28085'
+  artist: 'Costa WJEM, Amorim PF (2018) A new miniature cryptic species of the seasonal killifish genus Spectrolebias
+    from the Tocantins River basin, central Brazil (Cyprinodontiformes, Aplocheilidae). Zoosystematics and Evolution
+    94(2): 359-368. https://doi.org/10.3897/zse.94.28085'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2018-07-17'
@@ -140,24 +148,28 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Nielsen, D.T.B. 2013. ''''Spectrolebias brousseaui'''' (Cyprinodontiformes: Rivulidae: Cynolebiatinae), a new annual
-    fish from the upper río Mamoré basin, Bolivia. Neotropical Ichthyology 11(1): 81–84. doi:10.1590/S1679-62252013000100009'
+  text: 'Nielsen, D.T.B. 2013. ''''Spectrolebias brousseaui'''' (Cyprinodontiformes: Rivulidae: Cynolebiatinae),
+    a new annual fish from the upper río Mamoré basin, Bolivia. Neotropical Ichthyology 11(1): 81–84. doi:10.1590/S1679-62252013000100009'
 - kind: literature
   text: 'Costa, W.J.E.M. 2010. Historical biogeography of cynolebiasine annual killifishes inferred from dispersal–vicariance
     analysis. Journal of Biogeography 37(10): 1995–2004. doi:10.1111/j.1365-2699.2010.02339.x'
 - kind: literature
-  text: 'Costa, W.J.E.M. 2016. Comparative morphology and classification of South American cynopoeciline killifishes (Cyprinodontiformes:
-    Aplocheilidae), with notes on family-group names used for aplocheiloids. Vertebrate Zoology 66(2): 125–140. doi:10.3897/vz.66.e31538'
+  text: 'Costa, W.J.E.M. 2016. Comparative morphology and classification of South American cynopoeciline killifishes
+    (Cyprinodontiformes: Aplocheilidae), with notes on family-group names used for aplocheiloids. Vertebrate Zoology
+    66(2): 125–140. doi:10.3897/vz.66.e31538'
 - kind: literature
-  text: Loureiro, M. 2018. Review of the family Rivulidae (Cyprinodontiformes, Aplocheiloidei) and a molecular and morphological
-    phylogeny of the annual fish genus Austrolebias Costa 1998. Neotropical Ichthyology 16(3). doi:10.1590/1982-0224-20180007
+  text: Loureiro, M. 2018. Review of the family Rivulidae (Cyprinodontiformes, Aplocheiloidei) and a molecular and
+    morphological phylogeny of the annual fish genus Austrolebias Costa 1998. Neotropical Ichthyology 16(3). doi:10.1590/1982-0224-20180007
 - kind: database
-  text: Catalogue of Life, latest release — Spectrolebias Costa & Nielsen, 1997 and its accepted living species (downloaded
-    2026-12-28).
+  text: Catalogue of Life, latest release — Spectrolebias Costa & Nielsen, 1997 and its accepted living species
+    (downloaded 2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVT4H
 - kind: encyclopedia
   text: Wikipedia contributors. “Spectrolebias”. English Wikipedia, revision 1362638134.
   url: https://en.wikipedia.org/w/index.php?title=Spectrolebias&oldid=1362638134
+- kind: database
+  text: GBIF.org — occurrence records of Spectrolebias per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2349263
 curation:
   status: draft
   origin: ai-draft

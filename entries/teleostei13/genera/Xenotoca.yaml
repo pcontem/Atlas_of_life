@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MX]
+  introduced: []
+  records: 46
+  gbif_key: 2347677
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -116,17 +126,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Domínguez-Domínguez, O. 2016. Two new species of the genus Xenotoca Hubbs and Turner, 1939 (Teleostei, Goodeidae)
-    from central-western Mexico. Zootaxa 4189(1): 81–98. doi:10.11646/zootaxa.4189.1.3'
+  text: 'Domínguez-Domínguez, O. 2016. Two new species of the genus Xenotoca Hubbs and Turner, 1939 (Teleostei,
+    Goodeidae) from central-western Mexico. Zootaxa 4189(1): 81–98. doi:10.11646/zootaxa.4189.1.3'
 - kind: literature
   text: 'Webb, Shane A. 2004. Molecular phylogeny of the livebearing Goodeidae (Cyprinodontiformes). Molecular Phylogenetics
     and Evolution 30(3): 527–544. doi:10.1016/S1055-7903(03)00257-4'
 - kind: database
-  text: Catalogue of Life, latest release — Xenotoca Hubbs & Turner, 1939 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Xenotoca Hubbs & Turner, 1939 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVWSN
 - kind: encyclopedia
   text: Wikipedia contributors. “Xenotoca”. English Wikipedia, revision 1367721603.
   url: https://en.wikipedia.org/w/index.php?title=Xenotoca&oldid=1367721603
+- kind: database
+  text: GBIF.org — occurrence records of Xenotoca per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2347677
 curation:
   status: draft
   origin: ai-draft

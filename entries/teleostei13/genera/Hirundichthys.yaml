@@ -92,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BR, CO, CR, DZ, ES, FR, GF, GT, JP, MQ, MX, NC, PA, SV, US, VE, VI]
+  introduced: []
+  records: 316
+  gbif_key: 2368676
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -158,11 +168,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Hirundichthys Breder, 1928 and its accepted living species (downloaded 2026-12-28).
+  text: Catalogue of Life, latest release — Hirundichthys Breder, 1928 and its accepted living species (downloaded
+    2026-12-28).
   url: https://www.catalogueoflife.org/data/taxon/KVG4H
 - kind: encyclopedia
   text: Wikipedia contributors. “Hirundichthys”. English Wikipedia, revision 1371907107.
   url: https://en.wikipedia.org/w/index.php?title=Hirundichthys&oldid=1371907107
+- kind: database
+  text: GBIF.org — occurrence records of Hirundichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2368676
 curation:
   status: draft
   origin: ai-draft
