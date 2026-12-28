@@ -1,0 +1,71 @@
+name: Proterocara
+rank: genus
+parent: cichlinae
+incertae_sedis: true
+placement_note: Analyses place it either near Geophagini or near the base of Cichlinae; only the subfamily is shared.
+authority: Malabarba et al. 2006
+type_species: Proterocara argentina
+type_species_note: The only valid species.
+summary: Eocene cichlid from Lumbrera Formation of Argentina, among the oldest cichlids known.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Eocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Proterocara argentina
+  authority: Malabarba et al. 2006
+  first_ma: 56
+  last_ma: 41.03
+  interval: Eocene
+  reference: original description
+formations:
+- formation: Lumbrera
+  group: Salta
+  members:
+  - Faja Verde II
+  country: Argentina
+  regions:
+  - Salta
+  interval: Ypresian–Lutetian
+  occurrences: 1
+  ma:
+  - 41.03
+  - 56.0
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5/vector.svg
+  png: https://images.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5/raster/512x290.png
+  page: https://www.phylopic.org/images/84c7e672-2593-44a6-a807-cffbd3156cc5
+  attribution: Milton Tan
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Oreochromis niloticus
+  matched: Cichlidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. Malabarba, O. Zuleta, and C. D. Papa. 2006. Proterocara argentina, a New Fossil Cichlid from the Lumbrera Formation,
+    Eocene of Argentina. Journal of Paleontology 26(2):267-275
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proterocara (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proterocara
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
