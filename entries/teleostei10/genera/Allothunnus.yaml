@@ -1,0 +1,89 @@
+name: Allothunnus
+rank: genus
+parent: thunnini
+incertae_sedis: false
+placement_note: ''
+authority: Serventy 1948
+type_species: Allothunnus fallai
+type_species_note: The only valid species.
+summary: The slender tuna of cold southern seas, the first branch of the tunas.
+extant: true
+size:
+  length_m: [1.0, 1.0]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Allothunnus fallai
+  authority: Serventy 1948
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU, BR, CL, NZ]
+  introduced: []
+  records: 706
+  gbif_key: 2373912
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b256f598-15ef-4481-aded-4ff63648011f/vector.svg
+  png: https://images.phylopic.org/images/b256f598-15ef-4481-aded-4ff63648011f/raster/512x156.png
+  page: https://www.phylopic.org/images/b256f598-15ef-4481-aded-4ff63648011f
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Allothunnus fallai
+  matched: Allothunnus
+  genus_level: true
+  w: 512
+  h: 156
+sources:
+- kind: original
+  text: D. L. Serventy. 1948. Allothunnus fallai, a new genus and species of tuna from New Zealand. Records of the
+    Canterbury Museum 5(3):131-135
+- kind: literature
+  text: Collette, B. 2011. ''Allothunnus fallai''. The IUCN Red List of Threatened Species 2011. doi:10.2305/IUCN.UK.2011-2.RLTS.T170349A6761139.en
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Allothunnus (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Allothunnus
+- kind: database
+  text: Catalogue of Life, latest release — Allothunnus Serventy, 1948 and its accepted living species (downloaded
+    2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KTXMR
+- kind: encyclopedia
+  text: Wikipedia contributors. “Slender tuna”. English Wikipedia, revision 1391252529.
+  url: https://en.wikipedia.org/w/index.php?title=Slender_tuna&oldid=1391252529
+- kind: database
+  text: GBIF.org — occurrence records of Allothunnus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2373912
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

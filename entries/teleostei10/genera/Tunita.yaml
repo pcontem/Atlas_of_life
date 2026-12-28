@@ -1,0 +1,86 @@
+name: Tunita
+rank: genus
+parent: scombridae
+incertae_sedis: true
+placement_note: The sources read place it within Scombridae, but no recent analysis read here settles its closer
+  relationships.
+authority: Jordan and Gilbert 1919
+type_species: Tunita octavia
+type_species_note: Wikipedia taxobox, revision 1345154411.
+summary: A small tuna relative from the Miocene of southern California.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Miocene
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Tunita octavia
+  authority: Jordan and Gilbert 1919
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Miocene
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: monterey-united-states
+- formation: Puente
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: puente-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ac54f3b-2422-4d31-9920-ec90c16d4fd5/vector.svg
+  png: https://images.phylopic.org/images/5ac54f3b-2422-4d31-9920-ec90c16d4fd5/raster/512x165.png
+  page: https://www.phylopic.org/images/5ac54f3b-2422-4d31-9920-ec90c16d4fd5
+  attribution: Robbie N. Cada (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Scomber australasicus
+  matched: Scombridae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tunita (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tunita
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tunita”. English Wikipedia, revision 1345154411.
+  url: https://en.wikipedia.org/w/index.php?title=Tunita&oldid=1345154411
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

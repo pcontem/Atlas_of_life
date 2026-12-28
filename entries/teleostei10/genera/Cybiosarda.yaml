@@ -1,0 +1,97 @@
+name: Cybiosarda
+rank: genus
+parent: sardini
+incertae_sedis: false
+placement_note: ''
+authority: Whitley 1935
+type_species: Cybiosarda elegans
+type_species_note: The only valid species.
+summary: The leaping bonito of Australia and New Guinea.
+extant: true
+size:
+  length_m: [0.45, 0.45]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+spotlight:
+  oddity: 0
+  oddity_why: Ordinary for its group.
+  size_rank: 0
+  size_rank_why: Ordinary size for its group.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Cybiosarda elegans
+  authority: Whitley 1935
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 114
+  gbif_key: 2374094
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: iNaturalist photo 188968
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/188968/large.gif
+  page: https://www.inaturalist.org/photos/188968
+  artist: Cada
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: Photograph of Cybiosarda on iNaturalist ((c) Cada, L.A., some rights reserved (CC BY))
+  width: 640
+  height: 480
+  review: unreviewed
+  local: img/gallery/Cybiosarda_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/5ac54f3b-2422-4d31-9920-ec90c16d4fd5/vector.svg
+  png: https://images.phylopic.org/images/5ac54f3b-2422-4d31-9920-ec90c16d4fd5/raster/512x165.png
+  page: https://www.phylopic.org/images/5ac54f3b-2422-4d31-9920-ec90c16d4fd5
+  attribution: Robbie N. Cada (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Scomber australasicus
+  matched: Scombridae
+  genus_level: false
+sources:
+- kind: literature
+  text: W. L. Klawe. 1977. What is a tuna?. MFR Paper 1268:1-5
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cybiosarda (downloaded 2026-12-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cybiosarda
+- kind: database
+  text: Catalogue of Life, latest release — Cybiosarda Whitley, 1935 and its accepted living species (downloaded
+    2026-12-28).
+  url: https://www.catalogueoflife.org/data/taxon/KV844
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cybiosarda elegans”. English Wikipedia, revision 1392226081.
+  url: https://en.wikipedia.org/w/index.php?title=Cybiosarda_elegans&oldid=1392226081
+- kind: database
+  text: GBIF.org — occurrence records of Cybiosarda per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2374094
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the cited literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
