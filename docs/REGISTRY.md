@@ -100,7 +100,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 871 | 22210 |
 | Partial entries to complete | 52 | 889 |
 | Images | 79 | 11746 |
-| Scope checks | 28 | 327 |
+| Scope checks | 28 | 312 |
 
 ### 1. Genera to write
 
@@ -2202,8 +2202,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Dromophis, Ophidium
 - [ ] **`scope-actinopterygii1-01`** — Check scope: harvested with Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes, family outside its clades (17)
   Bichir, Cylindracanthus, Diaphyodus, Eotrigonodon, Indotrigonodon, Naseus, Oligodiodon, Plectocretacicus, Plesiolithus, Prevolitans, Progymnodon, Protriacanthus, Pseudogadus, Stephanodus, Trigonodon, Tylerichthys, Zorzinichthys
-- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (79)
-  Acanthopleurus, Acanthopygaeus, Achrestogrammus, Afrocascudo, Amphiperca, Araeosteus, Archaephippus, Austromola, Avitolabrax, Avitoluvarus, Balistomorphus, Beaumontoperca, Beerichthys, Blabe, Bradyurus, Burtinia, Callipteryx, Caucasichthys, Cockerellites, Cretatriacanthus, Cristigerina, Cryptobalistes, Ctenodentex, Dapaloides, Diaphantes, Eocottus, Eodiodon, Eolactoria, Eoluvarus, Eomola, Eoplatax, Eoplectus, Eoscatophagus, Eoserranus, Eosynanceja, Eotetraodon, Eozanclus, Hagionella, Hypsocephalus, Jefitchia, Kushlukia, Kyrtogymnodon, Lirosceles, Lompoquia, Malacopygaeus, Marosichthys, Odonteobolca, Palaeopercichthys, Paracalamus, Paraplatax, Parapygaeus, Pararhenanoperca, Pasaichthys, Percostoma, Phosphichthys, Plagioholocentrum, Platylaemus, Platylates, Plesioheros, Priacanthopsis, Prolates, Properca, Proserranus, Protanthias, Protautoga, Pseudosphaerodon, Pseudoumbrina, Pygaeus, Rhenanoperca, Rhythmias, Sakhalinia, Scombrosphyraena, Serranopsis, Siganopygaeus, Sorbinicapros, Sparnodus, Stromerichthys, Tungtingichthys, Wangia
+- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (64)
+  Acanthopleurus, Acanthopygaeus, Afrocascudo, Amphiperca, Archaephippus, Austromola, Avitolabrax, Avitoluvarus, Balistomorphus, Beaumontoperca, Beerichthys, Bradyurus, Burtinia, Callipteryx, Caucasichthys, Cockerellites, Cretatriacanthus, Cryptobalistes, Ctenodentex, Dapaloides, Eocottus, Eodiodon, Eolactoria, Eoluvarus, Eomola, Eoplatax, Eoplectus, Eoscatophagus, Eoserranus, Eotetraodon, Eozanclus, Hagionella, Hypsocephalus, Jefitchia, Kushlukia, Kyrtogymnodon, Lompoquia, Malacopygaeus, Marosichthys, Odonteobolca, Paracalamus, Paraplatax, Parapygaeus, Pararhenanoperca, Pasaichthys, Phosphichthys, Plagioholocentrum, Platylaemus, Platylates, Plesioheros, Priacanthopsis, Protautoga, Pseudosphaerodon, Pseudoumbrina, Pygaeus, Rhenanoperca, Rhythmias, Scombrosphyraena, Siganopygaeus, Sorbinicapros, Sparnodus, Stromerichthys, Tungtingichthys, Wangia
 - [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (37)
   Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Eospinus, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
@@ -2695,6 +2695,21 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Grunion | `teleostei13` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Hemirhamphidarum | `teleostei13` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Polycentrus | `teleostei13` | other volume | South American leaffish (Polycentridae); has its entry in Teleostei XII. |
+| Liroscels | `teleostei14` | misspelling | Misspelling of Lirosceles. |
+| Cottoidei | `teleostei14` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Gasterosteoidei | `teleostei14` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Lionfish | `teleostei14` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Perch | `teleostei14` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Altajopanorpa | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Cyclopterina | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Cyclorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Kaltanochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Kamochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Megachorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Moravochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Pinnachorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Pseudochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Tomiochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
 | Ellimichthys | `teleostei2` | misspelling | PBDB spelling of Ellimmichthys, a double-armoured herring. |
 | Catfish | `teleostei2` | not a genus | Vernacular name of the order Siluriformes. |
 | Coelogaster | `teleostei2` | replaced name | Name already in use; replaced by Eucoelogaster, which has an entry. |

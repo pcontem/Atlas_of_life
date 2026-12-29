@@ -78,7 +78,7 @@
   "Hypoptychidae"
  ],
  "exclude": [],
- "pbdb_base": "Scorpaeniformes,Zoarciformes,Gasterosteiformes,Percidae,Trachinidae,Niphonidae,Serranidae,Epinephelidae,Anthiadidae,Grammistidae,Liopropomatidae,Bembropidae,Percophidae,Platycephalidae,Hoplichthyidae,Bembridae,Parabembridae,Plectrogeniidae,Scorpaenidae,Sebastidae,Setarchidae,Tetrarogidae,Synanceiidae,Aploactinidae,Pataecidae,Gnathanacanthidae,Congiopodidae,Zanclorhynchidae,Neosebastidae,Apistidae,Eschmeyeridae,Perryenidae,Normanichthyidae,Triglidae,Peristediidae,Bovichtidae,Pseudaphritidae,Eleginopsidae,Nototheniidae,Harpagiferidae,Artedidraconidae,Bathydraconidae,Channichthyidae,Anoplopomatidae,Zaniolepididae,Hexagrammidae,Trichodontidae,Cottidae,Psychrolutidae,Agonidae,Hemitripteridae,Rhamphocottidae,Ereuniidae,Scorpaenichthyidae,Jordaniidae,Cyclopteridae,Liparidae,Comephoridae,Abyssocottidae,Cottocomephoridae,Bathylutichthyidae,Zoarcidae,Anarhichadidae,Stichaeidae,Pholidae,Ptilichthyidae,Cryptacanthodidae,Zaproridae,Scytalinidae,Bathymasteridae,Lumpenidae,Opisthocentridae,Cebidichthyidae,Neozoarcidae,Eulophiidae,Gasterosteidae,Aulorhynchidae,Hypoptychidae",
+ "pbdb_base": "Scorpaeniformes,Zoarciformes,Gasterosteiformes,Percidae,Trachinidae,Niphonidae,Serranidae,Epinephelidae,Anthiadidae,Grammistidae,Liopropomatidae,Bembropidae,Percophidae,Platycephalidae,Hoplichthyidae,Bembridae,Parabembridae,Plectrogeniidae,Scorpaenidae,Sebastidae,Setarchidae,Tetrarogidae,Synanceiidae,Aploactinidae,Pataecidae,Gnathanacanthidae,Congiopodidae,Zanclorhynchidae,Neosebastidae,Apistidae,Eschmeyeridae,Perryenidae,Normanichthyidae,Triglidae,Peristediidae,Bovichtidae,Pseudaphritidae,Eleginopsidae,Nototheniidae,Harpagiferidae,Artedidraconidae,Bathydraconidae,Channichthyidae,Anoplopomatidae,Zaniolepididae,Hexagrammidae,Trichodontidae,Cottidae,Psychrolutidae,Agonidae,Hemitripteridae,Rhamphocottidae,Ereuniidae,Scorpaenichthyidae,Jordaniidae,Cyclopteridae,Liparidae,Comephoridae,Abyssocottidae,Cottocomephoridae,Bathylutichthyidae,Zoarcidae,Anarhichadidae,Stichaeidae,Pholidae,Ptilichthyidae,Cryptacanthodidae,Zaproridae,Scytalinidae,Bathymasteridae,Lumpenidae,Opisthocentridae,Cebidichthyidae,Neozoarcidae,Eulophiidae,Gasterosteidae,Aulorhynchidae,Hypoptychidae,Blabe,Cottopsis,Ctenopomichthys,Eutrigla,Lyconectes,Notesthes,Zaniolepis",
  "date": "2026-12-28",
  "since": 2023,
  "wikipedia_config": {
@@ -622,6 +622,21 @@
    "order": "Perciformes",
    "wikipedia": "Agonomalus"
   },
+  "Agonopsis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Agonidae",
+   "order": "Perciformes",
+   "wikipedia": "Agonopsis"
+  },
   "Agonus": {
    "sources": [
     "pbdb",
@@ -714,6 +729,20 @@
    "order": "Perciformes",
    "wikipedia": "Alertichthys"
   },
+  "Allinectes": {
+   "sources": [
+    "col",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Careproctus Krøyer, 1862"
+   ],
+   "has_entry": false,
+   "family": "Liparidae",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
   "Allocareproctus": {
    "sources": [
     "wikipedia",
@@ -765,17 +794,6 @@
    "family": "Cottidae",
    "order": "Perciformes",
    "wikipedia": "Alpinocottus"
-  },
-  "Altajopanorpa": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
   },
   "Ambiserrula": {
    "sources": [
@@ -1659,13 +1677,14 @@
   },
   "Blabe": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Perciformes",
    "wikipedia": "Blabe"
   },
   "Blepsias": {
@@ -1837,6 +1856,18 @@
    "family": "Anthiadidae",
    "order": "Perciformes",
    "wikipedia": "Caesioperca"
+  },
+  "Caesioscorpis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "wikipedia": null
   },
   "Caprodon": {
    "sources": [
@@ -2276,17 +2307,6 @@
    "order": "Perciformes",
    "wikipedia": "Cottocomephorus"
   },
-  "Cottoidei": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Cottoidei"
-  },
   "Cottoperca": {
    "sources": [
     "wikipedia",
@@ -2299,6 +2319,35 @@
    "family": "Bovichtidae",
    "order": "Perciformes",
    "wikipedia": "Cottoperca"
+  },
+  "Cottopsis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Cottus Linnaeus, 1758"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
+  "Cottunculus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Psychrolutidae",
+   "order": "Perciformes",
+   "wikipedia": "Cottunculus"
   },
   "Cottus": {
    "sources": [
@@ -2327,6 +2376,18 @@
    "order": "Perciformes",
    "wikipedia": "Cratinus (fish)"
   },
+  "Cretaserranus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
   "Cristigerina": {
    "sources": [
     "pbdb",
@@ -2338,6 +2399,18 @@
    "family": "Percidae",
    "order": "Perciformes",
    "wikipedia": null
+  },
+  "Cromileptes": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "wikipedia": "Cromileptes"
   },
   "Crossostomus": {
    "sources": [
@@ -2453,6 +2526,18 @@
    "order": "Perciformes",
    "wikipedia": null
   },
+  "Currupiscis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Triglidae",
+   "order": "Scorpaeniformes",
+   "wikipedia": null
+  },
   "Cyclopsis": {
    "sources": [
     "wikipedia",
@@ -2465,17 +2550,6 @@
    "family": "Cyclopteridae",
    "order": "Perciformes",
    "wikipedia": "Cyclopsis"
-  },
-  "Cyclopterina": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
   },
   "Cyclopteropsis": {
    "sources": [
@@ -2502,17 +2576,6 @@
    "family": "Cyclopteridae",
    "order": "Perciformes",
    "wikipedia": "Cyclopterus"
-  },
-  "Cyclorista": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
   },
   "Cygnodraco": {
    "sources": [
@@ -2843,6 +2906,18 @@
    "family": "Setarchidae",
    "order": "Perciformes",
    "wikipedia": "Ectreposebastes"
+  },
+  "Edentoliparis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Liparidae",
+   "order": "Scorpaeniformes",
+   "wikipedia": null
   },
   "Eknomoliparis": {
    "sources": [
@@ -3207,17 +3282,6 @@
    "family": "Triglidae",
    "order": "Perciformes",
    "wikipedia": null
-  },
-  "Gasterosteoidei": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Gasterosteoidei"
   },
   "Gasterosteus": {
    "sources": [
@@ -3942,6 +4006,18 @@
    "order": "Perciformes",
    "wikipedia": "Japonolycodes"
   },
+  "Japonopsychrolutes": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Psychrolutidae",
+   "order": "Scorpaeniformes",
+   "wikipedia": null
+  },
   "Jeboehlkia": {
    "sources": [
     "wikipedia",
@@ -3965,28 +4041,6 @@
    "has_entry": false,
    "family": "Jordaniidae",
    "order": "Perciformes",
-   "wikipedia": null
-  },
-  "Kaltanochorista": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
-  },
-  "Kamochorista": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
    "wikipedia": null
   },
   "Kanekonia": {
@@ -4115,6 +4169,21 @@
    "family": "Anthiadidae",
    "order": "Perciformes",
    "wikipedia": "Lepidoperca"
+  },
+  "Lepidotrigla": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Triglidae",
+   "order": "Scorpaeniformes",
+   "wikipedia": "Lepidotrigla"
   },
   "Leptagonus": {
    "sources": [
@@ -4271,17 +4340,6 @@
    "order": "Perciformes",
    "wikipedia": "Liocranium"
   },
-  "Lionfish": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Lionfish"
-  },
   "Liopropoma": {
    "sources": [
     "pbdb",
@@ -4347,18 +4405,6 @@
    "family": "Cottidae",
    "order": "Perciformes",
    "wikipedia": "Lirosceles"
-  },
-  "Liroscels": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cottidae",
-   "order": "Perciformes",
-   "wikipedia": null
   },
   "Lopholiparis": {
    "sources": [
@@ -4515,6 +4561,20 @@
    "order": "Perciformes",
    "wikipedia": "Lycogrammoides"
   },
+  "Lyconectes": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Cryptacanthodes Storer, 1839"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
   "Lyconema": {
    "sources": [
     "wikipedia",
@@ -4644,17 +4704,6 @@
    "order": "Perciformes",
    "wikipedia": "Maynea"
   },
-  "Megachorista": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
-  },
   "Megalocottus": {
    "sources": [
     "wikipedia",
@@ -4783,17 +4832,6 @@
    "order": "Perciformes",
    "wikipedia": "Mirolabrichthys"
   },
-  "Moravochorista": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
-  },
   "Mycteroperca": {
    "sources": [
     "pbdb",
@@ -4834,6 +4872,18 @@
    "family": "Zoarcidae",
    "order": "Perciformes",
    "wikipedia": "Nalbantichthys"
+  },
+  "Nannapogon": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "wikipedia": null
   },
   "Nautichthys": {
    "sources": [
@@ -5806,17 +5856,6 @@
    "order": "Perciformes",
    "wikipedia": "Percarina"
   },
-  "Perch": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Perch"
-  },
   "Percina": {
    "sources": [
     "wikipedia",
@@ -6020,17 +6059,6 @@
    "family": "Zoarcidae",
    "order": "Perciformes",
    "wikipedia": "Piedrabuenia"
-  },
-  "Pinnachorista": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
   },
   "Plagiogrammus": {
    "sources": [
@@ -6561,17 +6589,6 @@
    "family": "Channichthyidae",
    "order": "Perciformes",
    "wikipedia": "Pseudochaenichthys"
-  },
-  "Pseudochorista": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
   },
   "Pseudogramma": {
    "sources": [
@@ -7259,6 +7276,18 @@
    "order": "",
    "wikipedia": "Scatophagus"
   },
+  "Schistoperca": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
   "Schultzea": {
    "sources": [
     "wikipedia",
@@ -7710,6 +7739,18 @@
    "order": "Perciformes",
    "wikipedia": "Stichaeus"
   },
+  "Stigmatonotus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
   "Stlengis": {
    "sources": [
     "wikipedia",
@@ -7941,17 +7982,6 @@
    "order": "Perciformes",
    "wikipedia": "Tilesina"
   },
-  "Tomiochorista": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Kaltanidae",
-   "order": "Mecoptera",
-   "wikipedia": null
-  },
   "Tosana": {
    "sources": [
     "col",
@@ -8014,6 +8044,18 @@
    "family": "Trachinidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Trachinus"
+  },
+  "Trachypoma": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "wikipedia": null
   },
   "Trachyscorpia": {
    "sources": [
@@ -8169,6 +8211,18 @@
    "family": "Stichaeidae",
    "order": "Perciformes",
    "wikipedia": "Ulvaria (fish)"
+  },
+  "Ulvicola": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidae",
+   "order": "Perciformes",
+   "wikipedia": "Ulvicola"
   },
   "Ursinoscorpaenopsis": {
    "sources": [
@@ -8425,41 +8479,11 @@
    "authority": "Rafinesque, 1819",
    "gbif_key": 3241414
   },
-  "Caesioscorpis": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Serranidae",
-   "authority": "Whitley, 1945",
-   "gbif_key": 2388678
-  },
-  "Cretaserranus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Serranidae",
-   "authority": "Schwarzhans & Jagt, 2021",
-   "gbif_key": 12133615
-  },
-  "Cromileptes": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Serranidae",
-   "authority": "Swainson, 1839",
-   "gbif_key": 2387946
-  },
-  "Currupiscis": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Triglidae",
-   "authority": "Whitley, 1931",
-   "gbif_key": 4837975
-  },
   "Dactylopsaron": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Percophidae",
    "authority": "Parin, 1990",
    "gbif_key": 2389199
-  },
-  "Edentoliparis": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Liparidae",
-   "authority": "Andriashev, 1990",
-   "gbif_key": 8339599
   },
   "Enigmapercis": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -8485,12 +8509,6 @@
    "authority": "",
    "gbif_key": 7800844
   },
-  "Japonopsychrolutes": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Psychrolutidae",
-   "authority": "Nojima, 1936",
-   "gbif_key": 12170733
-  },
   "Krebsiella": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Percophidae",
@@ -8514,12 +8532,6 @@
    "family": "Percophidae",
    "authority": "Taki, 1953",
    "gbif_key": 2389194
-  },
-  "Nannapogon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Serranidae",
-   "authority": "Fowler, 1938",
-   "gbif_key": 4842384
   },
   "Notognidion": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -8557,12 +8569,6 @@
    "authority": "",
    "gbif_key": 9341608
   },
-  "Schistoperca": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Serranidae",
-   "authority": "Fowler, 1943",
-   "gbif_key": 4841281
-  },
   "Scopularia": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Serranidae",
@@ -8580,24 +8586,6 @@
    "family": "Percophidae",
    "authority": "Rendahl, 1921",
    "gbif_key": 2389146
-  },
-  "Stigmatonotus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Serranidae",
-   "authority": "Peters, 1877",
-   "gbif_key": 4840076
-  },
-  "Trachypoma": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Serranidae",
-   "authority": "Günther, 1859",
-   "gbif_key": 2343344
-  },
-  "Ulvicola": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Pholidae",
-   "authority": "Gilbert & Starks, 1897",
-   "gbif_key": 8125216
   },
   "Waitakia": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -8620,13 +8608,11 @@
   "Aetholoperca": "GBIF: synonym of Aethaloperca Fowler, 1904",
   "Agnevichthys": "GBIF: doubtful",
   "Agonocottus": "GBIF: synonym of Icelus Krøyer, 1845",
-  "Agonopsis": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Agrammus": "GBIF: synonym of Hexagrammos Tilesius, 1810",
   "Agriopus": "GBIF: synonym of Congiopodus Perry, 1811",
   "Ainocottus": "GBIF: synonym of Myoxocephalus Tilesius, 1811",
   "Alcidea": "GBIF: synonym of Paricelinus Eigenmann & Eigenmann, 1889",
   "Allartedius": "GBIF: synonym of Artedius Girard, 1856",
-  "Allinectes": "GBIF: synonym of Careproctus Krøyer, 1862",
   "Allochir": "GBIF: synonym of Careproctus Krøyer, 1862",
   "Allocottus": "GBIF: synonym of Clinocottus Gill, 1861",
   "Allolepis": "GBIF: synonym of Bothrocara Bean, 1890",
@@ -8635,6 +8621,7 @@
   "Alloricuzenius": "GBIF: synonym of Ricuzenius Jordan & Starks, 1904",
   "Allosebastes": "GBIF: doubtful",
   "Allurus": "GBIF: synonym of Careproctus Krøyer, 1862",
+  "Altajopanorpa": "not_written.yaml: not in this group",
   "Altiserranus": "GBIF: synonym of Epinephelus Bloch, 1793",
   "Alvordius": "GBIF: synonym of Percina Haldeman, 1842",
   "Ambliapistus": "GBIF: synonym of Ablabys Kaup, 1873",
@@ -8804,9 +8791,8 @@
   "Corythobatus": "GBIF: synonym of Minous Cuvier, 1829",
   "Cottidarum": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Cottogaster": "GBIF: synonym of Percina Haldeman, 1842",
-  "Cottopsis": "GBIF: synonym of Cottus Linnaeus, 1758",
+  "Cottoidei": "not_written.yaml: not a genus",
   "Cottunculoides": "GBIF: synonym of Psychrolutes Günther, 1861",
-  "Cottunculus": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Cristula": "GBIF: synonym of Maxillicosta Whitley, 1935",
   "Cromileptis": "GBIF: synonym of Cromileptes Swainson, 1839",
   "Crossias": "GBIF: synonym of Porocottus Gill, 1859",
@@ -8821,8 +8807,10 @@
   "Cyclolumpus": "GBIF: synonym of Eumicrotremus Gill, 1862",
   "Cycloptera": "PBDB: replaced by Cyclopterina; GBIF: synonym of Cyclopterus Linnaeus, 1758",
   "Cyclopterichthys": "GBIF: synonym of Aptocyclus De la Pylaie, 1835",
+  "Cyclopterina": "not_written.yaml: not in this group",
   "Cyclopterocottus": "GBIF: synonym of Cyclopteropsis Soldatov & Popov, 1929",
   "Cyclopteroides": "GBIF: synonym of Eumicrotremus Gill, 1862",
+  "Cyclorista": "not_written.yaml: not in this group",
   "Cynichthys": "GBIF: synonym of Epinephelus Bloch, 1793",
   "Cynoperca": "GBIF: synonym of Sander Oken, 1817",
   "Daba": "GBIF: synonym of Epinephelus Bloch, 1793",
@@ -8899,6 +8887,7 @@
   "Gasteracanthus": "GBIF: synonym of Gasterosteus Linnaeus, 1758",
   "Gasteroleus": "GBIF: synonym of Gasterosteus Linnaeus, 1758",
   "Gasterostea": "GBIF: synonym of Pungitius Coste, 1848",
+  "Gasterosteoidei": "not_written.yaml: not a genus",
   "Gastraea": "GBIF: synonym of Spinachia Cuvier, 1816",
   "Gastrosteus": "GBIF: synonym of Gasterosteus Linnaeus, 1758",
   "Gelidus": "GBIF: doubtful",
@@ -8970,6 +8959,8 @@
   "Itaiara": "GBIF: synonym of Epinephelus Bloch, 1793",
   "Japanopsychrolutes": "GBIF: synonym of Eurymen Gilbert & Burke, 1912",
   "Kaltana": "PBDB: subjective synonym of Altajopanorpa",
+  "Kaltanochorista": "not_written.yaml: not in this group",
+  "Kamochorista": "not_written.yaml: not in this group",
   "Kantapus": "GBIF: synonym of Scorpaena Linnaeus, 1758",
   "Karumba": "GBIF: synonym of Bathyaploactis Whitley, 1933",
   "Kumococcius": "GBIF: synonym of Kumococius Matsubara & Ochiai, 1955",
@@ -8983,7 +8974,6 @@
   "Leiocranium": "GBIF: synonym of Liocranium Ogilby, 1903",
   "Leiurus": "GBIF: synonym of Gasterosteus Linnaeus, 1758",
   "Lepidotrigal": "GBIF: synonym of Lepidotrigla Günther, 1860",
-  "Lepidotrigla": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Leptanthias": "GBIF: synonym of Pseudanthias Bleeker, 1871",
   "Leptoblennius": "GBIF: synonym of Lumpenus Reinhardt, 1836",
   "Leptogunnellus": "GBIF: synonym of Lumpenus Reinhardt, 1836",
@@ -8992,9 +8982,11 @@
   "Leurynnis": "GBIF: synonym of Lycodes Reinhardt, 1831",
   "Levanaora": "GBIF: synonym of Inegocia Jordan & Thompson, 1913",
   "Lindbergia": "GBIF: doubtful",
+  "Lionfish": "not_written.yaml: not a genus",
   "Liopoproma": "GBIF: synonym of Liopropoma Gill, 1861",
   "Lioscorpis": "GBIF: synonym of Lioscorpius Günther, 1880",
   "Liparius": "GBIF: synonym of Cyclopterus Linnaeus, 1758",
+  "Liroscels": "not_written.yaml: misspelling",
   "Litocara": "GBIF: synonym of Etheostoma Rafinesque, 1819",
   "Littocottus": "GBIF: synonym of Myoxocephalus Tilesius, 1811",
   "Longitrudis": "GBIF: doubtful",
@@ -9009,7 +9001,6 @@
   "Lycodopsis": "GBIF: synonym of Lycodes Reinhardt, 1831",
   "Lycodus": "excluded.yaml: junior synonym",
   "Lycogramma": "GBIF: synonym of Bothrocara Bean, 1890",
-  "Lyconectes": "GBIF: synonym of Cryptacanthodes Storer, 1839",
   "Lycrogramma": "GBIF: synonym of Bothrocara Bean, 1890",
   "Lyoliparis": "GBIF: synonym of Liparis Scopoli, 1777",
   "Lyrichthys": "GBIF: synonym of Trigla Linnaeus, 1758",
@@ -9021,6 +9012,7 @@
   "Marubecula": "GBIF: doubtful",
   "Mebarus": "GBIF: synonym of Sebastes Cuvier, 1829",
   "Medicelinus": "GBIF: synonym of Icelinus Jordan, 1885",
+  "Megachorista": "not_written.yaml: not in this group",
   "Melletes": "GBIF: synonym of Hemilepidotus Cuvier, 1829",
   "Membracidichthys": "GBIF: synonym of Paraploactis Bleeker, 1864",
   "Merinthe": "GBIF: synonym of Pontinus Poey, 1860",
@@ -9043,6 +9035,7 @@
   "Monodactylus": "GBIF: synonym of Minous Cuvier, 1829",
   "Montereya": "GBIF: synonym of Clinocottus Gill, 1861",
   "Mooreichthys": "GBIF: synonym of Etheostoma Rafinesque, 1819",
+  "Moravochorista": "not_written.yaml: not in this group",
   "Muraenoides": "GBIF: synonym of Pholis Scopoli, 1777",
   "Murasoius": "GBIF: synonym of Sebastes Cuvier, 1829",
   "Murenoides": "GBIF: synonym of Pholis Scopoli, 1777",
@@ -9127,6 +9120,7 @@
   "Peoropsis": "GBIF: synonym of Rhinopias Gill, 1905",
   "Percam": "GBIF: synonym of Perca Linnaeus, 1758",
   "Percanthias": "GBIF: doubtful",
+  "Perch": "not_written.yaml: not a genus",
   "Percophidarum": "GBIF: doubtful",
   "Peristedium": "GBIF: synonym of Peristedion Lacepède, 1801",
   "Peristethidion": "GBIF: synonym of Peristedion Lacepède, 1801",
@@ -9143,6 +9137,7 @@
   "Pikea": "GBIF: synonym of Liopropoma Gill, 1861",
   "Pileoma": "GBIF: synonym of Percina Haldeman, 1842",
   "Pinguilabrum": "GBIF: doubtful",
+  "Pinnachorista": "not_written.yaml: not in this group",
   "Plagiorammus": "GBIF: synonym of Plagiogrammus Bean, 1894",
   "Planctanthias": "GBIF: synonym of Pseudanthias Bleeker, 1871",
   "Planipora": "GBIF: synonym of Platycephalus Bloch, 1795",
@@ -9186,6 +9181,7 @@
   "Pseudoalectrias": "GBIF: synonym of Pseudalectrias Lindberg, 1938",
   "Pseudoanthias": "GBIF: synonym of Pseudanthias Bleeker, 1871",
   "Pseudoaphrites": "GBIF: synonym of Pseudaphritis Castelnau, 1872",
+  "Pseudochorista": "not_written.yaml: not in this group",
   "Pseudogrammus": "GBIF: synonym of Pseudogramma Bleeker, 1875",
   "Pseudolates": "PBDB: replaced by Prolates; GBIF: synonym of Prolates Priem, 1899",
   "Pseudomonopterus": "GBIF: synonym of Pterois Oken, 1817",
@@ -9310,6 +9306,7 @@
   "Tenianotus": "GBIF: synonym of Taenianotus Lacepède, 1802",
   "Thecopterus": "GBIF: synonym of Malacocottus Bean, 1890",
   "Toenianotus": "GBIF: synonym of Taenianotus Lacepède, 1802",
+  "Tomiochorista": "not_written.yaml: not in this group",
   "Torrentaria": "GBIF: synonym of Etheostoma Rafinesque, 1819",
   "Trachidermis": "GBIF: synonym of Trachidermus Heckel, 1839",
   "Trachydermus": "GBIF: synonym of Trachidermus Heckel, 1839",

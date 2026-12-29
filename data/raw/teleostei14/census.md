@@ -1,10 +1,10 @@
 ## Atlas census: teleostei14 — Percidae, Trachinidae, Niphonidae, Serranidae, Epinephelidae, Anthiadidae, Grammistidae, Liopropomatidae, Bembropidae, Percophidae, Platycephalidae, Hoplichthyidae, Bembridae, Parabembridae, Plectrogeniidae, Scorpaenidae, Sebastidae, Setarchidae, Tetrarogidae, Synanceiidae, Aploactinidae, Pataecidae, Gnathanacanthidae, Congiopodidae, Zanclorhynchidae, Neosebastidae, Apistidae, Eschmeyeridae, Perryenidae, Normanichthyidae, Triglidae, Peristediidae, Bovichtidae, Pseudaphritidae, Eleginopsidae, Nototheniidae, Harpagiferidae, Artedidraconidae, Bathydraconidae, Channichthyidae, Anoplopomatidae, Zaniolepididae, Hexagrammidae, Trichodontidae, Cottidae, Psychrolutidae, Agonidae, Hemitripteridae, Rhamphocottidae, Ereuniidae, Scorpaenichthyidae, Jordaniidae, Cyclopteridae, Liparidae, Comephoridae, Abyssocottidae, Cottocomephoridae, Bathylutichthyidae, Zoarcidae, Anarhichadidae, Stichaeidae, Pholidae, Ptilichthyidae, Cryptacanthodidae, Zaproridae, Scytalinidae, Bathymasteridae, Lumpenidae, Opisthocentridae, Cebidichthyidae, Neozoarcidae, Eulophiidae, Gasterosteidae, Aulorhynchidae, Hypoptychidae (2026-12-28)
 
-**626 valid genera** (72 extinct, 554 living; 0 already have an entry), 33 doubtful, 756 rejected, 15 left to other volumes.
+**628 valid genera** (68 extinct, 560 living; 0 already have an entry), 22 doubtful, 765 rejected, 15 left to other volumes.
 
-- Sources: PBDB 129 valid + 0 invalid names; GBIF 1386 names (605 accepted); Catalogue of Life 548 living genera; Wikipedia 502 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 24, Wikipedia 20, COL 10.
-- PBDB base: `Scorpaeniformes,Zoarciformes,Gasterosteiformes,Percidae,Trachinidae,Niphonidae,Serranidae,Epinephelidae,Anthiadidae,Grammistidae,Liopropomatidae,Bembropidae,Percophidae,Platycephalidae,Hoplichthyidae,Bembridae,Parabembridae,Plectrogeniidae,Scorpaenidae,Sebastidae,Setarchidae,Tetrarogidae,Synanceiidae,Aploactinidae,Pataecidae,Gnathanacanthidae,Congiopodidae,Zanclorhynchidae,Neosebastidae,Apistidae,Eschmeyeridae,Perryenidae,Normanichthyidae,Triglidae,Peristediidae,Bovichtidae,Pseudaphritidae,Eleginopsidae,Nototheniidae,Harpagiferidae,Artedidraconidae,Bathydraconidae,Channichthyidae,Anoplopomatidae,Zaniolepididae,Hexagrammidae,Trichodontidae,Cottidae,Psychrolutidae,Agonidae,Hemitripteridae,Rhamphocottidae,Ereuniidae,Scorpaenichthyidae,Jordaniidae,Cyclopteridae,Liparidae,Comephoridae,Abyssocottidae,Cottocomephoridae,Bathylutichthyidae,Zoarcidae,Anarhichadidae,Stichaeidae,Pholidae,Ptilichthyidae,Cryptacanthodidae,Zaproridae,Scytalinidae,Bathymasteridae,Lumpenidae,Opisthocentridae,Cebidichthyidae,Neozoarcidae,Eulophiidae,Gasterosteidae,Aulorhynchidae,Hypoptychidae`; COL bases: Percidae, Trachinidae, Niphonidae, Serranidae, Epinephelidae, Anthiadidae, Grammistidae, Liopropomatidae, Bembropidae, Percophidae, Platycephalidae, Hoplichthyidae, Bembridae, Parabembridae, Plectrogeniidae, Scorpaenidae, Sebastidae, Setarchidae, Tetrarogidae, Synanceiidae, Aploactinidae, Pataecidae, Gnathanacanthidae, Congiopodidae, Zanclorhynchidae, Neosebastidae, Apistidae, Eschmeyeridae, Perryenidae, Normanichthyidae, Triglidae, Peristediidae, Bovichtidae, Pseudaphritidae, Eleginopsidae, Nototheniidae, Harpagiferidae, Artedidraconidae, Bathydraconidae, Channichthyidae, Anoplopomatidae, Zaniolepididae, Hexagrammidae, Trichodontidae, Cottidae, Psychrolutidae, Agonidae, Hemitripteridae, Rhamphocottidae, Ereuniidae, Abyssocottidae, Anarhichadidae, Aulorhynchidae, Bathylutichthyidae, Bathymasteridae, Comephoridae, Cottocomephoridae, Cryptacanthodidae, Cyclopteridae, Gasterosteidae, Hypoptychidae, Kaltanidae, Liparidae, Neozoarcidae, Pholidae, Ptilichthyidae, Scytalinidae, Stichaeidae, Zaproridae, Zoarcidae, Jordaniidae, Lumpenidae, Opisthocentridae, Cebidichthyidae, Eulophiidae.
+- Sources: PBDB 132 valid + 0 invalid names; GBIF 1386 names (605 accepted); Catalogue of Life 549 living genera; Wikipedia 502 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 14, Wikipedia 15, COL 10.
+- PBDB base: `Scorpaeniformes,Zoarciformes,Gasterosteiformes,Percidae,Trachinidae,Niphonidae,Serranidae,Epinephelidae,Anthiadidae,Grammistidae,Liopropomatidae,Bembropidae,Percophidae,Platycephalidae,Hoplichthyidae,Bembridae,Parabembridae,Plectrogeniidae,Scorpaenidae,Sebastidae,Setarchidae,Tetrarogidae,Synanceiidae,Aploactinidae,Pataecidae,Gnathanacanthidae,Congiopodidae,Zanclorhynchidae,Neosebastidae,Apistidae,Eschmeyeridae,Perryenidae,Normanichthyidae,Triglidae,Peristediidae,Bovichtidae,Pseudaphritidae,Eleginopsidae,Nototheniidae,Harpagiferidae,Artedidraconidae,Bathydraconidae,Channichthyidae,Anoplopomatidae,Zaniolepididae,Hexagrammidae,Trichodontidae,Cottidae,Psychrolutidae,Agonidae,Hemitripteridae,Rhamphocottidae,Ereuniidae,Scorpaenichthyidae,Jordaniidae,Cyclopteridae,Liparidae,Comephoridae,Abyssocottidae,Cottocomephoridae,Bathylutichthyidae,Zoarcidae,Anarhichadidae,Stichaeidae,Pholidae,Ptilichthyidae,Cryptacanthodidae,Zaproridae,Scytalinidae,Bathymasteridae,Lumpenidae,Opisthocentridae,Cebidichthyidae,Neozoarcidae,Eulophiidae,Gasterosteidae,Aulorhynchidae,Hypoptychidae,Blabe,Cottopsis,Ctenopomichthys,Eutrigla,Lyconectes,Notesthes,Zaniolepis`; COL bases: Percidae, Trachinidae, Niphonidae, Serranidae, Epinephelidae, Anthiadidae, Grammistidae, Liopropomatidae, Bembropidae, Percophidae, Platycephalidae, Hoplichthyidae, Bembridae, Parabembridae, Plectrogeniidae, Scorpaenidae, Sebastidae, Setarchidae, Tetrarogidae, Synanceiidae, Aploactinidae, Pataecidae, Gnathanacanthidae, Congiopodidae, Zanclorhynchidae, Neosebastidae, Apistidae, Eschmeyeridae, Perryenidae, Normanichthyidae, Triglidae, Peristediidae, Bovichtidae, Pseudaphritidae, Eleginopsidae, Nototheniidae, Harpagiferidae, Artedidraconidae, Bathydraconidae, Channichthyidae, Anoplopomatidae, Zaniolepididae, Hexagrammidae, Trichodontidae, Cottidae, Psychrolutidae, Agonidae, Hemitripteridae, Rhamphocottidae, Ereuniidae, Abyssocottidae, Anarhichadidae, Aulorhynchidae, Bathylutichthyidae, Bathymasteridae, Comephoridae, Cottocomephoridae, Cryptacanthodidae, Cyclopteridae, Gasterosteidae, Hypoptychidae, Kaltanidae, Liparidae, Neozoarcidae, Pholidae, Ptilichthyidae, Scytalinidae, Stichaeidae, Zaproridae, Zoarcidae, Jordaniidae, Lumpenidae, Opisthocentridae, Cebidichthyidae, Eulophiidae.
 - **GBIF has no backbone taxon named** Grammistidae, Liopropomatidae (give its families or orders as clades).
 - Wikipedia categories not found: Category:Niphonidae, Category:Epinephelidae, Category:Grammistidae, Category:Liopropomatidae, Category:Parabembridae, Category:Plectrogeniidae, Category:Sebastidae, Category:Setarchidae, Category:Tetrarogidae, Category:Synanceiidae, Category:Gnathanacanthidae, Category:Zanclorhynchidae, Category:Neosebastidae, Category:Apistidae, Category:Eschmeyeridae, Category:Perryenidae, Category:Normanichthyidae, Category:Pseudaphritidae, Category:Eleginopsidae, Category:Hemitripteridae, Category:Ereuniidae, Category:Scorpaenichthyidae, Category:Comephoridae, Category:Abyssocottidae, Category:Cottocomephoridae, Category:Bathylutichthyidae, Category:Scytalinidae, Category:Lumpenidae, Category:Opisthocentridae, Category:Cebidichthyidae.
 
@@ -13,12 +13,15 @@
 - *Acanthophoria* (pbdb): GBIF: doubtful
 - *Acanthoplichthys* (col): GBIF: doubtful
 - *Achrestogrammus* (pbdb, wikipedia): GBIF: doubtful
+- *Allinectes* (col, owner): GBIF: synonym of Careproctus Krøyer, 1862
 - *Allohistium* (wikipedia, col): GBIF: doubtful
 - *Ascoldia* (col): GBIF: doubtful
 - *Aspitrigla* (pbdb): GBIF: synonym of Chelidonichthys Kaup, 1873
 - *Aspro* (pbdb): GBIF: synonym of Zingel Cloquet, 1817
+- *Cottopsis* (pbdb, owner): GBIF: synonym of Cottus Linnaeus, 1758
 - *Indonotothenia* (col): GBIF: doubtful
 - *Lucioperca* (pbdb): GBIF: doubtful
+- *Lyconectes* (pbdb, owner): GBIF: synonym of Cryptacanthodes Storer, 1839
 - *Lythrichthys* (wikipedia): GBIF: synonym of Setarches Johnson, 1862
 - *Mirolabrichthys* (wikipedia): GBIF: synonym of Pseudanthias Bleeker, 1871
 - *Neanthias* (pbdb): GBIF: synonym of Caprodon Temminck & Schlegel, 1843
@@ -47,35 +50,24 @@
 - *Acanthaphritis* Günther, 1880 (Percophidae)
 - *Allomorone* Frizzell & Dante, 1965 (Serranidae)
 - *Aplocentrus* Rafinesque, 1819 (Percidae)
-- *Caesioscorpis* Whitley, 1945 (Serranidae)
-- *Cretaserranus* Schwarzhans & Jagt, 2021 (Serranidae)
-- *Cromileptes* Swainson, 1839 (Serranidae)
-- *Currupiscis* Whitley, 1931 (Triglidae)
 - *Dactylopsaron* Parin, 1990 (Percophidae)
-- *Edentoliparis* Andriashev, 1990 (Liparidae)
 - *Enigmapercis* Whitley, 1936 (Percophidae)
 - *Hemerocoetes* Valenciennes, 1837 (Percophidae)
 - *Hemilutjanus* Bleeker, 1876 (Serranidae)
 - *Hypolectrus*  (Serranidae)
-- *Japonopsychrolutes* Nojima, 1936 (Psychrolutidae)
 - *Krebsiella* Schwarzhans, 1980 (Percophidae)
 - *Liparoides* Lloyd, 1909 (Cyclopteridae)
 - *Lycias*  (Zoarcidae)
 - *Matsubaraea* Taki, 1953 (Percophidae)
-- *Nannapogon* Fowler, 1938 (Serranidae)
 - *Notognidion* Rafinesque, 1810 (Serranidae)
 - *Odontolabrax* Bleeker, 1872 (Serranidae)
 - *Osopsaron* Jordan & Starks, 1904 (Percophidae)
 - *Pogostoma* Rafinesque, 1818 (Percidae)
 - *Pteropsaron* Jordan & Snyder, 1902 (Percophidae)
 - *Pterygotrigal*  (Triglidae)
-- *Schistoperca* Fowler, 1943 (Serranidae)
 - *Scopularia* de Buen, 1959 (Serranidae)
 - *Spinipercina* Fowler, 1944 (Serranidae)
 - *Squamicreedia* Rendahl, 1921 (Percophidae)
-- *Stigmatonotus* Peters, 1877 (Serranidae)
-- *Trachypoma* Günther, 1859 (Serranidae)
-- *Ulvicola* Gilbert & Starks, 1897 (Pholidae)
 - *Waitakia* Schwarzhans, 1980 (Percophidae)
 
 ### Rejected
@@ -95,13 +87,11 @@
 | *Aetholoperca* | GBIF: synonym of Aethaloperca Fowler, 1904 |
 | *Agnevichthys* | GBIF: doubtful |
 | *Agonocottus* | GBIF: synonym of Icelus Krøyer, 1845 |
-| *Agonopsis* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Agrammus* | GBIF: synonym of Hexagrammos Tilesius, 1810 |
 | *Agriopus* | GBIF: synonym of Congiopodus Perry, 1811 |
 | *Ainocottus* | GBIF: synonym of Myoxocephalus Tilesius, 1811 |
 | *Alcidea* | GBIF: synonym of Paricelinus Eigenmann & Eigenmann, 1889 |
 | *Allartedius* | GBIF: synonym of Artedius Girard, 1856 |
-| *Allinectes* | GBIF: synonym of Careproctus Krøyer, 1862 |
 | *Allochir* | GBIF: synonym of Careproctus Krøyer, 1862 |
 | *Allocottus* | GBIF: synonym of Clinocottus Gill, 1861 |
 | *Allolepis* | GBIF: synonym of Bothrocara Bean, 1890 |
@@ -110,6 +100,7 @@
 | *Alloricuzenius* | GBIF: synonym of Ricuzenius Jordan & Starks, 1904 |
 | *Allosebastes* | GBIF: doubtful |
 | *Allurus* | GBIF: synonym of Careproctus Krøyer, 1862 |
+| *Altajopanorpa* | not_written.yaml: not in this group |
 | *Altiserranus* | GBIF: synonym of Epinephelus Bloch, 1793 |
 | *Alvordius* | GBIF: synonym of Percina Haldeman, 1842 |
 | *Ambliapistus* | GBIF: synonym of Ablabys Kaup, 1873 |
@@ -279,9 +270,8 @@
 | *Corythobatus* | GBIF: synonym of Minous Cuvier, 1829 |
 | *Cottidarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Cottogaster* | GBIF: synonym of Percina Haldeman, 1842 |
-| *Cottopsis* | GBIF: synonym of Cottus Linnaeus, 1758 |
+| *Cottoidei* | not_written.yaml: not a genus |
 | *Cottunculoides* | GBIF: synonym of Psychrolutes Günther, 1861 |
-| *Cottunculus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Cristula* | GBIF: synonym of Maxillicosta Whitley, 1935 |
 | *Cromileptis* | GBIF: synonym of Cromileptes Swainson, 1839 |
 | *Crossias* | GBIF: synonym of Porocottus Gill, 1859 |
@@ -296,8 +286,10 @@
 | *Cyclolumpus* | GBIF: synonym of Eumicrotremus Gill, 1862 |
 | *Cycloptera* | PBDB: replaced by Cyclopterina; GBIF: synonym of Cyclopterus Linnaeus, 1758 |
 | *Cyclopterichthys* | GBIF: synonym of Aptocyclus De la Pylaie, 1835 |
+| *Cyclopterina* | not_written.yaml: not in this group |
 | *Cyclopterocottus* | GBIF: synonym of Cyclopteropsis Soldatov & Popov, 1929 |
 | *Cyclopteroides* | GBIF: synonym of Eumicrotremus Gill, 1862 |
+| *Cyclorista* | not_written.yaml: not in this group |
 | *Cynichthys* | GBIF: synonym of Epinephelus Bloch, 1793 |
 | *Cynoperca* | GBIF: synonym of Sander Oken, 1817 |
 | *Daba* | GBIF: synonym of Epinephelus Bloch, 1793 |
@@ -374,6 +366,7 @@
 | *Gasteracanthus* | GBIF: synonym of Gasterosteus Linnaeus, 1758 |
 | *Gasteroleus* | GBIF: synonym of Gasterosteus Linnaeus, 1758 |
 | *Gasterostea* | GBIF: synonym of Pungitius Coste, 1848 |
+| *Gasterosteoidei* | not_written.yaml: not a genus |
 | *Gastraea* | GBIF: synonym of Spinachia Cuvier, 1816 |
 | *Gastrosteus* | GBIF: synonym of Gasterosteus Linnaeus, 1758 |
 | *Gelidus* | GBIF: doubtful |
@@ -445,6 +438,8 @@
 | *Itaiara* | GBIF: synonym of Epinephelus Bloch, 1793 |
 | *Japanopsychrolutes* | GBIF: synonym of Eurymen Gilbert & Burke, 1912 |
 | *Kaltana* | PBDB: subjective synonym of Altajopanorpa |
+| *Kaltanochorista* | not_written.yaml: not in this group |
+| *Kamochorista* | not_written.yaml: not in this group |
 | *Kantapus* | GBIF: synonym of Scorpaena Linnaeus, 1758 |
 | *Karumba* | GBIF: synonym of Bathyaploactis Whitley, 1933 |
 | *Kumococcius* | GBIF: synonym of Kumococius Matsubara & Ochiai, 1955 |
@@ -458,7 +453,6 @@
 | *Leiocranium* | GBIF: synonym of Liocranium Ogilby, 1903 |
 | *Leiurus* | GBIF: synonym of Gasterosteus Linnaeus, 1758 |
 | *Lepidotrigal* | GBIF: synonym of Lepidotrigla Günther, 1860 |
-| *Lepidotrigla* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Leptanthias* | GBIF: synonym of Pseudanthias Bleeker, 1871 |
 | *Leptoblennius* | GBIF: synonym of Lumpenus Reinhardt, 1836 |
 | *Leptogunnellus* | GBIF: synonym of Lumpenus Reinhardt, 1836 |
@@ -467,9 +461,11 @@
 | *Leurynnis* | GBIF: synonym of Lycodes Reinhardt, 1831 |
 | *Levanaora* | GBIF: synonym of Inegocia Jordan & Thompson, 1913 |
 | *Lindbergia* | GBIF: doubtful |
+| *Lionfish* | not_written.yaml: not a genus |
 | *Liopoproma* | GBIF: synonym of Liopropoma Gill, 1861 |
 | *Lioscorpis* | GBIF: synonym of Lioscorpius Günther, 1880 |
 | *Liparius* | GBIF: synonym of Cyclopterus Linnaeus, 1758 |
+| *Liroscels* | not_written.yaml: misspelling |
 | *Litocara* | GBIF: synonym of Etheostoma Rafinesque, 1819 |
 | *Littocottus* | GBIF: synonym of Myoxocephalus Tilesius, 1811 |
 | *Longitrudis* | GBIF: doubtful |
@@ -478,10 +474,6 @@
 | *Lucodopsis* | GBIF: synonym of Lycodes Reinhardt, 1831 |
 | *Lucogramma* | GBIF: synonym of Bothrocara Bean, 1890 |
 | *Lumpus* | GBIF: synonym of Cyclopterus Linnaeus, 1758 |
-| *Lycichthys* | GBIF: synonym of Anarhichas Linnaeus, 1758 |
-| *Lyciscus* | excluded.yaml: junior synonym |
-| *Lycodalepis* | GBIF: synonym of Lycodes Reinhardt, 1831 |
-| *Lycodopsis* | GBIF: synonym of Lycodes Reinhardt, 1831 |
 
 ### Left to the volume that already has them
 
