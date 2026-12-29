@@ -1,0 +1,172 @@
+name: Megasqualus
+rank: genus
+parent: squalidae
+incertae_sedis: false
+placement_note: ''
+authority: Herman 1982
+type_species: Megasqualus occidentalis
+type_species_note: The only valid species.
+summary: Palaeogene to Miocene dogfish of New Zealand, larger than living spurdogs.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 7.246
+  early_interval: Maastrichtian
+  late_interval: Tortonian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Megasqualus occidentalis
+  authority: (Agassiz 1856)
+  first_ma: 23.04
+  last_ma: 7.246
+  interval: Aquitanian–Tortonian
+  reference: original description
+formations:
+- formation: Waipara Greensand
+  group: ''
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Selandian–Thanetian
+  occurrences: 2
+  ma: [56.0, 61.66]
+  id: waipara-greensand-new-zealand
+- formation: Tor
+  group: ''
+  members: [Højerup]
+  country: Denmark
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: tor-denmark
+- formation: Jewett
+  group: ''
+  members: [Pyramid Hill]
+  country: United States
+  regions: [California]
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: jewett-united-states
+- formation: Montesano
+  group: ''
+  members: []
+  country: United States
+  regions: [Washington]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: montesano-united-states
+- formation: Temblor
+  group: ''
+  members: [Round Mountain]
+  country: United States
+  regions: [California]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: temblor-united-states
+- formation: Wajimazaki
+  group: ''
+  members: []
+  country: Japan
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: wajimazaki-japan
+- formation: Higashi-innai
+  group: ''
+  members: []
+  country: Japan
+  regions: []
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: higashi-innai-japan
+- formation: Suso
+  group: ''
+  members: []
+  country: Japan
+  regions: [Hokuriku]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: suso-japan
+- formation: Kalinino
+  group: ''
+  members: []
+  country: Russia
+  regions: [Saratov]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: kalinino-russia
+- formation: Akeyo
+  group: ''
+  members: [Yamanouchi]
+  country: Japan
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: akeyo-japan
+- formation: Round Mountain Silt
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: round-mountain-silt-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Chondrichthyan teeth from Loanco, central Chile.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Chondrichthyan_teeth_from_Loanco%2C_central_Chile.png/960px-Chondrichthyan_teeth_from_Loanco%2C_central_Chile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Chondrichthyan_teeth_from_Loanco,_central_Chile.png
+  artist: Rodrigo A. Otero
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2025-09-05'
+  caption: Chondrichthyan teeth from Loanco, central Chile
+  width: 3200
+  height: 2238
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/4b7f790f-6063-4bc2-9f16-68df3a750134/vector.svg
+  png: https://images.phylopic.org/images/4b7f790f-6063-4bc2-9f16-68df3a750134/raster/512x144.png
+  page: https://www.phylopic.org/images/4b7f790f-6063-4bc2-9f16-68df3a750134
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Squalus acanthias acanthias
+  matched: Squalidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Megasqualus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megasqualus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

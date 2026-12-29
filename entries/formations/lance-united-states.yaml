@@ -3,11 +3,11 @@ name: Lance
 rank: formation
 group: ''
 country: United States
-regions: [Montana, South Dakota, Utah, Wyoming]
+regions: [Montana, North Dakota, South Dakota, Utah, Wyoming]
 location:
-  lat: 43.203
-  lng: -104.548
-  basis: median of 155 PBDB collections that yielded the atlas genera
+  lat: 43.206
+  lng: -104.546
+  basis: median of 156 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
   last_ma: 66.0
@@ -17,8 +17,9 @@ environment:
 - fluvial indet.
 - fluvial-lacustrine indet.
 - '"channel"'
-- channel lag
 - '"floodplain"'
+- channel lag
+- marine indet.
 lithology: [not reported, sandstone, '"shale"', mudstone]
 pbdb_collections:
 - '14505'
@@ -134,6 +135,7 @@ pbdb_collections:
 - '64644'
 - '64645'
 - '72145'
+- '84018'
 - '91359'
 - '99864'
 - '118461'

@@ -1,0 +1,85 @@
+name: Artiodus
+rank: genus
+parent: euselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Euselachii.
+authority: Ivanov and Duffin 2017
+type_species: Artiodus prominens
+type_species_note: The only valid species.
+summary: Early Permian shark of the Urals known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 290.1
+  last_ma: 283.3
+  early_interval: Artinskian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Artiodus prominens
+  authority: Ivanov and Duffin 2017
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: original description
+formations:
+- formation: Divya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Artinskian
+  occurrences: 2
+  ma: [283.3, 290.1]
+  id: divya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Artiodus prominens.png
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Artiodus_prominens.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Artiodus_prominens.png
+  artist: Ivanov, A.O., Duffin, C.J., and Naugolnykh
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2017-05-31'
+  caption: Artiodus prominens
+  width: 701
+  height: 557
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Euselachii
+  genus_level: false
+sources:
+- kind: original
+  text: A. O. Ivanov and C. J. Duffin. 2017. Taxonomic names, in A new euselachian shark from the early Permian
+    of the Middle Urals, Russia. Acta Palaeontologica Polonica 62:289-298
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Artiodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Artiodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Artiodus”. English Wikipedia, revision 1306942968.
+  url: https://en.wikipedia.org/w/index.php?title=Artiodus&oldid=1306942968
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

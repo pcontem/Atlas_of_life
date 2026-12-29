@@ -1,0 +1,87 @@
+name: Danogaleus
+rank: genus
+parent: carcharhinidae
+incertae_sedis: false
+placement_note: ''
+authority: Noubhani and Cappetta 1997
+type_species: Danogaleus gueriri
+type_species_note: The only valid species.
+summary: Ground shark that crossed the end of the Cretaceous, known from teeth in Morocco.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 61.66
+  early_interval: Late Cretaceous-Paleocene
+  late_interval: Danian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Danogaleus gueriri
+  authority: Noubhani and Cappetta 1997
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Late Cretaceous-Paleocene–Danian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Late Maastrichtian–Danian
+  occurrences: 8
+  ma: [61.66, 72.2]
+  id:
+  - unnamed-ben-guerir-couche-0-morocco
+  - unnamed-gada-el-botma-couche-0-morocco
+  - unnamed-imin-tanout-level-p5-morocco
+  - unnamed-sidi-daoui-o-c-p-site-morocco
+  - unnamed-youssoufia-recette-4-couche-0-morocco
+- formation: Couche 2
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: couche-2-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232/vector.svg
+  png: https://images.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232/raster/512x162.png
+  page: https://www.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Carcharhinus obscurus
+  matched: Carcharhinidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Noubhani and H. Cappetta. 1997. Les Orectolobiformes, Carcharhiniformes et Myliobatiformes (Elasmobranchii,
+    Neoselachii) des bassins à phosphate du Maroc (Maastrichtien-Lutétien basal). Systématique, biostratigraphie,
+    évolution et dynamique des faunes. Palaeo Ichthyologica 8:1-327
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Danogaleus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Danogaleus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Danogaleus”. English Wikipedia, revision 1388566189.
+  url: https://en.wikipedia.org/w/index.php?title=Danogaleus&oldid=1388566189
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,99 @@
+name: Miroscyllium
+rank: genus
+parent: etmopteridae
+incertae_sedis: false
+placement_note: ''
+authority: Shirai and Nakaya 1990
+type_species: Miroscyllium sheikoi
+type_species_note: The only valid species.
+summary: Rasptooth dogfish, a rare lanternshark of Japan and Taiwan.
+extant: true
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 0
+  early_interval: Burdigalian
+  late_interval: Langhian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Miroscyllium sheikoi
+  authority: (Dolganov 1986)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Laksarska Nova Ves
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Burdigalian
+  occurrences: 3
+  ma: [15.98, 20.45]
+  id: laksarska-nova-ves-slovakia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: unnamed-bonpas-bed-1-france
+distribution:
+  summary: ''
+  countries: [TW]
+  introduced: []
+  records: 12
+  gbif_key: 2421003
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/accd94c4-c3d9-4fd6-baa8-d12f987fd575/vector.svg
+  png: https://images.phylopic.org/images/accd94c4-c3d9-4fd6-baa8-d12f987fd575/raster/512x95.png
+  page: https://www.phylopic.org/images/accd94c4-c3d9-4fd6-baa8-d12f987fd575
+  attribution: Ignacio Contreras
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Aculeola nigra
+  matched: Etmopteridae
+  genus_level: false
+sources:
+- kind: literature
+  text: C. J. Underwood and J. Schlogl. 2013. Deep-Water Chondrichthyans from the Early Miocene of the Vienna Basin
+    (Central Paratethys, Slovakia). Acta Palaeontologica Polonica 58(3):487-509
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miroscyllium (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miroscyllium
+- kind: database
+  text: Catalogue of Life, latest release — Miroscyllium Shirai & Nakaya, 1990 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVL2Z
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rasptooth dogfish”. English Wikipedia, revision 1315100864.
+  url: https://en.wikipedia.org/w/index.php?title=Rasptooth_dogfish&oldid=1315100864
+- kind: database
+  text: GBIF.org — occurrence records of Miroscyllium per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2421003
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,82 @@
+name: Kruckowlamna
+rank: genus
+parent: carcharhinidae
+incertae_sedis: false
+placement_note: ''
+authority: Laurito Mora 1999
+type_species: Kruckowlamna costarricana
+type_species_note: The only valid species.
+summary: Late Miocene shark of Costa Rica known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.333
+  early_interval: Tortonian
+  late_interval: Miocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Kruckowlamna costarricana
+  authority: Laurito Mora 1999
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Miocene
+  reference: original description
+formations:
+- formation: Uscari
+  group: Limon
+  members: []
+  country: Costa Rica
+  regions: [Limon]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: uscari-costa-rica
+- formation: Cacela
+  group: ''
+  members: [Cacela Fábrica]
+  country: Portugal
+  regions: []
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: cacela-portugal
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232/vector.svg
+  png: https://images.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232/raster/512x162.png
+  page: https://www.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Carcharhinus obscurus
+  matched: Carcharhinidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'B. M. Landau, D. C. Hovestadt, and C. M. da Silva. 2025. A new chondrichthyan (Sharks and Rays) Fossil
+    Assemblage from the Miocene Cacela Fm. at Albufeira (Algarve, Portugal) with two new species: Palaeoecology
+    and Biogeography. Zootaxa 5724(1):1-66'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kruckowlamna (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kruckowlamna
+- kind: encyclopedia
+  text: Wikipedia contributors. “Carcharhiniformes”. English Wikipedia, revision 1389839659.
+  url: https://en.wikipedia.org/w/index.php?title=Carcharhiniformes&oldid=1389839659
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

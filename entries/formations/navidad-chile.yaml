@@ -3,18 +3,33 @@ name: Navidad
 rank: formation
 group: ''
 country: Chile
-regions: [Sixth]
+regions: [Navidad, Sixth]
 location:
-  lat: -33.912
-  lng: -71.841
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  lat: -33.94
+  lng: -71.844
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
-  last_ma: 5.333
+  last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., marine indet., deep-water indet., submarine fan]
-lithology: [sandstone, '"siliciclastic"', mudstone]
-pbdb_collections: ['46980', '46982', '211708', '241729', '241730', '241731', '241732', '277316']
+environment: [coastal indet., submarine fan, marine indet., deep-water indet.]
+lithology: [sandstone, '"siliciclastic"', mudstone, siltstone]
+pbdb_collections:
+- '46980'
+- '46981'
+- '46982'
+- '78552'
+- '80405'
+- '162666'
+- '211708'
+- '241729'
+- '241730'
+- '241731'
+- '241732'
+- '277315'
+- '277316'
+- '277317'
+- '278445'
 includes: []
 summary: ''
 paleoenvironment: ''

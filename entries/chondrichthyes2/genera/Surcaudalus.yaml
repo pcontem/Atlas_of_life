@@ -1,0 +1,69 @@
+name: Surcaudalus
+rank: genus
+parent: euselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Euselachii.
+authority: Leu 1989
+type_species: Surcaudalus rostratus
+type_species_note: The only valid species.
+summary: Late Permian freshwater shark of Queensland known from a single tail-bearing fossil.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 254.14
+  last_ma: 251.902
+  early_interval: Changhsingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Surcaudalus rostratus
+  authority: Leu 1989
+  first_ma: 254.14
+  last_ma: 251.902
+  interval: Changhsingian
+  reference: original description
+formations:
+- formation: Rangal Coal Measures
+  group: ''
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Changhsingian
+  occurrences: 1
+  ma: [251.902, 254.14]
+  id: rangal-coal-measures-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Euselachii
+  genus_level: false
+sources:
+- kind: original
+  text: M. R. Leu. 1989. A Late Permian freshwater shark from eastern Australia. Palaeontology 32(2):265-286
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Surcaudalus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Surcaudalus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

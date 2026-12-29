@@ -3,21 +3,34 @@ name: Yazoo Clay
 rank: formation
 group: Claiborne, Selma, Yazoo Clay
 country: United States
-regions: [Alabama, Louisiana, Mississippi, Texas]
+regions:
+- Alabama
+- Arkansas
+- California
+- Florida
+- Georgia
+- Hawaii
+- Louisiana
+- Mississippi
+- New Jersey
+- North Carolina
+- South Carolina
+- Texas
 location:
-  lat: 32.029
-  lng: -91.027
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lat: 32.015
+  lng: -91.483
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.71
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore, marine indet., offshore shelf, marginal marine indet.]
-lithology: [claystone, marl, not reported, '"mixed carbonate-siliciclastic"']
-pbdb_collections: ['6802', '27623', '28983', '55251', '75638', '237115', '237133']
+environment: [offshore, marine indet., marginal marine indet., offshore shelf]
+lithology: [claystone, marl, '"mixed carbonate-siliciclastic"', not reported]
+pbdb_collections: ['6802', '27623', '28983', '55251', '75638', '163744', '237115', '237133']
 includes:
 - PBDB collection “Yazoo Clay (Shubuta Clay M.), Mississippi” has no formation but is a locality of the Yazoo Clay.
 - PBDB collection “Yazoo Clay, Louisiana” has no formation but is a locality of the Yazoo Clay.
+- PBDB collection “Yazoo Clay” has no formation but is a locality of the Yazoo Clay.
 summary: ''
 paleoenvironment: ''
 sources:

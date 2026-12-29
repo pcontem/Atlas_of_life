@@ -1,0 +1,61 @@
+name: Keichouodus
+rank: genus
+parent: synechodontiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Synechodontiformes.
+authority: Li et al. 2022
+type_species: Keichouodus nimaiguensis
+type_species_note: The only valid species.
+summary: Triassic shark of Guizhou, China, known from tiny teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 239.48
+  last_ma: 233.6
+  early_interval: Ladinian
+  late_interval: Carnian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Keichouodus nimaiguensis
+  authority: Li et al. 2022
+  first_ma: 239.48
+  last_ma: 233.6
+  interval: Ladinian–Carnian
+  reference: original description
+formations:
+- formation: Falang
+  group: ''
+  members: [Zhuganpo]
+  country: China
+  regions: [Guizhou]
+  interval: Longobardian–Julian
+  occurrences: 8
+  ma: [233.6, 239.48]
+  id: falang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. C. Li, Z. Y. Sun, G. Cuny, C. Ji, D. Y. Jiang, and M. Zhou. 2022. An unusual shark assemblage from the
+    Ladinian-Carnian interval of South China. Papers in Palaeontology 8(e1404)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Keichouodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Keichouodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

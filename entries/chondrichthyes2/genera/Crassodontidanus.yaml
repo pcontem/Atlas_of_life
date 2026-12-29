@@ -1,0 +1,81 @@
+name: Crassodontidanus
+rank: genus
+parent: crassodontidanidae
+incertae_sedis: false
+placement_note: ''
+authority: Kriwet and Klug 2011
+type_species: Crassodontidanus wiedenrothi
+type_species_note: The only valid species.
+summary: Jurassic and Early Cretaceous cow shark with thick, few-cusped teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 192.9
+  last_ma: 125.77
+  early_interval: Pliensbachian
+  late_interval: Hauterivian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Crassodontidanus wiedenrothi
+  authority: (Thies 1983)
+  first_ma: 192.9
+  last_ma: 125.77
+  interval: Pliensbachian–Hauterivian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Pliensbachian
+  occurrences: 1
+  ma: [184.2, 192.9]
+  id: unnamed-gretenberg-sehnde-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Early Hauterivian
+  occurrences: 1
+  ma: [125.77, 132.6]
+  id: unnamed-bolshoy-kermen-mountain-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/vector.svg
+  png: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/raster/512x110.png
+  page: https://www.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hexanchus griseus
+  matched: Hexanchiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: F. A. Trikolidi. 2014. Cow sharks (Hexanchiformes) from the Cretaceous deposits of the Crimea. Proceedings
+    of the Zoological Institute RAS 318:76-97
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Crassodontidanus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crassodontidanus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Crassodontidanus”. English Wikipedia, revision 1388676655.
+  url: https://en.wikipedia.org/w/index.php?title=Crassodontidanus&oldid=1388676655
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,78 @@
+name: Parasymbolus
+rank: genus
+parent: scyliorhinidae
+incertae_sedis: false
+placement_note: ''
+authority: Candoni 1993
+type_species: Parasymbolus reticularis
+type_species_note: The only valid species.
+summary: Cretaceous catshark of England known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 106.3
+  last_ma: 72.2
+  early_interval: Albian
+  late_interval: Campanian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Parasymbolus reticularis
+  authority: Underwood and Mitchell 1999
+  first_ma: 106.3
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Hunstanton
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Albian
+  occurrences: 3
+  ma: [100.5, 106.3]
+  id: hunstanton-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: O3
+  regions: []
+  interval: Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: unnamed-well-1-scs-9a-o3
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Scyliorhinidae
+  genus_level: false
+sources:
+- kind: literature
+  text: C. J. Underwood and S. F. Mitchell. 1999. Albian and Cenomanian selachian assemblages from north-east England.
+    Special Papers in Palaeontology 60:9-59
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parasymbolus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parasymbolus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

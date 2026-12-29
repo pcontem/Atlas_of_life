@@ -3,18 +3,24 @@ name: Bredasdorp
 rank: formation
 group: ''
 country: South Africa
-regions: []
+regions: [Western Cape]
 location:
-  lat: -32.976
-  lng: 18.15
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 1.165
+  lng: 12.442
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., estuary/bay, dune, coastal indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['19663', '22220', '22230', '22231']
+environment:
+- marine indet.
+- coastal indet.
+- terrestrial indet.
+- interdistributary bay
+- estuary/bay
+- dune
+lithology: [sandstone, not reported, '"siliciclastic"']
+pbdb_collections: ['19663', '22220', '22230', '22231', '45505', '53889', '110492', '162679']
 includes: []
 summary: ''
 paleoenvironment: ''

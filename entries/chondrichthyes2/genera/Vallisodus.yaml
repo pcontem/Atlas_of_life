@@ -1,0 +1,97 @@
+name: Vallisodus
+rank: genus
+parent: neoselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Neoselachii.
+authority: Duffin 2021
+type_species: Vallisodus coppi
+type_species_note: The only valid species.
+summary: Late Triassic shark of England, the replacement name for Vallisia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 205.7
+  last_ma: 201.4
+  early_interval: Rhaetian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Vallisodus coppi
+  authority: (Duffin 1982)
+  first_ma: 205.7
+  last_ma: 201.4
+  interval: Rhaetian
+  reference: original description
+formations:
+- formation: Westbury
+  group: Penarth
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: westbury-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: unnamed-microlestes-quarry-frome-united-kingdom
+- formation: Grès de Mortinsart
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Gaume]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: gres-de-mortinsart-belgium
+- formation: Lilstock
+  group: ''
+  members: [Cotham]
+  country: United Kingdom
+  regions: [England]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: lilstock-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/vector.svg
+  png: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/raster/512x110.png
+  page: https://www.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hexanchus griseus
+  matched: Neoselachii
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. J. Duffin. 2021. A replacement name for the preoccupied genus name Vallisia Duffin, 1982 (Chondrichthyes:
+    Neoselachii) . Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen  301:229-232'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vallisodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vallisodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

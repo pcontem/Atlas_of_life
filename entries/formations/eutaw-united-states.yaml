@@ -3,19 +3,35 @@ name: Eutaw
 rank: formation
 group: Selma
 country: United States
-regions: [Alabama, Kansas, Mississippi, North Carolina, Texas]
+regions: [Alabama, Georgia, Kansas, Mississippi, North Carolina, Texas]
 location:
-  lat: 32.783
+  lat: 32.772
   lng: -87.868
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 89.8
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet., paralic indet., coastal indet.]
+environment: [marine indet., paralic indet., marginal marine indet., coastal indet.]
 lithology: [sandstone, not reported, claystone, '"limestone"']
-pbdb_collections: ['3584', '3586', '14419', '84194', '87057', '90242', '98972', '107502', '107503', '107505', '164393',
-  '176940', '197317']
+pbdb_collections:
+- '3584'
+- '3586'
+- '14419'
+- '61769'
+- '84194'
+- '87057'
+- '90242'
+- '98972'
+- '107502'
+- '107503'
+- '107505'
+- '152687'
+- '164393'
+- '176940'
+- '197317'
+- '275613'
+- '279867'
 includes:
 - PBDB collection “Near Eutaw” has no formation but is a locality of the Eutaw.
 - PBDB collection “Southeast of Eutaw” has no formation but is a locality of the Eutaw.
