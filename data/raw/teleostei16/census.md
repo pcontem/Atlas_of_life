@@ -1,9 +1,9 @@
 ## Atlas census: teleostei16 — Moronidae (2026-12-29)
 
-**380 valid genera** (378 extinct, 2 living; 0 already have an entry), 1 doubtful, 9 rejected, 2 left to other volumes.
+**378 valid genera** (376 extinct, 2 living; 378 already have an entry), 1 doubtful, 10 rejected, 3 left to other volumes.
 
 - Sources: PBDB 5 valid + 0 invalid names; GBIF 10 names (3 accepted); Catalogue of Life 2 living genera; Wikipedia 362 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 0, Wikipedia 354, COL 0.
+- Valid through one source only: PBDB 0, Wikipedia 352, COL 0.
 - PBDB base: `Advenasciaena,Bruneisciaena,Caprosimilis,Carpathospinosus,Caucasiganus,Chaoia,Croatosciaena,Eomorone,Equetulus,Frizzellithus,Iraniplectus,Lagosiganus,Landinisciaena,Leiognathoides,Leptosciaena,Naslavcea,Parapristigenys,Pebasciaena,Pontosciaena,Proantigonia,Prohollardia,Protolarimus,Taosciaena,Xenotolithus`; COL bases: Moronidae.
 - Wikipedia categories not found: Category:Priscacaridae, Category:Datnioididae, Category:Hapalogenyidae, Category:Latilidae, Category:Centracanthidae, Category:Kushlukiidae, Category:Massalongiidae, Category:Antigoniidae, Category:Zoroclidae, Category:Asineopidae, Category:Lophichthyidae, Category:Histiophrynidae, Category:Rhycheridae, Category:Tathicarpidae, Category:Neoceratiidae, Category:Centrophrynidae, Category:Plectocretacicidae, Category:Cretatriacanthidae, Category:Protriacanthidae, Category:Bolcabalistidae, Category:Eospinidae, Category:Protobalistidae, Category:Moclaybalistidae, Category:Eoplectidae, Category:Zignoichthyidae, Category:Balkariidae, Category:Avitoplectidae, Category:Trigonodontidae, Category:Eotetraodontidae, Category:Iraniplectidae.
 
@@ -27,12 +27,13 @@
 | *Labrax* | GBIF: synonym of Dicentrarchus Gill, 1860 |
 | *Lepibema* | GBIF: synonym of Morone Mitchill, 1814 |
 | *Merone* | GBIF: synonym of Morone Mitchill, 1814 |
+| *Naseus* | excluded.yaml: junior synonym |
 | *Rabbitfish* | not_written.yaml: not a genus |
 | *Roccus* | GBIF: synonym of Morone Mitchill, 1814 |
 
 ### Left to the volume that already has them
 
-*Exellia* (teleostei11), *Leiodon* (lepidosauria1)
+*Exellia* (teleostei11), *Leiodon* (lepidosauria1), *Trigonodon* (teleostei15)
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 
