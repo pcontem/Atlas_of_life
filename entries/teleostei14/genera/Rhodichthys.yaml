@@ -34,13 +34,16 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [CA, 'NO', SJ]
+  countries:
+  - CA
+  - 'NO'
+  - SJ
   introduced: []
   records: 168
   gbif_key: 2336131
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -62,7 +65,7 @@ images:
   height: 454
   review: unreviewed
   local: img/gallery/Rhodichthys_001.webp
-- kind: photo
+- kind: life
   file: Rhodichthys regina1.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Rhodichthys_regina1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Rhodichthys_regina1.jpg
@@ -75,7 +78,7 @@ images:
   height: 380
   review: unreviewed
   local: img/gallery/Rhodichthys_002.webp
-- kind: photo
+- kind: life
   file: Rhodichthys regina2.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Rhodichthys_regina2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Rhodichthys_regina2.jpg
@@ -99,8 +102,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Rhodichthys Collett, 1879 and its accepted living species (downloaded
-    2026-12-29).
+  text: Catalogue of Life, latest release — Rhodichthys Collett, 1879 and its accepted living species (downloaded 2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KVRFL
 - kind: encyclopedia
   text: Wikipedia contributors. “Rhodichthys”. English Wikipedia, revision 1355386823.
@@ -114,7 +116,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -9,7 +9,9 @@ type_species_note: Wikipedia taxobox, revision 1370262979.
 summary: Emerald rockcod and relatives, the most common bottom fishes of the high Antarctic shelf.
 extant: true
 size:
-  length_m: [0.41, 0.41]
+  length_m:
+  - 0.41
+  - 0.41
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -106,13 +108,16 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AQ, GS, TF]
+  countries:
+  - AQ
+  - GS
+  - TF
   introduced: []
   records: 5215
   gbif_key: 2385963
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -173,7 +178,7 @@ images:
   height: 1468
   review: unreviewed
   local: img/gallery/Trematomus_004.webp
-- kind: photo
+- kind: life
   file: Trematomus bernacchii.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/e/e2/Trematomus_bernacchii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Trematomus_bernacchii.jpg
@@ -236,8 +241,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Trematomus Boulenger, 1902 and its accepted living species (downloaded
-    2026-12-29).
+  text: Catalogue of Life, latest release — Trematomus Boulenger, 1902 and its accepted living species (downloaded 2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KVWHP
 - kind: encyclopedia
   text: Wikipedia contributors. “Trematomus”. English Wikipedia, revision 1370262979.
@@ -251,7 +255,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -9,7 +9,9 @@ type_species_note: ''
 summary: Deepwater flatheads with a pointed, spiny head, from the Indo-West Pacific.
 extant: true
 size:
-  length_m: [0.3, 0.3]
+  length_m:
+  - 0.3
+  - 0.3
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -64,13 +66,16 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AU, JP, TW]
+  countries:
+  - AU
+  - JP
+  - TW
   introduced: []
   records: 90
   gbif_key: 2335581
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -79,7 +84,7 @@ fossil_material:
   exceptional: ''
 biology: ''
 images:
-- kind: photo
+- kind: life
   file: Bembras japonica.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bembras_japonica.jpeg/960px-Bembras_japonica.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Bembras_japonica.jpeg
@@ -106,31 +111,29 @@ images:
   review: unreviewed
   local: img/gallery/Bembras_002.webp
 - kind: life
-  file: Naturalis Biodiversity Center - RMNH.ART.209 - Onigocia spinosa - Bembras japonicus - Kawahara Keiga - 1823
-    - 1829 - Siebold Collection - pencil drawing - water colour.jpeg
+  file: Naturalis Biodiversity Center - RMNH.ART.209 - Onigocia spinosa - Bembras japonicus - Kawahara Keiga - 1823 - 1829
+    - Siebold Collection - pencil drawing - water colour.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Naturalis_Biodiversity_Center_-_RMNH.ART.209_-_Onigocia_spinosa_-_Bembras_japonicus_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg/960px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.209_-_Onigocia_spinosa_-_Bembras_japonicus_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg
   artist: Kawahara Keiga
   license: Public domain
   license_url: ''
   date: ''
-  caption: 'Naturalis Biodiversity Center - RMNH.ART.209 - Onigocia spinosa - Bembras japonicus - Kawahara Keiga
-    - 1823 - '
+  caption: 'Naturalis Biodiversity Center - RMNH.ART.209 - Onigocia spinosa - Bembras japonicus - Kawahara Keiga - 1823 - '
   width: 1920
   height: 1546
   review: unreviewed
   local: img/gallery/Bembras_003.webp
 - kind: life
-  file: Naturalis Biodiversity Center - RMNH.ART.244 - Bembras japonicus (Cuvier) - Kawahara Keiga - 1823 - 1829
-    - Siebold Collection - pencil drawing - water colour.jpeg
+  file: Naturalis Biodiversity Center - RMNH.ART.244 - Bembras japonicus (Cuvier) - Kawahara Keiga - 1823 - 1829 - Siebold
+    Collection - pencil drawing - water colour.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Naturalis_Biodiversity_Center_-_RMNH.ART.244_-_Bembras_japonicus_%28Cuvier%29_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg/960px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.244_-_Bembras_japonicus_(Cuvier)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg
   artist: (Cuvier)
   license: Public domain
   license_url: ''
   date: ''
-  caption: Naturalis Biodiversity Center - RMNH.ART.244 - Bembras japonicus (Cuvier) - Kawahara Keiga - 1823 - 1829
-    - Sie
+  caption: Naturalis Biodiversity Center - RMNH.ART.244 - Bembras japonicus (Cuvier) - Kawahara Keiga - 1823 - 1829 - Sie
   width: 1920
   height: 755
   review: unreviewed
@@ -160,7 +163,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

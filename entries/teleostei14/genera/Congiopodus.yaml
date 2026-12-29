@@ -9,7 +9,9 @@ type_species_note: ''
 summary: Racehorses or pigfishes, long-snouted, scaleless fishes of cold southern coasts.
 extant: true
 size:
-  length_m: [0.76, 0.76]
+  length_m:
+  - 0.76
+  - 0.76
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -58,13 +60,17 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AR, CL, NZ, ZA]
+  countries:
+  - AR
+  - CL
+  - NZ
+  - ZA
   introduced: []
   records: 5874
   gbif_key: 2336913
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -99,7 +105,7 @@ images:
   height: 3120
   review: unreviewed
   local: img/gallery/Congiopodus_002.webp
-- kind: photo
+- kind: life
   file: Congiopodus peruvianus.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Congiopodus_peruvianus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Congiopodus_peruvianus.jpg
@@ -138,7 +144,7 @@ images:
   height: 2280
   review: unreviewed
   local: img/gallery/Congiopodus_005.webp
-- kind: photo
+- kind: life
   file: Congiopodus spinifer.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/6/69/Congiopodus_spinifer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Congiopodus_spinifer.jpg
@@ -188,8 +194,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Congiopodus Perry, 1811 and its accepted living species (downloaded
-    2026-12-29).
+  text: Catalogue of Life, latest release — Congiopodus Perry, 1811 and its accepted living species (downloaded 2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KV5WM
 - kind: encyclopedia
   text: Wikipedia contributors. “Congiopodus”. English Wikipedia, revision 1354666049.
@@ -203,7 +208,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

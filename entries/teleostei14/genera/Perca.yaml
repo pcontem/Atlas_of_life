@@ -6,11 +6,13 @@ placement_note: ''
 authority: Linnaeus 1758
 type_species: ''
 type_species_note: ''
-summary: The perches of the Northern Hemisphere, greenish, dark-barred freshwater predators such as the European
-  and the yellow perch.
+summary: The perches of the Northern Hemisphere, greenish, dark-barred freshwater predators such as the European and the yellow
+  perch.
 extant: true
 size:
-  length_m: [0.5, 0.5]
+  length_m:
+  - 0.5
+  - 0.5
   note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 48.07
@@ -100,34 +102,48 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 9
-  ma: [41.03, 48.07]
+  ma:
+  - 41.03
+  - 48.07
   id: miretrain-marl-france
 - formation: Cromer Forest Bed
   group: ''
-  members: [West Runton]
+  members:
+  - West Runton
   country: United Kingdom
-  regions: [England, Norfolk]
+  regions:
+  - England
+  - Norfolk
   interval: Middle Pleistocene
   occurrences: 2
-  ma: [0.129, 0.774]
+  ma:
+  - 0.129
+  - 0.774
   id: cromer-forest-bed-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions: [Bavaria]
+  regions:
+  - Bavaria
   interval: Early Oligocene–Tortonian
   occurrences: 2
-  ma: [7.246, 33.9]
+  ma:
+  - 7.246
+  - 33.9
   id: unnamed-hammerschmiede-5-channel-germany
 - formation: Kingsdown
   group: ''
-  members: [lower]
+  members:
+  - lower
   country: United States
-  regions: [Kansas]
+  regions:
+  - Kansas
   interval: Irvingtonian
   occurrences: 1
-  ma: [0.21, 1.4]
+  ma:
+  - 0.21
+  - 1.4
   id: kingsdown-united-states
 - formation: Unnamed unit
   group: ''
@@ -136,16 +152,21 @@ formations:
   regions: []
   interval: Middle Pleistocene
   occurrences: 1
-  ma: [0.129, 0.774]
+  ma:
+  - 0.129
+  - 0.774
   id: unnamed-harkstead-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions: [Michigan]
+  regions:
+  - Michigan
   interval: Late Pleistocene
   occurrences: 1
-  ma: [0.0117, 0.129]
+  ma:
+  - 0.0117
+  - 0.129
   id: unnamed-shelton-united-states
 - formation: Unnamed unit
   group: ''
@@ -154,16 +175,21 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma: [0.0, 0.0117]
+  ma:
+  - 0.0
+  - 0.0117
   id: unnamed-sagan-zaba-ii-russia
 - formation: Kuyal'nikian
   group: ''
   members: []
   country: Ukraine
-  regions: [Odessa]
+  regions:
+  - Odessa
   interval: Pliocene
   occurrences: 1
-  ma: [2.58, 5.333]
+  ma:
+  - 2.58
+  - 5.333
   id: kuyal-nikian-ukraine
 - formation: Donzacq Marl
   group: ''
@@ -172,53 +198,85 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma: [41.03, 48.07]
+  ma:
+  - 41.03
+  - 48.07
   id: donzacq-marl-france
 - formation: Reuver clay
   group: ''
   members: []
   country: Germany
-  regions: [North Rhine-Westphalia]
+  regions:
+  - North Rhine-Westphalia
   interval: Piacenzian
   occurrences: 1
-  ma: [2.58, 3.6]
+  ma:
+  - 2.58
+  - 3.6
   id: reuver-clay-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions: [Quebec]
+  regions:
+  - Quebec
   interval: Holocene
   occurrences: 1
-  ma: [0.0, 0.0117]
+  ma:
+  - 0.0
+  - 0.0117
   id: unnamed-hector-trudel-site-pointe-du-buisson-canada
 - formation: Volhyn Beds
   group: ''
   members: []
   country: Ukraine
-  regions: [Rivne Oblast]
+  regions:
+  - Rivne Oblast
   interval: Sarmatian
   occurrences: 1
-  ma: [11.63, 12.8]
+  ma:
+  - 11.63
+  - 12.8
   id: volhyn-beds-ukraine
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions: [Ile-de-France Region]
+  regions:
+  - Ile-de-France Region
   interval: Priabonian
   occurrences: 1
-  ma: [33.9, 37.71]
+  ma:
+  - 33.9
+  - 37.71
   id: unnamed-montmartre-france
 distribution:
   summary: ''
-  countries: [AT, AU, BE, CA, CH, DE, DK, FI, FR, GB, NL, 'NO', NZ, PL, RU, SE, UA, US]
+  countries:
+  - AT
+  - AU
+  - BE
+  - CA
+  - CH
+  - DE
+  - DK
+  - FI
+  - FR
+  - GB
+  - NL
+  - 'NO'
+  - NZ
+  - PL
+  - RU
+  - SE
+  - UA
+  - US
   introduced: []
   records: 667563
   gbif_key: 2334781
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -266,7 +324,7 @@ images:
   height: 2007
   review: unreviewed
   local: img/gallery/Perca_003.webp
-- kind: photo
+- kind: life
   file: Perca fluviatilis 1879.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Perca_fluviatilis_1879.jpg/960px-Perca_fluviatilis_1879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Perca_fluviatilis_1879.jpg
@@ -331,8 +389,8 @@ silhouette:
   h: 239
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
-    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
+    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Perca (downloaded 2026-12-29).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Perca
@@ -351,7 +409,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

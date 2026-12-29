@@ -9,7 +9,9 @@ type_species_note: Wikipedia taxobox, revision 1360029618.
 summary: The spiny horsefish of the subantarctic islands.
 extant: true
 size:
-  length_m: [0.4, 0.4]
+  length_m:
+  - 0.4
+  - 0.4
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -34,13 +36,16 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AU, HM, TF]
+  countries:
+  - AU
+  - HM
+  - TF
   introduced: []
   records: 122
   gbif_key: 2336931
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -49,7 +54,7 @@ fossil_material:
   exceptional: ''
 biology: ''
 images:
-- kind: photo
+- kind: life
   file: Zanclorhynchus spinifer.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/1/13/Zanclorhynchus_spinifer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Zanclorhynchus_spinifer.jpg
@@ -73,8 +78,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Zanclorhynchus Günther, 1880 and its accepted living species (downloaded
-    2026-12-29).
+  text: Catalogue of Life, latest release — Zanclorhynchus Günther, 1880 and its accepted living species (downloaded 2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KVXHY
 - kind: encyclopedia
   text: Wikipedia contributors. “Zanclorhynchus”. English Wikipedia, revision 1360029618.
@@ -88,7 +92,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

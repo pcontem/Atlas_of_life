@@ -9,7 +9,9 @@ type_species_note: The only valid species.
 summary: The jagged-head gurnard, an armoured sea robin with a saw-edged head.
 extant: true
 size:
-  length_m: [0.3, 0.3]
+  length_m:
+  - 0.3
+  - 0.3
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -32,9 +34,9 @@ distribution:
   introduced: []
   records: 10
   gbif_key: 2335046
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
@@ -43,7 +45,7 @@ fossil_material:
   exceptional: ''
 biology: ''
 images:
-- kind: photo
+- kind: life
   file: Gargariscus prionocephalus.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Gargariscus_prionocephalus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Gargariscus_prionocephalus.jpg
@@ -93,8 +95,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Gargariscus Smith, 1917 and its accepted living species (downloaded
-    2026-12-29).
+  text: Catalogue of Life, latest release — Gargariscus Smith, 1917 and its accepted living species (downloaded 2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KV9YX
 - kind: encyclopedia
   text: Wikipedia contributors. “Jaggedhead gurnard”. English Wikipedia, revision 1362662893.
@@ -108,7 +109,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

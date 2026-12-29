@@ -9,7 +9,9 @@ type_species_note: The only valid species.
 summary: A slender Antarctic dragonfish that eats krill and other swimming prey.
 extant: true
 size:
-  length_m: [0.28, 0.28]
+  length_m:
+  - 0.28
+  - 0.28
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -28,13 +30,14 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AQ]
+  countries:
+  - AQ
   introduced: []
   records: 43
   gbif_key: 2393128
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -43,7 +46,7 @@ fossil_material:
   exceptional: ''
 biology: ''
 images:
-- kind: photo
+- kind: life
   file: Gerlachea australis 2.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Gerlachea_australis_2.jpg/960px-Gerlachea_australis_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Gerlachea_australis_2.jpg
@@ -107,7 +110,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

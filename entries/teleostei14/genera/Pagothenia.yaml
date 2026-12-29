@@ -9,7 +9,9 @@ type_species_note: The only valid species.
 summary: Bald notothens, which live just beneath the Antarctic sea ice and shelter in its cracks.
 extant: true
 size:
-  length_m: [0.28, 0.28]
+  length_m:
+  - 0.28
+  - 0.28
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -28,13 +30,14 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AQ]
+  countries:
+  - AQ
   introduced: []
   records: 251
   gbif_key: 2385945
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -56,7 +59,7 @@ images:
   height: 568
   review: unreviewed
   local: img/gallery/Pagothenia_001.webp
-- kind: photo
+- kind: life
   file: Pagothenia borchgrevinki.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Pagothenia_borchgrevinki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Pagothenia_borchgrevinki.jpg
@@ -84,8 +87,8 @@ images:
   local: img/gallery/Pagothenia_003.webp
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Pagothenia Nichols & La Monte, 1936 and its accepted living species
-    (downloaded 2026-12-29).
+  text: Catalogue of Life, latest release — Pagothenia Nichols & La Monte, 1936 and its accepted living species (downloaded
+    2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KVN75
 - kind: encyclopedia
   text: Wikipedia contributors. “Pagothenia”. English Wikipedia, revision 1354659959.
@@ -99,7 +102,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

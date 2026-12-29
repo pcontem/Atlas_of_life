@@ -196,13 +196,15 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AQ, CL]
+  countries:
+  - AQ
+  - CL
   introduced: []
   records: 84
   gbif_key: 2381036
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -211,7 +213,7 @@ fossil_material:
   exceptional: ''
 biology: ''
 images:
-- kind: photo
+- kind: life
   file: Pachycara bulbiceps.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/8/85/Pachycara_bulbiceps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Pachycara_bulbiceps.jpg
@@ -228,8 +230,7 @@ images:
   file: Pachycara sp. 2.png
   url: https://upload.wikimedia.org/wikipedia/commons/d/df/Pachycara_sp._2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Pachycara_sp._2.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
-    NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -277,7 +278,7 @@ images:
   height: 2304
   review: unreviewed
   local: img/gallery/Pachycara_005.webp
-- kind: photo
+- kind: life
   file: Zugmayer1912 Planche VI 2.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Zugmayer1912_Planche_VI_2.jpeg/960px-Zugmayer1912_Planche_VI_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Zugmayer1912_Planche_VI_2.jpeg
@@ -290,7 +291,7 @@ images:
   height: 3334
   review: unreviewed
   local: img/gallery/Pachycara_006.webp
-- kind: photo
+- kind: life
   file: Zugmayer1912 Planche VI.JPG
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Zugmayer1912_Planche_VI.JPG/960px-Zugmayer1912_Planche_VI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Zugmayer1912_Planche_VI.JPG
@@ -314,8 +315,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Pachycara Zugmayer, 1911 and its accepted living species (downloaded
-    2026-12-29).
+  text: Catalogue of Life, latest release — Pachycara Zugmayer, 1911 and its accepted living species (downloaded 2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KVMMJ
 - kind: encyclopedia
   text: Wikipedia contributors. “Pachycara”. English Wikipedia, revision 1367968915.
@@ -329,7 +329,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

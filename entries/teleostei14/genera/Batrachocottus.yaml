@@ -50,9 +50,9 @@ distribution:
   introduced: []
   records: 0
   gbif_key: 2335287
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
@@ -74,7 +74,7 @@ images:
   height: 1739
   review: unreviewed
   local: img/gallery/Batrachocottus_001.webp
-- kind: photo
+- kind: life
   file: Batrachocottus multiradiatus.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Batrachocottus_multiradiatus.jpg/960px-Batrachocottus_multiradiatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Batrachocottus_multiradiatus.jpg
@@ -87,7 +87,7 @@ images:
   height: 549
   review: unreviewed
   local: img/gallery/Batrachocottus_002.webp
-- kind: photo
+- kind: life
   file: Batrachocottus nikolskii.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Batrachocottus_nikolskii.jpg/960px-Batrachocottus_nikolskii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Batrachocottus_nikolskii.jpg
@@ -163,8 +163,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Batrachocottus Berg, 1903 and its accepted living species (downloaded
-    2026-12-29).
+  text: Catalogue of Life, latest release — Batrachocottus Berg, 1903 and its accepted living species (downloaded 2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KV5VC
 - kind: encyclopedia
   text: Wikipedia contributors. “Batrachocottus”. English Wikipedia, revision 1362495214.
@@ -178,7 +177,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

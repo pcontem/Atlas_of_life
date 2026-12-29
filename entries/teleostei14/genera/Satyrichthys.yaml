@@ -9,7 +9,9 @@ type_species_note: ''
 summary: Large armoured sea robins with spiny plates and long lip barbels.
 extant: true
 size:
-  length_m: [0.487, 0.487]
+  length_m:
+  - 0.487
+  - 0.487
   note: Greatest length given in the cited Wikipedia revision (standard length).
 age:
   first_ma: 0.0117
@@ -64,13 +66,19 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AU, MZ, NA, NC, US, ZA]
+  countries:
+  - AU
+  - MZ
+  - NA
+  - NC
+  - US
+  - ZA
   introduced: []
   records: 350
   gbif_key: 2335012
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -79,7 +87,7 @@ fossil_material:
   exceptional: ''
 biology: ''
 images:
-- kind: photo
+- kind: life
   file: Satyrichthys rieffeli.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/ca/Satyrichthys_rieffeli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Satyrichthys_rieffeli.jpg
@@ -116,8 +124,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Satyrichthys Kaup, 1873 and its accepted living species (downloaded
-    2026-12-29).
+  text: Catalogue of Life, latest release — Satyrichthys Kaup, 1873 and its accepted living species (downloaded 2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KVSGP
 - kind: encyclopedia
   text: Wikipedia contributors. “Satyrichthys”. English Wikipedia, revision 1303883811.
@@ -131,7 +138,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []
