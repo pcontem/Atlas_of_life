@@ -2881,7 +2881,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Leiognathinae | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Rabbitfish | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Sciaenidarum | `teleostei16` | not a genus | Collective name for undetermined ear stones, not a genus. |
-| Atlanticopristis | `teleostei16` | not in this group | Sawfish-like ray of the Cretaceous; not a bony fish. |
 | Bellacepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
 | Cepolella | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
 | Cepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
