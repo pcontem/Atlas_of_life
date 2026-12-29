@@ -1,0 +1,89 @@
+name: Marckgrafia
+rank: genus
+parent: sclerorhynchoidei
+incertae_sedis: true
+placement_note: PBDB files it in Sclerorhynchidae in the old, wide sense; recent work keeps only three genera in
+  that family (Ganopristidae) and leaves the others without a family.
+authority: Weiler 1935
+type_species: Marckgrafia libyca
+type_species_note: The only valid species.
+summary: Mid-Cretaceous sawskate of the Bahariya Oasis, Egypt.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 93.9
+  early_interval: Albian
+  late_interval: Cenomanian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Marckgrafia libyca
+  authority: Weiler 1935
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Bahariya
+  group: ''
+  members: [Gebel Dist]
+  country: Egypt
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 5
+  ma: [93.9, 100.5]
+  id: bahariya-egypt
+- formation: Gara Sbaa
+  group: Kem Kem
+  members: []
+  country: Morocco
+  regions: [Drâa-Tafilalet]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: gara-sbaa-morocco
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Algeria
+  regions: []
+  interval: Albian
+  occurrences: 1
+  ma: [100.5, 113.2]
+  id: unnamed-el-kohol-algeria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/vector.svg
+  png: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/raster/512x169.png
+  page: https://www.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898
+  attribution: Tyler Greenfield
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Onchopristis
+  matched: Sclerorhynchiformes
+  genus_level: false
+sources:
+- kind: original
+  text: W. Weiler. 1935. Ergebnisse der Forschungsreisen Prof. E. Stromers in den Wüsten Ägyptens II. Wirbeltierreste
+    der Baharije-Stufe (unterstes Cenoman) 16. Neue Untersuchungen an den Fischresten. Abhandlungen der Bayerischen
+    Akademie der Wissenschaften Mathematisch-Naturwissenschaftliche Abteilung, Neue Folge 32:1-57
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Marckgrafia (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Marckgrafia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

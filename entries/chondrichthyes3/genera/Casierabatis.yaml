@@ -1,0 +1,80 @@
+name: Casierabatis
+rank: genus
+parent: myliobatiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Myliobatiformes.
+authority: Reinecke and et al 2024
+type_species: Casierabatis lambrechtsi
+type_species_note: The only valid species.
+summary: Middle Eocene stingray of Belgium known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 41.03
+  early_interval: Lutetian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Casierabatis lambrechtsi
+  authority: Reinecke et al. 2024
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Maldegem
+  group: ''
+  members: [Asse Clay]
+  country: Belgium
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: maldegem-belgium
+- formation: Lisbon
+  group: Claiborne
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: lisbon-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/vector.svg
+  png: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/raster/994x1024.png
+  page: https://www.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e
+  attribution: A. R. McCulloch (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Dasyatis brevicaudata
+  matched: Myliobatiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: P. J. De Schutter and E. Steurbaut. 2025. Taxonomic revision and new elasmobranch records from the Wemmel
+    Sand and Asse Clay members, base of the Maldegem Formation (middle Lutetian, southern North Sea Basin). Geologica
+    Belgica 28:117-131
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Casierabatis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Casierabatis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

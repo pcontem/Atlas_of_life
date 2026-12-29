@@ -1,0 +1,70 @@
+name: Tanoutia
+rank: genus
+parent: batomorphi
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Rajiformes.
+authority: Noubhani and Cappetta 1995
+type_species: Tanoutia iminensis
+type_species_note: The only valid species.
+summary: Little-known ray of the Late Cretaceous of Morocco.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tanoutia iminensis
+  authority: Noubhani and Cappetta 1995
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: unnamed-imin-tanout-level-p2-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37/vector.svg
+  png: https://images.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37/raster/512x369.png
+  page: https://www.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37
+  attribution: Nathan Hermann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Amblyraja radiata
+  matched: Rajiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. Noubhani and H. Cappetta. 1995. Batoïdes nouveaux ou peu connus (Neoselachii: Rajiformes, Myliobatiformes)
+    des phosphates maastrichtiens et paléocènes du Maroc. Belgian Geological Survey Professional Paper, Elasmobranches
+    et Stratigraphie 278:157-183'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tanoutia (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tanoutia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

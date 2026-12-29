@@ -1,0 +1,69 @@
+name: Oxypristis
+rank: genus
+parent: pristidae
+incertae_sedis: false
+placement_note: ''
+authority: Signoret 1861
+type_species: Oxypristis ferinus
+type_species_note: The only valid species.
+summary: Late Eocene sawfish known from rostral teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Oxypristis ferinus
+  authority: Bohm 1926
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Langental Beds
+  group: ''
+  members: []
+  country: Namibia
+  regions: [Sperrgebiet]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: langental-beds-namibia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35/vector.svg
+  png: https://images.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35/raster/512x132.png
+  page: https://www.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pristis pectinata
+  matched: Pristidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. Bohm. 1926. Über Tertiäre versteinerungen von den Bogenfelser diamantfeldern. Beiträge zur geologischen
+    Erforschung der deutschen Schutzgebiete 2:55-87
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oxypristis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oxypristis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

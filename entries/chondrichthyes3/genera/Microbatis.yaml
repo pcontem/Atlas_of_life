@@ -1,0 +1,71 @@
+name: Microbatis
+rank: genus
+parent: rhinopristiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Rhinopristiformes.
+authority: Cappetta 1993
+type_species: Microbatis sabatieri
+type_species_note: The only valid species.
+summary: Palaeocene ray of Morocco known from tiny teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Microbatis sabatieri
+  authority: Cappetta 1993
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Jbel Guersif
+  group: Subatlas
+  members: []
+  country: Morocco
+  regions: [Meknès-Tafilalet]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: jbel-guersif-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/465ee9b8-3a2d-4c3d-bf43-6301f50d1f2e/vector.svg
+  png: https://images.phylopic.org/images/465ee9b8-3a2d-4c3d-bf43-6301f50d1f2e/raster/512x214.png
+  page: https://www.phylopic.org/images/465ee9b8-3a2d-4c3d-bf43-6301f50d1f2e
+  attribution: Nick Schooler
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Rhinobatos productus
+  matched: Rhinopristiformes
+  genus_level: false
+sources:
+- kind: original
+  text: H. Cappetta. 1993. Sélaciens nouveaux (Chondrichthyes, Neoselachii) du Paléocène supérieur de la région
+    d'Ouarzazate, Maroc. Paläontologische Zeitschrift 67:109-122
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microbatis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microbatis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

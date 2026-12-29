@@ -1,0 +1,107 @@
+name: Sulcidens
+rank: genus
+parent: myliobatiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Myliobatiformes.
+authority: Underwood et al. 2017
+type_species: Sulcidens sulcidens
+type_species_note: The only valid species.
+summary: Palaeocene to Eocene stingray of Africa with grooved crushing teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 41.03
+  early_interval: Paleocene
+  late_interval: Lutetian
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Sulcidens sulcidens
+  authority: (Dartevelle and Casier 1943)
+  first_ma: 66
+  last_ma: 41.03
+  interval: Paleocene–Lutetian
+  reference: original description
+formations:
+- formation: Landana
+  group: ''
+  members: []
+  country: Angola
+  regions: [Cabinda]
+  interval: Selandian–Ypresian
+  occurrences: 9
+  ma: [48.07, 61.66]
+  id: landana-angola
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Angola
+  regions: [Cabinda]
+  interval: Paleocene–Eocene
+  occurrences: 3
+  ma: [33.9, 66.0]
+  id: [unnamed-chinchoxo-angola, unnamed-mandarim-angola]
+- formation: Couche II
+  group: ''
+  members: [IIa]
+  country: Morocco
+  regions: []
+  interval: Selandian
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: couche-ii-morocco
+- formation: Sables de Bracheux
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: sables-de-bracheux-france
+- formation: Algarrobo Beds
+  group: ''
+  members: []
+  country: Chile
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: algarrobo-beds-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/vector.svg
+  png: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/raster/994x1024.png
+  page: https://www.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e
+  attribution: A. R. McCulloch (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Dasyatis brevicaudata
+  matched: Myliobatiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: R. A. Otero, S. Soto-Acuña, R. Ugalde P., and H. Ortiz. 2026. A Paleogene chondrichthyan assemblage from
+    central Chile supports a latitudinal and temporal boundary of the Weddellian Province along the southeastern
+    Pacific. Acta Palaeontologica Polonica 71:255-266
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sulcidens (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sulcidens
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,73 @@
+name: Agaleorhynchus
+rank: genus
+parent: sclerorhynchoidei
+incertae_sedis: true
+placement_note: PBDB files it in Sclerorhynchidae in the old, wide sense; recent work keeps only three genera in
+  that family (Ganopristidae) and leaves the others without a family.
+authority: Guinot et al. 2012
+type_species: Agaleorhynchus britannicus
+type_species_note: The only valid species.
+summary: Late Cretaceous sawskate of the English Chalk.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  early_interval: Santonian
+  late_interval: Campanian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Agaleorhynchus britannicus
+  authority: Guinot et al. 2012
+  first_ma: 85.7
+  last_ma: 72.2
+  interval: Santonian–Campanian
+  reference: original description
+formations:
+- formation: Newhaven Chalk
+  group: ''
+  members: [Taplow Phosphatic Chalk]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Santonian–Early Campanian
+  occurrences: 3
+  ma: [72.2, 85.7]
+  id: newhaven-chalk-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/vector.svg
+  png: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/raster/512x169.png
+  page: https://www.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898
+  attribution: Tyler Greenfield
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Onchopristis
+  matched: Sclerorhynchiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Guinot, H. Cappetta, C. J. Underwood, and D. J. Ward. 2012. Batoids (Elasmobranchii: Batomorphii) from
+    the British and French Late Cretaceous. Journal of Systematic Palaeontology 10:445-474'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Agaleorhynchus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Agaleorhynchus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Agaleorhynchus”. English Wikipedia, revision 1268558422.
+  url: https://en.wikipedia.org/w/index.php?title=Agaleorhynchus&oldid=1268558422
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

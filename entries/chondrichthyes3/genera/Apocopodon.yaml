@@ -1,0 +1,72 @@
+name: Apocopodon
+rank: genus
+parent: myliobatidae
+incertae_sedis: false
+placement_note: ''
+authority: Cope 1885
+type_species: Apocopodon sericeus
+type_species_note: The only valid species.
+summary: Late Cretaceous to Palaeocene eagle ray of Brazil known from thick tooth plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 66
+  early_interval: Late Cretaceous
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Apocopodon sericeus
+  authority: Cope 1885
+  first_ma: 100.5
+  last_ma: 66
+  interval: Late Cretaceous
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Pernambuco]
+  interval: Late Cretaceous
+  occurrences: 1
+  ma: [66.0, 100.5]
+  id: unnamed-nautiloidea-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/vector.svg
+  png: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/raster/512x429.png
+  page: https://www.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aetobatus
+  matched: Myliobatidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. D. Cope. 1885. A contribution to the vertebrate paleontology of Brazil. Proceedings of the American Philosophical
+    Society 23(121):1-21
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Apocopodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Apocopodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Apocopodon”. English Wikipedia, revision 1345465696.
+  url: https://en.wikipedia.org/w/index.php?title=Apocopodon&oldid=1345465696
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

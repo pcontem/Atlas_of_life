@@ -1,0 +1,118 @@
+name: Ctenopristis
+rank: genus
+parent: sclerorhynchoidei
+incertae_sedis: true
+placement_note: PBDB files it in Sclerorhynchidae in the old, wide sense; recent work keeps only three genera in
+  that family (Ganopristidae) and leaves the others without a family.
+authority: Arambourg 1940
+type_species: Ctenopristis nougareti
+type_species_note: The only valid species.
+summary: Late Cretaceous sawskate of the Near East and North Africa with comb-like rostral denticles.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 61.66
+  early_interval: Santonian
+  late_interval: Danian
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Ctenopristis nougareti
+  authority: Arambourg 1940
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Maastrichtian–Danian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Syria
+  regions: []
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 6
+  ma: [66.0, 83.6]
+  id: unnamed-bardeh-syria
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 5
+  ma: [66.0, 72.2]
+  id: unnamed-level-2-benguerir-morocco
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: Early Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: [unnamed-abu-ahmed-safaga-egypt, unnamed-bahrie-mine-egypt]
+- formation: Wadi Umm Ghudran
+  group: ''
+  members: []
+  country: Jordan
+  regions: []
+  interval: Late Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: wadi-umm-ghudran-jordan
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Jordan
+  regions: []
+  interval: Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: unnamed-eshidiya-mine-jordan
+- formation: Couche 2
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: couche-2-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/vector.svg
+  png: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/raster/512x169.png
+  page: https://www.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898
+  attribution: Tyler Greenfield
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Onchopristis
+  matched: Sclerorhynchiformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. Arambourg. 1940. Le groupe des Ganopristinés [The group of the ganopristines]. Bulletin de la Société
+    Géologique de France, série 5 10:127-147
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ctenopristis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ctenopristis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ctenopristis”. English Wikipedia, revision 1345010891.
+  url: https://en.wikipedia.org/w/index.php?title=Ctenopristis&oldid=1345010891
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,82 @@
+name: Biropristis
+rank: genus
+parent: sclerorhynchoidei
+incertae_sedis: true
+placement_note: PBDB files it in Sclerorhynchidae in the old, wide sense; recent work keeps only three genera in
+  that family (Ganopristidae) and leaves the others without a family.
+authority: Suárez and Cappetta 2004
+type_species: Biropristis landbecki
+type_species_note: The only valid species.
+summary: Late Cretaceous sawskate of the Quiriquina Formation of Chile.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Late Cretaceous
+  late_interval: Maastrichtian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Biropristis landbecki
+  authority: Suárez and Cappetta 2004
+  first_ma: 83.6
+  last_ma: 66
+  interval: Late Cretaceous–Maastrichtian
+  reference: original description
+formations:
+- formation: Quiriquina
+  group: ''
+  members: []
+  country: Chile
+  regions: [Valparaíso]
+  interval: Campanian–Maastrichtian
+  occurrences: 2
+  ma: [66.0, 83.6]
+  id: quiriquina-chile
+- formation: Estratos de Quebrada Municipalidad
+  group: ''
+  members: []
+  country: Chile
+  regions: [Santiago]
+  interval: Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: estratos-de-quebrada-municipalidad-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/vector.svg
+  png: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/raster/512x169.png
+  page: https://www.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898
+  attribution: Tyler Greenfield
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Onchopristis
+  matched: Sclerorhynchiformes
+  genus_level: false
+sources:
+- kind: original
+  text: M. E. Suárez and H. Cappetta. 2004. Sclerorhynchid teeth (Neoselachii, Sclerorhynchidae) from the Late Cretaceous
+    of the Quiriquina Formation, central Chile. Revista Geológica de Chile 31(1):89-103
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Biropristis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Biropristis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Biropristis”. English Wikipedia, revision 1388566155.
+  url: https://en.wikipedia.org/w/index.php?title=Biropristis&oldid=1388566155
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

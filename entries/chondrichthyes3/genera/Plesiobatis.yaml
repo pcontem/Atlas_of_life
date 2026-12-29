@@ -1,0 +1,102 @@
+name: Plesiobatis
+rank: genus
+parent: myliobatiformes
+incertae_sedis: false
+placement_note: ''
+authority: Nishida 1990
+type_species: Plesiobatis daviesi
+type_species_note: The only valid species.
+summary: Deepwater stingray or giant stingaree, a dark flabby ray up to 2.7 m long.
+extant: true
+size:
+  length_m: [2.7, 2.7]
+  note: Length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 15.98
+  last_ma: 0
+  early_interval: Langhian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Plesiobatis daviesi
+  authority: (Wallace 1967)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: unnamed-mazan-france
+distribution:
+  summary: ''
+  countries: [MZ, US]
+  introduced: []
+  records: 55
+  gbif_key: 7695827
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Plesiobatis daviesi cochin.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ac/Plesiobatis_daviesi_cochin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Plesiobatis_daviesi_cochin.jpg
+  artist: Bineesh. K. K
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  date: 12-08-2010
+  caption: Plesiobatis daviesi cochin
+  width: 640
+  height: 401
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/f927e649-2fa6-42d5-adfe-ffb29934e128/vector.svg
+  png: https://images.phylopic.org/images/f927e649-2fa6-42d5-adfe-ffb29934e128/raster/607x1024.png
+  page: https://www.phylopic.org/images/f927e649-2fa6-42d5-adfe-ffb29934e128
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plesiobatis daviesi
+  matched: Plesiobatis
+  genus_level: true
+sources:
+- kind: literature
+  text: C. J. Underwood. 2006. Diversification of the Neoselachii (Chondrichthyes) during the Jurassic and Cretaceous.
+    Paleobiology 32(2):215-235
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plesiobatis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plesiobatis
+- kind: database
+  text: Catalogue of Life, latest release — Plesiobatis Nishida, 1990 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVN89
+- kind: encyclopedia
+  text: Wikipedia contributors. “Deepwater stingray”. English Wikipedia, revision 1357037873.
+  url: https://en.wikipedia.org/w/index.php?title=Deepwater_stingray&oldid=1357037873
+- kind: database
+  text: GBIF.org — occurrence records of Plesiobatis per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/7695827
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

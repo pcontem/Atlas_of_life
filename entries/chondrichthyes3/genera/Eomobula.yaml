@@ -1,0 +1,88 @@
+name: Eomobula
+rank: genus
+parent: myliobatiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Myliobatiformes.
+authority: Herman et al. 1988
+type_species: Eomobula stehmanni
+type_species_note: The only valid species.
+summary: Eocene ray of Morocco with teeth like those of early devil rays.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Eomobula stehmanni
+  authority: Herman et al. 1988
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Jbel Tagount
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: jbel-tagount-morocco
+- formation: Sables de Mons-en-Peleve
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: sables-de-mons-en-peleve-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Picardie]
+  interval: MP 10
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: unnamed-premontre-level-2-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/vector.svg
+  png: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/raster/994x1024.png
+  page: https://www.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e
+  attribution: A. R. McCulloch (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Dasyatis brevicaudata
+  matched: Myliobatiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. Herman, M. Hovestadt-Euller, and D. C. Hovestadt. 1988. Additions to the Eocene fish fauna of Belgium;
+    9, Discovery of Eomobula gen. et. sp. nov. Tertiary Research 10(4):75-78
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eomobula (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eomobula
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

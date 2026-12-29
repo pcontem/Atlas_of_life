@@ -1,0 +1,82 @@
+name: Plicatopristis
+rank: genus
+parent: sclerorhynchoidei
+incertae_sedis: true
+placement_note: PBDB files it in Sclerorhynchidae in the old, wide sense; recent work keeps only three genera in
+  that family (Ganopristidae) and leaves the others without a family.
+authority: Cappetta 1991
+type_species: Plicatopristis strougoi
+type_species_note: The only valid species.
+summary: Late Cretaceous sawskate of Egypt known from folded rostral denticles.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Late Cretaceous
+  late_interval: Maastrichtian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Plicatopristis strougoi
+  authority: Cappetta 1991
+  first_ma: 83.6
+  last_ma: 66
+  interval: Late Cretaceous–Maastrichtian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: Early Maastrichtian
+  occurrences: 3
+  ma: [66.0, 72.2]
+  id:
+  - unnamed-abu-ahmed-safaga-egypt
+  - unnamed-bahrie-mine-egypt
+  - unnamed-mine-a-hamrawein-egypt
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Syria
+  regions: []
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 2
+  ma: [66.0, 83.6]
+  id: unnamed-bardeh-syria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/vector.svg
+  png: https://images.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898/raster/512x169.png
+  page: https://www.phylopic.org/images/118fc785-cebd-40a0-83a4-f77866eda898
+  attribution: Tyler Greenfield
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Onchopristis
+  matched: Sclerorhynchiformes
+  genus_level: false
+sources:
+- kind: original
+  text: H. Cappetta. 1991. Découverte de nouvelles faunes de sélaciens (Neoselachii) dans les phosphates maastrichtiens
+    de la Mer Rouge, Egypte. Münchner Geowissenschaftliche Abhandlungen Reihe A, Geologie und Paläontologie 19:17-56
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plicatopristis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plicatopristis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

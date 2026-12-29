@@ -5,6 +5,20 @@
 
 
 
+# Chondrichthyes III — rays, skates and sawfishes (2026-12-29)
+
+Done: atlas.yml run 101, 35 clade entries, 279 genus drafts, 66 excluded names. One-line summaries written by hand from the harvested text and general knowledge of the group (nine composed from the PBDB record); ages and countries compared with the data by script;
+every entry carries a note to check them. Present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Neoselachii of Chondrichthyes II: merge I and II first. With it the cartilaginous fishes have their genus volumes.
+
+Open:
+- **Pteromylaeus** (for the owner): kept by the Catalogue of Life, included in Aetomylaeus by English Wikipedia; both have entries.
+- **Xiphotrygon** is probably the same as Heliobatis: find the reference and move it to the excluded names.
+- **Sawskates**: thirteen genera that PBDB files in Sclerorhynchidae have no family in recent work and stand in Sclerorhynchoidei, *incertae sedis*.
+- **Asterodermidae** is a natural group in one analysis of 2025 and a series of branches in another.
+- **Disc width**: most stingrays are measured by the width of the disc. The atlas has no field for it, so they have no size.
+- PBDB ranges of Raja, Dasyatis, Rhinobatos, Pristis, Gymnura and Rhinoptera reach too far back (old, wide use of the names).
+- Images were looked at on contact sheets (Greek vases and paintings of the god Hypnos, maps, egg cases, a king of the title Raja taken out); drawings of living rays are filed as `life`: check them in the triage page.
+
 # Chondrichthyes II — hybodonts and sharks (2026-12-29)
 
 Done: atlas.yml runs 97, 100 and 102, 64 clade entries, 477 genus drafts, 110 excluded names. One-line summaries of about 435 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB record;

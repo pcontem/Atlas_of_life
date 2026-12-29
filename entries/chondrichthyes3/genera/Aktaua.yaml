@@ -1,0 +1,74 @@
+name: Aktaua
+rank: genus
+parent: myliobatidae
+incertae_sedis: false
+placement_note: ''
+authority: Case et al. 1996
+type_species: Aktaua kizylkumensis
+type_species_note: The only valid species.
+summary: Middle Eocene eagle ray of Uzbekistan known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 41.03
+  early_interval: Lutetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aktaua kizylkumensis
+  authority: Case et al. 1996
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Rishtan
+  group: ''
+  members: [Dzheroy Sand]
+  country: Uzbekistan
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: rishtan-uzbekistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/vector.svg
+  png: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/raster/512x429.png
+  page: https://www.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aetobatus
+  matched: Myliobatidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. R. Case, N.I. Udovichenko, L.A. Nessov, A.O. Averianov, and P.D. Borodin. 1996. A Middle Eocene selachian
+    fauna from the White Mountain Formation of the Kizylum Desert, Uzbekistan, C.I.S. Palaeontographica Abteilung
+    A 242(Lfg.4-6):99-126
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aktaua (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aktaua
+- kind: encyclopedia
+  text: Wikipedia contributors. “Aktaua”. English Wikipedia, revision 1388567185.
+  url: https://en.wikipedia.org/w/index.php?title=Aktaua&oldid=1388567185
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

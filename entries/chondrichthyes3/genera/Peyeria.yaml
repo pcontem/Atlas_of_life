@@ -1,0 +1,79 @@
+name: Peyeria
+rank: genus
+parent: batomorphi
+incertae_sedis: true
+placement_note: Named as a sawfish; the spines may belong to a sawskate such as Onchopristis.
+authority: Weiler 1935
+type_species: Peyeria libyca
+type_species_note: The only valid species.
+summary: Mid-Cretaceous ray of Egypt named from large spines once taken for a sawfish.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Peyeria libyca
+  authority: Weiler 1935
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Bahariya
+  group: ''
+  members: [Gebel Dist]
+  country: Egypt
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 4
+  ma: [93.9, 100.5]
+  id: bahariya-egypt
+- formation: Gara Sbaa
+  group: Kem Kem
+  members: []
+  country: Morocco
+  regions: [Drâa-Tafilalet]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: gara-sbaa-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35/vector.svg
+  png: https://images.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35/raster/512x132.png
+  page: https://www.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pristis pectinata
+  matched: Pristidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. Weiler. 1935. Ergebnisse der Forschungsreisen Prof. E. Stromers in den Wüsten Ägyptens II. Wirbeltierreste
+    der Baharije-Stufe (unterstes Cenoman) 16. Neue Untersuchungen an den Fischresten. Abhandlungen der Bayerischen
+    Akademie der Wissenschaften Mathematisch-Naturwissenschaftliche Abteilung, Neue Folge 32:1-57
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Peyeria (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Peyeria
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

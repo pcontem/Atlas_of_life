@@ -1,0 +1,79 @@
+name: Mafdetia
+rank: genus
+parent: rajiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Rajoidei.
+authority: Werner 1989
+type_species: Mafdetia tibniensis
+type_species_note: The only valid species.
+summary: Mid-Cretaceous skate of Algeria and Egypt, among the oldest of the skates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Mafdetia tibniensis
+  authority: Werner 1989
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Mdaouer
+  group: ''
+  members: []
+  country: Algeria
+  regions: []
+  interval: Early Cenomanian
+  occurrences: 5
+  ma: [93.9, 100.5]
+  id: mdaouer-algeria
+- formation: Bahariya
+  group: ''
+  members: [Gebel Dist]
+  country: Egypt
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: bahariya-egypt
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37/vector.svg
+  png: https://images.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37/raster/512x369.png
+  page: https://www.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37
+  attribution: Nathan Hermann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Amblyraja radiata
+  matched: Rajoidei
+  genus_level: false
+sources:
+- kind: original
+  text: C. Werner. 1989. Die Elasmobranchier-Fauna des Gebel Dist Member der Bahariya Formation (Obercenoman) der
+    Oase Bahariya, Ägypten. Palaeo Ichthyologica 5:1-112
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mafdetia (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mafdetia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

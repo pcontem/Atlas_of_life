@@ -1,0 +1,88 @@
+name: Platyspondylus
+rank: genus
+parent: batomorphi
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Pristidae.
+authority: Haug 1905
+type_species: Platyspondylus foureaui
+type_species_note: The only valid species.
+summary: Mid-Cretaceous ray of the Algerian Sahara known from vertebrae.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 106.3
+  last_ma: 93.9
+  early_interval: Early Cretaceous-Late Cretaceous
+  late_interval: Cenomanian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Platyspondylus foureaui
+  authority: Haug 1905
+  first_ma: 106.3
+  last_ma: 93.9
+  interval: Early Cretaceous-Late Cretaceous–Cenomanian
+  reference: original description
+formations:
+- formation: Continental Intercalaire
+  group: ''
+  members: []
+  country: Algeria
+  regions: [Illizi]
+  interval: Early Berriasian–Early Cenomanian
+  occurrences: 2
+  ma: [93.9, 143.1]
+  id: continental-intercalaire-algeria
+- formation: Echkar
+  group: Tegama
+  members: []
+  country: Niger
+  regions: [Agadez]
+  interval: Late Albian–Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 106.3]
+  id: echkar-niger
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Algeria
+  regions: [Illizi]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-oued-ameregh-algeria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35/vector.svg
+  png: https://images.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35/raster/512x132.png
+  page: https://www.phylopic.org/images/365375bc-eb64-490f-a1d6-759644a9fc35
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pristis pectinata
+  matched: Pristidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. Haug. 1905. VIII. Paléontologie [VIII. Paleontology].  In F. Foureau (ed.), Documents Scientifiques de
+    la Mission Saharienne. Mission Foureau-Lamy 2:751-832
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Platyspondylus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platyspondylus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

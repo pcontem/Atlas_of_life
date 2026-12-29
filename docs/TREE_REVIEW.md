@@ -1729,3 +1729,12 @@ Sources: the Wikipedia revisions cited in the clade entries and PBDB.
 - **Catsharks** are split into Scyliorhinidae, Pentanchidae and Atelomycteridae; Carchariidae is separate from Odontaspididae; *Galeocerdo* stands outside Carcharhinidae. Eoptolamnidae is included in Pseudoscapanorhynchidae.
 - *Galeocorax* goes to Pseudocoracidae and *Striatolamia* to Odontaspididae, against PBDB. *Echinorhinus* and its fossils form Echinorhiniformes.
 - Families with one genus in the atlas (Stegostomatidae, Megachasmidae, Pseudocarchariidae, Leptochariidae, Oxynotidae...) get no clade.
+
+## 2026-12-29 — Chondrichthyes III
+Sources: the Wikipedia revisions cited in the clade entries and PBDB.
+- **Batomorphi** hangs from Neoselachii (Chondrichthyes II), beside Selachii: molecular studies refute the old view that rays are flattened sharks.
+- Its orders are Rajiformes, Rhinopristiformes, Torpediniformes and Myliobatiformes. **Platyrhinidae** hangs from Batomorphi: morphology groups it with stingrays, molecules with electric rays.
+- **Asterodermidae** (Spathobatidae, the only family of Apolithabatiformes) and **Toarcibatidae** (formerly "Archaeobatidae") hang from Batomorphi, as Jurassic branches outside the living orders.
+- **Sclerorhynchoidei** hangs from Rajiformes. **Ganopristidae** (the older name of Sclerorhynchidae) keeps *Sclerorhynchus*, *Libanopristis* and *Micropristis*; the other genera of PBDB's Sclerorhynchidae stand in the suborder.
+- **Potamotrygonidae** includes the marine *Styracura*; *Paratrygon* moves there from Dasyatidae (PBDB). Dasyatidae has its four living subfamilies.
+- *Zanobatus*, *Hexatrygon*, *Plesiobatis* and *Aetobatus* stand directly in Myliobatiformes (families with one living genus). *Heliobatis* and *Asterotrygon* are early stingrays, *incertae sedis*, not Dasyatidae.

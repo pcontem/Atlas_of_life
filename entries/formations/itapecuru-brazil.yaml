@@ -1,21 +1,26 @@
 id: itapecuru-brazil
 name: Itapecuru
 rank: formation
-group: ''
+group: Itapecuru
 country: Brazil
 regions: [Maranhão, Northeast]
 location:
-  lat: -3.403
-  lng: -44.361
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: -3.691
+  lng: -44.36
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 119.57
   last_ma: 106.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., fluvial-deltaic indet., fluvial-lacustrine indet.]
-lithology: [siltstone, sandstone]
-pbdb_collections: ['67219', '118187', '278852']
-includes: []
+environment:
+- paralic indet.
+- fluvial-lacustrine indet.
+- fluvial-deltaic indet.
+- fluvial indet.
+lithology: [siltstone, claystone, sandstone]
+pbdb_collections: ['67219', '118187', '278419', '278852']
+includes:
+- PBDB collection “Itapecuru river at Cigana, near Coroatá” has no formation but is a locality of the Itapecuru.
 summary: ''
 paleoenvironment: ''
 sources:
