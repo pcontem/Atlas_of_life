@@ -2252,7 +2252,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Haplospondylus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Holcodon | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Navidadichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Nivchia | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Oncolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Palaeolabrus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Pseudoleptolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
