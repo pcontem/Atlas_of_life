@@ -1,0 +1,117 @@
+name: Progymnodon
+rank: genus
+parent: diodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Dames 1883
+type_species: Progymnodon hilgendorfi
+type_species_note: The only valid species.
+summary: An extinct porcupinefish of the Paleocene and Eocene, known from jaw plates.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 59.24
+  last_ma: 33.9
+  early_interval: Thanetian
+  late_interval: Priabonian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Progymnodon hilgendorfi
+  authority: (Dames 1883)
+  first_ma: 59.24
+  last_ma: 33.9
+  interval: Thanetian–Priabonian
+  reference: original description
+formations:
+- formation: Cluj Limestone
+  group: Turea
+  members: []
+  country: Romania
+  regions: []
+  interval: Priabonian
+  occurrences: 4
+  ma: [33.9, 37.71]
+  id: cluj-limestone-romania
+- formation: Gosport Sand
+  group: Claiborne
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Bartonian
+  occurrences: 3
+  ma: [37.71, 41.03]
+  id: gosport-sand-united-states
+- formation: Valea Nișului
+  group: ''
+  members: []
+  country: Romania
+  regions: []
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: valea-nisului-romania
+- formation: Williamsburg
+  group: ''
+  members: [Chicora]
+  country: United States
+  regions: [South Carolina]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: williamsburg-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Romania
+  regions: [Cluj]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: unnamed-calata-romania
+- formation: Tupelo Bay
+  group: ''
+  members: [Pregnall]
+  country: United States
+  regions: [South Carolina]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: tupelo-bay-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0280aad8-01b8-4cdd-a574-fcb71bba5df8/vector.svg
+  png: https://images.phylopic.org/images/0280aad8-01b8-4cdd-a574-fcb71bba5df8/raster/512x216.png
+  page: https://www.phylopic.org/images/0280aad8-01b8-4cdd-a574-fcb71bba5df8
+  attribution: Emily Troyer
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diodon hystrix
+  matched: Diodontidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Progymnodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Progymnodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Progymnodon”. English Wikipedia, revision 1242742068.
+  url: https://en.wikipedia.org/w/index.php?title=Progymnodon&oldid=1242742068
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

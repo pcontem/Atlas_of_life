@@ -1,0 +1,75 @@
+name: Rheopresbe
+rank: genus
+parent: cottidae
+incertae_sedis: false
+placement_note: ''
+authority: Jordan & Starks 1904
+type_species: Rheopresbe kazika
+type_species_note: The only valid species.
+summary: A Japanese river sculpin, also placed in Cottus, whose young go to the sea or stay in lakes.
+extant: true
+size:
+  length_m: [0.3, 0.3]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Rheopresbe kazika
+  authority: (Jordan & Starks 1904)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [JP]
+  introduced: []
+  records: 20
+  gbif_key: 4837957
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a3f9f381-998b-4459-b505-2946e6cb928a/vector.svg
+  png: https://images.phylopic.org/images/a3f9f381-998b-4459-b505-2946e6cb928a/raster/512x212.png
+  page: https://www.phylopic.org/images/a3f9f381-998b-4459-b505-2946e6cb928a
+  attribution: Canadian Museum of Nature - Information Services
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cottus aleuticus
+  matched: Rheopresbe
+  genus_level: true
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Rheopresbe Jordan & Starks, 1904 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/D57FL
+- kind: encyclopedia
+  text: Wikipedia contributors. “Fourspine sculpin”. English Wikipedia, revision 1355356986.
+  url: https://en.wikipedia.org/w/index.php?title=Fourspine_sculpin&oldid=1355356986
+- kind: database
+  text: GBIF.org — occurrence records of Rheopresbe per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/4837957
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

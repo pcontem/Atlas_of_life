@@ -1,0 +1,72 @@
+name: Palaeopercichthys
+rank: genus
+parent: percoidei
+incertae_sedis: true
+placement_note: PBDB lists the genus in Serranidae in the old, wide sense; no recent analysis places it.
+authority: Greenwood 1983
+type_species: Palaeopercichthys arabis
+type_species_note: The only valid species.
+summary: A Paleocene perch-like fish from Saudi Arabia, known from a single PBDB occurrence.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 66
+  last_ma: 56
+  early_interval: Paleocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Palaeopercichthys arabis
+  authority: Greenwood 1983
+  first_ma: 66
+  last_ma: 56
+  interval: Paleocene
+  reference: original description
+formations:
+- formation: Umm Himar
+  group: ''
+  members: [Middle]
+  country: Saudi Arabia
+  regions: [Makkah]
+  interval: Paleocene
+  occurrences: 1
+  ma: [56.0, 66.0]
+  id: umm-himar-saudi-arabia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6/vector.svg
+  png: https://images.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6/raster/512x209.png
+  page: https://www.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6
+  attribution: John E. Randall (vectorized by Russell Engelman)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Epinephelus malabaricus
+  matched: Serranidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeopercichthys (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeopercichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Palaeopercichthys”. English Wikipedia, revision 1362970287.
+  url: https://en.wikipedia.org/w/index.php?title=Palaeopercichthys&oldid=1362970287
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

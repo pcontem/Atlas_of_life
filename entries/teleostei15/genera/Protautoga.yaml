@@ -1,0 +1,114 @@
+name: Protautoga
+rank: genus
+parent: labridae
+incertae_sedis: true
+placement_note: Compared with the living tautog; no recent analysis places it.
+authority: Leidy 1873
+type_species: ''
+type_species_note: ''
+summary: An extinct Miocene wrasse of eastern North America and Argentina, named for its likeness to the tautog.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 15.98
+  last_ma: 5.333
+  early_interval: Langhian
+  late_interval: Messinian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Protautoga conidens
+  authority: (Leidy 1873)
+  first_ma: 15.98
+  last_ma: 5.333
+  interval: Langhian–Messinian
+  reference: ''
+- name: Protautoga longidens
+  authority: Alessandri 1896
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: ''
+formations:
+- formation: Calvert
+  group: Chesapeake
+  members: [Plum Point]
+  country: United States
+  regions: [Virginia]
+  interval: Langhian–Serravallian
+  occurrences: 3
+  ma: [11.63, 15.98]
+  id: calvert-united-states
+- formation: Parana
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: parana-argentina
+- formation: Choptank
+  group: Chesapeake
+  members: []
+  country: United States
+  regions: [Virginia]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: choptank-united-states
+- formation: St. Marys
+  group: Chesapeake
+  members: []
+  country: United States
+  regions: [Virginia]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: st-marys-united-states
+- formation: Eastover
+  group: Chesapeake
+  members: [Claremont Manor]
+  country: United States
+  regions: [Virginia]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: eastover-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03/vector.svg
+  png: https://images.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03/raster/512x226.png
+  page: https://www.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03
+  attribution: Ieuan Jones
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Labrus bergylta
+  matched: Labridae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Leidy. 1873. Notice of fossil vertebrata from the Miocene of Virginia. American Journal of Science and
+    Arts 5(25-30):311-312
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protautoga (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protautoga
+- kind: encyclopedia
+  text: Wikipedia contributors. “Protautoga”. English Wikipedia, revision 1273326778.
+  url: https://en.wikipedia.org/w/index.php?title=Protautoga&oldid=1273326778
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

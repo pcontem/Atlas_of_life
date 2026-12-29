@@ -1,0 +1,87 @@
+name: Haletta
+rank: genus
+parent: hypsigenyinae
+incertae_sedis: false
+placement_note: ''
+authority: Whitley 1947
+type_species: Haletta semifasciata
+type_species_note: The only valid species.
+summary: The blue weed whiting, a slender fish of seagrass beds in southern Australia.
+extant: true
+size:
+  length_m: [0.29, 0.29]
+  note: Greatest length given in the cited Wikipedia revision (standard length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Haletta semifasciata
+  authority: (Valenciennes 1840)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 4701
+  gbif_key: 2387345
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Haletta semifasciata.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Haletta_semifasciata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Haletta_semifasciata.jpg
+  artist: Steve B
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-01-31'
+  caption: Haletta semifasciata
+  width: 640
+  height: 480
+  review: unreviewed
+  local: img/gallery/Haletta_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03/vector.svg
+  png: https://images.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03/raster/512x226.png
+  page: https://www.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03
+  attribution: Ieuan Jones
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Labrus bergylta
+  matched: Labridae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Haletta Whitley, 1947 and its accepted living species (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVCJD
+- kind: encyclopedia
+  text: Wikipedia contributors. “Blue weed whiting”. English Wikipedia, revision 1354669608.
+  url: https://en.wikipedia.org/w/index.php?title=Blue_weed_whiting&oldid=1354669608
+- kind: database
+  text: GBIF.org — occurrence records of Haletta per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2387345
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

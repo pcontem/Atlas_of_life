@@ -1,0 +1,73 @@
+name: Chaenobryttus
+rank: genus
+parent: lepominae
+incertae_sedis: false
+placement_note: ''
+authority: Hibbard 1936
+type_species: Chaenobryttus kansasensis
+type_species_note: The only valid species.
+summary: The warmouth, a big-mouthed sunfish of muddy waters, long placed in Lepomis.
+extant: true
+size:
+  length_m: [0.3, 0.3]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 9.4
+  last_ma: 0
+  early_interval: Miocene-Pliocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Chaenobryttus kansasensis
+  authority: Hibbard 1936
+  first_ma: 9.4
+  last_ma: 4.7
+  interval: Miocene-Pliocene
+  reference: original description
+formations:
+- formation: Ogallala
+  group: ''
+  members: []
+  country: United States
+  regions: [Kansas]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: ogallala-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ab0e38bc-f514-46fb-8255-17adbc6c8d37/vector.svg
+  png: https://images.phylopic.org/images/ab0e38bc-f514-46fb-8255-17adbc6c8d37/raster/512x206.png
+  page: https://www.phylopic.org/images/ab0e38bc-f514-46fb-8255-17adbc6c8d37
+  attribution: Sherman Foote Denton (illustration, 1897) and Timothy J. Bartley (silhouette)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Micropterus dolomieu
+  matched: Centrarchidae
+  genus_level: false
+sources:
+- kind: literature
+  text: C. W. Hibbard and D. H. Dunkle. 1942. A New Species of Cyprinidontid Fish from the Middle Pliocene of Kansas.
+    Kansas Geological Survey Bulletin 41(7)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chaenobryttus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chaenobryttus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Warmouth”. English Wikipedia, revision 1369566539.
+  url: https://en.wikipedia.org/w/index.php?title=Warmouth&oldid=1369566539
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

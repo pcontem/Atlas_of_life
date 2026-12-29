@@ -90,6 +90,11 @@ def med(v):
     return round(statistics.median(v), 3)
 
 
+# formation names that are ordinary landscape words: they never claim a site by its name (2026-12-29: the Pliocene Ridge
+# Formation of California took "Gypsum Ridge", "Howells Ridge" and a beach ridge in Michigan)
+PLACE_WORDS = {"ridge", "point", "creek", "river", "valley", "canyon", "mountain", "beach", "island", "basin", "hills", "plains"}
+
+
 def unnamed_unit(c, f):
     """Where a collection with no formation belongs: (id, name, names, note).
     1. its member or collection name is a PBDB member of a named formation -> that formation;
@@ -108,7 +113,7 @@ def unnamed_unit(c, f):
             # the beds must also be of the formation's age (2026-12-06: Pleistocene "Cutler Hammock" went to the Permian
             # Cutler Formation and "Torrejon Arroyo" to the Permian Arroyo Formation once those entered the atlas)
             of_age = lo is None or (float(c["min_ma"]) <= hi + 5 and float(c["max_ma"]) >= lo - 5)
-            if len(core) > 4 and of_age and re.search(r"\b" + re.escape(core.lower()) + r"\b", (c.get("collection_name") or "").lower()):
+            if len(core) > 4 and core.lower() not in PLACE_WORDS and of_age and re.search(r"\b" + re.escape(core.lower()) + r"\b", (c.get("collection_name") or "").lower()):
                 return (slug(n + " " + f["country"]), n, [n],
                         f"PBDB collection “{c['collection_name']}” has no formation but is a locality of the {n}.")
         if c.get("geological_group"):

@@ -1685,3 +1685,28 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Atheriniformes**: seven families; *Iso*, *Notocheirus*, *Atherion* and *Dentatherina* directly in the order. **Beloniformes**: Hemiramphidae is kept in its usual sense although flyingfishes arose among halfbeaks. The fossils of the PBDB family Cobitopsidae stand in the order *incertae sedis*.
 - **Cyprinodontiformes**: the families hang directly from the order. Procatopodidae, Aphaniidae, Pantanodontidae and Valenciidae are families of their own; *Orestias* and *Pseudorestias* stay in Cyprinodontidae *incertae sedis*, because a family Orestiidae is under discussion. *Aplocheilus* (Cyprinodontidae in PBDB) stands in Aplocheilidae and *Rivulus* in Rivulidae.
 - *Priscacara*, which PBDB files in Cichliformes, is left to the volume of the perch-like fishes.
+
+## 2026-12-29 — Teleostei XIV
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Eupercaria** hangs from Percomorpha (Teleostei IX). Its orders are Perciformes here, Labriformes, Centrarchiformes and Acropomatiformes in Teleostei XV and Acanthuriformes in Teleostei XVI.
+- **Perciformes** has six suborders: Percoidei, Notothenioidei, Scorpaenoidei, Cottoidei, Gasterosteoidei and Zoarcoidei hang from it. The old Scorpaeniformes and Gasterosteiformes are inside.
+- **Serranidae** is split into Serranidae, Epinephelidae, Anthiadidae, Liopropomatidae and Grammistidae, as in the cited revisions. PBDB still files most of their genera in Serranidae.
+- **Scorpaenoidei**: Synanceiidae in the wide sense holds the waspfishes and velvetfishes (Tetraroginae, Aploactininae, Pataecinae and others); Scorpaenidae holds the rockfishes (Sebastinae) and lionfishes (Pteroinae).
+- **Zoarcoidei**: Stichaeidae in the narrow sense; Opisthocentridae, Lumpenidae, Eulophiidae, Cebidichthyidae and Neozoarcidae stand as families of their own.
+- *Trispinax* (extinct Trispinachidae) stands directly in Perciformes and *Vixperca* in Percomorpha, both *incertae sedis*. *Mioplosus* (Percidae in PBDB) moves to Latidae.
+
+## 2026-12-29 — Teleostei XV
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Labriformes**, **Centrarchiformes** and **Acropomatiformes** hang from Eupercaria (Teleostei XIV).
+- **Labriformes** holds Labridae and Uranoscopoidei (stargazers, sand lances, sandperches). **Labridae** includes the parrotfishes (Scarinae) and the weed whitings (in Hypsigenyinae) and follows the eight subfamilies of the cited revision.
+- **Centrarchiformes**: Centrarchoidei (sunfishes, temperate perches, mandarin fishes), Terapontoidei (grunters, sea chubs, nibblers, stripeys) and Cirrhitoidei (hawkfishes, trumpeters). PBDB files most of these families in Perciformes.
+- *Caesioscorpis* (Terapontoidei), *Plioplarchus* and *Oligoplarchus* (Centrarchidae) and *Schuettea* (Acropomatiformes) were harvested with the neighbouring volumes and stand here. *Dinoperca* and *Centrarchops* go to Teleostei XVI.
+- Fossils that no source places in an order of Eupercaria stand directly in it, *incertae sedis*; many are wrasse-like or perch-like fishes of the Eocene of Monte Bolca.
+
+## 2026-12-29 — Teleostei XVI
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Acanthuriformes** hangs from Eupercaria (Teleostei XIV) in the wide sense of recent phylogenies (Near and Thacker 2024): **Lophiiformes** (anglerfishes) and **Tetraodontiformes** (pufferfishes and relatives) are nested inside, together with families long filed in Perciformes, such as snappers, sea breams, grunts, croakers, butterflyfishes and angelfishes. The families hang directly from the order where analyses disagree on the branches between them.
+- **Acanthuroidei** holds Luvaridae, Zanclidae and Acanthuridae.
+- **Lophiiformes**: Antennariidae in the wide sense, with the handfishes and other small families as subfamilies; the deep-sea anglerfishes form Ceratioidei. Families with a single genus have no clade entry (M6): their genera stand directly in Ceratioidei.
+- **Tetraodontiformes**: the Cretaceous Plectocretacicoidei are kept inside the order; *Iraniplectus* stands in it *incertae sedis*.
+- *Xenotolithus* is *incertae sedis* in Sciaenidae. *Dinoperca* and *Centrarchops*, harvested with Teleostei XV, form Dinopercidae here.
