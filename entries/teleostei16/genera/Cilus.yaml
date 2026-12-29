@@ -1,0 +1,111 @@
+name: Cilus
+rank: genus
+parent: sciaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Delfin 1900
+type_species: Cilus gilberti
+type_species_note: The only valid species.
+summary: The corvina drum of Chile and Peru, a large food fish.
+extant: true
+size:
+  length_m: [0.4, 0.4]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 3.6
+  last_ma: 0
+  early_interval: Pliocene-Pleistocene
+  late_interval: Holocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cilus gilberti
+  authority: (Abbott 1899)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Chile
+  regions: []
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-chan-chan-chile
+- formation: Horcón
+  group: ''
+  members: []
+  country: Chile
+  regions: []
+  interval: Piacenzian–Gelasian
+  occurrences: 1
+  ma: [1.8, 3.6]
+  id: horcon-chile
+distribution:
+  summary: ''
+  countries: [CL]
+  introduced: []
+  records: 5201
+  gbif_key: 2400441
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: iNaturalist photo 18415032
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/18415032/large.jpg
+  page: https://www.inaturalist.org/photos/18415032
+  artist: cstobie
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: iNaturalist photo 18415032
+  width: 1024
+  height: 768
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5/vector.svg
+  png: https://images.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5/raster/512x272.png
+  page: https://www.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5
+  attribution: Ananth Srinivas
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pogonias cromis
+  matched: Sciaenidae
+  genus_level: false
+sources:
+- kind: literature
+  text: P. Oyanadel-Urbina, J. A. Villafaña, K. E. Buldrini, H. A. Ramos-Rojas, Y. Hernández-Mora, M. Chávez-Hoffmeister,
+    S. N. Nielsen, J. A. Campos-Medina, S. Rebolledo, and M. M. Rivadeneira. 2025. What do we know about Neogene
+    bony fishes from Chile? Diversity and biogeographic implications. Palaeontologia Electronica 28(2):a30
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cilus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cilus
+- kind: database
+  text: Catalogue of Life, latest release — Cilus Delfin, 1900 and its accepted living species (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KV68R
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cilus”. English Wikipedia, revision 1386540601.
+  url: https://en.wikipedia.org/w/index.php?title=Cilus&oldid=1386540601
+- kind: database
+  text: GBIF.org — occurrence records of Cilus per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2400441
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

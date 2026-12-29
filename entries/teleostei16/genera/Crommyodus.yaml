@@ -1,0 +1,69 @@
+name: Crommyodus
+rank: genus
+parent: sparidae
+incertae_sedis: true
+placement_note: Listed in Sparidae by PBDB without an analysis.
+authority: Cope 1869
+type_species: Crommyodus irregularis
+type_species_note: The only valid species.
+summary: An extinct sea bream-like fish from the Miocene of New Jersey, known by its crushing teeth.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Crommyodus irregularis
+  authority: (Cope 1869)
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Kirkwood
+  group: ''
+  members: [Alloway Clay]
+  country: United States
+  regions: [New Jersey]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: kirkwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/vector.svg
+  png: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/raster/512x293.png
+  page: https://www.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Archosargus probatocephalus
+  matched: Sparidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. D. Cope. 1869. Second addition to the history of the fishes of the Cretaceous of United States. Proceedings
+    of the American Philosophical Society 11:240-244
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Crommyodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crommyodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

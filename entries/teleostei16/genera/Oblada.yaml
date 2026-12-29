@@ -1,0 +1,149 @@
+name: Oblada
+rank: genus
+parent: sparidae
+incertae_sedis: false
+placement_note: ''
+authority: Cuvier 1829
+type_species: ''
+type_species_note: ''
+summary: The saddled sea bream, a grey schooling fish of the Mediterranean and eastern Atlantic.
+extant: true
+size:
+  length_m: [0.366, 0.366]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 56
+  last_ma: 0
+  early_interval: Eocene
+  late_interval: Chibanian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Oblada chainei
+  authority: Steurbaut and Jonet 1982
+  first_ma: 13.82
+  last_ma: 12.8
+  interval: Serravallian
+  reference: ''
+- name: Oblada joneti
+  authority: Stinton and Nolf 1970
+  first_ma: 56
+  last_ma: 33.9
+  interval: Eocene
+  reference: ''
+- name: Oblada melanurus
+  authority: (Linnaeus 1758)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Lindos Bay
+  group: ''
+  members: []
+  country: Greece
+  regions: [Rhodes]
+  interval: Gelasian–Ionian
+  occurrences: 3
+  ma: [0.129, 2.58]
+  id: lindos-bay-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Crete, Peloponnese]
+  interval: Zanclean–Piacenzian
+  occurrences: 2
+  ma: [2.58, 5.333]
+  id: [unnamed-agia-triada-greece, unnamed-voutes-greece]
+- formation: Lede
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: lede-belgium
+- formation: Calcaire Grossier
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Eocene
+  occurrences: 1
+  ma: [33.9, 56.0]
+  id: calcaire-grossier-france
+- formation: Hrušky
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Mikulov]
+  interval: Badenian
+  occurrences: 1
+  ma: [12.8, 13.82]
+  id: hrusky-czech-republic
+distribution:
+  summary: ''
+  countries: [AL, CY, ES, FR, GR, HR, IL, IT, MC, ME, MT, PT, TR]
+  introduced: []
+  records: 10390
+  gbif_key: 2392602
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Oblada (Oblada melanura), Ċirkewwa, Malta, Malta, 2021-08-24, DD 26.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Oblada_%28Oblada_melanura%29%2C_%C4%8Airkewwa%2C_Malta%2C_Malta%2C_2021-08-24%2C_DD_26.jpg/960px-Oblada_%28Oblada_melanura%29%2C_%C4%8Airkewwa%2C_Malta%2C_Malta%2C_2021-08-24%2C_DD_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Oblada_(Oblada_melanura),_%C4%8Airkewwa,_Malta,_Malta,_2021-08-24,_DD_26.jpg
+  artist: Diego Delso
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2021-08-24'
+  caption: Oblada (Oblada melanura), Ċirkewwa, Malta, Malta, 2021-08-24, DD 26
+  width: 3268
+  height: 2179
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/vector.svg
+  png: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/raster/512x293.png
+  page: https://www.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Archosargus probatocephalus
+  matched: Sparidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oblada (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oblada
+- kind: database
+  text: Catalogue of Life, latest release — Oblada Cuvier, 1829 and its accepted living species (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVKMG
+- kind: encyclopedia
+  text: Wikipedia contributors. “Saddled seabream”. English Wikipedia, revision 1387143700.
+  url: https://en.wikipedia.org/w/index.php?title=Saddled_seabream&oldid=1387143700
+- kind: database
+  text: GBIF.org — occurrence records of Oblada per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2392602
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

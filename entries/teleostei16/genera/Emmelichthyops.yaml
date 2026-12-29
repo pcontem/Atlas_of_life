@@ -1,0 +1,87 @@
+name: Emmelichthyops
+rank: genus
+parent: haemulinae
+incertae_sedis: false
+placement_note: ''
+authority: Schultz 1945
+type_species: Emmelichthyops atlanticus
+type_species_note: The only valid species.
+summary: The bonnetmouth, a slim, plankton-eating grunt of Caribbean reefs.
+extant: true
+size:
+  length_m: [0.13, 0.13]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Emmelichthyops atlanticus
+  authority: Schultz 1945
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [US]
+  introduced: []
+  records: 30
+  gbif_key: 2390459
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: iNaturalist photo 158382532
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/158382532/large.jpg
+  page: https://www.inaturalist.org/photos/158382532
+  artist: Cos
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  date: ''
+  caption: iNaturalist photo 158382532
+  width: 500
+  height: 348
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/a7d45e6a-4e23-41cc-b9dd-fd64fcc4ad44/vector.svg
+  png: https://images.phylopic.org/images/a7d45e6a-4e23-41cc-b9dd-fd64fcc4ad44/raster/512x244.png
+  page: https://www.phylopic.org/images/a7d45e6a-4e23-41cc-b9dd-fd64fcc4ad44
+  attribution: Erik Junior
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Conodon nobilis
+  matched: Haemulidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Emmelichthyops Schultz, 1945 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KV9HW
+- kind: encyclopedia
+  text: Wikipedia contributors. “Emmelichthyops”. English Wikipedia, revision 1366834941.
+  url: https://en.wikipedia.org/w/index.php?title=Emmelichthyops&oldid=1366834941
+- kind: database
+  text: GBIF.org — occurrence records of Emmelichthyops per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2390459
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

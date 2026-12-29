@@ -1,0 +1,71 @@
+name: Amamiichthys
+rank: genus
+parent: sparidae
+incertae_sedis: false
+placement_note: ''
+authority: Tanaka & Iwatsuki 2015
+type_species: Amamiichthys matsubarai
+type_species_note: The only valid species.
+summary: A sea bream of the Amami Islands of Japan, described in 2015.
+extant: true
+size:
+  length_m: [0.6, 0.6]
+  note: Greatest length given in the cited Wikipedia revision (standard length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Amamiichthys matsubarai
+  authority: (Akazaki 1962)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-29
+  note: 'Not mapped: GBIF treats it as doubtful.'
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/vector.svg
+  png: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/raster/512x293.png
+  page: https://www.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Archosargus probatocephalus
+  matched: Sparidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Amamiichthys Tanaka & Iwatsuki, 2015 and its accepted living species
+    (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/D5CK2
+- kind: encyclopedia
+  text: Wikipedia contributors. “Amamiichthys”. English Wikipedia, revision 1389899785.
+  url: https://en.wikipedia.org/w/index.php?title=Amamiichthys&oldid=1389899785
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

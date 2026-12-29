@@ -1,0 +1,135 @@
+name: Roncador
+rank: genus
+parent: sciaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Jordan and Gilbert 1880
+type_species: Roncador stearnsii
+type_species_note: The only valid species.
+summary: The spotfin croaker of Californian surf beaches.
+extant: true
+size:
+  length_m: [0.68, 0.68]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 3.6
+  last_ma: 0
+  early_interval: Piacenzian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Roncador stearnsii
+  authority: (Steindachner 1875)
+  first_ma: 3.6
+  last_ma: 0.0117
+  interval: Piacenzian–Late Pleistocene
+  reference: original description
+formations:
+- formation: Palos Verdes Sand
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Pleistocene
+  occurrences: 2
+  ma: [0.0117, 0.129]
+  id: palos-verdes-sand-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Piacenzian
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: unnamed-signal-hill-united-states
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 173
+  gbif_key: 2400437
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Roncador stearnsii La Jolla.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Roncador_stearnsii_La_Jolla.jpg/960px-Roncador_stearnsii_La_Jolla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Roncador_stearnsii_La_Jolla.jpg
+  artist: Donald Davesne
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2022-07-20'
+  caption: Roncador stearnsii La Jolla
+  width: 2048
+  height: 1362
+  review: unreviewed
+- kind: life
+  file: Roncador stearnsii mspc104.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Roncador_stearnsii_mspc104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Roncador_stearnsii_mspc104.jpg
+  artist: Unknown (no author on the Commons page)
+  license: Public domain
+  license_url: ''
+  date: ''
+  caption: Roncador stearnsii mspc104
+  width: 303
+  height: 141
+  review: unreviewed
+- kind: life
+  file: Roncador stearnsii mspc105.gif
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Roncador_stearnsii_mspc105.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Roncador_stearnsii_mspc105.gif
+  artist: Unknown (no author on the Commons page)
+  license: Public domain
+  license_url: ''
+  date: ''
+  caption: Roncador stearnsii mspc105
+  width: 342
+  height: 234
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/e155991b-4dfd-4cd0-9143-1af50934dd5d/vector.svg
+  png: https://images.phylopic.org/images/e155991b-4dfd-4cd0-9143-1af50934dd5d/raster/512x252.png
+  page: https://www.phylopic.org/images/e155991b-4dfd-4cd0-9143-1af50934dd5d
+  attribution: Zsoldos Márton (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Umbra krameri
+  matched: Roncador
+  genus_level: true
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Roncador (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Roncador
+- kind: database
+  text: Catalogue of Life, latest release — Roncador Jordan & Gilbert, 1880 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVQRJ
+- kind: encyclopedia
+  text: Wikipedia contributors. “Spotfin croaker”. English Wikipedia, revision 1354645246.
+  url: https://en.wikipedia.org/w/index.php?title=Spotfin_croaker&oldid=1354645246
+- kind: database
+  text: GBIF.org — occurrence records of Roncador per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2400437
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

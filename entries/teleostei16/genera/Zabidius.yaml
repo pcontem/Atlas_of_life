@@ -1,0 +1,65 @@
+name: Zabidius
+rank: genus
+parent: ephippidae
+incertae_sedis: false
+placement_note: ''
+authority: Whitley 1930
+type_species: Zabidius novemaculeatus
+type_species_note: The only valid species.
+summary: The short-finned batfish of northern Australia and New Guinea.
+extant: true
+size:
+  length_m: [0.45, 0.45]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Zabidius novemaculeatus
+  authority: (McCulloch 1916)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 455
+  gbif_key: 2394330
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Zabidius Whitley, 1930 and its accepted living species (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVXDT
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ninespine batfish”. English Wikipedia, revision 1391883884.
+  url: https://en.wikipedia.org/w/index.php?title=Ninespine_batfish&oldid=1391883884
+- kind: database
+  text: GBIF.org — occurrence records of Zabidius per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2394330
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

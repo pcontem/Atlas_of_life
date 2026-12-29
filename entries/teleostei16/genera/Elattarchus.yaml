@@ -1,0 +1,87 @@
+name: Elattarchus
+rank: genus
+parent: sciaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Jordan & Evermann 1896
+type_species: Elattarchus archidium
+type_species_note: The only valid species.
+summary: The bluestreak drum of the tropical eastern Pacific.
+extant: true
+size:
+  length_m: [0.439, 0.439]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Elattarchus archidium
+  authority: (Jordan & Gilbert 1882)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 3
+  gbif_key: 2400413
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: iNaturalist photo 617601073
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/617601073/large.jpg
+  page: https://www.inaturalist.org/photos/617601073
+  artist: Alberto Alcalá
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: iNaturalist photo 617601073
+  width: 1024
+  height: 588
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5/vector.svg
+  png: https://images.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5/raster/512x272.png
+  page: https://www.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5
+  attribution: Ananth Srinivas
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pogonias cromis
+  matched: Sciaenidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Elattarchus Jordan & Evermann, 1896 and its accepted living species
+    (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KV8NZ
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bluestreak drum”. English Wikipedia, revision 1354753470.
+  url: https://en.wikipedia.org/w/index.php?title=Bluestreak_drum&oldid=1354753470
+- kind: database
+  text: GBIF.org — occurrence records of Elattarchus per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2400413
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

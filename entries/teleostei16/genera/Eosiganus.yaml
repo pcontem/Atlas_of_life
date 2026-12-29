@@ -1,0 +1,78 @@
+name: Eosiganus
+rank: genus
+parent: siganidae
+incertae_sedis: false
+placement_note: ''
+authority: Tyler and Bannikov 1997
+type_species: Eosiganus kumaensis
+type_species_note: The only valid species.
+summary: An extinct rabbitfish from the Middle Eocene and Early Oligocene of the Caucasus.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 41.03
+  last_ma: 27.3
+  early_interval: Bartonian
+  late_interval: Rupelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eosiganus kumaensis
+  authority: Tyler and Bannikov 1997
+  first_ma: 41.03
+  last_ma: 27.3
+  interval: Bartonian–Rupelian
+  reference: original description
+formations:
+- formation: Pshekha Horizon
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: pshekha-horizon-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnodar]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: kuma-horizon-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c8913720-48ac-43cc-8fdb-25c92c0a7d55/vector.svg
+  png: https://images.phylopic.org/images/c8913720-48ac-43cc-8fdb-25c92c0a7d55/raster/512x311.png
+  page: https://www.phylopic.org/images/c8913720-48ac-43cc-8fdb-25c92c0a7d55
+  attribution: Richard J. Harris
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Siganus
+  matched: Siganidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. C. Tyler and A. F. Bannikov. 1997. Relationships of the fossil and recent genera of rabbitfishes (Acanthuroidei:
+    Siganidae). Smithsonian Contributions to Paleobiology 84:1-35'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eosiganus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eosiganus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

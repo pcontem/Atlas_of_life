@@ -1702,3 +1702,11 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Centrarchiformes**: Centrarchoidei (sunfishes, temperate perches, mandarin fishes), Terapontoidei (grunters, sea chubs, nibblers, stripeys) and Cirrhitoidei (hawkfishes, trumpeters). PBDB files most of these families in Perciformes.
 - *Caesioscorpis* (Terapontoidei), *Plioplarchus* and *Oligoplarchus* (Centrarchidae) and *Schuettea* (Acropomatiformes) were harvested with the neighbouring volumes and stand here. *Dinoperca* and *Centrarchops* go to Teleostei XVI.
 - Fossils that no source places in an order of Eupercaria stand directly in it, *incertae sedis*; many are wrasse-like or perch-like fishes of the Eocene of Monte Bolca.
+
+## 2026-12-29 — Teleostei XVI
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Acanthuriformes** hangs from Eupercaria (Teleostei XIV) in the wide sense of recent phylogenies (Near and Thacker 2024): **Lophiiformes** (anglerfishes) and **Tetraodontiformes** (pufferfishes and relatives) are nested inside, together with families long filed in Perciformes, such as snappers, sea breams, grunts, croakers, butterflyfishes and angelfishes. The families hang directly from the order where analyses disagree on the branches between them.
+- **Acanthuroidei** holds Luvaridae, Zanclidae and Acanthuridae.
+- **Lophiiformes**: Antennariidae in the wide sense, with the handfishes and other small families as subfamilies; the deep-sea anglerfishes form Ceratioidei. Families with a single genus have no clade entry (M6): their genera stand directly in Ceratioidei.
+- **Tetraodontiformes**: the Cretaceous Plectocretacicoidei are kept inside the order; *Iraniplectus* stands in it *incertae sedis*.
+- *Xenotolithus* is *incertae sedis* in Sciaenidae. *Dinoperca* and *Centrarchops*, harvested with Teleostei XV, form Dinopercidae here.

@@ -1,0 +1,78 @@
+name: Caucasisciaena
+rank: genus
+parent: sciaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Bannikov et al. 2009
+type_species: Caucasisciaena ignota
+type_species_note: The only valid species.
+summary: An extinct croaker from around the Oligocene–Miocene boundary in the Caucasus.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 33.9
+  last_ma: 5.333
+  early_interval: Oligocene-Miocene
+  late_interval: Miocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Caucasisciaena ignota
+  authority: (Smirnov 1830)
+  first_ma: 33.9
+  last_ma: 5.333
+  interval: Oligocene-Miocene–Miocene
+  reference: original description
+formations:
+- formation: Zuramakent horizon
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Oligocene–Miocene
+  occurrences: 1
+  ma: [5.333, 33.9]
+  id: zuramakent-horizon-russia
+- formation: Sakaraul Horizon
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: sakaraul-horizon-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5/vector.svg
+  png: https://images.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5/raster/512x272.png
+  page: https://www.phylopic.org/images/503e3887-67eb-45d7-a20f-2555b711e7c5
+  attribution: Ananth Srinivas
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pogonias cromis
+  matched: Sciaenidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. F. Bannikov, G. Carnevale, and W. Landini. 2009. A new Early Miocene genus of the family Sciaenidae (Teleostei,
+    Perciformes) from the eastern Paratethys. C. R. Palevol  8:535-544
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Caucasisciaena (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caucasisciaena
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
