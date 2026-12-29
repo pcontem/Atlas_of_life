@@ -5,6 +5,21 @@
 
 
 
+# Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes (2026-12-29)
+
+Done: atlas.yml runs 87, 90 and 93, 76 clade entries, 603 genus drafts, 15 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest
+lengths filled from the harvested text; present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Percomorpha, the root of Teleostei IX, and opens Eupercaria: Teleostei XV and XVI hang from it.
+
+Open:
+- **Aulacocephalus** (for the owner): the living goldribbon soapfish has the same name as the dicynodont entry of the Synapsida volume, and an entry name is unique in the atlas. It has no entry until the owner chooses how to tell homonyms apart. The same happens with the pufferfish *Leiodon* and the mosasaur (Teleostei XVI).
+- **Cryodraco or Pagetodes** (for the owner): the Catalogue of Life uses *Pagetodes*, English Wikipedia *Cryodraco*; the entry is under *Cryodraco*.
+- **Fossils known only from the list of a family article**: Agnevichthys, Palaeopholis, Kerocottus, Paraophiodon, Proeleginops, Mesetaichthys, Eopterois, Hemitripterella and Vixperca have authority and stage but no species, formation or material: read the naming works.
+- **Dinogunellus** is kept apart from Stichaeus as in the Catalog of Fishes; FishBase unites them.
+- Anthias and Caracanthus still list species without an authority year, probably placed in other genera today.
+- Burtinia: PBDB files a fossil palm under the name; the authority of the fish is missing.
+- Names only GBIF gives (Currupiscis, Stigmatonotus, Nannapogon, Schistoperca, Cretaserranus, Edentoliparis, Japonopsychrolutes) are in `data/census/not_written.yaml`.
+- Images were looked at on contact sheets (birds, people, maps, larvae and dishes taken out); drawings of living fishes are filed as `life`: check them in the triage page.
+
 # Teleostei XIII — cichlids, silversides, flyingfishes, killifishes and livebearers (2026-12-28)
 
 Done: atlas.yml runs 83 and 86, 60 clade entries, 555 genus drafts, 17 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest lengths

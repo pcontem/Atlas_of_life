@@ -1,0 +1,75 @@
+name: Bullisichthys
+rank: genus
+parent: serranidae
+incertae_sedis: false
+placement_note: ''
+authority: Rivas 1971
+type_species: Bullisichthys caribbaeus
+type_species_note: The only valid species.
+summary: The pugnose bass, a small deep-reef sea bass of the Caribbean.
+extant: true
+size:
+  length_m: [0.06, 0.06]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Bullisichthys caribbaeus
+  authority: Rivas 1971
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2388804
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6/vector.svg
+  png: https://images.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6/raster/512x209.png
+  page: https://www.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6
+  attribution: John E. Randall (vectorized by Russell Engelman)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Epinephelus malabaricus
+  matched: Serranidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Bullisichthys Rivas, 1971 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KTZWB
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pugnose bass”. English Wikipedia, revision 1354685424.
+  url: https://en.wikipedia.org/w/index.php?title=Pugnose_bass&oldid=1354685424
+- kind: database
+  text: GBIF.org — occurrence records of Bullisichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2388804
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

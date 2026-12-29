@@ -1685,3 +1685,12 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Atheriniformes**: seven families; *Iso*, *Notocheirus*, *Atherion* and *Dentatherina* directly in the order. **Beloniformes**: Hemiramphidae is kept in its usual sense although flyingfishes arose among halfbeaks. The fossils of the PBDB family Cobitopsidae stand in the order *incertae sedis*.
 - **Cyprinodontiformes**: the families hang directly from the order. Procatopodidae, Aphaniidae, Pantanodontidae and Valenciidae are families of their own; *Orestias* and *Pseudorestias* stay in Cyprinodontidae *incertae sedis*, because a family Orestiidae is under discussion. *Aplocheilus* (Cyprinodontidae in PBDB) stands in Aplocheilidae and *Rivulus* in Rivulidae.
 - *Priscacara*, which PBDB files in Cichliformes, is left to the volume of the perch-like fishes.
+
+## 2026-12-29 — Teleostei XIV
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Eupercaria** hangs from Percomorpha (Teleostei IX). Its orders are Perciformes here, Labriformes, Centrarchiformes and Acropomatiformes in Teleostei XV and Acanthuriformes in Teleostei XVI.
+- **Perciformes** has six suborders: Percoidei, Notothenioidei, Scorpaenoidei, Cottoidei, Gasterosteoidei and Zoarcoidei hang from it. The old Scorpaeniformes and Gasterosteiformes are inside.
+- **Serranidae** is split into Serranidae, Epinephelidae, Anthiadidae, Liopropomatidae and Grammistidae, as in the cited revisions. PBDB still files most of their genera in Serranidae.
+- **Scorpaenoidei**: Synanceiidae in the wide sense holds the waspfishes and velvetfishes (Tetraroginae, Aploactininae, Pataecinae and others); Scorpaenidae holds the rockfishes (Sebastinae) and lionfishes (Pteroinae).
+- **Zoarcoidei**: Stichaeidae in the narrow sense; Opisthocentridae, Lumpenidae, Eulophiidae, Cebidichthyidae and Neozoarcidae stand as families of their own.
+- *Trispinax* (extinct Trispinachidae) stands directly in Perciformes and *Vixperca* in Percomorpha, both *incertae sedis*. *Mioplosus* (Percidae in PBDB) moves to Latidae.

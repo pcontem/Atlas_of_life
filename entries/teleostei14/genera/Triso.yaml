@@ -1,0 +1,87 @@
+name: Triso
+rank: genus
+parent: epinephelidae
+incertae_sedis: false
+placement_note: ''
+authority: Randall, Johnson & Lowe 1989
+type_species: Triso dermopterus
+type_species_note: The only valid species.
+summary: The oval grouper, a dark, deep-bodied fish of the western Pacific.
+extant: true
+size:
+  length_m: [0.68, 0.68]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Triso dermopterus
+  authority: (Temminck & Schlegel 1842)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [AU, JP]
+  introduced: []
+  records: 39
+  gbif_key: 2387539
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: TrisoDermopterusMMclennan.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cf/TrisoDermopterusMMclennan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:TrisoDermopterusMMclennan.jpg
+  artist: Mark McLennan
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  date: '2019-12-01'
+  caption: TrisoDermopterusMMclennan
+  width: 1297
+  height: 604
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/vector.svg
+  png: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/raster/512x200.png
+  page: https://www.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sander lucioperca
+  matched: Perciformes
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Triso Randall, Johnson & Lowe, 1989 and its accepted living species
+    (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVX38
+- kind: encyclopedia
+  text: Wikipedia contributors. “Oval grouper”. English Wikipedia, revision 1389094208.
+  url: https://en.wikipedia.org/w/index.php?title=Oval_grouper&oldid=1389094208
+- kind: database
+  text: GBIF.org — occurrence records of Triso per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2387539
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

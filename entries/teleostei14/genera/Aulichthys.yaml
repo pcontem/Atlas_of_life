@@ -1,0 +1,96 @@
+name: Aulichthys
+rank: genus
+parent: aulorhynchidae
+incertae_sedis: false
+placement_note: ''
+authority: Brevoort 1862
+type_species: ''
+type_species_note: ''
+summary: The Asian tubesnout, which lays its eggs inside sea squirts.
+extant: true
+size:
+  length_m: [0.128, 0.128]
+  note: Greatest length given in the cited Wikipedia revision (standard length).
+age:
+  first_ma: 13.82
+  last_ma: 0
+  early_interval: Miocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aulichthys japonicus
+  authority: Brevoort 1862
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aulichthys miocaenicus
+  authority: Nazarkin 2019
+  first_ma: 13.82
+  last_ma: 7.246
+  interval: Miocene
+  reference: ''
+formations:
+- formation: Agnevo
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sakhalin]
+  interval: Serravallian–Tortonian
+  occurrences: 1
+  ma: [7.246, 13.82]
+  id: agnevo-russia
+distribution:
+  summary: ''
+  countries: [JP]
+  introduced: []
+  records: 24
+  gbif_key: 2356482
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b355ce4e-68f1-41d2-ac0e-41b0f9f1cef1/vector.svg
+  png: https://images.phylopic.org/images/b355ce4e-68f1-41d2-ac0e-41b0f9f1cef1/raster/512x74.png
+  page: https://www.phylopic.org/images/b355ce4e-68f1-41d2-ac0e-41b0f9f1cef1
+  attribution: K. M. Cantalice and J. Alvarado-Ortega (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Aulorhynchus flavidus
+  matched: Aulorhynchidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'M. V. Nazarkin. 2019. Tubesnout Aulichthys miocaenicus sp. nov. from the Miocene of Sakhalin Island (Russia):
+    the First Reliable Fossil Record for the Family Aulorhynchidae. Paleontological Journal 53(5):522-529'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aulichthys (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aulichthys
+- kind: database
+  text: Catalogue of Life, latest release — Aulichthys Brevoort, 1862 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KTYYZ
+- kind: encyclopedia
+  text: Wikipedia contributors. “Aulichthys”. English Wikipedia, revision 1355338200.
+  url: https://en.wikipedia.org/w/index.php?title=Aulichthys&oldid=1355338200
+- kind: database
+  text: GBIF.org — occurrence records of Aulichthys per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2356482
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
