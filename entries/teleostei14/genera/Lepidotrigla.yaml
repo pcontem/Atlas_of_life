@@ -9,9 +9,7 @@ type_species_note: ''
 summary: The largest genus of gurnards, small fishes with big scales, most varied around Australia and Asia.
 extant: true
 size:
-  length_m:
-  - 0.3
-  - 0.3
+  length_m: [0.3, 0.3]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 48.07
@@ -401,38 +399,25 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 7
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
   id: boom-clay-belgium
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Emilia-Romagna
-  - Trentino-South Tyrol
+  regions: [Emilia-Romagna, Trentino-South Tyrol]
   interval: Middle Miocene–Middle Pleistocene
   occurrences: 4
-  ma:
-  - 0.129
-  - 15.98
-  id:
-  - unnamed-modenese-italy
-  - unnamed-moncucco-gypsum-quarry-italy
+  ma: [0.129, 15.98]
+  id: [unnamed-modenese-italy, unnamed-moncucco-gypsum-quarry-italy]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Belgium
-  regions:
-  - East Flanders
-  - Flemish Region
-  - Limburg
+  regions: [East Flanders, Flemish Region, Limburg]
   interval: Oligocene–Miocene
   occurrences: 3
-  ma:
-  - 5.333
-  - 33.9
+  ma: [5.333, 33.9]
   id:
   - unnamed-heist-op-den-berg-belgium
   - unnamed-kruibeke-belgium
@@ -444,9 +429,7 @@ formations:
   regions: []
   interval: Aquitanian–Burdigalian
   occurrences: 2
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
   id:
   - unnamed-jean-tic-france
   - unnamed-saubriges-paleocanyon-burdigalian-france
@@ -454,80 +437,47 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony,
+  regions: ['Lower Saxony,']
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
   id: unnamed-osteroden-sand-pit-germany
 - formation: Miyata
   group: ''
-  members:
-  - Sha’ana Tuffaceous Sand
+  members: [Sha’ana Tuffaceous Sand]
   country: Japan
-  regions:
-  - Kanagawa
+  regions: [Kanagawa]
   interval: Middle Pleistocene–Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.774
+  ma: [0.0117, 0.774]
   id: miyata-japan
 - formation: Yokosuka
   group: ''
   members: []
   country: Japan
-  regions:
-  - Kanagawa
+  regions: [Kanagawa]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
   id: yokosuka-japan
 - formation: Cholan
   group: ''
   members: []
   country: Taiwan
-  regions:
-  - Taoyuan
+  regions: [Taoyuan]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
   id: cholan-taiwan
 distribution:
   summary: ''
-  countries:
-  - AU
-  - CI
-  - CM
-  - ES
-  - FR
-  - GA
-  - GH
-  - GN
-  - GQ
-  - GW
-  - HR
-  - IL
-  - IT
-  - JP
-  - LR
-  - NC
-  - NG
-  - NZ
-  - SL
-  - TW
+  countries: [AU, CI, CM, ES, FR, GA, GH, GN, GQ, GW, HR, IL, IT, JP, LR, NC, NG, NZ, SL, TW]
   introduced: []
   records: 18901
   gbif_key: 2336663
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -540,8 +490,8 @@ images:
   file: Arthur Bartholomew - Butterfly Gurnard, Lepidotrigla vanessa - Google Art Project.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Arthur_Bartholomew_-_Butterfly_Gurnard%2C_Lepidotrigla_vanessa_-_Google_Art_Project.jpg/960px-Arthur_Bartholomew_-_Butterfly_Gurnard%2C_Lepidotrigla_vanessa_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Arthur_Bartholomew_-_Butterfly_Gurnard,_Lepidotrigla_vanessa_-_Google_Art_Project.jpg
-  artist: Arthur Bartholomew (1834 - 1909) – Artist (English) Born in Bruton, United Kingdom. Died in Melbourne, Victoria,
-    Australia. Details on Google Art Project
+  artist: Arthur Bartholomew (1834 - 1909) – Artist (English) Born in Bruton, United Kingdom. Died in Melbourne,
+    Victoria, Australia. Details on Google Art Project
   license: Public domain
   license_url: ''
   date: '1887 date '
@@ -652,12 +602,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lepidotrigla (downloaded 2026-12-29).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepidotrigla
 - kind: database
-  text: Catalogue of Life, latest release — Lepidotrigla Günther, 1860 and its accepted living species (downloaded 2026-12-29).
+  text: Catalogue of Life, latest release — Lepidotrigla Günther, 1860 and its accepted living species (downloaded
+    2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KVHNX
 - kind: encyclopedia
   text: Wikipedia contributors. “Lepidotrigla”. English Wikipedia, revision 1354658201.
@@ -671,6 +623,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Rosefishes and sea perches, red bottom fishes of the outer shelves of several oceans.
 extant: true
 size:
-  length_m:
-  - 0.5
-  - 0.5
+  length_m: [0.5, 0.5]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -78,26 +76,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AU
-  - CA
-  - CL
-  - ES
-  - GA
-  - GB
-  - JP
-  - NG
-  - 'NO'
-  - NZ
-  - PT
-  - US
-  - ZA
+  countries: [AU, CA, CL, ES, GA, GB, JP, NG, 'NO', NZ, PT, US, ZA]
   introduced: []
   records: 55917
   gbif_key: 2334461
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -110,8 +95,8 @@ images:
   file: Arthur Bartholomew - Ocean Perch, Helicolenus percoides - Google Art Project.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Arthur_Bartholomew_-_Ocean_Perch%2C_Helicolenus_percoides_-_Google_Art_Project.jpg/960px-Arthur_Bartholomew_-_Ocean_Perch%2C_Helicolenus_percoides_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Arthur_Bartholomew_-_Ocean_Perch,_Helicolenus_percoides_-_Google_Art_Project.jpg
-  artist: Arthur Bartholomew (1834 - 1909) – Artist (English) Born in Bruton, United Kingdom. Died in Melbourne, Victoria,
-    Australia. Details on Google Art Project
+  artist: Arthur Bartholomew (1834 - 1909) – Artist (English) Born in Bruton, United Kingdom. Died in Melbourne,
+    Victoria, Australia. Details on Google Art Project
   license: Public domain
   license_url: ''
   date: '1887 date '
@@ -222,7 +207,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Helicolenus Goode & Bean, 1896 and its accepted living species (downloaded 2026-12-29).
+  text: Catalogue of Life, latest release — Helicolenus Goode & Bean, 1896 and its accepted living species (downloaded
+    2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KVBQL
 - kind: encyclopedia
   text: Wikipedia contributors. “Helicolenus”. English Wikipedia, revision 1354646003.
@@ -236,6 +222,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

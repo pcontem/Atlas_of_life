@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Racehorses or pigfishes, long-snouted, scaleless fishes of cold southern coasts.
 extant: true
 size:
-  length_m:
-  - 0.76
-  - 0.76
+  length_m: [0.76, 0.76]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 0.0117
@@ -60,17 +58,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - CL
-  - NZ
-  - ZA
+  countries: [AR, CL, NZ, ZA]
   introduced: []
   records: 5874
   gbif_key: 2336913
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -194,7 +188,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Congiopodus Perry, 1811 and its accepted living species (downloaded 2026-12-29).
+  text: Catalogue of Life, latest release — Congiopodus Perry, 1811 and its accepted living species (downloaded
+    2026-12-29).
   url: https://www.catalogueoflife.org/data/taxon/KV5WM
 - kind: encyclopedia
   text: Wikipedia contributors. “Congiopodus”. English Wikipedia, revision 1354666049.
@@ -208,6 +203,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

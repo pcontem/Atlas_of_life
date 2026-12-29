@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Pikeperches and walleyes, large freshwater hunters with glassy eyes that see well in dim water.
 extant: true
 size:
-  length_m:
-  - 1.3
-  - 1.3
+  length_m: [1.3, 1.3]
   note: Greatest length given in the cited Wikipedia revision (total length).
 age:
   first_ma: 12.8
@@ -72,9 +70,7 @@ formations:
   - Zaporizhia Oblast
   interval: Late Miocene–Pliocene
   occurrences: 15
-  ma:
-  - 2.58
-  - 11.63
+  ma: [2.58, 11.63]
   id:
   - odessa-limestone-ukraine
   - unnamed-cherevichnoie-lower-ukraine
@@ -88,25 +84,19 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Quebec
+  regions: [Quebec]
   interval: Holocene
   occurrences: 2
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
   id: unnamed-hector-trudel-site-pointe-du-buisson-canada
 - formation: Khapry
   group: ''
   members: []
   country: Russia
-  regions:
-  - Rostovskaya Oblast'
+  regions: [Rostovskaya Oblast']
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
   id: khapry-russia
 - formation: Unnamed unit
   group: ''
@@ -115,71 +105,44 @@ formations:
   regions: []
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
   id: unnamed-harkstead-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Michigan
+  regions: [Michigan]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
   id: unnamed-calwell-farm-united-states
 - formation: Reuver clay
   group: ''
   members: []
   country: Germany
-  regions:
-  - North Rhine-Westphalia
+  regions: [North Rhine-Westphalia]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
   id: reuver-clay-germany
 - formation: Volhyn Beds
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Rivne Oblast
+  regions: [Rivne Oblast]
   interval: Sarmatian
   occurrences: 1
-  ma:
-  - 11.63
-  - 12.8
+  ma: [11.63, 12.8]
   id: volhyn-beds-ukraine
 distribution:
   summary: ''
-  countries:
-  - BE
-  - CA
-  - CH
-  - DE
-  - DK
-  - ES
-  - FI
-  - FR
-  - GB
-  - IT
-  - NL
-  - PL
-  - RU
-  - SE
-  - UA
-  - US
+  countries: [BE, CA, CH, DE, DK, ES, FI, FR, GB, IT, NL, PL, RU, SE, UA, US]
   introduced: []
   records: 175093
   gbif_key: 2382151
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -303,9 +266,9 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: O. Kovalchuk, Y. Tuzyak, L. Gorobets, V. Yanenko, E. Świdnicka, A. Dubikovska, K. Stefaniak, and Z. Barkaszi. 2026.
-    A new Sarmatian (late Middle Miocene) vertebrate assemblage from the periphery of the Forecarpathian Basin. Historical
-    Biology 38(1):279-291
+  text: O. Kovalchuk, Y. Tuzyak, L. Gorobets, V. Yanenko, E. Świdnicka, A. Dubikovska, K. Stefaniak, and Z. Barkaszi.
+    2026. A new Sarmatian (late Middle Miocene) vertebrate assemblage from the periphery of the Forecarpathian Basin.
+    Historical Biology 38(1):279-291
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sander (downloaded 2026-12-29).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sander
@@ -324,6 +287,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []
