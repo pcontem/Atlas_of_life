@@ -1,0 +1,90 @@
+name: Leptomylus
+rank: genus
+parent: chimaeridae
+incertae_sedis: false
+placement_note: ''
+authority: Cope 1869
+type_species: ''
+type_species_note: ''
+summary: Large chimaera of the end of the Cretaceous and the Palaeocene of the eastern United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 61.66
+  early_interval: Maastrichtian
+  late_interval: Late Cretaceous-Paleocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Leptomylus cookii
+  authority: Cope 1870
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Leptomylus densus
+  authority: Cope 1869
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Late Cretaceous-Paleocene
+  reference: ''
+- name: Leptomylus forfex
+  authority: Cope 1875
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: ''
+formations:
+- formation: New Egypt
+  group: Monmouth
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: new-egypt-united-states
+- formation: Hornerstown
+  group: ''
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Late Maastrichtian–Danian
+  occurrences: 1
+  ma: [61.66, 72.2]
+  id: hornerstown-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dc9d9440-d76a-4192-8dcf-6b027ff46506/vector.svg
+  png: https://images.phylopic.org/images/dc9d9440-d76a-4192-8dcf-6b027ff46506/raster/512x169.png
+  page: https://www.phylopic.org/images/dc9d9440-d76a-4192-8dcf-6b027ff46506
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hydrolagus colliei
+  matched: Chimaeridae
+  genus_level: false
+sources:
+- kind: original
+  text: E. D. Cope. 1869. Description of some extinct fishes previously unknown. Proceedings of the Boston Society
+    of Natural History 12:310-317
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Leptomylus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leptomylus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

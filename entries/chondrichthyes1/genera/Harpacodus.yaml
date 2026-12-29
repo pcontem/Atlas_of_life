@@ -1,0 +1,86 @@
+name: Harpacodus
+rank: genus
+parent: petalodontidae
+incertae_sedis: false
+placement_note: ''
+authority: St. John and Worthen 1875
+type_species: ''
+type_species_note: ''
+summary: Petalodont known from teeth of the Early Carboniferous of the United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 346.7
+  last_ma: 330.3
+  early_interval: Visean
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Harpacodus clavatus
+  authority: Davis 1883
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Harpacodus compactus
+  authority: St. John and Worthen 1875
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Harpacodus dentatus
+  authority: Davis 1883
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Harpacodus occidentalis
+  authority: St. John and Worthen 1875
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Ste. Genevieve
+  group: ''
+  members: [Joppa]
+  country: United States
+  regions: [Kentucky]
+  interval: Visean
+  occurrences: 1
+  ma: [330.3, 346.7]
+  id: ste-genevieve-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/vector.svg
+  png: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/raster/512x207.png
+  page: https://www.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32
+  attribution: SeismicShrimp
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Janassa bituminosa
+  matched: Petalodontiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Harpacodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Harpacodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

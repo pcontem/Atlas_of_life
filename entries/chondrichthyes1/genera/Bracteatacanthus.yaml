@@ -1,0 +1,68 @@
+name: Bracteatacanthus
+rank: genus
+parent: ischnacanthidae
+incertae_sedis: false
+placement_note: ''
+authority: Valiukevicius 2004
+type_species: Bracteatacanthus assiduus
+type_species_note: The only valid species.
+summary: Ischnacanthid "acanthodian" with teeth fused to the jaws of the Silurian of Lithuania.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 422.7
+  last_ma: 419.62
+  early_interval: Pridoli
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Bracteatacanthus assiduus
+  authority: Valiukevicius 2004
+  first_ma: 422.7
+  last_ma: 419.62
+  interval: Pridoli
+  reference: original description
+formations:
+- formation: Jura
+  group: Varmia
+  members: [Lasai, Rietavas]
+  country: Lithuania
+  regions: []
+  interval: Pridoli
+  occurrences: 2
+  ma: [419.62, 422.7]
+  id: jura-lithuania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309/vector.svg
+  png: https://images.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309/raster/512x159.png
+  page: https://www.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309
+  attribution: RPDearden
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ischnacanthus gracilis
+  matched: Ischnacanthidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Valiukevicius. 2004. New Wenlock-Pridoli (Silurian) acanthodian fishes from Lithuania. Acta Palaeontologica
+    Polonica 49(1):147-160
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bracteatacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bracteatacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

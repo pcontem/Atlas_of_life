@@ -1,0 +1,67 @@
+name: Arcticacanthus
+rank: genus
+parent: ischnacanthidae
+incertae_sedis: false
+placement_note: ''
+authority: Valiukevicius 2003
+type_species: Arcticacanthus bicostatus
+type_species_note: The only valid species.
+summary: Ischnacanthid "acanthodian" with teeth fused to the jaws of the Early Devonian of Russia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Arcticacanthus bicostatus
+  authority: Valiukevicius 2003
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Pod''emnaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309/vector.svg
+  png: https://images.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309/raster/512x159.png
+  page: https://www.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309
+  attribution: RPDearden
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ischnacanthus gracilis
+  matched: Ischnacanthidae
+  genus_level: false
+sources:
+- kind: original
+  text: Valiukevicius. 2003. Devonian acanthodians from Severnaya Zemlya Archipelago (Russia). Geodiversitas 25:131-204
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Arcticacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Arcticacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

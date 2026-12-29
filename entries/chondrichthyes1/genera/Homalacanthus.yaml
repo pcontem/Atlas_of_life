@@ -1,0 +1,84 @@
+name: Homalacanthus
+rank: genus
+parent: acanthodidae
+incertae_sedis: false
+placement_note: ''
+authority: Russell 1951
+type_species: ''
+type_species_note: ''
+summary: Small Late Devonian acanthodiform, best known from the Escuminac Formation of Canada.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 346.7
+  early_interval: Frasnian
+  late_interval: Tournaisian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Homalacanthus bergi
+  authority: Obruchev 1962
+  first_ma: 368.5
+  last_ma: 346.7
+  interval: Famennian–Tournaisian
+  reference: ''
+- name: Homalacanthus concinnus
+  authority: Russell 1951
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: ''
+formations:
+- formation: Escuminac
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: escuminac-canada
+- formation: Lower Os’kin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarsk Krai]
+  interval: Tournaisian
+  occurrences: 1
+  ma: [346.7, 358.86]
+  id: lower-oskin-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c2d42bf0-4907-4b12-a670-3e89820c45ca/vector.svg
+  png: https://images.phylopic.org/images/c2d42bf0-4907-4b12-a670-3e89820c45ca/raster/512x111.png
+  page: https://www.phylopic.org/images/c2d42bf0-4907-4b12-a670-3e89820c45ca
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Homalacanthus concinnus
+  matched: Homalacanthus
+  genus_level: true
+sources:
+- kind: literature
+  text: G. F. Hanke and M. V. H. Wilson. 2004. New teleostome fishes and acanthodian systematics.  In G. Arratia,
+    M. Wilson, R. Cloutier (eds.), Recent Advances in the Origins and Early Radiation of Vertebrates
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Homalacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homalacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

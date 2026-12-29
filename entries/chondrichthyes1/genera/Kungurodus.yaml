@@ -1,0 +1,92 @@
+name: Kungurodus
+rank: genus
+parent: symmoriiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Symmoriiformes.
+authority: Ivanov 2017
+type_species: Kungurodus obliquus
+type_species_note: The only valid species.
+summary: Early Permian symmoriiform of the Urals known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 266.9
+  early_interval: Asselian
+  late_interval: Roadian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Kungurodus obliquus
+  authority: (Ivanov 2005)
+  first_ma: 298.9
+  last_ma: 274.4
+  interval: Asselian–Kungurian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Bashkortostan, Chelyabinsk, Orenburg]
+  interval: Asselian–Kungurian
+  occurrences: 7
+  ma: [274.4, 298.9]
+  id:
+  - unnamed-chulpan-mesyagutovo-roadcut-near-maloyaz-section-1507-russia
+  - unnamed-nikol-skoe-village-ural-river-section-2018-russia
+  - unnamed-sim-section-962-russia
+  - unnamed-tra-tau-hill-section-1629-russia
+- formation: Cutoff
+  group: ''
+  members: [Williams Ranch]
+  country: United States
+  regions: [Texas]
+  interval: Roadian
+  occurrences: 2
+  ma: [266.9, 274.4]
+  id: cutoff-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: unnamed-aktasty-locality-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/63149e81-d5e2-4983-869d-3b02427082d0/vector.svg
+  png: https://images.phylopic.org/images/63149e81-d5e2-4983-869d-3b02427082d0/raster/512x175.png
+  page: https://www.phylopic.org/images/63149e81-d5e2-4983-869d-3b02427082d0
+  attribution: Mike Coates (drawing) and Richard Dearden (modification)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Akmonistion zangerli
+  matched: Symmoriiformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. O. Ivanov. 2017. Chondrichthyans from the Lower Permian of Mechetlino, south Urals, Russia. Bulletin
+    of Geosciences 91:717-729
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kungurodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kungurodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

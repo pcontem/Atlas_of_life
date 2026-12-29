@@ -1,0 +1,71 @@
+name: Meishanselache
+rank: genus
+parent: elasmobranchii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Elasmobranchii.
+authority: Wang et al. 2007
+type_species: Meishanselache liui
+type_species_note: The only valid species.
+summary: Shark of the very end of the Permian of Meishan, China, known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 254.14
+  last_ma: 251.902
+  early_interval: Changhsingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Meishanselache liui
+  authority: Wang et al. 2007
+  first_ma: 254.14
+  last_ma: 251.902
+  interval: Changhsingian
+  reference: original description
+formations:
+- formation: Changxing
+  group: ''
+  members: [Meishan]
+  country: China
+  regions: [Zhejiang]
+  interval: Changhsingian
+  occurrences: 1
+  ma: [251.902, 254.14]
+  id: changxing-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/vector.svg
+  png: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/raster/512x252.png
+  page: https://www.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diademodus hydei
+  matched: Elasmobranchii
+  genus_level: false
+sources:
+- kind: original
+  text: N. Wang, X. Zhu, F. Jin, and W. Wang. 2007. Chondrichthyan microremains under Permian Triassic Boundary
+    both in Zhejiang and Jiangxi Provinces, China - Fifth report on the fish sequence study near the Permian-Triassic
+    boundary in South China. Vertebrata PalAsiatica 45(1):13-36
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Meishanselache (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Meishanselache
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

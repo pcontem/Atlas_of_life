@@ -5,6 +5,21 @@
 
 
 
+# Chondrichthyes I — acanthodians, chimaeras and Palaeozoic sharks (2026-12-29)
+
+Done: atlas.yml runs 96 and 99, 58 clade entries, 478 genus drafts, 30 excluded names. One-line summaries of about 300 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB record (group, age, countries);
+ages and countries of all summaries were compared with the data by script; every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. The volume opens Chondrichthyes: II and III hang from it.
+
+Open:
+- **Thrinacodus** (for the owner): the Devonian shark has the same name as the living rodent entry of Rodentia II. It has no entry until the owner chooses how to tell homonyms apart (see also *Leiodon*, *Aulacocephalus*); *Thrinacoselache*, now usually included in it, has one.
+- **About 115 names without an age**: old names from Jordan's and Sepkoski's lists (Apodometes, Hoplodus, Mylax, Ochlodus, Pternodus...) with an authority and nothing else. Many are nomina dubia: read the Handbook of Paleoichthyology (Stahl 1999; Ginter, Hampe and Duffin 2010).
+- **Euctenius** is more likely part of an amphibian than a eugeneodont; **Palaeospondylus** stands in Gnathostomata because no study agrees with another.
+- **Psammodontidae and Copodontidae**: the contents follow PBDB; recent work keeps one or two genera in each.
+- **Tomodus** and **Oracanthus** (Carboniferous holocephalans) are free names now but were not in the harvest: ask for them with `extra`. Other names found in the clade articles and missing here: Teslepis, Sodolepis, Solinalepis, Heslerodoides, Hokomata.
+- **Prognathodus** is a holocephalan name in PBDB (a synonym of Myriacanthus) but also a well-known mosasaur without an entry in Lepidosauria I: harvest the mosasaur.
+- **Areyongalepis** waits for the volume of jawless vertebrates.
+- Images were looked at on contact sheets (ferns, a city, a poem, a snail, faunal charts taken out); drawings of living chimaeras are filed as `life`: check them in the triage page.
+
 # Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes (2026-12-29)
 
 Done: atlas.yml runs 89, 92 and 95, 73 clade entries, 591 genus drafts, 23 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest lengths

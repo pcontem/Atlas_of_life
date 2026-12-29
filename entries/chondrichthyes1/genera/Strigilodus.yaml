@@ -1,0 +1,73 @@
+name: Strigilodus
+rank: genus
+parent: janassidae
+incertae_sedis: false
+placement_note: ''
+authority: Hodnett et al. 2023
+type_species: Strigilodus tollesonae
+type_species_note: The only valid species.
+summary: Early Carboniferous petalodont from Mammoth Cave with ridged, scoop-shaped teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 346.7
+  last_ma: 330.3
+  early_interval: Visean
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Strigilodus tollesonae
+  authority: Hodnett et al. 2023
+  first_ma: 346.7
+  last_ma: 330.3
+  interval: Visean
+  reference: original description
+formations:
+- formation: Ste. Genevieve
+  group: ''
+  members: [Joppa]
+  country: United States
+  regions: [Kentucky]
+  interval: Visean
+  occurrences: 1
+  ma: [330.3, 346.7]
+  id: ste-genevieve-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/vector.svg
+  png: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/raster/512x207.png
+  page: https://www.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32
+  attribution: SeismicShrimp
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Janassa bituminosa
+  matched: Janassidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. M. Hodnett, R. Toomey, R. Olson, J. S. Tweet, and V. L. Santucci. 2023. Janassid petalodonts (Chondrichthyes,
+    Petalodontiformes, Janassidae) from the middle Mississippian (Viséan) Ste. Genevieve Formation, Mammoth Cave
+    National Park, Kentucky, USA. Historical Biology 36(9):1783-1792
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Strigilodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Strigilodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Strigilodus”. English Wikipedia, revision 1366396050.
+  url: https://en.wikipedia.org/w/index.php?title=Strigilodus&oldid=1366396050
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

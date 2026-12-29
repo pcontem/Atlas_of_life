@@ -1,0 +1,74 @@
+name: Crassidonta
+rank: genus
+parent: cochliodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Branson 1916
+type_species: ''
+type_species_note: ''
+summary: Permian cochliodont of the western United States with stout crushing plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Crassidonta stuckenbergi
+  authority: Branson 1916
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+- name: Crassidonta subcrenulata
+  authority: Teichert 1943
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+formations:
+- formation: Phosphoria
+  group: ''
+  members: [Meade Peak]
+  country: United States
+  regions: [Wyoming]
+  interval: Roadian
+  occurrences: 2
+  ma: [266.9, 274.4]
+  id: phosphoria-united-states
+- formation: Wandagee
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: wandagee-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E. B. Branson. 1916. The Lower Embar of Wyoming and Its Fauna. The Journal of Geology 24(7):639-664
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Crassidonta (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crassidonta
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

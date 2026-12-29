@@ -1,0 +1,88 @@
+name: Cyrtonodus
+rank: genus
+parent: cochliodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Davis 1884
+type_species: ''
+type_species_note: ''
+summary: Shell-crushing cochliodont known from tooth plates of the Late Carboniferous of Japan and the United Kingdom.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 323.4
+  last_ma: 298.9
+  early_interval: Pennsylvanian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Cyrtonodus brevis
+  authority: Goto and Okura 2004
+  first_ma: 315.2
+  last_ma: 307
+  interval: Moscovian
+  reference: ''
+- name: Cyrtonodus fukujiensis
+  authority: Goto and Okura 2004
+  first_ma: 315.2
+  last_ma: 307
+  interval: Moscovian
+  reference: ''
+- name: Cyrtonodus hornei
+  authority: Woodward 1889
+  first_ma: 323.4
+  last_ma: 298.9
+  interval: Pennsylvanian
+  reference: ''
+- name: Cyrtonodus nishioi
+  authority: Goto and Okura 2004
+  first_ma: 315.2
+  last_ma: 307
+  interval: Moscovian
+  reference: ''
+formations:
+- formation: Ichinotani
+  group: ''
+  members: []
+  country: Japan
+  regions: []
+  interval: Moscovian
+  occurrences: 3
+  ma: [307.0, 315.2]
+  id: ichinotani-japan
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Pennsylvanian
+  occurrences: 2
+  ma: [298.9, 323.4]
+  id:
+  - unnamed-newsham-united-kingdom
+  - unnamed-wensleydale-yorkshire-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: M. Goto and M. Okura. 2004. The chondrichthyan tooth remains from the Carboniferous and Permian of Fukuji,
+    Gifu Prefecture, central Japan. Earth Science (Chikyu Kagaku) 58:215-228
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cyrtonodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyrtonodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
