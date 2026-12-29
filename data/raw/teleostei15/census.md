@@ -1,37 +1,29 @@
 ## Atlas census: teleostei15 — Labridae, Scaridae, Odacidae, Phyllopharyngodontidae, Centrogenyidae, Pinguipedidae, Cheimarrichthyidae, Uranoscopidae, Ammodytidae, Centrarchidae, Elassomatidae, Sinipercidae, Enoplosidae, Percichthyidae, Percaliidae, Terapontidae, Kyphosidae, Girellidae, Microcanthidae, Scorpididae, Oplegnathidae, Kuhliidae, Dichistiidae, Cirrhitidae, Cheilodactylidae, Latridae, Aplodactylidae, Chironemidae, Parascorpididae, Acropomatidae, Synagropidae, Malakichthyidae, Howellidae, Epigonidae, Lateolabracidae, Polyprionidae, Stereolepididae, Pempheridae, Glaucosomatidae, Bathyclupeidae, Champsodontidae, Creediidae, Hemerocoetidae, Leptoscopidae, Pentacerotidae, Ostracoberycidae, Banjosidae, Dinopercidae, Symphysanodontidae (2026-12-28)
 
-**734 valid genera** (147 extinct, 587 living; 0 already have an entry), 9 doubtful, 455 rejected, 34 left to other volumes.
+**644 valid genera** (123 extinct, 521 living; 0 already have an entry), 1 doubtful, 445 rejected, 8 left to other volumes.
 
-- Sources: PBDB 366 valid + 0 invalid names; GBIF 697 names (251 accepted); Catalogue of Life 546 living genera; Wikipedia 244 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 144, Wikipedia 28, COL 254.
-- PBDB base: `Labriformes,Centrarchiformes,Acropomatiformes,Pempheriformes,Trachiniformes,Labridae,Scaridae,Odacidae,Phyllopharyngodontidae,Centrogenyidae,Pinguipedidae,Cheimarrichthyidae,Uranoscopidae,Ammodytidae,Centrarchidae,Elassomatidae,Sinipercidae,Enoplosidae,Percichthyidae,Percaliidae,Terapontidae,Kyphosidae,Girellidae,Microcanthidae,Scorpididae,Oplegnathidae,Kuhliidae,Dichistiidae,Cirrhitidae,Cheilodactylidae,Latridae,Aplodactylidae,Chironemidae,Parascorpididae,Acropomatidae,Synagropidae,Malakichthyidae,Howellidae,Epigonidae,Lateolabracidae,Polyprionidae,Stereolepididae,Pempheridae,Glaucosomatidae,Bathyclupeidae,Champsodontidae,Creediidae,Hemerocoetidae,Leptoscopidae,Pentacerotidae,Ostracoberycidae,Banjosidae,Dinopercidae,Symphysanodontidae,Perciformes`; COL bases: Labridae, Scaridae, Odacidae, Acropomatidae, Agonidae, Ammodytidae, Anoplopomatidae, Aplodactylidae, Aulorhynchidae, Banjosidae, Bathyclupeidae, Bathymasteridae, Bembropidae, Bovichtidae, Branchiostegidae, Brotulidae, Callipterygidae, Centrarchidae, Centrogenyidae, Champsodontidae, Chandidae, Cheilodactylidae, Cheimarrichthyidae, Chilodipteridae, Chironemidae, Cirrhitidae, Cottidae, Creediidae, Cryptacanthodidae, Dichistiidae, Dinopercidae, Elassomatidae, Eleginopsidae, Enoplosidae, Eocottidae, Epigonidae, Gasterosteidae, Girellidae, Glaucosomatidae, Harpagiferidae, Hemerocoetidae, Hexagrammidae, Howellidae, Kuhliidae, Kyphosidae, Lateolabracidae, Latidae, Latridae, Leptoscopidae, Liparidae, Maenidae, Malakichthyidae, Microcanthidae, Neozoarcidae, Oplegnathidae, Ostracoberycidae, Parascorpididae, Pempheridae, Pentacerotidae, Percichthyidae, Percidae, Pinguipedidae, Platycephalidae, Polyprionidae, Pomadasyidae, Propercarinidae, Pseudopriacanthidae, Psychrolutidae, Robertanniidae, Scorpididae, Serranidae, Sinipercidae, Sparidae, Symphysanodontidae, Terapontidae, Thalasseloetridae, Tortonesiidae, Trachinidae, Trichodontidae, Trispinachidae, Uranoscopidae, Zaproridae, Zoarcidae, Synagropidae, Stereolepididae.
+- Sources: PBDB 209 valid + 0 invalid names; GBIF 697 names (251 accepted); Catalogue of Life 506 living genera; Wikipedia 244 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 75, Wikipedia 35, COL 268.
+- PBDB base: `Labriformes,Centrarchiformes,Acropomatiformes,Pempheriformes,Trachiniformes,Labridae,Scaridae,Odacidae,Phyllopharyngodontidae,Centrogenyidae,Pinguipedidae,Cheimarrichthyidae,Uranoscopidae,Ammodytidae,Centrarchidae,Elassomatidae,Sinipercidae,Enoplosidae,Percichthyidae,Percaliidae,Terapontidae,Kyphosidae,Girellidae,Microcanthidae,Scorpididae,Oplegnathidae,Kuhliidae,Dichistiidae,Cirrhitidae,Cheilodactylidae,Latridae,Aplodactylidae,Chironemidae,Parascorpididae,Acropomatidae,Synagropidae,Malakichthyidae,Howellidae,Epigonidae,Lateolabracidae,Polyprionidae,Stereolepididae,Pempheridae,Glaucosomatidae,Bathyclupeidae,Champsodontidae,Creediidae,Hemerocoetidae,Leptoscopidae,Pentacerotidae,Ostracoberycidae,Banjosidae,Dinopercidae,Symphysanodontidae,Acanthonotus,Amphiperca,Apolectus,Avitolabrax,Bassanichthys,Bilinia,Blotichthys,Bradyurus,Callipteryx,Callyodon,Dapaloides,Eocottus,Eoserranus,Frigoichthys,Frippia,Gillidia,Hendrixella,Hepthocara,Hypacanthus,Jimtylerius,Latellopsis,Latilus,Lonchistium,Maccullochella,Maena,Malacopygaeus,Matarchia,Merriamina,Montepostalia,Odonteobolca,Oliganodon,Oligoserranoides,Palaeoperca,Parapelates,Paraplatax,Parapygaeus,Pararhenanoperca,Pavarottia,Pelates,Percalates,Phosphichthys,Plagioholocentrus,Platylates,Portentosoceros,Praegaleagra,Priacanthopsis,Propygidium,Pseudopriacanthus,Quasicichla,Quasinectes,Rhenanoperca,Robertannia,Scombrosphyraena,Semlikiichthys,Smaris,Smerdis,Sorbinia,Sphyraenops,Squamibolcoides,Synagrops,Tetrapterus,Tortonesia,Tungtingichthys,Veronabrax,Voltamulloides,Wangia,Trispinachidae`; COL bases: Labridae, Scaridae, Odacidae, Acropomatidae, Ammodytidae, Aplodactylidae, Banjosidae, Bathyclupeidae, Branchiostegidae, Brotulidae, Callipterygidae, Centrarchidae, Centrogenyidae, Champsodontidae, Cheilodactylidae, Cheimarrichthyidae, Chilodipteridae, Chironemidae, Cirrhitidae, Creediidae, Dichistiidae, Dinopercidae, Dolichopodidae, Elassomatidae, Enoplosidae, Eocottidae, Epigonidae, Girellidae, Glaucosomatidae, Hemerocoetidae, Howellidae, Kuhliidae, Kyphosidae, Lateolabracidae, Latridae, Leptoscopidae, Maenidae, Malakichthyidae, Microcanthidae, Oplegnathidae, Ostracoberycidae, Parascorpididae, Pempheridae, Percichthyidae, Pinguipedidae, Polyprionidae, Pseudopriacanthidae, Robertanniidae, Scorpididae, Sinipercidae, Symphysanodontidae, Terapontidae, Tortonesiidae, Trachinidae, Trispinachidae, Uranoscopidae, Synagropidae, Stereolepididae, Pentacerotidae.
 - **GBIF has no backbone taxon named** Phyllopharyngodontidae, Percaliidae, Stereolepididae, Pentacerotidae (give its families or orders as clades).
-- Wikipedia categories not found: Category:Phyllopharyngodontidae, Category:Centrogenyidae, Category:Cheimarrichthyidae, Category:Elassomatidae, Category:Enoplosidae, Category:Percaliidae, Category:Microcanthidae, Category:Scorpididae, Category:Stereolepididae, Category:Champsodontidae, Category:Ostracoberycidae, Category:Symphysanodontidae, Category:Pempheriformes, Category:Uranoscopiformes, Category:Trichonotidae, Category:Wrasse, Category:Wrasses, Category:Scarinae, Category:Cheilininae, Category:Corinae, Category:Julidinae, Category:Hypsigenyinae, Category:Parrotfish, Category:Sunfishes, Category:Sparisomatinae, Category:Stargazers, Category:Sand lances, Category:Cirrhitoidei, Category:Temperate perches, Category:Prehistoric perciformes.
+- Wikipedia categories not found: Category:Phyllopharyngodontidae, Category:Centrogenyidae, Category:Cheimarrichthyidae, Category:Elassomatidae, Category:Enoplosidae, Category:Percaliidae, Category:Microcanthidae, Category:Scorpididae, Category:Parascorpididae, Category:Stereolepididae, Category:Champsodontidae, Category:Ostracoberycidae, Category:Symphysanodontidae, Category:Pempheriformes, Category:Uranoscopiformes, Category:Trichonotidae, Category:Wrasse, Category:Wrasses, Category:Scarinae, Category:Cheilininae, Category:Corinae, Category:Julidinae, Category:Hypsigenyinae, Category:Parrotfish, Category:Sunfishes, Category:Sparisomatinae, Category:Stargazers, Category:Sand lances, Category:Cirrhitoidei, Category:Temperate perches.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
 - *Callyodon* (pbdb): GBIF: doubtful
 - *Cirrhitoidea* (col): GBIF: doubtful
-- *Crenidens* (col): PBDB: objective synonym of
 - *Crenilabrus* (pbdb): GBIF: synonym of Symphodus Rafinesque, 1810
+- *Hermosilla* (owner): GBIF: doubtful
 - *Moronopsis* (col): GBIF: doubtful
 - *Mugiloides* (col): GBIF: doubtful
 - *Percalates* (pbdb, wikipedia): GBIF: synonym of Macquaria Cuvier, 1830
 - *Priacanthopsis* (pbdb): GBIF: synonym of Pempheris Cuvier, 1829
-- *Pseudoscarus* (pbdb): GBIF: synonym of Chlorurus Swainson, 1839
 - *Scombrosphyraena* (pbdb): GBIF: synonym of Sphyraenops Gill, 1860
+- *Sectator* (owner): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
-- *Apogonops* Ogilby, 1896 (Acropomatidae)
-- *Brinkmannella* Parr, 1933 (Epigonidae)
 - *Caesiosoma* Bleeker, 1876 (Kyphosidae)
-- *Conniella* Allen, 1983 (Labridae)
-- *Cypselichthys* Steindachner & Döderlein, 1883 (Kyphosidae)
-- *Edelia* Castelnau, 1873 (Percichthyidae)
-- *Olisthops* Richardson, 1850 (Odacidae)
-- *Parajulis* Bleeker, 1865 (Labridae)
-- *Sagittalarva* Victor, 2013 (Labridae)
 
 ### Rejected
 
@@ -41,8 +33,8 @@
 | *Acanthocirrhitus* | GBIF: doubtful |
 | *Acantholatris* | GBIF: synonym of Nemadactylus Richardson, 1839 |
 | *Acarauna* | GBIF: synonym of Gomphosus Lacepède, 1801 |
+| *Acropomatinarum* | not_written.yaml: not a genus |
 | *Actenolepis* | GBIF: synonym of Siniperca Gill, 1862 |
-| *Agonopsis* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Allotis* | GBIF: synonym of Lepomis Rafinesque, 1819 |
 | *Amblycirrhites* | GBIF: synonym of Amblycirrhitus Gill, 1862 |
 | *Amblyoplites* | GBIF: synonym of Ambloplites Rafinesque, 1820 |
@@ -102,7 +94,6 @@
 | *Chaerojulis* | GBIF: synonym of Halichoeres Rüppell, 1835 |
 | *Chaerops* | GBIF: synonym of Choerodon Bleeker, 1847 |
 | *Chaeropsodes* | GBIF: synonym of Bodianus Bloch, 1790 |
-| *Chandidarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Cheilenus* | GBIF: synonym of Cheilinus Lacepède, 1801 |
 | *Cheilinoides* | GBIF: synonym of Cirrhilabrus Temminck & Schlegel, 1845 |
 | *Cheiliopsis* | GBIF: synonym of Bodianus Bloch, 1790 |
@@ -121,7 +112,6 @@
 | *Chloricthys* | GBIF: synonym of Thalassoma Swainson, 1839 |
 | *Chlorogaster* | GBIF: doubtful |
 | *Chlororus* | GBIF: synonym of Chlorurus Swainson, 1839 |
-| *Choerodon* | excluded.yaml: junior synonym |
 | *Choerodonoides* | GBIF: synonym of Choerodon Bleeker, 1847 |
 | *Choerojulis* | GBIF: synonym of Halichoeres Rüppell, 1835 |
 | *Choerops* | GBIF: synonym of Choerodon Bleeker, 1847 |
@@ -149,9 +139,8 @@
 | *Corycus* | GBIF: synonym of Symphodus Rafinesque, 1810 |
 | *Cossyphodes* | GBIF: synonym of Choerodon Bleeker, 1847 |
 | *Cossyphus* | GBIF: synonym of Bodianus Bloch, 1790 |
-| *Cottidarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Cottunculus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Crapatulus* | GBIF: synonym of Crapatalus Günther, 1861 |
+| *Crappie* | not_written.yaml: not a genus |
 | *Craptalus* | GBIF: synonym of Crapatalus Günther, 1861 |
 | *Crassilabris* | GBIF: doubtful |
 | *Crassilabrus* | GBIF: synonym of Cheilinus Lacepède, 1801 |
@@ -204,6 +193,7 @@
 | *Evistius* | GBIF: synonym of Latridopsis Gill, 1862 |
 | *Execestides* | GBIF: synonym of Xenocephalus Kaup, 1858 |
 | *Fissilabrus* | GBIF: synonym of Labroides Bleeker, 1851 |
+| *Flagtail* | not_written.yaml: not a genus |
 | *Fowlerella* | GBIF: synonym of Labroides Bleeker, 1851 |
 | *Galeagra* | GBIF: synonym of Howella Ogilby, 1899 |
 | *Girellichthys* | GBIF: synonym of Girella Gray, 1835 |
@@ -232,7 +222,6 @@
 | *Halichores* | GBIF: synonym of Halichoeres Rüppell, 1835 |
 | *Halicores* | GBIF: synonym of Halichoeres Rüppell, 1835 |
 | *Halinanodes* | GBIF: synonym of Halichoeres Rüppell, 1835 |
-| *Haliophis* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Hamigymnus* | GBIF: synonym of Hemigymnus Günther, 1861 |
 | *Haplodactylus* | GBIF: synonym of Aplodactylus Valenciennes, 1832 |
 | *Harpe* | GBIF: synonym of Bodianus Bloch, 1790 |
@@ -251,7 +240,6 @@
 | *Hemiulis* | GBIF: synonym of Halichoeres Rüppell, 1835 |
 | *Hemiulus* | GBIF: synonym of Halichoeres Rüppell, 1835 |
 | *Herklotsina* | GBIF: synonym of Bleekeria Günther, 1862 |
-| *Hermosilla* | GBIF: doubtful |
 | *Herops* | GBIF: synonym of Kuhlia Gill, 1861 |
 | *Heterochoerops* | GBIF: synonym of Achoerodus Gill, 1863 |
 | *Hiatula* | GBIF: synonym of Tautoga Mitchill, 1814 |
@@ -287,7 +275,6 @@
 | *Kiphosus* | GBIF: synonym of Kyphosus Lacepède, 1801 |
 | *Kochia* | GBIF: doubtful |
 | *Kuhila* | GBIF: synonym of Kuhlia Gill, 1861 |
-| *Kuhlia* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Kyphosida* | GBIF: synonym of Kyphosus Lacepède, 1801 |
 | *Kyphosis* | GBIF: synonym of Kyphosus Lacepède, 1801 |
 | *Labracoglossus* | GBIF: synonym of Labracoglossa Peters, 1866 |
@@ -311,7 +298,6 @@
 | *Liopempheris* | GBIF: synonym of Pempheris Cuvier, 1829 |
 | *Loro* | GBIF: synonym of Scarus Forsskål, 1775 |
 | *Lunolabrus* | GBIF: synonym of Pseudolabrus Bleeker, 1862 |
-| *Lycodopsis* | PBDB: objective synonym of |
 | *Macrochoerodon* | GBIF: synonym of Choerodon Bleeker, 1847 |
 | *Macrophartyngodon* | GBIF: synonym of Macropharyngodon Bleeker, 1862 |
 | *Madigania* | GBIF: synonym of Leiopotherapon Fowler, 1931 |
@@ -319,7 +305,6 @@
 | *Malacopterus* | GBIF: synonym of Malapterus Valenciennes, 1839 |
 | *Malanichthys* | GBIF: synonym of Girella Gray, 1835 |
 | *Margaritodon* | GBIF: synonym of Scarus Forsskål, 1775 |
-| *Marsis* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Marzapannus* | GBIF: synonym of Lappanella Jordan, 1890 |
 | *Marzapanus* | GBIF: synonym of Lappanella Jordan, 1890 |
 | *Melambaphes* | GBIF: synonym of Girella Gray, 1835 |
@@ -330,7 +315,6 @@
 | *Mesopristis* | GBIF: synonym of Mesopristes Bleeker, 1873 |
 | *Microperca* | GBIF: synonym of Nannoperca Günther, 1861 |
 | *Micropodus* | GBIF: synonym of Cheilio Lacepède, 1802 |
-| *Micropterus* | excluded.yaml: junior synonym |
 | *Micropus* | GBIF: doubtful |
 | *Murraya* | GBIF: synonym of Macquaria Cuvier, 1830 |
 | *Murrayia* | GBIF: synonym of Macquaria Cuvier, 1830 |
@@ -354,6 +338,7 @@
 | *Olistherops* | GBIF: synonym of Odax Valenciennes, 1840 |
 | *Oplectognathus* | GBIF: synonym of Oplegnathus Richardson, 1840 |
 | *Opleganthus* | GBIF: synonym of Oplegnathus Richardson, 1840 |
+| *Opthalmolepis* | not_written.yaml: misspelling |
 | *Ostracoberx* | GBIF: synonym of Ostracoberyx Fowler, 1934 |
 | *Osurus* | GBIF: doubtful |
 | *Oxycirrhitus* | GBIF: synonym of Oxycirrhites Bleeker, 1857 |
@@ -378,7 +363,6 @@
 | *Pemphperis* | GBIF: synonym of Pempheris Cuvier, 1829 |
 | *Peneverreo* | GBIF: synonym of Bodianus Bloch, 1790 |
 | *Percalabrax* | GBIF: synonym of Lateolabrax Bleeker, 1855 |
-| *Percoideorum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Petronason* | GBIF: synonym of Scarus Forsskål, 1775 |
 | *Pimelepterus* | GBIF: synonym of Kyphosus Lacepède, 1801 |
 | *Pimelipterus* | GBIF: synonym of Kyphosus Lacepède, 1801 |
@@ -412,9 +396,9 @@
 | *Pseudojudoides* | GBIF: synonym of Pseudojuloides Fowler, 1949 |
 | *Pseudojulis* | GBIF: synonym of Halichoeres Rüppell, 1835 |
 | *Pseudojulops* | GBIF: synonym of Thalassoma Swainson, 1839 |
-| *Pseudolates* | PBDB: replaced by Prolates |
 | *Pseudolepidaplois* | GBIF: synonym of Bodianus Bloch, 1790 |
 | *Pseudoscaris* | GBIF: synonym of Chlorurus Swainson, 1839 |
+| *Pseudoscarus* | GBIF: synonym of Chlorurus Swainson, 1839 |
 | *Psilocranium* | GBIF: synonym of Dactylophora De Vis, 1883 |
 | *Pterapon* | GBIF: synonym of Terapon Cuvier, 1816 |
 | *Pterogogus* | GBIF: synonym of Pteragogus Peters, 1855 |
@@ -427,7 +411,6 @@
 | *Rhytejulis* | GBIF: synonym of Stethojulis Günther, 1861 |
 | *Ronchifex* | GBIF: synonym of Bodianus Bloch, 1790 |
 | *Sacrus* | GBIF: synonym of Scarus Forsskål, 1775 |
-| *Saldenioichthys* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Satsuma* | GBIF: synonym of Malakichthys Döderlein, 1883 |
 | *Scaradon* | GBIF: synonym of Oplegnathus Richardson, 1840 |
 | *Scarichthys* | GBIF: synonym of Leptoscarus Swainson, 1839 |
@@ -437,10 +420,19 @@
 | *Scarodon* | GBIF: doubtful |
 | *Scarops* | GBIF: synonym of Scarus Forsskål, 1775 |
 | *Scarostoma* | GBIF: synonym of Oplegnathus Richardson, 1840 |
+| *Scepterias* | GBIF: synonym of Epigonus Rafinesque, 1810 |
+| *Sciaenoides* | GBIF: synonym of Nemadactylus Richardson, 1839 |
+| *Sclerotis* | GBIF: synonym of Lepomis Rafinesque, 1819 |
+| *Segutilum* | GBIF: synonym of Kyphosus Lacepède, 1801 |
+| *Semachlorella* | GBIF: synonym of Novaculichthys Bleeker, 1862 |
+| *Semicosyphus* | GBIF: synonym of Semicossyphus Günther, 1861 |
+| *Sheardichthys* | GBIF: synonym of Siphonognathus Richardson, 1858; Wikipedia redirects to Hypsigenyinae |
+| *Sparidosoma* | GBIF: synonym of Sparisoma Swainson, 1839 |
+| *Stehojulis* | not_written.yaml: misspelling |
 
 ### Left to the volume that already has them
 
-*Alepes* (teleostei11), *Apogonoides* (teleostei9), *Aramichthys* (teleostei10), *Archeria* (tetrapoda1), *Brotula* (teleostei9), *Chaeturichthys* (teleostei9), *Chanda* (teleostei12), *Coryphopterus* (teleostei9), *Cubariomma* (teleostei10), *Cyclopoma* (teleostei11), *Eclipes* (teleostei8), *Egertonia* (teleostei1), *Eolamprogrammus* (teleostei9), *Eolates* (teleostei11), *Epinnula* (teleostei10), *Grahamichthys* (teleostei9), *Hyperprosopon* (teleostei12), *Hypopterus* (teleostei11), *Kipalaichthys* (teleostei1), *Landanichthys* (teleostei10), *Lates* (teleostei11), *Neanis* (aves4), *Phacodus* (actinopterygii2), *Phanerodon* (teleostei12), *Platychoerops* (euarchonta), *Propercarina* (teleostei10), *Psammoperca* (teleostei11), *Psenes* (teleostei10), *Pusa* (carnivora), *Rexea* (teleostei10), *Scomberoides* (teleostei11), *Selar* (teleostei11), *Thalasseleotris* (teleostei9), *Thyrsitocephalus* (teleostei10)
+*Archeria* (tetrapoda1), *Brotula* (teleostei9), *Cyclopoma* (teleostei11), *Egertonia* (teleostei1), *Kipalaichthys* (teleostei1), *Neanis* (aves4), *Platychoerops* (euarchonta), *Pusa* (carnivora)
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 
