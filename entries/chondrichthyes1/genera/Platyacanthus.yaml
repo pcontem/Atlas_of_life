@@ -1,0 +1,115 @@
+name: Platyacanthus
+rank: genus
+parent: xenacanthidae
+incertae_sedis: false
+placement_note: ''
+authority: Fritsch 1889
+type_species: Platyacanthus americanus
+type_species_note: The only valid species.
+summary: Early Permian xenacanth of Texas known from flattened spines.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 283.3
+  early_interval: Asselian
+  late_interval: Artinskian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Platyacanthus americanus
+  authority: (Hussakof 1911)
+  first_ma: 298.9
+  last_ma: 283.3
+  interval: Asselian–Artinskian
+  reference: original description
+formations:
+- formation: Belle Plains
+  group: Wichita
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Artinskian
+  occurrences: 2
+  ma: [283.3, 290.1]
+  id: belle-plains-united-states
+- formation: Moran
+  group: Wichita
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: moran-united-states
+- formation: Archer City
+  group: Wichita
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: archer-city-united-states
+- formation: Unnamed unit
+  group: Wichita
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: wichita-group-united-states
+- formation: Garber
+  group: ''
+  members: []
+  country: United States
+  regions: [Oklahoma]
+  interval: Permian
+  occurrences: 1
+  ma: [251.902, 298.9]
+  id: garber-united-states
+- formation: Garber Sandstone
+  group: Sumner
+  members: []
+  country: United States
+  regions: [Oklahoma]
+  interval: Permian
+  occurrences: 1
+  ma: [251.902, 298.9]
+  id: garber-sandstone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0e722648-1700-4abb-9b8f-a48a7a54aee8/vector.svg
+  png: https://images.phylopic.org/images/0e722648-1700-4abb-9b8f-a48a7a54aee8/raster/512x228.png
+  page: https://www.phylopic.org/images/0e722648-1700-4abb-9b8f-a48a7a54aee8
+  attribution: Gasmasque
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Xenacanthus decheni
+  matched: Xenacanthidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'R. Zangerl. 1981. Chondrichthyes I: Paleozoic Elasmobranchii.  In H.P. Schultze (ed.), Handbook of Paleoichthyology
+    3a'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Platyacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platyacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

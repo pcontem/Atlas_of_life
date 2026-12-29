@@ -1,0 +1,72 @@
+name: Canadodus
+rank: genus
+parent: chimaeridae
+incertae_sedis: false
+placement_note: ''
+authority: Popov et al. 2020
+type_species: Canadodus suntoki
+type_species_note: The only valid species.
+summary: Oligocene chimaera of Vancouver Island, Canada, known from tooth plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Canadodus suntoki
+  authority: Popov et al. 2020
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Sooke
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: sooke-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dc9d9440-d76a-4192-8dcf-6b027ff46506/vector.svg
+  png: https://images.phylopic.org/images/dc9d9440-d76a-4192-8dcf-6b027ff46506/raster/512x169.png
+  page: https://www.phylopic.org/images/dc9d9440-d76a-4192-8dcf-6b027ff46506
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hydrolagus colliei
+  matched: Chimaeridae
+  genus_level: false
+sources:
+- kind: original
+  text: E. V. Popov, M. J. Johns, and S. Suntok. 2020. A new genus of chimaerid fish (Holocephali, Chimaeridae)
+    from the upper Oligocene Sooke Formation of British Columbia, Canada. Journal of Vertebrate Paleontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Canadodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Canadodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Canadodus”. English Wikipedia, revision 1371820657.
+  url: https://en.wikipedia.org/w/index.php?title=Canadodus&oldid=1371820657
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

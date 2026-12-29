@@ -1,0 +1,99 @@
+name: Culmacanthus
+rank: genus
+parent: diplacanthiformes
+incertae_sedis: false
+placement_note: ''
+authority: Long 1983
+type_species: ''
+type_species_note: ''
+summary: Deep-bodied Devonian diplacanthiform of Australia and Antarctica with large cheek plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 382.31
+  early_interval: Early Devonian-Middle Devonian
+  late_interval: Givetian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Culmacanthus antarctica
+  authority: Young 1989
+  first_ma: 410.62
+  last_ma: 382.31
+  interval: Early Devonian-Middle Devonian
+  reference: ''
+- name: Culmacanthus pambulensis
+  authority: Young 1989
+  first_ma: 387.95
+  last_ma: 383.4
+  interval: Givetian
+  reference: ''
+- name: Culmacanthus stewarti
+  authority: Long 1983
+  first_ma: 383.4
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+formations:
+- formation: Bindaree
+  group: Wellington Volcanic
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: bindaree-australia
+- formation: Aztec Siltstone
+  group: ''
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Emsian–Givetian
+  occurrences: 1
+  ma: [382.31, 410.62]
+  id: aztec-siltstone-antarctica
+- formation: Boyd Volcanic Complex
+  group: ''
+  members: [Facies 3]
+  country: Australia
+  regions: [New South Wales]
+  interval: Early Givetian–Middle Givetian
+  occurrences: 1
+  ma: [383.4, 387.95]
+  id: boyd-volcanic-complex-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Diplacanthiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. Long. 1983. A new diplacanthoid acanthodian from the Late Devonian of Victoria, Australia. Memoirs of
+    the Association of Australasian Palaeontologists 5(12):51-65
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Culmacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Culmacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

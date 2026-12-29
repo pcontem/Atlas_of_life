@@ -1,0 +1,84 @@
+name: Nodacosta
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Acanthodii.
+authority: Gross 1940
+type_species: ''
+type_species_note: ''
+summary: Little-known stem chondrichthyan of the Early Devonian to Middle Devonian of Latvia and Estonia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 382.31
+  early_interval: Emsian
+  late_interval: Givetian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Nodacosta gemuendensis
+  authority: Gross 1933
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Nodacosta pauli
+  authority: Gross 1940
+  first_ma: 383.4
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+formations:
+- formation: Gauja
+  group: ''
+  members: [' Lode']
+  country: Latvia
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: gauja-latvia
+- formation: Aruküla
+  group: ''
+  members: [Kureküla]
+  country: Estonia
+  regions: []
+  interval: Early Givetian
+  occurrences: 1
+  ma: [385.9, 387.95]
+  id: arukula-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Acanthodii
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nodacosta (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nodacosta
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

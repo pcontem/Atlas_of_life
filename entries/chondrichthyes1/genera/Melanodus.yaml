@@ -1,0 +1,60 @@
+name: Melanodus
+rank: genus
+parent: copodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Darras et al. 2008
+type_species: Melanodus loonesi
+type_species_note: The only valid species.
+summary: Middle Devonian holocephalan of northern France, among the oldest of its group.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Melanodus loonesi
+  authority: Darras et al. 2008
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Blacourt
+  group: ''
+  members: [Couderousse]
+  country: France
+  regions: [Nord-Pas-de-Calais]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: blacourt-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Darras, C. Derycke, A. Blieck, and D. Vachard. 2008. The oldest holocephalan (Chondrichthyes) from the
+    Middle Devonian of the Boulonnais (Pas-de-Calais, France). 7(5):297-304
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Melanodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Melanodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

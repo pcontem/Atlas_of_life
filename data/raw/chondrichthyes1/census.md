@@ -1,11 +1,10 @@
-## Atlas census: chondrichthyes1 — Acanthodii, Holocephali, Elasmobranchii, Chondrichthyes minus Neoselachii, Hybodontiformes, Carcharhiniformes, Lamniformes, Orectolobiformes, Heterodontiformes, Hexanchiformes, Squaliformes, Squatiniformes, Pristiophoriformes, Echinorhiniformes, Synechodontiformes, Rajiformes, Myliobatiformes, Torpediniformes, Rhinopristiformes, Pristiformes, Pristidae (2026-12-29)
+## Atlas census: chondrichthyes1 — Holocephali, Elasmobranchii minus Hybodontiformes, Carcharhiniformes, Lamniformes, Orectolobiformes, Heterodontiformes, Hexanchiformes, Squaliformes, Squatiniformes, Pristiophoriformes, Rajiformes, Myliobatiformes, Torpediniformes, Rhinopristiformes (2026-12-29)
 
-**900 valid genera** (845 extinct, 55 living; 0 already have an entry), 36 doubtful, 172 rejected, 9 left to other volumes.
+**906 valid genera** (850 extinct, 56 living; 0 already have an entry), 36 doubtful, 166 rejected, 9 left to other volumes.
 
 - Sources: PBDB 815 valid + 6 invalid names; GBIF 394 names (256 accepted); Catalogue of Life 6 living genera; Wikipedia 427 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 376, Wikipedia 174, COL 0.
+- Valid through one source only: PBDB 377, Wikipedia 175, COL 0.
 - PBDB base: `Chondrichthyes^Neoselachii^Hybodontiformes,Acanthodii`; COL bases: Chimaeriformes.
-- **GBIF has no backbone taxon named** Acanthodii, Chondrichthyes (give its families or orders as clades).
 - Wikipedia categories not found: Category:Acanthodii genera, Category:Acanthodians, Category:Climatiiformes, Category:Eugeneodontida, Category:Orodontiformes, Category:Cochliodontiformes, Category:Chondrenchelyiformes, Category:Menaspiformes, Category:Symmoriida, Category:Stethacanthidae, Category:Falcatidae, Category:Cladoselachiformes, Category:Cladoselachidae, Category:Xenacanthida, Category:Xenacanthidae, Category:Omalodontiformes, Category:Squatinactiformes, Category:Paleozoic sharks, Category:Devonian sharks, Category:Carboniferous sharks, Category:Permian sharks, Category:Prehistoric holocephali.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
@@ -134,11 +133,9 @@
 | *Acanthidium* | PBDB: subjective synonym of Etmopterus |
 | *Acanthorhinus* | PBDB: objective synonym of Squalus |
 | *Acrodobatis* | PBDB: subjective synonym of Ginglymostoma |
-| *Akmonistion* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Anareodus* | PBDB: subjective synonym of Aztecodus |
 | *Areyonga* | PBDB: replaced by Areyongalepis |
 | *Asteraganthus* | GBIF: synonym of Asteracanthus Agassiz, 1837 |
-| *Atlanticopristis* | not_written.yaml: not in this group |
 | *Atractophorus* | PBDB: subjective synonym of Centrophorus |
 | *Auluxacanthus* | GBIF: heterotypic synonym of Ischyodus Egerton, 1843 |
 | *Bahariyodon* | GBIF: doubtful |
@@ -209,10 +206,8 @@
 | *Gyrocalamus* | GBIF: synonym of Fayolia B.Renault & R.Zeiller, 1884 |
 | *Gyropleurodus* | PBDB: subjective synonym of Heterodontus |
 | *Hariotta* | GBIF: synonym of Harriotta Goode & Bean, 1895 |
-| *Harpacanthus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Harpago* | PBDB: subjective synonym of Thrinacodus |
 | *Harpagodens* | PBDB: subjective synonym of Thrinacodus |
-| *Heckelodes* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Heterodontobatis* | PBDB: subjective synonym of Heterodontus |
 | *Heteroscymnus* | PBDB: subjective synonym of Rhinoscymnus |
 | *Hydbolagus* | GBIF: synonym of Hydrolagus Gill, 1862 |
@@ -242,12 +237,10 @@
 | *Nebrodes* | PBDB: objective synonym of Nebrius |
 | *Oniscina* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Onychoselache* | GBIF: doubtful |
-| *Oracanthus* | excluded.yaml: junior synonym |
 | *Ornatilabrilancea* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Orthacodus* | PBDB: nomen dubium Elasmobranchii |
 | *Orthodon* | excluded.yaml: junior synonym |
 | *Orthybodus* | GBIF: heterotypic synonym of Hybodus Agassiz, 1837 |
-| *Oxynotus* | excluded.yaml: junior synonym |
 | *Palaeomicroides* | PBDB: subjective synonym of Protoxynotus |
 | *Paracentroscyllium* | PBDB: subjective synonym of Centroscyllium |
 | *Parahybodus* | GBIF: synonym of Hybodus Agassiz, 1837 |
@@ -291,7 +284,7 @@
 | *Synchismus* | PBDB: subjective synonym of Chiloscyllium |
 | *Taquaralodus* | GBIF: doubtful |
 | *Thrinax* | PBDB: subjective synonym of Chlamydoselachus |
-| *Tomodus* | excluded.yaml: junior synonym |
+| *Tomodus* | PBDB: replaced by Icanodus |
 | *Trichorhipis* | GBIF: doubtful |
 | *Tristichius* | GBIF: synonym of Tristychius Agassiz, 1837 |
 | *Tropidodus* | PBDB: subjective synonym of Heterodontus |

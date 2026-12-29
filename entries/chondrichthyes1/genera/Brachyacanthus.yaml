@@ -1,0 +1,69 @@
+name: Brachyacanthus
+rank: genus
+parent: climatiidae
+incertae_sedis: false
+placement_note: ''
+authority: Egerton 1860
+type_species: Brachyacanthus scutiger
+type_species_note: The only valid species.
+summary: Small, short-spined climatiid "acanthodian" of the Early Devonian of Scotland.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Brachyacanthus scutiger
+  authority: Egerton 1860
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Dundee Flagstone
+  group: Arbuthnott-Garvock
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: dundee-flagstone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Climatiiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'P. G. Egerton. 1860. Palichthyologic Notes: No. 12.—Remarks on the Nomenclature of the Devonian Fishes.
+    Quarterly Journal of the Geological Society of London 16(1-2):119-136'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brachyacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brachyacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

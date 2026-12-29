@@ -1,0 +1,79 @@
+name: Karksilepis
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Chondrichthyes.
+authority: Märss et al. 2008
+type_species: Karksilepis parva
+type_species_note: The only valid species.
+summary: Middle Devonian fish of Estonia known from scales.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 399.5
+  last_ma: 385.9
+  early_interval: Emsian
+  late_interval: Givetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Karksilepis parva
+  authority: Märss et al. 2008
+  first_ma: 399.5
+  last_ma: 385.9
+  interval: Emsian–Givetian
+  reference: original description
+formations:
+- formation: Burtnieki
+  group: ''
+  members: [Härma]
+  country: Estonia
+  regions: []
+  interval: Early Givetian
+  occurrences: 1
+  ma: [385.9, 387.95]
+  id: burtnieki-estonia
+- formation: Lepel
+  group: ''
+  members: []
+  country: Belarus
+  regions: []
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: lepel-belarus
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/vector.svg
+  png: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/raster/512x125.png
+  page: https://www.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa
+  attribution: Lankester Edwin Ray (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cladoselache fyleri
+  matched: Chondrichthyes
+  genus_level: false
+sources:
+- kind: literature
+  text: D. P. Plax and M. J. Newman. 2020. New Early Devonian (late Emsian) placoderms from Belarus. Journal of
+    Paleontology 94(4):773-787
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Karksilepis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Karksilepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

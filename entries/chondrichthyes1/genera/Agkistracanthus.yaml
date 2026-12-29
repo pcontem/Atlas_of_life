@@ -1,0 +1,126 @@
+name: Agkistracanthus
+rank: genus
+parent: myriacanthidae
+incertae_sedis: false
+placement_note: ''
+authority: Duffin and Furrer 1981
+type_species: Agkistracanthus mitgelensis
+type_species_note: The only valid species.
+summary: Large Late Triassic and earliest Jurassic chimaera of Europe, known from hooked spines and tooth plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 205.7
+  last_ma: 199.5
+  early_interval: Rhaetian
+  late_interval: Hettangian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Agkistracanthus mitgelensis
+  authority: Duffin and Furrer 1981
+  first_ma: 205.7
+  last_ma: 201.4
+  interval: Rhaetian
+  reference: original description
+formations:
+- formation: Kössen
+  group: ''
+  members: []
+  country: Switzerland
+  regions: [Savognin]
+  interval: Rhaetian
+  occurrences: 7
+  ma: [201.4, 205.7]
+  id: kossen-switzerland
+- formation: Kössen
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: kossen-austria
+- formation: Adnet
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Hettangian
+  occurrences: 1
+  ma: [199.5, 201.4]
+  id: adnet-austria
+- formation: Allgäu
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Hettangian
+  occurrences: 1
+  ma: [199.5, 201.4]
+  id: allgau-austria
+- formation: Allgäu
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Hettangian
+  occurrences: 1
+  ma: [199.5, 201.4]
+  id: allgau-switzerland
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: unnamed-microlestes-quarry-frome-united-kingdom
+- formation: Lilstock
+  group: Penarth
+  members: [Cotham]
+  country: United Kingdom
+  regions: [Somerset]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: lilstock-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/68f3c397-6d85-402d-a2d0-fbf27b7194c7/vector.svg
+  png: https://images.phylopic.org/images/68f3c397-6d85-402d-a2d0-fbf27b7194c7/raster/512x250.png
+  page: https://www.phylopic.org/images/68f3c397-6d85-402d-a2d0-fbf27b7194c7
+  attribution: Philippe Janvier (drawing) and Richard Dearden (modification)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Echinochimaera meltoni
+  matched: Chimaeriformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. J. Duffin and H. Furrer. 1981. Myriacanthid holocephalan remains from the Rhaetian (Upper Triassic) and
+    Hettangian (Lower Jurassic) of Graubünden (Switzerland). Eclogae Geologicae Helvetiae 74:803-829
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Agkistracanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Agkistracanthus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Agkistracanthus”. English Wikipedia, revision 1345659580.
+  url: https://en.wikipedia.org/w/index.php?title=Agkistracanthus&oldid=1345659580
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

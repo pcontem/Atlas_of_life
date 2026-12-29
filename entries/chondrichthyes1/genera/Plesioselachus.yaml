@@ -1,0 +1,94 @@
+name: Plesioselachus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Chondrichthyes.
+authority: Anderson et al. 1999
+type_species: Plesioselachus macracanthus
+type_species_note: The only valid species.
+summary: Late Devonian shark of South Africa known from a partial skeleton with a very large dorsal spine.
+size:
+  length_m: [1, 1]
+  note: Estimate given in the cited Wikipedia revision.
+age:
+  first_ma: 382.31
+  last_ma: 358.86
+  early_interval: Late Devonian
+  late_interval: Famennian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Plesioselachus macracanthus
+  authority: Anderson 1990
+  first_ma: 382.31
+  last_ma: 358.86
+  interval: Late Devonian–Famennian
+  reference: original description
+formations:
+- formation: Witpoort
+  group: Witteberg
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Frasnian–Famennian
+  occurrences: 2
+  ma: [358.86, 382.31]
+  id: witpoort-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Plesioselachus.png
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Plesioselachus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Plesioselachus.png
+  artist: Ta-tea-two-te-to
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2023-02-09'
+  caption: Plesioselachus
+  width: 400
+  height: 500
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/vector.svg
+  png: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/raster/512x125.png
+  page: https://www.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa
+  attribution: Lankester Edwin Ray (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cladoselache fyleri
+  matched: Chondrichthyes
+  genus_level: false
+sources:
+- kind: literature
+  text: 'J. A. Long. 2011. The Rise of Fishes: 500 Million Years of Evolution (Second Edition)'
+- kind: literature
+  text: 'Gess, Robert W.; Coates, Michael I. 2015. High-latitude Chondrichthyans from the Late Devonian (Famennian)
+    Witpoort formation of South Africa. Paläontologische Zeitschrift 89(2): 147–169. doi:10.1007/s12542-014-0221-9'
+- kind: literature
+  text: 'Coates, Michael I.; Gess, Robert W. 2007. A New Reconstruction of Onychoselache Traquairi, Comments on
+    Early Chondrichthyan Pectoral Girdles and Hybodontiform Phylogeny. Palaeontology 50(6): 1421–1446. doi:10.1111/j.1475-4983.2007.00719.x'
+- kind: literature
+  text: 'Gess, Robert W.; Whitfield, Alan K. 2020. Estuarine fish and tetrapod evolution: insights from a Late Devonian
+    (Famennian) Gondwanan estuarine lake and a southern African Holocene equivalent. Biological Reviews 95(4): 865–888.
+    doi:10.1111/brv.12590'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plesioselachus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plesioselachus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Plesioselachus”. English Wikipedia, revision 1358286236.
+  url: https://en.wikipedia.org/w/index.php?title=Plesioselachus&oldid=1358286236
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

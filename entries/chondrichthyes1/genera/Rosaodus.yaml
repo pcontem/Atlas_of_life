@@ -1,0 +1,70 @@
+name: Rosaodus
+rank: genus
+parent: elasmobranchii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Elasmobranchii.
+authority: Li et al. 2022
+type_species: Rosaodus xingyiensis
+type_species_note: The only valid species.
+summary: Middle Triassic shark of southwest China known only from skin denticles.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 239.48
+  last_ma: 237
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Rosaodus xingyiensis
+  authority: Li et al. 2022
+  first_ma: 239.48
+  last_ma: 237
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Falang
+  group: ''
+  members: [Zhuganpo]
+  country: China
+  regions: [Guizhou]
+  interval: Longobardian
+  occurrences: 11
+  ma: [237.0, 239.48]
+  id: falang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/vector.svg
+  png: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/raster/512x252.png
+  page: https://www.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diademodus hydei
+  matched: Elasmobranchii
+  genus_level: false
+sources:
+- kind: original
+  text: J. C. Li, Z. Y. Sun, G. Cuny, C. Ji, D. Y. Jiang, and M. Zhou. 2022. An unusual shark assemblage from the
+    Ladinian-Carnian interval of South China. Papers in Palaeontology 8(e1404)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rosaodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rosaodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

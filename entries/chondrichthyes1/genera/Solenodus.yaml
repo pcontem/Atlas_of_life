@@ -1,0 +1,59 @@
+name: Solenodus
+rank: genus
+parent: cochliodontiformes
+incertae_sedis: false
+placement_note: ''
+authority: Trautschold 1874
+type_species: Solenodus crenulatus
+type_species_note: The only valid species.
+summary: Little-known stem chondrichthyan of the Permian of Oman.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 266.9
+  last_ma: 264.28
+  early_interval: Wordian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Solenodus crenulatus
+  authority: Trautschold 1874
+  first_ma: 266.9
+  last_ma: 264.28
+  interval: Wordian
+  reference: original description
+formations:
+- formation: Khuff
+  group: ''
+  members: []
+  country: Oman
+  regions: []
+  interval: Wordian
+  occurrences: 2
+  ma: [264.28, 266.9]
+  id: khuff-oman
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Solenodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Solenodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

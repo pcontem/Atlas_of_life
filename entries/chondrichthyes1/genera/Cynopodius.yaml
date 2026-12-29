@@ -1,0 +1,69 @@
+name: Cynopodius
+rank: genus
+parent: holocephali
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Holocephali.
+authority: Traquair 1881
+type_species: Cynopodius crenulatus
+type_species_note: The only valid species.
+summary: Little-known holocephalan of the Early Carboniferous of the United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 339.9
+  last_ma: 335.9
+  early_interval: Visean
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cynopodius crenulatus
+  authority: Traquair 1881
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: St. Louis
+  group: ''
+  members: [Waugh]
+  country: United States
+  regions: [Iowa]
+  interval: Asbian
+  occurrences: 1
+  ma: [335.9, 339.9]
+  id: st-louis-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a8b60e4b-b934-47b6-a19a-98105d2d1087/vector.svg
+  png: https://images.phylopic.org/images/a8b60e4b-b934-47b6-a19a-98105d2d1087/raster/512x372.png
+  page: https://www.phylopic.org/images/a8b60e4b-b934-47b6-a19a-98105d2d1087
+  attribution: ДиБгд
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Deltoptychius armigerus
+  matched: Holocephali
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cynopodius (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cynopodius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

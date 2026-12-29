@@ -1,0 +1,168 @@
+name: Devononchus
+rank: genus
+parent: diplacanthiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Diplacanthiformes.
+authority: Gross 1940
+type_species: ''
+type_species_note: ''
+summary: Diplacanthiform "acanthodian" of the Middle Devonian to Late Devonian of Latvia, Russia and other countries.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 358.86
+  early_interval: Givetian
+  late_interval: Famennian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Devononchus concinnus
+  authority: Gross 1940
+  first_ma: 387.95
+  last_ma: 372.15
+  interval: Givetian–Frasnian
+  reference: ''
+- name: Devononchus ketleriensis
+  authority: Gross 1947
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: ''
+- name: Devononchus laevis
+  authority: Gross 1933
+  first_ma: 365.2
+  last_ma: 358.86
+  interval: Famennian
+  reference: ''
+- name: Devononchus tenuispinus
+  authority: Gross 1933
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: ''
+formations:
+- formation: Ketleri
+  group: ''
+  members: [Varkali]
+  country: Latvia
+  regions: []
+  interval: Famennian
+  occurrences: 3
+  ma: [358.86, 372.15]
+  id: ketleri-latvia
+- formation: Kovanshchina
+  group: ''
+  members: []
+  country: Russia
+  regions: [Tulskaya Oblast]
+  interval: Late Famennian
+  occurrences: 2
+  ma: [358.86, 365.2]
+  id: kovanshchina-russia
+- formation: Polotsk
+  group: ''
+  members: [Moroch', Stolin]
+  country: Belarus
+  regions: []
+  interval: Early Givetian–Middle Givetian
+  occurrences: 2
+  ma: [383.4, 387.95]
+  id: polotsk-belarus
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Early Frasnian
+  occurrences: 1
+  ma: [379.0, 382.31]
+  id: unnamed-mikhailovskii-mine-zheleznogorsk-russia
+- formation: Gauja
+  group: ''
+  members: [' Lode']
+  country: Latvia
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: gauja-latvia
+- formation: Lan'
+  group: ''
+  members: []
+  country: Belarus
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: lan-belarus
+- formation: Dankov-Lebedyan Beds
+  group: ''
+  members: []
+  country: Russia
+  regions: [Oryol Oblast]
+  interval: Middle Famennian
+  occurrences: 1
+  ma: [365.2, 368.5]
+  id: dankov-lebedyan-beds-russia
+- formation: Tērvete
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Famennian
+  occurrences: 1
+  ma: [358.86, 372.15]
+  id: tervete-latvia
+- formation: Tsilemskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Givetian–Frasnian
+  occurrences: 1
+  ma: [372.15, 387.95]
+  id: tsilemskaya-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belarus
+  regions: [Gormel]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: unnamed-berdyzh1-borehole-230-8-234m-belarus
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Diplacanthiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: S. V. Moloshnikov. 2007. Psammosteiforms (Agnatha, Heterostraci) from the Lower Frasnian of the Mikhailovskii
+    Mine, Kursk Region, Russia. Paleontological Journal 41(5):84-88
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Devononchus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Devononchus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

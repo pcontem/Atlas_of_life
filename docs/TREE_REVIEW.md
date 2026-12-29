@@ -1710,3 +1710,13 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Lophiiformes**: Antennariidae in the wide sense, with the handfishes and other small families as subfamilies; the deep-sea anglerfishes form Ceratioidei. Families with a single genus have no clade entry (M6): their genera stand directly in Ceratioidei.
 - **Tetraodontiformes**: the Cretaceous Plectocretacicoidei are kept inside the order; *Iraniplectus* stands in it *incertae sedis*.
 - *Xenotolithus* is *incertae sedis* in Sciaenidae. *Dinoperca* and *Centrarchops*, harvested with Teleostei XV, form Dinopercidae here.
+
+## 2026-12-29 — Chondrichthyes I
+Sources: the Wikipedia revisions cited in the clade entries (with the studies they summarise) and PBDB.
+- **Chondrichthyes** leaves the backbone and becomes the root of the volume; it hangs from Gnathostomata.
+- **Acanthodians**: recent analyses find them on the stem of Chondrichthyes as a paraphyletic series. PBDB has a class Acanthodii beside the group; the atlas has no clade of that name. Diplacanthiformes, Ischnacanthiformes, Acanthodiformes and the families Climatiidae, Gyracanthidae and Sinacanthidae hang from Chondrichthyes.
+- **Symmoriiformes** (with Cladoselachidae) hangs from Chondrichthyes: the braincase of *Dwykaselachus* suggests relatives of the chimaeras, other studies place the order near sharks or on the stem.
+- **Holocephali** is taken in the wide sense (all fishes closer to chimaeras than to sharks), with Eugeneodontiformes, Petalodontiformes, Iniopterygiformes and the tooth-plate groups. "Orodontiformes", "Bradyodonti" and "Paraselachimorpha" are artificial and get no clade.
+- **Ctenacanthiformes** follows Hodnett and colleagues 2024: *Glikmanius*, *Dracopristis*, *Kaibabvenator*, *Nanoskalme*, *Bythiacanthus*, *Avonacanthus* and *Glencartius* in Heslerodidae. **Xenacanthiformes** is kept apart, although several studies nest it among the ctenacanths.
+- **Phoebodontiformes** and **Jalodontidae** hang from Chondrichthyes. *Cladodus*, *Cladodoides* and other cladodont teeth stand in Elasmobranchii, *incertae sedis*.
+- *Palaeospondylus* stands in Gnathostomata, *incertae sedis*.

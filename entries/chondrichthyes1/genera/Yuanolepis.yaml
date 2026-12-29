@@ -1,0 +1,70 @@
+name: Yuanolepis
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Chondrichthyes.
+authority: Andreev et al. 2020
+type_species: Yuanolepis bachunensis
+type_species_note: The only valid species.
+summary: Early Silurian fish of the Tarim Basin known from scales.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 438.6
+  last_ma: 432.9
+  early_interval: Telychian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Yuanolepis bachunensis
+  authority: Andreev et al. 2020
+  first_ma: 438.6
+  last_ma: 432.9
+  interval: Telychian
+  reference: original description
+formations:
+- formation: Yimugantawu
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: yimugantawu-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/vector.svg
+  png: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/raster/512x125.png
+  page: https://www.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa
+  attribution: Lankester Edwin Ray (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cladoselache fyleri
+  matched: Chondrichthyes
+  genus_level: false
+sources:
+- kind: original
+  text: P. S. Andreev, W. Zhao, N. Wang, M. M. Smith, Q. Li, X. Cui, M. Zhu, and I. J. Sansom. 2020. Early Silurian
+    chondrichthyans from the Tarim Basin (Xinjiang, China). PLOS ONE 15(2):e0228589
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Yuanolepis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yuanolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

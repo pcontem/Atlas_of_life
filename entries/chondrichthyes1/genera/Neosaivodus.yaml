@@ -1,0 +1,69 @@
+name: Neosaivodus
+rank: genus
+parent: ctenacanthiformes
+incertae_sedis: false
+placement_note: ''
+authority: Hodnett et al. 2012
+type_species: Neosaivodus flagstaffensis
+type_species_note: The only valid species.
+summary: Permian ctenacanth of Arizona close to the giant Saivodus.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Neosaivodus flagstaffensis
+  authority: Hodnett et al. 2012
+  first_ma: 283.3
+  last_ma: 266.9
+  interval: Kungurian–Roadian
+  reference: original description
+formations:
+- formation: Kaibab
+  group: ''
+  members: [Fossil Mountain, Harrisburg]
+  country: United States
+  regions: [Arizona]
+  interval: Kungurian–Roadian
+  occurrences: 3
+  ma: [266.9, 283.3]
+  id: kaibab-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a/vector.svg
+  png: https://images.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a/raster/512x161.png
+  page: https://www.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a
+  attribution: Gasmasque
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Ctenacanthus concinnus
+  matched: Ctenacanthiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. P. M. Hodnett, D. K. Elliott, T. J. Olson, and J. H. Wittke. 2012. Ctenacanthiform sharks from the Permian
+    Kaibab Formation, northern Arizona. Historical Biology 24:381-395
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neosaivodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neosaivodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
