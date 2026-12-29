@@ -1,0 +1,78 @@
+name: Praehoplichthys
+rank: genus
+parent: hoplichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Schwarzhans 1980
+type_species: Praehoplichthys pulcher
+type_species_note: The only valid species.
+summary: An extinct ghost flathead from the Eocene of New Zealand.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 42.6
+  last_ma: 36.7
+  early_interval: Eocene
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Praehoplichthys pulcher
+  authority: (Schwarzhans 1980)
+  first_ma: 42.6
+  last_ma: 36.7
+  interval: Eocene
+  reference: original description
+formations:
+- formation: Waihao Greensand
+  group: ''
+  members: [upper]
+  country: New Zealand
+  regions: [South Island]
+  interval: Kaiatan
+  occurrences: 1
+  ma: [36.7, 39.1]
+  id: waihao-greensand-new-zealand
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Bortonian
+  occurrences: 1
+  ma: [39.1, 42.6]
+  id: unnamed-waihao-river-south-branch-new-zealand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/vector.svg
+  png: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/raster/512x200.png
+  page: https://www.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sander lucioperca
+  matched: Scorpaeniformes
+  genus_level: false
+sources:
+- kind: original
+  text: W. W. Schwarzhans. 1980. Fish otoliths from the New Zealand Tertiary. New Zealand Geological Survey Report
+    113:1-269
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Praehoplichthys (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Praehoplichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

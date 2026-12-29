@@ -1180,3 +1180,12 @@ The owner asked for the next three volumes without naming them; the tree goes on
 Atherinomorpha (about 350); **Teleostei XIII** = Cichliformes and Atherinomorpha (about 540). XI and XII hang from Percomorpha of volume IX, XIII from Ovalentaria of volume XII: merge XII before XIII.
 Eupercaria, the last and largest branch of the percomorphs, is left for later and needs a division of its own.
 Names that only the GBIF backbone accepts were tested with `extra` and written only when the Catalogue of Life, Wikipedia or PBDB supports them; the others are in `data/census/not_written.yaml`.
+
+## 2026-12-29 — Eupercaria: Teleostei XIV, XV and XVI
+The owner asked for the next three volumes without naming them; the next group was Eupercaria, the last branch of Percomorpha, with more than 1,500 genera. It is cut along its orders: **Teleostei XIV** = Eupercaria itself and Perciformes in the
+wide sense; **Teleostei XV** = Labriformes, Centrarchiformes and Acropomatiformes; **Teleostei XVI** = Acanthuriformes in the wide sense, with Lophiiformes and Tetraodontiformes nested inside. XV and XVI hang from Eupercaria: merge XIV first.
+- **Genus authority**: when the Wikipedia article is about the only species of a genus, its taxobox gives the authority of the species. It was not taken for the genus unless a family list or the article says so; otherwise the authority is pending.
+- **Homonyms among the excluded names**: a name excluded in one volume because it belongs to a living fish no longer stops the entry of that fish. *Micropterus* and *Diodon* (excluded in Cetacea), *Choerodon* (Artiodactyla) and *Tetraodon*
+  (Synapsida) were taken out of those `excluded.yaml` files, since the names are valid for the fishes. Two genera with entries cannot share a name yet: see docs/NEXT.md.
+- **Formations named with a landscape word** ("Ridge") no longer claim every site with that word in its name (`PLACE_WORDS` in `scripts/make_formations.py`).
+- *Mioplosus*, harvested with the perches because PBDB files it in Percidae, is written in Latidae (Teleostei XI).

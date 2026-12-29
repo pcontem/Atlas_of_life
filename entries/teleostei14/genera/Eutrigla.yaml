@@ -1,0 +1,105 @@
+name: Eutrigla
+rank: genus
+parent: triglinae
+incertae_sedis: false
+placement_note: ''
+authority: Fraser-Brunner 1938
+type_species: Eutrigla gurnardus
+type_species_note: The only valid species.
+summary: The grey gurnard, one of the most common gurnards of the north-eastern Atlantic and Mediterranean.
+extant: true
+size:
+  length_m: [0.6, 0.6]
+  note: Greatest length given in the cited Wikipedia revision (total length).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Eutrigla gurnardus
+  authority: (Linnaeus 1758)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [BE, DE, DK, ES, FO, FR, GB, HR, IE, IM, IT, NL, 'NO', SE]
+  introduced: []
+  records: 10943
+  gbif_key: 2336596
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: iNaturalist photo 344347060
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/344347060/large.jpg
+  page: https://www.inaturalist.org/photos/344347060
+  artist: Libby Keatley
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: iNaturalist photo 344347060
+  width: 1024
+  height: 746
+  review: unreviewed
+- kind: photo
+  file: iNaturalist photo 357457739
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/357457739/large.jpg
+  page: https://www.inaturalist.org/photos/357457739
+  artist: Libby Keatley
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: iNaturalist photo 357457739
+  width: 1024
+  height: 746
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/vector.svg
+  png: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/raster/512x200.png
+  page: https://www.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sander lucioperca
+  matched: Scorpaeniformes
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eutrigla (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eutrigla
+- kind: database
+  text: Catalogue of Life, latest release — Eutrigla Fraser-Brunner, 1938 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVC58
+- kind: encyclopedia
+  text: Wikipedia contributors. “Grey gurnard”. English Wikipedia, revision 1387142195.
+  url: https://en.wikipedia.org/w/index.php?title=Grey_gurnard&oldid=1387142195
+- kind: database
+  text: GBIF.org — occurrence records of Eutrigla per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/2336596
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
