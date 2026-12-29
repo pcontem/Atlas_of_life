@@ -87,23 +87,23 @@
 "Iraniplectidae"
 ],
 "exclude": [],
-"census_date": "2026-12-28",
-"built": "2026-12-28",
+"census_date": "2026-12-29",
+"built": "2026-12-29",
 "counts": {
-"valid": 592,
-"extinct": 158,
+"valid": 616,
+"extinct": 182,
 "living": 434,
 "with_entry": 0,
 "gaps": {
-"authority": 9,
-"type_species": 293,
-"species": 48,
-"age": 27,
-"formations": 41,
-"wikipedia": 137,
-"literature": 108,
-"images": 177,
-"silhouette": 39,
+"authority": 28,
+"type_species": 313,
+"species": 67,
+"age": 46,
+"formations": 60,
+"wikipedia": 161,
+"literature": 124,
+"images": 200,
+"silhouette": 61,
 "distribution": 10
 }
 },
@@ -3321,6 +3321,85 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Advenasciaena": {
+"name": "Advenasciaena",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Kocsis et al. 2024",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Advenasciaena bruneiana",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Advenasciaena bruneiana",
+"authority": "Kocsis et al. 2024",
+"first_ma": 11.63,
+"last_ma": 5.333
+}
+],
+"age": {
+"first_ma": 11.63,
+"last_ma": 5.333,
+"early": "Miocene",
+"late": "",
+"source": "PBDB",
+"occurrences": 6
+},
+"formations": [
+{
+"formation": "Seria",
+"country": "BN",
+"interval": "Late Miocene",
+"n": 3
+},
+{
+"formation": "Miri",
+"country": "BN",
+"interval": "Late Miocene",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "BN",
+"interval": "Late Miocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. Kocsis, C. Lin, E. Bernard, and A. Johari. 2024. Late Miocene teleost fish otoliths from Brunei Darussalam (Borneo) and their implications for palaeoecology and palaeoenvironmental conditions. Historical Biology 36(12):2642–76",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Advenasciaena.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Allenichthys": {
@@ -17231,6 +17310,95 @@
 "silhouette"
 ]
 },
+"Bruneisciaena": {
+"name": "Bruneisciaena",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Kocsis et al. 2024",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Bruneisciaena schwarzhansi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Bruneisciaena schwarzhansi",
+"authority": "Kocsis et al. 2024",
+"first_ma": 11.63,
+"last_ma": 5.333
+}
+],
+"age": {
+"first_ma": 11.63,
+"last_ma": 5.333,
+"early": "Miocene",
+"late": "",
+"source": "PBDB",
+"occurrences": 7
+},
+"formations": [
+{
+"formation": "Seria",
+"country": "BN",
+"interval": "Late Miocene",
+"n": 3
+},
+{
+"formation": "Miri",
+"country": "BN",
+"interval": "Late Miocene",
+"n": 3
+},
+{
+"formation": "Unnamed unit",
+"country": "BN",
+"interval": "Late Miocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. Kocsis, C. Lin, E. Bernard, and A. Johari. 2024. Late Miocene teleost fish otoliths from Brunei Darussalam (Borneo) and their implications for palaeoecology and palaeoenvironmental conditions. Historical Biology 36(12):2642–76",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "László Kocsis, Chien‐Hsiang Lin, Emma Louise Bernard, Adibah",
+"title": "Late Miocene teleost fish otoliths from Brunei Darussalam (Borneo) and their implications for palaeoecology and palaeoenvironmental conditio",
+"doi": "10.1080/08912963.2023.2271489",
+"oa": true,
+"in_title": false,
+"abstract": "We report here diverse Late Miocene fish assemblages based on otoliths collected from sedimentary rocks deposited in coastal marine settings in northern Borneo (Seria and Miri formations and Tutong beach). Surface-collected, large-sized otoliths, representing > 96% of the whole assemblage, are dominated by the families Sciaenidae and Ariidae, while Haemulidae, Engraulidae, and Lactaridae can be common at certain sites. Additional taxa were revealed by screen-washing of the sediments from selected sites including taxa from the families of Congridae, Bregmacerotidae, Apogonidae, Gobidae, Sillaginidae, and Cepolidae. Among the sciaenids, we describe six new taxa (Advenasciaena bruneiana, Atrobu"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Bruneisciaena.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Bufoceratias": {
 "name": "Bufoceratias",
 "extant": true,
@@ -20606,6 +20774,75 @@
 "type_species"
 ]
 },
+"Caprosimilis": {
+"name": "Caprosimilis",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Bienkowska-Wasiluk and Bonde 2015",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Caprosimilis carpathicus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Caprosimilis carpathicus",
+"authority": "Bienkowska-Wasiluk and Bonde 2015",
+"first_ma": 33.9,
+"last_ma": 27.3
+}
+],
+"age": {
+"first_ma": 33.9,
+"last_ma": 27.3,
+"early": "Rupelian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Menilite beds",
+"country": "Poland",
+"interval": "Rupelian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Acanthopterygii",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. Bienkowska-Wasiluk and N. Bonde. 2015. A new Oligocene relative of the Caproidae (Teleostei: Acanthopterygii) from the Outer Carpathians, Poland. Bulletin of Geosciences 90(2):461-478",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Caprosimilis.jpg"
+},
+"silhouette": {
+"matched": "Acanthopterygii",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Caprovesposus": {
 "name": "Caprovesposus",
 "extant": false,
@@ -21034,6 +21271,50 @@
 "images"
 ]
 },
+"Carpathospinosus": {
+"name": "Carpathospinosus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Carpathospinosus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Caruso": {
 "name": "Caruso",
 "extant": false,
@@ -21176,6 +21457,50 @@
 "gaps": [
 "wikipedia",
 "images"
+]
+},
+"Caucasiganus": {
+"name": "Caucasiganus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Caucasiganus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Caucasisciaena": {
@@ -25571,6 +25896,60 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Chaoia": {
+"name": "Chaoia",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "А. Ф. Банников, Werner W. Schwarzhans, Giorgio Carnevale",
+"title": "NEOGENE PARATETHYAN CROAKERS (TELEOSTEI, SCIAENIDAE)",
+"doi": "10.13130/2039-4942/10696",
+"oa": true,
+"in_title": false,
+"abstract": "The fossil record of sciaenid fishes (based on both otoliths and osteological finds) from the Neogene of the Paratethys is reviewed. The species Labrax (=Morone) multipinnatus Gorjanović-Kramberger, 1882 from the Sarmatian of Croatia (Sv. Nedelja) that was originally described as a sea bass of the family Moronidae is re-assigned to the extant croaker genus Argyrosomus. Two new genera and species of sciaenid fishes are described based on a single skeleton each, namely Landinisciaena popovi gen. et sp. nov. from the Tarkhanian (Lower/Middle Miocene) North Shirvanskaya Formation exposed along the Pshekha River, North Caucasus, Russia, and Croatosciaena krambergeri gen. et sp. nov. from the Sarm"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Chaoia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Chaunacops": {
@@ -31132,6 +31511,60 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Croatosciaena": {
+"name": "Croatosciaena",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "А. Ф. Банников, Werner W. Schwarzhans, Giorgio Carnevale",
+"title": "NEOGENE PARATETHYAN CROAKERS (TELEOSTEI, SCIAENIDAE)",
+"doi": "10.13130/2039-4942/10696",
+"oa": true,
+"in_title": false,
+"abstract": "The fossil record of sciaenid fishes (based on both otoliths and osteological finds) from the Neogene of the Paratethys is reviewed. The species Labrax (=Morone) multipinnatus Gorjanović-Kramberger, 1882 from the Sarmatian of Croatia (Sv. Nedelja) that was originally described as a sea bass of the family Moronidae is re-assigned to the extant croaker genus Argyrosomus. Two new genera and species of sciaenid fishes are described based on a single skeleton each, namely Landinisciaena popovi gen. et sp. nov. from the Tarkhanian (Lower/Middle Miocene) North Shirvanskaya Formation exposed along the Pshekha River, North Caucasus, Russia, and Croatosciaena krambergeri gen. et sp. nov. from the Sarm"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Croatosciaena.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
 },
 "Crommyodus": {
 "name": "Crommyodus",
@@ -39603,6 +40036,54 @@
 "distribution": null,
 "gaps": []
 },
+"Eomorone": {
+"name": "Eomorone",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Moronidae",
+"order": "Perciformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Eomorone.jpg"
+},
+"silhouette": {
+"matched": "Moronidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Eonaso": {
 "name": "Eonaso",
 "extant": false,
@@ -41200,6 +41681,60 @@
 "distribution": null,
 "gaps": [
 "distribution"
+]
+},
+"Equetulus": {
+"name": "Equetulus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2020,
+"authors": "Gary Layne Stringer, Jun A. Ebersole, Sandy M. Ebersole",
+"title": "First description of the fossil otolith-based sciaenid, Equetulus silverdalensis n. comb., in the Gulf Coastal Plain, USA, with comments on ",
+"doi": "10.5070/p9371049670",
+"oa": true,
+"in_title": true,
+"abstract": "The fossil otolith-based sciaenid genus Equetulus is known almost exclusively from South America, the Caribbean, and Central America, with the various species ranging in age from the late Oligocene to late Miocene. The only exception to this geographical distribution is the isolated occurrence of Equetulus silverdalensis n. comb. in the Belgrade Formation (latest Oligocene–early Miocene) in the Atlantic Coastal Plain of the USA (North Carolina) and a mention of its occurrence in the Chickasawhay Limestone (late Oligocene) in the Gulf Coastal Plain of the USA (Mississippi). However, sampling of the Paynes Hammock Sand (late Oligocene, Chattian) near Millry, Alabama, USA, resulted in the disco"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Equetulus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Equetus": {
@@ -44194,6 +44729,50 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Frizzellithus": {
+"name": "Frizzellithus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Frizzellithus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Fugu": {
@@ -52765,6 +53344,60 @@
 "images"
 ]
 },
+"Iraniplectus": {
+"name": "Iraniplectus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+1,
+"life",
+"Iraniplectus bakhtiari artwork.jpg"
+],
+[
+2,
+"life",
+"Iraniplectus bakhtiari.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Iraniplectus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"silhouette"
+]
+},
 "Isacia": {
 "name": "Isacia",
 "extant": true,
@@ -56089,6 +56722,50 @@
 },
 "gaps": []
 },
+"Lagosiganus": {
+"name": "Lagosiganus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Lagosiganus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Lalmohania": {
 "name": "Lalmohania",
 "extant": true,
@@ -56159,6 +56836,60 @@
 "gaps": [
 "literature",
 "images"
+]
+},
+"Landinisciaena": {
+"name": "Landinisciaena",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "А. Ф. Банников, Werner W. Schwarzhans, Giorgio Carnevale",
+"title": "NEOGENE PARATETHYAN CROAKERS (TELEOSTEI, SCIAENIDAE)",
+"doi": "10.13130/2039-4942/10696",
+"oa": true,
+"in_title": false,
+"abstract": "The fossil record of sciaenid fishes (based on both otoliths and osteological finds) from the Neogene of the Paratethys is reviewed. The species Labrax (=Morone) multipinnatus Gorjanović-Kramberger, 1882 from the Sarmatian of Croatia (Sv. Nedelja) that was originally described as a sea bass of the family Moronidae is re-assigned to the extant croaker genus Argyrosomus. Two new genera and species of sciaenid fishes are described based on a single skeleton each, namely Landinisciaena popovi gen. et sp. nov. from the Tarkhanian (Lower/Middle Miocene) North Shirvanskaya Formation exposed along the Pshekha River, North Caucasus, Russia, and Croatosciaena krambergeri gen. et sp. nov. from the Sarm"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Landinisciaena.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Laparon": {
@@ -57106,6 +57837,50 @@
 "images"
 ]
 },
+"Leiognathoides": {
+"name": "Leiognathoides",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Leiognathoides.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Leiognathus": {
 "name": "Leiognathus",
 "extant": true,
@@ -57815,6 +58590,60 @@
 "introduced": []
 },
 "gaps": []
+},
+"Leptosciaena": {
+"name": "Leptosciaena",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "А. Ф. Банников, Werner W. Schwarzhans, Giorgio Carnevale",
+"title": "NEOGENE PARATETHYAN CROAKERS (TELEOSTEI, SCIAENIDAE)",
+"doi": "10.13130/2039-4942/10696",
+"oa": true,
+"in_title": false,
+"abstract": "The fossil record of sciaenid fishes (based on both otoliths and osteological finds) from the Neogene of the Paratethys is reviewed. The species Labrax (=Morone) multipinnatus Gorjanović-Kramberger, 1882 from the Sarmatian of Croatia (Sv. Nedelja) that was originally described as a sea bass of the family Moronidae is re-assigned to the extant croaker genus Argyrosomus. Two new genera and species of sciaenid fishes are described based on a single skeleton each, namely Landinisciaena popovi gen. et sp. nov. from the Tarkhanian (Lower/Middle Miocene) North Shirvanskaya Formation exposed along the Pshekha River, North Caucasus, Russia, and Croatosciaena krambergeri gen. et sp. nov. from the Sarm"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Leptosciaena.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
 },
 "Lessinia": {
 "name": "Lessinia",
@@ -68835,6 +69664,102 @@
 "literature"
 ]
 },
+"Naslavcea": {
+"name": "Naslavcea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "",
+"title": "The origin of the grapevine (Vitaceae Juss.)",
+"doi": "10.18699/bgrs2026-994",
+"oa": true,
+"in_title": false,
+"abstract": "Motivation and Aim: Over time, the question of the origin of the grapevine has generated multiple, sometimes divergent, interpretations in the scientific literature. The lack of direct genealogical evidence, the considerable expansion of the natural range of wild forms, and the diversity of morphobiological traits have left this field open to continued research and re-evaluation. Recent studies indicate that grapevine domestication was not a single, uniform process, but rather a pluricentric one, occurring in several regions of Eurasia that independently contributed to the formation of the presentday genetic pool. The origin of the species Vitis vinifera L. must be approached from the perspe"
+},
+{
+"n": 2,
+"year": 2025,
+"authors": "Bettina Reichenbacher, А. Ф. Банников",
+"title": "Diversity of gobioid fishes in the late Middle Miocene of northern Moldova, Eastern Paratethys—part III: dwarf gobies",
+"doi": "10.1007/s12542-025-00726-z",
+"oa": true,
+"in_title": false,
+"abstract": "The Middle Miocene (upper Serravallian, Sarmatian sensu latu, Volhynian) deposits at Karpov Yar near Naslavcea, northern Moldova, yield exceptionally preserved fish fossils, often with otoliths in situ. This study, the third in our series on goby fossils from Karpov Yar, describes four new dwarf goby species (standard lengths 16–34 mm), including two new genera: †Moldavigobius gloriae sp. nov., †Cryptograciles conicus gen. et sp. nov., †Cryptograciles robustus gen. et sp. nov., and †Alienagobius pygmaeus gen. et sp. nov. A fifth species is left in open nomenclature as †Moldavigobius sp. The new genera share 27 vertebrae (10 abdominal), a D1 with six spines, a D2 with a spine and 9–11 rays, a"
+},
+{
+"n": 3,
+"year": 2022,
+"authors": "Bettina Reichenbacher, А. Ф. Банников",
+"title": "Diversity of gobioid fishes in the late middle Miocene of northern Moldova, Eastern Paratethys—Part II: description of †Moldavigobius helena",
+"doi": "10.1007/s12542-022-00639-1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2021,
+"authors": "Bettina Reichenbacher, А. Ф. Банников",
+"title": "Diversity of gobioid fishes in the late middle Miocene of northern Moldova, Eastern Paratethys – part I: an extinct clade of Lesueurigobius ",
+"doi": "10.1007/s12542-021-00573-8",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2006,
+"authors": "А. Ф. Банников",
+"title": "On the miocene centracanthidae (Teleostei, Perciformes) from the eastern Paratethys",
+"doi": "10.1134/s0031030106010114",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [
+[
+1,
+"Malul abrupt al Nistrului Naslavcea-Verejeni Ocnita (1).jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Naslavcea.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Naso": {
 "name": "Naso",
 "extant": true,
@@ -79096,6 +80021,50 @@
 "distribution"
 ]
 },
+"Parapristigenys": {
+"name": "Parapristigenys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Parapristigenys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Parapristipoma": {
 "name": "Parapristipoma",
 "extant": true,
@@ -80519,6 +81488,50 @@
 "formations",
 "wikipedia",
 "literature",
+"silhouette"
+]
+},
+"Pebasciaena": {
+"name": "Pebasciaena",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Pebasciaena.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
 "silhouette"
 ]
 },
@@ -86581,6 +87594,50 @@
 "type_species"
 ]
 },
+"Pontosciaena": {
+"name": "Pontosciaena",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Pontosciaena.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Porcostoma": {
 "name": "Porcostoma",
 "extant": true,
@@ -88637,6 +89694,95 @@
 "images"
 ]
 },
+"Proantigonia": {
+"name": "Proantigonia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Kramberger",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Proantigonia caprosoides",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Proantigonia caprosoides",
+"authority": "(Cosmovici 1887)",
+"first_ma": 33.9,
+"last_ma": 27.3
+}
+],
+"age": {
+"first_ma": 33.9,
+"last_ma": 27.3,
+"early": "Rupelian",
+"late": "",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Rupelian",
+"n": 2
+},
+{
+"formation": "Menelite",
+"country": "Poland",
+"interval": "Rupelian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Romania",
+"interval": "Rupelian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "P. G. Danil'chenko. 1960. Bony fishes of the Maikop deposits of the Caucasus. Trudy Paleontologicheskogo Instituta 78:1-247",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2009,
+"authors": "А. М. Прокофьев",
+"title": "Новые данные по ихтиофауне границы олигоцена-миоцена Закавказья",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "Приводятся сведения о малоизвестных и новых находках рыб из пограничных олигомиоценовых отложений Закавказья; описан новый вид Selar azerbaijanicus sp. n., наиболее близкий к S. quassus Bann., но отличающийся положением мягкой части спинного плавника. Показана неправомочность отнесения Банниковым (2006) ископаемого вида «Pelates» islamdagicus к сем. Centracanthidae. Выявлено присутствие в олигомиоцене Апшеронского п-ва трех форм сем. Priacanthidae (P. artus, P. longispinus и P. sp.), установлено, что они представляют линию развития, независимую от рода Priacanthus, и что P. artus следует поместить в состав рода Cookeolus. Уточнены признаки и описаны новые находки для ряда других групп олигом"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Proantigonia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Proaracana": {
 "name": "Proaracana",
 "extant": false,
@@ -89191,6 +90337,50 @@
 "images"
 ]
 },
+"Prohollardia": {
+"name": "Prohollardia",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Prohollardia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Proluvarus": {
 "name": "Proluvarus",
 "extant": false,
@@ -89534,6 +90724,50 @@
 "gaps": [
 "wikipedia",
 "literature"
+]
+},
+"Protolarimus": {
+"name": "Protolarimus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Protolarimus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Protonibea": {
@@ -105782,6 +107016,77 @@
 "wikipedia"
 ]
 },
+"Taosciaena": {
+"name": "Taosciaena",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Lin and Chien 2022",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Taosciaena hui",
+"authority": "Lin and Chien 2022",
+"first_ma": 11.63,
+"last_ma": 5.333
+},
+{
+"name": "Taosciaena jiangi",
+"authority": "Lin and Chien 2022",
+"first_ma": 11.63,
+"last_ma": 5.333
+}
+],
+"age": {
+"first_ma": 11.63,
+"last_ma": 5.333,
+"early": "Miocene",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Tapu",
+"country": "Taiwan",
+"interval": "Late Miocene",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "C. Lin and C. Chien. 2022. Late Miocene otoliths from northern Taiwan: insights into the rarely known Neogene coastal fish community of the subtropical northwest Pacific. Historical Biology 34(2):361-382",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Taosciaena.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Tarkus": {
 "name": "Tarkus",
 "extant": false,
@@ -111607,6 +112912,50 @@
 "type_species",
 "wikipedia",
 "distribution"
+]
+},
+"Xenotolithus": {
+"name": "Xenotolithus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei16: Xenotolithus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Zabidius": {
