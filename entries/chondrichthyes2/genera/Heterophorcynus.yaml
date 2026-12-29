@@ -1,0 +1,69 @@
+name: Heterophorcynus
+rank: genus
+parent: orectolobiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Orectolobiformes.
+authority: Underwood and Ward 2004
+type_species: Heterophorcynus microdon
+type_species_note: The only valid species.
+summary: Small carpet shark known from teeth of the Middle Jurassic of the United Kingdom.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 165.3
+  early_interval: Bathonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Heterophorcynus microdon
+  authority: Underwood and Ward 2004
+  first_ma: 168.2
+  last_ma: 165.3
+  interval: Bathonian
+  reference: original description
+formations:
+- formation: Rutland
+  group: Great Oolite
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Middle Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: rutland-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/vector.svg
+  png: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/raster/512x203.png
+  page: https://www.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4
+  attribution: Shigehiro Kuraku
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chiloscyllium punctatum
+  matched: Orectolobiformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. J. Underwood and D. J. Ward. 2004. Neoselachian sharks and rays from the British Bathonian (Middle Jurassic).
+    Palaeontology 47(3):447-501
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heterophorcynus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heterophorcynus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

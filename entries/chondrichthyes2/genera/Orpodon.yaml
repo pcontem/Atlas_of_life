@@ -1,0 +1,71 @@
+name: Orpodon
+rank: genus
+parent: odontaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Cappetta and Nolf 2005
+type_species: Orpodon heersensis
+type_species_note: The only valid species.
+summary: Palaeocene sand shark of Belgium known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 61.66
+  last_ma: 59.24
+  early_interval: Selandian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Orpodon heersensis
+  authority: (Herman 1972)
+  first_ma: 61.66
+  last_ma: 59.24
+  interval: Selandian
+  reference: original description
+formations:
+- formation: Heers
+  group: ''
+  members: [Orp Sand]
+  country: Belgium
+  regions: []
+  interval: Selandian
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: heers-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5bb5e293-2cd3-4e49-b6a0-1e1fbb959c01/vector.svg
+  png: https://images.phylopic.org/images/5bb5e293-2cd3-4e49-b6a0-1e1fbb959c01/raster/512x151.png
+  page: https://www.phylopic.org/images/5bb5e293-2cd3-4e49-b6a0-1e1fbb959c01
+  attribution: Dr. Tony Ayling
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Odontaspis ferox
+  matched: Odontaspididae
+  genus_level: false
+sources:
+- kind: original
+  text: 'H. Cappetta and D. Nolf. 2005. Révision de quelques Odontaspididae (Neoselachii: Lamniformes) du Paléocène
+    et de l''Eocène du Bassin de la mer du Nord. Bulletin de l''institut Royal des Sciences Naturelles de Belgique,
+    Sciences de la Terre 75:237-266'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Orpodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Orpodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

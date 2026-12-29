@@ -1,0 +1,79 @@
+name: Hologinglymostoma
+rank: genus
+parent: ginglymostomatidae
+incertae_sedis: false
+placement_note: ''
+authority: Noubhani and Cappetta 1997
+type_species: Hologinglymostoma jaegeri
+type_species_note: The only valid species.
+summary: Palaeocene nurse shark of Morocco known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 61.66
+  last_ma: 56
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Hologinglymostoma jaegeri
+  authority: Noubhani and Cappetta 1997
+  first_ma: 61.66
+  last_ma: 56
+  interval: Selandian–Paleocene
+  reference: original description
+formations:
+- formation: Couche II
+  group: ''
+  members: [IIa]
+  country: Morocco
+  regions: []
+  interval: Selandian–Thanetian
+  occurrences: 3
+  ma: [56.0, 61.66]
+  id: couche-ii-morocco
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Togo
+  regions: []
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-tabligbo-quarries-togo
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/03735c06-5d84-488f-899f-8eed343ddd63/vector.svg
+  png: https://images.phylopic.org/images/03735c06-5d84-488f-899f-8eed343ddd63/raster/735x1024.png
+  page: https://www.phylopic.org/images/03735c06-5d84-488f-899f-8eed343ddd63
+  attribution: based on photo by fokitochikito (https://www.inaturalist.org/observations/220751543)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Ginglymostoma cirratum
+  matched: Ginglymostomatidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Noubhani and H. Cappetta. 1997. Les Orectolobiformes, Carcharhiniformes et Myliobatiformes (Elasmobranchii,
+    Neoselachii) des bassins à phosphate du Maroc (Maastrichtien-Lutétien basal). Systématique, biostratigraphie,
+    évolution et dynamique des faunes. Palaeo Ichthyologica 8:1-327
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hologinglymostoma (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hologinglymostoma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

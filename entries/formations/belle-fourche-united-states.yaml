@@ -3,18 +3,30 @@ name: Belle Fourche
 rank: formation
 group: Colorado
 country: United States
-regions: [Montana, Wyoming]
+regions: [Montana, South Dakota, Wyoming]
 location:
-  lat: 44.561
-  lng: -104.506
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 43.525
+  lng: -103.8
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported, '"shale"']
-pbdb_collections: ['76731', '105791']
+environment: [marine indet., marginal marine indet.]
+lithology: ['"limestone"', '"shale"', not reported, conglomerate]
+pbdb_collections:
+- '52997'
+- '76731'
+- '105791'
+- '241419'
+- '241420'
+- '241421'
+- '241422'
+- '241423'
+- '241424'
+- '241425'
+- '241426'
+- '241427'
 includes: []
 summary: ''
 paleoenvironment: ''

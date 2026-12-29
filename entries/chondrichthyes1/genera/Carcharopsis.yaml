@@ -1,0 +1,132 @@
+name: Carcharopsis
+rank: genus
+parent: elasmobranchii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Elasmobranchii.
+authority: Agassiz 1843
+type_species: ''
+type_species_note: ''
+summary: Early Carboniferous shark with serrated, triangular teeth like those of a white shark.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 346.7
+  last_ma: 326.9
+  early_interval: Visean
+  late_interval: Serpukhovian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Carcharopsis prototypus
+  authority: Agassiz 1843
+  first_ma: 335.9
+  last_ma: 330.3
+  interval: Visean
+  reference: ''
+- name: Carcharopsis wortheni
+  authority: (Newberry and Worthen 1866)
+  first_ma: 346.7
+  last_ma: 326.9
+  interval: Visean–Serpukhovian
+  reference: ''
+formations:
+- formation: Fayetteville
+  group: ''
+  members: []
+  country: United States
+  regions: [Arkansas]
+  interval: Pendleian
+  occurrences: 2
+  ma: [326.9, 330.3]
+  id: fayetteville-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Mississippian
+  occurrences: 1
+  ma: [323.4, 358.86]
+  id: unnamed-huntsville-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Yorkshire]
+  interval: Brigantian
+  occurrences: 1
+  ma: [330.3, 335.9]
+  id: unnamed-pateley-bridge-united-kingdom
+- formation: Millstone Grit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Yorkshire]
+  interval: Brigantian
+  occurrences: 1
+  ma: [330.3, 335.9]
+  id: millstone-grit-united-kingdom
+- formation: Eyam Limestone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Brigantian
+  occurrences: 1
+  ma: [330.3, 335.9]
+  id: eyam-limestone-united-kingdom
+- formation: Mexican Spring
+  group: Perdido
+  members: []
+  country: United States
+  regions: [California]
+  interval: Visean
+  occurrences: 1
+  ma: [330.3, 346.7]
+  id: mexican-spring-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Carcharopsis.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Carcharopsis.jpg/960px-Carcharopsis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Carcharopsis.jpg
+  artist: ДиБгд
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2023-05-26'
+  caption: Carcharopsis
+  width: 3696
+  height: 3672
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/vector.svg
+  png: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/raster/512x252.png
+  page: https://www.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diademodus hydei
+  matched: Elasmobranchii
+  genus_level: false
+sources:
+- kind: original
+  text: L. Agassiz. 1843. Recherches Sur Les Poissons Fossiles. Tome I (18me livraison)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Carcharopsis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carcharopsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

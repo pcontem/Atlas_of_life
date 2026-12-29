@@ -1,0 +1,67 @@
+name: Carycinacanthus
+rank: genus
+parent: acanthodidae
+incertae_sedis: false
+placement_note: ''
+authority: Miles 1966
+type_species: Carycinacanthus lopatini
+type_species_note: The only valid species.
+summary: Little-known acanthodid "acanthodian" of the Early Carboniferous of Russia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 358.86
+  last_ma: 346.7
+  early_interval: Tournaisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Carycinacanthus lopatini
+  authority: Rohon 1889
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Lower Os’kin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarsk Krai]
+  interval: Tournaisian
+  occurrences: 1
+  ma: [346.7, 358.86]
+  id: lower-oskin-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/efd34171-3ad3-4de4-a044-490ae3904266/vector.svg
+  png: https://images.phylopic.org/images/efd34171-3ad3-4de4-a044-490ae3904266/raster/512x112.png
+  page: https://www.phylopic.org/images/efd34171-3ad3-4de4-a044-490ae3904266
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Acanthodes bronni
+  matched: Acanthodidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. Denison. 1979. Handbook of Paleoichthyology Volume 5 Acanthodii.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Carycinacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carycinacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

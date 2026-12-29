@@ -1,0 +1,68 @@
+name: Monopleurodus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Acanthodii.
+authority: Pander 1856
+type_species: Monopleurodus ohhesaarensis
+type_species_note: The only valid species.
+summary: Little-known stem chondrichthyan of the Silurian of Estonia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 421.6
+  last_ma: 419.62
+  early_interval: Pridoli
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Monopleurodus ohhesaarensis
+  authority: Pander 1856
+  first_ma: 421.6
+  last_ma: 419.62
+  interval: Pridoli
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Ohesaare
+  occurrences: 1
+  ma: [419.62, 421.6]
+  id: ohesaare-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Acanthodii
+  genus_level: false
+sources:
+- kind: literature
+  text: R. Denison. 1979. Handbook of Paleoichthyology Volume 5 Acanthodii.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Monopleurodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Monopleurodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

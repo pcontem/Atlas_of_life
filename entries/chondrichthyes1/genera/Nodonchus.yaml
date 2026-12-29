@@ -1,0 +1,78 @@
+name: Nodonchus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Acanthodii.
+authority: White 1961
+type_species: Nodonchus bambusifer
+type_species_note: The only valid species.
+summary: Little-known stem chondrichthyan of the Early Devonian of Bolivia and the United Kingdom.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 393.47
+  early_interval: Lochkovian
+  late_interval: Early Devonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Nodonchus bambusifer
+  authority: White 1961
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Catavi
+  group: ''
+  members: []
+  country: Bolivia
+  regions: []
+  interval: Early Devonian
+  occurrences: 1
+  ma: [393.47, 419.62]
+  id: catavi-bolivia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: unnamed-besom-farm-quarry-shropshire-upper-cornstone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Acanthodii
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nodonchus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nodonchus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

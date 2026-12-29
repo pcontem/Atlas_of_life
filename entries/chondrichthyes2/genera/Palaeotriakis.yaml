@@ -1,0 +1,90 @@
+name: Palaeotriakis
+rank: genus
+parent: triakidae
+incertae_sedis: false
+placement_note: ''
+authority: Guinot et al. 2013
+type_species: Palaeotriakis subserratus
+type_species_note: The only valid species.
+summary: Late Cretaceous houndshark of the English Chalk.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  early_interval: Santonian
+  late_interval: Campanian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Palaeotriakis subserratus
+  authority: (Underwood and Ward 2008)
+  first_ma: 85.7
+  last_ma: 72.2
+  interval: Santonian–Campanian
+  reference: original description
+formations:
+- formation: Newhaven Chalk
+  group: ''
+  members: [Taplow Phosphatic Chalk]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Santonian–Early Campanian
+  occurrences: 4
+  ma: [72.2, 85.7]
+  id: newhaven-chalk-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Middle Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: unnamed-overgrown-quarry-nnw-of-boxford-united-kingdom
+- formation: Culver Chalk
+  group: ''
+  members: [Spetisbury]
+  country: United Kingdom
+  regions: [England]
+  interval: Early Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: culver-chalk-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964/vector.svg
+  png: https://images.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964/raster/512x122.png
+  page: https://www.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Galeorhinus galeus
+  matched: Triakidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Guinot, C. J. Underwood, H. Cappetta, and D. J. Ward. 2013. Sharks (Elasmobranchii: Euselachii) from
+    the Late Cretaceous of France and the UK. Journal of Systematic Palaeontology 11:589-671'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeotriakis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeotriakis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Palaeotriakis”. English Wikipedia, revision 1388566294.
+  url: https://en.wikipedia.org/w/index.php?title=Palaeotriakis&oldid=1388566294
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

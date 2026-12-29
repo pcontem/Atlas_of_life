@@ -1,0 +1,92 @@
+name: Steinbachodus
+rank: genus
+parent: hybodontiformes
+incertae_sedis: false
+placement_note: ''
+authority: Reif 1980
+type_species: Steinbachodus estheriae
+type_species_note: Wikipedia taxobox, revision 1328761219.
+summary: Middle and Late Triassic hybodont of Germany and Austria, about 60 cm long.
+size:
+  length_m: [0.6, 0.6]
+  note: Estimate given in the cited Wikipedia revision.
+age:
+  first_ma: 241.464
+  last_ma: 227.3
+  early_interval: Ladinian
+  late_interval: Carnian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Steinbachodus estheriae
+  authority: Reif 1980
+  first_ma: 241.464
+  last_ma: 227.3
+  interval: Ladinian–Carnian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Carnian
+  occurrences: 5
+  ma: [227.3, 237.0]
+  id:
+  - unnamed-scheuermann-quarry-steinbach-germany
+  - unnamed-schollmann-quarry-sattelweiler-germany
+- formation: Erfurt
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Ladinian
+  occurrences: 1
+  ma: [237.0, 241.464]
+  id: erfurt-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: unnamed-quarry-south-of-eschenau-buhler-valley-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Hybodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'W. Reif. 1980. Tooth enameloid as a taxonomic criterion: 3. A new primitive shark family from the lower
+    Keuper. Neues Jahrbuch für Geologie und Paläontologie Abhandlungen 160:61-72'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Steinbachodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Steinbachodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Steinbachodus”. English Wikipedia, revision 1328761219.
+  url: https://en.wikipedia.org/w/index.php?title=Steinbachodus&oldid=1328761219
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

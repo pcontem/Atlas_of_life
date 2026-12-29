@@ -5,16 +5,20 @@ group: Dunkard
 country: United States
 regions: [Ohio, Pennsylvania, West Virginia]
 location:
-  lat: 39.876
+  lat: 39.813
   lng: -80.618
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 307.4
-  last_ma: 286.0
+  last_ma: 251.902
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine indet.]
+environment:
+- terrestrial indet.
+- lacustrine indet.
+- fluvial-lacustrine indet.
+- marine indet.
 lithology: ['"limestone"', not reported]
-pbdb_collections: ['85178', '126536', '126541', '127110', '176498', '178681']
+pbdb_collections: ['85178', '125957', '126536', '126541', '127110', '132415', '176498', '178681']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,70 @@
+name: Hubeiodus
+rank: genus
+parent: hybodontiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Hybodontiformes.
+authority: Shang et al. 2008
+type_species: Hubeiodus ziguiensis
+type_species_note: The only valid species.
+summary: Middle Jurassic freshwater hybodont of Hubei, China.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 174.7
+  last_ma: 161.5
+  early_interval: Middle Jurassic
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Hubeiodus ziguiensis
+  authority: Shang et al. 2008
+  first_ma: 174.7
+  last_ma: 161.5
+  interval: Middle Jurassic
+  reference: original description
+formations:
+- formation: Xietan
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Hubei]
+  interval: Middle Jurassic
+  occurrences: 2
+  ma: [161.5, 174.7]
+  id: xietan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Hybodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: Q. Shang, G. Cuny, and L. Chen. 2008. Early Middle Jurassic vertebrate microremains from the Three Gorges
+    area, southern China. Historical Biology 20(2):87-99
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hubeiodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hubeiodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

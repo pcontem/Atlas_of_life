@@ -1,0 +1,78 @@
+name: Cretasquatina
+rank: genus
+parent: squatiniformes
+incertae_sedis: false
+placement_note: ''
+authority: Maisey et al. 2020
+type_species: Cretasquatina americana
+type_species_note: The only valid species.
+summary: Late Cretaceous angel shark of the southern United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Late Cretaceous
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Cretasquatina americana
+  authority: Maisey et al. 2020
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Mooreville Chalk
+  group: Selma
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Early Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: mooreville-chalk-united-states
+- formation: Navesink
+  group: ''
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: navesink-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a0a4280-d123-4dd3-8158-a5a6439af44c/vector.svg
+  png: https://images.phylopic.org/images/3a0a4280-d123-4dd3-8158-a5a6439af44c/raster/512x253.png
+  page: https://www.phylopic.org/images/3a0a4280-d123-4dd3-8158-a5a6439af44c
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Squatina
+  matched: Squatinidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. G. Maisey, D. J. Ehret, and J. S. S. Denton. 2020. A new genus of Late Cretaceous angel shark (Elasmobranchii;
+    Squatinidae), with comments on squatinid phylogeny. American Museum Novitates 3954:1-29
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cretasquatina (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cretasquatina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

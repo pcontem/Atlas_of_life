@@ -1,0 +1,73 @@
+name: Eorhincodon
+rank: genus
+parent: rhincodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Li 1997
+type_species: Eorhincodon tianshanensis
+type_species_note: The only valid species.
+summary: Middle Eocene relative of the whale shark from western China.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 37.71
+  early_interval: Eocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eorhincodon tianshanensis
+  authority: Li 1997
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Eocene
+  reference: original description
+formations:
+- formation: Wulagen
+  group: Kashi
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Lutetian–Bartonian
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: wulagen-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ef0b81ab-a39e-4780-a572-e2849a23226b/vector.svg
+  png: https://images.phylopic.org/images/ef0b81ab-a39e-4780-a572-e2849a23226b/raster/512x141.png
+  page: https://www.phylopic.org/images/ef0b81ab-a39e-4780-a572-e2849a23226b
+  attribution: Scarlet23 (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Rhincodon typus
+  matched: Rhincodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. Li. 1997. Elasmobranchs from the Lower Tertiary of the western Tarim Basin, China, and their biostratigraphic
+    significance. Palaeoworld 7:107-136
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eorhincodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eorhincodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rhizoprionodon tianshanensis”. English Wikipedia, revision 1384587319.
+  url: https://en.wikipedia.org/w/index.php?title=Rhizoprionodon_tianshanensis&oldid=1384587319
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

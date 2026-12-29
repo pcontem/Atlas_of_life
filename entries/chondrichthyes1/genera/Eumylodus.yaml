@@ -1,0 +1,78 @@
+name: Eumylodus
+rank: genus
+parent: callorhinchidae
+incertae_sedis: false
+placement_note: ''
+authority: Leidy 1873
+type_species: Eumylodus laqueatus
+type_species_note: The only valid species.
+summary: Large Late Cretaceous chimaera of North America with massive tooth plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  early_interval: Santonian
+  late_interval: Late Cretaceous
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eumylodus laqueatus
+  authority: (Leidy 1873)
+  first_ma: 85.7
+  last_ma: 72.2
+  interval: Santonian–Late Cretaceous
+  reference: original description
+formations:
+- formation: Eutaw
+  group: ''
+  members: [Tombigbee Sand]
+  country: United States
+  regions: [Mississippi]
+  interval: Late Santonian–Early Campanian
+  occurrences: 1
+  ma: [72.2, 85.7]
+  id: eutaw-united-states
+- formation: Niobrara
+  group: ''
+  members: [Smoky Hill Chalk]
+  country: United States
+  regions: [Kansas]
+  interval: Middle Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: niobrara-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34/vector.svg
+  png: https://images.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34/raster/512x182.png
+  page: https://www.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34
+  attribution: Tambja (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Callorhinchus callorynchus
+  matched: Callorhinchidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Leidy. 1873. Part I. Contributions to the extinct vertebrate fauna of the western territories.  In F.
+    V. Hayden (ed.), Report of the United States Geological Survey of the Territories 1:1-358
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eumylodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eumylodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

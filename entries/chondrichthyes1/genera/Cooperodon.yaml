@@ -1,0 +1,69 @@
+name: Cooperodon
+rank: genus
+parent: elasmobranchii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Selachii.
+authority: Whitley 1956
+type_species: Cooperodon typicalis
+type_species_note: The only valid species.
+summary: Late Carboniferous fish of the United States named from microscopic remains, thought to come from a shark.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 298.9
+  early_interval: Kasimovian
+  late_interval: Gzhelian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Cooperodon typicalis
+  authority: (Gunnell 1933)
+  first_ma: 307
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: original description
+formations:
+- formation: Cherryvale shale
+  group: Kansas City
+  members: []
+  country: United States
+  regions: [Missouri]
+  interval: Kasimovian
+  occurrences: 3
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/vector.svg
+  png: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/raster/512x110.png
+  page: https://www.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hexanchus griseus
+  matched: Selachii
+  genus_level: false
+sources:
+- kind: original
+  text: G. P. Whitley. 1956. Ichthyological notes. The Australian Zoologist 12:251-261
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cooperodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cooperodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Archaeacanthus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Acanthodii.
+authority: Kade 1858
+type_species: Archaeacanthus quadrisulcatus
+type_species_note: The only valid species.
+summary: Little-known stem chondrichthyan of the Early Devonian to Middle Devonian of Belarus.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 382.31
+  early_interval: Emsian
+  late_interval: Givetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Archaeacanthus quadrisulcatus
+  authority: (Kade 1858)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belarus
+  regions: [Gormel, Vitebsk]
+  interval: Emsian–Givetian
+  occurrences: 2
+  ma: [382.31, 410.62]
+  id:
+  - unnamed-berdyzh1-borehole-230-8-234m-belarus
+  - unnamed-north-polotsk-1-borehole-belarus
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Acanthodii
+  genus_level: false
+sources:
+- kind: literature
+  text: A. S. Woodward. 1891. Catalogue of the Fossil Fishes in the British Museum (Natural History). Part II. Catalogue
+    of the Fossil Fishes in the British Museum (Natural History) 2
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Archaeacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archaeacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

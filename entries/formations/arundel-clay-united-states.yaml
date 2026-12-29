@@ -3,19 +3,25 @@ name: Arundel Clay
 rank: formation
 group: Potomac
 country: United States
-regions: [Maryland]
+regions: [Maryland, Nevada, New Jersey, Texas]
 location:
-  lat: 39.051
+  lat: 39.071
   lng: -76.869
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 119.57
-  last_ma: 113.2
+  first_ma: 143.1
+  last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., terrestrial indet., mire/swamp, wet floodplain]
+environment:
+- mire/swamp
+- wet floodplain
+- marine indet.
+- fluvial-lacustrine indet.
+- terrestrial indet.
 lithology: [claystone, mudstone]
-pbdb_collections: ['14376', '28432', '47347', '79430']
-includes: []
+pbdb_collections: ['14376', '28432', '47347', '79430', '124917']
+includes:
+- PBDB collection “Arundel Clay Facies, Potomac Group” has no formation but is a locality of the Arundel Clay.
 summary: ''
 paleoenvironment: ''
 sources:

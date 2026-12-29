@@ -1,0 +1,69 @@
+name: Thaumatacanthus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Chondrichthyes.
+authority: Waagen 1880
+type_species: Thaumatacanthus blanfordi
+type_species_note: The only valid species.
+summary: Little-known stem chondrichthyan of the Permian of Pakistan.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 254.14
+  last_ma: 251.902
+  early_interval: Changhsingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Thaumatacanthus blanfordi
+  authority: Waagen 1880
+  first_ma: 254.14
+  last_ma: 251.902
+  interval: Changhsingian
+  reference: original description
+formations:
+- formation: Chhidru
+  group: ''
+  members: []
+  country: Pakistan
+  regions: []
+  interval: Changhsingian
+  occurrences: 1
+  ma: [251.902, 254.14]
+  id: chhidru-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/vector.svg
+  png: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/raster/512x125.png
+  page: https://www.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa
+  attribution: Lankester Edwin Ray (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cladoselache fyleri
+  matched: Chondrichthyes
+  genus_level: false
+sources:
+- kind: original
+  text: W. H. Waagen. 1880. Productus Limestone Fossils, Part II. Salt Range Fossils, Palaeontologia Indica, Series
+    13 1(2):73-183
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Thaumatacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thaumatacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,79 @@
+name: Reticulodus
+rank: genus
+parent: acrodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Murry and Kirby 2002
+type_species: Reticulodus synergus
+type_species_note: The only valid species.
+summary: Late Triassic freshwater hybodont of Arizona and New Mexico with net-patterned teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 227.3
+  last_ma: 201.4
+  early_interval: Norian
+  late_interval: Rhaetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Reticulodus synergus
+  authority: Murry and Kirby 2002
+  first_ma: 227.3
+  last_ma: 201.4
+  interval: Norian–Rhaetian
+  reference: original description
+formations:
+- formation: Chinle
+  group: ''
+  members: [Owl Rock]
+  country: United States
+  regions: [Arizona]
+  interval: Norian–Rhaetian
+  occurrences: 3
+  ma: [201.4, 227.3]
+  id: chinle-united-states
+- formation: Garita Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: garita-creek-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Acrodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. A. Murry and R. E. Kirby. 2002. A new hybodont shark from the Chinle and Bull Canyon formations, Arizona,
+    Utah and New Mexico.  In A. B. Heckert, S. G. Lucas (eds.), Upper Triassic Stratigraphy and Paleontology, New
+    Mexico Museum of Natural History and Science Bulletin 21:87-106
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Reticulodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Reticulodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

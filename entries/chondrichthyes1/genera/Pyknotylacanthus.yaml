@@ -1,0 +1,85 @@
+name: Pyknotylacanthus
+rank: genus
+parent: elasmobranchii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Ctenacanthoidea.
+authority: Mutter and Rieber 2005
+type_species: ''
+type_species_note: ''
+summary: Early Triassic shark known from fin spines densely covered with tubercles.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 248.6
+  last_ma: 237
+  early_interval: Olenekian
+  late_interval: Middle Triassic
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pyknotylacanthus humboldtensis
+  authority: (Davidson 1919)
+  first_ma: 247
+  last_ma: 237
+  interval: Middle Triassic
+  reference: ''
+- name: Pyknotylacanthus spathianus
+  authority: Mutter and Rieber 2005
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+formations:
+- formation: Thaynes
+  group: ''
+  members: []
+  country: United States
+  regions: [Idaho]
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: thaynes-united-states
+- formation: Unnamed unit
+  group: Star Peak
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Anisian–Ladinian
+  occurrences: 1
+  ma: [237.0, 247.0]
+  id: star-peak-group-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a/vector.svg
+  png: https://images.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a/raster/512x161.png
+  page: https://www.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a
+  attribution: Gasmasque
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Ctenacanthus concinnus
+  matched: Ctenacanthoidea
+  genus_level: false
+sources:
+- kind: original
+  text: R. J. Mutter and H. Rieber. 2005. Pyknotylacanthus spathianus gen et sp nov, a new ctenacathoid from the
+    Early Triassic of Bear Lake (Idaho, USA). Revista Brasileira de Paleontologia 8(2):139-148
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pyknotylacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pyknotylacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

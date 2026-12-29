@@ -1,0 +1,70 @@
+name: Raineria
+rank: genus
+parent: euselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Elasmobranchii.
+authority: Osswald 1928
+type_species: Raineria osswaldi
+type_species_note: The only valid species.
+summary: Late Triassic shark of Austria known from scales or teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 205.7
+  last_ma: 201.4
+  early_interval: Rhaetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Raineria osswaldi
+  authority: Cappetta 1987
+  first_ma: 205.7
+  last_ma: 201.4
+  interval: Rhaetian
+  reference: original description
+formations:
+- formation: Kossen
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: kossen-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/vector.svg
+  png: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/raster/512x252.png
+  page: https://www.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diademodus hydei
+  matched: Elasmobranchii
+  genus_level: false
+sources:
+- kind: original
+  text: K. Osswald. 1928. Raineria nov. gen. Ein Selachier-Rostrum aus dem alpinen Rhat. Zeitschrift der Deutschen
+    Geologischen Gesellschaft 80:496-510
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Raineria (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Raineria
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

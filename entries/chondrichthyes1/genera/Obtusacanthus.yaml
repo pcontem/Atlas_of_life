@@ -1,0 +1,70 @@
+name: Obtusacanthus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Chondrichthyes.
+authority: Hanke and Wilson 2004
+type_species: Obtusacanthus corroconis
+type_species_note: The only valid species.
+summary: Early Devonian stem chondrichthyan of Canada with blunt fin spines, known from whole bodies.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Obtusacanthus corroconis
+  authority: Hanke and Wilson 2004
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Road River
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: road-river-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/vector.svg
+  png: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/raster/512x125.png
+  page: https://www.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa
+  attribution: Lankester Edwin Ray (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cladoselache fyleri
+  matched: Chondrichthyes
+  genus_level: false
+sources:
+- kind: original
+  text: G. F. Hanke and M. V. H. Wilson. 2004. New teleostome fishes and acanthodian systematics.  In G. Arratia,
+    M. Wilson, R. Cloutier (eds.), Recent Advances in the Origins and Early Radiation of Vertebrates
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Obtusacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Obtusacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

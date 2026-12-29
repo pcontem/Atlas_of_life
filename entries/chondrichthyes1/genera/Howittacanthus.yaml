@@ -1,0 +1,78 @@
+name: Howittacanthus
+rank: genus
+parent: acanthodidae
+incertae_sedis: false
+placement_note: ''
+authority: Long 1986
+type_species: Howittacanthus kentoni
+type_species_note: The only valid species.
+summary: Middle Devonian acanthodiform from lake beds of Victoria, Australia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Howittacanthus kentoni
+  authority: Long 1986
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Lower mudstone unit
+  group: Avon River
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: lower-mudstone-unit-australia
+- formation: Bindaree
+  group: Wellington Volcanic
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: bindaree-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/efd34171-3ad3-4de4-a044-490ae3904266/vector.svg
+  png: https://images.phylopic.org/images/efd34171-3ad3-4de4-a044-490ae3904266/raster/512x112.png
+  page: https://www.phylopic.org/images/efd34171-3ad3-4de4-a044-490ae3904266
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Acanthodes bronni
+  matched: Acanthodidae
+  genus_level: false
+sources:
+- kind: literature
+  text: C. J. Burrow, K. Trinajstic, and J. Long. 2012. First acanthodian from the Upper Devonian (Frasnian) Gogo
+    Formation, Western Australia. Historical Biology 24(4):349-357
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Howittacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Howittacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

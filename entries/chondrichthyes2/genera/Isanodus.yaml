@@ -1,0 +1,81 @@
+name: Isanodus
+rank: genus
+parent: lonchidiidae
+incertae_sedis: false
+placement_note: ''
+authority: Cuny et al. 2006
+type_species: Isanodus paladeji
+type_species_note: The only valid species.
+summary: Early Cretaceous freshwater hybodont of northeastern Thailand.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 121.4
+  early_interval: Barremian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Isanodus paladeji
+  authority: Cuny et al. 2006
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Sao Khua
+  group: Khorat
+  members: []
+  country: Thailand
+  regions: [Udon Thani]
+  interval: Late Barremian
+  occurrences: 2
+  ma: [121.4, 125.77]
+  id: sao-khua-thailand
+- formation: Temus Shale
+  group: Tembeling
+  members: []
+  country: Malaysia
+  regions: [Pahang]
+  interval: Early Cretaceous
+  occurrences: 1
+  ma: [100.5, 143.1]
+  id: temus-shale-malaysia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Hybodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: G. Cuny, V. Suteethorn, S. Kamha, E. Buffeteut, and M. Philippe. 2006. A new hybodont shark assemblage from
+    the Lower Cretaceous of Thailand. Historical Biology 18(1):21-31
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Isanodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Isanodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Isanodus”. English Wikipedia, revision 1388413326.
+  url: https://en.wikipedia.org/w/index.php?title=Isanodus&oldid=1388413326
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

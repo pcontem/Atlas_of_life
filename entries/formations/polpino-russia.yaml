@@ -3,19 +3,20 @@ name: Polpino
 rank: formation
 group: ''
 country: Russia
-regions: [Kursk]
+regions: [Belgorod, Bryansk, Kursk, Orenburg, Penza, Saratov]
 location:
   lat: 51.975
   lng: 35.95
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
-  last_ma: 93.9
+  last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [phosphorite]
-pbdb_collections: ['239002']
-includes: []
+environment: [marine indet., coastal indet.]
+lithology: [sandstone, phosphorite]
+pbdb_collections: ['213391', '214304', '239002']
+includes:
+- PBDB collection “Outcrop BPO-3a, Polpino” has no formation but is a locality of the Polpino.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -1,0 +1,83 @@
+name: Ankylacanthus
+rank: genus
+parent: gyracanthidae
+incertae_sedis: false
+placement_note: ''
+authority: Burrow et al. 2008
+type_species: ''
+type_species_note: ''
+summary: Gyracanthid known from large fin spines of the Early Devonian of Canada and Germany.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 393.47
+  early_interval: Pragian
+  late_interval: Emsian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Ankylacanthus convexus
+  authority: Burrow et al. 2008
+  first_ma: 413.02
+  last_ma: 393.47
+  interval: Pragian–Emsian
+  reference: ''
+- name: Ankylacanthus incurvus
+  authority: Burrow et al. 2008
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+formations:
+- formation: Campbellton
+  group: ''
+  members: []
+  country: Canada
+  regions: [New Brunswick]
+  interval: Emsian
+  occurrences: 3
+  ma: [393.47, 410.62]
+  id: campbellton-canada
+- formation: Wahnbach
+  group: ''
+  members: []
+  country: Germany
+  regions: [North Rhine-Westphalia]
+  interval: Siegen
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: wahnbach-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dc81639c-3123-49d5-b508-c622ceba18cc/vector.svg
+  png: https://images.phylopic.org/images/dc81639c-3123-49d5-b508-c622ceba18cc/raster/512x329.png
+  page: https://www.phylopic.org/images/dc81639c-3123-49d5-b508-c622ceba18cc
+  attribution: SeismicShrimp
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Gyracanthides murrayi
+  matched: Gyracanthidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Burrow, S. Turner, S. Desbiens, and R. Miller. 2008. Early Devonian putative gyracanthid acanthodians
+    from eastern Canada. Canadian Journal of Earth Sciences 45(8):897-908
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ankylacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ankylacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

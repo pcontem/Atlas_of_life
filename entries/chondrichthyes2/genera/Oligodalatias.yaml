@@ -1,0 +1,96 @@
+name: Oligodalatias
+rank: genus
+parent: dalatiidae
+incertae_sedis: false
+placement_note: ''
+authority: Welton 2016
+type_species: Oligodalatias jordani
+type_species_note: The only valid species.
+summary: Oligocene and Miocene kitefin shark of the northern Pacific.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 13.82
+  early_interval: Rupelian
+  late_interval: Langhian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Oligodalatias jordani
+  authority: Welton 2016
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Keasey
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: keasey-united-states
+- formation: Pittsburg Bluff
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: pittsburg-bluff-united-states
+- formation: Kirker
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: kirker-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: unnamed-mazan-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1173c269-c25a-4792-9d5c-39164f2caa55/vector.svg
+  png: https://images.phylopic.org/images/1173c269-c25a-4792-9d5c-39164f2caa55/raster/512x99.png
+  page: https://www.phylopic.org/images/1173c269-c25a-4792-9d5c-39164f2caa55
+  attribution: Ignacio Contreras
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Isistius brasiliensis
+  matched: Dalatiidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'B. J. Welton. 2016. A new dalatiid shark (Squaliformes: Daltaiidae) from the early Oligocene of Oregon
+    and California, USA. Fossil Record 5:289-302'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligodalatias (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligodalatias
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

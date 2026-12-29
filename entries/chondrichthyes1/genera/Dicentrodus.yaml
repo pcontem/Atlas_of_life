@@ -1,0 +1,93 @@
+name: Dicentrodus
+rank: genus
+parent: diplodoselachidae
+incertae_sedis: false
+placement_note: ''
+authority: Traquair 1888
+type_species: ''
+type_species_note: ''
+summary: Carboniferous xenacanth with large, saw-edged, two-pronged teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 298.9
+  early_interval: Kasimovian
+  late_interval: Pennsylvanian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Dicentrodus belemnoides
+  authority: (Zidek 1978)
+  first_ma: 307
+  last_ma: 298.9
+  interval: Pennsylvanian
+  reference: ''
+- name: Dicentrodus bicuspidatus
+  authority: Traquair 1881
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Oscar
+  group: ''
+  members: []
+  country: United States
+  regions: [Oklahoma]
+  interval: Late Pennsylvanian
+  occurrences: 1
+  ma: [298.9, 307.0]
+  id: oscar-united-states
+- formation: Garber Sandstone
+  group: Sumner
+  members: []
+  country: United States
+  regions: [Oklahoma]
+  interval: Permian
+  occurrences: 1
+  ma: [251.902, 298.9]
+  id: garber-sandstone-united-states
+- formation: Mattoon
+  group: ''
+  members: [Cohn Coal]
+  country: United States
+  regions: [Illinois]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: mattoon-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a7993edc-8ee1-4701-aae4-ee01bbf7e179/vector.svg
+  png: https://images.phylopic.org/images/a7993edc-8ee1-4701-aae4-ee01bbf7e179/raster/512x125.png
+  page: https://www.phylopic.org/images/a7993edc-8ee1-4701-aae4-ee01bbf7e179
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Lebachacanthus
+  matched: Diplodoselachidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'M. Ginter, O. Hampe, and C. J. Duffin. 2010. Chondrichthyes, Paleozoic Elasmobranchii: Teeth.  In H.P.
+    Schultze (ed.), Handbook of Paleoichthyology 3D:1-168'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dicentrodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dicentrodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,78 @@
+name: Folipistrix
+rank: genus
+parent: hemiscylliidae
+incertae_sedis: false
+placement_note: ''
+authority: Kriwet 2003
+type_species: Folipistrix digitulus
+type_species_note: The only valid species.
+summary: Jurassic carpet shark of France and Germany known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 182.9
+  last_ma: 170.9
+  early_interval: Toarcian
+  late_interval: Aalenian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Folipistrix digitulus
+  authority: Kriwet 2003
+  first_ma: 174.7
+  last_ma: 170.9
+  interval: Aalenian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Variabilis
+  occurrences: 6
+  ma: [174.7, 182.9]
+  id: [unnamed-feuguerolles-france, unnamed-nanteuil-france]
+- formation: Opalinuston
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Early Aalenian
+  occurrences: 1
+  ma: [170.9, 174.7]
+  id: opalinuston-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/vector.svg
+  png: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/raster/512x203.png
+  page: https://www.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4
+  attribution: Shigehiro Kuraku
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chiloscyllium punctatum
+  matched: Hemiscylliidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Kriwet. 2003. Neoselachian remains (Chondrichthyes, Elasmobranchii) from the Middle Jurassic of SW Germany
+    and NW Poland. Acta Palaeontologica Polonica 48(4):583-594
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Folipistrix (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Folipistrix
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

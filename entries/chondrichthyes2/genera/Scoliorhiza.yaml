@@ -1,0 +1,74 @@
+name: Scoliorhiza
+rank: genus
+parent: euselachii
+incertae_sedis: true
+placement_note: PBDB files it in Heterodontidae, following the old "cestraciont sharks"; no modern study supports
+  that place for these old spines and teeth.
+authority: Raymond 1925
+type_species: ''
+type_species_note: ''
+summary: Little-known shark named from isolated spines or teeth of the Early Carboniferous of Canada.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 353.7
+  last_ma: 346.7
+  early_interval: Tournaisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Scoliorhiza kellyi
+  authority: Raymond 1925
+  first_ma: 353.7
+  last_ma: 346.7
+  interval: Tournaisian
+  reference: ''
+- name: Scoliorhiza whitei
+  authority: (St John and Worthen 1875)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Livingstone
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Ivorian
+  occurrences: 1
+  ma: [346.7, 353.7]
+  id: livingstone-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c7fc467a-12ab-4034-9da0-62d225d835f4/vector.svg
+  png: https://images.phylopic.org/images/c7fc467a-12ab-4034-9da0-62d225d835f4/raster/512x202.png
+  page: https://www.phylopic.org/images/c7fc467a-12ab-4034-9da0-62d225d835f4
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Heterodontus
+  matched: Heterodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. E. Raymond. 1925. Two new fossil fishes from Alberta. The American Journal of Science, Fifth Series 10(60):551-555
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Scoliorhiza (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scoliorhiza
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

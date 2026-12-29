@@ -5,6 +5,7 @@ group: ''
 country: France
 regions:
 - Ain
+- Aisne
 - Allier
 - Alpes Maritimes
 - Alpes-de-Haute Provence
@@ -13,6 +14,7 @@ regions:
 - Aquitaine
 - Aquitaine Region
 - Ardeche
+- Ardennes
 - Auvergne
 - Auvergne Region
 - Auvergne-Rhône-Alpes
@@ -22,26 +24,34 @@ regions:
 - Centre-Val de Loire
 - Charente
 - Corse
+- Franche-Comté
 - Gard
 - Gers
+- Gironde
+- 'Gironde '
 - Haute-Loire
 - Herault
 - Indre-et-Loire
 - Laguedoc-Roussillon Region
+- Landes
 - Languedoc Roussillon Region
 - Languedoc-Roussillon Region
 - Limousin Region
 - Loir-et-Cher
 - Lot-et-Garonne
+- Loupian
 - Maine-et-Loire
+- Marne
 - Midi-Pyrenees
 - Midi-Pyrenees Region
 - Midi-Pyrenees region
 - Midi-Pyrénées
 - Montpellier
 - Occitanie
+- Oise
 - Provence
 - Provence-Alpes-Cote d'Azur Region
+- Provence-Alpes-Côte d'Azur
 - Puy-de-Dôme
 - Pyrénées-Orientales
 - Quercy
@@ -49,20 +59,22 @@ regions:
 - Region Centre
 - Rhone
 - Rhône-Alpes
+- Somme
 - Tarn
 - Tarn-et-Garonne
+- Touraine
 - Vaucluse
 location:
-  lat: 47.488
-  lng: 0.257
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 47.487
+  lng: 0.251
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 15.98
   last_ma: 9.67
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shoreface, fluvial indet., terrestrial indet., marine indet.]
+environment: [shoreface, terrestrial indet., marine indet., fluvial indet.]
 lithology: [sandstone, not reported]
-pbdb_collections: ['35441', '191825', '191828', '280871']
+pbdb_collections: ['35441', '191825', '191828', '280871', '280873']
 includes: []
 summary: ''
 paleoenvironment: ''

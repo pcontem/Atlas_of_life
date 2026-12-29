@@ -5,16 +5,33 @@ group: ''
 country: Italy
 regions: []
 location:
-  lat: 43.87
-  lng: 11.005
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 44.26
+  lng: 11.655
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 5.333
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [slope, deep-water indet., coastal indet., marine indet.]
-lithology: [claystone, marl, mudstone]
-pbdb_collections: ['96765', '206310', '277335', '277825']
+environment:
+- marine indet.
+- deep-water indet.
+- transition zone/lower shoreface
+- slope
+- coastal indet.
+lithology: [claystone, '"siliciclastic"', mudstone, marl]
+pbdb_collections:
+- '96765'
+- '206310'
+- '276779'
+- '277335'
+- '277540'
+- '277541'
+- '277542'
+- '277543'
+- '277824'
+- '277825'
+- '277826'
+- '277827'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,86 @@
+name: Erikodus
+rank: genus
+parent: caseodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Nielsen 1952
+type_species: Erikodus groenlandicus
+type_species_note: The only valid species.
+summary: Late Permian caseodontid of Greenland with rows of rounded, overlapping teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 259.857
+  last_ma: 254.14
+  early_interval: Wuchiapingian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Erikodus groenlandicus
+  authority: (Nielsen 1932)
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Wuchiapingian
+  occurrences: 2
+  ma: [254.14, 259.857]
+  id: [kap-stosch-greenland, unnamed-cape-stosch-section-f-120-m-greenland]
+- formation: Ravnefjeld
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Wuchiapingian
+  occurrences: 1
+  ma: [254.14, 259.857]
+  id: ravnefjeld-greenland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/993691c3-bb55-4e9f-96fb-ef96fc7faef9/vector.svg
+  png: https://images.phylopic.org/images/993691c3-bb55-4e9f-96fb-ef96fc7faef9/raster/512x267.png
+  page: https://www.phylopic.org/images/993691c3-bb55-4e9f-96fb-ef96fc7faef9
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Caseodus
+  matched: Caseodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. Nielsen. 1952. On new or little known Edestidae from the Permian and Triassic of East Greenland. Meddelelser
+    om Grønland 144(5):1-53
+- kind: literature
+  text: 'Duffin, Christopher J. 2016. Cochliodonts and chimaeroids: Arthur Smith Woodward and the holocephalians.
+    Geological Society, London, Special Publications 430(1): 137–154. doi:10.1144/SP430.9'
+- kind: literature
+  text: Bendix-Almgreen, Svend Erik 1976. Palaeovertebrate faunas of Greenland. Geology of Greenland. doi:10.22008/GPUB/38226
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Erikodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Erikodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Erikodus”. English Wikipedia, revision 1370052623.
+  url: https://en.wikipedia.org/w/index.php?title=Erikodus&oldid=1370052623
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

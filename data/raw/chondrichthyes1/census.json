@@ -1,13 +1,10 @@
 {
  "volume": "chondrichthyes1",
  "clades": [
-  "Acanthodii",
   "Holocephali",
-  "Elasmobranchii",
-  "Chondrichthyes"
+  "Elasmobranchii"
  ],
  "exclude": [
-  "Neoselachii",
   "Hybodontiformes",
   "Carcharhiniformes",
   "Lamniformes",
@@ -17,14 +14,10 @@
   "Squaliformes",
   "Squatiniformes",
   "Pristiophoriformes",
-  "Echinorhiniformes",
-  "Synechodontiformes",
   "Rajiformes",
   "Myliobatiformes",
   "Torpediniformes",
-  "Rhinopristiformes",
-  "Pristiformes",
-  "Pristidae"
+  "Rhinopristiformes"
  ],
  "pbdb_base": "Chondrichthyes^Neoselachii^Hybodontiformes,Acanthodii",
  "date": "2026-12-29",
@@ -127,10 +120,7 @@
   "Category:Permian sharks",
   "Category:Prehistoric holocephali"
  ],
- "gbif_missing": [
-  "Acanthodii",
-  "Chondrichthyes"
- ],
+ "gbif_missing": [],
  "col_bases": [
   "Chimaeriformes"
  ],
@@ -497,6 +487,19 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Orectolobiformes",
    "wikipedia": null
+  },
+  "Akmonistion": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Symmoriidae",
+   "order": "Symmoriiformes",
+   "wikipedia": "Akmonistion"
   },
   "Aktaua": {
    "sources": [
@@ -1198,6 +1201,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Atelomycterus"
+  },
+  "Atlanticopristis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Atlanticopristis"
   },
   "Atlantitrygon": {
    "sources": [
@@ -4419,6 +4433,19 @@
    "order": "",
    "wikipedia": "Haploblepharus"
   },
+  "Harpacanthus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Harpacanthidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Harpacanthus"
+  },
   "Harpacodus": {
    "sources": [
     "pbdb"
@@ -4466,6 +4493,19 @@
    "family": "Rhinochimaeridae",
    "order": "Chimaeriformes",
    "wikipedia": "Harriotta"
+  },
+  "Heckelodes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Heckelodes"
   },
   "Hedronchus": {
    "sources": [
@@ -6927,6 +6967,17 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Oracanthus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gyracanthidae",
+   "order": "Climatiiformes",
+   "wikipedia": null
+  },
   "Orectoloboides": {
    "sources": [
     "pbdb",
@@ -7081,6 +7132,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Otodus"
+  },
+  "Oxynotus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Oxynotidae",
+   "order": "Squaliformes",
+   "wikipedia": "Oxynotus"
   },
   "Oxytomodus": {
    "sources": [
@@ -10826,11 +10889,9 @@
   "Acanthidium": "PBDB: subjective synonym of Etmopterus",
   "Acanthorhinus": "PBDB: objective synonym of Squalus",
   "Acrodobatis": "PBDB: subjective synonym of Ginglymostoma",
-  "Akmonistion": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Anareodus": "PBDB: subjective synonym of Aztecodus",
   "Areyonga": "PBDB: replaced by Areyongalepis",
   "Asteraganthus": "GBIF: synonym of Asteracanthus Agassiz, 1837",
-  "Atlanticopristis": "not_written.yaml: not in this group",
   "Atractophorus": "PBDB: subjective synonym of Centrophorus",
   "Auluxacanthus": "GBIF: heterotypic synonym of Ischyodus Egerton, 1843",
   "Bahariyodon": "GBIF: doubtful",
@@ -10901,10 +10962,8 @@
   "Gyrocalamus": "GBIF: synonym of Fayolia B.Renault & R.Zeiller, 1884",
   "Gyropleurodus": "PBDB: subjective synonym of Heterodontus",
   "Hariotta": "GBIF: synonym of Harriotta Goode & Bean, 1895",
-  "Harpacanthus": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Harpago": "PBDB: subjective synonym of Thrinacodus",
   "Harpagodens": "PBDB: subjective synonym of Thrinacodus",
-  "Heckelodes": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Heterodontobatis": "PBDB: subjective synonym of Heterodontus",
   "Heteroscymnus": "PBDB: subjective synonym of Rhinoscymnus",
   "Hydbolagus": "GBIF: synonym of Hydrolagus Gill, 1862",
@@ -10934,12 +10993,10 @@
   "Nebrodes": "PBDB: objective synonym of Nebrius",
   "Oniscina": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Onychoselache": "GBIF: doubtful",
-  "Oracanthus": "excluded.yaml: junior synonym",
   "Ornatilabrilancea": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Orthacodus": "PBDB: nomen dubium Elasmobranchii",
   "Orthodon": "excluded.yaml: junior synonym",
   "Orthybodus": "GBIF: heterotypic synonym of Hybodus Agassiz, 1837",
-  "Oxynotus": "excluded.yaml: junior synonym",
   "Palaeomicroides": "PBDB: subjective synonym of Protoxynotus",
   "Paracentroscyllium": "PBDB: subjective synonym of Centroscyllium",
   "Parahybodus": "GBIF: synonym of Hybodus Agassiz, 1837",
@@ -10983,7 +11040,7 @@
   "Synchismus": "PBDB: subjective synonym of Chiloscyllium",
   "Taquaralodus": "GBIF: doubtful",
   "Thrinax": "PBDB: subjective synonym of Chlamydoselachus",
-  "Tomodus": "excluded.yaml: junior synonym",
+  "Tomodus": "PBDB: replaced by Icanodus",
   "Trichorhipis": "GBIF: doubtful",
   "Tristichius": "GBIF: synonym of Tristychius Agassiz, 1837",
   "Tropidodus": "PBDB: subjective synonym of Heterodontus",

@@ -5,16 +5,39 @@ group: ''
 country: Czech Republic
 regions: [Moravia]
 location:
-  lat: 49.416
-  lng: 17.804
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  lat: 49.517
+  lng: 22.108
+  basis: median of 18 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet., offshore, coastal indet.]
-lithology: [claystone, marl, mudstone]
-pbdb_collections: ['104941', '125331', '159705', '219754', '226876', '226878', '277603', '277604']
+environment:
+- marine indet.
+- carbonate indet.
+- offshore
+- coastal indet.
+- basinal (siliciclastic)
+lithology: [claystone, marl, '"shale"', mudstone]
+pbdb_collections:
+- '104941'
+- '125331'
+- '159705'
+- '219754'
+- '226876'
+- '226878'
+- '276528'
+- '276529'
+- '276530'
+- '276532'
+- '276543'
+- '276544'
+- '276545'
+- '277603'
+- '277604'
+- '280427'
+- '280428'
+- '280429'
 includes: []
 summary: ''
 paleoenvironment: ''

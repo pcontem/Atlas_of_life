@@ -1,0 +1,111 @@
+name: Hypogaleus
+rank: genus
+parent: triakidae
+incertae_sedis: false
+placement_note: ''
+authority: Smith 1957
+type_species: Hypogaleus hyugaensis
+type_species_note: The only valid species.
+summary: Blacktip tope, a slender houndshark of scattered places in the western Indo-Pacific.
+extant: true
+size:
+  length_m: [1.27, 1.27]
+  note: Greatest length given in the cited Wikipedia revision.
+age:
+  first_ma: 23.04
+  last_ma: 0
+  early_interval: Miocene
+  late_interval: Pleistocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Hypogaleus hyugaensis
+  authority: (Miyosi 1939)
+  first_ma: 0.774
+  last_ma: 0.0117
+  interval: Pleistocene
+  reference: original description
+formations:
+- formation: Pungo River
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Aquitanian–Langhian
+  occurrences: 1
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
+- formation: Miyata
+  group: ''
+  members: [Sha’ana Tuffaceous Sand]
+  country: Japan
+  regions: [Kanagawa]
+  interval: Middle Pleistocene–Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.774]
+  id: miyata-japan
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 24
+  gbif_key: 2418300
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Hypogaleus hyugaensis.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Hypogaleus_hyugaensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Hypogaleus_hyugaensis.jpg
+  artist: CSIRO National Fish Collection
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  date: '2011-08-16'
+  caption: Hypogaleus hyugaensis
+  width: 425
+  height: 141
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964/vector.svg
+  png: https://images.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964/raster/512x122.png
+  page: https://www.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Galeorhinus galeus
+  matched: Triakidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. W. Purdy, V. P. Schneider, S. P. Applegate, J. H. McLellan, R. L. Meyer, and B. H. Slaughter. 2001. The
+    Neogene sharks, rays, and bony fishes from Lee Creek Mine, Aurora, North Carolina. Smithsonian Contributions
+    to Paleobiology 90:71-202
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hypogaleus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hypogaleus
+- kind: database
+  text: Catalogue of Life, latest release — Hypogaleus Smith, 1957 and its accepted living species (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KV9P3
+- kind: encyclopedia
+  text: Wikipedia contributors. “Blacktip tope”. English Wikipedia, revision 1367470511.
+  url: https://en.wikipedia.org/w/index.php?title=Blacktip_tope&oldid=1367470511
+- kind: database
+  text: GBIF.org — occurrence records of Hypogaleus per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2418300
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

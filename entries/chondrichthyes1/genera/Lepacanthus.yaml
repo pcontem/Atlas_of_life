@@ -1,0 +1,68 @@
+name: Lepacanthus
+rank: genus
+parent: xenacanthidae
+incertae_sedis: false
+placement_note: ''
+authority: Arthaber 1896
+type_species: Lepacanthus gracilis
+type_species_note: The only valid species.
+summary: Little-known xenacanth of the Middle Triassic of Austria.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 244.4
+  last_ma: 241.464
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Lepacanthus gracilis
+  authority: Arthaber 1896
+  first_ma: 244.4
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Gutenstein
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Pelsonian–Illyrian
+  occurrences: 1
+  ma: [241.464, 244.4]
+  id: gutenstein-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e94f5860-6496-4a24-bc4e-4f89b4604d96/vector.svg
+  png: https://images.phylopic.org/images/e94f5860-6496-4a24-bc4e-4f89b4604d96/raster/512x317.png
+  page: https://www.phylopic.org/images/e94f5860-6496-4a24-bc4e-4f89b4604d96
+  attribution: Kanchi Nanjo
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Monocentris japonicus
+  matched: Lepacanthus
+  genus_level: true
+sources:
+- kind: original
+  text: G. Arthaber. 1896. Die Cephalopodenfauna der Reiflinger Kalke. Beiträge zur Paläontologie und Geologie Österreich-Ungarns
+    und des Orients 10:1-111
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lepacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

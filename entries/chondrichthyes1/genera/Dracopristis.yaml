@@ -1,0 +1,101 @@
+name: Dracopristis
+rank: genus
+parent: heslerodidae
+incertae_sedis: false
+placement_note: Position after Hodnett and colleagues 2024, as cited by the Wikipedia article on Ctenacanthiformes.
+authority: Hodnett et al. 2021
+type_species: Dracopristis hoffmanorum
+type_species_note: The only valid species.
+summary: The "dragon shark" of New Mexico, a 2-m ctenacanth with two long spines on the back.
+size:
+  length_m: [2.06, 2.06]
+  note: Type specimen, from the cited Wikipedia revision.
+age:
+  first_ma: 303.7
+  last_ma: 298.9
+  early_interval: Gzhelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dracopristis hoffmanorum
+  authority: Hodnett et al. 2021
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: original description
+formations:
+- formation: Wild Cow
+  group: Madera
+  members: [Pine Shadow]
+  country: United States
+  regions: [New Mexico]
+  interval: Virgilian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: wild-cow-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Dracopristis hoffmanorum.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Dracopristis_hoffmanorum.png/960px-Dracopristis_hoffmanorum.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Dracopristis_hoffmanorum.png
+  artist: Gasmasque
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2022-02-09'
+  caption: Dracopristis hoffmanorum
+  width: 4800
+  height: 2350
+  review: unreviewed
+- kind: fossil
+  file: Dracopristis skeleton cast.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dracopristis_skeleton_cast.jpg/960px-Dracopristis_skeleton_cast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Dracopristis_skeleton_cast.jpg
+  artist: Hemiauchenia
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2026-02-25'
+  caption: Dracopristis skeleton cast
+  width: 3840
+  height: 2891
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/4fc0d882-8833-4835-b0d5-3cbc7340daa2/vector.svg
+  png: https://images.phylopic.org/images/4fc0d882-8833-4835-b0d5-3cbc7340daa2/raster/512x238.png
+  page: https://www.phylopic.org/images/4fc0d882-8833-4835-b0d5-3cbc7340daa2
+  attribution: Russell Engelman (modified from Hodnett et al., 2021)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Dracopristis hoffmanorum
+  matched: Dracopristis
+  genus_level: true
+sources:
+- kind: original
+  text: J. Hodnett, E. Grogan, R. Lund, S. Lucas, T. Suazo, D. Elliott, and J. Pruitt. 2021. Ctenacanthiform sharks
+    from the Late Pennsylvanian (Missourian) Tinajas Member of the Atrasado Formation, central New Mexico. New Mexico
+    Museum of Natural History and Science Bulletin 84:391-424
+- kind: literature
+  text: Wilk, Olga; Olive, Sebastien; Pradel, Alan; Den Blaauwen, Jan L.; Szrek, Piotr 2021. The first lower jaw
+    of a ctenacanthid shark from the Late Devonian (Famennian) of Belgium. Journal of Vertebrate Paleontology 41(3).
+    doi:10.1080/02724634.2021.1960537
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dracopristis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dracopristis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dracopristis”. English Wikipedia, revision 1370052116.
+  url: https://en.wikipedia.org/w/index.php?title=Dracopristis&oldid=1370052116
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

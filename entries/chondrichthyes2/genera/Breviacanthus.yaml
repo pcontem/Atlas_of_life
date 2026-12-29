@@ -1,0 +1,70 @@
+name: Breviacanthus
+rank: genus
+parent: squalomorphi
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Protospinacidae.
+authority: Maisey 1976
+type_species: Breviacanthus brevis
+type_species_note: The only valid species.
+summary: Middle Jurassic shark of England known from short fin spines.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 165.3
+  early_interval: Bathonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Breviacanthus brevis
+  authority: (Philips 1871)
+  first_ma: 168.2
+  last_ma: 165.3
+  interval: Bathonian
+  reference: original description
+formations:
+- formation: Forest Marble
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: forest-marble-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: taynton-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. G. Maisey. 1976. The Middle Jurassic selachian fish Breviacanthus n. g. Neues Jahrbuch für Geologie und
+    Paläontologie, Monatshefte 1976(7):432-438
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Breviacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Breviacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

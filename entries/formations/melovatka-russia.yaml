@@ -3,18 +3,32 @@ name: Melovatka
 rank: formation
 group: ''
 country: Russia
-regions: [Volgograd]
+regions: [Penza, Saratov, Volgograd]
 location:
-  lat: 50.881
-  lng: 44.736
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 51.547
+  lng: 45.725
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
-lithology: [phosphorite]
-pbdb_collections: ['92399']
+lithology: [sandstone, not reported, phosphorite]
+pbdb_collections:
+- '92399'
+- '213392'
+- '213393'
+- '213395'
+- '213396'
+- '241522'
+- '241523'
+- '241524'
+- '242233'
+- '242234'
+- '242235'
+- '242236'
+- '242237'
+- '242238'
 includes: []
 summary: ''
 paleoenvironment: ''

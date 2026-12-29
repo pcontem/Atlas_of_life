@@ -1,21 +1,23 @@
 id: conemaugh-united-states
 name: Conemaugh
 rank: formation
-group: ''
+group: Conemaugh, Strawn
 country: United States
-regions: [Pennsylvania]
+regions: [Alabama, Iowa, Nebraska, New Mexico, Ohio, Pennsylvania, Texas, West Virginia]
 location:
-  lat: 41.833
-  lng: -75.878
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 40.381
+  lng: -80.02
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 307.0
+  first_ma: 358.86
   last_ma: 298.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: ['"shale"']
-pbdb_collections: ['197955']
-includes: []
+environment: [marine indet., carbonate indet., terrestrial indet.]
+lithology: ['"limestone"', not reported, '"shale"']
+pbdb_collections: ['124708', '132448', '132449', '159903', '159904', '197955']
+includes:
+- PBDB collection “King Quarry [Noble Limestone Mbr, Conemaugh Gp]” has no formation but is a locality of the Conemaugh.
+- PBDB collection “Petalodus tooth - Ames Formation, Conemaugh” has no formation but is a locality of the Conemaugh.
 summary: ''
 paleoenvironment: ''
 sources:
