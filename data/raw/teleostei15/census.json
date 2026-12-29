@@ -49,11 +49,12 @@
   "Ostracoberycidae",
   "Banjosidae",
   "Dinopercidae",
-  "Symphysanodontidae"
+  "Symphysanodontidae",
+  "Dinolestidae"
  ],
  "exclude": [],
- "pbdb_base": "Labriformes,Centrarchiformes,Acropomatiformes,Pempheriformes,Trachiniformes,Labridae,Scaridae,Odacidae,Phyllopharyngodontidae,Centrogenyidae,Pinguipedidae,Cheimarrichthyidae,Uranoscopidae,Ammodytidae,Centrarchidae,Elassomatidae,Sinipercidae,Enoplosidae,Percichthyidae,Percaliidae,Terapontidae,Kyphosidae,Girellidae,Microcanthidae,Scorpididae,Oplegnathidae,Kuhliidae,Dichistiidae,Cirrhitidae,Cheilodactylidae,Latridae,Aplodactylidae,Chironemidae,Parascorpididae,Acropomatidae,Synagropidae,Malakichthyidae,Howellidae,Epigonidae,Lateolabracidae,Polyprionidae,Stereolepididae,Pempheridae,Glaucosomatidae,Bathyclupeidae,Champsodontidae,Creediidae,Hemerocoetidae,Leptoscopidae,Pentacerotidae,Ostracoberycidae,Banjosidae,Dinopercidae,Symphysanodontidae,Acanthonotus,Amphiperca,Apolectus,Avitolabrax,Bassanichthys,Bilinia,Blotichthys,Bradyurus,Callipteryx,Callyodon,Dapaloides,Eocottus,Eoserranus,Frigoichthys,Frippia,Gillidia,Hendrixella,Hepthocara,Hypacanthus,Jimtylerius,Latellopsis,Latilus,Lonchistium,Maccullochella,Maena,Malacopygaeus,Matarchia,Merriamina,Montepostalia,Odonteobolca,Oliganodon,Oligoserranoides,Palaeoperca,Parapelates,Paraplatax,Parapygaeus,Pararhenanoperca,Pavarottia,Pelates,Percalates,Phosphichthys,Plagioholocentrus,Platylates,Portentosoceros,Praegaleagra,Priacanthopsis,Propygidium,Pseudopriacanthus,Quasicichla,Quasinectes,Rhenanoperca,Robertannia,Scombrosphyraena,Semlikiichthys,Smaris,Smerdis,Sorbinia,Sphyraenops,Squamibolcoides,Synagrops,Tetrapterus,Tortonesia,Tungtingichthys,Veronabrax,Voltamulloides,Wangia,Trispinachidae",
- "date": "2026-12-28",
+ "pbdb_base": "Boreocentrarchus,Eochampsodon,Plesiopercichthys,Santosius,Synagropoides,Dinolestes,Crassilabrus,Concholabrus,Parodax,Priobodianus",
+ "date": "2026-12-29",
  "since": 2023,
  "wikipedia_config": {
   "pbdb": "Labriformes",
@@ -274,7 +275,8 @@
   "Uranoscopidae",
   "Synagropidae",
   "Stereolepididae",
-  "Pentacerotidae"
+  "Pentacerotidae",
+  "Dinolestidae"
  ],
  "valid": {
   "Abatetia": {
@@ -7937,6 +7939,118 @@
    "family": "Labridae",
    "order": "Labriformes",
    "wikipedia": null
+  },
+  "Boreocentrarchus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Concholabrus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Crassilabrus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Dinolestes": {
+   "sources": [
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dinolestidae",
+   "order": "Pempheriformes",
+   "wikipedia": null
+  },
+  "Eochampsodon": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Parodax": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Parodax"
+  },
+  "Plesiopercichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Priobodianus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Santosius": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Synagropoides": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   }
  },
  "doubtful": {
@@ -8392,7 +8506,9 @@
   "Xystramia": "GBIF: synonym of Epigonus Rafinesque, 1810",
   "Ypsiscarus": "GBIF: synonym of Chlorurus Swainson, 1839",
   "Zalescopus": "GBIF: synonym of Uranoscopus Linnaeus, 1758",
-  "Zeodrius": "GBIF: synonym of Goniistius Gill, 1862"
+  "Zeodrius": "GBIF: synonym of Goniistius Gill, 1862",
+  "Lanioperca": "GBIF: synonym of Dinolestes Klunzinger, 1872",
+  "Neosphyraena": "GBIF: synonym of Dinolestes Klunzinger, 1872"
  },
  "other_volume": {
   "Archeria": "tetrapoda1",
