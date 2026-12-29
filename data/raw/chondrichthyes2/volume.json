@@ -9,26 +9,27 @@
 "Hexanchiformes",
 "Squaliformes",
 "Squatiniformes",
-"Pristiophoriformes"
+"Pristiophoriformes",
+"Synechodontiformes"
 ],
 "exclude": [],
 "census_date": "2026-12-29",
 "built": "2026-12-29",
 "counts": {
-"valid": 475,
-"extinct": 362,
+"valid": 486,
+"extinct": 373,
 "living": 113,
 "with_entry": 0,
 "gaps": {
 "authority": 11,
-"type_species": 241,
-"species": 53,
+"type_species": 246,
+"species": 54,
 "age": 46,
 "formations": 61,
-"wikipedia": 242,
-"literature": 189,
-"images": 285,
-"silhouette": 22,
+"wikipedia": 252,
+"literature": 192,
+"images": 294,
+"silhouette": 30,
 "distribution": 4
 }
 },
@@ -39843,6 +39844,75 @@
 "images"
 ]
 },
+"Gibbechinorhinus": {
+"name": "Gibbechinorhinus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Cappetta 1990",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Gibbechinorhinus lewyi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Gibbechinorhinus lewyi",
+"authority": "Cappetta 1990",
+"first_ma": 83.6,
+"last_ma": 72.2
+}
+],
+"age": {
+"first_ma": 83.6,
+"last_ma": 72.2,
+"early": "Campanian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Mishash",
+"country": "Israel",
+"interval": "Late Campanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Echinorhinidae",
+"family": "Echinorhinidae",
+"order": "Echinorhiniformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "H. Cappetta. 1990. Echinorhinidae nouveau (Neoselachii, Squaliformes) du Crétacé supérieur du Negev (Israël). Neues Jahrbuch für Geologie und Paläontologie - Monatshefte 1990:741-749",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Gibbechinorhinus.jpg"
+},
+"silhouette": {
+"matched": "Echinorhinidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Ginglymostoma": {
 "name": "Ginglymostoma",
 "extant": true,
@@ -55266,6 +55336,83 @@
 "images"
 ]
 },
+"Keichouodus": {
+"name": "Keichouodus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Li et al. 2022",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Keichouodus nimaiguensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Keichouodus nimaiguensis",
+"authority": "Li et al. 2022",
+"first_ma": 239.48,
+"last_ma": 233.6
+}
+],
+"age": {
+"first_ma": 239.48,
+"last_ma": 233.6,
+"early": "Ladinian",
+"late": "Carnian",
+"source": "PBDB",
+"occurrences": 8
+},
+"formations": [
+{
+"formation": "Falang",
+"country": "China",
+"interval": "Longobardian–Julian",
+"n": 8
+}
+],
+"placement": {
+"pbdb_parent": "Synechodontiformes",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Synechodontiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. C. Li, Z. Y. Sun, G. Cuny, C. Ji, D. Y. Jiang, and M. Zhou. 2022. An unusual shark assemblage from the Ladinian-Carnian interval of South China. Papers in Palaeontology 8(e1404)",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Jiachun Li, Zuo-Yu Sun, Gilles Cuny, Cheng Ye Ji, D. Jiang, ",
+"title": "An unusual shark assemblage from the Ladinian–Carnian interval of South China",
+"doi": "10.1002/spp2.1404",
+"oa": false,
+"in_title": false,
+"abstract": "A detailed taxonomic study of a diverse chondrichthyan fauna from the Ladinian–Carnian (Middle–Late Triassic) interval at Nimaigu locality in Guizhou Province, South China is presented. Six taxa are described, two of which are assigned to Elasmobranchii incertae sedis (aff. Rosaodus sp., Rosaodus xingyiensis gen. et sp. nov.) and three to the Euselachii (Euselachii gen. et sp. indet., Favusodus orientalis gen. et sp. nov., Keichouodus nimaiguensis gen. et sp. nov.), while the last one represents a possible Holocephali (aff. Arctacanthus sp.). Their stratigraphic distribution is documented on a bed‐by‐bed basis. This fauna is unusual because it is dominated by sharks with a cladodont‐like den"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Keichouodus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Kenolamna": {
 "name": "Kenolamna",
 "extant": false,
@@ -63066,6 +63213,83 @@
 },
 "gaps": []
 },
+"Mucrovenator": {
+"name": "Mucrovenator",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Cuny et al. 2001",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Mucrovenator minimus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Mucrovenator minimus",
+"authority": "Cuny et al. 2001",
+"first_ma": 245.19,
+"last_ma": 244.4
+}
+],
+"age": {
+"first_ma": 245.19,
+"last_ma": 244.4,
+"early": "Anisian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Favret",
+"country": "United States",
+"interval": "Bithynian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Synechodontiformes",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Synechodontiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "G. Cuny, O. Rieppel, and P. M. Sander. 2001. The shark fauna from the Middle Triassic (Anisian) of north-western Nevada. Zoological Journal of the Linnean Society 133:285-301",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2001,
+"authors": "Gilles Cuny, Olivier C. Rieppel, Paul Martin Sander",
+"title": "The shark fauna from the Middle Triassic (Anisian) of North-Western Nevada",
+"doi": "10.1111/j.1096-3642.2001.tb00627.x",
+"oa": false,
+"in_title": false,
+"abstract": "The shark fauna from the Anisian of Nevada is dominated by durophagous hybodontiforms but also shows an important neoselachian component. Two new species of hybodontiform sharks, Acrodus cuneocostatus and Polyacrodus bucheri, are described in addition to a new neoselachian taxon: Mucrovenator minimus. The enameloid of the teeth of Acrodus and Polyacrodus comprises two layers, an outer compact layer and an inner bundled layer. For the typical three-layered enameloid of neoselachian teeth, we propose to replace the terms parallel-fibred enameloid and tangled-fibred enameloid by the more appropriate parallel-bundled and tangled-bundled enameloid."
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Mucrovenator.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Mustelus": {
 "name": "Mustelus",
 "extant": true,
@@ -65625,6 +65849,258 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Nemacanthus": {
+"name": "Nemacanthus",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Agassiz 1836",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Nemacanthus bosnensis",
+"authority": "(Katzer 1916)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Nemacanthus elegans",
+"authority": "(Evans 1904)",
+"first_ma": 250.8,
+"last_ma": 247
+},
+{
+"name": "Nemacanthus filifer",
+"authority": "Agassiz 1836",
+"first_ma": 205.7,
+"last_ma": 201.4
+},
+{
+"name": "Nemacanthus minor",
+"authority": "Davis 1881",
+"first_ma": 205.7,
+"last_ma": 201.4
+},
+{
+"name": "Nemacanthus monilifer",
+"authority": "Agassiz 1836",
+"first_ma": 227.3,
+"last_ma": 174.7
+},
+{
+"name": "Nemacanthus nicolensis",
+"authority": "(Duffin 1993)",
+"first_ma": 205.7,
+"last_ma": 201.4
+},
+{
+"name": "Nemacanthus speciosus",
+"authority": "Winckler 1861",
+"first_ma": 205.7,
+"last_ma": 201.4
+}
+],
+"age": {
+"first_ma": 266.9,
+"last_ma": 174.7,
+"early": "Wordian",
+"late": "Toarcian",
+"source": "PBDB",
+"occurrences": 83
+},
+"formations": [
+{
+"formation": "Westbury",
+"country": "United Kingdom",
+"interval": "Rhaetian",
+"n": 24
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Rhaetian",
+"n": 16
+},
+{
+"formation": "Unnamed unit",
+"country": "United Kingdom",
+"interval": "Rhaetian–Pliensbachian",
+"n": 7
+},
+{
+"formation": "Exter",
+"country": "Germany",
+"interval": "Rhaetian",
+"n": 6
+},
+{
+"formation": "Unnamed unit",
+"country": "Luxembourg",
+"interval": "Alaunian–Levesquei",
+"n": 5
+},
+{
+"formation": "Grès de Mortinsart",
+"country": "Belgium",
+"interval": "Norian–Hettangian",
+"n": 5
+},
+{
+"formation": "Thaynes",
+"country": "United States",
+"interval": "Smithian–Spathian",
+"n": 2
+},
+{
+"formation": "Grès à Avicula contorta",
+"country": "France",
+"interval": "Rhaetian",
+"n": 2
+},
+{
+"formation": "Sables de Mortinsart",
+"country": "Belgium",
+"interval": "Rhaetian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Rhaetian",
+"n": 2
+},
+{
+"formation": "Grès de Infralias",
+"country": "France",
+"interval": "Rhaetian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Netherlands",
+"interval": "Rhaetian",
+"n": 2
+},
+{
+"formation": "Grès de Boisset",
+"country": "France",
+"interval": "Rhaetian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Poland",
+"interval": "Carnian",
+"n": 1
+},
+{
+"formation": "Khuff",
+"country": "Oman",
+"interval": "Wordian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Belgium",
+"interval": "Toarcian",
+"n": 1
+},
+{
+"formation": "Magnesian Conglomerate",
+"country": "United Kingdom",
+"interval": "Rhaetian",
+"n": 1
+},
+{
+"formation": "Kössener Schichten",
+"country": "Austria",
+"interval": "Rhaetian",
+"n": 1
+},
+{
+"formation": "Vikinghøgda",
+"country": "Svalbard",
+"interval": "Spathian",
+"n": 1
+},
+{
+"formation": "Kossen",
+"country": "Germany",
+"interval": "Rhaetian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Palaeospinacidae",
+"family": "Palaeospinacidae",
+"order": "Synechodontiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. Agassiz. 1836. Recherches Sur Les Poissons Fossiles. Tome III (7me livraison)",
+"wikipedia": {
+"title": "Nemacanthus",
+"revid": 1393642397,
+"lead": "Nemacanthus (from Greek: νέμω némō, 'to distribute' and Greek: ἄκανθα akantha, 'spine') is an extinct genus of cartilaginous fish in the family Palaeospinacidae. The geologically oldest records of Nemacanthus sp. date to the Middle Permian. This includes records of Nemacanthus sp. from the Wordian age Khuff Formation of Oman.",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Roberts",
+"year": "1839",
+"title": "An etymological and explanatory dictionary of the terms and language of geology",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Maisey",
+"year": "1977",
+"title": "The fossil selachian fishes Palaeospinax Egerton, 1872 and Nemacanthus Agassiz, 1837",
+"doi": "10.1111/j.1096-3642.1977.tb01029.x"
+},
+{
+"n": 3,
+"who": "Koot",
+"year": "2013",
+"title": "A new diverse shark fauna from the Wordian (Middle Permian) Khuff Formation in the interior Haushi-Huqf area, ",
+"doi": "10.1111/j.1475-4983.2012.01199.x"
+}
+],
+"papers": [],
+"images": {
+"candidates": 14,
+"suggested": [
+[
+9,
+"fossil",
+"Nemacanthus monilifer fin spine and tooth from Bonenburg.webp"
+],
+[
+10,
+"fossil",
+"Nemacanthus monilifer.JPG"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Nemacanthus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"silhouette"
 ]
 },
 "Notidanion": {
@@ -69023,6 +69499,103 @@
 },
 "distribution": null,
 "gaps": [
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Orthechinorhinus": {
+"name": "Orthechinorhinus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Adnet 2006",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Orthechinorhinus davidae",
+"authority": "Welton 2016",
+"first_ma": 37.71,
+"last_ma": 27.3
+},
+{
+"name": "Orthechinorhinus pfeili",
+"authority": "Adnet 2006",
+"first_ma": 48.07,
+"last_ma": 37.71
+}
+],
+"age": {
+"first_ma": 48.07,
+"last_ma": 27.3,
+"early": "Lutetian",
+"late": "Rupelian",
+"source": "PBDB",
+"occurrences": 12
+},
+"formations": [
+{
+"formation": "Marnes de Miretrain",
+"country": "France",
+"interval": "Lutetian–Bartonian",
+"n": 6
+},
+{
+"formation": "Marnes de Donzacq",
+"country": "France",
+"interval": "Lutetian",
+"n": 3
+},
+{
+"formation": "Alsea",
+"country": "United States",
+"interval": "Rupelian",
+"n": 1
+},
+{
+"formation": "Keasey",
+"country": "United States",
+"interval": "Priabonian–Rupelian",
+"n": 1
+},
+{
+"formation": "Kressenberg",
+"country": "Austria",
+"interval": "Lutetian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Orthechinorhinidae",
+"family": "Orthechinorhinidae",
+"order": "Echinorhiniformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "S. Adnet. 2006. Nouvelle faunes de sélaciens (Elasmobranchii, Neoselachii) de l'Eocène moyen des Landes (Sud-Ouest, France). Implication dans la connaissance des communautés de sélaciens d'eau profondes. Palaeo Ichthyologica 10:1-128",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Orthechinorhinus.jpg"
+},
+"silhouette": {
+"matched": "Echinorhiniformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
 "wikipedia",
 "literature",
 "images"
@@ -74454,6 +75027,178 @@
 "images"
 ]
 },
+"Palidiplospinax": {
+"name": "Palidiplospinax",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Klug and Kriwet 2008",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Palidiplospinax enniskilleni",
+"authority": "(Duffin and Ward 1993)",
+"first_ma": 201.4,
+"last_ma": 174.7
+},
+{
+"name": "Palidiplospinax occultidens",
+"authority": "(Duffin and Ward 1993)",
+"first_ma": 199.5,
+"last_ma": 174.7
+},
+{
+"name": "Palidiplospinax smithwoodwardi",
+"authority": "(Fraas 1896)",
+"first_ma": 184.2,
+"last_ma": 182.9
+}
+],
+"age": {
+"first_ma": 201.4,
+"last_ma": 174.7,
+"early": "Hettangian",
+"late": "Toarcian",
+"source": "PBDB",
+"occurrences": 30
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Margaritatus–Variabilis",
+"n": 12
+},
+{
+"formation": "Unnamed unit",
+"country": "Belgium",
+"interval": "Semicostatum–Toarcian",
+"n": 5
+},
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Angulata–Early Toarcian",
+"n": 3
+},
+{
+"formation": "Rya",
+"country": "Sweden",
+"interval": "Late Pliensbachian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "United Kingdom",
+"interval": "Sinemurian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Luxembourg",
+"interval": "Variabilis",
+"n": 2
+},
+{
+"formation": "Wolgast",
+"country": "Germany",
+"interval": "Late Pliensbachian",
+"n": 2
+},
+{
+"formation": "Hasle",
+"country": "Denmark",
+"interval": "Early Pliensbachian",
+"n": 1
+},
+{
+"formation": "Marnes de Strassen",
+"country": "Belgium",
+"interval": "Semicostatum",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Palaeospinacidae",
+"family": "Palaeospinacidae",
+"order": "Synechodontiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "S. Klug and J. Kriwet. 2008. A new basal Galeomorph Shark (Synechodontiformes, Neoselachii)from the Early Jurassic of Europe. Naturwissenschaften 95:443-448",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Sebastian Stumpf, Jürgen Kriwet",
+"title": "A new Pliensbachian elasmobranch (Vertebrata, Chondrichthyes) assemblage from Europe, and its contribution to the understanding of late Earl",
+"doi": "10.1007/s12542-019-00451-4",
+"oa": true,
+"in_title": false,
+"abstract": "Here we describe a new, previously unrecognized elasmobranch microfossil assemblage consisting of isolated dental material from late Pliensbachian marginal marine, near-shore deposits of Grimmen in north-eastern Germany. The faunal composition indicates close affinities to other European pre-Toarcian elasmobranch-bearing localities, as it is predominantly composed of Hybodontiformes ( Hybodus reticulatus ?, H . hauffianus ?, Lissodus sp.), Synechodontiformes ( Palidiplospinax enniskilleni, P . occultidens , Paraorthacodus sp., Sphenodus sp.), and Hexanchiformes ( Notidanoides sp.), as well as teeth attributable of the enigmatic Early Jurassic galeomorph shark Agaleus dorsetensis . In additio"
+},
+{
+"n": 2,
+"year": 2009,
+"authors": "Stefanie Klug, Jürgen Kriwet, Ronald Böttcher, Günter Schwei",
+"title": "Skeletal anatomy of the extinct shark Paraorthacodus jurensis(Chondrichthyes; Palaeospinacidae), with comments on synechodontiform and palae",
+"doi": "10.1111/j.1096-3642.2009.00534.x",
+"oa": true,
+"in_title": false,
+"abstract": "The skeletal morphology of Paraorthacodus jurensis, a Late Jurassic neoselachian from Nusplingen, is described based on the incomplete holotype and a newly discovered almost complete specimen. For the first time, the postcranial skeleton could be investigated. Paraorthacodus is characterized by a monognath dental heterodonty and tearing-type dentition. The number of lateral cusplets in the lateral teeth differs between the holotype and the new specimen, possibly indicating sexual dimorphism. Clasper organs are not preserved in either of the two specimens. The notochord is sheathed by about 123 well-calcified vertebral centra. The posterior-most caudal vertebrae are lacking. The transition fr"
+},
+{
+"n": 3,
+"year": 2009,
+"authors": "Stefanie Klug",
+"title": "A new palaeospinacid shark (Chondrichthyes, Neoselachii) from the Upper Jurassic of southern Germany",
+"doi": "10.1671/039.029.0203",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2009,
+"authors": "Stefanie Klug",
+"title": "Morphology and phylogeny of synechodontiform sharks (Chondrichthyes, Elasmobranchii) with comments on the origin and early evolution of Neos",
+"doi": "10.17169/refubium-12226",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2008,
+"authors": "Stefanie Klug, Jürgen Kriwet",
+"title": "A new basal galeomorph shark (Synechodontiformes, Neoselachii) from the Early Jurassic of Europe",
+"doi": "10.1007/s00114-007-0341-0",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/chondrichthyes2: Palidiplospinax.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Paracestracion": {
 "name": "Paracestracion",
 "extant": false,
@@ -76728,6 +77473,134 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Parascylloides": {
+"name": "Parascylloides",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Thies et al. 2014",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Parascylloides turnerae",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Parascylloides turnerae",
+"authority": "Thies et al. 2014",
+"first_ma": 205.7,
+"last_ma": 201.4
+}
+],
+"age": {
+"first_ma": 205.7,
+"last_ma": 201.4,
+"early": "Rhaetian",
+"late": "",
+"source": "PBDB",
+"occurrences": 7
+},
+"formations": [
+{
+"formation": "Westbury",
+"country": "United Kingdom",
+"interval": "Rhaetian",
+"n": 3
+},
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Rhaetian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Netherlands",
+"interval": "Rhaetian",
+"n": 1
+},
+{
+"formation": "Exter",
+"country": "Germany",
+"interval": "Rhaetian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Synechodontiformes",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Synechodontiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. Thies, J. Vespermann, and J. Solcher. 2014. Two new neoselachian sharks (Elasmobranchii, Neoselachii, Synechodontiformes) from the Rhaetian (Late Triassic) of Europe. Palaeontographica, Abteilung A: Palaeozoology - Stratigraphy 303:137-167",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Bart de Lange, Emmanuel Chenal, Henk J. Diependaal, Jelle W.",
+"title": "Fish remains from the Rhaetian (Late Triassic) of Winterswijk, the Netherlands (Pisces: Chondrichthyes and Actinopterygii)",
+"doi": "10.1017/njg.2023.10",
+"oa": true,
+"in_title": false,
+"abstract": "Chondrichthyan and actinopterygian fish remains from Rhaetian (c. 208.05–201.36 Ma) or perhaps Late Norian deposits in the Winterswijk quarry are described. The most abundant taxon is the actinopterygian Gyrolepis albertii, followed by the chondrichthyan Lissodus minimus. Furthermore, the palaeopterygian actinopterygians Saurichthys longidens and Birgeria acuminata, and some teeth of neopterygians Sargodon tomicus, ‘Lepidotes’ sp. and indeterminate pycnodontiforms are recorded in addition to the chondrichthyans Rhomphaiodon minor, Parascylloides turnerae and some ‘Hybodus’ cf. cuspidatus (senior synonym of H. cloacinus). Chondrichthyan dermal denticles, actinopterygian scales and gill rakers"
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Matthieu Moreau, Christopher John Duffin, Claudia Hildebrand",
+"title": "Microvertebrates from the Rhaetian basal bone bed of Saltford, near Bath, SW England",
+"doi": "10.1016/j.pgeola.2020.11.003",
+"oa": false,
+"in_title": false,
+"abstract": ""
+},
+{
+"n": 3,
+"year": 2018,
+"authors": "Samuel R. R. Cross, Nikola Ivanovski, Christopher John Duffi",
+"title": "Microvertebrates from the basal Rhaetian Bone Bed (latest Triassic) at Aust Cliff, S.W. England",
+"doi": "10.1016/j.pgeola.2018.06.002",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2014,
+"authors": "Detlef Thies, Jürgen Vespermann, Jutta Solcher",
+"title": "Two new neoselachian sharks (Elasmobranchii, Neoselachii, Synechodontiformes) from the Rhaetian (Late Triassic) of Europe",
+"doi": "10.1127/pala/303/2014/137",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"fossil",
+"Pseudocetorhinus pickfordi & Parascylloides turnerae teeth from B"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Parascylloides.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"silhouette"
 ]
 },
 "Parasquatina": {
@@ -81145,6 +82018,105 @@
 "gaps": [
 "type_species",
 "wikipedia"
+]
+},
+"Polyfaciodus": {
+"name": "Polyfaciodus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Koot and Cuny 2014",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Polyfaciodus pandus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Polyfaciodus pandus",
+"authority": "Koot and Cuny 2014",
+"first_ma": 251.902,
+"last_ma": 247
+}
+],
+"age": {
+"first_ma": 251.902,
+"last_ma": 247,
+"early": "Induan",
+"late": "Olenekian",
+"source": "PBDB",
+"occurrences": 8
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Oman",
+"interval": "Smithian–Spathian",
+"n": 6
+},
+{
+"formation": "Al Jil",
+"country": "Oman",
+"interval": "Griesbachian",
+"n": 1
+},
+{
+"formation": "Luolou",
+"country": "China",
+"interval": "Spathian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Synechodontiformes",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Synechodontiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. B. Koot and G. Cuny. 2014. Taxonomic names, in New hybodontiform and neoselachian sharks from the Lower Triassic of Oman. Journal of Systematic Palaeontology 13:891-917",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Jiachun Li, Zuo-Yu Sun, Gilles Cuny, D. Jiang",
+"title": "Early Triassic Chondrichthyans from the Zuodeng Section, Guangxi Province, South China: Palaeobiological and Palaeobiogeographical Implicati",
+"doi": "10.1016/j.palaeo.2023.111635",
+"oa": true,
+"in_title": false,
+"abstract": ""
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "Martha B. Koot, Gilles Cuny, Michael J. Orchard, Sylvain Ric",
+"title": "New hybodontiform and neoselachian sharks from the Lower Triassic of Oman",
+"doi": "10.1080/14772019.2014.963179",
+"oa": false,
+"in_title": false,
+"abstract": "Elasmobranchs are reported for the first time from Lower Triassic deposits in Oman. The well-preserved remains consist of isolated teeth, dermal denticles and fin spines, recovered from conodont residues. The low-palaeolatitude sections consist of Lopingian–Olenekian shallow and pelagic carbonates in exotics, olistoliths and breccia blocks that have been redeposited in younger allochthonous strata of the Hawasina Basin throughout the Oman Mountains at Jabal Safra (olistoliths within the Jurassic Guwayza Formation, Olenekian), as well as at Wadi Alwa (exotic Alwa Formation, Lopingian–Olenekian) and Wadi Wasit Block (slope breccia in the Al Jil Formation, Induan), both of which occur in the Ba"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Polyfaciodus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Poroderma": {
@@ -86580,6 +87552,73 @@
 "images"
 ]
 },
+"Pseudoechinorhinus": {
+"name": "Pseudoechinorhinus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Pfeil 1983",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 66,
+"last_ma": 56,
+"early": "Paleocene",
+"late": "",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Waipara Greensand",
+"country": "New Zealand",
+"interval": "Selandian–Thanetian",
+"n": 2
+},
+{
+"formation": "Loburn Mudstone",
+"country": "New Zealand",
+"interval": "Teurian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pseudoechinorhinidae",
+"family": "Pseudoechinorhinidae",
+"order": "Echinorhiniformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Pseudoechinorhinus.jpg"
+},
+"silhouette": {
+"matched": "Echinorhiniformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Pseudogaleus": {
 "name": "Pseudogaleus",
 "extant": false,
@@ -86901,6 +87940,129 @@
 "gaps": [
 "type_species",
 "images"
+]
+},
+"Pseudonotidanus": {
+"name": "Pseudonotidanus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Underwood and Ward 2004",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Pseudonotidanus politus",
+"authority": "(Thies 1992)",
+"first_ma": 184.2,
+"last_ma": 182.9
+},
+{
+"name": "Pseudonotidanus semirugosus",
+"authority": "Underwood and Ward 2004",
+"first_ma": 182.9,
+"last_ma": 161.5
+},
+{
+"name": "Pseudonotidanus terencei",
+"authority": "(Delsate and Godefroit 1995)",
+"first_ma": 184.2,
+"last_ma": 174.7
+}
+],
+"age": {
+"first_ma": 184.2,
+"last_ma": 161.5,
+"early": "Toarcian",
+"late": "Callovian",
+"source": "PBDB",
+"occurrences": 11
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Falciferum–Variabilis",
+"n": 5
+},
+{
+"formation": "Frome Clay",
+"country": "United Kingdom",
+"interval": "Late Bathonian",
+"n": 1
+},
+{
+"formation": "Forest Marble",
+"country": "United Kingdom",
+"interval": "Late Bathonian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Early Toarcian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Belgium",
+"interval": "Toarcian",
+"n": 1
+},
+{
+"formation": "Marnes sableuses d'Audun-le-Tiche",
+"country": "France",
+"interval": "Early Bajocian",
+"n": 1
+},
+{
+"formation": "Oxford Clay",
+"country": "United Kingdom",
+"interval": "Middle Callovian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pseudonotidanidae",
+"family": "Pseudonotidanidae",
+"order": "Synechodontiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "C. J. Underwood and D. J. Ward. 2004. Neoselachian sharks and rays from the British Bathonian (Middle Jurassic). Palaeontology 47(3):447-501",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2004,
+"authors": "Charlie J. Underwood, David J. Ward",
+"title": "Neoselachian sharks and rays from the British Bathonian (Middle Jurassic)",
+"doi": "10.1111/j.0031-0239.2004.00386.x",
+"oa": true,
+"in_title": false,
+"abstract": "Extensive sampling of Bathonian sediments from localities across southern and central England has produced over 8000 neoselachian teeth. These comprise diverse faunas, with over 25 species being represented in total, most of them previously undescribed. Seventeen new species and seven new genera are named: Palaeoscyllium tenuidens sp. nov., Praeproscyllium oxoniensis gen. et sp. nov., Eypea leesi gen. et sp. nov., Proheterodontus sylvestris gen. et sp. nov., Paracestracion bellis sp. nov., Palaeobrachaelurus mussetti sp. nov., Heterophorcynus microdon gen. et sp. nov., Dorsetoscyllium terraefullonicum gen. et sp. nov., Ornatoscyllium freemani gen. et sp. nov., Pseudonotidanus semirugosus gen"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Pseudonotidanus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Pseudorhina": {
@@ -91736,6 +92898,105 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Safrodus": {
+"name": "Safrodus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Koot and Cuny 2014",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Safrodus tozeri",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Safrodus tozeri",
+"authority": "Koot and Cuny 2014",
+"first_ma": 250.8,
+"last_ma": 247
+}
+],
+"age": {
+"first_ma": 250.8,
+"last_ma": 247,
+"early": "Olenekian",
+"late": "",
+"source": "PBDB",
+"occurrences": 11
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Oman",
+"interval": "Smithian–Spathian",
+"n": 9
+},
+{
+"formation": "Alwa",
+"country": "Oman",
+"interval": "Smithian",
+"n": 1
+},
+{
+"formation": "Luolou",
+"country": "China",
+"interval": "Spathian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Synechodontiformes",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Synechodontiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. B. Koot and G. Cuny. 2014. Taxonomic names, in New hybodontiform and neoselachian sharks from the Lower Triassic of Oman. Journal of Systematic Palaeontology 13:891-917",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Jiachun Li, Zuo-Yu Sun, Gilles Cuny, D. Jiang",
+"title": "Early Triassic Chondrichthyans from the Zuodeng Section, Guangxi Province, South China: Palaeobiological and Palaeobiogeographical Implicati",
+"doi": "10.1016/j.palaeo.2023.111635",
+"oa": true,
+"in_title": false,
+"abstract": ""
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "Martha B. Koot, Gilles Cuny, Michael J. Orchard, Sylvain Ric",
+"title": "New hybodontiform and neoselachian sharks from the Lower Triassic of Oman",
+"doi": "10.1080/14772019.2014.963179",
+"oa": false,
+"in_title": false,
+"abstract": "Elasmobranchs are reported for the first time from Lower Triassic deposits in Oman. The well-preserved remains consist of isolated teeth, dermal denticles and fin spines, recovered from conodont residues. The low-palaeolatitude sections consist of Lopingian–Olenekian shallow and pelagic carbonates in exotics, olistoliths and breccia blocks that have been redeposited in younger allochthonous strata of the Hawasina Basin throughout the Oman Mountains at Jabal Safra (olistoliths within the Jurassic Guwayza Formation, Olenekian), as well as at Wadi Alwa (exotic Alwa Formation, Lopingian–Olenekian) and Wadi Wasit Block (slope breccia in the Al Jil Formation, Induan), both of which occur in the Ba"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/chondrichthyes2: Safrodus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Scapanorhynchus": {

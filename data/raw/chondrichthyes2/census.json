@@ -9,10 +9,11 @@
   "Hexanchiformes",
   "Squaliformes",
   "Squatiniformes",
-  "Pristiophoriformes"
+  "Pristiophoriformes",
+  "Synechodontiformes"
  ],
  "exclude": [],
- "pbdb_base": "Neoselachii,Hybodontiformes,Euselachii,Hybodontiformes,Carcharhiniformes,Lamniformes,Orectolobiformes,Heterodontiformes,Hexanchiformes,Squaliformes,Squatiniformes,Pristiophoriformes,Acronemus,Artiodus,Boreogaleus,Breviacanthus,Carinacanthus,Curvorudentis,Cymocephalus,Duffinselache,Eorapax,Grozonodon,Gyrace,Hopleacanthus,Hueneichthys,Isurus,Leptocarcharias,Leptocarias,Lonchidionoides,Microtoxodus,Nanocetorhinus,Ostenoselache,Oxynotus,Palaeospinax,Paraptychodus,Platylithophycus,Plicodus,Protospinax,Pseudogaleus,Raineria,Reifia,Rhaibodus,Rhomaleodus,Siamodus,Surcaudalus,Vallisodus,Wodnika",
+ "pbdb_base": "Gibbechinorhinus,Keichouodus,Mucrovenator,Nemacanthus,Orthechinorhinus,Palidiplospinax,Parascylloides,Polyfaciodus,Pseudoechinorhinus,Pseudonotidanus,Safrodus",
  "date": "2026-12-29",
  "since": 2023,
  "wikipedia_config": {
@@ -173,10 +174,16 @@
   "Category:Zanobatidae"
  ],
  "gbif_missing": [
-  "Hybodontiformes"
+  "Hybodontiformes",
+  "Synechodontiformes"
  ],
  "col_bases": [
-  "Elasmobranchii"
+  "Elasmobranchii",
+  "Echinorhinidae",
+  "Orthechinorhinidae",
+  "Palaeospinacidae",
+  "Pseudoechinorhinidae",
+  "Pseudonotidanidae"
  ],
  "valid": {
   "Abdounia": {
@@ -11659,6 +11666,150 @@
    "family": "Rhinopteridae",
    "order": "Myliobatiformes",
    "wikipedia": null
+  },
+  "Gibbechinorhinus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Echinorhinidae",
+   "order": "Echinorhiniformes",
+   "wikipedia": null
+  },
+  "Keichouodus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Synechodontiformes",
+   "wikipedia": null
+  },
+  "Mucrovenator": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Synechodontiformes",
+   "wikipedia": null
+  },
+  "Nemacanthus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeospinacidae",
+   "order": "Synechodontiformes",
+   "wikipedia": "Nemacanthus"
+  },
+  "Orthechinorhinus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Orthechinorhinidae",
+   "order": "Echinorhiniformes",
+   "wikipedia": null
+  },
+  "Palidiplospinax": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeospinacidae",
+   "order": "Synechodontiformes",
+   "wikipedia": null
+  },
+  "Parascylloides": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Synechodontiformes",
+   "wikipedia": null
+  },
+  "Polyfaciodus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Synechodontiformes",
+   "wikipedia": null
+  },
+  "Pseudoechinorhinus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoechinorhinidae",
+   "order": "Echinorhiniformes",
+   "wikipedia": null
+  },
+  "Pseudonotidanus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudonotidanidae",
+   "order": "Synechodontiformes",
+   "wikipedia": null
+  },
+  "Safrodus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Synechodontiformes",
+   "wikipedia": null
+  },
+  "Scyliorhinotheca": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Scyliorhinotheca"
   }
  },
  "doubtful": {
@@ -12024,7 +12175,8 @@
   "Zev": "GBIF: doubtful",
   "Zygaena": "PBDB: subjective synonym of Sphyrna; GBIF: synonym of Sphyrna Rafinesque, 1810",
   "Zygobatis": "PBDB: subjective synonym of Rhinoptera",
-  "Zygoena": "GBIF: synonym of Sphyrna Rafinesque, 1810"
+  "Zygoena": "GBIF: synonym of Sphyrna Rafinesque, 1810",
+  "Desmacanthus": "PBDB: subjective synonym of Nemacanthus"
  },
  "other_volume": {
   "Anacanthus": "teleostei16",
