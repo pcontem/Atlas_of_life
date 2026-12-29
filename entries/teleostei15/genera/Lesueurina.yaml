@@ -1,0 +1,109 @@
+name: Lesueurina
+rank: genus
+parent: leptoscopidae
+incertae_sedis: false
+placement_note: ''
+authority: Fowler 1908
+type_species: ''
+type_species_note: ''
+summary: The flathead pygmy-stargazer, a small fish of Australian surf beaches.
+extant: true
+size:
+  length_m: [0.11, 0.11]
+  note: Greatest length given in the cited Wikipedia revision (standard length).
+age:
+  first_ma: 27.3
+  last_ma: 0
+  early_interval: Chattian
+  late_interval: Oligocene-Miocene
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Lesueurina platycephala
+  authority: Fowler 1908
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Lesueurina transoceana
+  authority: Schwarzhans et al. 2017
+  first_ma: 27.3
+  last_ma: 21.7
+  interval: Chattian–Oligocene-Miocene
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Duntroonian–Waitakian
+  occurrences: 3
+  ma: [21.7, 27.3]
+  id:
+  - unnamed-brothers-stream-new-zealand
+  - unnamed-head-of-lake-waitaki-new-zealand
+  - unnamed-sisters-creek-north-branch-new-zealand
+- formation: Otekaike Limestone
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Waitakian
+  occurrences: 1
+  ma: [21.7, 25.2]
+  id: otekaike-limestone-new-zealand
+- formation: Chatton
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Duntroonian
+  occurrences: 1
+  ma: [25.2, 27.3]
+  id: chatton-new-zealand
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 251
+  gbif_key: 2369635
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: W. Schwarzhans, D. E. Lee, and H. J. L. Gard. 2017. Otoliths reveal diverse fish communities in Late Oligocene
+    estuarine to deep-water paleoenvironments in southern Zealandia. New Zealand Journal of Geology and Geophysics
+    60(4):433-464
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lesueurina (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lesueurina
+- kind: database
+  text: Catalogue of Life, latest release — Lesueurina Fowler, 1908 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVG6V
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lesueurina”. English Wikipedia, revision 1392135404.
+  url: https://en.wikipedia.org/w/index.php?title=Lesueurina&oldid=1392135404
+- kind: database
+  text: GBIF.org — occurrence records of Lesueurina per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2369635
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

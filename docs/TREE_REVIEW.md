@@ -1694,3 +1694,11 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Scorpaenoidei**: Synanceiidae in the wide sense holds the waspfishes and velvetfishes (Tetraroginae, Aploactininae, Pataecinae and others); Scorpaenidae holds the rockfishes (Sebastinae) and lionfishes (Pteroinae).
 - **Zoarcoidei**: Stichaeidae in the narrow sense; Opisthocentridae, Lumpenidae, Eulophiidae, Cebidichthyidae and Neozoarcidae stand as families of their own.
 - *Trispinax* (extinct Trispinachidae) stands directly in Perciformes and *Vixperca* in Percomorpha, both *incertae sedis*. *Mioplosus* (Percidae in PBDB) moves to Latidae.
+
+## 2026-12-29 — Teleostei XV
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Labriformes**, **Centrarchiformes** and **Acropomatiformes** hang from Eupercaria (Teleostei XIV).
+- **Labriformes** holds Labridae and Uranoscopoidei (stargazers, sand lances, sandperches). **Labridae** includes the parrotfishes (Scarinae) and the weed whitings (in Hypsigenyinae) and follows the eight subfamilies of the cited revision.
+- **Centrarchiformes**: Centrarchoidei (sunfishes, temperate perches, mandarin fishes), Terapontoidei (grunters, sea chubs, nibblers, stripeys) and Cirrhitoidei (hawkfishes, trumpeters). PBDB files most of these families in Perciformes.
+- *Caesioscorpis* (Terapontoidei), *Plioplarchus* and *Oligoplarchus* (Centrarchidae) and *Schuettea* (Acropomatiformes) were harvested with the neighbouring volumes and stand here. *Dinoperca* and *Centrarchops* go to Teleostei XVI.
+- Fossils that no source places in an order of Eupercaria stand directly in it, *incertae sedis*; many are wrasse-like or perch-like fishes of the Eocene of Monte Bolca.

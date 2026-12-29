@@ -5,6 +5,21 @@
 
 
 
+# Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers (2026-12-29)
+
+Done: atlas.yml runs 88, 91 and 94, 43 clade entries, 322 genus drafts, 14 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest lengths
+filled from the harvested text; present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Eupercaria, the root of Teleostei XIV, which must be merged first.
+
+Open:
+- **Fossils without an order**: forty fossil perch-like genera whose sources place them only in the old, wide Perciformes stand directly in Eupercaria *incertae sedis*. Some may belong outside it.
+- **Crassilabrus** and **Concholabrus**, split from Cheilinus in 2025: accepted by the World Register of Marine Species, not by the Catalog of Fishes; read the study for their authority and species.
+- **Smerdis** may be the same as Dapalis (Teleostei XII), an extinct glassfish: PBDB keeps both. Check the literature before moving it to the excluded names.
+- **Boreocentrarchus, Eochampsodon, Plesiopercichthys, Santosius and Synagropoides** are known here only from the lists of family articles: read the naming works.
+- Parodax and Priobodianus were searched for by name and not found. Bare names of PBDB (Acanthonotus, Apolectus, Callyodon, Hypacanthus, Lonchistium, Matarchia) and names only GBIF or COL give are in `data/census/not_written.yaml`.
+- **Hepthocara, Merriamina** (cusk-eel relatives) and **Praegaleagra** (cardinalfish) were harvested here and written in Teleostei IX, *incertae sedis*.
+- **No distribution yet** for seven living genera missing from the GBIF harvest (Caesioscorpis, Chaenobryttus, Concholabrus, Crassilabrus, Olisthops, Parajulis, Schuettea): the monthly gbif.yml run fills them.
+- Images were looked at on contact sheets (birds, people, maps and dishes taken out); drawings of living fishes are filed as `life`: check them in the triage page.
+
 # Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes (2026-12-29)
 
 Done: atlas.yml runs 87, 90 and 93, 76 clade entries, 603 genus drafts, 15 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest
