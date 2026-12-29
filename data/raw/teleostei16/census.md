@@ -1,10 +1,10 @@
 ## Atlas census: teleostei16 — Moronidae, Priscacaridae, Ephippidae, Drepaneidae, Sillaginidae, Gerreidae, Lobotidae, Datnioididae, Hapalogenyidae, Haemulidae, Lutjanidae, Caesionidae, Emmelichthyidae, Malacanthidae, Latilidae, Callanthiidae, Monodactylidae, Pomacanthidae, Chaetodontidae, Leiognathidae, Sciaenidae, Sparidae, Centracanthidae, Lethrinidae, Nemipteridae, Siganidae, Scatophagidae, Acanthuridae, Zanclidae, Luvaridae, Kushlukiidae, Massalongiidae, Priacanthidae, Cepolidae, Caproidae, Antigoniidae, Zoroclidae, Asineopidae, Lophiidae, Antennariidae, Tetrabrachiidae, Lophichthyidae, Brachionichthyidae, Histiophrynidae, Rhycheridae, Tathicarpidae, Chaunacidae, Ogcocephalidae, Caulophrynidae, Neoceratiidae, Melanocetidae, Himantolophidae, Diceratiidae, Oneirodidae, Thaumatichthyidae, Centrophrynidae, Ceratiidae, Gigantactinidae, Linophrynidae, Triacanthodidae, Triacanthidae, Balistidae, Monacanthidae, Ostraciidae, Aracanidae, Triodontidae, Tetraodontidae, Diodontidae, Molidae, Plectocretacicidae, Cretatriacanthidae, Protriacanthidae, Bolcabalistidae, Eospinidae, Spinacanthidae, Protobalistidae, Moclaybalistidae, Eoplectidae, Zignoichthyidae, Balkariidae, Avitoplectidae, Trigonodontidae, Eotetraodontidae, Iraniplectidae (2026-12-28)
 
-**712 valid genera** (171 extinct, 541 living; 0 already have an entry), 22 doubtful, 821 rejected, 18 left to other volumes.
+**883 valid genera** (176 extinct, 707 living; 0 already have an entry), 12 doubtful, 841 rejected, 20 left to other volumes.
 
-- Sources: PBDB 357 valid + 0 invalid names; GBIF 1411 names (562 accepted); Catalogue of Life 527 living genera; Wikipedia 452 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 57, Wikipedia 16, COL 40.
-- PBDB base: `Tetraodontiformes,Lophiiformes,Acanthuriformes,Spariformes,Moroniformes,Ephippiformes,Chaetodontiformes,Lobotiformes,Lutjaniformes,Priacanthiformes,Caproiformes,Gerreiformes,Moronidae,Priscacaridae,Ephippidae,Drepaneidae,Sillaginidae,Gerreidae,Lobotidae,Datnioididae,Hapalogenyidae,Haemulidae,Lutjanidae,Caesionidae,Emmelichthyidae,Malacanthidae,Latilidae,Callanthiidae,Monodactylidae,Pomacanthidae,Chaetodontidae,Leiognathidae,Sciaenidae,Sparidae,Centracanthidae,Lethrinidae,Nemipteridae,Siganidae,Scatophagidae,Acanthuridae,Zanclidae,Luvaridae,Kushlukiidae,Massalongiidae,Priacanthidae,Cepolidae,Caproidae,Antigoniidae,Zoroclidae,Asineopidae,Lophiidae,Antennariidae,Tetrabrachiidae,Lophichthyidae,Brachionichthyidae,Histiophrynidae,Rhycheridae,Tathicarpidae,Chaunacidae,Ogcocephalidae,Caulophrynidae,Neoceratiidae,Melanocetidae,Himantolophidae,Diceratiidae,Oneirodidae,Thaumatichthyidae,Centrophrynidae,Ceratiidae,Gigantactinidae,Linophrynidae,Triacanthodidae,Triacanthidae,Balistidae,Monacanthidae,Ostraciidae,Aracanidae,Triodontidae,Tetraodontidae,Diodontidae,Molidae,Plectocretacicidae,Cretatriacanthidae,Protriacanthidae,Bolcabalistidae,Eospinidae,Spinacanthidae,Protobalistidae,Moclaybalistidae,Eoplectidae,Zignoichthyidae,Balkariidae,Avitoplectidae,Trigonodontidae,Eotetraodontidae,Iraniplectidae`; COL bases: Moronidae, Acanthonemidae, Acanthuridae, Antennariidae, Antigoniidae, Aracanidae, Asineopidae, Avitoplectidae, Balistidae, Balkariidae, Bolcabalistidae, Brachionichthyidae, Caesionidae, Callanthiidae, Caproidae, Caulophrynidae, Centracanthidae, Centrophrynidae, Cepolidae, Ceratiidae, Chaetodontidae, Chaunacidae, Cretatriacanthidae, Datnioididae, Diceratiidae, Diodontidae, Drepaneidae, Emmelichthyidae, Eoplectidae, Ephippidae, Gerreidae, Gigantactinidae, Haemulidae, Hapalogenyidae, Himantolophidae, Histiophrynidae, Kushlukiidae, Labridae, Leiognathidae, Lethrinidae, Linophrynidae, Lobotidae, Lophichthyidae, Lophiidae, Lutjanidae, Luvaridae, Malacanthidae, Massalongiidae, Melanocetidae, Moclaybalistidae, Molidae, Monacanthidae, Monodactylidae, Nemipteridae, Neoceratiidae, Ogcocephalidae, Oneirodidae, Ostraciidae, Plectocretacicidae, Pomacanthidae, Priacanthidae, Priscacaridae, Protobalistidae, Protriacanthidae, Scatophagidae, Sciaenidae, Siganidae, Sillaginidae, Sorbinipercidae, Sparidae, Tetrabrachiidae, Tetraodontidae, Thaumatichthyidae, Triacanthidae, Triacanthodidae, Trigonodontidae, Triodontidae, Zanclidae, Zignoichthyidae, Zorzinichthyidae, Latilidae, Rhycheridae, Tathicarpidae.
+- Sources: PBDB 362 valid + 0 invalid names; GBIF 1411 names (562 accepted); Catalogue of Life 710 living genera; Wikipedia 451 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 55, Wikipedia 4, COL 220.
+- PBDB base: `Tetraodontiformes,Lophiiformes,Acanthuriformes,Spariformes,Moroniformes,Ephippiformes,Chaetodontiformes,Lobotiformes,Lutjaniformes,Priacanthiformes,Caproiformes,Gerreiformes,Moronidae,Priscacaridae,Ephippidae,Drepaneidae,Sillaginidae,Gerreidae,Lobotidae,Datnioididae,Hapalogenyidae,Haemulidae,Lutjanidae,Caesionidae,Emmelichthyidae,Malacanthidae,Latilidae,Callanthiidae,Monodactylidae,Pomacanthidae,Chaetodontidae,Leiognathidae,Sciaenidae,Sparidae,Centracanthidae,Lethrinidae,Nemipteridae,Siganidae,Scatophagidae,Acanthuridae,Zanclidae,Luvaridae,Kushlukiidae,Massalongiidae,Priacanthidae,Cepolidae,Caproidae,Antigoniidae,Zoroclidae,Asineopidae,Lophiidae,Antennariidae,Tetrabrachiidae,Lophichthyidae,Brachionichthyidae,Histiophrynidae,Rhycheridae,Tathicarpidae,Chaunacidae,Ogcocephalidae,Caulophrynidae,Neoceratiidae,Melanocetidae,Himantolophidae,Diceratiidae,Oneirodidae,Thaumatichthyidae,Centrophrynidae,Ceratiidae,Gigantactinidae,Linophrynidae,Triacanthodidae,Triacanthidae,Balistidae,Monacanthidae,Ostraciidae,Aracanidae,Triodontidae,Tetraodontidae,Diodontidae,Molidae,Plectocretacicidae,Cretatriacanthidae,Protriacanthidae,Bolcabalistidae,Eospinidae,Spinacanthidae,Protobalistidae,Moclaybalistidae,Eoplectidae,Zignoichthyidae,Balkariidae,Avitoplectidae,Trigonodontidae,Eotetraodontidae,Iraniplectidae,Acanthonemus,Apostasella,Atlanticopristis,Burtinia,Cockerellites,Ctenodentex,Ctenoplectus,Diaphyodus,Eoluvarus,Indotrigonodon,Kyrtogymnodon,Leptacanthichthys,Ogcocephalus,Oligodiodon,Pisdurodon,Sorbinicapros,Sorbiniperca,Zorzinichthys`; COL bases: Moronidae, Acanthonemidae, Acanthuridae, Antennariidae, Antigoniidae, Aracanidae, Arecaceae, Asineopidae, Avitoplectidae, Balistidae, Balkariidae, Bolcabalistidae, Brachionichthyidae, Caesionidae, Callanthiidae, Caproidae, Caulophrynidae, Centracanthidae, Centrophrynidae, Cepolidae, Ceratiidae, Chaetodontidae, Chaunacidae, Cretatriacanthidae, Datnioididae, Diceratiidae, Diodontidae, Drepaneidae, Emmelichthyidae, Eoplectidae, Ephippidae, Gerreidae, Gigantactinidae, Haemulidae, Hapalogenyidae, Himantolophidae, Histiophrynidae, Kushlukiidae, Labridae, Leiognathidae, Lethrinidae, Linophrynidae, Lobotidae, Lophichthyidae, Lophiidae, Lutjanidae, Luvaridae, Malacanthidae, Massalongiidae, Melanocetidae, Moclaybalistidae, Molidae, Monacanthidae, Monodactylidae, Nemipteridae, Neoceratiidae, Ogcocephalidae, Oneirodidae, Ostraciidae, Plectocretacicidae, Pomacanthidae, Priacanthidae, Priscacaridae, Protobalistidae, Protriacanthidae, Scatophagidae, Sciaenidae, Siganidae, Sillaginidae, Sorbinipercidae, Sparidae, Tetrabrachiidae, Tetraodontidae, Thaumatichthyidae, Triacanthidae, Triacanthodidae, Trigonodontidae, Triodontidae, Zanclidae, Zignoichthyidae, Zorzinichthyidae, Latilidae, Rhycheridae, Tathicarpidae.
 - **GBIF has no backbone taxon named** Centracanthidae, Zoroclidae, Eotetraodontidae, Iraniplectidae (give its families or orders as clades).
 - Wikipedia categories not found: Category:Priscacaridae, Category:Datnioididae, Category:Hapalogenyidae, Category:Latilidae, Category:Centracanthidae, Category:Kushlukiidae, Category:Massalongiidae, Category:Antigoniidae, Category:Zoroclidae, Category:Asineopidae, Category:Lophichthyidae, Category:Histiophrynidae, Category:Rhycheridae, Category:Tathicarpidae, Category:Neoceratiidae, Category:Centrophrynidae, Category:Plectocretacicidae, Category:Cretatriacanthidae, Category:Protriacanthidae, Category:Bolcabalistidae, Category:Eospinidae, Category:Protobalistidae, Category:Moclaybalistidae, Category:Eoplectidae, Category:Zignoichthyidae, Category:Balkariidae, Category:Avitoplectidae, Category:Trigonodontidae, Category:Eotetraodontidae, Category:Iraniplectidae.
 
@@ -16,7 +16,6 @@
 - *Amamiichthys* (wikipedia, col): GBIF: doubtful
 - *Bairdiella* (wikipedia, col): GBIF: doubtful
 - *Beaumontoperca* (pbdb, wikipedia): GBIF: doubtful
-- *Bellacepolis* (col): GBIF: doubtful
 - *Box* (pbdb): GBIF: synonym of Boops Cuvier, 1814
 - *Brachygenys* (pbdb, wikipedia, col): GBIF: doubtful
 - *Callaus* (wikipedia): GBIF: synonym of Sciaena Linnaeus, 1758
@@ -46,25 +45,15 @@
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
-- *Arotrolepis* Fraser-Brunner, 1941 (Monacanthidae)
 - *Chauanx*  (Chaunacidae)
-- *Chelonodontops* Smith, 1958 (Tetraodontidae)
 - *Chuanax*  (Chaunacidae)
 - *Euclastaria* Pilsbry, 1926 (Cepolidae)
 - *Frigoichthys* Bannikov, 2004 (Chaetodontidae)
 - *Golem* Whitley, 1957 (Antennariidae)
-- *Kanazawaichthys* Schultz, 1957 (Antennariidae)
 - *Miopsaras* Gilbert, 1905 (Ceratiidae)
-- *Mylacrodon* Regan, 1903 (Haemulidae)
-- *Paralarimus* Fowler & Bean, 1923 (Sciaenidae)
-- *Parrichthys* Barbour, 1942 (Ceratiidae)
-- *Pogonognathus* Bleeker, 1849 (Monacanthidae)
 - *Pomadasyidarum* Smith (Haemulidae)
 - *Proodus* Fowler, 1944 (Tetraodontidae)
 - *Quasicichla* Bannikov, 2004 (Chaetodontidae)
-- *Schuettea* Steindachner, 1866 (Monodactylidae)
-- *Sillaginopodys*  (Sillaginidae)
-- *Stephanodus* Zittel, 1888 (Trigonodontidae)
 - *Tetrodon* Linnaeus, 1758 (Tetraodontidae)
 - *Typhloceratias* Barbour, 1942 (Ceratiidae)
 - *Ulapiscis* Whitley, 1933 (Lutjanidae)
@@ -80,6 +69,7 @@
 | *Acanthopagros* | GBIF: synonym of Acanthopagrus Peters, 1855 |
 | *Acanthosoma* | GBIF: synonym of Mola Koelreuter, 1766 |
 | *Acanthotaurichthys* | GBIF: synonym of Hemitaurichthys Bleeker, 1876 |
+| *Acanthurini* | not_written.yaml: not a genus |
 | *Acarana* | GBIF: synonym of Aracana Gray, 1838 |
 | *Acauthurus* | GBIF: synonym of Acanthurus Forsskål, 1775 |
 | *Acerana* | GBIF: synonym of Aracana Gray, 1838 |
@@ -121,6 +111,7 @@
 | *Ancylodon* | GBIF: synonym of Macrodon Schinz, 1822 |
 | *Anemura* | GBIF: synonym of Nemipterus Swainson, 1839 |
 | *Angelichthys* | GBIF: synonym of Holacanthus Lacepède, 1802 |
+| *Anglerfish* | not_written.yaml: not a genus |
 | *Aniostremus* | GBIF: synonym of Anisotremus Gill, 1861 |
 | *Anisochaetodon* | GBIF: synonym of Chaetodon Linnaeus, 1758 |
 | *Anomalodon* | GBIF: synonym of Pomadasys Lacepède, 1802 |
@@ -176,6 +167,7 @@
 | *Batrachops* | GBIF: synonym of Colomesus Gill, 1884 |
 | *Batrachus* | GBIF: synonym of Lophius Linnaeus, 1758 |
 | *Bauchotia* | GBIF: synonym of Prognathodes Gill, 1862 |
+| *Bellacepolis* | not_written.yaml: not in this group |
 | *Bennettia* | GBIF: synonym of Lutjanus Bloch, 1790 |
 | *Bertelsenna* | GBIF: doubtful |
 | *Bigener* | GBIF: synonym of Acanthaluteres Bleeker, 1865 |
@@ -232,6 +224,8 @@
 | *Centrogaster* | GBIF: synonym of Siganus Forsskål, 1775 |
 | *Centropyges* | GBIF: synonym of Centropyge Kaup, 1860 |
 | *Cephalus* | GBIF: synonym of Mola Koelreuter, 1766 |
+| *Cepolella* | not_written.yaml: not in this group |
+| *Cepolis* | not_written.yaml: not in this group |
 | *Cepolum* | GBIF: synonym of Cepolis Montfort, 1810 |
 | *Ceratacanthus* | GBIF: synonym of Aluterus Cloquet, 1816 |
 | *Ceris* | GBIF: synonym of Naso Lacepède, 1801 |
@@ -286,6 +280,7 @@
 | *Condon* | GBIF: synonym of Conodon Cuvier, 1830 |
 | *Coracinus* | GBIF: synonym of Sciaena Linnaeus, 1758 |
 | *Corallochaetodon* | GBIF: synonym of Chaetodon Linnaeus, 1758; Wikipedia redirects to Chaetodon |
+| *Coryda* | not_written.yaml: not in this group |
 | *Corynolophus* | GBIF: synonym of Himantolophus Reinhardt, 1837 |
 | *Corynophorus* | GBIF: synonym of Himantolophus Reinhardt, 1837 |
 | *Coryphenoides* | GBIF: doubtful |
@@ -304,6 +299,7 @@
 | *Cyonoscion* | GBIF: synonym of Cynoscion Gill, 1861 |
 | *Cyphomycter* | GBIF: synonym of Naso Lacepède, 1801 |
 | *Cyprichthys* | GBIF: synonym of Arothron Müller, 1841 |
+| *Cysticopsis* | not_written.yaml: not in this group |
 | *Dacymba* | GBIF: synonym of Pomadasys Lacepède, 1802 |
 | *Dasyacanthurus* | GBIF: synonym of Prionurus Lacepède, 1804 |
 | *Dasypoma* | GBIF: synonym of Pomadasys Lacepède, 1802 |
@@ -325,6 +321,7 @@
 | *Diacopus* | GBIF: synonym of Lutjanus Bloch, 1790 |
 | *Diagramella* | GBIF: synonym of Parapristipoma Bleeker, 1873 |
 | *Diagrammella* | GBIF: synonym of Parapristipoma Bleeker, 1873 |
+| *Dialeuca* | not_written.yaml: not in this group |
 | *Diana* | GBIF: synonym of Luvarus Rafinesque, 1810 |
 | *Dibolomycter* | GBIF: synonym of Arothron Müller, 1841 |
 | *Dibolomyctere* | GBIF: synonym of Arothron Müller, 1841 |
@@ -336,7 +333,6 @@
 | *Dilobmycterus* | GBIF: synonym of Arothron Müller, 1841 |
 | *Dilobomycter* | GBIF: doubtful |
 | *Dilobomycterus* | GBIF: synonym of Arothron Müller, 1841 |
-| *Diodon* | excluded.yaml: junior synonym |
 | *Diphreutes* | GBIF: synonym of Heniochus Cuvier, 1816 |
 | *Diplanchias* | GBIF: synonym of Mola Koelreuter, 1766 |
 | *Diplolepis* | GBIF: synonym of Plagioscion Gill, 1861 |
@@ -371,6 +367,7 @@
 | *Eucynostomus* | GBIF: synonym of Eucinostomus Baird & Girard, 1855 |
 | *Euelatichthys* | GBIF: synonym of Plectorhinchus Lacepède, 1801 |
 | *Eumycterias* | GBIF: synonym of Canthigaster Swainson, 1839 |
+| *Eurycampta* | not_written.yaml: not in this group |
 | *Eusalpa* | GBIF: synonym of Sarpa Bonaparte, 1831 |
 | *Euthyopteroma* | GBIF: synonym of Nemipterus Swainson, 1839 |
 | *Euxiphipops* | GBIF: synonym of Pomacanthus Lacepède, 1802 |
@@ -378,6 +375,7 @@
 | *Fares* | GBIF: synonym of Aphareus Cuvier, 1830 |
 | *Flavicaesio* | GBIF: synonym of Caesio Lacepède, 1801 |
 | *Fonticulus* | GBIF: synonym of Pseudotolithus Bleeker, 1863 |
+| *Footballfish* | not_written.yaml: not a genus |
 | *Foreipiger* | GBIF: synonym of Forcipiger Jordan & McGregor, 1898 |
 | *Galatheathauma* | GBIF: synonym of Thaumatichthys Smith & Radcliffe, 1912 |
 | *Gastrophyses* | GBIF: synonym of Takifugu Abe, 1949 |
@@ -400,13 +398,13 @@
 | *Gonopterus* | GBIF: synonym of Zanclus Cuvier, 1831 |
 | *Goomorah* | GBIF: synonym of Eubleekeria Fowler, 1904 |
 | *Guaperva* | GBIF: synonym of Balistoides Fraser-Brunner, 1935 |
+| *Guladentia* | not_written.yaml: not in this group |
 | *Gymnocranium* | GBIF: synonym of Gymnocranius Klunzinger, 1870 |
 | *Haemulidae* | GBIF: doubtful |
 | *Haemulidarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Haemulion* | GBIF: synonym of Haemulon Cuvier, 1829 |
 | *Haemylum* | GBIF: synonym of Haemulon Cuvier, 1829 |
 | *Halicmetes* | GBIF: synonym of Halicmetus Alcock, 1891 |
-| *Halieutaea* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Halieutea* | GBIF: synonym of Halieutaea Valenciennes, 1837 |
 | *Halieutella* | GBIF: synonym of Halieutichthys Poey, 1863 |
 | *Halieuteus* | GBIF: synonym of Halieutaea Valenciennes, 1837 |
@@ -426,6 +424,7 @@
 | *Hemiconiatus* | GBIF: synonym of Ephippion Bibron, 1855 |
 | *Heminigellus* | GBIF: synonym of Chaetodon Linnaeus, 1758 |
 | *Hemitaurichtys* | GBIF: synonym of Hemitaurichthys Bleeker, 1876 |
+| *Hemitrochus* | not_written.yaml: not in this group |
 | *Hemulon* | GBIF: synonym of Haemulon Cuvier, 1829 |
 | *Hepalogenys* | GBIF: synonym of Hapalogenys Richardson, 1844 |
 | *Hepatus* | GBIF: synonym of Acanthurus Forsskål, 1775 |
@@ -451,6 +450,7 @@
 | *Isaciops* | GBIF: doubtful |
 | *Isophisthus* | GBIF: synonym of Isopisthus Gill, 1862 |
 | *Isosillago* | GBIF: synonym of Sillaginodes Gill, 1861 |
+| *Jeanneretia* | not_written.yaml: not in this group |
 | *Johnieops* | GBIF: synonym of Johnius Bloch, 1793 |
 | *Johniops* | GBIF: synonym of Johnius Bloch, 1793 |
 | *Johnnius* | GBIF: synonym of Johnius Bloch, 1793 |
@@ -462,21 +462,10 @@
 | *Kanduka* | GBIF: synonym of Arothron Müller, 1841 |
 | *Keris* | GBIF: synonym of Naso Lacepède, 1801 |
 | *Kroseriphus* | GBIF: doubtful |
-| *Labeova* | GBIF: doubtful |
-| *Labio* | GBIF: synonym of Labeova Whitley, 1950 |
-| *Labotes* | GBIF: synonym of Lobotes Cuvier, 1829 |
-| *Labrax* | GBIF: synonym of Dicentrarchus Gill, 1860 |
-| *Lactyphrys* | GBIF: synonym of Lactophrys Swainson, 1839 |
-| *Laephichthys* | GBIF: synonym of Zebrasoma Swainson, 1839 |
-| *Laeviphysus* | GBIF: synonym of Lagocephalus Swainson, 1839 |
-| *Laevoceratias* | GBIF: synonym of Gigantactis Brauer, 1902 |
-| *Lagosiganus* | GBIF: doubtful |
-| *Laphiodes* | GBIF: synonym of Lophiodes Goode & Bean, 1896 |
-| *Laphiomus* | GBIF: synonym of Lophiomus Gill, 1883 |
 
 ### Left to the volume that already has them
 
-*Ancistrodon* (avemetatarsalia), *Asineops* (teleostei8), *Blythia* (lepidosauria7), *Brachycephalus* (neobatrachia1), *Charax* (teleostei4), *Chironectes* (metatheria1), *Drepanis* (aves8), *Exellia* (teleostei11), *Heterodon* (lepidosauria7), *Leiodon* (lepidosauria1), *Microcapros* (teleostei8), *Phacodus* (actinopterygii2), *Prionolepis* (teleostei7), *Sciaenuropsis* (teleostei8), *Tetragonopterus* (teleostei4), *Umbra* (teleostei7), *Whitephippus* (teleostei8), *Xenodon* (lepidosauria7)
+*Ancistrodon* (avemetatarsalia), *Asineops* (teleostei8), *Blythia* (lepidosauria7), *Brachycephalus* (neobatrachia1), *Charax* (teleostei4), *Chironectes* (metatheria1), *Corypha* (aves7), *Drepanis* (aves8), *Exellia* (teleostei11), *Heterodon* (lepidosauria7), *Leiodon* (lepidosauria1), *Microcapros* (teleostei8), *Nenga* (cetacea), *Phacodus* (actinopterygii2), *Prionolepis* (teleostei7), *Sciaenuropsis* (teleostei8), *Tetragonopterus* (teleostei4), *Umbra* (teleostei7), *Whitephippus* (teleostei8), *Xenodon* (lepidosauria7)
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 

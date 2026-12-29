@@ -87,7 +87,7 @@
   "Iraniplectidae"
  ],
  "exclude": [],
- "pbdb_base": "Tetraodontiformes,Lophiiformes,Acanthuriformes,Spariformes,Moroniformes,Ephippiformes,Chaetodontiformes,Lobotiformes,Lutjaniformes,Priacanthiformes,Caproiformes,Gerreiformes,Moronidae,Priscacaridae,Ephippidae,Drepaneidae,Sillaginidae,Gerreidae,Lobotidae,Datnioididae,Hapalogenyidae,Haemulidae,Lutjanidae,Caesionidae,Emmelichthyidae,Malacanthidae,Latilidae,Callanthiidae,Monodactylidae,Pomacanthidae,Chaetodontidae,Leiognathidae,Sciaenidae,Sparidae,Centracanthidae,Lethrinidae,Nemipteridae,Siganidae,Scatophagidae,Acanthuridae,Zanclidae,Luvaridae,Kushlukiidae,Massalongiidae,Priacanthidae,Cepolidae,Caproidae,Antigoniidae,Zoroclidae,Asineopidae,Lophiidae,Antennariidae,Tetrabrachiidae,Lophichthyidae,Brachionichthyidae,Histiophrynidae,Rhycheridae,Tathicarpidae,Chaunacidae,Ogcocephalidae,Caulophrynidae,Neoceratiidae,Melanocetidae,Himantolophidae,Diceratiidae,Oneirodidae,Thaumatichthyidae,Centrophrynidae,Ceratiidae,Gigantactinidae,Linophrynidae,Triacanthodidae,Triacanthidae,Balistidae,Monacanthidae,Ostraciidae,Aracanidae,Triodontidae,Tetraodontidae,Diodontidae,Molidae,Plectocretacicidae,Cretatriacanthidae,Protriacanthidae,Bolcabalistidae,Eospinidae,Spinacanthidae,Protobalistidae,Moclaybalistidae,Eoplectidae,Zignoichthyidae,Balkariidae,Avitoplectidae,Trigonodontidae,Eotetraodontidae,Iraniplectidae",
+ "pbdb_base": "Tetraodontiformes,Lophiiformes,Acanthuriformes,Spariformes,Moroniformes,Ephippiformes,Chaetodontiformes,Lobotiformes,Lutjaniformes,Priacanthiformes,Caproiformes,Gerreiformes,Moronidae,Priscacaridae,Ephippidae,Drepaneidae,Sillaginidae,Gerreidae,Lobotidae,Datnioididae,Hapalogenyidae,Haemulidae,Lutjanidae,Caesionidae,Emmelichthyidae,Malacanthidae,Latilidae,Callanthiidae,Monodactylidae,Pomacanthidae,Chaetodontidae,Leiognathidae,Sciaenidae,Sparidae,Centracanthidae,Lethrinidae,Nemipteridae,Siganidae,Scatophagidae,Acanthuridae,Zanclidae,Luvaridae,Kushlukiidae,Massalongiidae,Priacanthidae,Cepolidae,Caproidae,Antigoniidae,Zoroclidae,Asineopidae,Lophiidae,Antennariidae,Tetrabrachiidae,Lophichthyidae,Brachionichthyidae,Histiophrynidae,Rhycheridae,Tathicarpidae,Chaunacidae,Ogcocephalidae,Caulophrynidae,Neoceratiidae,Melanocetidae,Himantolophidae,Diceratiidae,Oneirodidae,Thaumatichthyidae,Centrophrynidae,Ceratiidae,Gigantactinidae,Linophrynidae,Triacanthodidae,Triacanthidae,Balistidae,Monacanthidae,Ostraciidae,Aracanidae,Triodontidae,Tetraodontidae,Diodontidae,Molidae,Plectocretacicidae,Cretatriacanthidae,Protriacanthidae,Bolcabalistidae,Eospinidae,Spinacanthidae,Protobalistidae,Moclaybalistidae,Eoplectidae,Zignoichthyidae,Balkariidae,Avitoplectidae,Trigonodontidae,Eotetraodontidae,Iraniplectidae,Acanthonemus,Apostasella,Atlanticopristis,Burtinia,Cockerellites,Ctenodentex,Ctenoplectus,Diaphyodus,Eoluvarus,Indotrigonodon,Kyrtogymnodon,Leptacanthichthys,Ogcocephalus,Oligodiodon,Pisdurodon,Sorbinicapros,Sorbiniperca,Zorzinichthys",
  "date": "2026-12-28",
  "since": 2023,
  "wikipedia_config": {
@@ -317,6 +317,7 @@
   "Category:Tetraodontoidei",
   "Category:Plectorhynchinae",
   "Category:Owstoniinae",
+  "Category:Nasinae",
   "Category:Lethrininae",
   "Category:Monotaxinae",
   "Category:Pufferfish",
@@ -344,6 +345,7 @@
   "Antennariidae",
   "Antigoniidae",
   "Aracanidae",
+  "Arecaceae",
   "Asineopidae",
   "Avitoplectidae",
   "Balistidae",
@@ -488,7 +490,8 @@
   },
   "Acanthocepola": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
@@ -545,9 +548,21 @@
    "order": "Spariformes",
    "wikipedia": "Acanthopagrus"
   },
+  "Acanthophoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Acanthopleurus": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
@@ -581,17 +596,6 @@
    "family": "Ostraciidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Acanthostracion"
-  },
-  "Acanthurini": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Acanthurini"
   },
   "Acanthuroides": {
    "sources": [
@@ -645,6 +649,17 @@
    "order": "Labriformes",
    "wikipedia": null
   },
+  "Acoelorraphe": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Acreichthys": {
    "sources": [
     "wikipedia",
@@ -657,6 +672,61 @@
    "family": "Monacanthidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Acreichthys"
+  },
+  "Acrocomia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Actinorhytis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Adonidia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Aiphanes": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Allagoptera": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Allenichthys": {
    "sources": [
@@ -799,6 +869,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Amblyrhynchotes"
   },
+  "Ammandra": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Ammolabrus": {
    "sources": [
     "col"
@@ -870,17 +951,6 @@
    "order": "Acanthuriformes",
    "wikipedia": null
   },
-  "Anglerfish": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Anglerfish"
-  },
   "Anisotremus": {
    "sources": [
     "pbdb",
@@ -948,6 +1018,17 @@
    "family": "Antigoniidae",
    "order": "Caproiformes",
    "wikipedia": "Antigonia (fish)"
+  },
+  "Aphandra": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Aphareus": {
    "sources": [
@@ -1077,6 +1158,17 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Archaephippus"
   },
+  "Archontophoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Archosargus": {
    "sources": [
     "pbdb",
@@ -1090,6 +1182,28 @@
    "family": "Sparidae",
    "order": "Perciformes",
    "wikipedia": "Archosargus"
+  },
+  "Areca": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Arenga": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Argyrops": {
    "sources": [
@@ -1144,6 +1258,18 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Arothron"
   },
+  "Arotrolepis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Monacanthidae",
+   "order": "Tetraodontiformes",
+   "wikipedia": "Arotrolepis"
+  },
   "Aspericorvina": {
    "sources": [
     "wikipedia",
@@ -1179,6 +1305,28 @@
    "has_entry": false,
    "family": "Gerreidae",
    "order": "Gerreiformes",
+   "wikipedia": null
+  },
+  "Asterogyne": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Astrocaryum": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Atinga": {
@@ -1243,6 +1391,17 @@
    "family": "Triacanthodidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Atrophacanthus"
+  },
+  "Attalea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Aurigequula": {
    "sources": [
@@ -1333,6 +1492,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": null
   },
+  "Bactris": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Bahaba": {
    "sources": [
     "wikipedia",
@@ -1359,6 +1529,17 @@
    "family": "Sciaenidae",
    "order": "Perciformes",
    "wikipedia": "Bairdiella"
+  },
+  "Balaka": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Balistapus": {
    "sources": [
@@ -1425,6 +1606,28 @@
    "order": "Tetraodontiformes",
    "wikipedia": null
   },
+  "Barcella": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Basselinia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Bathyphylax": {
    "sources": [
     "wikipedia",
@@ -1452,6 +1655,17 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Beaumontoperca"
   },
+  "Beccariophoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Beerichthys": {
    "sources": [
     "pbdb",
@@ -1464,19 +1678,6 @@
    "order": "Acanthuriformes",
    "wikipedia": "Beerichthys"
   },
-  "Bellacepolis": {
-   "sources": [
-    "col"
-   ],
-   "extant": true,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
-  },
   "Bellwoodilabrus": {
    "sources": [
     "pbdb"
@@ -1486,6 +1687,17 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Bentinckia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Bertella": {
@@ -1500,6 +1712,17 @@
    "family": "Oneirodidae",
    "order": "Lophiiformes",
    "wikipedia": "Bertella"
+  },
+  "Bismarckia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Bodianus": {
    "sources": [
@@ -1575,6 +1798,28 @@
    "family": "Sparidae",
    "order": "Spariformes",
    "wikipedia": "Boopsoidea"
+  },
+  "Borassodendron": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Borassus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Boridia": {
    "sources": [
@@ -1682,6 +1927,17 @@
    "order": "Lutjaniformes",
    "wikipedia": "Brachygenys"
   },
+  "Brahea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Branchiostegus": {
    "sources": [
     "pbdb",
@@ -1696,6 +1952,17 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Branchiostegus"
   },
+  "Brassiophoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Bufoceratias": {
    "sources": [
     "wikipedia",
@@ -1709,16 +1976,40 @@
    "order": "Lophiiformes",
    "wikipedia": "Bufoceratias"
   },
+  "Burretiokentia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Burtinia": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Arecaceae",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Burtinia"
+  },
+  "Butia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Caesio": {
    "sources": [
@@ -1782,6 +2073,50 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Calyptrocalyx": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Calyptrogyne": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Calyptronoma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Campecarpus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Cantherhines": {
@@ -1914,6 +2249,28 @@
    "order": "Acanthuriformes",
    "wikipedia": null
   },
+  "Carpentaria": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Carpoxylon": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Caruso": {
    "sources": [
     "pbdb",
@@ -1926,6 +2283,17 @@
    "family": "Lophiidae",
    "order": "Lophiiformes",
    "wikipedia": "Caruso (fish)"
+  },
+  "Caryota": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Caucasisciaena": {
    "sources": [
@@ -2029,30 +2397,6 @@
    "order": "Priacanthiformes",
    "wikipedia": "Cepola"
   },
-  "Cepolella": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
-  },
-  "Cepolis": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
-  },
   "Ceratias": {
    "sources": [
     "wikipedia",
@@ -2065,6 +2409,17 @@
    "family": "Ceratiidae",
    "order": "Lophiiformes",
    "wikipedia": "Ceratias"
+  },
+  "Ceroxylon": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Cetoscarus": {
    "sources": [
@@ -2144,6 +2499,39 @@
    "family": "Pomacanthidae",
    "order": "Chaetodontiformes",
    "wikipedia": "Chaetodontoplus"
+  },
+  "Chamaedorea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Chamaerops": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Chambeyronia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Chaunacops": {
    "sources": [
@@ -2287,6 +2675,29 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Chelonodon"
   },
+  "Chelonodontops": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tetraodontidae",
+   "order": "Tetraodontiformes",
+   "wikipedia": null
+  },
+  "Chelyocarpus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Chilomycterus": {
    "sources": [
     "pbdb",
@@ -2339,6 +2750,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Chonerhinos"
   },
+  "Chrysalidocarpus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Chrysoblephus": {
    "sources": [
     "wikipedia",
@@ -2378,6 +2800,17 @@
    "order": "Spariformes",
    "wikipedia": "Chrysophrys"
   },
+  "Chuniophoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Cilus": {
    "sources": [
     "pbdb",
@@ -2415,16 +2848,62 @@
    "order": "Labriformes",
    "wikipedia": null
   },
+  "Clinosperma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Clinostigma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Coccothrinax": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Cockerellites": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Perciformes",
    "wikipedia": "Cockerellites"
+  },
+  "Cocos": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Coelophrys": {
    "sources": [
@@ -2463,6 +2942,17 @@
    "family": "Tetraodontidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Colomesus"
+  },
+  "Colpothrinax": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Colurodontis": {
    "sources": [
@@ -2516,6 +3006,17 @@
    "order": "Priacanthiformes",
    "wikipedia": "Cookeolus"
   },
+  "Copernicia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Coradion": {
    "sources": [
     "wikipedia",
@@ -2566,18 +3067,6 @@
    "family": "Sciaenidae",
    "order": "Perciformes",
    "wikipedia": "Corvula"
-  },
-  "Coryda": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
   },
   "Crayacion": {
    "sources": [
@@ -2641,6 +3130,17 @@
    "has_entry": false,
    "family": "Sparidae",
    "order": "Perciformes",
+   "wikipedia": null
+  },
+  "Cryosophila": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Cryptobalistes": {
@@ -2709,13 +3209,15 @@
   },
   "Ctenodentex": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Perciformes",
    "wikipedia": "Ctenodentex"
   },
   "Ctenolabrus": {
@@ -2806,16 +3308,48 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Cynoscion"
   },
-  "Cysticopsis": {
+  "Cyphokentia": {
    "sources": [
-    "col",
-    "gbif"
+    "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Cyphophoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Cyphosperma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Cyrtostachys": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Danaphryne": {
@@ -2857,6 +3391,17 @@
    "family": "Sciaenidae",
    "order": "Perciformes",
    "wikipedia": "Daysciaena"
+  },
+  "Deckenia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Deckertichthys": {
    "sources": [
@@ -2921,6 +3466,17 @@
    "order": "Lophiiformes",
    "wikipedia": "Dermatias"
   },
+  "Desmoncus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Deveximentum": {
    "sources": [
     "wikipedia",
@@ -2946,27 +3502,17 @@
    "order": "Perciformes",
    "wikipedia": null
   },
-  "Dialeuca": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
-  },
   "Diaphyodus": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Perciformes",
    "wikipedia": "Diaphyodus"
   },
   "Diapterus": {
@@ -3062,6 +3608,43 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Dicotylichthys"
   },
+  "Dictyocaryum": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Dictyosperma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Diodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Diodontidae",
+   "order": "Tetraodontiformes",
+   "wikipedia": "Diodon"
+  },
   "Diplodus": {
    "sources": [
     "pbdb",
@@ -3135,6 +3718,17 @@
    "order": "Labriformes",
    "wikipedia": null
   },
+  "Dransfieldia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Drepane": {
    "sources": [
     "pbdb",
@@ -3148,6 +3742,28 @@
    "family": "Drepaneidae",
    "order": "Ephippiformes",
    "wikipedia": "Drepane (fish)"
+  },
+  "Drymophloeus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Dypsis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Echinophryne": {
    "sources": [
@@ -3174,6 +3790,17 @@
    "order": "Acanthuriformes",
    "wikipedia": null
   },
+  "Elaeis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Elattarchus": {
    "sources": [
     "wikipedia",
@@ -3186,6 +3813,17 @@
    "family": "Sciaenidae",
    "order": "Perciformes",
    "wikipedia": "Elattarchus"
+  },
+  "Eleiodoxa": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Ellaserrata": {
    "sources": [
@@ -3313,13 +3951,15 @@
   },
   "Eoluvarus": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Perciformes",
    "wikipedia": "Eoluvarus"
   },
   "Eomola": {
@@ -3551,6 +4191,17 @@
    "order": "Gerriformes",
    "wikipedia": "Equulites"
   },
+  "Eremospatha": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Erythrocles": {
    "sources": [
     "wikipedia",
@@ -3631,6 +4282,17 @@
    "order": "Gerreiformes",
    "wikipedia": "Eucinostomus"
   },
+  "Eugeissona": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Eugerres": {
    "sources": [
     "wikipedia",
@@ -3667,16 +4329,15 @@
    "order": "Labriformes",
    "wikipedia": null
   },
-  "Eurycampta": {
+  "Euterpe": {
    "sources": [
-    "col",
-    "gbif"
+    "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Evynnis": {
@@ -3717,17 +4378,6 @@
    "family": "Sciaenidae",
    "order": "Acanthuriformes",
    "wikipedia": null
-  },
-  "Footballfish": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Footballfish"
   },
   "Forcipiger": {
    "sources": [
@@ -3804,6 +4454,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Fugu"
   },
+  "Gaussia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Gazolaichthys": {
    "sources": [
     "pbdb",
@@ -3867,6 +4528,17 @@
    "has_entry": false,
    "family": "Sciaenidae",
    "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Geonoma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Gerres": {
@@ -3994,16 +4666,15 @@
    "order": "Tetraodontiformes",
    "wikipedia": null
   },
-  "Guladentia": {
+  "Guihaia": {
    "sources": [
-    "col",
-    "gbif"
+    "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Gymnocaesio": {
@@ -4107,6 +4778,21 @@
    "order": "Lophiiformes",
    "wikipedia": "Halicmetus"
   },
+  "Halieutaea": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ogcocephalidae",
+   "order": "Lophiiformes",
+   "wikipedia": "Halieutaea"
+  },
   "Halieutichthys": {
    "sources": [
     "wikipedia",
@@ -4173,6 +4859,17 @@
    "order": "Lophiiformes",
    "wikipedia": "Haplophryne"
   },
+  "Hedyscepe": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Hemigymnus": {
    "sources": [
     "pbdb",
@@ -4198,16 +4895,15 @@
    "order": "Chaetodontiformes",
    "wikipedia": "Hemitaurichthys"
   },
-  "Hemitrochus": {
+  "Hemithrinax": {
    "sources": [
-    "col",
-    "gbif"
+    "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Heniochus": {
@@ -4257,6 +4953,17 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Heterospathe": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Himantolophus": {
@@ -4396,6 +5103,61 @@
    "order": "Perciformes",
    "wikipedia": null
   },
+  "Howea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Hydriastele": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Hyophorbe": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Hyospathe": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Hyphaene": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Hypsocephalus": {
    "sources": [
     "wikipedia"
@@ -4408,6 +5170,17 @@
    "family": "Lutjanidae",
    "order": "Perciformes",
    "wikipedia": "Hypsocephalus"
+  },
+  "Iguanura": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Indotrigonodon": {
    "sources": [
@@ -4444,6 +5217,28 @@
    "order": "Acanthuriformes",
    "wikipedia": "Ioscion"
   },
+  "Iriartea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Iriartella": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Isacia": {
    "sources": [
     "wikipedia",
@@ -4470,6 +5265,28 @@
    "order": "Perciformes",
    "wikipedia": "Isopisthus"
   },
+  "Itaya": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Jailoloa": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Javichthys": {
    "sources": [
     "wikipedia",
@@ -4483,18 +5300,6 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Javichthys"
   },
-  "Jeanneretia": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
-  },
   "Jefitchia": {
    "sources": [
     "pbdb",
@@ -4507,6 +5312,17 @@
    "family": "Sciaenidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Jefitchia"
+  },
+  "Johannesteijsmannia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Johnius": {
    "sources": [
@@ -4547,6 +5363,51 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Johnsonina"
   },
+  "Juania": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Jubaea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Jubaeopsis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Kanazawaichthys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Antennariidae",
+   "order": "Lophiiformes",
+   "wikipedia": null
+  },
   "Karalla": {
    "sources": [
     "wikipedia",
@@ -4585,6 +5446,28 @@
    "family": "Aracanidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Kentrocapros"
+  },
+  "Kerriodoxa": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Korthalsia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Kuiterichthys": {
    "sources": [
@@ -4694,6 +5577,28 @@
    "order": "Labriformes",
    "wikipedia": null
   },
+  "Laccospadix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Laccosperma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Lachnolaimus": {
    "sources": [
     "pbdb",
@@ -4732,18 +5637,6 @@
    "family": "Ostraciidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Lactoria"
-  },
-  "Laevicepolis": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
   },
   "Lagocephalus": {
    "sources": [
@@ -4784,6 +5677,17 @@
    "family": "Monacanthidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Lalmohania"
+  },
+  "Lanonia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Laparon": {
    "sources": [
@@ -4873,6 +5777,17 @@
    "order": "Lophiiformes",
    "wikipedia": "Lasiognathus"
   },
+  "Latania": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Lehmanichthys": {
    "sources": [
     "pbdb",
@@ -4884,18 +5799,6 @@
    "family": "Acanthuridae",
    "order": "Acanthuriformes",
    "wikipedia": null
-  },
-  "Leiognathinae": {
-   "sources": [
-    "wikipedia",
-    "col"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Leiognathidae",
-   "order": "Gerriformes",
-   "wikipedia": "Leiognathinae"
   },
   "Leiognathus": {
    "sources": [
@@ -4934,6 +5837,50 @@
    "has_entry": false,
    "family": "Tetraodontidae",
    "order": "Tetraodontiformes",
+   "wikipedia": null
+  },
+  "Lemurophoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Leopoldinia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Lepidocaryum": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Lepidorrhachis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Leptacanthichthys": {
@@ -4999,16 +5946,26 @@
    "order": "Spariformes",
    "wikipedia": "Lethrinus"
   },
-  "Levicepolis": {
+  "Leucothrinax": {
    "sources": [
-    "col",
-    "gbif"
+    "col"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Licuala": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Linophryne": {
@@ -5024,6 +5981,17 @@
    "family": "Linophrynidae",
    "order": "Lophiiformes",
    "wikipedia": "Linophryne"
+  },
+  "Linospadix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Liognathus": {
    "sources": [
@@ -5062,6 +6030,17 @@
    "order": "Spariformes",
    "wikipedia": "Lithognathus"
   },
+  "Livistona": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Lobodus": {
    "sources": [
     "pbdb"
@@ -5085,6 +6064,17 @@
    "family": "Lobotidae",
    "order": "Lobotiformes",
    "wikipedia": "Lobotes"
+  },
+  "Lodoicea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Lompochites": {
    "sources": [
@@ -5111,7 +6101,6 @@
   },
   "Lonchurus": {
    "sources": [
-    "wikipedia",
     "col",
     "gbif"
    ],
@@ -5120,7 +6109,7 @@
    "has_entry": false,
    "family": "Sciaenidae",
    "order": "Perciformes",
-   "wikipedia": "Lonchurus"
+   "wikipedia": null
   },
   "Lophichthys": {
    "sources": [
@@ -5229,6 +6218,17 @@
    "family": "Malacanthidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Lopholatilus"
+  },
+  "Loxococcus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Lutjanus": {
    "sources": [
@@ -5361,6 +6361,28 @@
    "order": "Lophiiformes",
    "wikipedia": "Malthopsis"
   },
+  "Manicaria": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Manjekia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Marilyna": {
    "sources": [
     "wikipedia",
@@ -5374,6 +6396,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Marilyna"
   },
+  "Marojejya": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Marosichthys": {
    "sources": [
     "pbdb",
@@ -5385,6 +6418,17 @@
    "family": "Acanthuridae",
    "order": "Acanthuriformes",
    "wikipedia": "Marosichthys"
+  },
+  "Masoala": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Massalongius": {
    "sources": [
@@ -5410,6 +6454,50 @@
    "family": "Molidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Masturus"
+  },
+  "Mauritia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Mauritiella": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Maxburretia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Medemia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Megalonibea": {
    "sources": [
@@ -5498,6 +6586,17 @@
    "has_entry": false,
    "family": "Acanthuridae",
    "order": "Acanthuriformes",
+   "wikipedia": null
+  },
+  "Metroxylon": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Meuschenia": {
@@ -5709,6 +6808,40 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Morone"
   },
+  "Mylacrodon": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Haemulidae",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
+  "Myrialepis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Nannorrhops": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Naseus": {
    "sources": [
     "pbdb",
@@ -5814,6 +6947,17 @@
    "order": "Lophiiformes",
    "wikipedia": null
   },
+  "Neonicholsonia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Neoodax": {
    "sources": [
     "pbdb",
@@ -5824,6 +6968,28 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Neoveitchia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Nephrosperma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Nibea": {
@@ -5848,6 +7014,17 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Normanbya": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Notolabrus": {
@@ -5932,6 +7109,17 @@
    "order": "Labriformes",
    "wikipedia": null
   },
+  "Nypa": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Oblada": {
    "sources": [
     "pbdb",
@@ -5996,6 +7184,17 @@
    "family": "Balistidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Odonus"
+  },
+  "Oenocarpus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Ogcocephalus": {
    "sources": [
@@ -6062,6 +7261,28 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Omegophora"
   },
+  "Oncocalamus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Oncosperma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Oneirodes": {
    "sources": [
     "pbdb",
@@ -6109,6 +7330,28 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Orania": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Oraniopsis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Orrichthys": {
@@ -6191,7 +7434,8 @@
   },
   "Owstonia": {
    "sources": [
-    "wikipedia"
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
@@ -6454,6 +7698,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Parahollardia"
   },
+  "Parajubaea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Parakuhlia": {
    "sources": [
     "col",
@@ -6475,6 +7730,18 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Paralarimus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciaenidae",
+   "order": "Perciformes",
    "wikipedia": null
   },
   "Paralonchurus": {
@@ -6672,6 +7939,18 @@
    "order": "Gerriformes",
    "wikipedia": "Parequula"
   },
+  "Parrichthys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ceratiidae",
+   "order": "Lophiiformes",
+   "wikipedia": null
+  },
   "Pasaichthys": {
    "sources": [
     "pbdb",
@@ -6696,6 +7975,17 @@
    "family": "Tetraodontidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Pelagocephalus"
+  },
+  "Pelagodoxa": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Pennahia": {
    "sources": [
@@ -6848,6 +8138,50 @@
    "order": "Labriformes",
    "wikipedia": null
   },
+  "Phoenicophorium": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Phoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Pholidocarpus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Pholidostachys": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Photocorynus": {
    "sources": [
     "wikipedia",
@@ -6924,6 +8258,28 @@
    "order": "Lophiiformes",
    "wikipedia": "Phyllorhinichthys"
   },
+  "Physokentia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Phytelephas": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Pictilabrus": {
    "sources": [
     "pbdb",
@@ -6934,6 +8290,28 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Pigafetta": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Pinanga": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Pinjalo": {
@@ -6973,18 +8351,6 @@
    "order": "Perciformes",
    "wikipedia": "Plagiogeneion"
   },
-  "Plagioptycha": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
-  },
   "Plagioscion": {
    "sources": [
     "wikipedia",
@@ -6997,18 +8363,6 @@
    "family": "Sciaenidae",
    "order": "Perciformes",
    "wikipedia": "Plagioscion"
-  },
-  "Plagiosimilis": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
-   "wikipedia": null
   },
   "Platacodon": {
    "sources": [
@@ -7043,6 +8397,28 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Plectocomia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Plectocomiopsis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Plectocretacicus": {
@@ -7093,6 +8469,17 @@
    "order": "Spariformes",
    "wikipedia": null
   },
+  "Podococcus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Pogonias": {
    "sources": [
     "pbdb",
@@ -7106,6 +8493,18 @@
    "family": "Sciaenidae",
    "order": "Acanthuriformes",
    "wikipedia": "Pogonias"
+  },
+  "Pogonognathus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Monacanthidae",
+   "order": "Tetraodontiformes",
+   "wikipedia": null
   },
   "Polyamblyodon": {
    "sources": [
@@ -7129,18 +8528,6 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
-   "wikipedia": null
-  },
-  "Polymita": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
    "wikipedia": null
   },
   "Polyplacapros": {
@@ -7210,6 +8597,17 @@
    "order": "Lutjaniformes",
    "wikipedia": "Pomadasys"
   },
+  "Ponapea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Porcostoma": {
    "sources": [
     "wikipedia",
@@ -7235,6 +8633,17 @@
    "family": "Histiophrynidae",
    "order": "Lophiiformes",
    "wikipedia": "Porophryne"
+  },
+  "Prestoea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Priacanthus": {
    "sources": [
@@ -7326,6 +8735,17 @@
    "family": "Lutjanidae",
    "order": "Lutjaniformes",
    "wikipedia": "Pristipomoides"
+  },
+  "Pritchardia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Proacanthurus": {
    "sources": [
@@ -7661,6 +9081,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Pseudomonacanthus"
   },
+  "Pseudophoenix": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Pseudosparnodus": {
    "sources": [
     "pbdb",
@@ -7809,6 +9240,28 @@
    "order": "Perciformes",
    "wikipedia": "Pterotolithus"
   },
+  "Ptychococcus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Ptychosperma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Puck": {
    "sources": [
     "wikipedia",
@@ -7833,17 +9286,6 @@
    "family": "Pomacanthidae",
    "order": "Chaetodontiformes",
    "wikipedia": null
-  },
-  "Rabbitfish": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Rabbitfish"
   },
   "Randallichthys": {
    "sources": [
@@ -7872,6 +9314,28 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Ranzania (fish)"
   },
+  "Raphia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Ravenea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Reicheltia": {
    "sources": [
     "wikipedia",
@@ -7885,6 +9349,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Reicheltia"
   },
+  "Reinhardtia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Rhabdosargus": {
    "sources": [
     "wikipedia",
@@ -7897,6 +9372,28 @@
    "family": "Sparidae",
    "order": "Spariformes",
    "wikipedia": "Rhabdosargus"
+  },
+  "Rhapidophyllum": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Rhapis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Rhencus": {
    "sources": [
@@ -7963,6 +9460,28 @@
    "family": "Haemulidae",
    "order": "Perciformes",
    "wikipedia": "Rhonciscus"
+  },
+  "Rhopaloblaste": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Rhopalostylis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Rhycherus": {
    "sources": [
@@ -8067,6 +9586,28 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Roscheria": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Roystonea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Rudarius": {
    "sources": [
     "wikipedia",
@@ -8092,15 +9633,37 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Rythmias": {
+  "Sabal": {
    "sources": [
-    "pbdb"
+    "col"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "Sparidae",
-   "order": "Spariformes",
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Sabinaria": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Salacca": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Sargus": {
@@ -8116,6 +9679,17 @@
    "order": "Spariformes",
    "wikipedia": null
   },
+  "Saribus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Sarpa": {
    "sources": [
     "wikipedia",
@@ -8128,6 +9702,28 @@
    "family": "Sparidae",
    "order": "Spariformes",
    "wikipedia": "Sarpa (fish)"
+  },
+  "Satakentia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Satranala": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Scaevius": {
    "sources": [
@@ -8167,6 +9763,29 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Scatophagus"
   },
+  "Schippia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Schuettea": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Monodactylidae",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
   "Sciaena": {
    "sources": [
     "pbdb",
@@ -8180,17 +9799,6 @@
    "family": "Sciaenidae",
    "order": "Acanthuriformes",
    "wikipedia": "Sciaena"
-  },
-  "Sciaenidarum": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Sciaenidae",
-   "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
   },
   "Sciaenops": {
    "sources": [
@@ -8214,6 +9822,17 @@
    "has_entry": false,
    "family": "Sparidae",
    "order": "Spariformes",
+   "wikipedia": null
+  },
+  "Sclerosperma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Scobinichthys": {
@@ -8279,6 +9898,17 @@
    "order": "Labriformes",
    "wikipedia": null
   },
+  "Serenoa": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Seriphus": {
    "sources": [
     "col",
@@ -8289,18 +9919,6 @@
    "has_entry": false,
    "family": "Sciaenidae",
    "order": "Perciformes",
-   "wikipedia": null
-  },
-  "Setipellis": {
-   "sources": [
-    "col",
-    "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Cepolidae",
-   "order": "Stylommatophora",
    "wikipedia": null
   },
   "Sharfia": {
@@ -8354,6 +9972,18 @@
    "has_entry": false,
    "family": "Sillaginidae",
    "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Sillaginopodys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sillaginidae",
+   "order": "Perciformes",
    "wikipedia": null
   },
   "Sillaginops": {
@@ -8431,6 +10061,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": null
   },
+  "Socratea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Solocisquama": {
    "sources": [
     "wikipedia",
@@ -8443,6 +10084,17 @@
    "family": "Ogcocephalidae",
    "order": "Lophiiformes",
    "wikipedia": "Solocisquama"
+  },
+  "Sommieria": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Sonorolux": {
    "sources": [
@@ -8662,6 +10314,18 @@
    "order": "Perciformes",
    "wikipedia": "Stenotomus"
   },
+  "Stephanodus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Trigonodontidae",
+   "order": "Tetraodontiformes",
+   "wikipedia": null
+  },
   "Stephanolepis": {
    "sources": [
     "wikipedia",
@@ -8709,6 +10373,17 @@
    "family": "Balistidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Sufflamen"
+  },
+  "Syagrus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Symphodus": {
    "sources": [
@@ -8759,6 +10434,28 @@
    "family": "Brachionichthyidae",
    "order": "Lophiiformes",
    "wikipedia": "Sympterichthys"
+  },
+  "Synechanthus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Tahina": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Takifugu": {
    "sources": [
@@ -8845,6 +10542,17 @@
    "order": "Labriformes",
    "wikipedia": null
   },
+  "Tectiphiala": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Terelabrus": {
    "sources": [
     "col"
@@ -8881,6 +10589,21 @@
    "family": "Tetraodontidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Tetractenos"
+  },
+  "Tetraodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tetraodontidae",
+   "order": "Tetraodontiformes",
+   "wikipedia": "Tetraodon"
   },
   "Tetrosomus": {
    "sources": [
@@ -8933,6 +10656,17 @@
    "order": "Lophiiformes",
    "wikipedia": "Thaumatichthys"
   },
+  "Thrinax": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Thymichthys": {
    "sources": [
     "wikipedia",
@@ -8972,6 +10706,17 @@
    "family": "Sciaenidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Totoaba"
+  },
+  "Trachycarpus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Tragulichthys": {
    "sources": [
@@ -9077,6 +10822,17 @@
    "order": "Ephippiformes",
    "wikipedia": "Tripterodon"
   },
+  "Trithrinax": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Trixiphichthys": {
    "sources": [
     "wikipedia",
@@ -9089,6 +10845,17 @@
    "family": "Triacanthidae",
    "order": "Tetraodontiformes",
    "wikipedia": "Trixiphichthys"
+  },
+  "Truongsonia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
   },
   "Tydemania": {
    "sources": [
@@ -9168,6 +10935,28 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Umbrina"
   },
+  "Veillonia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Veitchia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Veranichthys": {
    "sources": [
     "pbdb",
@@ -9178,6 +10967,17 @@
    "has_entry": false,
    "family": "Lutjanidae",
    "order": "Lutjaniformes",
+   "wikipedia": null
+  },
+  "Verschaffeltia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Virididentex": {
@@ -9192,6 +10992,28 @@
    "order": "Spariformes",
    "wikipedia": null
   },
+  "Voanioala": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Vonitra": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Wainwrightilabrus": {
    "sources": [
     "pbdb"
@@ -9201,6 +11023,28 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Wallaceodoxa": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Washingtonia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Wattsia": {
@@ -9216,6 +11060,28 @@
    "order": "Spariformes",
    "wikipedia": "Wattsia"
   },
+  "Welfia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Wendlandiella": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Wetmorella": {
    "sources": [
     "pbdb",
@@ -9226,6 +11092,28 @@
    "has_entry": false,
    "family": "Labridae",
    "order": "Labriformes",
+   "wikipedia": null
+  },
+  "Wettinia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
+  "Wodyetia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
    "wikipedia": null
   },
   "Xanthichthys": {
@@ -9417,6 +11305,17 @@
    "order": "Tetraodontiformes",
    "wikipedia": "Zignoichthys"
   },
+  "Zombia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arecaceae",
+   "order": "Arecales",
+   "wikipedia": null
+  },
   "Zorzinichthys": {
    "sources": [
     "pbdb"
@@ -9441,23 +11340,11 @@
   }
  },
  "doubtful": {
-  "Arotrolepis": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Monacanthidae",
-   "authority": "Fraser-Brunner, 1941",
-   "gbif_key": 9612925
-  },
   "Chauanx": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Chaunacidae",
    "authority": "",
    "gbif_key": 8468649
-  },
-  "Chelonodontops": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Tetraodontidae",
-   "authority": "Smith, 1958",
-   "gbif_key": 2407342
   },
   "Chuanax": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -9483,41 +11370,11 @@
    "authority": "Whitley, 1957",
    "gbif_key": 4574443
   },
-  "Kanazawaichthys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Antennariidae",
-   "authority": "Schultz, 1957",
-   "gbif_key": 4841385
-  },
   "Miopsaras": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Ceratiidae",
    "authority": "Gilbert, 1905",
    "gbif_key": 4841379
-  },
-  "Mylacrodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Haemulidae",
-   "authority": "Regan, 1903",
-   "gbif_key": 4852911
-  },
-  "Paralarimus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Sciaenidae",
-   "authority": "Fowler & Bean, 1923",
-   "gbif_key": 4840792
-  },
-  "Parrichthys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Ceratiidae",
-   "authority": "Barbour, 1942",
-   "gbif_key": 4842754
-  },
-  "Pogonognathus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Monacanthidae",
-   "authority": "Bleeker, 1849",
-   "gbif_key": 5429140
   },
   "Pomadasyidarum": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -9536,24 +11393,6 @@
    "family": "Chaetodontidae",
    "authority": "Bannikov, 2004",
    "gbif_key": 9496126
-  },
-  "Schuettea": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Monodactylidae",
-   "authority": "Steindachner, 1866",
-   "gbif_key": 2393435
-  },
-  "Sillaginopodys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Sillaginidae",
-   "authority": "",
-   "gbif_key": 2391987
-  },
-  "Stephanodus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Trigonodontidae",
-   "authority": "Zittel, 1888",
-   "gbif_key": 4837408
   },
   "Tetrodon": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -9582,6 +11421,7 @@
   "Acanthopagros": "GBIF: synonym of Acanthopagrus Peters, 1855",
   "Acanthosoma": "GBIF: synonym of Mola Koelreuter, 1766",
   "Acanthotaurichthys": "GBIF: synonym of Hemitaurichthys Bleeker, 1876",
+  "Acanthurini": "not_written.yaml: not a genus",
   "Acarana": "GBIF: synonym of Aracana Gray, 1838",
   "Acauthurus": "GBIF: synonym of Acanthurus Forsskål, 1775",
   "Acerana": "GBIF: synonym of Aracana Gray, 1838",
@@ -9623,6 +11463,7 @@
   "Ancylodon": "GBIF: synonym of Macrodon Schinz, 1822",
   "Anemura": "GBIF: synonym of Nemipterus Swainson, 1839",
   "Angelichthys": "GBIF: synonym of Holacanthus Lacepède, 1802",
+  "Anglerfish": "not_written.yaml: not a genus",
   "Aniostremus": "GBIF: synonym of Anisotremus Gill, 1861",
   "Anisochaetodon": "GBIF: synonym of Chaetodon Linnaeus, 1758",
   "Anomalodon": "GBIF: synonym of Pomadasys Lacepède, 1802",
@@ -9678,6 +11519,7 @@
   "Batrachops": "GBIF: synonym of Colomesus Gill, 1884",
   "Batrachus": "GBIF: synonym of Lophius Linnaeus, 1758",
   "Bauchotia": "GBIF: synonym of Prognathodes Gill, 1862",
+  "Bellacepolis": "not_written.yaml: not in this group",
   "Bennettia": "GBIF: synonym of Lutjanus Bloch, 1790",
   "Bertelsenna": "GBIF: doubtful",
   "Bigener": "GBIF: synonym of Acanthaluteres Bleeker, 1865",
@@ -9734,6 +11576,8 @@
   "Centrogaster": "GBIF: synonym of Siganus Forsskål, 1775",
   "Centropyges": "GBIF: synonym of Centropyge Kaup, 1860",
   "Cephalus": "GBIF: synonym of Mola Koelreuter, 1766",
+  "Cepolella": "not_written.yaml: not in this group",
+  "Cepolis": "not_written.yaml: not in this group",
   "Cepolum": "GBIF: synonym of Cepolis Montfort, 1810",
   "Ceratacanthus": "GBIF: synonym of Aluterus Cloquet, 1816",
   "Ceris": "GBIF: synonym of Naso Lacepède, 1801",
@@ -9788,6 +11632,7 @@
   "Condon": "GBIF: synonym of Conodon Cuvier, 1830",
   "Coracinus": "GBIF: synonym of Sciaena Linnaeus, 1758",
   "Corallochaetodon": "GBIF: synonym of Chaetodon Linnaeus, 1758; Wikipedia redirects to Chaetodon",
+  "Coryda": "not_written.yaml: not in this group",
   "Corynolophus": "GBIF: synonym of Himantolophus Reinhardt, 1837",
   "Corynophorus": "GBIF: synonym of Himantolophus Reinhardt, 1837",
   "Coryphenoides": "GBIF: doubtful",
@@ -9806,6 +11651,7 @@
   "Cyonoscion": "GBIF: synonym of Cynoscion Gill, 1861",
   "Cyphomycter": "GBIF: synonym of Naso Lacepède, 1801",
   "Cyprichthys": "GBIF: synonym of Arothron Müller, 1841",
+  "Cysticopsis": "not_written.yaml: not in this group",
   "Dacymba": "GBIF: synonym of Pomadasys Lacepède, 1802",
   "Dasyacanthurus": "GBIF: synonym of Prionurus Lacepède, 1804",
   "Dasypoma": "GBIF: synonym of Pomadasys Lacepède, 1802",
@@ -9827,6 +11673,7 @@
   "Diacopus": "GBIF: synonym of Lutjanus Bloch, 1790",
   "Diagramella": "GBIF: synonym of Parapristipoma Bleeker, 1873",
   "Diagrammella": "GBIF: synonym of Parapristipoma Bleeker, 1873",
+  "Dialeuca": "not_written.yaml: not in this group",
   "Diana": "GBIF: synonym of Luvarus Rafinesque, 1810",
   "Dibolomycter": "GBIF: synonym of Arothron Müller, 1841",
   "Dibolomyctere": "GBIF: synonym of Arothron Müller, 1841",
@@ -9838,7 +11685,6 @@
   "Dilobmycterus": "GBIF: synonym of Arothron Müller, 1841",
   "Dilobomycter": "GBIF: doubtful",
   "Dilobomycterus": "GBIF: synonym of Arothron Müller, 1841",
-  "Diodon": "excluded.yaml: junior synonym",
   "Diphreutes": "GBIF: synonym of Heniochus Cuvier, 1816",
   "Diplanchias": "GBIF: synonym of Mola Koelreuter, 1766",
   "Diplolepis": "GBIF: synonym of Plagioscion Gill, 1861",
@@ -9873,6 +11719,7 @@
   "Eucynostomus": "GBIF: synonym of Eucinostomus Baird & Girard, 1855",
   "Euelatichthys": "GBIF: synonym of Plectorhinchus Lacepède, 1801",
   "Eumycterias": "GBIF: synonym of Canthigaster Swainson, 1839",
+  "Eurycampta": "not_written.yaml: not in this group",
   "Eusalpa": "GBIF: synonym of Sarpa Bonaparte, 1831",
   "Euthyopteroma": "GBIF: synonym of Nemipterus Swainson, 1839",
   "Euxiphipops": "GBIF: synonym of Pomacanthus Lacepède, 1802",
@@ -9880,6 +11727,7 @@
   "Fares": "GBIF: synonym of Aphareus Cuvier, 1830",
   "Flavicaesio": "GBIF: synonym of Caesio Lacepède, 1801",
   "Fonticulus": "GBIF: synonym of Pseudotolithus Bleeker, 1863",
+  "Footballfish": "not_written.yaml: not a genus",
   "Foreipiger": "GBIF: synonym of Forcipiger Jordan & McGregor, 1898",
   "Galatheathauma": "GBIF: synonym of Thaumatichthys Smith & Radcliffe, 1912",
   "Gastrophyses": "GBIF: synonym of Takifugu Abe, 1949",
@@ -9902,13 +11750,13 @@
   "Gonopterus": "GBIF: synonym of Zanclus Cuvier, 1831",
   "Goomorah": "GBIF: synonym of Eubleekeria Fowler, 1904",
   "Guaperva": "GBIF: synonym of Balistoides Fraser-Brunner, 1935",
+  "Guladentia": "not_written.yaml: not in this group",
   "Gymnocranium": "GBIF: synonym of Gymnocranius Klunzinger, 1870",
   "Haemulidae": "GBIF: doubtful",
   "Haemulidarum": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Haemulion": "GBIF: synonym of Haemulon Cuvier, 1829",
   "Haemylum": "GBIF: synonym of Haemulon Cuvier, 1829",
   "Halicmetes": "GBIF: synonym of Halicmetus Alcock, 1891",
-  "Halieutaea": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Halieutea": "GBIF: synonym of Halieutaea Valenciennes, 1837",
   "Halieutella": "GBIF: synonym of Halieutichthys Poey, 1863",
   "Halieuteus": "GBIF: synonym of Halieutaea Valenciennes, 1837",
@@ -9928,6 +11776,7 @@
   "Hemiconiatus": "GBIF: synonym of Ephippion Bibron, 1855",
   "Heminigellus": "GBIF: synonym of Chaetodon Linnaeus, 1758",
   "Hemitaurichtys": "GBIF: synonym of Hemitaurichthys Bleeker, 1876",
+  "Hemitrochus": "not_written.yaml: not in this group",
   "Hemulon": "GBIF: synonym of Haemulon Cuvier, 1829",
   "Hepalogenys": "GBIF: synonym of Hapalogenys Richardson, 1844",
   "Hepatus": "GBIF: synonym of Acanthurus Forsskål, 1775",
@@ -9953,6 +11802,7 @@
   "Isaciops": "GBIF: doubtful",
   "Isophisthus": "GBIF: synonym of Isopisthus Gill, 1862",
   "Isosillago": "GBIF: synonym of Sillaginodes Gill, 1861",
+  "Jeanneretia": "not_written.yaml: not in this group",
   "Johnieops": "GBIF: synonym of Johnius Bloch, 1793",
   "Johniops": "GBIF: synonym of Johnius Bloch, 1793",
   "Johnnius": "GBIF: synonym of Johnius Bloch, 1793",
@@ -9970,6 +11820,7 @@
   "Labrax": "GBIF: synonym of Dicentrarchus Gill, 1860",
   "Lactyphrys": "GBIF: synonym of Lactophrys Swainson, 1839",
   "Laephichthys": "GBIF: synonym of Zebrasoma Swainson, 1839",
+  "Laevicepolis": "not_written.yaml: not in this group",
   "Laeviphysus": "GBIF: synonym of Lagocephalus Swainson, 1839",
   "Laevoceratias": "GBIF: synonym of Gigantactis Brauer, 1902",
   "Lagosiganus": "GBIF: doubtful",
@@ -9977,6 +11828,7 @@
   "Laphiomus": "GBIF: synonym of Lophiomus Gill, 1883",
   "Latilus": "GBIF: synonym of Branchiostegus Rafinesque, 1815",
   "Leignathus": "GBIF: doubtful",
+  "Leiognathinae": "not_written.yaml: not a genus",
   "Leiognatus": "GBIF: synonym of Leiognathus Lacepède, 1802",
   "Leisomus": "GBIF: synonym of Sphoeroides Anonymous",
   "Leitectus": "GBIF: synonym of Plectorhinchus Lacepède, 1801",
@@ -9994,6 +11846,7 @@
   "Letherinus": "GBIF: synonym of Lethrinus Cuvier, 1829",
   "Lethrinella": "GBIF: synonym of Lethrinus Cuvier, 1829",
   "Letthrinus": "GBIF: synonym of Lethrinus Cuvier, 1829",
+  "Levicepolis": "not_written.yaml: not in this group",
   "Linophora": "GBIF: synonym of Chaetodon Linnaeus, 1758",
   "Liocetus": "GBIF: synonym of Melanocetus Günther, 1864",
   "Liocornus": "GBIF: synonym of Thamnaconus Smith, 1949",
@@ -10160,6 +12013,8 @@
   "Pinnacorvina": "GBIF: synonym of Pseudotolithus Bleeker, 1863",
   "Pisinnicaesio": "GBIF: synonym of Pterocaesio Bleeker, 1876",
   "Plagiogenion": "GBIF: synonym of Plagiogeneion Forbes, 1890",
+  "Plagioptycha": "not_written.yaml: not in this group",
+  "Plagiosimilis": "not_written.yaml: not in this group",
   "Platycanthus": "GBIF: synonym of Aracana Gray, 1838",
   "Platyinius": "GBIF: synonym of Pristipomoides Bleeker, 1852",
   "Platynius": "GBIF: synonym of Pristipomoides Bleeker, 1852",
@@ -10187,6 +12042,7 @@
   "Polyacanthus": "GBIF: synonym of Capros Lacepède, 1802",
   "Polycirrhus": "GBIF: synonym of Paralonchurus Bocourt, 1869",
   "Polyclemus": "GBIF: synonym of Paralonchurus Bocourt, 1869",
+  "Polymita": "not_written.yaml: not in this group",
   "Polytaenia": "GBIF: synonym of Hemitrochus Swainson, 1840",
   "Pomacantha": "GBIF: synonym of Pomacanthus Lacepède, 1802",
   "Pomacanthodes": "GBIF: synonym of Holacanthus Lacepède, 1802",
@@ -10237,6 +12093,7 @@
   "Puntazzo": "GBIF: synonym of Diplodus Rafinesque, 1810",
   "Pyrenophorus": "GBIF: synonym of Lophiodes Goode & Bean, 1896",
   "Pyrodon": "excluded.yaml: junior synonym",
+  "Rabbitfish": "not_written.yaml: not a genus",
   "Rabdophorus": "GBIF: synonym of Chaetodon Linnaeus, 1758; Wikipedia redirects to Chaetodon",
   "Rabirubia": "GBIF: synonym of Lutjanus Bloch, 1790",
   "Raizero": "GBIF: synonym of Lutjanus Bloch, 1790",
@@ -10269,6 +12126,7 @@
   "Rycherus": "GBIF: synonym of Rhycherus Ogilby, 1907",
   "Rynchotus": "GBIF: synonym of Canthigaster Swainson, 1839",
   "Ryncostracion": "GBIF: synonym of Rhynchostracion Fraser-Brunner, 1935",
+  "Rythmias": "not_written.yaml: misspelling",
   "Saccarius": "GBIF: synonym of Antennarius Daudin, 1816",
   "Sacrestinus": "GBIF: synonym of Aphareus Cuvier, 1830",
   "Sagenichthys": "GBIF: synonym of Macrodon Schinz, 1822",
@@ -10278,6 +12136,7 @@
   "Scatharus": "GBIF: synonym of Spondyliosoma Cantor, 1849",
   "Scathurus": "GBIF: synonym of Spondyliosoma Cantor, 1849",
   "Schour": "GBIF: synonym of Lethrinus Cuvier, 1829",
+  "Sciaenidarum": "not_written.yaml: not a genus",
   "Sciaenoides": "GBIF: synonym of Otolithoides Fowler, 1933",
   "Sciaevius": "GBIF: synonym of Scaevius Whitley, 1947",
   "Scianea": "GBIF: synonym of Sciaena Linnaeus, 1758",
@@ -10290,6 +12149,7 @@
   "Scrofaria": "GBIF: synonym of Luvarus Rafinesque, 1810",
   "Scurrilichthys": "GBIF: synonym of Paramonacanthus Bleeker, 1865",
   "Semapagrus": "GBIF: synonym of Pagrus Cuvier, 1816",
+  "Setipellis": "not_written.yaml: not in this group",
   "Shippofugu": "GBIF: synonym of Amblyrhynchotes Troschel, 1856",
   "Shosaifugu": "GBIF: synonym of Takifugu Abe, 1949",
   "Shuettea": "GBIF: synonym of Schuettea Steindachner, 1866",
@@ -10339,7 +12199,6 @@
   "Tetradon": "GBIF: synonym of Tetraodon Linnaeus, 1758",
   "Tetragnoptrus": "GBIF: synonym of Tetragonoptrus Klein, 1776",
   "Tetragonoptrus": "GBIF: synonym of Chaetodon Linnaeus, 1758",
-  "Tetraodon": "excluded.yaml: junior synonym",
   "Tetrasoma": "GBIF: synonym of Tetrosomus Swainson, 1839",
   "Tetrasomus": "GBIF: synonym of Tetrosomus Swainson, 1839",
   "Teuthis": "GBIF: doubtful",
@@ -10404,11 +12263,13 @@
   "Brachycephalus": "neobatrachia1",
   "Charax": "teleostei4",
   "Chironectes": "metatheria1",
+  "Corypha": "aves7",
   "Drepanis": "aves8",
   "Exellia": "teleostei11",
   "Heterodon": "lepidosauria7",
   "Leiodon": "lepidosauria1",
   "Microcapros": "teleostei8",
+  "Nenga": "cetacea",
   "Phacodus": "actinopterygii2",
   "Prionolepis": "teleostei7",
   "Sciaenuropsis": "teleostei8",

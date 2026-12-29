@@ -100,7 +100,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 871 | 22210 |
 | Partial entries to complete | 52 | 889 |
 | Images | 79 | 11746 |
-| Scope checks | 28 | 327 |
+| Scope checks | 28 | 279 |
 
 ### 1. Genera to write
 
@@ -2200,10 +2200,10 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Anaconda
 - [ ] **`scope-lepidosauria7-01`** — Check scope: harvested with Lepidosauria VII — colubrid snakes, family outside its clades (2)
   Dromophis, Ophidium
-- [ ] **`scope-actinopterygii1-01`** — Check scope: harvested with Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes, family outside its clades (17)
-  Bichir, Cylindracanthus, Diaphyodus, Eotrigonodon, Indotrigonodon, Naseus, Oligodiodon, Plectocretacicus, Plesiolithus, Prevolitans, Progymnodon, Protriacanthus, Pseudogadus, Stephanodus, Trigonodon, Tylerichthys, Zorzinichthys
-- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (79)
-  Acanthopleurus, Acanthopygaeus, Achrestogrammus, Afrocascudo, Amphiperca, Araeosteus, Archaephippus, Austromola, Avitolabrax, Avitoluvarus, Balistomorphus, Beaumontoperca, Beerichthys, Blabe, Bradyurus, Burtinia, Callipteryx, Caucasichthys, Cockerellites, Cretatriacanthus, Cristigerina, Cryptobalistes, Ctenodentex, Dapaloides, Diaphantes, Eocottus, Eodiodon, Eolactoria, Eoluvarus, Eomola, Eoplatax, Eoplectus, Eoscatophagus, Eoserranus, Eosynanceja, Eotetraodon, Eozanclus, Hagionella, Hypsocephalus, Jefitchia, Kushlukia, Kyrtogymnodon, Lirosceles, Lompoquia, Malacopygaeus, Marosichthys, Odonteobolca, Palaeopercichthys, Paracalamus, Paraplatax, Parapygaeus, Pararhenanoperca, Pasaichthys, Percostoma, Phosphichthys, Plagioholocentrum, Platylaemus, Platylates, Plesioheros, Priacanthopsis, Prolates, Properca, Proserranus, Protanthias, Protautoga, Pseudosphaerodon, Pseudoumbrina, Pygaeus, Rhenanoperca, Rhythmias, Sakhalinia, Scombrosphyraena, Serranopsis, Siganopygaeus, Sorbinicapros, Sparnodus, Stromerichthys, Tungtingichthys, Wangia
+- [ ] **`scope-actinopterygii1-01`** — Check scope: harvested with Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes, family outside its clades (7)
+  Bichir, Cylindracanthus, Eotrigonodon, Plesiolithus, Prevolitans, Pseudogadus, Stephanodus
+- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (41)
+  Achrestogrammus, Afrocascudo, Amphiperca, Araeosteus, Avitolabrax, Blabe, Bradyurus, Callipteryx, Caucasichthys, Cristigerina, Dapaloides, Diaphantes, Eocottus, Eoserranus, Eosynanceja, Hagionella, Lirosceles, Malacopygaeus, Odonteobolca, Palaeopercichthys, Paraplatax, Parapygaeus, Pararhenanoperca, Percostoma, Phosphichthys, Plagioholocentrum, Platylates, Plesioheros, Priacanthopsis, Prolates, Properca, Proserranus, Protanthias, Pygaeus, Rhenanoperca, Sakhalinia, Scombrosphyraena, Serranopsis, Stromerichthys, Tungtingichthys, Wangia
 - [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (37)
   Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Eospinus, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
@@ -2695,6 +2695,29 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Grunion | `teleostei13` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Hemirhamphidarum | `teleostei13` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Polycentrus | `teleostei13` | other volume | South American leaffish (Polycentridae); has its entry in Teleostei XII. |
+| Rythmias | `teleostei16` | misspelling | Misspelling of Rhythmias. |
+| Acanthurini | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Anglerfish | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Footballfish | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Leiognathinae | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Rabbitfish | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Sciaenidarum | `teleostei16` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Bellacepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Cepolella | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Cepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Coryda | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Cysticopsis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Dialeuca | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Eurycampta | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Guladentia | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Hemitrochus | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Jeanneretia | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Laevicepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Levicepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Plagioptycha | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Plagiosimilis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Polymita | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Setipellis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
 | Ellimichthys | `teleostei2` | misspelling | PBDB spelling of Ellimmichthys, a double-armoured herring. |
 | Catfish | `teleostei2` | not a genus | Vernacular name of the order Siluriformes. |
 | Coelogaster | `teleostei2` | replaced name | Name already in use; replaced by Eucoelogaster, which has an entry. |
