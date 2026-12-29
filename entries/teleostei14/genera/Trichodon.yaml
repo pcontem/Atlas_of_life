@@ -1,0 +1,109 @@
+name: Trichodon
+rank: genus
+parent: trichodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Tilesius 1813
+type_species: ''
+type_species_note: ''
+summary: The Pacific sandfish, which hides in the sand with only its fringed lips showing.
+extant: true
+size:
+  length_m: [0.3, 0.3]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 18.7
+  last_ma: 0
+  early_interval: Miocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Trichodon obesus
+  authority: (Schwarzhans 1980)
+  first_ma: 18.7
+  last_ma: 15.9
+  interval: Miocene
+  reference: ''
+- name: Trichodon trichodon
+  authority: (Tilesius 1813)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Rifle Butts
+  group: Kaierero
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Altonian
+  occurrences: 1
+  ma: [15.9, 18.7]
+  id: rifle-butts-new-zealand
+distribution:
+  summary: ''
+  countries: [CA, US]
+  introduced: []
+  records: 2741
+  gbif_key: 7598749
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Pacific sandfish in aquarium.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Pacific_sandfish_in_aquarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Pacific_sandfish_in_aquarium.jpg
+  artist: Anderswarr
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-07-25'
+  caption: Pacific sandfish in aquarium
+  width: 720
+  height: 480
+  review: unreviewed
+  local: img/gallery/Trichodon_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/vector.svg
+  png: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/raster/512x200.png
+  page: https://www.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sander lucioperca
+  matched: Perciformes
+  genus_level: false
+sources:
+- kind: literature
+  text: W. W. Schwarzhans. 1980. Fish otoliths from the New Zealand Tertiary. New Zealand Geological Survey Report
+    113:1-269
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trichodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trichodon
+- kind: database
+  text: Catalogue of Life, latest release — Trichodon Tilesius, 1813 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVW8D
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pacific sandfish”. English Wikipedia, revision 1390658455.
+  url: https://en.wikipedia.org/w/index.php?title=Pacific_sandfish&oldid=1390658455
+- kind: database
+  text: GBIF.org — occurrence records of Trichodon per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/7598749
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
