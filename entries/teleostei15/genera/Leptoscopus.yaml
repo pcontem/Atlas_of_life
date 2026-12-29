@@ -1,0 +1,164 @@
+name: Leptoscopus
+rank: genus
+parent: leptoscopidae
+incertae_sedis: false
+placement_note: ''
+authority: Gill 1859
+type_species: ''
+type_species_note: ''
+summary: The estuary stargazer of sheltered New Zealand sands.
+extant: true
+size:
+  length_m: [0.17, 0.17]
+  note: Greatest length given in the cited Wikipedia revision (fork length).
+age:
+  first_ma: 25.2
+  last_ma: 0
+  early_interval: Oligocene-Miocene
+  late_interval: Miocene
+  pbdb_occurrences: 18
+  note: ''
+species:
+- name: Leptoscopus atavus
+  authority: Schwarzhans 2019
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Leptoscopus focosus
+  authority: Schwarzhans 1980
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Leptoscopus macropygus
+  authority: (Richardson 1846)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Leptoscopus progressus
+  authority: (Schwarzhans 1980)
+  first_ma: 25.2
+  last_ma: 15.9
+  interval: Oligocene-Miocene–Miocene
+  reference: ''
+formations:
+- formation: Mount Harris
+  group: ''
+  members: [Ardgowan Shellbed]
+  country: New Zealand
+  regions: [South Island]
+  interval: Otaian–Altonian
+  occurrences: 8
+  ma: [15.9, 21.7]
+  id: mount-harris-new-zealand
+- formation: Southburn Sand
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Altonian
+  occurrences: 3
+  ma: [15.9, 18.7]
+  id: southburn-sand-new-zealand
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Otaian–Altonian
+  occurrences: 2
+  ma: [15.9, 21.7]
+  id: [unnamed-pareora-river-new-zealand, unnamed-tengawai-river-new-zealand]
+- formation: Rifle Butts Siltstone
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Altonian
+  occurrences: 2
+  ma: [15.9, 18.7]
+  id: rifle-butts-siltstone-new-zealand
+- formation: Rifle Butts
+  group: Kaierero
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Altonian
+  occurrences: 1
+  ma: [15.9, 18.7]
+  id: rifle-butts-new-zealand
+- formation: Otekaike Limestone
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Waitakian
+  occurrences: 1
+  ma: [21.7, 25.2]
+  id: otekaike-limestone-new-zealand
+- formation: Bells Creek Mudstone
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [North Island]
+  interval: Tongaporutuan
+  occurrences: 1
+  ma: [7.2, 11.04]
+  id: bells-creek-mudstone-new-zealand
+distribution:
+  summary: ''
+  countries: [NZ]
+  introduced: []
+  records: 446
+  gbif_key: 2369626
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Leptoscopus macropygus.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Leptoscopus_macropygus.jpg/960px-Leptoscopus_macropygus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Leptoscopus_macropygus.jpg
+  artist: Kimberley Collins
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2019-02-12'
+  caption: Leptoscopus macropygus
+  width: 2048
+  height: 1536
+  review: unreviewed
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Leptoscopus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leptoscopus
+- kind: database
+  text: Catalogue of Life, latest release — Leptoscopus Gill, 1859 and its accepted living species (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVJDQ
+- kind: encyclopedia
+  text: Wikipedia contributors. “Estuary stargazer”. English Wikipedia, revision 1366726233.
+  url: https://en.wikipedia.org/w/index.php?title=Estuary_stargazer&oldid=1366726233
+- kind: database
+  text: GBIF.org — occurrence records of Leptoscopus per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2369626
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,104 @@
+name: Platylaemus
+rank: genus
+parent: labridae
+incertae_sedis: true
+placement_note: Known from throat plates only; its place among the subfamilies is unknown.
+authority: Dixon 1850
+type_species: ''
+type_species_note: ''
+summary: An extinct wrasse-like fish of the Early and Middle Eocene, known from broad crushing throat plates.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Platylaemus colei
+  authority: Dixon 1850
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: ''
+- name: Platylaemus nigeriensis
+  authority: White 1926
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: ''
+formations:
+- formation: Selsey
+  group: Bracklesham
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Lutetian
+  occurrences: 6
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
+- formation: Elmore
+  group: Bracklesham
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Lutetian
+  occurrences: 4
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
+- formation: Ameki
+  group: Bende-Ameki
+  members: []
+  country: Nigeria
+  regions: []
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: ameki-nigeria
+- formation: London Clay
+  group: ''
+  members: [Middle Clay]
+  country: United Kingdom
+  regions: [England]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03/vector.svg
+  png: https://images.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03/raster/512x226.png
+  page: https://www.phylopic.org/images/40c41a37-68a4-444a-be52-d8601447eb03
+  attribution: Ieuan Jones
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Labrus bergylta
+  matched: Labridae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Dixon. 1850. The Geology and Fossils of the Tertiary and Cretaceous Formations of Sussex
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Platylaemus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platylaemus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Platylaemus”. English Wikipedia, revision 1273326727.
+  url: https://en.wikipedia.org/w/index.php?title=Platylaemus&oldid=1273326727
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
