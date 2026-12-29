@@ -1,0 +1,106 @@
+name: Eotetraodon
+rank: genus
+parent: tetraodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Tyler 1980
+type_species: ''
+type_species_note: ''
+summary: Tiny extinct pufferfishes from the Eocene of Italy and the Caucasus, the oldest known from skeletons.
+size:
+  length_m: [0.02, 0.02]
+  note: Greatest length given in the cited Wikipedia revision; the kind of length is not stated.
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Eotetraodon gornylutshensis
+  authority: Bannikov and Tyler 2008
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: ''
+- name: Eotetraodon pygmaeus
+  authority: (Zigno 1887)
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Eotetraodon tavernei
+  authority: Tyler and Bannikov 2013
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Ypresian
+  occurrences: 3
+  ma: [48.07, 56.0]
+  id: [pesciara-italy, unnamed-monte-bolca-italy]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnodar]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: kuma-horizon-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Eotetraodon pygmaeus.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/28/Eotetraodon_pygmaeus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Eotetraodon_pygmaeus.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-12-03'
+  caption: Eotetraodon pygmaeus
+  width: 457
+  height: 600
+  review: unreviewed
+  local: img/gallery/Eotetraodon_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/8c405c2b-efbc-42ff-84aa-e2f6f422c935/vector.svg
+  png: https://images.phylopic.org/images/8c405c2b-efbc-42ff-84aa-e2f6f422c935/raster/512x265.png
+  page: https://www.phylopic.org/images/8c405c2b-efbc-42ff-84aa-e2f6f422c935
+  attribution: Emily Troyer
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eotetraodon pygmaeus
+  matched: Eotetraodon
+  genus_level: true
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eotetraodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eotetraodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eotetraodon”. English Wikipedia, revision 1379826563.
+  url: https://en.wikipedia.org/w/index.php?title=Eotetraodon&oldid=1379826563
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

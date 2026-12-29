@@ -1,0 +1,80 @@
+name: Sciaenurus
+rank: genus
+parent: sparidae
+incertae_sedis: false
+placement_note: ''
+authority: Agassiz 1843
+type_species: Sciaenurus bowerbanki
+type_species_note: The only valid species.
+summary: An extinct sea bream from the Early Eocene of England and Virginia.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Sciaenurus bowerbanki
+  authority: Agassiz 1845
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: London Clay
+  group: Thames
+  members: [Middle Clay]
+  country: United Kingdom
+  regions: [England]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
+- formation: Nanjemoy
+  group: ''
+  members: [Potapaco]
+  country: United States
+  regions: [Virginia]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/vector.svg
+  png: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/raster/512x293.png
+  page: https://www.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Archosargus probatocephalus
+  matched: Sparidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Agassiz. 1843. Recherches Sur Les Poissons Fossiles. Tome I (18me livraison)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sciaenurus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sciaenurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Sciaenurus”. English Wikipedia, revision 1358274731.
+  url: https://en.wikipedia.org/w/index.php?title=Sciaenurus&oldid=1358274731
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -5,6 +5,20 @@
 
 
 
+# Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes (2026-12-29)
+
+Done: atlas.yml runs 89, 92 and 95, 73 clade entries, 591 genus drafts, 23 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest lengths
+filled from the harvested text; present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Eupercaria, the root of Teleostei XIV; merge XIV and XV first. With it the last branch of Percomorpha has its genus volumes.
+
+Open:
+- **Leiodon** (for the owner): the living pufferfish has the same name as the mosasaur entry of Lepidosauria I. It has no entry until the owner chooses how to tell homonyms apart (see also *Aulacocephalus*, Teleostei XIV).
+- **Fossils known only from the list of a family article** (Chaoia, Croatosciaena, Landinisciaena, Leptosciaena, Pontosciaena, Pebasciaena, Equetulus, Protolarimus, Frizzellithus, Xenotolithus, Carpathospinosus, Prohollardia, Caucasiganus, Lagosiganus, Eomorone, Iraniplectus, Leiognathoides, Naslavcea, Parapristigenys): authority, and the stage when given, but no species, formation or material. Read the naming works.
+- **Burtinia**: PBDB files a fossil palm under the same name; the authority of the fish is missing. **Arotrolepis**: authority of the genus missing.
+- **Stephanodus, Grypodon, Indotrigonodon** (isolated teeth, compared with pycnodonts) are left out: check where they belong.
+- Names only GBIF or COL give are in `data/census/not_written.yaml`.
+- **No distribution yet** for nine living genera missing from the GBIF harvest (Abantennarius, Acanthocepola, Arotrolepis, Callaus, Colomesus, Owstonia, Pao, Rhonciscus, Sillaginopodys): the monthly gbif.yml run fills them.
+- Images were looked at on contact sheets (palms and other plants of the genera Calamus and Tydemania, the town of Puck, coats of arms, maps and charts taken out); drawings of living fishes are filed as `life`: check them in the triage page.
+
 # Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers (2026-12-29)
 
 Done: atlas.yml runs 88, 91 and 94, 43 clade entries, 322 genus drafts, 14 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest lengths

@@ -1,0 +1,138 @@
+name: Mola
+rank: genus
+parent: molidae
+incertae_sedis: false
+placement_note: ''
+authority: Linck 1790
+type_species: ''
+type_species_note: ''
+summary: Ocean sunfishes, the heaviest bony fishes, which can weigh more than two tonnes.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 13.82
+  last_ma: 0
+  early_interval: Serravallian
+  late_interval: Zanclean
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Mola alexandrini
+  authority: (Ranzani 1839)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Mola chelonopsis
+  authority: (Ichishima and Kimura 2009)
+  first_ma: 5.333
+  last_ma: 3.6
+  interval: Zanclean
+  reference: ''
+- name: Mola mola
+  authority: Linnaeus 1758
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Mola pileata
+  authority: Van Beneden 1881
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Mola pileatus
+  authority: (Van Beneden 1881)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Mola ramsayi
+  authority: (Giglioli 1883)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Mola tecta
+  authority: Nyegaard, Sawai, Gemmell, Gillum, Loneragan, Yamanoue & Stewart 2017
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Calvert
+  group: Chesapeake
+  members: [Plum Point]
+  country: United States
+  regions: [Virginia]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: calvert-united-states
+- formation: Yorktown
+  group: Chesapeake
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: yorktown-united-states
+distribution:
+  summary: ''
+  countries: [AU, CA, CL, ES, FR, GB, IE, IT, NL, PT, US, ZA]
+  introduced: []
+  records: 102861
+  gbif_key: 5207570
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: MolaMola Lisboa20051020 Modified.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/MolaMola_Lisboa20051020_Modified.jpg/960px-MolaMola_Lisboa20051020_Modified.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:MolaMola_Lisboa20051020_Modified.jpg
+  artist: Nol Aders, modifications by PaladinWhite
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  date: '2007-05-11'
+  caption: MolaMola Lisboa20051020 Modified
+  width: 2560
+  height: 2048
+  review: unreviewed
+  local: img/gallery/Mola_001.webp
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mola (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mola
+- kind: database
+  text: Catalogue of Life, latest release — Mola Koelreuter, 1766 and its accepted living species (downloaded 2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KVLK7
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mola (fish)”. English Wikipedia, revision 1393566738.
+  url: https://en.wikipedia.org/w/index.php?title=Mola_(fish)&oldid=1393566738
+- kind: database
+  text: GBIF.org — occurrence records of Mola per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/5207570
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

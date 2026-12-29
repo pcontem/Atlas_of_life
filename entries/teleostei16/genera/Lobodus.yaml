@@ -1,0 +1,95 @@
+name: Lobodus
+rank: genus
+parent: balistidae
+incertae_sedis: true
+placement_note: Known from single teeth; its place in Balistidae is doubtful.
+authority: Morris and Roberts 1862
+type_species: Lobodus pedemontanus
+type_species_note: The only valid species.
+summary: Fossil crushing teeth from the Eocene and Oligocene, listed by PBDB with the triggerfishes.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 48.07
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Lobodus pedemontanus
+  authority: Costa 1866
+  first_ma: 48.07
+  last_ma: 27.3
+  interval: Lutetian–Rupelian
+  reference: original description
+formations:
+- formation: Yazoo
+  group: Jackson
+  members: [Pachuta]
+  country: United States
+  regions: [Alabama]
+  interval: Priabonian
+  occurrences: 3
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
+- formation: Lisbon
+  group: Claiborne
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: lisbon-united-states
+- formation: Marianna Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: marianna-limestone-united-states
+- formation: Gosport Sand
+  group: ''
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: gosport-sand-united-states
+- formation: Tupelo Bay
+  group: ''
+  members: [Pregnall]
+  country: United States
+  regions: [South Carolina]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: tupelo-bay-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: D. S. Jordan. 1963. The Genera of Fishes and a Classification of Fishes. Stanford University Press
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lobodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lobodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

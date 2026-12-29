@@ -1,0 +1,84 @@
+name: Paracalamus
+rank: genus
+parent: sparidae
+incertae_sedis: false
+placement_note: ''
+authority: Arambourg 1927
+type_species: Paracalamus doumergui
+type_species_note: The only valid species.
+summary: An extinct sea bream from the Late Miocene of Algeria.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 7.246
+  last_ma: 5.333
+  early_interval: Messinian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Paracalamus doumergui
+  authority: Arambourg 1927
+  first_ma: 7.246
+  last_ma: 5.333
+  interval: Messinian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Algeria
+  regions: []
+  interval: Messinian
+  occurrences: 4
+  ma: [5.333, 7.246]
+  id:
+  - unnamed-oran-ravin-blanc-algeria
+  - unnamed-saint-denis-du-sig-algeria
+  - unnamed-sidi-brahim-algeria
+- formation: Raz-el-Ain
+  group: ''
+  members: []
+  country: Algeria
+  regions: [Oran]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: raz-el-ain-algeria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/vector.svg
+  png: https://images.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a/raster/512x293.png
+  page: https://www.phylopic.org/images/5cb0dcda-2ff9-45b8-a064-16de62ddcd8a
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Archosargus probatocephalus
+  matched: Sparidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Arambourg. 1927. Les Poissons fossiles d'Oran. Materiaux Pour la Carte Geologique de l'Algerie, 1re Serie,
+    Paleontologie 6:1-298
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paracalamus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paracalamus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paracalamus”. English Wikipedia, revision 1273326653.
+  url: https://en.wikipedia.org/w/index.php?title=Paracalamus&oldid=1273326653
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
