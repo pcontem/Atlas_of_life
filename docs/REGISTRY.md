@@ -89,9 +89,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (`teleostei9`) | 2026-12-28 | 577 | 0 | 0 | 577 | 0 | 33 | 255 | 416 | 0 |
 | Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes (`teleostei14`) | 2026-12-29 | 603 | 0 | 0 | 603 | 0 | 76 | 220 | 634 | 0 |
 | Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers (`teleostei15`) | 2026-12-29 | 322 | 0 | 0 | 322 | 0 | 43 | 118 | 152 | 0 |
-| Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes (`teleostei16`) | 2026-12-29 | 591 | 0 | 0 | 591 | 0 | 73 | 187 | 420 | 0 |
+| Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes (`teleostei16`) | 2026-12-29 | 591 | 0 | 0 | 591 | 0 | 73 | 187 | 420 | 1 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
-| **Total** | | **26118** | **1499** | **889** | **23730** | **0** | **2510** | **12274** | **9719** | **15** |
+| **Total** | | **26118** | **1499** | **889** | **23730** | **0** | **2510** | **12274** | **9719** | **16** |
 
 ## NEXT
 
@@ -99,7 +99,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 9 | 15 |
+| Genera to write | 10 | 16 |
 | Thin drafts to rewrite | 928 | 23730 |
 | Partial entries to complete | 52 | 889 |
 | Images | 82 | 12274 |
@@ -127,6 +127,8 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Pseudohistiophorus
 - [ ] **`write-teleostei8-01`** — Write missing genera of Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (1)
   Plectroplites
+- [ ] **`write-teleostei16-01`** — Write missing genera of Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes (1)
+  Atlanticopristis
 
 ### 2. Thin drafts to rewrite
 
@@ -2881,7 +2883,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Leiognathinae | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Rabbitfish | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Sciaenidarum | `teleostei16` | not a genus | Collective name for undetermined ear stones, not a genus. |
-| Atlanticopristis | `teleostei16` | not in this group | Sawfish-like ray of the Cretaceous; not a bony fish. |
 | Bellacepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
 | Cepolella | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
 | Cepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
