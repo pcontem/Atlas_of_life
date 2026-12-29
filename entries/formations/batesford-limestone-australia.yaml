@@ -7,15 +7,16 @@ regions: [Victoria]
 location:
   lat: -38.092
   lng: 144.281
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 3.6
+  first_ma: 27.3
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
-lithology: [sandstone]
-pbdb_collections: ['136458']
-includes: []
+lithology: [sandstone, not reported]
+pbdb_collections: ['51330', '136458', '174143']
+includes:
+- PBDB collection “Batesford” has no formation but is a locality of the Batesford Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

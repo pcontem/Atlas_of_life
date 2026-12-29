@@ -1,0 +1,116 @@
+name: Prolates
+rank: genus
+parent: perciformes
+incertae_sedis: true
+placement_note: PBDB lists the genus in Serranidae; its name and other lists compare it with the lates perches,
+  and no recent analysis places it.
+authority: Priem 1899
+type_species: ''
+type_species_note: ''
+summary: An extinct perch-like fish found from the end of the Cretaceous to the Middle Eocene of Europe and North
+  America.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 72.2
+  last_ma: 41.03
+  early_interval: Maastrichtian
+  late_interval: Lutetian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Prolates dormaalensis
+  authority: Casier 1967
+  first_ma: 61.66
+  last_ma: 48.07
+  interval: Selandian–Ypresian
+  reference: ''
+- name: Prolates heberti
+  authority: (Gervais 1852)
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: ''
+formations:
+- formation: Selsey
+  group: Bracklesham
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Lutetian
+  occurrences: 4
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
+- formation: Elmore
+  group: Bracklesham
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
+- formation: Nanjemoy
+  group: ''
+  members: [Potapaco]
+  country: United States
+  regions: [Virginia]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: unnamed-mont-aime-france
+- formation: Heers
+  group: ''
+  members: [Orp Sand]
+  country: Belgium
+  regions: []
+  interval: Selandian
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: heers-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6/vector.svg
+  png: https://images.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6/raster/512x209.png
+  page: https://www.phylopic.org/images/c86a4115-2c35-4d30-a150-c974a8c207b6
+  attribution: John E. Randall (vectorized by Russell Engelman)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Epinephelus malabaricus
+  matched: Serranidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prolates (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prolates
+- kind: encyclopedia
+  text: Wikipedia contributors. “Prolates”. English Wikipedia, revision 1273326750.
+  url: https://en.wikipedia.org/w/index.php?title=Prolates&oldid=1273326750
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

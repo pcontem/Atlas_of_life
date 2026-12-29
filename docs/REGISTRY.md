@@ -82,13 +82,15 @@ Content level: **full** = holotype, material and biology written from the source
 | Teleostei VI — catfishes of the suborder Siluroidei (`teleostei6`) | 2026-12-27 | 378 | 1 | 40 | 337 | 0 | 34 | 172 | 307 | 0 |
 | Teleostei VII — salmons, pikes, smelts, dragonfishes, lizardfishes and lanternfishes (`teleostei7`) | 2026-12-27 | 343 | 0 | 31 | 312 | 0 | 42 | 167 | 425 | 0 |
 | Teleostei X — seahorses, pipefishes, dragonets, goatfishes, tunas, mackerels and cutlassfishes (`teleostei10`) | 2026-12-28 | 299 | 0 | 0 | 299 | 0 | 34 | 133 | 162 | 1 |
-| Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes (`teleostei11`) | 2026-12-28 | 305 | 0 | 0 | 305 | 0 | 51 | 95 | 176 | 1 |
+| Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes (`teleostei11`) | 2026-12-28 | 306 | 0 | 0 | 306 | 0 | 51 | 95 | 176 | 1 |
 | Teleostei XII — mullets, damselfishes, dottybacks, clingfishes and blennies (`teleostei12`) | 2026-12-28 | 349 | 0 | 0 | 349 | 0 | 29 | 106 | 112 | 0 |
 | Teleostei XIII — cichlids, silversides, flyingfishes, killifishes and livebearers (`teleostei13`) | 2026-12-28 | 555 | 0 | 0 | 555 | 0 | 60 | 203 | 198 | 1 |
 | Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (`teleostei8`) | 2026-12-28 | 350 | 0 | 0 | 350 | 0 | 54 | 184 | 318 | 1 |
-| Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (`teleostei9`) | 2026-12-28 | 574 | 0 | 0 | 574 | 0 | 33 | 252 | 416 | 1 |
+| Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (`teleostei9`) | 2026-12-28 | 577 | 0 | 0 | 577 | 0 | 33 | 255 | 416 | 0 |
+| Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes (`teleostei14`) | 2026-12-29 | 603 | 0 | 0 | 603 | 0 | 76 | 220 | 602 | 2 |
+| Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers (`teleostei15`) | 2026-12-29 | 322 | 0 | 0 | 322 | 0 | 43 | 118 | 131 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
-| **Total** | | **24598** | **1499** | **889** | **22210** | **0** | **2318** | **11746** | **8513** | **18** |
+| **Total** | | **25527** | **1499** | **889** | **23139** | **0** | **2437** | **12087** | **9246** | **19** |
 
 ## NEXT
 
@@ -96,11 +98,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 12 | 18 |
-| Thin drafts to rewrite | 871 | 22210 |
+| Genera to write | 12 | 19 |
+| Thin drafts to rewrite | 906 | 23139 |
 | Partial entries to complete | 52 | 889 |
-| Images | 79 | 11746 |
-| Scope checks | 28 | 279 |
+| Images | 81 | 12087 |
+| Scope checks | 30 | 559 |
 
 ### 1. Genera to write
 
@@ -128,8 +130,8 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Priscacara
 - [ ] **`write-teleostei8-01`** — Write missing genera of Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (1)
   Plectroplites
-- [ ] **`write-teleostei9-01`** — Write missing genera of Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (1)
-  Xeneretmus
+- [ ] **`write-teleostei14-01`** — Write missing genera of Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes (2)
+  Plesioserranus, Seriphus
 
 ### 2. Thin drafts to rewrite
 
@@ -1725,8 +1727,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Alectis, Alepes, Atropus, Atule, Carangichthys, Carangoides, Caranx, Chloroscombrus, Craterognathus, Decapterus, Euprepocaranx, Ferdauia, Flavocaranx, Gnathanodon, Hemicaranx, Kaiwarinus, Megalaspis, Pantolabus, Paraselene, Parastromateus, Platycaranx, Pseudocaranx, Scyris, Selar, Selaroides, Selene, Trachurus, Turrum, Ulua, Uraspis
 - [ ] **`thin-teleostei11-05`** — Rewrite thin drafts — Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes: Naucratinae, Scomberoidinae, Trachinotinae, Echeneidae, Istiophoriformes, Blochiidae, Istiophoridae, Palaeorhynchidae (30)
   Campogramma, Elagatis, Naucrates, Seriola, Seriolina, Lichia, Oligoplites, Parona, Scomberoides, Trachinotus, Echeneis, Oligoremora, Opisthomyzon, Phtheirichthys, Remora, Acestrus, Aglyptorhynchus, Hemingwaya, Hemirhabdorhynchus, Pseudotetrapturus, Blochius, Loancorhynchus, Istiompax, Istiophorus, Kajikia, Makaira, Tetrapturus, Enniskillenus, Homorhynchus, Palaeorhynchus
-- [ ] **`thin-teleostei11-06`** — Rewrite thin drafts — Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes: Xiphiidae, Lactariidae, Latidae, Pleuronectiformes (25)
-  Embalorhynchus, Rotundorhynchus, Thalattorhynchus, Xiphias, Xiphiorhynchoides, Xiphiorhynchus, Zealandorhynchus, Lactarius, Paralactarius, Eolates, Hypopterus, Lates, Psammoperca, Amphistium, Eobothus, Grammatobothus, Heteronectes, Imhoffius, Joleaudichthys, Keasichthys, Monolene, Oncopterus, Paralichthodes, Taeniopsetta, Turahbuglossus
+- [ ] **`thin-teleostei11-06`** — Rewrite thin drafts — Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes: Xiphiidae, Lactariidae, Latidae, Pleuronectiformes (26)
+  Embalorhynchus, Rotundorhynchus, Thalattorhynchus, Xiphias, Xiphiorhynchoides, Xiphiorhynchus, Zealandorhynchus, Lactarius, Paralactarius, Eolates, Hypopterus, Lates, Mioplosus, Psammoperca, Amphistium, Eobothus, Grammatobothus, Heteronectes, Imhoffius, Joleaudichthys, Keasichthys, Monolene, Oncopterus, Paralichthodes, Taeniopsetta, Turahbuglossus
 - [ ] **`thin-teleostei11-07`** — Rewrite thin drafts — Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes: Achiridae, Achiropsettidae (13)
   Achiropsis, Achirus, Apionichthys, Catathyridium, Gymnachirus, Hypoclinemus, Pnictes, Soleonasus, Trinectes, Achiropsetta, Mancopsetta, Neoachiropsetta, Pseudomancopsetta
 - [ ] **`thin-teleostei11-08`** — Rewrite thin drafts — Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes: Bothidae, Citharidae, Cyclopsettidae, Cynoglossidae (30)
@@ -1838,9 +1840,9 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 - [ ] **`thin-teleostei9-01`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Percomorpha, Batrachoididae, Batrachoidinae, Halophryninae, Porichthyinae, Thalassophryninae, Gobiiformes, Apogonoidei (28)
   Kreyenhagenius, Louckaichthys, Zappaichthys, Amphichthys, Batrachoides, Opsanus, Potamobatrachus, Sanopus, Vladichthys, Allenbatrachus, Austrobatrachus, Barchatus, Batrachomoeus, Batrichthys, Bifax, Chatrabus, Colletteichthys, Halobatrachus, Halophryne, Perulibatrachus, Riekertia, Triathalassothia, Aphos, Porichthys, Daector, Thalassophryne, Trichonotus, Kurtus
 - [ ] **`thin-teleostei9-02`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Apogonidae, Apogoninae (30)
-  Amioides, Apogonoides, Eosphaeramia, Eritima, Holapogon, Leptolumamia, Paxton, Apogon, Apogonichthyoides, Apogonichthys, Apogoniscus, Archamia, Arconiapogon, Astrapogon, Bolcapogon, Cercamia, Cheilodipterus, Coranthus, Eoapogon, Fibramia, Foa, Fowleria, Glossamia, Jaydia, Lachneratus, Lepidamia, Neamia, Nectamia, Ostorhinchus, Ozichthys
-- [ ] **`thin-teleostei9-03`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Apogoninae, Pseudaminae, Gobioidei (24)
-  Paroncheilus, Phaeoptyx, Pristiapogon, Pristicon, Pterapogon, Quinca, Rhabdamia, Siphamia, Sphaeramia, Taeniamia, Verulux, Vincentia, Xeniamia, Yarica, Zapogon, Zoramia, Gymnapogon, Oligopseudamia, Pseudamia, Pseudamiops, Laubeichthys, Paralates, Pirskenius, Simpsonigobius
+  Amioides, Apogonoides, Eosphaeramia, Eritima, Holapogon, Leptolumamia, Paxton, Praegaleagra, Apogon, Apogonichthyoides, Apogonichthys, Apogoniscus, Archamia, Arconiapogon, Astrapogon, Bolcapogon, Cercamia, Cheilodipterus, Coranthus, Eoapogon, Fibramia, Foa, Fowleria, Glossamia, Jaydia, Lachneratus, Lepidamia, Neamia, Nectamia, Ostorhinchus
+- [ ] **`thin-teleostei9-03`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Apogoninae, Pseudaminae, Gobioidei (25)
+  Ozichthys, Paroncheilus, Phaeoptyx, Pristiapogon, Pristicon, Pterapogon, Quinca, Rhabdamia, Siphamia, Sphaeramia, Taeniamia, Verulux, Vincentia, Xeniamia, Yarica, Zapogon, Zoramia, Gymnapogon, Oligopseudamia, Pseudamia, Pseudamiops, Laubeichthys, Paralates, Pirskenius, Simpsonigobius
 - [ ] **`thin-teleostei9-04`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Butidae (14)
   Bostrychus, Butis, Carlomonnius, Formosaneleotris, Incara, Kribia, Lepidocottus, Odonteleotris, Ophiocara, Oxyeleotris, Paloa, Parviparma, Pogoneleotris, Prionobutis
 - [ ] **`thin-teleostei9-05`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Eleotridae, Gobiidae (30)
@@ -1866,17 +1868,87 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 - [ ] **`thin-teleostei9-15`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Amblyopinae, Oxudercinae (28)
   Amblyotrypauchen, Biendongella, Brachyamblyopus, Caragobius, Ctenotrypauchen, Gymnoamblyopus, Karsten, Odontamblyopus, Paratrypauchen, Polyspondylogobius, Pseudobrachyamblyopus, Pseudotrypauchen, Reptiliceps, Sovvityazius, Taenioides, Trypauchen, Trypauchenichthys, Trypauchenopsis, Apocryptes, Apocryptodon, Boleophthalmus, Oxuderces, Parapocryptes, Periophthalmodon, Periophthalmus, Pseudapocryptes, Scartelaos, Zappa
 - [ ] **`thin-teleostei9-16`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Sicydiinae, Rhyacichthyidae, Thalasseleotrididae, Xenisthmidae, Ophidiiformes, Bythitidae (30)
-  Akihito, Cotylopus, Lentipes, Parasicydium, Sicydium, Sicyopterus, Sicyopus, Smilosicyopus, Stiphodon, Protogobius, Rhyacichthys, Grahamichthys, Tempestichthys, Thalasseleotris, Allomicrodesmus, Gymnoxenisthmus, Paraxenisthmus, Rotuma, Tyson, Xenisthmus, Pastorius, Acarobythites, Anacanthobythites, Aotearichthys, Aphyonus, Barathronus, Bellottia, Bidenichthys, Brosmodorsalis, Brosmophyciops
+  Akihito, Cotylopus, Lentipes, Parasicydium, Sicydium, Sicyopterus, Sicyopus, Smilosicyopus, Stiphodon, Protogobius, Rhyacichthys, Grahamichthys, Tempestichthys, Thalasseleotris, Allomicrodesmus, Gymnoxenisthmus, Paraxenisthmus, Rotuma, Tyson, Xenisthmus, Hepthocara, Merriamina, Pastorius, Acarobythites, Anacanthobythites, Aotearichthys, Aphyonus, Barathronus, Bellottia, Bidenichthys
 - [ ] **`thin-teleostei9-17`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Bythitidae (30)
-  Brosmophycis, Bythites, Calamopteryx, Cataetyx, Diplacanthopoma, Dipulus, Ematops, Fiordichthys, Grammonus, Hastatobythites, Hephthocara, Kalabisia, Leucobrotula, Lucifuga, Megacataetyx, Melodichthys, Meteoria, Microbrotula, Nybelinella, Otarionichthys, Parabrotula, Paraphyonus, Parasaccogaster, Parasciadonus, Petrotyx, Propteridium, Saccogaster, Sciadonus, Stygnobrotula, Thalassobathia
-- [ ] **`thin-teleostei9-18`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Bythitidae, Dinematichthyidae (28)
-  Thermichthys, Timorichthys, Tuamotuichthys, Alionematichthys, Beaglichthys, Brosmolus, Brotulinella, Dactylosurculus, Dermatopsis, Dermatopsoides, Diancistrus, Didymothallus, Dinematichthys, Eusurculus, Gunterichthys, Lapitaichthys, Majungaichthys, Mascarenichthys, Monothrix, Nielsenichthys, Ogilbia, Ogilbichthys, Paradiancistrus, Porocephalichthys, Pseudogilbia, Typhliasina, Ungusurculus, Zephyrichthys
+  Brosmodorsalis, Brosmophyciops, Brosmophycis, Bythites, Calamopteryx, Cataetyx, Diplacanthopoma, Dipulus, Ematops, Fiordichthys, Grammonus, Hastatobythites, Hephthocara, Kalabisia, Leucobrotula, Lucifuga, Megacataetyx, Melodichthys, Meteoria, Microbrotula, Nybelinella, Otarionichthys, Parabrotula, Paraphyonus, Parasaccogaster, Parasciadonus, Petrotyx, Propteridium, Saccogaster, Sciadonus
+- [ ] **`thin-teleostei9-18`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Bythitidae, Dinematichthyidae (30)
+  Stygnobrotula, Thalassobathia, Thermichthys, Timorichthys, Tuamotuichthys, Alionematichthys, Beaglichthys, Brosmolus, Brotulinella, Dactylosurculus, Dermatopsis, Dermatopsoides, Diancistrus, Didymothallus, Dinematichthys, Eusurculus, Gunterichthys, Lapitaichthys, Majungaichthys, Mascarenichthys, Monothrix, Nielsenichthys, Ogilbia, Ogilbichthys, Paradiancistrus, Porocephalichthys, Pseudogilbia, Typhliasina, Ungusurculus, Zephyrichthys
 - [ ] **`thin-teleostei9-19`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Carapidae, Ophidiidae (30)
   Carapus, Echiodon, Encheliophis, Eurypleuron, Fierasferoides, Onuxodon, Pyramodon, Snyderidia, Tetragondacnus, Abyssobrotula, Acanthonus, Aequalobythites, Alcockia, Ampheristus, Apagesoma, Barathrites, Barathrodemus, Bassogigas, Bassozetus, Bathyonus, Bauzaia, Benthocometes, Brotula, Brotulotaenia, Cherublemma, Dannevigia, Dicrolene, Enchelybrotula, Eolamprogrammus, Epetriodus
 - [ ] **`thin-teleostei9-20`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Ophidiidae (30)
   Eretmichthys, Gadophycis, Glyptophidium, Holcomycteronus, Homostolus, Hoplobrotula, Hoplobrotuloides, Hypopleuron, Lamprogrammus, Leptobrotula, Leucicorus, Luciobrotula, Mastigopterus, Monomitopus, Neobythites, Neobythitoides, Nolfophidion, Penopus, Porogadus, Preophidion, Pseudaequalobythites, Pycnocraspedum, Selachophidium, Signata, Sirembo, Spectrunculus, Spottobrotula, Tenuicephalichthys, Typhlonus, Ventichthys
 - [ ] **`thin-teleostei9-21`** — Rewrite thin drafts — Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: Ophidiidae, Ophidiinae (9)
   Xiphiurus, Zonobythites, Chilara, Genypterus, Lepophidium, Ophidion, Otophidium, Parophidion, Raneya
+- [ ] **`thin-teleostei14-01`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Perciformes, Cottoidei (13)
+  Acanthophoria, Cristigerina, Paleoserranus, Prolates, Properca, Proserranus, Trispinax, Hayia, Hemilepidotus, Lirosceles, Maoricottus, Nautichthys, Zaniolepis
+- [ ] **`thin-teleostei14-02`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Agonidae, Anoplopomatidae (23)
+  Agonomalus, Agonopsis, Agonus, Anoplagonus, Aspidophoroides, Bathyagonus, Bothragonus, Brachyopsis, Chesnonia, Freemanichthys, Hypsagonus, Leptagonus, Occella, Odontopyxis, Pallasina, Percis, Podothecus, Sarritor, Stellerina, Tilesina, Xeneretmus, Anoplopoma, Erilepis
+- [ ] **`thin-teleostei14-03`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Cottidae, Cyclopteridae, Hemitripteridae (30)
+  Abyssocottus, Alpinocottus, Asprocottus, Batrachocottus, Comephorus, Cottinella, Cottocomephorus, Cottus, Cyphocottus, Kerocottus, Leocottus, Leptocottus, Limnocottus, Mesocottus, Neocottus, Paracottus, Procottus, Rheopresbe, Trachidermus, Aptocyclus, Cyclopsis, Cyclopteropsis, Cyclopterus, Eumicrotremus, Georgimarinus, Lethotremus, Proeumicrotremus, Blepsias, Hemitripterella, Hemitripterus
+- [ ] **`thin-teleostei14-04`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Hexagrammidae, Jordaniidae, Liparidae (30)
+  Achrestogrammus, Hexagrammos, Ophiodon, Oxylebius, Paraophiodon, Pleurogrammus, Sakhalinia, Jordania, Paricelinus, Scorpaenichthys, Acantholiparis, Aetheliparis, Allinectes, Allocareproctus, Careproctus, Crystallias, Crystallichthys, Eknomoliparis, Elassodiscus, Eutelichthys, Genioliparis, Gyrinichthys, Liparis, Lipariscus, Lopholiparis, Menziesichthys, Nectoliparis, Notoliparis, Osteodiscus, Palmoliparis
+- [ ] **`thin-teleostei14-05`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Liparidae, Psychrolutidae (30)
+  Paraliparis, Polypera, Praematoliparis, Prognatholiparis, Psednos, Pseudoliparis, Pseudonotoliparis, Rhinoliparis, Rhodichthys, Squaloliparis, Temnocora, Volodichthys, Alcichthys, Ambophthalmos, Andriashevicottus, Antipodocottus, Archistes, Argyrocottus, Artediellichthys, Artediellina, Artedielloides, Artediellus, Artedius, Ascelichthys, Asemichthys, Astrocottus, Atopocottus, Bathylutichthys, Bero, Bolinia
+- [ ] **`thin-teleostei14-06`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Psychrolutidae (30)
+  Chitonotus, Clinocottus, Cottiusculus, Cottunculus, Daruma, Dasycottus, Ebinania, Enophrys, Eurymen, Furcina, Gilbertidia, Gymnocanthus, Icelinus, Icelus, Leiocottus, Lepidobero, Malacocottus, Megalocottus, Micrenophrys, Microcottus, Myoxocephalus, Neophrynichthys, Ocynectes, Oligocottus, Orthonopias, Phallocottus, Phasmatocottus, Porocottus, Pseudoblennius, Psychrolutes
+- [ ] **`thin-teleostei14-07`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Psychrolutidae, Rhamphocottidae, Trichodontidae, Gasterosteoidei, Aulorhynchidae, Gasterosteidae (30)
+  Radulinopsis, Radulinus, Rastrinus, Ricuzenius, Ruscarius, Sigmistes, Stelgistrum, Stlengis, Synchirus, Taurocottus, Taurulus, Thyriscus, Trichocottus, Triglops, Vellitor, Zesticelus, Ereunias, Marukawichthys, Rhamphocottus, Arctoscopus, Diaphantes, Trichodon, Hypoptychus, Aulichthys, Aulorhynchus, Apeltes, Culaea, Gasterosteus, Pungitius, Spinachia
+- [ ] **`thin-teleostei14-08`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Notothenioidei, Bathydraconidae, Bovichtidae, Channichthyidae (30)
+  Eleginops, Mesetaichthys, Percophis, Proeleginops, Pseudaphritis, Acanthodraco, Akarotaxis, Bathydraco, Cygnodraco, Gerlachea, Gymnodraco, Parachaenichthys, Prionodraco, Psilodraco, Racovitzia, Vomeridens, Bovichtus, Cottoperca, Halaphritis, Chaenocephalus, Chaenodraco, Champsocephalus, Channichthys, Chionobathyscus, Chionodraco, Cryodraco, Dacodraco, Neopagetopsis, Pagetopsis, Pseudochaenichthys
+- [ ] **`thin-teleostei14-09`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Harpagiferidae, Artedidraconinae, Nototheniinae, Pleuragrammatinae, Trematominae, Percoidei, Anthiadidae (30)
+  Harpagifer, Artedidraco, Dolloidraco, Histiodraco, Neodraco, Pogonophryne, Gobionotothen, Indonotothenia, Lepidonotothen, Lindbergichthys, Notothenia, Nototheniops, Paranotothenia, Patagonotothen, Aethotaxis, Dissostichus, Gvozdarus, Pleuragramma, Cryothenia, Pagothenia, Trematomus, Blabe, Niphon, Palaeopercichthys, Percostoma, Serraninus, Serranopsis, Tavania, Acanthistius, Aepysomanthias
+- [ ] **`thin-teleostei14-10`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Anthiadidae (30)
+  Anatolanthias, Anthias, Baldwinella, Caesioperca, Caprodon, Choranthias, Compsanthias, Dactylanthias, Epinephelides, Giganthias, Hemanthias, Holanthias, Hypoplectrodes, Lepidoperca, Luzonichthys, Meganthias, Mirolabrichthys, Nemanthias, Odontanthias, Othos, Pelontrus, Plectranthias, Poroanthias, Pronotogrammus, Protanthias, Pseudanthias, Pyronotanthias, Rabaulichthys, Sacura, Sayonara
+- [ ] **`thin-teleostei14-11`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Anthiadidae, Bembropidae, Epinephelidae (25)
+  Selenanthias, Serranocirrhitus, Tosana, Tosanoides, Trachypoma, Zalanthias, Bembrops, Chrionema, Aethaloperca, Alphestes, Anyperodon, Bathyanthias, Cephalopholis, Cromileptes, Dermatolepis, Epinephelus, Gonioplectrus, Gracila, Hyporthodus, Mycteroperca, Paranthias, Plectropomus, Saloptia, Triso, Variola
+- [ ] **`thin-teleostei14-12`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Grammistidae, Liopropomatidae, Percidae, Etheostomatinae, Luciopercinae, Percinae (25)
+  Aporops, Grammistes, Grammistops, Jeboehlkia, Pogonoperca, Pseudogramma, Rypticus, Suttonia, Belonoperca, Diploprion, Liopropoma, Rainfordia, Leobergia, Allohistium, Ammocrypta, Crystallaria, Etheostoma, Nothonotus, Percina, Romanichthys, Sander, Zingel, Gymnocephalus, Perca, Percarina
+- [ ] **`thin-teleostei14-13`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Serranidae, Trachinidae, Scorpaenoidei, Bembridae, Hoplichthyidae, Neosebastidae (28)
+  Bullisichthys, Centropristis, Chelidoperca, Cratinus, Diplectrum, Dules, Hypoplectrus, Paralabrax, Parasphyraenops, Schultzea, Serraniculus, Serranus, Echiichthys, Trachinus, Alertichthys, Congiopodus, Ctenopomichthys, Normanichthys, Zanclorhynchus, Bambradon, Bembras, Brachybembras, Parabembras, Acanthoplichthys, Hoplichthys, Praehoplichthys, Maxillicosta, Neosebastes
+- [ ] **`thin-teleostei14-14`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Platycephalidae, Plectrogeniidae, Scorpaenidae (23)
+  Ambiserrula, Cociella, Cymbacephalus, Elates, Grammoplites, Inegocia, Insidiator, Kumococius, Leviprora, Onigocia, Papilloculiceps, Platycephalus, Ratabulus, Rogadius, Solitas, Sorsogona, Sunagocia, Thysanophrys, Trudis, Bembradium, Plectrogenium, Rhomarchus, Rixator
+- [ ] **`thin-teleostei14-15`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Pteroinae, Scorpaeninae (28)
+  Brachypterois, Dendrochirus, Ebosia, Eopterois, Neochirus, Parapterois, Pterois, Pteropterus, Caracanthus, Hipposcorpaena, Hoplosebastes, Idiastion, Iracundus, Neomerinthe, Neoscorpaena, Parascorpaena, Phenacoscorpius, Pogonoscorpius, Pontinus, Pteroidichthys, Rhinopias, Scorpaena, Scorpaenodes, Scorpaenopsis, Sebastapistes, Taenianotus, Thysanichthys, Ursinoscorpaenopsis
+- [ ] **`thin-teleostei14-16`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Sebastinae, Sebastolobinae, Setarchinae, Synanceiidae, Apistinae (22)
+  Helicolenus, Hozukius, Sebastavus, Sebastes, Sebastinus, Sebastiscus, Adelosebastes, Sebastolobus, Trachyscorpia, Ectreposebastes, Lioscorpius, Lythrichthys, Raususetarches, Setarches, Eosynanceja, Eschmeyer, Gnathanacanthus, Minous, Perryena, Apistops, Apistus, Cheroscorpaena
+- [ ] **`thin-teleostei14-17`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Aploactininae, Choridactylinae, Pataecinae, Synanceiinae (28)
+  Acanthosphex, Adventor, Aploactis, Aploactisoma, Bathyaploactis, Cocotropus, Erisphex, Kanekonia, Matsubarichthys, Neoaploactis, Paraploactis, Peristrominous, Prosoproctus, Pseudopataecus, Ptarmus, Sthenopus, Xenaploactis, Choridactylus, Inimicus, Aetapcus, Neopataecus, Pataecus, Dampierosa, Erosa, Leptosynanceia, Pseudosynanceia, Synanceia, Trachicephalus
+- [ ] **`thin-teleostei14-18`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Tetraroginae, Triglidae, Peristediinae, Prionotinae, Pterygotriglinae (29)
+  Ablabys, Centropogon, Coccotropsis, Cottapistus, Glyptauchen, Gymnapistes, Liocranium, Neocentropogon, Neovespicula, Notesthes, Ocosia, Paracentropogon, Pseudovespicula, Richardsonichthys, Snyderina, Tetraroge, Vespicula, Acanthatrigla, Trigloides, Gargariscus, Heminodus, Paraheminodus, Peristedion, Satyrichthys, Scalicus, Bellator, Prionotus, Bovitrigla, Pterygotrigla
+- [ ] **`thin-teleostei14-19`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Triglinae, Zoarcoidei, Anarhichadidae, Bathymasteridae, Cebidichthyidae, Eulophiidae, Lumpenidae (29)
+  Chelidonichthys, Eutrigla, Lepidotrigla, Trigla, Araeosteus, Cryptacanthodes, Ptilichthys, Scytalina, Zaprora, Anarhichas, Anarrhichthys, Bathymaster, Rathbunella, Ronquilus, Cebidichthys, Dictyosoma, Esselenichthys, Nivchia, Azygopterus, Eulophias, Leptostichaeus, Acantholumpenus, Anisarchus, Leptoclinus, Lumpenella, Lumpenus, Neolumpenus, Poroclinus, Xenolumpenus
+- [ ] **`thin-teleostei14-20`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Neozoarcidae, Opisthocentridae, Pholidae (14)
+  Neozoarces, Zoarchias, Askoldia, Kasatkia, Lumpenopsis, Opisthocentrus, Pholidapus, Plectobranchus, Agnevichthys, Apodichthys, Palaeopholis, Pholis, Rhodymenichthys, Ulvicola
+- [ ] **`thin-teleostei14-21`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Stichaeidae, Zoarcidae (19)
+  Alectrias, Alectridium, Anoplarchus, Bryozoichthys, Chirolophis, Dinogunellus, Ernogrammus, Eumesogrammus, Gymnoclinus, Phytichthys, Plagiogrammus, Pseudalectrias, Soldatovia, Stichaeopsis, Stichaeus, Ulvaria, Xiphister, Lycozoarces, Zoarces
+- [ ] **`thin-teleostei14-22`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Gymnelinae, Lycodinae (30)
+  Andriashevia, Barbapellis, Bilabria, Davidijordania, Ericandersonia, Gymnelopsis, Gymnelus, Hadropareia, Hadropogonichthys, Krusensterniella, Leucogrammolycus, Magadanichthys, Melanostigma, Nalbantichthys, Opaeophacus, Puzanovia, Seleniolycus, Aiakas, Argentinolycus, Austrolycus, Bellingshausenia, Bentartia, Bothrocara, Bothrocarina, Crossostomus, Dadyanos, Derepodichthys, Dieidolycus, Eucryphycus, Exechodontes
+- [ ] **`thin-teleostei14-23`** — Rewrite thin drafts — Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: Lycodinae, Percomorpha (27)
+  Gosztonyia, Iluocoetes, Japonolycodes, Letholycus, Lycenchelys, Lycodapus, Lycodes, Lycodichthys, Lycodonus, Lycogrammoides, Lyconema, Maynea, Notolycodes, Oidiphorus, Ophthalmolycus, Pachycara, Patagolycus, Petroschmidtia, Phucocoetes, Piedrabuenia, Plesienchelys, Pogonolycus, Pyrolycus, Santelmoa, Taranetzella, Thermarces, Vixperca
+- [ ] **`thin-teleostei15-01`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Labriformes, Labridae, Cheilininae, Cirrhilabrinae (30)
+  Centrogenys, Sorbinia, Tortonesia, Bellwoodilabrus, Cheilio, Eocoris, Labrobolcus, Labrodon, Nummopalatus, Paralabrus, Pharyngodopilus, Phyllopharyngodon, Platylaemus, Protautoga, Pseudosphaerodon, Taurinichthys, Trigonodon, Wainwrightilabrus, Zorzinilabrus, Cheilinus, Concholabrus, Crassilabrus, Epibulus, Oxycheilinus, Wetmorella, Cirrhilabrus, Paracheilinus, Pseudocheilinops, Pseudocheilinus, Pteragogus
+- [ ] **`thin-teleostei15-02`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Hypsigenyinae (15)
+  Achoerodus, Anchichoerops, Bodianus, Choerodon, Decodon, Haletta, Heteroscarus, Lachnolaimus, Neoodax, Odax, Olisthops, Polylepion, Pseudodax, Siphonognathus, Terelabrus
+- [ ] **`thin-teleostei15-03`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Julidinae (23)
+  Allocoris, Anampses, Coris, Diproctacanthus, Frontilabrus, Gomphosus, Halichoeres, Hemigymnus, Hologymnosus, Labrichthys, Labroides, Labropsis, Larabicus, Leptojulis, Macropharyngodon, Minilabrus, Ophthalmolepis, Parajulis, Pseudocoris, Pseudojuloides, Stethojulis, Thalassoma, Xenojulis
+- [ ] **`thin-teleostei15-04`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Labrinae, Pseudolabrinae, Scarinae (28)
+  Acantholabrus, Centrolabrus, Ctenolabrus, Labrus, Lappanella, Symphodus, Tautoga, Tautogolabrus, Austrolabrus, Doratonotus, Dotalabrus, Eupetrichthys, Malapterus, Notolabrus, Pictilabrus, Pseudolabrus, Suezichthys, Bolbometopon, Calotomus, Cetoscarus, Chlorurus, Cryptotomus, Hipposcarus, Leptoscarus, Nicholsina, Pacuarescarus, Scarus, Sparisoma
+- [ ] **`thin-teleostei15-05`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Xyrichtyinae, Uranoscopoidei, Ammodytidae, Leptoscopidae, Pinguipedidae (28)
+  Ammolabrus, Cymolutes, Iniistius, Novaculichthys, Novaculoides, Novaculops, Xyrichtys, Cheimarrichthys, Ammodytes, Ammodytoides, Bleekeria, Gymnammodytes, Hyperoplus, Lepidammodytes, Protammodytes, Awamoa, Crapatalus, Leptoscopus, Lesueurina, Waitahana, Kochichthys, Neopercis, Parapercis, Pinguipes, Prolatilus, Pseudopercis, Ryukyupercis, Simipercis
+- [ ] **`thin-teleostei15-06`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Uranoscopidae, Centrarchiformes, Centrarchoidei, Centrarchidae, Centrarchinae, Lepominae (26)
+  Astroscopus, Genyagnus, Ichthyscopus, Kathetostoma, Pleuroscopus, Selenoscopus, Uranoscopus, Xenocephalus, Percalates, Tretoperca, Elassoma, Enoplosus, Parascorpis, Percilia, Boreocentrarchus, Oligoplarchus, Plioplarchus, Acantharchus, Ambloplites, Archoplites, Centrarchus, Enneacanthus, Pomoxis, Chaenobryttus, Lepomis, Micropterus
+- [ ] **`thin-teleostei15-07`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Percichthyidae, Sinipercidae, Cirrhitoidei, Cirrhitidae (28)
+  Bostockia, Gadopsis, Guyu, Maccullochella, Macquaria, Nannatherina, Nannoperca, Percichthys, Plesiopercichthys, Santosius, Coreoperca, Inabaperca, Siniperca, Aplodactylus, Cheilodactylus, Chironemus, Amblycirrhitus, Cirrhitichthys, Cirrhitops, Cirrhitus, Cristacirrhitus, Cyprinocirrhites, Isocirrhitus, Itycirrhitus, Neocirrhites, Notocirrhitus, Oxycirrhites, Paracirrhites
+- [ ] **`thin-teleostei15-08`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Latridae, Terapontoidei, Girellidae, Kyphosidae, Microcanthidae, Scorpididae (26)
+  Chirodactylus, Dactylophora, Goniistius, Latridopsis, Latris, Mendosoma, Morwong, Nemadactylus, Pseudogoniistius, Caesioscorpis, Dichistius, Kuhlia, Moronopsis, Oplegnathus, Girella, Graus, Kyphosus, Neoscorpis, Atypichthys, Microcanthus, Neatypus, Tilodon, Bathystethus, Labracoglossa, Medialuna, Scorpis
+- [ ] **`thin-teleostei15-09`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Terapontidae, Acropomatiformes, Acropomatidae (30)
+  Amniataba, Bidyanus, Hannia, Helotes, Hephaestus, Lagusia, Leiopotherapon, Mesopristes, Pelates, Pelsartia, Pingalla, Rhynchopelates, Scortum, Syncomistes, Terapon, Variichthys, Avitolabrax, Banjos, Champsodon, Dinolestes, Eochampsodon, Glaucosoma, Lateolabrax, Ostracoberyx, Polyprion, Schuettea, Sphyraenops, Stereolepis, Acropoma, Doederleinia
+- [ ] **`thin-teleostei15-10`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Bathyclupeidae, Creediidae, Epigonidae, Hemerocoetidae, Howellidae (28)
+  Bathyclupea, Neobathyclupea, Apodocreedia, Chalixodytes, Creedia, Crystallodytes, Limnichthys, Myopsaron, Schizochirus, Tewara, Brephostoma, Epigonus, Florenciella, Microichthys, Rosenblattia, Acanthaphritis, Dactylopsaron, Enigmapercis, Hemerocoetes, Krebsiella, Matsubaraea, Osopsaron, Pteropsaron, Squamicreedia, Waitakia, Bathysphyraenops, Howella, Pseudohowella
+- [ ] **`thin-teleostei15-11`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Malakichthyidae, Pempheridae, Pentacerotidae, Symphysanodontidae, Synagropidae, Eupercaria (30)
+  Hemilutjanus, Malakichthys, Verilus, Parapriacanthus, Pempheris, Evistias, Histiopterus, Parazanclistius, Paristiopterus, Pentaceropsis, Pentaceros, Portentosoceros, Zanclistius, Cymatognathus, Symphysanodon, Caraibops, Kaperangus, Parascombrops, Synagropoides, Synagrops, Amphiperca, Bassanichthys, Blotichthys, Bradyurus, Callipteryx, Dapaloides, Eocottus, Eoserranus, Frigoichthys, Frippia
+- [ ] **`thin-teleostei15-12`** — Rewrite thin drafts — Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: Eupercaria (30)
+  Hendrixella, Jimtylerius, Latellopsis, Malacopygaeus, Montepostalia, Odonteobolca, Oliganodon, Oligoserranoides, Palaeoperca, Parapelates, Paraplatax, Parapygaeus, Pararhenanoperca, Pavarottia, Phosphichthys, Plagioholocentrus, Platylates, Priacanthopsis, Propygidium, Quasicichla, Quasinectes, Rhenanoperca, Robertannia, Semlikiichthys, Smerdis, Squamibolcoides, Tetrapterus, Tungtingichthys, Veronabrax, Voltamulloides
 
 ### 3. Partial entries to complete
 
@@ -2145,8 +2217,12 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Aapticheilichthys, Acantholebias, Acrolebias, Adinia, Aliteranodon, Allochromis, Allodontichthys, Alloophorus, Alticorpus, Amatolebias, Aphyolebias, Aphyoplatys, Apricaphanius, Archocentrus, Argolebias, Aristochromis, Asprotilapia, Ataeniobius, Atherinason, Atherinosoma, Atherion, Atlantirivulus, Austrofundulus, Austrolebias, Baileychromis, Belonion, Bleheratherina, Campellolebias, Caprichromis, Cardiopharynx, Carlhubbsia, Cheilochromis, Chiapaheros, Chocoheros, Chortiheros, Chriodorus, Chromaphyosemion, Chuco, Cincelichthys, Cobitopsis, Coelotilapia, Colpichthys, Congopanchax, Cyathochromis, Cyclopharynx, Cynopanchax, Danakilia, Darienheros, Dentatherina, Diapteron, Divandu, Doboatherina, Ectomirhamphus, Eoexocoetus, Episemion, Eremodon, Exochochromis, Fenerbahce, Foerschichthys, Forfex, Francolebias, Fundulosoma, Garcialebias, Garmanella, Gaurochromis, Genyochromis, Gephyrura, Gnatholebias, Gobiocichla, Greenwoodochromis, Gulaphallus, Gymnolebias, Hemeraia, Hemilampronites, Heroina, Hiatirhaphis, Hoplotilapia, Hylopanchax, Hypsopanchax, Interochromis, Isthmoheros, Jabarichromis, Kalyptatherina, Katria, Kenyaichthys, Kihnichthys, Kiunga, Kosswigichthys, Laciris, Lebias, Leptolucania, Lestradea, Limbochromis, Lithochromis, Llanolebias, Lufubuchromis, Macropleurodus, Malagodon, Maratecoara, Maravichromis, Matilebias, Mazarunia, Mbipia, Megalebias, Melanorhinus, Melapedalion, Merriamella, Microchromis, Microdontochromis, Micromoema, Millerichthys, Naevochromis, Nasutoryzias, Nematolebias, Neochromis, Neotoca, Nimbapanchax, Nosferatu, Notholebias, Notocheirus, Ophthalmolebias, Oreochromimos, Oscura, Oxylapia, Palaeoatherina, Palaeochromis, Palaeocichla, Palaeoplex, Paleocharacodon, Pallidochromis, Pamphorichthys, Pantanodon, Papiliolebias, Parafundulus, Paragobiocichla, Paralabidochromis, Paralebias, Paratherina, Pelangia, Petalichthys, Petrotilapia, Phallostethus, Phallotorynus, Phenacostethus, Pituna, Plataplochilus, Platypanchax, Praescomberesox, Procatopus, Pronothobranchius, Prorivulus, Proterocara, Pseudetroplus, Pseudorestias, Pseudosimochromis, Pseudotylosurus, Ptenonotus, Pterolebias, Pyxichromis, Rachovia, Raddaella, Renova, Rhamphexocoetus, Rheoheros, Rhexipanchax, Rhomurus, Rogenio, Rogenites, Sashatherina, Saxatilia, Schubotzia, Schwetzochromis, Scolichthys, Scomberessus, Shuja, Simochromis, Stenatherina, Stenolebias, Taeniochromis, Tangachromis, Tapatia, Teleogramma, Teramulus, Terranatos, Titanolebias, Tlaloc, Tominanga, Tondanichthys, Toroatherina, Trematochromis, Trichromis, Triglachromis, Trigonectes, Tugenchromis, Wajpamheros, Xenodexia, Xenophallus, Xenurolebias, Yssichromis, Yssolebias, Zanteclites, Zelosis, Zelotichthys
 - [ ] **`images-teleostei8-01`** — Images of Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes: 184 genera without image, 318 life restorations not yet accepted (I4) (184)
   Acanthochaenus, Acrogaster, Actuariolum, Adriacentrus, Africentrum, Aipichthyoides, Alloberyx, Allocyclostoma, Amblygoniolepidus, Antarctiberyx, Apricenaichthys, Archaemacruroides, Archaeozeus, Argilloberyx, Arnoldina, Arnoldites, Aspesaipichthys, Asthenomacrurus, Ataxolepis, Austrocentris, Barbourisia, Berycomorus, Berycopsia, Boreiohydrias, Brazosiella, Bregmacerina, Calilepidus, Cetomimoides, Cetonurichthys, Cetostoma, Cowetaichthys, Cryptoberyx, Ctenocephalichthys, Cumbaaichthys, Dalmatichthys, Danacetichthys, Demogorgonichthys, Digoria, Dinopteryx, Echinomacrurus, Eclipes, Eeyorius, Egregioberyx, Elnorichthys, Enchelyopus, Eretmophorus, Erismatopterus, Erugocentrus, Eutaeniophorus, Fanteichthys, Freigichthys, Gigantokranion, Gnathoberyx, Guttigadus, Handuichthys, Haplomacrourus, Heterothrissa, Hgulichthys, Holocentrites, Holocentronotus, Homeocoryphaenoides, Homeomacrurus, Homeonezumia, Homonotichthys, Humilichthys, Idiolophorhynchus, Inocentrus, Iratusichthys, Isozen, Judeoberyx, Karrerichthys, Kryptophanaron, Kuronezumia, Lateopisciculus, Leptacantholepidus, Libanoberyx, Lindoeichthys, Lobopterus, Lota, Lyconodes, Lyconus, Macrosmia, Macrouroides, Macrurulus, Magrebichthys, Maorigadus, Massamorichthys, Mataeocephalus, Mcconichthys, Megalomycter, Merlangiogadus, Merlangius, Mesobius, Mesovagus, Microcapros, Miobarbourisia, Mora, Namicauda, Natgeosocus, Naupygus, Nishiberyx, Notoberyx, Notocetichthys, Notomuraenobathys, Oechsleria, Omosoma, Omosomopsis, Onobrosmius, Oxygoniolepidus, Palaeocyttus, Palaeogadus, Palaeomolva, Palaeomorrhua, Palaeoraniceps, Paleobathygadus, Palimphemus, Paraberyx, Paracentrus, Paracetonurus, Paraipichthys, Parapolymixia, Parataeniophorus, Paratichthys, Paratrisopterus, Parinoberyx, Parmops, Parospinus, Pateroperca, Pattersonichthys, Pattersonoberyx, Pelotius, Phoenicolepis, Phthanophaneron, Plesioberyx, Polyspinatus, Probathygadus, Procetichthys, Progadus, Promacrurus, Promerluccius, Protoblepharon, Protobrotula, Protocolliolus, Protozeus, Pseudholocentrum, Pseudocetonurus, Pseudomonocentris, Pseudonezumia, Pseudoraniceps, Pterophycis, Pycnosteroides, Pyknolepidus, Quaesitoberyx, Rankinian, Razelainia, Rhamphocetichthys, Rhinocephalus, Rhynchogadus, Sagaberyx, Sciaenuropsis, Semeniolum, Severnichthys, Sio, Sorosichthys, Speoplatyrhinus, Spicomacrurus, Squalogadus, Stichoberyx, Stichopteryx, Strinsia, Svetovidovia, Symmetrosulcus, Tenuicentrum, Texoma, Trachichthyoides, Trebiciania, Troglichthys, Tubantia, Ventrifossa, Vitiaziella, Wettonius, Whitephippus, Xenyllion, Zoqueichthys
-- [ ] **`images-teleostei9-01`** — Images of Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: 252 genera without image, 416 life restorations not yet accepted (I4) (252)
-  Aboma, Acanthonus, Acarobythites, Aequalobythites, Akihito, Alienagobius, Alionematichthys, Amblyotrypauchen, Ampheristus, Anacanthobythites, Ancistrogobius, Antilligobius, Aotearichthys, Apagesoma, Apocryptichthys, Apogoniscus, Apogonoides, Arconiapogon, Arcygobius, Arenigobius, Aruma, Asra, Aulopareia, Austrobatrachus, Austrodontobutis, Awaouichthys, Barbuligobius, Bauzaia, Beaglichthys, Bellottia, Biendongella, Bifax, Birdsongichthys, Bolcapogon, Brachyamblyopus, Brosmolus, Brosmophyciops, Brosmophycis, Brotulinella, Brotulotaenia, Bythites, Caecieleotris, Caecogobius, Calamopteryx, Carlomonnius, Carrigobius, Caspiosoma, Cerogobius, Cherublemma, Chriolepis, Clarkichthys, Clevelandia, Coranthus, Cristatogobius, Croilia, Cryptopsilotris, Crystallogobius, Ctenotrypauchen, Dactylosurculus, Dannevigia, Diancistrus, Didymothallus, Dipulus, Discordipinna, Dotsugobius, Ebomegobius, Economidichthys, Ego, Ematops, Enchelybrotula, Eoapogon, Eolamprogrammus, Eosphaeramia, Eretmichthys, Eritima, Eugnathogobius, Eurypleuron, Eusurculus, Fagasa, Feia, Fierasferoides, Fiordichthys, Formosaneleotris, Gadophycis, Gladiogobius, Gobitrichinotus, Gobulus, Gorogobius, Gunterichthys, Gymnapogon, Gymnesigobius, Gymnoamblyopus, Gymnoxenisthmus, Hastatobythites, Hemieleotris, Hesperichthys, Heterogobius, Heteroplopomus, Homostolus, Hoplobrotuloides, Hypopleuron, Hyrcanogobius, Ilogton, Ilypnus, Incara, Inu, Kalabisia, Karsten, Kimberleyeleotris, Kreyenhagenius, Lachneratus, Lapitaichthys, Larsonella, Laubeichthys, Lepidocottus, Lepidogobius, Leptobrotula, Leptolumamia, Leptophilypnion, Leptophilypnus, Lethops, Leucobrotula, Lophiogobius, Louckaichthys, Maipotera, Majungaichthys, Mangarinus, Marcelogobius, Mascarenichthys, Mastigopterus, Mataichthys, Megacataetyx, Melodichthys, Meteoria, Microbrotula, Microdous, Microphilypnus, Milyeringa, Minysicya, Mizogobius, Monothrix, Navigobius, Neamia, Neobythitoides, Nielsenichthys, Ninnigobius, Nolfophidion, Nybelinella, Ogilbichthys, Oligopseudamia, Ophiogobius, Oplopomops, Orsinigobius, Ortugobius, Otarionichthys, Ozichthys, Paedogobius, Paedovaricus, Paloa, Paradiancistrus, Paragobiopsis, Paragunnellichthys, Paraphyonus, Parasaccogaster, Parasciadonus, Paratrimma, Parawaous, Paraxenisthmus, Pariah, Parkraemeria, Paroncheilus, Pascua, Pastorius, Paxton, Pennatuleviota, Peter, Phoxacromion, Phyllogobius, Pinnichthys, Pirskenius, Platygobiopsis, Pogoneleotris, Polyspondylogobius, Porocephalichthys, Porogobius, Potamobatrachus, Preophidion, Prionobutis, Proneogobius, Propteridium, Protogobius, Pseudaequalobythites, Pseudamia, Pseudamiops, Pseudobrachyamblyopus, Pseudogilbia, Pseudogobiopsis, Pseudorhinogobius, Pseudotrypauchen, Psilogobius, Pterocerdale, Quietula, Quinca, Raneya, Reptiliceps, Riekertia, Robinsichthys, Rotuma, Selachophidium, Signata, Silhouettea, Simpsonigobius, Sineleotris, Siphonogobius, Smilosicyopus, Sovvityazius, Spottobrotula, Stygnobrotula, Sufflogobius, Synechogobius, Tamanka, Tempestichthys, Tenuicephalichthys, Terateleotris, Tetragondacnus, Thalassobathia, Thermichthys, Timorichthys, Tomiyamia, Triaenopogon, Triathalassothia, Trimmatom, Trypauchenichthys, Trypauchenopsis, Tuamotuichthys, Tukugobius, Typhliasina, Tyson, Ungusurculus, Ventichthys, Vladichthys, Vomerogobius, Wuhanlinigobius, Xeniamia, Xenisthmus, Xiphiurus, Yoga, Zagadkogobius, Zappa, Zappaichthys, Zephyrichthys, Zonobythites
+- [ ] **`images-teleostei9-01`** — Images of Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies: 255 genera without image, 416 life restorations not yet accepted (I4) (255)
+  Aboma, Acanthonus, Acarobythites, Aequalobythites, Akihito, Alienagobius, Alionematichthys, Amblyotrypauchen, Ampheristus, Anacanthobythites, Ancistrogobius, Antilligobius, Aotearichthys, Apagesoma, Apocryptichthys, Apogoniscus, Apogonoides, Arconiapogon, Arcygobius, Arenigobius, Aruma, Asra, Aulopareia, Austrobatrachus, Austrodontobutis, Awaouichthys, Barbuligobius, Bauzaia, Beaglichthys, Bellottia, Biendongella, Bifax, Birdsongichthys, Bolcapogon, Brachyamblyopus, Brosmolus, Brosmophyciops, Brosmophycis, Brotulinella, Brotulotaenia, Bythites, Caecieleotris, Caecogobius, Calamopteryx, Carlomonnius, Carrigobius, Caspiosoma, Cerogobius, Cherublemma, Chriolepis, Clarkichthys, Clevelandia, Coranthus, Cristatogobius, Croilia, Cryptopsilotris, Crystallogobius, Ctenotrypauchen, Dactylosurculus, Dannevigia, Diancistrus, Didymothallus, Dipulus, Discordipinna, Dotsugobius, Ebomegobius, Economidichthys, Ego, Ematops, Enchelybrotula, Eoapogon, Eolamprogrammus, Eosphaeramia, Eretmichthys, Eritima, Eugnathogobius, Eurypleuron, Eusurculus, Fagasa, Feia, Fierasferoides, Fiordichthys, Formosaneleotris, Gadophycis, Gladiogobius, Gobitrichinotus, Gobulus, Gorogobius, Gunterichthys, Gymnapogon, Gymnesigobius, Gymnoamblyopus, Gymnoxenisthmus, Hastatobythites, Hemieleotris, Hepthocara, Hesperichthys, Heterogobius, Heteroplopomus, Homostolus, Hoplobrotuloides, Hypopleuron, Hyrcanogobius, Ilogton, Ilypnus, Incara, Inu, Kalabisia, Karsten, Kimberleyeleotris, Kreyenhagenius, Lachneratus, Lapitaichthys, Larsonella, Laubeichthys, Lepidocottus, Lepidogobius, Leptobrotula, Leptolumamia, Leptophilypnion, Leptophilypnus, Lethops, Leucobrotula, Lophiogobius, Louckaichthys, Maipotera, Majungaichthys, Mangarinus, Marcelogobius, Mascarenichthys, Mastigopterus, Mataichthys, Megacataetyx, Melodichthys, Merriamina, Meteoria, Microbrotula, Microdous, Microphilypnus, Milyeringa, Minysicya, Mizogobius, Monothrix, Navigobius, Neamia, Neobythitoides, Nielsenichthys, Ninnigobius, Nolfophidion, Nybelinella, Ogilbichthys, Oligopseudamia, Ophiogobius, Oplopomops, Orsinigobius, Ortugobius, Otarionichthys, Ozichthys, Paedogobius, Paedovaricus, Paloa, Paradiancistrus, Paragobiopsis, Paragunnellichthys, Paraphyonus, Parasaccogaster, Parasciadonus, Paratrimma, Parawaous, Paraxenisthmus, Pariah, Parkraemeria, Paroncheilus, Pascua, Pastorius, Paxton, Pennatuleviota, Peter, Phoxacromion, Phyllogobius, Pinnichthys, Pirskenius, Platygobiopsis, Pogoneleotris, Polyspondylogobius, Porocephalichthys, Porogobius, Potamobatrachus, Praegaleagra, Preophidion, Prionobutis, Proneogobius, Propteridium, Protogobius, Pseudaequalobythites, Pseudamia, Pseudamiops, Pseudobrachyamblyopus, Pseudogilbia, Pseudogobiopsis, Pseudorhinogobius, Pseudotrypauchen, Psilogobius, Pterocerdale, Quietula, Quinca, Raneya, Reptiliceps, Riekertia, Robinsichthys, Rotuma, Selachophidium, Signata, Silhouettea, Simpsonigobius, Sineleotris, Siphonogobius, Smilosicyopus, Sovvityazius, Spottobrotula, Stygnobrotula, Sufflogobius, Synechogobius, Tamanka, Tempestichthys, Tenuicephalichthys, Terateleotris, Tetragondacnus, Thalassobathia, Thermichthys, Timorichthys, Tomiyamia, Triaenopogon, Triathalassothia, Trimmatom, Trypauchenichthys, Trypauchenopsis, Tuamotuichthys, Tukugobius, Typhliasina, Tyson, Ungusurculus, Ventichthys, Vladichthys, Vomerogobius, Wuhanlinigobius, Xeniamia, Xenisthmus, Xiphiurus, Yoga, Zagadkogobius, Zappa, Zappaichthys, Zephyrichthys, Zonobythites
+- [ ] **`images-teleostei14-01`** — Images of Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes: 220 genera without image, 602 life restorations not yet accepted (I4) (220)
+  Acanthatrigla, Acanthodraco, Acanthophoria, Acanthoplichthys, Acanthosphex, Achrestogrammus, Adventor, Aepysomanthias, Aetheliparis, Agnevichthys, Aiakas, Allinectes, Allocareproctus, Allohistium, Alpinocottus, Anatolanthias, Andriashevia, Andriashevicottus, Aploactis, Aporops, Araeosteus, Argentinolycus, Artediellichthys, Artediellina, Artedielloides, Asemichthys, Askoldia, Asprocottus, Astrocottus, Atopocottus, Aulichthys, Azygopterus, Bambradon, Barbapellis, Bathylutichthys, Bellingshausenia, Bilabria, Bolinia, Bothrocarina, Bovitrigla, Brachybembras, Bullisichthys, Cheroscorpaena, Chesnonia, Choranthias, Compsanthias, Cottinella, Cratinus, Cristigerina, Crossostomus, Cryothenia, Crystallias, Ctenopomichthys, Cyclopsis, Cyclopteropsis, Cygnodraco, Dactylanthias, Dadyanos, Dampierosa, Daruma, Derepodichthys, Diaphantes, Dieidolycus, Dinogunellus, Dules, Eknomoliparis, Eopterois, Eosynanceja, Esselenichthys, Eucryphycus, Eutelichthys, Exechodontes, Genioliparis, Georgimarinus, Giganthias, Gilbertidia, Gosztonyia, Grammistops, Gymnelopsis, Gyrinichthys, Hadropareia, Hadropogonichthys, Halaphritis, Hayia, Heminodus, Hemitripterella, Holanthias, Idiastion, Indonotothenia, Insidiator, Japonolycodes, Jeboehlkia, Kerocottus, Kumococius, Leobergia, Lepidobero, Leptostichaeus, Leptosynanceia, Letholycus, Lethotremus, Leucogrammolycus, Limnocottus, Lindbergichthys, Liocranium, Lipariscus, Lirosceles, Lopholiparis, Lumpenella, Lumpenopsis, Lycodichthys, Lycozoarces, Lythrichthys, Magadanichthys, Maoricottus, Marukawichthys, Matsubarichthys, Maynea, Menziesichthys, Mesetaichthys, Mirolabrichthys, Nalbantichthys, Nautichthys, Neoaploactis, Neocentropogon, Neocottus, Neodraco, Neolumpenus, Neovespicula, Nivchia, Normanichthys, Nothonotus, Notoliparis, Notolycodes, Nototheniops, Oidiphorus, Opaeophacus, Orthonopias, Osteodiscus, Palaeopercichthys, Palaeopholis, Paleoserranus, Palmoliparis, Paranthias, Paraophiodon, Parasphyraenops, Patagolycus, Pelontrus, Percostoma, Peristrominous, Petroschmidtia, Phallocottus, Phasmatocottus, Phenacoscorpius, Phucocoetes, Piedrabuenia, Plectobranchus, Plesienchelys, Pogonolycus, Pogonoscorpius, Polypera, Poroanthias, Poroclinus, Praehoplichthys, Praematoliparis, Proeleginops, Proeumicrotremus, Prognatholiparis, Prolates, Properca, Proserranus, Prosoproctus, Protanthias, Pseudalectrias, Pseudochaenichthys, Pseudonotoliparis, Pseudopataecus, Psilodraco, Ptarmus, Puzanovia, Pyrolycus, Racovitzia, Radulinopsis, Rathbunella, Raususetarches, Rheopresbe, Rhinoliparis, Rhodymenichthys, Rhomarchus, Rixator, Sakhalinia, Santelmoa, Sayonara, Sebastavus, Sebastinus, Selenanthias, Seleniolycus, Serraninus, Serranopsis, Solitas, Squaloliparis, Stellerina, Sthenopus, Suttonia, Taranetzella, Taurocottus, Tavania, Thysanichthys, Tilesina, Trachypoma, Trichocottus, Trigloides, Trispinax, Trudis, Ulvaria, Ulvicola, Ursinoscorpaenopsis, Vixperca, Volodichthys, Xenolumpenus, Zoarchias
+- [ ] **`images-teleostei15-01`** — Images of Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers: 118 genera without image, 131 life restorations not yet accepted (I4) (118)
+  Acantholabrus, Allocoris, Ammodytoides, Ammolabrus, Apodocreedia, Avitolabrax, Awamoa, Bassanichthys, Bathysphyraenops, Bellwoodilabrus, Blotichthys, Boreocentrarchus, Bradyurus, Brephostoma, Caesioscorpis, Callipteryx, Caraibops, Chaenobryttus, Chalixodytes, Concholabrus, Crassilabrus, Creedia, Crystallodytes, Cymatognathus, Dactylopsaron, Dapaloides, Dinolestes, Enigmapercis, Eochampsodon, Eocoris, Eoserranus, Florenciella, Frigoichthys, Frippia, Frontilabrus, Graus, Hannia, Helotes, Hendrixella, Inabaperca, Isocirrhitus, Itycirrhitus, Jimtylerius, Kaperangus, Krebsiella, Labrobolcus, Labrodon, Latellopsis, Lepidammodytes, Lesueurina, Malacopygaeus, Matsubaraea, Minilabrus, Montepostalia, Moronopsis, Myopsaron, Neobathyclupea, Neopercis, Nummopalatus, Odonteobolca, Oliganodon, Oligoplarchus, Oligoserranoides, Olisthops, Ostracoberyx, Pacuarescarus, Parajulis, Paralabrus, Parapelates, Paraplatax, Parapygaeus, Pararhenanoperca, Pavarottia, Pharyngodopilus, Phosphichthys, Phyllopharyngodon, Plagioholocentrus, Platylaemus, Platylates, Plesiopercichthys, Pleuroscopus, Plioplarchus, Portentosoceros, Priacanthopsis, Propygidium, Protammodytes, Protautoga, Pseudohowella, Pseudosphaerodon, Quasicichla, Quasinectes, Rhenanoperca, Robertannia, Ryukyupercis, Santosius, Schizochirus, Schuettea, Selenoscopus, Semlikiichthys, Simipercis, Smerdis, Sorbinia, Squamibolcoides, Squamicreedia, Synagropoides, Taurinichthys, Tetrapterus, Tretoperca, Trigonodon, Tungtingichthys, Variichthys, Veronabrax, Voltamulloides, Wainwrightilabrus, Waitahana, Waitakia, Zanclistius, Zorzinilabrus
 
 ### 5. Scope checks
 
@@ -2200,14 +2276,18 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Anaconda
 - [ ] **`scope-lepidosauria7-01`** — Check scope: harvested with Lepidosauria VII — colubrid snakes, family outside its clades (2)
   Dromophis, Ophidium
-- [ ] **`scope-actinopterygii1-01`** — Check scope: harvested with Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes, family outside its clades (7)
-  Bichir, Cylindracanthus, Eotrigonodon, Plesiolithus, Prevolitans, Pseudogadus, Stephanodus
-- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (41)
-  Achrestogrammus, Afrocascudo, Amphiperca, Araeosteus, Avitolabrax, Blabe, Bradyurus, Callipteryx, Caucasichthys, Cristigerina, Dapaloides, Diaphantes, Eocottus, Eoserranus, Eosynanceja, Hagionella, Lirosceles, Malacopygaeus, Odonteobolca, Palaeopercichthys, Paraplatax, Parapygaeus, Pararhenanoperca, Percostoma, Phosphichthys, Plagioholocentrum, Platylates, Plesioheros, Priacanthopsis, Prolates, Properca, Proserranus, Protanthias, Pygaeus, Rhenanoperca, Sakhalinia, Scombrosphyraena, Serranopsis, Stromerichthys, Tungtingichthys, Wangia
+- [ ] **`scope-actinopterygii1-01`** — Check scope: harvested with Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes, family outside its clades (16)
+  Bichir, Cylindracanthus, Diaphyodus, Eotrigonodon, Indotrigonodon, Naseus, Oligodiodon, Plectocretacicus, Plesiolithus, Prevolitans, Progymnodon, Protriacanthus, Pseudogadus, Stephanodus, Tylerichthys, Zorzinichthys
+- [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (42)
+  Acanthopleurus, Acanthopygaeus, Afrocascudo, Archaephippus, Austromola, Avitoluvarus, Balistomorphus, Beaumontoperca, Beerichthys, Burtinia, Caucasichthys, Cockerellites, Cretatriacanthus, Cryptobalistes, Ctenodentex, Eodiodon, Eolactoria, Eoluvarus, Eomola, Eoplatax, Eoplectus, Eoscatophagus, Eotetraodon, Eozanclus, Hagionella, Hypsocephalus, Jefitchia, Kushlukia, Kyrtogymnodon, Lompoquia, Marosichthys, Paracalamus, Pasaichthys, Plagioholocentrum, Plesioheros, Pseudoumbrina, Pygaeus, Rhythmias, Siganopygaeus, Sorbinicapros, Sparnodus, Stromerichthys
 - [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (37)
   Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Eospinus, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
   Acregoliath, Bonefishes, Broweria, Coryphaenopsis, Echidnocephalus, Monopteros, Opistopteryx, Polinices, Tilurus
+- [ ] **`scope-teleostei14-01`** — Check scope: harvested with Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes, family outside its clades (3)
+  Argyrosomus, Hapalogenys, Scatophagus
+- [ ] **`scope-teleostei15-01`** — Check scope: harvested with Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers, family outside its clades (267)
+  Abatetia, Abbemyia, Achalcus, Achradocera, Acropsilus, Acymatopus, Adachia, Afrohercostomus, Afroparaclius, Afropelastoneurus, Ahercostomus, Ahypophyllus, Alishanimyia, Allohercostomus, Amblypsilopus, Amesorhaga, Amphithalassius, Anahydrophorus, Anasyntormon, Anepsiomyia, Antyx, Apelastoneurus, Aphalacrosoma, Aphasmaphleps, Aphrosylopsis, Apterachalcus, Arachnomyia, Arciellia, Argentinia, Argyra, Argyrochlamys, Asioligochaetus, Atlatlia, Australachalcus, Austrosciapus, Bickelia, Bickeliolus, Bickelomyia, Binatangia, Brevimyia, Calyxochaetus, Cameroonomyia, Cemocarus, Centrarchops, Chaetogonopteron, Cheiromyia, Chimerothalassius, Chrysosoma, Chrysotimus, Chrysotus, Coeloglutus, Colobocerus, Conchopus, Condylostylus, Coracocephalus, Corindia, Craterophorus, Cremmus, Cryptophleps, Cryptopygiella, Cymatopus, Cyrturella, Dactylomyia, Dactylonotus, Diaphorus, Dinoperca, Diostracus, Discopygiella, Dolichophorus, Dolichopus, Dominicomyia, Dubius, Dytomyia, Elmoia, Emiratomyia, Eothalassius, Epithalassius, Erebomyia, Ethiosciapus, Ethiromyia, Eucoryphus, Eurynogaster, Euxiphocerus, Falbouria, Fedtshenkomyia, Filatopus, Gheynia, Gigantosciapus, Griphophanes, Grootaertia, Guzeriplia, Gymnopternus, Hadromerella, Halteriphorus, Haplopharyngomyia, Harmstonia, Haromyia, Helichochaetus, Helixocerus, Hercostomoides, Hercostomus, Heteropsilopus, Humongochela, Hydatostega, Hygroceleuthus, Hypocharassus, Hyptiocheta, Irwinius, Irwinus, Ischiochaetus, Katangaia, Keirosoma, Korotongo, Kowmungia, Krakatauia, Lamprochromus, Lapita, Latilus, Liancalomina, Liancalus, Lichtwardtia, Liparomyia, Lyroneurus, Machaerium, Maena, Maipomyia, Major, Mangrovomyia, Mascaromyia, Mberu, Medetera, Medeterella, Medeterites, Megistostylus, Melanderia, Melanostolus, Mesorhaga, Metaparaclius, Meuffelsia, Microchrysotus, Microcyrtura, Micromedetera, Micromorphus, Microphor, Microphora, Microphorella, Micropygus, Minjerribah, Muscidideicus, Naglisia, Nanomyina, Nanothinophilus, Narrabeenia, Naticornus, Naufraga, Negrobovia, Negrobovus, Nematoproctus, Neohercostomus, Neomedetera, Neoparentia, Neorhaphium, Neothalassius, Neotonnoiria, Nepalomyia, Nggela, Ngirhaphium, Nikitella, Nothorhaphium, Notobothrus, Nurteria, Oedematopiella, Oedematopus, Oncopygius, Orthoceratium, Ortochile, Ostenia, Otorongo, Pacystoma, Papallacta, Paraclius, Paracoeloglutus, Parahercostomus, Paraliancalus, Paraliptus, Paralleloneurum, Paramedetera, Parasyntormon, Parathalassius, Parentia, Pelastoneurus, Peodes, Phacaspis, Phalacrosoma, Pharcoura, Phasmaphleps, Phoomyia, Phrudoneura, Physopyga, Pilbara, Pinacocerus, Pindaia, Plagiozopelma, Platyopsis, Plesiothalassius, Poecilobothrus, Porphyrops, Pouebo, Pristinmicrophor, Prohercostomus, Protomedetera, Pseudargyra, Pseudargyrochlamys, Pseudohercostomus, Pseudoparaclius, Pseudoparentia, Pseudopelastoneurus, Pseudopriacanthus, Pseudosympycnus, Pseudoxanthochlorus, Rafaelomyia, Rhinoceromyia, Rhynchoschizus, Scelloides, Scellus, Scepastopyga, Schistostoma, Schoenophilus, Sciopolina, Scorpiurus, Setihercostomus, Shamshevia, Sigmatineurum, Sinosciapus, Smaris, Somillus, Srilankamyia, Stenopygium, Suschania, Sweziella, Sybistroma, Symbolia, Sympycnidelphus, Sympycnus, Syntormon, Systenoides, Systenomorphus, Systenoneurus, Tatamba, Telmaturgus, Teneriffa, Tenuopus, Terpsimyia, Tetrachaetus, Teuchophorus, Thalassophorus, Thambemyia, Thinolestris, Thinophilus, Trigonocera, Udzungwomyia, Urodolichus, Uropachys, Vetimicrotes, Viridigona, Xanthina, Yumbera
 
 ## Left out on purpose
 
@@ -2252,7 +2332,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Haplospondylus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Holcodon | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Navidadichthys | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
-| Nivchia | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Oncolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Palaeolabrus | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
 | Pseudoleptolepis | `actinopterygii2` | other volume | Belongs to a later group of teleosts according to its source. |
@@ -2695,29 +2774,53 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Grunion | `teleostei13` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
 | Hemirhamphidarum | `teleostei13` | not a genus | Collective name for undetermined ear stones, not a genus. |
 | Polycentrus | `teleostei13` | other volume | South American leaffish (Polycentridae); has its entry in Teleostei XII. |
-| Rythmias | `teleostei16` | misspelling | Misspelling of Rhythmias. |
-| Acanthurini | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
-| Anglerfish | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
-| Footballfish | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
-| Leiognathinae | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
-| Rabbitfish | `teleostei16` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
-| Sciaenidarum | `teleostei16` | not a genus | Collective name for undetermined ear stones, not a genus. |
-| Bellacepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Cepolella | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Cepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Coryda | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Cysticopsis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Dialeuca | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Eurycampta | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Guladentia | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Hemitrochus | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Jeanneretia | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Laevicepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Levicepolis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Plagioptycha | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Plagiosimilis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Polymita | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
-| Setipellis | `teleostei16` | not in this group | Land snail of the family Cepolidae, a name also used for the bandfishes; not a fish. |
+| Aulacocephalus | `teleostei14` | homonym | Living soapfish (Serranidae in the wide sense). The atlas already has an entry of the same name, the dicynodont of the Synapsida volume; two entries cannot share a name (open question in docs/NEXT.md). |
+| Liroscels | `teleostei14` | misspelling | Misspelling of Lirosceles. |
+| Cretaserranus | `teleostei14` | no source | Only the GBIF backbone lists the name; no article, PBDB record or paper of the harvest describes it. |
+| Currupiscis | `teleostei14` | no source | Only the GBIF backbone lists the name; no article, PBDB record or paper of the harvest describes it. |
+| Edentoliparis | `teleostei14` | no source | Only the GBIF backbone lists the name; no article, PBDB record or paper of the harvest describes it. |
+| Japonopsychrolutes | `teleostei14` | no source | Only the GBIF backbone lists the name; no article, PBDB record or paper of the harvest describes it. |
+| Nannapogon | `teleostei14` | no source | Only the GBIF backbone lists the name; no article, PBDB record or paper of the harvest describes it. |
+| Schistoperca | `teleostei14` | no source | Only the GBIF backbone lists the name; no article, PBDB record or paper of the harvest describes it. |
+| Stigmatonotus | `teleostei14` | no source | Only the GBIF backbone lists the name; no article, PBDB record or paper of the harvest describes it. |
+| Cottoidei | `teleostei14` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Gasterosteoidei | `teleostei14` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Lionfish | `teleostei14` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Perch | `teleostei14` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Altajopanorpa | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Cyclopterina | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Cyclorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Kaltanochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Kamochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Megachorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Moravochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Pinnachorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Pseudochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Tomiochorista | `teleostei14` | not in this group | Fossil insect of the family Kaltanidae, caught by a name shared with a fish group; not a fish. |
+| Pagetodes | `teleostei14` | same genus as another entry | Older name used by the Catalogue of Life for the genus that English Wikipedia and FishBase call Cryodraco, which has its entry (open question in docs/NEXT.md). |
+| Ascoldia | `teleostei14` | spelling variant | Spelling variant of Askoldia, which has its entry. |
+| Grammatorycnus | `teleostei15` | misspelling | Misspelling of Grammatorcynus. |
+| Opthalmolepis | `teleostei15` | misspelling | Misspelling of Ophthalmolepis. |
+| Stehojulis | `teleostei15` | misspelling | Misspelling of Stethojulis. |
+| Acanthonotus | `teleostei15` | no source | PBDB name without species, ages or a paper in the harvest. |
+| Apolectus | `teleostei15` | no source | PBDB name without species, ages or a paper in the harvest. |
+| Callyodon | `teleostei15` | no source | Old name of parrotfishes that PBDB keeps apart and GBIF calls doubtful; no source of the harvest gives its species. |
+| Cirrhitoidea | `teleostei15` | no source | Catalogue of Life name without species and without any article. |
+| Cypselichthys | `teleostei15` | no source | Only the GBIF backbone lists the name; no article or PBDB record of the harvest describes it. |
+| Edelia | `teleostei15` | no source | Only the GBIF backbone lists the name; no article or PBDB record of the harvest describes it. |
+| Hypacanthus | `teleostei15` | no source | PBDB name without species, ages or a paper in the harvest. |
+| Lonchistium | `teleostei15` | no source | PBDB name without species, ages or a paper in the harvest. |
+| Matarchia | `teleostei15` | no source | PBDB name without species, ages or a paper in the harvest. |
+| Mugiloides | `teleostei15` | no source | Catalogue of Life name without species and without any article. |
+| Parodax | `teleostei15` | no source | Searched for by name in the harvest; no article, PBDB record or paper was found. |
+| Priobodianus | `teleostei15` | no source | Searched for by name in the harvest; no article, PBDB record or paper was found. |
+| Acropomatinarum | `teleostei15` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Cottoideorum | `teleostei15` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Crappie | `teleostei15` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Flagtail | `teleostei15` | not a genus | Title of a Wikipedia article on a group or a common name, not a genus. |
+| Pomadasyidarum | `teleostei15` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Trachinoideorum | `teleostei15` | not a genus | Collective name for undetermined ear stones, not a genus. |
+| Wangia | `teleostei15` | not in this group | Fossil fly of the family Dolichopodidae, caught by a name shared with a fish group; not a fish. |
 | Ellimichthys | `teleostei2` | misspelling | PBDB spelling of Ellimmichthys, a double-armoured herring. |
 | Catfish | `teleostei2` | not a genus | Vernacular name of the order Siluriformes. |
 | Coelogaster | `teleostei2` | replaced name | Name already in use; replaced by Eucoelogaster, which has an entry. |
@@ -5130,7 +5233,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Aphanopodinae**: ○Anenchelum ⌀, ○Aphanopus, ○Benthodesmus
 - **Percomorpha**: ○Salwaichthys ⌀
 
-### Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes (`teleostei11`) — 305 genera, 51 clades
+### Teleostei XI — swamp eels, gouramis, snakeheads, jacks, billfishes and flatfishes (`teleostei11`) — 306 genera, 51 clades
 
 - **Anabantaria**
 - **Anabantiformes**
@@ -5162,7 +5265,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Palaeorhynchidae**: ○Enniskillenus ⌀, ○Homorhynchus, ○Palaeorhynchus
 - **Xiphiidae**: ○Embalorhynchus ⌀, ○Rotundorhynchus ⌀, ○Thalattorhynchus ⌀, ○Xiphias, ○Xiphiorhynchoides ⌀, ○Xiphiorhynchus, ○Zealandorhynchus ⌀
 - **Lactariidae**: ○Lactarius, ○Paralactarius ⌀
-- **Latidae**: ○Eolates, ○Hypopterus ⌀, ○Lates, ○Psammoperca ⌀
+- **Latidae**: ○Eolates, ○Hypopterus ⌀, ○Lates, ○Mioplosus, ○Psammoperca ⌀
 - **Pleuronectiformes**: ○Amphistium, ○Eobothus, ○Grammatobothus ⌀, ○Heteronectes ⌀, ○Imhoffius ⌀, ○Joleaudichthys ⌀, ○Keasichthys ⌀, ○Monolene, ○Oncopterus, ○Paralichthodes ⌀, ○Taeniopsetta, ○Turahbuglossus ⌀
 - **Achiridae**: ○Achiropsis ⌀, ○Achirus, ○Apionichthys, ○Catathyridium, ○Gymnachirus, ○Hypoclinemus, ○Pnictes ⌀, ○Soleonasus ⌀, ○Trinectes
 - **Achiropsettidae**: ○Achiropsetta, ○Mancopsetta ⌀, ○Neoachiropsetta, ○Pseudomancopsetta ⌀
@@ -5337,7 +5440,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Polymixiidae**: ○Apricenaichthys ⌀, ○Berycopsia ⌀, ○Berycopsis, ○Cowetaichthys ⌀, ○Dalmatichthys ⌀, ○Homonotichthys ⌀, ○Namicauda ⌀, ○Omosoma ⌀, ○Omosomopsis ⌀, ○Parapolymixia ⌀, ○Polymixia, ○Polyspinatus ⌀, ○Pycnosterinx
 - **Ctenothrissiformes**: ○Aulolepis, ○Ctenothrissa, ○Heterothrissa ⌀, ○Humilichthys ⌀, ○Pateroperca ⌀, ○Pattersonichthys ⌀, ○Phoenicolepis ⌀
 
-### Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (`teleostei9`) — 574 genera, 33 clades
+### Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (`teleostei9`) — 577 genera, 33 clades
 
 - **Percomorpha**: ○Kreyenhagenius ⌀
 - **Batrachoididae**: ○Louckaichthys ⌀, ○Zappaichthys ⌀
@@ -5347,7 +5450,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Thalassophryninae**: ○Daector, ○Thalassophryne
 - **Gobiiformes**: ○Trichonotus
 - **Apogonoidei**: ○Kurtus
-- **Apogonidae**: ○Amioides, ○Apogonoides ⌀, ○Eosphaeramia ⌀, ○Eritima ⌀, ○Holapogon, ○Leptolumamia ⌀, ○Paxton ⌀
+- **Apogonidae**: ○Amioides, ○Apogonoides ⌀, ○Eosphaeramia ⌀, ○Eritima ⌀, ○Holapogon, ○Leptolumamia ⌀, ○Paxton ⌀, ○Praegaleagra ⌀
 - **Apogoninae**: ○Apogon, ○Apogonichthyoides, ○Apogonichthys, ○Apogoniscus ⌀, ○Archamia, ○Arconiapogon ⌀, ○Astrapogon, ○Bolcapogon ⌀, ○Cercamia, ○Cheilodipterus, ○Coranthus ⌀, ○Eoapogon ⌀, ○Fibramia, ○Foa, ○Fowleria, ○Glossamia, ○Jaydia, ○Lachneratus ⌀, ○Lepidamia, ○Neamia ⌀, ○Nectamia, ○Ostorhinchus, ○Ozichthys ⌀, ○Paroncheilus ⌀, ○Phaeoptyx, ○Pristiapogon, ○Pristicon, ○Pterapogon, ○Quinca ⌀, ○Rhabdamia, ○Siphamia, ○Sphaeramia, ○Taeniamia, ○Verulux, ○Vincentia, ○Xeniamia ⌀, ○Yarica, ○Zapogon, ○Zoramia
 - **Pseudaminae**: ○Gymnapogon ⌀, ○Oligopseudamia ⌀, ○Pseudamia ⌀, ○Pseudamiops ⌀
 - **Gobioidei**: ○Laubeichthys ⌀, ○Paralates, ○Pirskenius ⌀, ○Simpsonigobius ⌀
@@ -5365,13 +5468,140 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Rhyacichthyidae**: ○Protogobius ⌀, ○Rhyacichthys
 - **Thalasseleotrididae**: ○Grahamichthys, ○Tempestichthys ⌀, ○Thalasseleotris
 - **Xenisthmidae**: ○Allomicrodesmus, ○Gymnoxenisthmus ⌀, ○Paraxenisthmus ⌀, ○Rotuma ⌀, ○Tyson ⌀, ○Xenisthmus ⌀
-- **Ophidiiformes**: ○Pastorius ⌀
+- **Ophidiiformes**: ○Hepthocara ⌀, ○Merriamina ⌀, ○Pastorius ⌀
 - **Bythitoidei**
 - **Bythitidae**: ○Acarobythites ⌀, ○Anacanthobythites ⌀, ○Aotearichthys ⌀, ○Aphyonus, ○Barathronus, ○Bellottia ⌀, ○Bidenichthys, ○Brosmodorsalis, ○Brosmophyciops ⌀, ○Brosmophycis ⌀, ○Bythites ⌀, ○Calamopteryx ⌀, ○Cataetyx, ○Diplacanthopoma, ○Dipulus ⌀, ○Ematops ⌀, ○Fiordichthys ⌀, ○Grammonus, ○Hastatobythites ⌀, ○Hephthocara, ○Kalabisia ⌀, ○Leucobrotula ⌀, ○Lucifuga, ○Megacataetyx ⌀, ○Melodichthys ⌀, ○Meteoria ⌀, ○Microbrotula ⌀, ○Nybelinella ⌀, ○Otarionichthys ⌀, ○Parabrotula, ○Paraphyonus ⌀, ○Parasaccogaster ⌀, ○Parasciadonus ⌀, ○Petrotyx, ○Propteridium ⌀, ○Saccogaster, ○Sciadonus, ○Stygnobrotula ⌀, ○Thalassobathia ⌀, ○Thermichthys ⌀, ○Timorichthys ⌀, ○Tuamotuichthys ⌀
 - **Dinematichthyidae**: ○Alionematichthys ⌀, ○Beaglichthys ⌀, ○Brosmolus ⌀, ○Brotulinella ⌀, ○Dactylosurculus ⌀, ○Dermatopsis, ○Dermatopsoides, ○Diancistrus ⌀, ○Didymothallus ⌀, ○Dinematichthys, ○Eusurculus ⌀, ○Gunterichthys ⌀, ○Lapitaichthys ⌀, ○Majungaichthys ⌀, ○Mascarenichthys ⌀, ○Monothrix ⌀, ○Nielsenichthys ⌀, ○Ogilbia, ○Ogilbichthys ⌀, ○Paradiancistrus ⌀, ○Porocephalichthys ⌀, ○Pseudogilbia ⌀, ○Typhliasina ⌀, ○Ungusurculus ⌀, ○Zephyrichthys ⌀
 - **Carapidae**: ○Carapus, ○Echiodon, ○Encheliophis, ○Eurypleuron ⌀, ○Fierasferoides ⌀, ○Onuxodon, ○Pyramodon, ○Snyderidia, ○Tetragondacnus ⌀
 - **Ophidiidae**: ○Abyssobrotula, ○Acanthonus ⌀, ○Aequalobythites ⌀, ○Alcockia, ○Ampheristus ⌀, ○Apagesoma ⌀, ○Barathrites, ○Barathrodemus, ○Bassogigas, ○Bassozetus, ○Bathyonus, ○Bauzaia ⌀, ○Benthocometes, ○Brotula, ○Brotulotaenia ⌀, ○Cherublemma ⌀, ○Dannevigia ⌀, ○Dicrolene, ○Enchelybrotula ⌀, ○Eolamprogrammus ⌀, ○Epetriodus, ○Eretmichthys ⌀, ○Gadophycis ⌀, ○Glyptophidium, ○Holcomycteronus, ○Homostolus ⌀, ○Hoplobrotula, ○Hoplobrotuloides ⌀, ○Hypopleuron ⌀, ○Lamprogrammus, ○Leptobrotula ⌀, ○Leucicorus, ○Luciobrotula, ○Mastigopterus ⌀, ○Monomitopus, ○Neobythites, ○Neobythitoides ⌀, ○Nolfophidion ⌀, ○Penopus, ○Porogadus, ○Preophidion ⌀, ○Pseudaequalobythites ⌀, ○Pycnocraspedum, ○Selachophidium ⌀, ○Signata ⌀, ○Sirembo, ○Spectrunculus, ○Spottobrotula ⌀, ○Tenuicephalichthys ⌀, ○Typhlonus, ○Ventichthys ⌀, ○Xiphiurus ⌀, ○Zonobythites ⌀
 - **Ophidiinae**: ○Chilara, ○Genypterus, ○Lepophidium, ○Ophidion, ○Otophidium, ○Parophidion, ○Raneya ⌀
+
+### Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes (`teleostei14`) — 603 genera, 76 clades
+
+- **Eupercaria**
+- **Perciformes**: ○Acanthophoria ⌀, ○Cristigerina ⌀, ○Paleoserranus ⌀, ○Prolates ⌀, ○Properca ⌀, ○Proserranus ⌀, ○Trispinax ⌀
+- **Cottoidei**: ○Hayia ⌀, ○Hemilepidotus, ○Lirosceles ⌀, ○Maoricottus ⌀, ○Nautichthys ⌀, ○Zaniolepis
+- **Agonidae**: ○Agonomalus, ○Agonopsis, ○Agonus, ○Anoplagonus, ○Aspidophoroides, ○Bathyagonus, ○Bothragonus, ○Brachyopsis, ○Chesnonia ⌀, ○Freemanichthys, ○Hypsagonus, ○Leptagonus, ○Occella, ○Odontopyxis, ○Pallasina, ○Percis, ○Podothecus, ○Sarritor, ○Stellerina ⌀, ○Tilesina ⌀, ○Xeneretmus
+- **Anoplopomatidae**: ○Anoplopoma, ○Erilepis
+- **Cottidae**: ○Abyssocottus, ○Alpinocottus ⌀, ○Asprocottus ⌀, ○Batrachocottus, ○Comephorus, ○Cottinella ⌀, ○Cottocomephorus, ○Cottus, ○Cyphocottus, ○Kerocottus ⌀, ○Leocottus, ○Leptocottus, ○Limnocottus ⌀, ○Mesocottus, ○Neocottus ⌀, ○Paracottus, ○Procottus, ○Rheopresbe ⌀, ○Trachidermus
+- **Cyclopteridae**: ○Aptocyclus, ○Cyclopsis ⌀, ○Cyclopteropsis ⌀, ○Cyclopterus, ○Eumicrotremus, ○Georgimarinus ⌀, ○Lethotremus ⌀, ○Proeumicrotremus ⌀
+- **Hemitripteridae**: ○Blepsias, ○Hemitripterella ⌀, ○Hemitripterus
+- **Hexagrammidae**: ○Achrestogrammus ⌀, ○Hexagrammos, ○Ophiodon, ○Oxylebius, ○Paraophiodon ⌀, ○Pleurogrammus, ○Sakhalinia ⌀
+- **Jordaniidae**: ○Jordania, ○Paricelinus, ○Scorpaenichthys
+- **Liparidae**: ○Acantholiparis, ○Aetheliparis ⌀, ○Allinectes ⌀, ○Allocareproctus ⌀, ○Careproctus, ○Crystallias ⌀, ○Crystallichthys, ○Eknomoliparis ⌀, ○Elassodiscus, ○Eutelichthys ⌀, ○Genioliparis ⌀, ○Gyrinichthys ⌀, ○Liparis, ○Lipariscus ⌀, ○Lopholiparis ⌀, ○Menziesichthys ⌀, ○Nectoliparis, ○Notoliparis ⌀, ○Osteodiscus ⌀, ○Palmoliparis ⌀, ○Paraliparis, ○Polypera ⌀, ○Praematoliparis ⌀, ○Prognatholiparis ⌀, ○Psednos, ○Pseudoliparis, ○Pseudonotoliparis ⌀, ○Rhinoliparis ⌀, ○Rhodichthys, ○Squaloliparis ⌀, ○Temnocora, ○Volodichthys ⌀
+- **Psychrolutidae**: ○Alcichthys, ○Ambophthalmos, ○Andriashevicottus ⌀, ○Antipodocottus, ○Archistes, ○Argyrocottus, ○Artediellichthys ⌀, ○Artediellina ⌀, ○Artedielloides ⌀, ○Artediellus, ○Artedius, ○Ascelichthys, ○Asemichthys ⌀, ○Astrocottus ⌀, ○Atopocottus ⌀, ○Bathylutichthys ⌀, ○Bero, ○Bolinia ⌀, ○Chitonotus, ○Clinocottus, ○Cottiusculus, ○Cottunculus, ○Daruma ⌀, ○Dasycottus, ○Ebinania, ○Enophrys, ○Eurymen, ○Furcina, ○Gilbertidia ⌀, ○Gymnocanthus, ○Icelinus, ○Icelus, ○Leiocottus, ○Lepidobero ⌀, ○Malacocottus, ○Megalocottus, ○Micrenophrys, ○Microcottus, ○Myoxocephalus, ○Neophrynichthys, ○Ocynectes, ○Oligocottus, ○Orthonopias ⌀, ○Phallocottus ⌀, ○Phasmatocottus ⌀, ○Porocottus, ○Pseudoblennius, ○Psychrolutes, ○Radulinopsis ⌀, ○Radulinus, ○Rastrinus, ○Ricuzenius, ○Ruscarius, ○Sigmistes, ○Stelgistrum, ○Stlengis, ○Synchirus, ○Taurocottus ⌀, ○Taurulus, ○Thyriscus, ○Trichocottus ⌀, ○Triglops, ○Vellitor, ○Zesticelus
+- **Rhamphocottidae**: ○Ereunias, ○Marukawichthys ⌀, ○Rhamphocottus
+- **Trichodontidae**: ○Arctoscopus, ○Diaphantes ⌀, ○Trichodon
+- **Gasterosteoidei**: ○Hypoptychus
+- **Aulorhynchidae**: ○Aulichthys ⌀, ○Aulorhynchus
+- **Gasterosteidae**: ○Apeltes, ○Culaea, ○Gasterosteus, ○Pungitius, ○Spinachia
+- **Notothenioidei**: ○Eleginops, ○Mesetaichthys ⌀, ○Percophis, ○Proeleginops ⌀, ○Pseudaphritis
+- **Bathydraconidae**: ○Acanthodraco ⌀, ○Akarotaxis, ○Bathydraco, ○Cygnodraco ⌀, ○Gerlachea, ○Gymnodraco, ○Parachaenichthys, ○Prionodraco, ○Psilodraco ⌀, ○Racovitzia ⌀, ○Vomeridens
+- **Bovichtidae**: ○Bovichtus, ○Cottoperca, ○Halaphritis ⌀
+- **Channichthyidae**: ○Chaenocephalus, ○Chaenodraco, ○Champsocephalus, ○Channichthys, ○Chionobathyscus, ○Chionodraco, ○Cryodraco, ○Dacodraco, ○Neopagetopsis, ○Pagetopsis, ○Pseudochaenichthys ⌀
+- **Harpagiferidae**: ○Harpagifer
+- **Artedidraconinae**: ○Artedidraco, ○Dolloidraco, ○Histiodraco, ○Neodraco ⌀, ○Pogonophryne
+- **Nototheniidae**
+- **Nototheniinae**: ○Gobionotothen, ○Indonotothenia ⌀, ○Lepidonotothen, ○Lindbergichthys ⌀, ○Notothenia, ○Nototheniops ⌀, ○Paranotothenia, ○Patagonotothen
+- **Pleuragrammatinae**: ○Aethotaxis, ○Dissostichus, ○Gvozdarus, ○Pleuragramma
+- **Trematominae**: ○Cryothenia ⌀, ○Pagothenia, ○Trematomus
+- **Percoidei**: ○Blabe, ○Niphon, ○Palaeopercichthys ⌀, ○Percostoma ⌀, ○Serraninus ⌀, ○Serranopsis ⌀, ○Tavania ⌀
+- **Anthiadidae**: ○Acanthistius, ○Aepysomanthias ⌀, ○Anatolanthias ⌀, ○Anthias, ○Baldwinella, ○Caesioperca, ○Caprodon, ○Choranthias ⌀, ○Compsanthias ⌀, ○Dactylanthias ⌀, ○Epinephelides, ○Giganthias ⌀, ○Hemanthias, ○Holanthias ⌀, ○Hypoplectrodes, ○Lepidoperca, ○Luzonichthys, ○Meganthias, ○Mirolabrichthys ⌀, ○Nemanthias, ○Odontanthias, ○Othos, ○Pelontrus ⌀, ○Plectranthias, ○Poroanthias ⌀, ○Pronotogrammus, ○Protanthias ⌀, ○Pseudanthias, ○Pyronotanthias, ○Rabaulichthys, ○Sacura, ○Sayonara ⌀, ○Selenanthias ⌀, ○Serranocirrhitus, ○Tosana, ○Tosanoides, ○Trachypoma ⌀, ○Zalanthias
+- **Bembropidae**: ○Bembrops, ○Chrionema
+- **Epinephelidae**: ○Aethaloperca, ○Alphestes, ○Anyperodon, ○Bathyanthias, ○Cephalopholis, ○Cromileptes, ○Dermatolepis, ○Epinephelus, ○Gonioplectrus, ○Gracila, ○Hyporthodus, ○Mycteroperca, ○Paranthias ⌀, ○Plectropomus, ○Saloptia, ○Triso, ○Variola
+- **Grammistidae**: ○Aporops ⌀, ○Grammistes, ○Grammistops ⌀, ○Jeboehlkia ⌀, ○Pogonoperca, ○Pseudogramma, ○Rypticus, ○Suttonia ⌀
+- **Liopropomatidae**: ○Belonoperca, ○Diploprion, ○Liopropoma, ○Rainfordia
+- **Percidae**: ○Leobergia ⌀
+- **Etheostomatinae**: ○Allohistium ⌀, ○Ammocrypta, ○Crystallaria, ○Etheostoma, ○Nothonotus ⌀, ○Percina
+- **Luciopercinae**: ○Romanichthys, ○Sander, ○Zingel
+- **Percinae**: ○Gymnocephalus, ○Perca, ○Percarina
+- **Serranidae**: ○Bullisichthys ⌀, ○Centropristis, ○Chelidoperca, ○Cratinus ⌀, ○Diplectrum, ○Dules ⌀, ○Hypoplectrus, ○Paralabrax, ○Parasphyraenops ⌀, ○Schultzea, ○Serraniculus, ○Serranus
+- **Trachinidae**: ○Echiichthys, ○Trachinus
+- **Scorpaenoidei**: ○Alertichthys, ○Congiopodus, ○Ctenopomichthys ⌀, ○Normanichthys ⌀, ○Zanclorhynchus
+- **Bembridae**: ○Bambradon ⌀, ○Bembras, ○Brachybembras ⌀, ○Parabembras
+- **Hoplichthyidae**: ○Acanthoplichthys ⌀, ○Hoplichthys, ○Praehoplichthys ⌀
+- **Neosebastidae**: ○Maxillicosta, ○Neosebastes
+- **Platycephalidae**: ○Ambiserrula, ○Cociella, ○Cymbacephalus, ○Elates, ○Grammoplites, ○Inegocia, ○Insidiator ⌀, ○Kumococius ⌀, ○Leviprora, ○Onigocia, ○Papilloculiceps, ○Platycephalus, ○Ratabulus, ○Rogadius, ○Solitas ⌀, ○Sorsogona, ○Sunagocia, ○Thysanophrys, ○Trudis ⌀
+- **Plectrogeniidae**: ○Bembradium, ○Plectrogenium
+- **Scorpaenidae**: ○Rhomarchus ⌀, ○Rixator ⌀
+- **Pteroinae**: ○Brachypterois, ○Dendrochirus, ○Ebosia, ○Eopterois ⌀, ○Neochirus, ○Parapterois, ○Pterois, ○Pteropterus
+- **Scorpaeninae**: ○Caracanthus, ○Hipposcorpaena, ○Hoplosebastes, ○Idiastion ⌀, ○Iracundus, ○Neomerinthe, ○Neoscorpaena, ○Parascorpaena, ○Phenacoscorpius ⌀, ○Pogonoscorpius ⌀, ○Pontinus, ○Pteroidichthys, ○Rhinopias, ○Scorpaena, ○Scorpaenodes, ○Scorpaenopsis, ○Sebastapistes, ○Taenianotus, ○Thysanichthys ⌀, ○Ursinoscorpaenopsis ⌀
+- **Sebastinae**: ○Helicolenus, ○Hozukius, ○Sebastavus ⌀, ○Sebastes, ○Sebastinus ⌀, ○Sebastiscus
+- **Sebastolobinae**: ○Adelosebastes, ○Sebastolobus, ○Trachyscorpia
+- **Setarchinae**: ○Ectreposebastes, ○Lioscorpius, ○Lythrichthys ⌀, ○Raususetarches ⌀, ○Setarches
+- **Synanceiidae**: ○Eosynanceja ⌀, ○Eschmeyer, ○Gnathanacanthus, ○Minous, ○Perryena
+- **Apistinae**: ○Apistops, ○Apistus, ○Cheroscorpaena ⌀
+- **Aploactininae**: ○Acanthosphex ⌀, ○Adventor ⌀, ○Aploactis ⌀, ○Aploactisoma, ○Bathyaploactis, ○Cocotropus, ○Erisphex, ○Kanekonia, ○Matsubarichthys ⌀, ○Neoaploactis ⌀, ○Paraploactis, ○Peristrominous ⌀, ○Prosoproctus ⌀, ○Pseudopataecus ⌀, ○Ptarmus ⌀, ○Sthenopus ⌀, ○Xenaploactis
+- **Choridactylinae**: ○Choridactylus, ○Inimicus
+- **Pataecinae**: ○Aetapcus, ○Neopataecus, ○Pataecus
+- **Synanceiinae**: ○Dampierosa ⌀, ○Erosa, ○Leptosynanceia ⌀, ○Pseudosynanceia, ○Synanceia, ○Trachicephalus
+- **Tetraroginae**: ○Ablabys, ○Centropogon, ○Coccotropsis, ○Cottapistus, ○Glyptauchen, ○Gymnapistes, ○Liocranium ⌀, ○Neocentropogon ⌀, ○Neovespicula ⌀, ○Notesthes, ○Ocosia, ○Paracentropogon, ○Pseudovespicula, ○Richardsonichthys, ○Snyderina, ○Tetraroge, ○Vespicula
+- **Triglidae**: ○Acanthatrigla ⌀, ○Trigloides ⌀
+- **Peristediinae**: ○Gargariscus, ○Heminodus ⌀, ○Paraheminodus, ○Peristedion, ○Satyrichthys, ○Scalicus
+- **Prionotinae**: ○Bellator, ○Prionotus
+- **Pterygotriglinae**: ○Bovitrigla ⌀, ○Pterygotrigla
+- **Triglinae**: ○Chelidonichthys, ○Eutrigla, ○Lepidotrigla, ○Trigla
+- **Zoarcoidei**: ○Araeosteus ⌀, ○Cryptacanthodes, ○Ptilichthys, ○Scytalina, ○Zaprora
+- **Anarhichadidae**: ○Anarhichas, ○Anarrhichthys
+- **Bathymasteridae**: ○Bathymaster, ○Rathbunella ⌀, ○Ronquilus
+- **Cebidichthyidae**: ○Cebidichthys, ○Dictyosoma, ○Esselenichthys ⌀, ○Nivchia ⌀
+- **Eulophiidae**: ○Azygopterus ⌀, ○Eulophias, ○Leptostichaeus ⌀
+- **Lumpenidae**: ○Acantholumpenus, ○Anisarchus, ○Leptoclinus, ○Lumpenella ⌀, ○Lumpenus, ○Neolumpenus ⌀, ○Poroclinus ⌀, ○Xenolumpenus ⌀
+- **Neozoarcidae**: ○Neozoarces, ○Zoarchias ⌀
+- **Opisthocentridae**: ○Askoldia ⌀, ○Kasatkia, ○Lumpenopsis ⌀, ○Opisthocentrus, ○Pholidapus, ○Plectobranchus ⌀
+- **Pholidae**: ○Agnevichthys ⌀, ○Apodichthys, ○Palaeopholis ⌀, ○Pholis, ○Rhodymenichthys ⌀, ○Ulvicola ⌀
+- **Stichaeidae**: ○Alectrias, ○Alectridium, ○Anoplarchus, ○Bryozoichthys, ○Chirolophis, ○Dinogunellus ⌀, ○Ernogrammus, ○Eumesogrammus, ○Gymnoclinus, ○Phytichthys, ○Plagiogrammus, ○Pseudalectrias ⌀, ○Soldatovia, ○Stichaeopsis, ○Stichaeus, ○Ulvaria ⌀, ○Xiphister
+- **Zoarcidae**: ○Lycozoarces ⌀, ○Zoarces
+- **Gymnelinae**: ○Andriashevia ⌀, ○Barbapellis ⌀, ○Bilabria ⌀, ○Davidijordania, ○Ericandersonia, ○Gymnelopsis ⌀, ○Gymnelus, ○Hadropareia ⌀, ○Hadropogonichthys ⌀, ○Krusensterniella, ○Leucogrammolycus ⌀, ○Magadanichthys ⌀, ○Melanostigma, ○Nalbantichthys ⌀, ○Opaeophacus ⌀, ○Puzanovia ⌀, ○Seleniolycus ⌀
+- **Lycodinae**: ○Aiakas ⌀, ○Argentinolycus ⌀, ○Austrolycus, ○Bellingshausenia ⌀, ○Bentartia, ○Bothrocara, ○Bothrocarina ⌀, ○Crossostomus ⌀, ○Dadyanos ⌀, ○Derepodichthys ⌀, ○Dieidolycus ⌀, ○Eucryphycus ⌀, ○Exechodontes ⌀, ○Gosztonyia ⌀, ○Iluocoetes, ○Japonolycodes ⌀, ○Letholycus ⌀, ○Lycenchelys, ○Lycodapus, ○Lycodes, ○Lycodichthys ⌀, ○Lycodonus, ○Lycogrammoides, ○Lyconema, ○Maynea ⌀, ○Notolycodes ⌀, ○Oidiphorus ⌀, ○Ophthalmolycus, ○Pachycara, ○Patagolycus ⌀, ○Petroschmidtia ⌀, ○Phucocoetes ⌀, ○Piedrabuenia ⌀, ○Plesienchelys ⌀, ○Pogonolycus ⌀, ○Pyrolycus ⌀, ○Santelmoa ⌀, ○Taranetzella ⌀, ○Thermarces
+- **Percomorpha**: ○Vixperca ⌀
+
+### Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers (`teleostei15`) — 322 genera, 43 clades
+
+- **Labriformes**: ○Centrogenys, ○Sorbinia ⌀, ○Tortonesia
+- **Labridae**: ○Bellwoodilabrus ⌀, ○Cheilio, ○Eocoris ⌀, ○Labrobolcus ⌀, ○Labrodon ⌀, ○Nummopalatus ⌀, ○Paralabrus ⌀, ○Pharyngodopilus ⌀, ○Phyllopharyngodon ⌀, ○Platylaemus ⌀, ○Protautoga ⌀, ○Pseudosphaerodon ⌀, ○Taurinichthys ⌀, ○Trigonodon ⌀, ○Wainwrightilabrus ⌀, ○Zorzinilabrus ⌀
+- **Cheilininae**: ○Cheilinus, ○Concholabrus ⌀, ○Crassilabrus ⌀, ○Epibulus, ○Oxycheilinus, ○Wetmorella
+- **Cirrhilabrinae**: ○Cirrhilabrus, ○Paracheilinus, ○Pseudocheilinops, ○Pseudocheilinus, ○Pteragogus
+- **Hypsigenyinae**: ○Achoerodus, ○Anchichoerops, ○Bodianus, ○Choerodon, ○Decodon, ○Haletta, ○Heteroscarus, ○Lachnolaimus, ○Neoodax, ○Odax, ○Olisthops ⌀, ○Polylepion, ○Pseudodax, ○Siphonognathus, ○Terelabrus
+- **Julidinae**: ○Allocoris ⌀, ○Anampses, ○Coris, ○Diproctacanthus, ○Frontilabrus ⌀, ○Gomphosus, ○Halichoeres, ○Hemigymnus, ○Hologymnosus, ○Labrichthys, ○Labroides, ○Labropsis, ○Larabicus, ○Leptojulis, ○Macropharyngodon, ○Minilabrus ⌀, ○Ophthalmolepis, ○Parajulis ⌀, ○Pseudocoris, ○Pseudojuloides, ○Stethojulis, ○Thalassoma, ○Xenojulis
+- **Labrinae**: ○Acantholabrus ⌀, ○Centrolabrus, ○Ctenolabrus, ○Labrus, ○Lappanella, ○Symphodus, ○Tautoga, ○Tautogolabrus
+- **Pseudolabrinae**: ○Austrolabrus, ○Doratonotus, ○Dotalabrus, ○Eupetrichthys, ○Malapterus, ○Notolabrus, ○Pictilabrus, ○Pseudolabrus, ○Suezichthys
+- **Scarinae**: ○Bolbometopon, ○Calotomus, ○Cetoscarus, ○Chlorurus, ○Cryptotomus, ○Hipposcarus, ○Leptoscarus, ○Nicholsina, ○Pacuarescarus ⌀, ○Scarus, ○Sparisoma
+- **Xyrichtyinae**: ○Ammolabrus ⌀, ○Cymolutes, ○Iniistius, ○Novaculichthys, ○Novaculoides, ○Novaculops, ○Xyrichtys
+- **Uranoscopoidei**: ○Cheimarrichthys
+- **Ammodytidae**: ○Ammodytes, ○Ammodytoides ⌀, ○Bleekeria, ○Gymnammodytes, ○Hyperoplus, ○Lepidammodytes ⌀, ○Protammodytes ⌀
+- **Leptoscopidae**: ○Awamoa ⌀, ○Crapatalus, ○Leptoscopus, ○Lesueurina ⌀, ○Waitahana ⌀
+- **Pinguipedidae**: ○Kochichthys, ○Neopercis ⌀, ○Parapercis, ○Pinguipes, ○Prolatilus, ○Pseudopercis, ○Ryukyupercis ⌀, ○Simipercis ⌀
+- **Uranoscopidae**: ○Astroscopus, ○Genyagnus, ○Ichthyscopus, ○Kathetostoma, ○Pleuroscopus ⌀, ○Selenoscopus ⌀, ○Uranoscopus, ○Xenocephalus
+- **Centrarchiformes**: ○Percalates, ○Tretoperca ⌀
+- **Centrarchoidei**: ○Elassoma, ○Enoplosus, ○Parascorpis, ○Percilia
+- **Centrarchidae**: ○Boreocentrarchus ⌀, ○Oligoplarchus ⌀, ○Plioplarchus ⌀
+- **Centrarchinae**: ○Acantharchus, ○Ambloplites, ○Archoplites, ○Centrarchus, ○Enneacanthus, ○Pomoxis
+- **Lepominae**: ○Chaenobryttus ⌀, ○Lepomis, ○Micropterus
+- **Percichthyidae**: ○Bostockia, ○Gadopsis, ○Guyu, ○Maccullochella, ○Macquaria, ○Nannatherina, ○Nannoperca, ○Percichthys, ○Plesiopercichthys ⌀, ○Santosius ⌀
+- **Sinipercidae**: ○Coreoperca, ○Inabaperca ⌀, ○Siniperca
+- **Cirrhitoidei**: ○Aplodactylus, ○Cheilodactylus, ○Chironemus
+- **Cirrhitidae**: ○Amblycirrhitus, ○Cirrhitichthys, ○Cirrhitops, ○Cirrhitus, ○Cristacirrhitus, ○Cyprinocirrhites, ○Isocirrhitus ⌀, ○Itycirrhitus ⌀, ○Neocirrhites, ○Notocirrhitus, ○Oxycirrhites, ○Paracirrhites
+- **Latridae**: ○Chirodactylus, ○Dactylophora, ○Goniistius, ○Latridopsis, ○Latris, ○Mendosoma, ○Morwong, ○Nemadactylus, ○Pseudogoniistius
+- **Terapontoidei**: ○Caesioscorpis ⌀, ○Dichistius, ○Kuhlia, ○Moronopsis ⌀, ○Oplegnathus
+- **Girellidae**: ○Girella, ○Graus ⌀
+- **Kyphosidae**: ○Kyphosus, ○Neoscorpis
+- **Microcanthidae**: ○Atypichthys, ○Microcanthus, ○Neatypus, ○Tilodon
+- **Scorpididae**: ○Bathystethus, ○Labracoglossa, ○Medialuna, ○Scorpis
+- **Terapontidae**: ○Amniataba, ○Bidyanus, ○Hannia ⌀, ○Helotes ⌀, ○Hephaestus, ○Lagusia, ○Leiopotherapon, ○Mesopristes, ○Pelates, ○Pelsartia, ○Pingalla, ○Rhynchopelates, ○Scortum, ○Syncomistes, ○Terapon, ○Variichthys ⌀
+- **Acropomatiformes**: ○Avitolabrax ⌀, ○Banjos, ○Champsodon, ○Dinolestes ⌀, ○Eochampsodon ⌀, ○Glaucosoma, ○Lateolabrax, ○Ostracoberyx ⌀, ○Polyprion, ○Schuettea ⌀, ○Sphyraenops, ○Stereolepis
+- **Acropomatidae**: ○Acropoma, ○Doederleinia
+- **Bathyclupeidae**: ○Bathyclupea, ○Neobathyclupea ⌀
+- **Creediidae**: ○Apodocreedia ⌀, ○Chalixodytes ⌀, ○Creedia ⌀, ○Crystallodytes ⌀, ○Limnichthys, ○Myopsaron ⌀, ○Schizochirus ⌀, ○Tewara
+- **Epigonidae**: ○Brephostoma ⌀, ○Epigonus, ○Florenciella ⌀, ○Microichthys, ○Rosenblattia
+- **Hemerocoetidae**: ○Acanthaphritis, ○Dactylopsaron ⌀, ○Enigmapercis ⌀, ○Hemerocoetes, ○Krebsiella ⌀, ○Matsubaraea ⌀, ○Osopsaron, ○Pteropsaron, ○Squamicreedia ⌀, ○Waitakia ⌀
+- **Howellidae**: ○Bathysphyraenops ⌀, ○Howella, ○Pseudohowella ⌀
+- **Malakichthyidae**: ○Hemilutjanus, ○Malakichthys, ○Verilus
+- **Pempheridae**: ○Parapriacanthus, ○Pempheris
+- **Pentacerotidae**: ○Evistias, ○Histiopterus, ○Parazanclistius, ○Paristiopterus, ○Pentaceropsis, ○Pentaceros, ○Portentosoceros ⌀, ○Zanclistius ⌀
+- **Symphysanodontidae**: ○Cymatognathus ⌀, ○Symphysanodon
+- **Synagropidae**: ○Caraibops ⌀, ○Kaperangus ⌀, ○Parascombrops, ○Synagropoides ⌀, ○Synagrops
+- **Eupercaria**: ○Amphiperca, ○Bassanichthys ⌀, ○Blotichthys ⌀, ○Bradyurus ⌀, ○Callipteryx ⌀, ○Dapaloides ⌀, ○Eocottus, ○Eoserranus ⌀, ○Frigoichthys ⌀, ○Frippia ⌀, ○Hendrixella ⌀, ○Jimtylerius ⌀, ○Latellopsis ⌀, ○Malacopygaeus ⌀, ○Montepostalia ⌀, ○Odonteobolca ⌀, ○Oliganodon ⌀, ○Oligoserranoides ⌀, ○Palaeoperca, ○Parapelates ⌀, ○Paraplatax ⌀, ○Parapygaeus ⌀, ○Pararhenanoperca ⌀, ○Pavarottia ⌀, ○Phosphichthys ⌀, ○Plagioholocentrus ⌀, ○Platylates ⌀, ○Priacanthopsis ⌀, ○Propygidium ⌀, ○Quasicichla ⌀, ○Quasinectes ⌀, ○Rhenanoperca ⌀, ○Robertannia ⌀, ○Semlikiichthys ⌀, ○Smerdis ⌀, ○Squamibolcoides ⌀, ○Tetrapterus ⌀, ○Tungtingichthys ⌀, ○Veronabrax ⌀, ○Voltamulloides ⌀
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 33 clades
 

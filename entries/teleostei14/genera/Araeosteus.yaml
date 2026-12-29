@@ -1,0 +1,95 @@
+name: Araeosteus
+rank: genus
+parent: zoarcoidei
+incertae_sedis: false
+placement_note: ''
+authority: Jordan and Gilbert 1920
+type_species: Araeosteus rothi
+type_species_note: The only valid species.
+summary: A small, frail fish of the deep North Pacific, close to the prowfish.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 11.63
+  last_ma: 0
+  early_interval: Tortonian
+  late_interval: Miocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Araeosteus rothi
+  authority: Jordan and Gilbert 1920
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Miocene
+  reference: original description
+formations:
+- formation: Modelo
+  group: ''
+  members: [Lower]
+  country: United States
+  regions: [California]
+  interval: Late Miocene
+  occurrences: 2
+  ma: [5.333, 11.63]
+  id: modelo-united-states
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: monterey-united-states
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 4840077
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-28: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/vector.svg
+  png: https://images.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f/raster/512x200.png
+  page: https://www.phylopic.org/images/7a79801e-0aae-4591-83e0-d0562f97aa0f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sander lucioperca
+  matched: Perciformes
+  genus_level: false
+sources:
+- kind: original
+  text: D. S. Jordan and J. Z. Gilbert. 1920. Fossil Fishes of Diatom Beds of Lompoc, California. Leland Stanford
+    Junior University Publications University Series
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Araeosteus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Araeosteus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Araeosteus”. English Wikipedia, revision 1345151115.
+  url: https://en.wikipedia.org/w/index.php?title=Araeosteus&oldid=1345151115
+- kind: database
+  text: GBIF.org — occurrence records of Araeosteus per country (GBIF occurrence search, downloaded 2026-12-28).
+  url: https://www.gbif.org/species/4840077
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
