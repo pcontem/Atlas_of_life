@@ -43,6 +43,7 @@ sys.path.insert(0, str(ROOT / "scripts/fetch"))
 sys.path.insert(0, str(ROOT / "scripts"))
 import census as C  # noqa: E402
 import harvest as H  # noqa: E402
+import deferred as DF  # noqa: E402
 
 TODAY = datetime.date.today().isoformat()
 GBIF = "https://api.gbif.org/v1"
@@ -119,6 +120,7 @@ def load_atlas():
     a = C.load_atlas()
     nw = yaml.safe_load((ROOT / "data/census/not_written.yaml").read_text()) or [] if (ROOT / "data/census/not_written.yaml").exists() else []
     a["not_written"] = {x["name"]: x for x in nw}
+    a["deferred"] = DF.all_deferred(ROOT)  # living genera a selective volume leaves for later (2026-12-30): still valid
     return a
 
 

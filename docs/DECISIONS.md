@@ -1199,3 +1199,14 @@ sharks (about 480); **Chondrichthyes III** = Batomorphi, the rays (about 280). I
 - **Homonyms among the excluded names**: *Isurus* (Teleostei X), *Oxynotus* (Aves VI), *Tomodus* (Sanu) and *Oracanthus* (Xenarthra) leave those `excluded.yaml` files, since the names are valid for cartilaginous fishes.
 - **Two PBDB records with one genus name**: the harvest keeps the last one. For *Oxynotus* and *Rhina* the drafts take the record of the cartilaginous fish that PBDB treats as valid.
 - **Old names of living genera** that PBDB lists as valid without species (*Notidanus*, *Scyllium*, *Uraptera*...) get no entry when GBIF names the senior genus: they are in `excluded.yaml`, the others in `data/census/not_written.yaml`.
+
+## 2026-12-30 — Living insects: some genera per family, the rest deferred
+Living insect genera are mostly told apart by details seen under a lens, and they are far more than the whole atlas holds today. For now the owner wants some genera per family, only when they
+are distinct in appearance or ecology, with everything recorded so that the complete version is easy to make later. New rule in CLAUDE.md §4.11, an exception to "one entry per valid genus" for living genera only:
+- a volume opts in with `living_genera: selected`; each living genus written has its reason in `data/census/selected/<volume>.yaml`;
+- a family without any distinct genus keeps one `representative`, because a clade needs a genus (C3), and every family gets its clade entry;
+- the deferred genera are derived from the census (`scripts/deferred.py`), counted in the registry, not shown as gaps by the coverage check, and `complete` writes the requests that collect them.
+Extinct genera are not affected. Other hyperdiverse living groups need their own decision by the owner.
+
+## 2026-12-30 — Invertebrates: bizarre and extinct groups first
+The owner wants the invertebrate volumes to stay diverse and to give priority to bizarre and extinct groups before the many modern ones. The proposed order, with the size of each group, is in docs/NEXT.md.
