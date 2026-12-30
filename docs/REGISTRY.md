@@ -87,14 +87,14 @@ Content level: **full** = holotype, material and biology written from the source
 | Teleostei XIII — cichlids, silversides, flyingfishes, killifishes and livebearers (`teleostei13`) | 2026-12-28 | 555 | 0 | 0 | 555 | 0 | 60 | 203 | 198 | 0 |
 | Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (`teleostei8`) | 2026-12-28 | 350 | 0 | 0 | 350 | 0 | 54 | 184 | 318 | 1 |
 | Teleostei IX — cusk-eels, toadfishes, cardinalfishes, sleepers and gobies (`teleostei9`) | 2026-12-28 | 577 | 0 | 0 | 577 | 0 | 33 | 255 | 416 | 0 |
-| Chondrichthyes I — acanthodians, chimaeras and Palaeozoic sharks (`chondrichthyes1`) | 2026-12-29 | 478 | 0 | 0 | 478 | 0 | 58 | 347 | 160 | 3 |
+| Chondrichthyes I — acanthodians, chimaeras and Palaeozoic sharks (`chondrichthyes1`) | 2026-12-29 | 478 | 0 | 0 | 478 | 0 | 58 | 347 | 160 | 2 |
 | Chondrichthyes II — hybodonts and sharks (`chondrichthyes2`) | 2026-12-29 | 477 | 0 | 0 | 477 | 0 | 64 | 281 | 179 | 0 |
 | Chondrichthyes III — rays, skates and sawfishes (`chondrichthyes3`) | 2026-12-29 | 279 | 0 | 0 | 279 | 0 | 35 | 165 | 129 | 1 |
 | Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes (`teleostei14`) | 2026-12-29 | 603 | 0 | 0 | 603 | 0 | 76 | 220 | 634 | 0 |
 | Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers (`teleostei15`) | 2026-12-29 | 322 | 0 | 0 | 322 | 0 | 43 | 118 | 152 | 0 |
 | Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes (`teleostei16`) | 2026-12-29 | 591 | 0 | 0 | 591 | 0 | 73 | 187 | 420 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
-| **Total** | | **27352** | **1499** | **889** | **24964** | **0** | **2667** | **13067** | **10187** | **19** |
+| **Total** | | **27352** | **1499** | **889** | **24964** | **0** | **2667** | **13067** | **10187** | **18** |
 
 ## NEXT
 
@@ -102,11 +102,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 11 | 19 |
+| Genera to write | 11 | 18 |
 | Thin drafts to rewrite | 977 | 24964 |
 | Partial entries to complete | 52 | 889 |
 | Images | 85 | 13067 |
-| Scope checks | 31 | 685 |
+| Scope checks | 31 | 684 |
 
 ### 1. Genera to write
 
@@ -130,8 +130,8 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Pseudohistiophorus
 - [ ] **`write-teleostei8-01`** — Write missing genera of Teleostei VIII — cods, dories, opahs, squirrelfishes, whalefishes and other early spiny-rayed fishes (1)
   Plectroplites
-- [ ] **`write-chondrichthyes1-01`** — Write missing genera of Chondrichthyes I — acanthodians, chimaeras and Palaeozoic sharks (3)
-  Areyongalepis, Oracanthus, Xystrodus
+- [ ] **`write-chondrichthyes1-01`** — Write missing genera of Chondrichthyes I — acanthodians, chimaeras and Palaeozoic sharks (2)
+  Oracanthus, Xystrodus
 - [ ] **`write-chondrichthyes3-01`** — Write missing genera of Chondrichthyes III — rays, skates and sawfishes (1)
   Brachyrhizodus
 
@@ -2432,8 +2432,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Bichir, Cylindracanthus, Eotrigonodon, Plesiolithus, Prevolitans, Pseudogadus
 - [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (7)
   Afrocascudo, Caucasichthys, Hagionella, Plagioholocentrum, Plesioheros, Pygaeus, Stromerichthys
-- [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (36)
-  Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
+- [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (35)
+  Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
   Acregoliath, Bonefishes, Broweria, Coryphaenopsis, Echidnocephalus, Monopteros, Opistopteryx, Polinices, Tilurus
 - [ ] **`scope-chondrichthyes3-01`** — Check scope: harvested with Chondrichthyes III — rays, skates and sawfishes, family outside its clades (1)
