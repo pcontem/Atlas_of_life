@@ -106,7 +106,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 977 | 24964 |
 | Partial entries to complete | 52 | 889 |
 | Images | 85 | 13067 |
-| Scope checks | 31 | 685 |
+| Scope checks | 31 | 682 |
 
 ### 1. Genera to write
 
@@ -2432,8 +2432,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Bichir, Cylindracanthus, Eotrigonodon, Plesiolithus, Prevolitans, Pseudogadus
 - [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (7)
   Afrocascudo, Caucasichthys, Hagionella, Plagioholocentrum, Plesioheros, Pygaeus, Stromerichthys
-- [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (36)
-  Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
+- [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (33)
+  Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
   Acregoliath, Bonefishes, Broweria, Coryphaenopsis, Echidnocephalus, Monopteros, Opistopteryx, Polinices, Tilurus
 - [ ] **`scope-chondrichthyes3-01`** — Check scope: harvested with Chondrichthyes III — rays, skates and sawfishes, family outside its clades (1)
