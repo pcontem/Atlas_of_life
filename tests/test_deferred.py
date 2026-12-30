@@ -64,6 +64,12 @@ FM.fetch_json = lambda url, p, tries=4: (dict(query=dict(pages=[dict(title="Star
                                          if "wikipedia" in url else dict(entities=dict(Q1=dict(sitelinks=dict(enwiki={}, ptwiki={}, commonswiki={})))))
 assert FM.fame_of(dict(Star="Star", No="No")) == dict(Star=dict(title="Star", views60=5, qid="Q1", sitelinks=2))
 
+# page views arrive in parts: every part counts
+parts = {None: {"continue": {"pvipcontinue": "B"}, "query": {"pages": [dict(title="A", pageviews={"d": 1}), dict(title="B")]}},
+         "B": {"query": {"pages": [dict(title="A"), dict(title="B", pageviews={"d": 7})]}}}
+FM.fetch_json = lambda url, p, tries=4: parts[p.get("pvipcontinue")]
+assert {k: v[1] for k, v in FM.parse_query(FM.query_all({}), ["A", "B"]).items()} == {"A": 1, "B": 7}
+
 # the policy file: every group says all or selected, each taxon once
 groups = D.read_yaml(ROOT / "data/census/scope.yaml")["groups"]
 taxa = [x for g in groups for x in g["taxa"]]
