@@ -1,0 +1,71 @@
+name: Oromobula
+rank: genus
+parent: mobulidae
+incertae_sedis: false
+placement_note: ''
+authority: Adnet et al. 2012
+type_species: Oromobula dakhlaensis
+type_species_note: The only valid species.
+summary: Late Eocene devil ray of the Atlantic Sahara known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Oromobula dakhlaensis
+  authority: Adnet et al. 2012
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Samlat
+  group: ''
+  members: [Gerran]
+  country: Western Sahara
+  regions: []
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: samlat-western-sahara
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/vector.svg
+  png: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/raster/512x429.png
+  page: https://www.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aetobatus
+  matched: Mobulidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'S. Adnet, H. Cappetta, G. Guinot, and G. Notarbartolo di Sciara. 2012. Evolutionary history of the devilrays
+    (Chondrichthyes: Myliobatiformes) from fossil and morphological inference. Zoological Journal of the Linnean
+    Society 166:132-159'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oromobula (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oromobula
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

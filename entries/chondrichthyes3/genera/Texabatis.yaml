@@ -1,0 +1,71 @@
+name: Texabatis
+rank: genus
+parent: myliobatiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Myliobatiformes.
+authority: Case and Cappetta 1997
+type_species: Texabatis corrugata
+type_species_note: The only valid species.
+summary: Stingray of the end of the Cretaceous of Texas known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Texabatis corrugata
+  authority: Case and Cappetta 1997
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Kemp Clay
+  group: Navarro
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: kemp-clay-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/vector.svg
+  png: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/raster/994x1024.png
+  page: https://www.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e
+  attribution: A. R. McCulloch (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Dasyatis brevicaudata
+  matched: Myliobatiformes
+  genus_level: false
+sources:
+- kind: original
+  text: G. R. Case and H. Cappetta. 1997. A new selachian fauna from the Late Maastrichtian of Texas (Upper Cretaceous/Navarroan;
+    Kemp Formation). Münchner Geowissenschaftliche Abhandlungen, Reihe A, Geologie und Paläontologie 34:131-189
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Texabatis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Texabatis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

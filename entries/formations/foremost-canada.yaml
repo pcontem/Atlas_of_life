@@ -6,8 +6,8 @@ country: Canada
 regions: [Alberta]
 location:
   lat: 49.884
-  lng: -111.248
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lng: -111.069
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 66.0
@@ -15,12 +15,26 @@ age:
 environment:
 - terrestrial indet.
 - shoreface
+- marine indet.
 - marginal marine indet.
 - fine channel fill
 - fluvial indet.
-lithology: [sandstone, not reported, '"shale"', siltstone]
-pbdb_collections: ['36379', '45560', '45561', '45564', '59378', '59379', '64654', '135811', '181024', '212647',
-  '212648', '227222']
+lithology: [not reported, sandstone, '"shale"', siltstone]
+pbdb_collections:
+- '36379'
+- '45560'
+- '45561'
+- '45564'
+- '59378'
+- '59379'
+- '64654'
+- '91424'
+- '91425'
+- '135811'
+- '181024'
+- '212647'
+- '212648'
+- '227222'
 includes: []
 summary: ''
 paleoenvironment: ''

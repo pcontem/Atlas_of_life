@@ -1,0 +1,82 @@
+name: Ataktobatis
+rank: genus
+parent: batomorphi
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Rhinobatoidei.
+authority: Cappetta and Corral 1999
+type_species: Ataktobatis variabilis
+type_species_note: The only valid species.
+summary: Late Cretaceous guitarfish-like ray of Spain and other lands, known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Late Cretaceous
+  late_interval: Maastrichtian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ataktobatis variabilis
+  authority: Cappetta and Corral 1999
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Syria
+  regions: []
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: unnamed-bardeh-syria
+- formation: Torme
+  group: ''
+  members: []
+  country: Spain
+  regions: [Burgos]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: torme-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37/vector.svg
+  png: https://images.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37/raster/512x369.png
+  page: https://www.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37
+  attribution: Nathan Hermann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Amblyraja radiata
+  matched: Rajiformes
+  genus_level: false
+sources:
+- kind: original
+  text: H. Cappetta and J. C. Corral. 1999. Upper Maastrichtian selachians from the Condado de Treviño (Basque-Cantabrian
+    Region, Iberian Peninsula). Estudios del Museo de Ciencias Naturales de Álava 14(núm.esp. 1):339-372
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ataktobatis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ataktobatis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ataktobatis”. English Wikipedia, revision 1388566139.
+  url: https://en.wikipedia.org/w/index.php?title=Ataktobatis&oldid=1388566139
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

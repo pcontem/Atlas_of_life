@@ -1,0 +1,124 @@
+name: Garabatis
+rank: genus
+parent: myliobatidae
+incertae_sedis: false
+placement_note: ''
+authority: Cappetta 1993
+type_species: Garabatis atlasi
+type_species_note: The only valid species.
+summary: Palaeogene eagle ray of Africa known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 33.9
+  early_interval: Thanetian
+  late_interval: Priabonian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Garabatis atlasi
+  authority: Cappetta 1993
+  first_ma: 59.24
+  last_ma: 48.07
+  interval: Thanetian–Ypresian
+  reference: original description
+formations:
+- formation: Matam
+  group: ''
+  members: []
+  country: Senegal
+  regions: []
+  interval: Ypresian
+  occurrences: 4
+  ma: [48.07, 56.0]
+  id: matam-senegal
+- formation: Jbel Tagount
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: jbel-tagount-morocco
+- formation: Samlat
+  group: ''
+  members: [Gerran]
+  country: Western Sahara
+  regions: []
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: samlat-western-sahara
+- formation: Qasr el-Sagha
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: qasr-el-sagha-egypt
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Tunisia
+  regions: [Sidi Bouzid Township]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: unnamed-keb-1-djebel-el-kebar-tunisia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Algeria
+  regions: []
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-jebel-el-onk-mine-top-of-main-sublayer-algeria
+- formation: Jbel Guersif
+  group: Subatlas
+  members: []
+  country: Morocco
+  regions: [Meknès-Tafilalet]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: jbel-guersif-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/vector.svg
+  png: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/raster/512x429.png
+  page: https://www.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aetobatus
+  matched: Myliobatidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. Cappetta. 1993. Sélaciens nouveaux (Chondrichthyes, Neoselachii) du Paléocène supérieur de la région
+    d'Ouarzazate, Maroc. Paläontologische Zeitschrift 67:109-122
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Garabatis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Garabatis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

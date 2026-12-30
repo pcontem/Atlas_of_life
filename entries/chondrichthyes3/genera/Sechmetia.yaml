@@ -1,0 +1,84 @@
+name: Sechmetia
+rank: genus
+parent: batomorphi
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Rajiformes.
+authority: Werner 1989
+type_species: ''
+type_species_note: ''
+summary: Little-known ray of the Late Cretaceous of Egypt.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Sechmetia aegyptiaca
+  authority: (Stromer 1927)
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Sechmetia cruciformis
+  authority: Werner 1989
+  first_ma: 125.77
+  last_ma: 72.2
+  interval: Barremian–Campanian
+  reference: ''
+formations:
+- formation: Bahariya
+  group: ''
+  members: [Gebel Dist]
+  country: Egypt
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 3
+  ma: [93.9, 100.5]
+  id: bahariya-egypt
+- formation: Baharîje
+  group: ''
+  members: []
+  country: Egypt
+  regions: [Matruh]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: baharije-egypt
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37/vector.svg
+  png: https://images.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37/raster/512x369.png
+  page: https://www.phylopic.org/images/bbafe1b5-972c-4f61-9931-ce233847be37
+  attribution: Nathan Hermann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Amblyraja radiata
+  matched: Rajiformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. Werner. 1989. Die Elasmobranchier-Fauna des Gebel Dist Member der Bahariya Formation (Obercenoman) der
+    Oase Bahariya, Ägypten. Palaeo Ichthyologica 5:1-112
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sechmetia (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sechmetia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

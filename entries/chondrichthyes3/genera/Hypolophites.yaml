@@ -1,0 +1,124 @@
+name: Hypolophites
+rank: genus
+parent: myliobatiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Myliobatidae.
+authority: Stromer 1910
+type_species: ''
+type_species_note: ''
+summary: Palaeocene ray of West Africa with thick crushing teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 56
+  early_interval: Danian
+  late_interval: Thanetian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Hypolophites hutchinsi
+  authority: Case 1996
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: ''
+- name: Hypolophites mayombensis
+  authority: Leriche 1913
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Hypolophites myliobatoides
+  authority: Stromer 1910
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+- name: Hypolophites thaleri
+  authority: Cappetta 1972
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Niger
+  regions: []
+  interval: Thanetian
+  occurrences: 2
+  ma: [56.0, 59.24]
+  id: unnamed-sessao-niger
+- formation: Hornerstown
+  group: Rancocas
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Early Paleocene
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: hornerstown-united-states
+- formation: Clayton Limestone
+  group: Midway
+  members: []
+  country: United States
+  regions: [Arkansas]
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: clayton-limestone-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Togo
+  regions: []
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-adabion-togo
+- formation: Clayton
+  group: Midway
+  members: [Pine Barren]
+  country: United States
+  regions: [Alabama]
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: clayton-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/vector.svg
+  png: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/raster/512x429.png
+  page: https://www.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aetobatus
+  matched: Myliobatidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. Stromer. 1910. Reptilien und Fischreste aus dem marinen Alttertiär von Südtogo (Westafrika). Zeitschrift
+    der Deutschen Geologischen Gesellschaft 62:478-505
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hypolophites (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hypolophites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

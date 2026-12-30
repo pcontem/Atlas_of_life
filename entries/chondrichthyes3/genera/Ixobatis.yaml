@@ -1,0 +1,96 @@
+name: Ixobatis
+rank: genus
+parent: myliobatiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Myliobatoidea.
+authority: Noubhani and Cappetta 1995
+type_species: Ixobatis mucronata
+type_species_note: The only valid species.
+summary: Stingray of the end of the Cretaceous and Palaeocene of Morocco.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 61.66
+  early_interval: Maastrichtian
+  late_interval: Danian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Ixobatis mucronata
+  authority: (Arambourg 1952)
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Maastrichtian–Danian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Late Maastrichtian–Danian
+  occurrences: 10
+  ma: [61.66, 72.2]
+  id:
+  - couche-2-morocco
+  - unnamed-gada-el-botma-sillon-x-morocco
+  - unnamed-imin-tanout-level-p2-morocco
+  - unnamed-level-2-benguerir-morocco
+  - unnamed-mde-t29-daoui-zone-a-melange-morocco
+  - unnamed-sidi-daoui-o-c-p-site-morocco
+  - unnamed-youssoufia-recette-4-sillon-x-morocco
+- formation: Couche III
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Beni Mellal]
+  interval: Late Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: couche-iii-morocco
+- formation: Couche 2
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: couche-2-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/vector.svg
+  png: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/raster/994x1024.png
+  page: https://www.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e
+  attribution: A. R. McCulloch (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Dasyatis brevicaudata
+  matched: Myliobatoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. Noubhani and H. Cappetta. 1995. Batoïdes nouveaux ou peu connus (Neoselachii: Rajiformes, Myliobatiformes)
+    des phosphates maastrichtiens et paléocènes du Maroc. Belgian Geological Survey Professional Paper, Elasmobranches
+    et Stratigraphie 278:157-183'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ixobatis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ixobatis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
