@@ -77,13 +77,12 @@ def parse_sitelinks(resp):
     return out
 
 
-def main():
-    import yaml
-    titles = {}
-    for p in sorted(ROOT.glob("entries/*/genera/*.yaml")):
-        e = yaml.safe_load(p.read_text())
-        titles[e["name"]] = article_of(e)
-    print(f"{len(titles)} genera")
+BASIS = ("English Wikipedia page views of the last 60 days (MediaWiki API prop=pageviews) of the article each entry "
+         "cites, redirects followed; number of Wikipedia language editions of its Wikidata item (sitelinks).")
+
+
+def fame_of(titles):
+    """{genus: article title} -> {genus: {title, views60, qid, sitelinks}} for the articles that exist."""
     res, names = {}, list(titles)
     for i in range(0, len(names), 50):
         chunk = names[i:i + 50]
@@ -101,11 +100,21 @@ def main():
         if i // 50 % 20 == 0:
             print(f"  {i + len(chunk)} done")
         time.sleep(0.2)
+    return res
+
+
+def main():
+    import yaml
+    titles = {}
+    for p in sorted(ROOT.glob("entries/*/genera/*.yaml")):
+        e = yaml.safe_load(p.read_text())
+        titles[e["name"]] = article_of(e)
+    print(f"{len(titles)} genera")
+    res = fame_of(titles)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(dict(
         downloaded=date.today().isoformat(),
-        basis="English Wikipedia page views of the last 60 days (MediaWiki API prop=pageviews) of the article each entry "
-              "cites, redirects followed; number of Wikipedia language editions of its Wikidata item (sitelinks).",
+        basis=BASIS,
         genera=dict(sorted(res.items()))), ensure_ascii=False, indent=0))
     print(f"wrote {OUT.relative_to(ROOT)}: {len(res)} of {len(titles)} genera found")
 

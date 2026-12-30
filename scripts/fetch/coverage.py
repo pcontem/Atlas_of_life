@@ -10,7 +10,7 @@ whole atlas (entries of every volume, excluded.yaml, not_written.yaml, backbone 
     complete    every valid genus has an entry (or is excluded on purpose)
     partial     some genera have entries, others do not (new discoveries, genera a harvest missed)
     missing     no genus of the lineage has an entry: a missing lineage
-    selected    only living genera deferred on purpose are left (scripts/deferred.py; owner, 2026-12-30): not a gap
+    selected    only genera deferred on purpose are left (scripts/deferred.py; owner, 2026-12-31): not a gap
 The report proposes, for each gap, the request that fills it with .github/workflows/atlas.yml:
     missing lineages   a new volume: the order when the whole order is missing, else its missing families, cut into
                        volumes of at most --cap genera
@@ -141,7 +141,7 @@ def report(tag, clades, exclude, cv, census_date):
          f"**{T['covered']} of {T['valid']} valid genera have an entry ({pct:.1f} %).** {T['lineages']} lineages: "
          f"**{T['missing_lineages']} missing**, {T['partial_lineages']} partial, "
          f"{T['lineages'] - T['missing_lineages'] - T['partial_lineages']} complete"
-         + (f" or selected ({T['deferred']} living genera deferred on purpose, scripts/deferred.py). " if T["deferred"] else ". ") +
+         + (f" or selected ({T['deferred']} genera deferred on purpose, scripts/deferred.py). " if T["deferred"] else ". ") +
          f"{len(cv['doubtful'])} doubtful names (GBIF only) are not counted.", "",
          "### By order", "", "| Order | Status | Valid | In the atlas | Missing | Families missing entirely |", "|---|---|---|---|---|---|"]
     L += [f"| {o['order']} | {o['status']} | {o['valid']} | {o['covered']} | {o['missing']} | {o['missing_families']} of {o['families']} |"

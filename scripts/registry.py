@@ -16,8 +16,8 @@ Content level of a genus entry (it says how much of the entry is written, not wh
 Review status (draft / checked) is separate and comes from curation.status (CLAUDE.md §4.6).
 
 Names listed in data/census/not_written.yaml (misspellings, ichnotaxa, other volumes, no source) are left out of NEXT
-and shown under "Left out on purpose". Living genera that a volume with `living_genera: selected` leaves for later
-(scripts/deferred.py) are counted per family under "Deferred living genera", not in NEXT.
+and shown under "Left out on purpose". Genera that a selective volume leaves for later (scripts/deferred.py) are
+counted per family under "Deferred genera", not in NEXT.
 
 A harvested genus is *pending* when a harvest of a volume lists it as a valid body-fossil genus (PBDB accepted
 name without the ichno/form flags I/F), a Wikipedia-only genus or a Catalogue of Life living genus, and it has
@@ -325,8 +325,8 @@ def write_md(reg, vols, vol_order, clade_name):
             w(f"| {x['name']} | `{x['volume']}` | {x['reason']} | {' '.join(str(x['note']).split())} |")
         w("")
     if reg.get("deferred"):
-        w("## Deferred living genera\n")
-        w("Valid living genera left for later by volumes that write only a selection (`living_genera: selected`). Names: "
+        w("## Deferred genera\n")
+        w("Valid genera left for later by volumes that write only a selection (CLAUDE.md §4.11). Names: "
           "`python3 scripts/deferred.py <volume> list`; to write them: `python3 scripts/deferred.py <volume> complete`.\n")
         w("| Volume | Order | Family | Deferred |")
         w("|---|---|---|--:|")

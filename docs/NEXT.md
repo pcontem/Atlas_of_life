@@ -18,12 +18,12 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 5 | Graptolites | 343 | `data/graptolithina` |
 | 6 | Archaeocyaths | 326 | `data/archaeocyatha` |
 
-Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous insects. The other trilobites are to be spread between other groups.
+Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous insects. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
 
 Open:
 - The Ediacaran census misses genera outside the clades asked for (*Kimberella*, *Cloudina*…): name them with `extra`.
 - The echinoderm census counts four living corals (*Stylophora*, *Madracis*, *Pocillopora*, *Seriatopora*) because the echinoderm class Stylophora shares its name with a coral: leave them out.
-- **Living insects** are written as a selection (CLAUDE.md §4.11). For the owner: whether extinct insect genera, also very many, follow the general rule, and which other living groups become selective.
+- **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
 
 # Chondrichthyes III — rays, skates and sawfishes (2026-12-29)
 

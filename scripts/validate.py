@@ -437,11 +437,12 @@ def check_volume(vdir, backbone, all_names, clade_vols):
             err("C3", f"clade {cid}", "parent chain loops")
     if v.get("size_measure", "wingspan") not in ("wingspan", "length"):
         err("V1", vdir.name, "size_measure must be wingspan or length")
-    if v.get("living_genera", "all") not in ("all", "selected"):
-        err("V2", vdir.name, "living_genera must be all or selected")
-    elif v.get("living_genera") == "selected":  # only some living genera are written (owner, 2026-12-30)
-        for m in deferred.problems(vdir.name, [g["name"] for g in genera.values() if g.get("extant")]):
+    if vdir.name in deferred.selective():  # only a selection of the genera is written (owner, 2026-12-31)
+        wrong, todo = deferred.problems(vdir.name, [g["name"] for g in genera.values()])
+        for m in wrong:
             err("V2", vdir.name, m)
+        for m in todo:
+            strict("V2", vdir.name, m)
     used = collections.Counter()
     # genera of the tree outline still waiting for their entry (backbone genus nodes inside the volume) count too
     waiting = [n[2] for n in backbone.values() if n[5] == "g" and n[2] in clade_ids]

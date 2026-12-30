@@ -1200,13 +1200,14 @@ sharks (about 480); **Chondrichthyes III** = Batomorphi, the rays (about 280). I
 - **Two PBDB records with one genus name**: the harvest keeps the last one. For *Oxynotus* and *Rhina* the drafts take the record of the cartilaginous fish that PBDB treats as valid.
 - **Old names of living genera** that PBDB lists as valid without species (*Notidanus*, *Scyllium*, *Uraptera*...) get no entry when GBIF names the senior genus: they are in `excluded.yaml`, the others in `data/census/not_written.yaml`.
 
-## 2026-12-30 — Living insects: some genera per family, the rest deferred
-Living insect genera are mostly told apart by details seen under a lens, and they are far more than the whole atlas holds today. For now the owner wants some genera per family, only when they
-are distinct in appearance or ecology, with everything recorded so that the complete version is easy to make later. New rule in CLAUDE.md §4.11, an exception to "one entry per valid genus" for living genera only:
-- a volume opts in with `living_genera: selected`; each living genus written has its reason in `data/census/selected/<volume>.yaml`;
-- a family without any distinct genus keeps one `representative`, because a clade needs a genus (C3), and every family gets its clade entry;
-- the deferred genera are derived from the census (`scripts/deferred.py`), counted in the registry, not shown as gaps by the coverage check, and `complete` writes the requests that collect them.
-Extinct genera are not affected. Other hyperdiverse living groups need their own decision by the owner.
-
 ## 2026-12-30 — Invertebrates: bizarre and extinct groups first
 The owner wants the invertebrate volumes to stay diverse and to give priority to bizarre and extinct groups before the many modern ones. The proposed order, with the size of each group, is in docs/NEXT.md.
+
+## 2026-12-31 — Hyperdiverse invertebrates: a selection now, the rest deferred
+Living invertebrates have about 133,000 accepted genera in the Catalogue of Life, five times the atlas of today, and most of them look alike. The owner first chose, for insects, some genera per
+family when they are distinct in appearance or ecology (2026-12-30), then approved the list of all the groups treated so, living and extinct (2026-12-31): `data/census/scope.yaml`. Exception to "one entry per valid genus", CLAUDE.md §4.11.
+- **Selective, living**: insects (mantises, stick insects and the small orders whole), spiders, harvestmen, mites and pseudoscorpions, decapods, small crustaceans, ostracods, millipedes and centipedes, springtails,
+  gastropods (nudibranchs and pteropods whole), bivalves, bryozoans, annelids, flatworms (polyclads whole), nematodes, ribbon and thorny-headed worms, hydrozoans and myxozoans, sponges (glass sponges whole).
+- **Selective, extinct**: insects (extinct orders whole), trilobites (Lichida, Odontopleurida, Harpetida and Trinucleida whole), gastropods, ostracods, brachiopods, ammonoids (heteromorphs whole), bivalves (rudists whole), bryozoans.
+- **No bizarre, famous or ecologically interesting genus may be left out** (owner): no maximum per family, in doubt the genus goes in, and `scripts/deferred.py review` names the well-known genera and the families still without an entry.
+- Everything left out is recorded as deferred, derived from the census, so the complete version can be made later with `deferred.py complete`.
