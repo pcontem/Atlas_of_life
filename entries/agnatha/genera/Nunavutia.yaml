@@ -1,0 +1,73 @@
+name: Nunavutia
+rank: genus
+parent: thelodontiformes
+incertae_sedis: false
+placement_note: ''
+authority: Märss et al. 2002
+type_species: Nunavutia fasciata
+type_species_note: The only valid species.
+summary: Thelodont, a scale-covered jawless fish of the Silurian (Wenlock) to late Silurian of Canada, with one species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 430.6
+  last_ma: 425
+  early_interval: Homerian
+  late_interval: Gorstian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Nunavutia fasciata
+  authority: Märss et al. 2002
+  first_ma: 430.6
+  last_ma: 425
+  interval: Homerian–Gorstian
+  reference: original description
+formations:
+- formation: Cape Phillips
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Northwest Territories
+  - Nunavut
+  interval: Homerian–Gorstian
+  occurrences: 2
+  ma:
+  - 425.0
+  - 430.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/348a0f0e-d92c-4571-94b0-38d0517bc1a8/vector.svg
+  png: https://images.phylopic.org/images/348a0f0e-d92c-4571-94b0-38d0517bc1a8/raster/512x160.png
+  page: https://www.phylopic.org/images/348a0f0e-d92c-4571-94b0-38d0517bc1a8
+  attribution: Will Toosey
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Loganellia scotica
+  matched: Loganelliiformes
+  genus_level: false
+sources:
+- kind: original
+  text: T. Märss, R. Thorsteinsson, and M. V. Wilson. 2002. New thelodont (Agnatha) and possible chondrichthyan (Gnathostomata)
+    taxa established in the Silurian and Lower Devonian of the Canadian Arctic Archipelago. Proceedings of the Estonian Academy
+    of Sciences, Geology 51(2):88-120
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nunavutia (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nunavutia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

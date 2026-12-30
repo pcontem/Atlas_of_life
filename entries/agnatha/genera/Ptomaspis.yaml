@@ -1,0 +1,80 @@
+name: Ptomaspis
+rank: genus
+parent: cyathaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Denison 1963
+type_species: Ptomaspis canadensis
+type_species_note: The only valid species.
+summary: Cyathaspid jawless fish of the early Silurian to late Silurian of Canada, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 443.1
+  last_ma: 419.62
+  early_interval: Llandovery-Pridoli
+  late_interval: Pridoli
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ptomaspis canadensis
+  authority: Denison 1963
+  first_ma: 443.1
+  last_ma: 419.62
+  interval: Llandovery-Pridoli–Pridoli
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Yukon
+  interval: Silurian
+  occurrences: 1
+  ma:
+  - 419.62
+  - 443.1
+- formation: Delorme
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Northwest Territories
+  interval: Pridoli
+  occurrences: 1
+  ma:
+  - 419.62
+  - 422.7
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2b2af236-25a8-4180-a3f4-f1776500e63a/vector.svg
+  png: https://images.phylopic.org/images/2b2af236-25a8-4180-a3f4-f1776500e63a/raster/741x1536.png
+  page: https://www.phylopic.org/images/2b2af236-25a8-4180-a3f4-f1776500e63a
+  attribution: Stanton Fink
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Aphataspis
+  matched: Cyathaspidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: R. H. Denison. 1963. New Silurian Heterostraci from Southeastern Yukon. Fieldiana Geology 14(7):105-141
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ptomaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ptomaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

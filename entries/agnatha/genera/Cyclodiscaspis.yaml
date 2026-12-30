@@ -1,0 +1,73 @@
+name: Cyclodiscaspis
+rank: genus
+parent: polybranchiaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Liu 1975
+type_species: Cyclodiscaspis ctenus
+type_species_note: The only valid species.
+summary: Galeaspid related to Polybranchiaspis of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cyclodiscaspis ctenus
+  authority: Liu 1975
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Xitun
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Yunnan
+  interval: Lochkovian
+  occurrences: 1
+  ma:
+  - 413.02
+  - 419.62
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Polybranchiaspid.png
+  url: https://upload.wikimedia.org/wikipedia/commons/3/34/Polybranchiaspid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Polybranchiaspid.png
+  artist: Publication illustrated by Aijuan Shi, Dinghua Yang, and RD Zhao. Published by Zhikun Gai, Liwu Lu, Wenjin Zhao,
+    Min Zhu
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: 19 Septemb
+  caption: Polybranchiaspid
+  width: 182
+  height: 271
+  review: unreviewed
+sources:
+- kind: literature
+  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in China 2(2):151-169
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cyclodiscaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyclodiscaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

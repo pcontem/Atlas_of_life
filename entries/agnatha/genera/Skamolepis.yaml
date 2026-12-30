@@ -1,0 +1,71 @@
+name: Skamolepis
+rank: genus
+parent: thelodontiformes
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Thelodontiformes.
+authority: Karatajute-Talimaa 1978
+type_species: Skamolepis fragilis
+type_species_note: The only valid species.
+summary: Thelodont, a scale-covered jawless fish of the Early Devonian to Middle Devonian of Latvia and Belarus, with one
+  species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 387.95
+  early_interval: Emsian
+  late_interval: Early Devonian-Middle Devonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Skamolepis fragilis
+  authority: Karatajute-Talimaa 1978
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Rēzekne
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Late Emsian–Eifelian
+  occurrences: 1
+  ma:
+  - 387.95
+  - 399.5
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belarus
+  regions:
+  - Gormel
+  interval: Emsian
+  occurrences: 1
+  ma:
+  - 393.47
+  - 410.62
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: V. V. Karatajute-Talimaa. 1978. Silurian and Devonian thelodonts of the USSR and Spitsbergen.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Skamolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Skamolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

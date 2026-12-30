@@ -1,0 +1,68 @@
+name: Tuvaspis
+rank: genus
+parent: osteostraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Cephalaspidiformes.
+authority: Obruchev 1956
+type_species: Tuvaspis margaritae
+type_species_note: The only valid species.
+summary: Osteostracan jawless fish of the late Silurian to Early Devonian of Russia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 422.7
+  last_ma: 393.47
+  early_interval: Pridoli-Early Devonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tuvaspis margaritae
+  authority: Obruchev 1956
+  first_ma: 422.7
+  last_ma: 393.47
+  interval: Pridoli-Early Devonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Pridoli–Helderbergian
+  occurrences: 1
+  ma:
+  - 393.47
+  - 422.7
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/vector.svg
+  png: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/raster/512x153.png
+  page: https://www.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416
+  attribution: Ghedoghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hemicyclaspis
+  matched: Cephalaspidiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tuvaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tuvaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

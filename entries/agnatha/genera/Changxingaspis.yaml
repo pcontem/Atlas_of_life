@@ -1,0 +1,81 @@
+name: Changxingaspis
+rank: genus
+parent: xiushuiaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Wang 1991
+type_species: ''
+type_species_note: ''
+summary: Small early galeaspid of the early Silurian to Silurian (Wenlock) of China, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 443.1
+  last_ma: 430.6
+  early_interval: Llandovery
+  late_interval: Sheinwoodian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Changxingaspis gui
+  authority: Wang 1991
+  first_ma: 432.9
+  last_ma: 430.6
+  interval: Sheinwoodian
+  reference: ''
+- name: Changxingaspis nianzhongi
+  authority: Li et al. 2024
+  first_ma: 443.1
+  last_ma: 432.9
+  interval: Llandovery
+  reference: ''
+formations:
+- formation: Maoshan
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Zhejiang
+  interval: Sheinwoodian
+  occurrences: 1
+  ma:
+  - 430.6
+  - 432.9
+- formation: Tataertag
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Llandovery
+  occurrences: 1
+  ma:
+  - 432.9
+  - 443.1
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in China 2(2):151-169
+- kind: literature
+  text: Xutong Li, Yumeng ZHANG, Xianghong LIN, Min Zhu, Wenjin Zhao, Lizhou Tang, Xianren Shan, Zhikun Gai 2024. New findings
+    of Changxingaspis (Xiushuiaspidae, Galeaspida) from the Silurian of Tarim Basin and Zhejiang Province, China. Acta Geologica
+    Sinica - English Edition. doi:10.1111/1755-6724.15168
+  url: https://doi.org/10.1111/1755-6724.15168
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Changxingaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Changxingaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

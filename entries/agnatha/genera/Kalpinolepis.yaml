@@ -1,0 +1,69 @@
+name: Kalpinolepis
+rank: genus
+parent: hanyangaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Wang et al. 1996
+type_species: Kalpinolepis tarimensis
+type_species_note: The only valid species.
+summary: Early flat-shielded galeaspid of the early Silurian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 438.6
+  last_ma: 432.9
+  early_interval: Telychian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kalpinolepis tarimensis
+  authority: Wang et al. 1996
+  first_ma: 438.6
+  last_ma: 432.9
+  interval: Telychian
+  reference: original description
+formations:
+- formation: Tataaiertage
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Xinjiang
+  interval: Telychian
+  occurrences: 1
+  ma:
+  - 432.9
+  - 438.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/404aab3f-d600-4cc1-84f3-3f61e781edd5/vector.svg
+  png: https://images.phylopic.org/images/404aab3f-d600-4cc1-84f3-3f61e781edd5/raster/512x366.png
+  page: https://www.phylopic.org/images/404aab3f-d600-4cc1-84f3-3f61e781edd5
+  attribution: Philippe Janvier (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Hanyangaspis guodingshanensis
+  matched: Hanyangaspididae
+  genus_level: false
+sources:
+- kind: literature
+  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in China 2(2):151-169
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kalpinolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kalpinolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

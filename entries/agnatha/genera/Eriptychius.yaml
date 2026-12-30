@@ -1,0 +1,111 @@
+name: Eriptychius
+rank: genus
+parent: pteraspidomorphi
+incertae_sedis: false
+placement_note: ''
+authority: Walcott 1892
+type_species: Eriptychius americanus
+type_species_note: The only valid species.
+summary: Early armoured jawless fish of the Late Ordovician of Canada and the United States, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 458.2
+  last_ma: 445.5
+  early_interval: Late Ordovician
+  late_interval: Katian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Eriptychius americanus
+  authority: Walcott 1892
+  first_ma: 458.2
+  last_ma: 445.5
+  interval: Late Ordovician–Katian
+  reference: original description
+formations:
+- formation: Gull River
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Ontario
+  interval: Franklinian
+  occurrences: 2
+  ma:
+  - 449.6
+  - 457.3
+- formation: Harding
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Colorado
+  interval: Caradoc
+  occurrences: 1
+  ma:
+  - 449.5
+  - 458.2
+- formation: Harding Sandstone
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Colorado
+  interval: Franklinian
+  occurrences: 1
+  ma:
+  - 449.6
+  - 457.3
+- formation: Bighorn Dolomite
+  group: ''
+  members:
+  - Horseshoe Mountain
+  country: United States
+  regions:
+  - Wyoming
+  interval: Richmondian
+  occurrences: 1
+  ma:
+  - 445.5
+  - 449.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Overview of Eriptychius americanus PF 1795.png
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b4/Overview_of_Eriptychius_americanus_PF_1795.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Overview_of_Eriptychius_americanus_PF_1795.png
+  artist: Richard P. Dearden, Agnese Lanzetti, Sam Giles, Zerina Johanson, Andy S. Jones, Stephan Lautenschlager, Emma Randle
+    & Ivan J. Sansom
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2023-09-20'
+  caption: Overview of Eriptychius americanus PF 1795
+  width: 1418
+  height: 1510
+  review: unreviewed
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+- kind: literature
+  text: Dearden RP, Lanzetti A, Giles S, Johanson Z, Jones AS, Lautenschlager S, Randle E, Sansom IJ 2023. The oldest three-dimensionally
+    preserved vertebrate neurocranium. Nature. doi:10.1038/s41586-023-06538-y
+  url: https://doi.org/10.1038/s41586-023-06538-y
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eriptychius (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eriptychius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,68 @@
+name: Balticaspis
+rank: genus
+parent: parameteoraspididae
+incertae_sedis: false
+placement_note: ''
+authority: Lyarskaya 1981
+type_species: Balticaspis latvica
+type_species_note: The only valid species.
+summary: Broad-shielded osteostracan of the Early Devonian to Middle Devonian of Latvia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 399.5
+  last_ma: 387.95
+  early_interval: Early Devonian-Middle Devonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Balticaspis latvica
+  authority: Lyarskaya 1981
+  first_ma: 399.5
+  last_ma: 387.95
+  interval: Early Devonian-Middle Devonian
+  reference: original description
+formations:
+- formation: Rēzekne
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Late Emsian–Eifelian
+  occurrences: 1
+  ma:
+  - 387.95
+  - 399.5
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/vector.svg
+  png: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/raster/512x153.png
+  page: https://www.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416
+  attribution: Ghedoghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hemicyclaspis
+  matched: Cephalaspidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: L. A. Lyarskaya. 1981. Cefalaspidi. The Devonian and Carboniferous of the Baltic
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Balticaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Balticaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

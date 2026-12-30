@@ -1,0 +1,93 @@
+name: Sclerodus
+rank: genus
+parent: tremataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Agassiz 1839
+type_species: Sclerodus pustuliferus
+type_species_note: The only valid species.
+summary: Osteostracan with a long smooth shield of the early Silurian to Early Devonian of the United Kingdom, with one species
+  listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 443.1
+  last_ma: 416.8
+  early_interval: Llandovery-Pridoli
+  late_interval: Lochkovian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Sclerodus pustuliferus
+  authority: (Agassiz 1839)
+  first_ma: 443.1
+  last_ma: 416.8
+  interval: Llandovery-Pridoli–Lochkovian
+  reference: original description
+formations:
+- formation: Upper Ludlow
+  group: ''
+  members: []
+  country: United Kingdom
+  regions:
+  - England
+  interval: Silurian
+  occurrences: 1
+  ma:
+  - 419.62
+  - 443.1
+- formation: Downton Castle
+  group: ''
+  members:
+  - Sandstone
+  country: United Kingdom
+  regions: []
+  interval: Early Lochkovian
+  occurrences: 1
+  ma:
+  - 416.8
+  - 419.62
+- formation: Unnamed unit
+  group: Downton
+  members: []
+  country: United Kingdom
+  regions:
+  - Shropshire
+  interval: Pridoli
+  occurrences: 1
+  ma:
+  - 419.62
+  - 422.7
+- formation: Downton
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma:
+  - 419.62
+  - 422.7
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sclerodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sclerodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

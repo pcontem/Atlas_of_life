@@ -1,0 +1,109 @@
+name: Oniscolepis
+rank: genus
+parent: heterostraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Oniscolepididae.
+authority: Pander 1856
+type_species: ''
+type_species_note: ''
+summary: Heterostracan jawless fish of the late Silurian of Estonia, Russia, Latvia and other countries, with 2 species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 423
+  last_ma: 419.62
+  early_interval: Ludfordian
+  late_interval: Pridoli
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Oniscolepis dentata
+  authority: Pander 1856
+  first_ma: 423
+  last_ma: 419.62
+  interval: Ludfordian–Pridoli
+  reference: ''
+- name: Oniscolepis magnus
+  authority: Pander 1856
+  first_ma: 422.7
+  last_ma: 419.62
+  interval: Pridoli
+  reference: ''
+formations:
+- formation: Ohesaare
+  group: ''
+  members: []
+  country: Estonia
+  regions:
+  - Saare
+  interval: Ohesaare
+  occurrences: 2
+  ma:
+  - 419.62
+  - 421.6
+- formation: Eptarma
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma:
+  - 419.62
+  - 422.7
+- formation: Kuressaare
+  group: ''
+  members: []
+  country: Estonia
+  regions:
+  - Saare
+  interval: Kuressaare
+  occurrences: 1
+  ma:
+  - 422.7
+  - 423.0
+- formation: Kaugatuma
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma:
+  - 419.62
+  - 422.7
+- formation: Jura
+  group: Varmia
+  members:
+  - Kelme
+  country: Lithuania
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma:
+  - 419.62
+  - 422.7
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: D. S. Jordan. 1963. The Genera of Fishes and a Classification of Fishes. Stanford University Press
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oniscolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oniscolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

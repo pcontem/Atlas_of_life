@@ -1,0 +1,80 @@
+name: Meelaidaspis
+rank: genus
+parent: osteostraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Cephalaspidiformes.
+authority: Märss et al. 2014
+type_species: Meelaidaspis gennadii
+type_species_note: The only valid species.
+summary: Osteostracan jawless fish of the Silurian (Wenlock) of Sweden and Estonia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 430.6
+  last_ma: 426.7
+  early_interval: Homerian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Meelaidaspis gennadii
+  authority: Märss et al. 2014
+  first_ma: 430.6
+  last_ma: 426.7
+  interval: Homerian
+  reference: original description
+formations:
+- formation: Halla
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Homerian
+  occurrences: 2
+  ma:
+  - 426.7
+  - 430.6
+- formation: Viita
+  group: Rootsiküla
+  members: []
+  country: Estonia
+  regions:
+  - Saaremaa Island
+  interval: Rootsikula
+  occurrences: 1
+  ma:
+  - 426.7
+  - 428.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/vector.svg
+  png: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/raster/512x153.png
+  page: https://www.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416
+  attribution: Ghedoghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hemicyclaspis
+  matched: Cephalaspidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: T. Märss, O. Afanassieva, and H. Blom. 2014. Biodiversity of the Silurian osteostracans of the East Baltic. Earth
+    and Environmental Science Transactions of the Royal Society of Edinburgh 105(2):73-148
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Meelaidaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Meelaidaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
