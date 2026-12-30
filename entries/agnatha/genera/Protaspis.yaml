@@ -81,16 +81,13 @@ species:
 formations:
 - formation: Beartooth Butte
   group: ''
-  members:
-  - '"Cottonwood Canyon"'
+  members: ['"Cottonwood Canyon"']
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Lochkovian–Emsian
   occurrences: 6
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: beartooth-butte-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -109,8 +106,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: W. L. Bryant. 1933. The Fish Fauna of Beartooth Butte, Wyoming. Proceedings of the American Philosophical Society
-    72(5):285-314
+  text: W. L. Bryant. 1933. The Fish Fauna of Beartooth Butte, Wyoming. Proceedings of the American Philosophical
+    Society 72(5):285-314
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Protaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protaspis
@@ -123,6 +120,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

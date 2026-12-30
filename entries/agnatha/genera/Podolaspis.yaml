@@ -45,28 +45,22 @@ species:
 formations:
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 7
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 6
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Ivanie
   group: Tyver
   members: []
@@ -74,9 +68,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 - formation: Chortkov
   group: ''
   members: []
@@ -84,9 +77,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: chortkov-ukraine
 - formation: Babin Sandstone
   group: Driester
   members: []
@@ -94,20 +86,17 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: babin-sandstone-ukraine
 - formation: Old Red
   group: Dniester
-  members:
-  - Ustechko
+  members: [Ustechko]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -138,10 +127,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: M. Dumbrava and A. Blieck. 2005. Review of the Pteraspidiform heterostracans (Vertebrata, Agnatha) from the Devonian
-    of Podolia, Ukraine, in the Theodor Vascautanu Collection, Bucharest, Romania. Acta Palaeontologica Romanniae 5:163-171
+  text: M. Dumbrava and A. Blieck. 2005. Review of the Pteraspidiform heterostracans (Vertebrata, Agnatha) from
+    the Devonian of Podolia, Ukraine, in the Theodor Vascautanu Collection, Bucharest, Romania. Acta Palaeontologica
+    Romanniae 5:163-171
 - kind: literature
-  text: 'Victor Voichyshyn 2011. The early Devonian Agnathans of Podolia, Ukraine. Palaeontologia Polonica 66: 1–211. doi:10.4202/pp.2011.66_001'
+  text: 'Victor Voichyshyn 2011. The early Devonian Agnathans of Podolia, Ukraine. Palaeontologia Polonica 66: 1–211.
+    doi:10.4202/pp.2011.66_001'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Podolaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Podolaspis
@@ -154,6 +145,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

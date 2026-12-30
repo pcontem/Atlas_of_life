@@ -47,24 +47,20 @@ formations:
   group: Waterhead
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Ludlow
   occurrences: 7
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: slot-burn-united-kingdom
 - formation: Fish Bed
   group: Glenbuck
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Wenlock–Ludlow
   occurrences: 5
-  ma:
-  - 422.7
-  - 432.9
+  ma: [422.7, 432.9]
+  id: fish-bed-united-kingdom
 - formation: Dippal Burn
   group: ''
   members: []
@@ -72,20 +68,17 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 3
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: dippal-burn-united-kingdom
 - formation: Unnamed unit
   group: Delorme
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: delorme-group-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -140,16 +133,16 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. Traquair. 1898. Report on fossil fishes. Summary of Progress of the Geological Survey of the United Kingdom for
-    1897
+  text: R. Traquair. 1898. Report on fossil fishes. Summary of Progress of the Geological Survey of the United Kingdom
+    for 1897
 - kind: literature
-  text: 'Märss, T.; Ritchie, A. 1997. Articulated thelodonts (Agnatha) of Scotland. Transactions of the Royal Society of Edinburgh:
-    Earth Sciences 88(3): 143–195. doi:10.1017/S026359330000691X'
+  text: 'Märss, T.; Ritchie, A. 1997. Articulated thelodonts (Agnatha) of Scotland. Transactions of the Royal Society
+    of Edinburgh: Earth Sciences 88(3): 143–195. doi:10.1017/S026359330000691X'
 - kind: literature
   text: Ferrón 2017. Squamation and ecology of thelodonts. PLOS ONE 12(2). doi:10.1371/journal.pone.0172781
 - kind: literature
-  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns of
-    ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
+  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns
+    of ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lanarkia (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lanarkia
@@ -162,6 +155,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

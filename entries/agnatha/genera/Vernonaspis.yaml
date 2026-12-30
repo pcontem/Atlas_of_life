@@ -89,91 +89,74 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Pridoli–Early Emsian
   occurrences: 4
-  ma:
-  - 399.5
-  - 422.7
+  ma: [399.5, 422.7]
+  id: delorme-canada
 - formation: Shawangunk
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
-  - Pennsylvania
+  regions: [New York, Pennsylvania]
   interval: Silurian
   occurrences: 2
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: shawangunk-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Yukon
+  regions: [Yukon]
   interval: Silurian
   occurrences: 2
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: unnamed-beaver-river-canada
 - formation: Vernon Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Ludlow
   occurrences: 2
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: vernon-shale-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: vernon-shale-united-states
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: cape-phillips-canada
 - formation: Bloomsburg
   group: ''
   members: []
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: bloomsburg-united-states
 - formation: Vernon
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: vernon-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -192,8 +175,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. Flower and R. Smith. 1952. Cyathaspid fishes from the Vernon shale of New York. Bulletin of the Museum of Comparative
-    Zoology at Harvard College 107:353-387
+  text: R. Flower and R. Smith. 1952. Cyathaspid fishes from the Vernon shale of New York. Bulletin of the Museum
+    of Comparative Zoology at Harvard College 107:353-387
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Vernonaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vernonaspis
@@ -206,6 +189,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

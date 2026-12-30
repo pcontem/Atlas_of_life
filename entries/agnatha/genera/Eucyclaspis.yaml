@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Water Canyon
   group: ''
-  members:
-  - Grassy Flat
+  members: [Grassy Flat]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: water-canyon-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -55,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'R. H. Denison. 1970. A revised classificiation of Pteraspididae with description of new forms from Wyoming. Fieldiana:
-    Geology 20:1-41'
+  text: 'R. H. Denison. 1970. A revised classificiation of Pteraspididae with description of new forms from Wyoming.
+    Fieldiana: Geology 20:1-41'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eucyclaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eucyclaspis

@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: Pander 1856
 type_species: ''
 type_species_note: ''
-summary: Heterostracan jawless fish of the late Silurian of Estonia, Russia, Latvia and other countries, with 2 species listed
-  by PBDB.
+summary: Heterostracan jawless fish of the late Silurian of Estonia, Russia, Latvia and other countries, with 2
+  species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -36,13 +36,11 @@ formations:
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Ohesaare
   occurrences: 2
-  ma:
-  - 419.62
-  - 421.6
+  ma: [419.62, 421.6]
+  id: ohesaare-estonia
 - formation: Eptarma
   group: ''
   members: []
@@ -50,20 +48,17 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: eptarma-russia
 - formation: Kuressaare
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Kuressaare
   occurrences: 1
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: kuressaare-estonia
 - formation: Kaugatuma
   group: ''
   members: []
@@ -71,20 +66,17 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: kaugatuma-latvia
 - formation: Jura
   group: Varmia
-  members:
-  - Kelme
+  members: [Kelme]
   country: Lithuania
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: jura-lithuania
 fossil_material:
   holotype: ''
   material: ''

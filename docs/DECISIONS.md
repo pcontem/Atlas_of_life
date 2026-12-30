@@ -1206,3 +1206,5 @@ The owner approved a plan for the three volumes that complete the large groups o
 - **No clade entries for Placodermi and "Ostracoderms"** (owner, 2026-12-30): both are probably series of branches, as with Acanthodii. The names appear in the volume titles only.
 - **Homonyms**: a published replacement name is used when there is one; otherwise the genus waits without an entry (*Euryaspis*, *Palaeomylus*).
 - **Conodonts hang from Vertebrata** with a note on the other proposals (owner, 2026-12-30).
+- **Galeaspids in PBDB** are filed under names such as Eugaleaspidiformes and Polybranchiaspidiformes, not under Galeaspida: a census with the class name alone finds almost none of them.
+- **Census bases that bring other animals**: "Cephalaspida" is also an order of sea slugs in PBDB, and "Agnatha" includes the conodonts.

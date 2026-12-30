@@ -27,15 +27,13 @@ species:
 formations:
 - formation: Pļaviņas
   group: ''
-  members:
-  - Snetnaya Gora
+  members: [Snetnaya Gora]
   country: Russia
   regions: []
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: plavinas-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -54,7 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Karelosteus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Karelosteus

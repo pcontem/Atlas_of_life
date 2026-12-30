@@ -6,8 +6,8 @@ placement_note: ''
 authority: Glinskiy 2017
 type_species: Vladimirolepis proia
 type_species_note: The only valid species.
-summary: Flat broad-bodied psammosteid jawless fish of the Middle Devonian of Estonia and Latvia, with one species listed
-  by PBDB.
+summary: Flat broad-bodied psammosteid jawless fish of the Middle Devonian of Estonia and Latvia, with one species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -28,28 +28,22 @@ species:
 formations:
 - formation: Aruküla
   group: ''
-  members:
-  - Kureküla
-  - Viljandi
+  members: [Kureküla, Viljandi]
   country: Estonia
   regions: []
   interval: Early Givetian
   occurrences: 2
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: arukula-estonia
 - formation: Aruküla
   group: ''
-  members:
-  - Kureküla
-  - Viljandi
+  members: [Kureküla, Viljandi]
   country: Latvia
   regions: []
   interval: Early Givetian
   occurrences: 2
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: arukula-latvia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -57,9 +51,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-tamme-cliff-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -78,8 +71,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: V. Glinskiy. 2017. Phylogenetic relationships of psammosteid heterostracans (Pteraspidiformes), Devonian jawless vertebrates.
-    Biological Communications 62(4):219–243
+  text: V. Glinskiy. 2017. Phylogenetic relationships of psammosteid heterostracans (Pteraspidiformes), Devonian
+    jawless vertebrates. Biological Communications 62(4):219–243
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Vladimirolepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vladimirolepis

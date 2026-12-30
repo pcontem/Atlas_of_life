@@ -65,13 +65,11 @@ formations:
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saaremaa
+  regions: [Saaremaa]
   interval: Paadla
   occurrences: 11
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: himmiste-estonia
 - formation: Halla
   group: ''
   members: []
@@ -79,21 +77,17 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 6
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: halla-sweden
 - formation: Rootsiküla
   group: ''
-  members:
-  - Viita
+  members: [Viita]
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Rootsikula
   occurrences: 3
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: rootsikula-estonia
 - formation: Viita Beds
   group: ''
   members: []
@@ -101,9 +95,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 2
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: viita-beds-estonia
 - formation: Vesiku Beds
   group: ''
   members: []
@@ -111,9 +104,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 2
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: vesiku-beds-estonia
 - formation: Velikoretskaya
   group: ''
   members: []
@@ -121,9 +113,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: velikoretskaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -241,9 +232,9 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: F. Schmidt. 1866. Ueber Thyestes verrucosus Eichwald und Cephalaspis schrenkii Pander, nebst einer Einleitung u¨ber
-    das vorkommen silurischen Fischreste auf der Insel Oesel. Verhandlungen der kaiserlichen russischen mineralogischen Gesellschaft,
-    St. Petersbourg 2:217-250
+  text: F. Schmidt. 1866. Ueber Thyestes verrucosus Eichwald und Cephalaspis schrenkii Pander, nebst einer Einleitung
+    u¨ber das vorkommen silurischen Fischreste auf der Insel Oesel. Verhandlungen der kaiserlichen russischen mineralogischen
+    Gesellschaft, St. Petersbourg 2:217-250
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tremataspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tremataspis
@@ -256,6 +247,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

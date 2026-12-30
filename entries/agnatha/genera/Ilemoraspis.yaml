@@ -32,20 +32,17 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: ilemorovskaya-russia
 - formation: Pridorozhnaya
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Russia
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: pridorozhnaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -64,7 +61,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ilemoraspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ilemoraspis

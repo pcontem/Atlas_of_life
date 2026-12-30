@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saaremaa
+  regions: [Saaremaa]
   interval: Paadla
   occurrences: 2
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: himmiste-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -45,7 +43,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Procephalaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Procephalaspis
@@ -58,6 +57,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

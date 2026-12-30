@@ -50,20 +50,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Delorme
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian–Early Emsian
   occurrences: 3
-  ma:
-  - 399.5
-  - 419.62
+  ma: [399.5, 419.62]
+  id: delorme-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -82,7 +79,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Dinaspidella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinaspidella

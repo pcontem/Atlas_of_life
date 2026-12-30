@@ -26,9 +26,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: vesiku-beds-estonia
 - formation: Sauvere
   group: ''
   members: []
@@ -36,9 +35,8 @@ formations:
   regions: []
   interval: Paadla
   occurrences: 1
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: sauvere-estonia
 - formation: Himmiste
   group: ''
   members: []
@@ -46,9 +44,8 @@ formations:
   regions: []
   interval: Paadla
   occurrences: 1
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: himmiste-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -67,8 +64,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: K. L. Soehn, T. Märss, M. W. Caldwell, and M. V. H. Wilson. 2001. New and biostratigraphically useful thelodonts from
-    the Silurian of the Mackenzie Mountains, Northwest Territories, Canada. Journal of Vertebrate Paleontology 21(4):651-659
+  text: K. L. Soehn, T. Märss, M. W. Caldwell, and M. V. H. Wilson. 2001. New and biostratigraphically useful thelodonts
+    from the Silurian of the Mackenzie Mountains, Northwest Territories, Canada. Journal of Vertebrate Paleontology
+    21(4):651-659
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Saarolepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saarolepis
@@ -81,6 +79,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

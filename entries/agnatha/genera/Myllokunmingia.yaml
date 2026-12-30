@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Atdabanian
   occurrences: 2
-  ma:
-  - 516.0
-  - 521.0
+  ma: [516.0, 521.0]
+  id: yuanshan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -78,16 +76,16 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: D. Shu, H.-L. Luo, S. Conway Morris, X.-L. Zhang, S.-X. Hu, L. Chen, J. Han, M. Zhu, Y. Li, and L.-Z. Chen. 1999.
-    Lower Cambrian vertebrates from south China. Nature 402:42-46
+  text: D. Shu, H.-L. Luo, S. Conway Morris, X.-L. Zhang, S.-X. Hu, L. Chen, J. Han, M. Zhu, Y. Li, and L.-Z. Chen.
+    1999. Lower Cambrian vertebrates from south China. Nature 402:42-46
 - kind: literature
-  text: 'Yang, C.; Li, X.-H.; Zhu, M.; Condon, D. J.; Chen, J. 2018. Geochronological constraint on the Cambrian Chengjiang
-    biota, South China. Journal of the Geological Society 175(4): 659–666. doi:10.1144/jgs2017-103'
+  text: 'Yang, C.; Li, X.-H.; Zhu, M.; Condon, D. J.; Chen, J. 2018. Geochronological constraint on the Cambrian
+    Chengjiang biota, South China. Journal of the Geological Society 175(4): 659–666. doi:10.1144/jgs2017-103'
 - kind: literature
   text: Shu, D-G. 1999. Lower Cambrian vertebrates from south China. Nature 402(6757). doi:10.1038/46965
 - kind: literature
-  text: 'Hou, X.-G.; Aldridge, R. J.; Siveter, D. J.; Feng, X.-H. 2002. New evidence on the anatomy and phylogeny of the earliest
-    vertebrates. Proc Biol Sci 269(1503): 1865–1869. doi:10.1098/rspb.2002.2104'
+  text: 'Hou, X.-G.; Aldridge, R. J.; Siveter, D. J.; Feng, X.-H. 2002. New evidence on the anatomy and phylogeny
+    of the earliest vertebrates. Proc Biol Sci 269(1503): 1865–1869. doi:10.1098/rspb.2002.2104'
 - kind: literature
   text: 'Conway Morris, S. 2006. Darwin''s dilemma: the realities of the Cambrian ''explosion''. Philosophical Transactions
     of the Royal Society B: Biological Sciences 361(1470): 1069–1083. doi:10.1098/rstb.2006.1846'
@@ -103,6 +101,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

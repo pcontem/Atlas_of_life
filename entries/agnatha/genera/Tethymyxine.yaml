@@ -32,9 +32,8 @@ formations:
   regions: []
   interval: Late Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: sannine-limestone-lebanon
 fossil_material:
   holotype: ''
   material: ''
@@ -65,12 +64,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: T. Miyashita, M. I. Coates, R. Farrar, P. Larson, P. L. Manning, R. A. Wogelius, N. P. Edwards, J. Anné, U. Bergmann,
-    A. R. Palmer, and P. J. Currie. 2019. Hagfish from the Cretaceous Tethys Sea and a reconciliation of the morphological–molecular
-    conflict in early vertebrate phylogeny. Proceedings of the National Academy of Science, U.S.A 116(6):2146-2151
+  text: T. Miyashita, M. I. Coates, R. Farrar, P. Larson, P. L. Manning, R. A. Wogelius, N. P. Edwards, J. Anné,
+    U. Bergmann, A. R. Palmer, and P. J. Currie. 2019. Hagfish from the Cretaceous Tethys Sea and a reconciliation
+    of the morphological–molecular conflict in early vertebrate phylogeny. Proceedings of the National Academy of
+    Science, U.S.A 116(6):2146-2151
 - kind: literature
-  text: Campbell Mekarski, Michelle; Pierce, Stephanie E.; Caldwell, Michael W. 2019. Spatiotemporal Distributions of Non-ophidian
-    Ophidiomorphs, With Implications for Their Origin, Radiation, and Extinction. Frontiers in Earth Science 7. doi:10.3389/feart.2019.00245
+  text: Campbell Mekarski, Michelle; Pierce, Stephanie E.; Caldwell, Michael W. 2019. Spatiotemporal Distributions
+    of Non-ophidian Ophidiomorphs, With Implications for Their Origin, Radiation, and Extinction. Frontiers in Earth
+    Science 7. doi:10.3389/feart.2019.00245
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tethymyxine (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tethymyxine
@@ -83,6 +84,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

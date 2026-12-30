@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: snowblind-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. K. Elliot and E. J. Loeffler. 1989. A new agnathan from the lower Devonian of Arctic Canada, and a review of the
-    tessellated heterostracans. Palaeontology 32(4):883-891
+  text: D. K. Elliot and E. J. Loeffler. 1989. A new agnathan from the lower Devonian of Arctic Canada, and a review
+    of the tessellated heterostracans. Palaeontology 32(4):883-891
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aporemaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aporemaspis

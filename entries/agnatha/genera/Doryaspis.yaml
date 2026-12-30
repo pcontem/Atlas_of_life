@@ -39,16 +39,13 @@ species:
 formations:
 - formation: Wood Bay
   group: ''
-  members:
-  - Lykta Faunal Division
-  - Lyktan Faunal Division
+  members: [Lykta Faunal Division, Lyktan Faunal Division]
   country: Svalbard
   regions: []
   interval: Pragian–Emsian
   occurrences: 5
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: wood-bay-svalbard
 - formation: Wood Bay
   group: ''
   members: []
@@ -56,9 +53,8 @@ formations:
   regions: []
   interval: Pragian–Emsian
   occurrences: 3
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: wood-bay-norway
 - formation: Ben Nevis
   group: ''
   members: []
@@ -66,9 +62,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 fossil_material:
   holotype: ''
   material: ''
@@ -213,14 +208,14 @@ sources:
   text: 'Pernègre, Vincent Noel 2002. The Genus Doryaspis White (Heterostraci) from the Lower Devonian of Vestspitsbergen,
     Svalbard. Journal of Vertebrate Paleontology 22(4): 735–746. doi:10.1671/0272-4634(2002)022[0735:TGDWHF]2.0.CO;2'
 - kind: literature
-  text: 'Woodward, A. Smith 1891. I.— The Devonian fish-fauna of Spitzbergen. Annals and Magazine of Natural History 8(43):
-    1–15. doi:10.1080/00222939109460384'
+  text: 'Woodward, A. Smith 1891. I.— The Devonian fish-fauna of Spitzbergen. Annals and Magazine of Natural History
+    8(43): 1–15. doi:10.1080/00222939109460384'
 - kind: literature
-  text: 'Pernègre, Vincent Noël 2005. Description d''une nouvelle espèce et analyse morpho-fonctionnelle du genre Doryaspis
-    White (Heterostraci) du Dévonien du Spitsberg. Geobios 38(2): 257–268. doi:10.1016/j.geobios.2003.10.005'
+  text: 'Pernègre, Vincent Noël 2005. Description d''une nouvelle espèce et analyse morpho-fonctionnelle du genre
+    Doryaspis White (Heterostraci) du Dévonien du Spitsberg. Geobios 38(2): 257–268. doi:10.1016/j.geobios.2003.10.005'
 - kind: literature
-  text: Denison, Robert H.; Denison, Robert H. 1970. Revised classification of Pteraspididae with description of new forms
-    from Wyoming. Field Museum of Natural History. doi:10.5962/bhl.title.3330
+  text: Denison, Robert H.; Denison, Robert H. 1970. Revised classification of Pteraspididae with description of
+    new forms from Wyoming. Field Museum of Natural History. doi:10.5962/bhl.title.3330
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Doryaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Doryaspis
@@ -233,6 +228,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -27,15 +27,13 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Strypa
+  members: [Strypa]
   country: Ukraine
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: dniester-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -54,7 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: V. Voichyshyn. 2011. The Early Devonian armoured agnathans of Podolia, Ukraine. Palaeontologia Polonica 66:1-211
+  text: V. Voichyshyn. 2011. The Early Devonian armoured agnathans of Podolia, Ukraine. Palaeontologia Polonica
+    66:1-211
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Palanasaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palanasaspis

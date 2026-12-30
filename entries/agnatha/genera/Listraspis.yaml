@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Devonian
   occurrences: 1
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: wokkpash-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -54,7 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'R. Denison. 1964. The Cyathaspididae: a family of Silurian and Devonian jawless vertebrates. Fieldiana: Geology 13:309-473'
+  text: 'R. Denison. 1964. The Cyathaspididae: a family of Silurian and Devonian jawless vertebrates. Fieldiana:
+    Geology 13:309-473'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Listraspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Listraspis

@@ -6,7 +6,8 @@ placement_note: ''
 authority: Elliott 1984
 type_species: Ulutitaspis notidana
 type_species_note: The only valid species.
-summary: Early pteraspid jawless fish of the late Silurian to Early Devonian of Canada, with one species listed by PBDB.
+summary: Early pteraspid jawless fish of the late Silurian to Early Devonian of Canada, with one species listed
+  by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -27,29 +28,22 @@ species:
 formations:
 - formation: Peel Sound
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ludlow–Pridoli
   occurrences: 3
-  ma:
-  - 419.62
-  - 426.7
+  ma: [419.62, 426.7]
+  id: peel-sound-canada
 - formation: Somerset Island
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: somerset-island-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -80,8 +74,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. Elliott. 1984. A new subfamily of the Pteraspididae (Agnatha, Heterostraci) from the Upper Silurian and Lower Devonian
-    of Arctic Canada. Palaeontology 27(1):169-197
+  text: D. Elliott. 1984. A new subfamily of the Pteraspididae (Agnatha, Heterostraci) from the Upper Silurian and
+    Lower Devonian of Arctic Canada. Palaeontology 27(1):169-197
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ulutitaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ulutitaspis

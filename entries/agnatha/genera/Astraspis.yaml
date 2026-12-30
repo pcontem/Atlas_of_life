@@ -8,9 +8,7 @@ type_species: Astraspis desiderata
 type_species_note: Wikipedia taxobox, revision 1362798157.
 summary: Late Ordovician armoured jawless fish of North America with star-shaped tubercles.
 size:
-  length_m:
-  - 0.2
-  - 0.2
+  length_m: [0.2, 0.2]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 458.2
@@ -37,47 +35,38 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Franklinian
   occurrences: 11
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: gull-river-canada
 - formation: Harding
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Caradoc
   occurrences: 2
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: harding-united-states
 - formation: Harding Sandstone
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Franklinian
   occurrences: 2
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: harding-sandstone-united-states
 - formation: Bighorn Dolomite
   group: ''
-  members:
-  - Horseshoe Mountain
+  members: [Horseshoe Mountain]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: bighorn-dolomite-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -204,8 +193,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. D. Walcott. 1892. Preliminary notes on the discovery of a vertebrate fauna in Silurian (Ordovician) strata. Geological
-    Society of America Bulletin 3:153-172
+  text: C. D. Walcott. 1892. Preliminary notes on the discovery of a vertebrate fauna in Silurian (Ordovician) strata.
+    Geological Society of America Bulletin 3:153-172
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Astraspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Astraspis
@@ -218,6 +207,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

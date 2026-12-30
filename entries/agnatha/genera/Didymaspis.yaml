@@ -6,8 +6,8 @@ placement_note: ''
 authority: Lankester 1867
 type_species: Didymaspis grindrodi
 type_species_note: The only valid species.
-summary: Small osteostracan related to Kiaeraspis of the late Silurian of the United Kingdom and Russia, with one species
-  listed by PBDB.
+summary: Small osteostracan related to Kiaeraspis of the late Silurian of the United Kingdom and Russia, with one
+  species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: ledbury-united-kingdom
 - formation: Eptarma
   group: ''
   members: []
@@ -44,9 +42,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: eptarma-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -65,7 +62,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Didymaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Didymaspis

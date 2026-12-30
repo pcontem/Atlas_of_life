@@ -27,15 +27,13 @@ species:
 formations:
 - formation: Toraveiskaya
   group: ''
-  members:
-  - Sotchemkyrta
+  members: [Sotchemkyrta]
   country: Russia
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: toraveiskaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -66,7 +64,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: L. Novitskaya. 1972. About phylogenetic relationships of poraspids (Heterostraci). Palaeontological Journal 3:112-120
+  text: L. Novitskaya. 1972. About phylogenetic relationships of poraspids (Heterostraci). Palaeontological Journal
+    3:112-120
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Liliaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Liliaspis

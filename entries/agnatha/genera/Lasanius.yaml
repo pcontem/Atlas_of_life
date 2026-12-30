@@ -2,15 +2,14 @@ name: Lasanius
 rank: genus
 parent: vertebrata
 incertae_sedis: true
-placement_note: An anaspid in older work; Reeves and colleagues (2023) place it near the base of the cyclostome line.
+placement_note: An anaspid in older work; Reeves and colleagues (2023) place it near the base of the cyclostome
+  line.
 authority: Traquair 1898
 type_species: Lasanius armatus
 type_species_note: The only valid species listed by PBDB.
 summary: Small Silurian jawless fish of Scotland with a row of scutes on the back and bony rods behind the head.
 size:
-  length_m:
-  - 0.0133
-  - 0.0745
+  length_m: [0.0133, 0.0745]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 432.9
@@ -31,24 +30,20 @@ formations:
   group: Glenbuck
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Wenlock–Ludlow
   occurrences: 2
-  ma:
-  - 422.7
-  - 432.9
+  ma: [422.7, 432.9]
+  id: fish-bed-united-kingdom
 - formation: Slot Burn
   group: Waterhead
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: slot-burn-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -139,10 +134,11 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: Reeves, Jane C.; Wogelius, Roy A.; Keating, Joseph N.; Sansom, Robert S. 2023. Lasanius, an exceptionally preserved
-    Silurian jawless fish from Scotland. Palaeontology 66(2). doi:10.1111/pala.12643
+  text: Reeves, Jane C.; Wogelius, Roy A.; Keating, Joseph N.; Sansom, Robert S. 2023. Lasanius, an exceptionally
+    preserved Silurian jawless fish from Scotland. Palaeontology 66(2). doi:10.1111/pala.12643
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lasanius (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lasanius
@@ -155,7 +151,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'Sources disagree on validity: GBIF: doubtful.'
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

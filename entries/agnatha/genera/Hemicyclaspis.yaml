@@ -8,9 +8,7 @@ type_species: Hemicyclaspis murchisoni
 type_species_note: The only valid species.
 summary: Late Silurian osteostracan of Britain and Canada without side horns on its shield, a good swimmer.
 size:
-  length_m:
-  - 0.13
-  - 0.13
+  length_m: [0.13, 0.13]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 432.9
@@ -31,58 +29,47 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: ledbury-united-kingdom
 - formation: Cowie
   group: Stonehaven
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: cowie-united-kingdom
 - formation: Temeside Shale
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: temeside-shale-united-kingdom
 - formation: Peel Sound
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: peel-sound-canada
 - formation: Somerset Island
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: somerset-island-canada
 - formation: Downton Castle Sandstone
   group: ''
   members: []
@@ -90,9 +77,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: downton-castle-sandstone-united-kingdom
 - formation: Downton
   group: ''
   members: []
@@ -100,9 +86,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: downton-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -229,7 +214,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hemicyclaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hemicyclaspis
@@ -242,6 +228,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

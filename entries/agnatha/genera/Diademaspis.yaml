@@ -6,8 +6,8 @@ placement_note: ''
 authority: Janvier 1985
 type_species: ''
 type_species_note: ''
-summary: Osteostracan related to Zenaspis of the Early Devonian to Middle Devonian of Ukraine, Svalbard and Canada, with 4
-  species listed by PBDB.
+summary: Osteostracan related to Zenaspis of the Early Devonian to Middle Devonian of Ukraine, Svalbard and Canada,
+  with 4 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -46,50 +46,40 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Old Red
   group: Dniester
-  members:
-  - Ustechko
+  members: [Ustechko]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-ukraine
 - formation: Wood Bay
   group: ''
-  members:
-  - C Kjeldsen division
+  members: [C Kjeldsen division]
   country: Svalbard
   regions: []
   interval: Pragian–Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: wood-bay-svalbard
 - formation: Road River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: road-river-canada
 - formation: Ivanie
   group: Tyver
   members: []
@@ -97,9 +87,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -118,8 +107,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal of Systematic
-    Palaeontology 7(1):95-115
+  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal
+    of Systematic Palaeontology 7(1):95-115
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Diademaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diademaspis

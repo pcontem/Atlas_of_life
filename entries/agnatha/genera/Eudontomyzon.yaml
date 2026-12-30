@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AT, RU, UA]
+  introduced: []
+  records: 99
+  gbif_key: 2421301
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-30: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -166,24 +176,29 @@ sources:
 - kind: literature
   text: D. S. Jordan. 1963. The Genera of Fishes and a Classification of Fishes. Stanford University Press
 - kind: literature
-  text: 'Kottelat, M.; Bogutskaya, N.G.; Freyhof, J. 2005. On the migratory Black Sea Lamprey and the nomenclature of the
-    ludoga, Peipsi and ripus whitefishes (Agnatha: Petromyzontidae; Teleostei: Coregonidae). Zoosystematica Rossica 14(1):
-    181–186. doi:10.31610/zsr/2005.14.1.181'
+  text: 'Kottelat, M.; Bogutskaya, N.G.; Freyhof, J. 2005. On the migratory Black Sea Lamprey and the nomenclature
+    of the ludoga, Peipsi and ripus whitefishes (Agnatha: Petromyzontidae; Teleostei: Coregonidae). Zoosystematica
+    Rossica 14(1): 181–186. doi:10.31610/zsr/2005.14.1.181'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eudontomyzon (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eudontomyzon
 - kind: database
-  text: Catalogue of Life, latest release — Eudontomyzon Regan, 1911 and its accepted living species (downloaded 2026-12-30).
+  text: Catalogue of Life, latest release — Eudontomyzon Regan, 1911 and its accepted living species (downloaded
+    2026-12-30).
   url: https://www.catalogueoflife.org/data/taxon/KVBMW
 - kind: encyclopedia
   text: Wikipedia contributors. “Eudontomyzon”. English Wikipedia, revision 1366675744.
   url: https://en.wikipedia.org/w/index.php?title=Eudontomyzon&oldid=1366675744
+- kind: database
+  text: GBIF.org — occurrence records of Eudontomyzon per country (GBIF occurrence search, downloaded 2026-12-30).
+  url: https://www.gbif.org/species/2421301
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

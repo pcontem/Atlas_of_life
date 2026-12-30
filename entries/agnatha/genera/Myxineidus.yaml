@@ -32,9 +32,8 @@ formations:
   regions: []
   interval: Stephanian B
   occurrences: 1
-  ma:
-  - 300.9
-  - 301.4
+  ma: [300.9, 301.4]
+  id: unnamed-montceau-les-mines-saone-et-loire-france
 fossil_material:
   holotype: ''
   material: ''
@@ -89,8 +88,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: C. Poplin, D. Sotty, and P. Janvier. 2001. Un Myxinoïde (Craniata, Hyperotreti) dans le Konservat-Lagerstätte Carbonifère
-    supérieur d Montceau-les-Mines (Allier, France). C. R. Acad. Sci. Paris Sciences de la Terre et des planetes 332:345-350
+  text: C. Poplin, D. Sotty, and P. Janvier. 2001. Un Myxinoïde (Craniata, Hyperotreti) dans le Konservat-Lagerstätte
+    Carbonifère supérieur d Montceau-les-Mines (Allier, France). C. R. Acad. Sci. Paris Sciences de la Terre et
+    des planetes 332:345-350
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Myxineidus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Myxineidus
@@ -100,6 +100,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

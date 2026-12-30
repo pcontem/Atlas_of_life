@@ -6,8 +6,8 @@ placement_note: ''
 authority: Janvier 1985
 type_species: ''
 type_species_note: ''
-summary: Osteostracan related to Zenaspis of the Early Devonian of Norway, Svalbard, Canada and other countries, with 4 species
-  listed by PBDB.
+summary: Osteostracan related to Zenaspis of the Early Devonian of Norway, Svalbard, Canada and other countries,
+  with 4 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -51,9 +51,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Ben Nevis
   group: ''
   members: []
@@ -61,42 +60,35 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Wood Bay
   group: ''
-  members:
-  - C Kjeldsen division
+  members: [C Kjeldsen division]
   country: Svalbard
   regions: []
   interval: Pragian–Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: wood-bay-svalbard
 - formation: Road River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: road-river-canada
 - formation: Dniester
   group: ''
-  members:
-  - Ustechko
+  members: [Ustechko]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: dniester-ukraine
 fossil_material:
   holotype: ''
   material: ''

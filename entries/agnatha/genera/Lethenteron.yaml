@@ -74,6 +74,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CA, CH, IT, JP, KR, RU, US]
+  introduced: []
+  records: 2128
+  gbif_key: 2421216
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-30: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -154,11 +164,11 @@ sources:
 - kind: literature
   text: D. S. Jordan. 1963. The Genera of Fishes and a Classification of Fishes. Stanford University Press
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: literature
-  text: 'Renaud, C. 2015. Redescription of the Far Eastern brook lamprey ''''Lethenteron reissneri'''' (Dybowski, 1869) (Petromyzontidae).
-    ZooKeys(506): 75–93. doi:10.3897/zookeys.506.9817'
+  text: 'Renaud, C. 2015. Redescription of the Far Eastern brook lamprey ''''Lethenteron reissneri'''' (Dybowski,
+    1869) (Petromyzontidae). ZooKeys(506): 75–93. doi:10.3897/zookeys.506.9817'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lethenteron (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lethenteron
@@ -169,12 +179,16 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Lethenteron”. English Wikipedia, revision 1354835885.
   url: https://en.wikipedia.org/w/index.php?title=Lethenteron&oldid=1354835885
+- kind: database
+  text: GBIF.org — occurrence records of Lethenteron per country (GBIF occurrence search, downloaded 2026-12-30).
+  url: https://www.gbif.org/species/2421216
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

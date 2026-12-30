@@ -6,8 +6,8 @@ placement_note: ''
 authority: ''
 type_species: ''
 type_species_note: ''
-summary: Heterostracan jawless fish of the late Silurian to Early Devonian of Canada and Russia, with 2 species listed by
-  PBDB.
+summary: Heterostracan jawless fish of the late Silurian to Early Devonian of Canada and Russia, with 2 species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -36,13 +36,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: peel-sound-canada
 - formation: Severnaya Zemlya
   group: ''
   members: []
@@ -50,9 +48,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: severnaya-zemlya-russia
 - formation: Pod''emnaya
   group: ''
   members: []
@@ -60,21 +57,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: Somerset Island
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: somerset-island-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -93,7 +86,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Corveolepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Corveolepis

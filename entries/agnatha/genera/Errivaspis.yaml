@@ -41,13 +41,11 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Herefordshire
+  regions: [Herefordshire]
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-sandstone-united-kingdom
 - formation: Chortkiv
   group: ''
   members: []
@@ -55,9 +53,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: chortkiv-ukraine
 - formation: Ivane Suite
   group: ''
   members: []
@@ -65,9 +62,8 @@ formations:
   regions: []
   interval: Lochkovian–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id: ivane-suite-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -122,8 +118,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique et
-    des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
+  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique
+    et des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Errivaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Errivaspis
@@ -136,6 +132,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

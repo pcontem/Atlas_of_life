@@ -35,24 +35,20 @@ formations:
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saaremaa
+  regions: [Saaremaa]
   interval: Paadla
   occurrences: 3
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: himmiste-estonia
 - formation: Kuressaare
   group: ''
-  members:
-  - Tahula
+  members: [Tahula]
   country: Estonia
   regions: []
   interval: Kuressaare
   occurrences: 1
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: kuressaare-estonia
 - formation: Velikoretskaya
   group: ''
   members: []
@@ -60,9 +56,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: velikoretskaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -98,10 +93,11 @@ sources:
 - kind: original
   text: W. Patten. 1931. New Ostracoderms from Oesel. Science 73(1903):671-673
 - kind: literature
-  text: 'Märss, T.; Afanassieva, O.; Blom, H. 2014. Biodiversity of the Silurian osteostracans of the East Baltic. Earth and
-    Environmental Science Transactions of the Royal Society of Edinburgh 105(2): 73–148. doi:10.1017/S1755691014000218'
+  text: 'Märss, T.; Afanassieva, O.; Blom, H. 2014. Biodiversity of the Silurian osteostracans of the East Baltic.
+    Earth and Environmental Science Transactions of the Royal Society of Edinburgh 105(2): 73–148. doi:10.1017/S1755691014000218'
 - kind: literature
-  text: 'Robertson, G. M. 1935. The ostracoderm genus Dartmuthia Patten. American Journal of Science 29(172): 323–335. doi:10.2475/ajs.s5-29.172.323'
+  text: 'Robertson, G. M. 1935. The ostracoderm genus Dartmuthia Patten. American Journal of Science 29(172): 323–335.
+    doi:10.2475/ajs.s5-29.172.323'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Dartmuthia (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dartmuthia
@@ -114,6 +110,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -8,9 +8,7 @@ type_species: Haikouichthys ercaicunensis
 type_species_note: The only valid species.
 summary: Tiny Cambrian fish-like animal of Chengjiang, China, one of the oldest known vertebrates.
 size:
-  length_m:
-  - 0.025
-  - 0.025
+  length_m: [0.025, 0.025]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 521
@@ -31,13 +29,11 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Atdabanian
   occurrences: 2
-  ma:
-  - 516.0
-  - 521.0
+  ma: [516.0, 521.0]
+  id: yuanshan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -68,17 +64,17 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: D. Shu, H.-L. Luo, S. Conway Morris, X.-L. Zhang, S.-X. Hu, L. Chen, J. Han, M. Zhu, Y. Li, and L.-Z. Chen. 1999.
-    Lower Cambrian vertebrates from south China. Nature 402:42-46
+  text: D. Shu, H.-L. Luo, S. Conway Morris, X.-L. Zhang, S.-X. Hu, L. Chen, J. Han, M. Zhu, Y. Li, and L.-Z. Chen.
+    1999. Lower Cambrian vertebrates from south China. Nature 402:42-46
 - kind: literature
-  text: 'Yang, C.; Li, X.-H.; Zhu, M.; Condon, D. J.; Chen, J. 2018. Geochronological constraint on the Cambrian Chengjiang
-    biota, South China. Journal of the Geological Society 175(4): 659–666. doi:10.1144/jgs2017-103'
+  text: 'Yang, C.; Li, X.-H.; Zhu, M.; Condon, D. J.; Chen, J. 2018. Geochronological constraint on the Cambrian
+    Chengjiang biota, South China. Journal of the Geological Society 175(4): 659–666. doi:10.1144/jgs2017-103'
 - kind: literature
   text: Shu, D-G. 1999. Lower Cambrian vertebrates from south China. Nature 402(6757). doi:10.1038/46965
 - kind: literature
-  text: 'Shu, D. G.; Conway Morris, S.; Han, J.; Zhang, Z. F.; Yasui, K.; Janvier, P.; Chen, L.; Zhang, X. L.; Liu, J. N.;
-    Li, Y.; Liu, H. -Q. 2003. Head and backbone of the Early Cambrian vertebrate ''''Haikouichthys''''. Nature 421(6922):
-    526–529. doi:10.1038/nature01264'
+  text: 'Shu, D. G.; Conway Morris, S.; Han, J.; Zhang, Z. F.; Yasui, K.; Janvier, P.; Chen, L.; Zhang, X. L.; Liu,
+    J. N.; Li, Y.; Liu, H. -Q. 2003. Head and backbone of the Early Cambrian vertebrate ''''Haikouichthys''''. Nature
+    421(6922): 526–529. doi:10.1038/nature01264'
 - kind: literature
   text: Shu, Degan 2003. A paleontological perspective of vertebrate origin. Chinese Science Bulletin 48(8). doi:10.1360/03wd0026
 - kind: database
@@ -93,6 +89,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

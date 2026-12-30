@@ -6,8 +6,8 @@ placement_note: ''
 authority: Stensio 1958
 type_species: ''
 type_species_note: ''
-summary: Osteostracan jawless fish of the Early Devonian to Middle Devonian of Ukraine, Norway and Germany, with 4 species
-  listed by PBDB.
+summary: Osteostracan jawless fish of the Early Devonian to Middle Devonian of Ukraine, Norway and Germany, with
+  4 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -46,18 +46,13 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ivano-Frankivsk
-  - Ternopil
+  regions: [Ivano-Frankivsk, Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 5
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Fraenkelryggen
   group: ''
   members: []
@@ -65,9 +60,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Bunte Ebbe
   group: ''
   members: []
@@ -75,20 +69,17 @@ formations:
   regions: []
   interval: Gedinnine
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: bunte-ebbe-germany
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -98,8 +89,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal of Systematic
-    Palaeontology 7(1):95-115
+  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal
+    of Systematic Palaeontology 7(1):95-115
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pattenaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pattenaspis

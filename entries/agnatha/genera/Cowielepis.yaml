@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Cowie
   group: Stonehaven
-  members:
-  - Dictyocaris
+  members: [Dictyocaris]
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Wenlock
   occurrences: 2
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: cowie-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -79,18 +76,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: H. Blom. 2008. A new anapsid fish from the middle Silurian Cowie Harbour fish bed of Stonehaven, Scotland. Journal
-    of Vertebrate Paleontology 28(3):594-600
+  text: H. Blom. 2008. A new anapsid fish from the middle Silurian Cowie Harbour fish bed of Stonehaven, Scotland.
+    Journal of Vertebrate Paleontology 28(3):594-600
 - kind: literature
-  text: 'Wellman, Charles H.; Lopes, Gilda; McKellar, Zoë; Hartley, Adrian 2023. Age of the basal ''Lower Old Red Sandstone''
-    Stonehaven Group of Scotland: The oldest reported air-breathing land animal is Silurian (late Wenlock) in age. Journal
-    of the Geological Society. doi:10.1144/jgs2023-138'
+  text: 'Wellman, Charles H.; Lopes, Gilda; McKellar, Zoë; Hartley, Adrian 2023. Age of the basal ''Lower Old Red
+    Sandstone'' Stonehaven Group of Scotland: The oldest reported air-breathing land animal is Silurian (late Wenlock)
+    in age. Journal of the Geological Society. doi:10.1144/jgs2023-138'
 - kind: literature
-  text: Suarez, Stephanie E.; Brookfield, Michael E.; Catlos, Elizabeth J.; Stöckli, Daniel F. 2017. A U-Pb zircon age constraint
-    on the oldest-recorded air-breathing land animal. PLOS ONE 12(6). doi:10.1371/journal.pone.0179262
+  text: Suarez, Stephanie E.; Brookfield, Michael E.; Catlos, Elizabeth J.; Stöckli, Daniel F. 2017. A U-Pb zircon
+    age constraint on the oldest-recorded air-breathing land animal. PLOS ONE 12(6). doi:10.1371/journal.pone.0179262
 - kind: literature
   text: 'Brookfield, M. E.; Catlos, E. J.; Garza, H. 2024. The oldest ''millipede''-plant association? Age, paleoenvironments
-    and sources of the Silurian lake sediments at Kerrera, Argyll and Bute, Scotland. Historical Biology: 1–13. doi:10.1080/08912963.2024.2367554'
+    and sources of the Silurian lake sediments at Kerrera, Argyll and Bute, Scotland. Historical Biology: 1–13.
+    doi:10.1080/08912963.2024.2367554'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cowielepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cowielepis
@@ -103,6 +101,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

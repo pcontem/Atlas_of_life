@@ -69,38 +69,31 @@ species:
 formations:
 - formation: Xishancun
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Lochkovian
   occurrences: 4
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: xishancun-china
 - formation: Yulungssu
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: yulungssu-china
 - formation: Xitun
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: xitun-china
 - formation: Si Ka
   group: ''
   members: []
@@ -108,9 +101,8 @@ formations:
   regions: []
   interval: Late Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 414.6
+  ma: [413.02, 414.6]
+  id: si-ka-vietnam
 fossil_material:
   holotype: ''
   material: ''
@@ -132,7 +124,8 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in China 2(2):151-169
+  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in
+    China 2(2):151-169
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Polybranchiaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polybranchiaspis
@@ -142,6 +135,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

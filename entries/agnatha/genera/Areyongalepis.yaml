@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - Northern Territory
+  regions: [Northern Territory]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: stokes-siltstone-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -54,11 +52,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: G. C. Young. 2000. Areyongalepis, a replacement name for Areyonga Young 1997 (preoccupied name). Journal of Vertebrate
-    Paleontology 20(3):611-611
+  text: G. C. Young. 2000. Areyongalepis, a replacement name for Areyonga Young 1997 (preoccupied name). Journal
+    of Vertebrate Paleontology 20(3):611-611
 - kind: literature
-  text: 'Young, Gavin C. 1997. Ordovician microvertebrate remains from the Amadeus Basin, central Australia. Journal of Vertebrate
-    Paleontology 17(1): 1–25. doi:10.1080/02724634.1997.10010948'
+  text: 'Young, Gavin C. 1997. Ordovician microvertebrate remains from the Amadeus Basin, central Australia. Journal
+    of Vertebrate Paleontology 17(1): 1–25. doi:10.1080/02724634.1997.10010948'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Areyongalepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Areyongalepis
@@ -71,6 +69,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

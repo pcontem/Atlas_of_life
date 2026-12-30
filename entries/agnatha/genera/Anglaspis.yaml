@@ -68,9 +68,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 4
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Fraenkelryggen
   group: ''
   members: []
@@ -78,9 +77,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Pod''emnaya
   group: ''
   members: []
@@ -88,9 +86,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: Lievin
   group: Lievin
   members: []
@@ -98,20 +95,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lievin-france
 - formation: Snowblind
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: snowblind-canada
 - formation: Psammosteus Limestone
   group: ''
   members: []
@@ -119,20 +113,17 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: psammosteus-limestone-united-kingdom
 - formation: Rivieratoppen
   group: Red Bay
-  members:
-  - Wulffberget
+  members: [Wulffberget]
   country: Svalbard
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rivieratoppen-svalbard
 fossil_material:
   holotype: ''
   material: ''
@@ -192,8 +183,8 @@ images:
   file: Anglaspis heintzi head region.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Anglaspis_heintzi_head_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Anglaspis_heintzi_head_region.jpg
-  artist: Lisa Schnetz, Agnese Lanzetti, Andy S. Jones, Richard P. Dearden, Stephan Lautenschlager, Sam Giles, Zerina Johanson,
-    Ivan J. Sansom
+  artist: Lisa Schnetz, Agnese Lanzetti, Andy S. Jones, Richard P. Dearden, Stephan Lautenschlager, Sam Giles, Zerina
+    Johanson, Ivan J. Sansom
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2025-04-24'
@@ -205,8 +196,8 @@ images:
   file: Anglaspis heintzi reconstruction.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Anglaspis_heintzi_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Anglaspis_heintzi_reconstruction.jpg
-  artist: Lisa Schnetz, Agnese Lanzetti, Andy S. Jones, Richard P. Dearden, Stephan Lautenschlager, Sam Giles, Zerina Johanson,
-    Ivan J. Sansom
+  artist: Lisa Schnetz, Agnese Lanzetti, Andy S. Jones, Richard P. Dearden, Stephan Lautenschlager, Sam Giles, Zerina
+    Johanson, Ivan J. Sansom
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2025-04-24'
@@ -218,8 +209,8 @@ images:
   file: Anglaspis heintzi tail region.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/b/b6/Anglaspis_heintzi_tail_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Anglaspis_heintzi_tail_region.jpg
-  artist: Lisa Schnetz, Agnese Lanzetti, Andy S. Jones, Richard P. Dearden, Stephan Lautenschlager, Sam Giles, Zerina Johanson,
-    Ivan J. Sansom
+  artist: Lisa Schnetz, Agnese Lanzetti, Andy S. Jones, Richard P. Dearden, Stephan Lautenschlager, Sam Giles, Zerina
+    Johanson, Ivan J. Sansom
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2025-04-24'
@@ -250,13 +241,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Watson, David Meredith Seares 1954. A Consideration of Ostracoderms. Phil. Trans. R. Soc. Lond. B 238(652): 1–25.
-    doi:10.1098/rstb.1954.0004'
+  text: 'Watson, David Meredith Seares 1954. A Consideration of Ostracoderms. Phil. Trans. R. Soc. Lond. B 238(652):
+    1–25. doi:10.1098/rstb.1954.0004'
 - kind: literature
   text: 'Ilyes, Robert R.; Ohta, Yoshihide; Guddingsmo, Jonny 1995. The Downtonian and Devonian vertebrates of Spitsbergen.
-    *. New Heterostracans from the Lower Devonian Red Bay Group, northern Spitsbergen. Polar Research 14(1): 33–42. doi:10.3402/polar.v14i1.6649'
+    *. New Heterostracans from the Lower Devonian Red Bay Group, northern Spitsbergen. Polar Research 14(1): 33–42.
+    doi:10.3402/polar.v14i1.6649'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Anglaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anglaspis
@@ -269,6 +262,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
   reviews: []

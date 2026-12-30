@@ -26,9 +26,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: loo-beds-estonia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -36,9 +35,8 @@ formations:
   regions: []
   interval: Ohesaare
   occurrences: 1
-  ma:
-  - 419.62
-  - 421.6
+  ma: [419.62, 421.6]
+  id: ohesaare-estonia
 - formation: Krasnaya Bukhta
   group: ''
   members: []
@@ -46,20 +44,17 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: krasnaya-bukhta-russia
 - formation: Ohesaare
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Ohesaare
   occurrences: 1
-  ma:
-  - 419.62
-  - 421.6
+  ma: [419.62, 421.6]
+  id: ohesaare-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -78,8 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: T. Marss and V. Karatajute-Talimaa. 2002. Ordovician and Lower Silurian thelodonts from Severnaya Zemlya Archipelago
-    (Russia). Geodiversitas 24(2):381-404
+  text: T. Marss and V. Karatajute-Talimaa. 2002. Ordovician and Lower Silurian thelodonts from Severnaya Zemlya
+    Archipelago (Russia). Geodiversitas 24(2):381-404
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Strosipherus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Strosipherus

@@ -8,9 +8,7 @@ type_species: Zenaspis salweyi
 type_species_note: Wikipedia taxobox, revision 1338783621.
 summary: Early Devonian osteostracan of Britain, Ukraine and Spitsbergen with a large domed shield.
 size:
-  length_m:
-  - 0.25
-  - 0.25
+  length_m: [0.25, 0.25]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 419.62
@@ -41,28 +39,22 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 4
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Old Red
   group: Dniester
-  members:
-  - Ustechko
+  members: [Ustechko]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-ukraine
 - formation: Ben Nevis
   group: ''
   members: []
@@ -70,9 +62,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: St Maughans
   group: ''
   members: []
@@ -80,9 +71,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: st-maughans-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -137,8 +127,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal of Systematic
-    Palaeontology 7(1):95-115
+  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal
+    of Systematic Palaeontology 7(1):95-115
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Zenaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zenaspis
@@ -151,6 +141,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Psammosteid jawless fish of the Middle Devonian of Estonia, about as wide as a metre.
 size:
-  length_m:
-  - 1.5
-  - 1.5
+  length_m: [1.5, 1.5]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 393.47
@@ -41,28 +39,22 @@ species:
 formations:
 - formation: Aruküla
   group: ''
-  members:
-  - Kureküla
-  - Viljandi
+  members: [Kureküla, Viljandi]
   country: Latvia
   regions: []
   interval: Early Givetian
   occurrences: 4
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: arukula-latvia
 - formation: Aruküla
   group: ''
-  members:
-  - Kureküla
-  - Viljandi
+  members: [Kureküla, Viljandi]
   country: Estonia
   regions: []
   interval: Early Givetian
   occurrences: 3
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: arukula-estonia
 - formation: Vstrechnaya
   group: ''
   members: []
@@ -70,9 +62,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: vstrechnaya-russia
 - formation: Vatutin
   group: ''
   members: []
@@ -80,9 +71,8 @@ formations:
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: vatutin-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -90,9 +80,8 @@ formations:
   regions: []
   interval: Early Frasnian
   occurrences: 1
-  ma:
-  - 379.0
-  - 382.31
+  ma: [379.0, 382.31]
+  id: unnamed-mikhailovskii-mine-zheleznogorsk-russia
 - formation: Pärnu
   group: ''
   members: []
@@ -100,20 +89,17 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: parnu-estonia
 - formation: Narva
   group: ''
-  members:
-  - Leivu
+  members: [Leivu]
   country: Estonia
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: narva-estonia
 - formation: Adrov
   group: ''
   members: []
@@ -121,20 +107,17 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: adrov-belarus
 - formation: Burtnieki
   group: ''
-  members:
-  - Härma
+  members: [Härma]
   country: Estonia
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: burtnieki-estonia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -142,9 +125,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-haaslava-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -154,19 +136,20 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Mark-Kurik, E; Obruchev, D 1968. ON THE EVOLUTION OF THE PSAMMOSTEIDS (HETEROSTRACI). Eesti NSV Teaduste Akadeemia
-    Toimetised. Keemia. Geoloogia 17(3): 279. doi:10.3176/chem.geol.1968.3.10'
+  text: 'Mark-Kurik, E; Obruchev, D 1968. ON THE EVOLUTION OF THE PSAMMOSTEIDS (HETEROSTRACI). Eesti NSV Teaduste
+    Akadeemia Toimetised. Keemia. Geoloogia 17(3): 279. doi:10.3176/chem.geol.1968.3.10'
 - kind: literature
-  text: 'Dec, Marek 2019. Hydrodynamic performance of psammosteids: new insights from computational fluid dynamics simulations.
-    Acta Palaeontologica Polonica 64. doi:10.4202/app.00623.2019'
+  text: 'Dec, Marek 2019. Hydrodynamic performance of psammosteids: new insights from computational fluid dynamics
+    simulations. Acta Palaeontologica Polonica 64. doi:10.4202/app.00623.2019'
 - kind: literature
-  text: 'Glinskiy, Vadim 2017. Phylogenetic relationships of psammosteid heterostracans (Pteraspidiformes), Devonian jawless
-    vertebrates. Biological Communications 62(4): 219–243. doi:10.21638/11701/spbu03.2017.402'
+  text: 'Glinskiy, Vadim 2017. Phylogenetic relationships of psammosteid heterostracans (Pteraspidiformes), Devonian
+    jawless vertebrates. Biological Communications 62(4): 219–243. doi:10.21638/11701/spbu03.2017.402'
 - kind: literature
-  text: 'Moloshnikov, S. V. 2007. Psammosteiforms (Agnatha, Heterostraci) from the Lower Frasnian of the Mikhailovskii Mine,
-    Kursk Region, Russia. Paleontological Journal 41(5): 558–563. doi:10.1134/s0031030107050115'
+  text: 'Moloshnikov, S. V. 2007. Psammosteiforms (Agnatha, Heterostraci) from the Lower Frasnian of the Mikhailovskii
+    Mine, Kursk Region, Russia. Paleontological Journal 41(5): 558–563. doi:10.1134/s0031030107050115'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tartuosteus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tartuosteus
@@ -179,6 +162,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

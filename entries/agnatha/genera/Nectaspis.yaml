@@ -39,17 +39,13 @@ species:
 formations:
 - formation: Wood Bay
   group: ''
-  members:
-  - Lykta
-  - Lykta Faunal Division
-  - Lyktan Faunal Division
+  members: [Lykta, Lykta Faunal Division, Lyktan Faunal Division]
   country: Svalbard
   regions: []
   interval: Pragian–Emsian
   occurrences: 6
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: wood-bay-svalbard
 - formation: Unnamed unit
   group: ''
   members: []
@@ -57,9 +53,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-mt-rebbingen-mountain-on-the-e-side-of-dickson-va-svalbard
 fossil_material:
   holotype: ''
   material: ''
@@ -71,8 +66,8 @@ images:
   file: Stem-gnathostome cranial processes and branchial arch attachments.webp
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Stem-gnathostome_cranial_processes_and_branchial_arch_attachments.webp/960px-Stem-gnathostome_cranial_processes_and_branchial_arch_attachments.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Stem-gnathostome_cranial_processes_and_branchial_arch_attachments.webp
-  artist: Martin D. Brazeau, Marco Castiello, Amin El Fassi El Fehri, Louis Hamilton, Alexander O. Ivanov, Zerina Johanson
-    & Matt Friedman
+  artist: Martin D. Brazeau, Marco Castiello, Amin El Fassi El Fehri, Louis Hamilton, Alexander O. Ivanov, Zerina
+    Johanson & Matt Friedman
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2023-11-01'
@@ -91,8 +86,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'G. Wängsjö. 1952. Morphologic and systematic studies of the Spitsbergen cephalaspids. The Downtonian and Devonian
-    vertebrates of Spitsbergen: results of Th. Vogt''s expedition 1928 and the English-Norwegian-Swedish expedition 1939 10'
+  text: 'G. Wängsjö. 1952. Morphologic and systematic studies of the Spitsbergen cephalaspids. The Downtonian and
+    Devonian vertebrates of Spitsbergen: results of Th. Vogt''s expedition 1928 and the English-Norwegian-Swedish
+    expedition 1939 10'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nectaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nectaspis

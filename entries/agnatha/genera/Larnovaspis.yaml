@@ -51,29 +51,22 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Strypa
-  - Ustechko
+  members: [Khmeleva, Strypa, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 6
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 4
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 - formation: Chortkiv
   group: ''
   members: []
@@ -81,9 +74,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: chortkiv-ukraine
 - formation: Unnamed unit
   group: ''
   members: []
@@ -91,9 +83,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: babin-sandstone-ukraine
 - formation: Ivanie
   group: Tyver
   members: []
@@ -101,9 +92,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 - formation: Chortkov
   group: ''
   members: []
@@ -111,20 +101,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: chortkov-ukraine
 - formation: Old Red
   group: Dniester
-  members:
-  - Ustechko
+  members: [Ustechko]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-ukraine
 - formation: Ben Nevis
   group: ''
   members: []
@@ -132,9 +119,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 fossil_material:
   holotype: ''
   material: ''
@@ -153,8 +139,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique et
-    des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
+  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique
+    et des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Larnovaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Larnovaspis

@@ -26,9 +26,8 @@ formations:
   regions: []
   interval: Kuressaare–Ohesaare
   occurrences: 3
-  ma:
-  - 419.62
-  - 423.0
+  ma: [419.62, 423.0]
+  id: [kuressaare-estonia, ohesaare-estonia]
 - formation: Uduvere Beds
   group: ''
   members: []
@@ -36,20 +35,17 @@ formations:
   regions: []
   interval: Paadla
   occurrences: 1
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: uduvere-beds-estonia
 - formation: Ohesaare
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Ohesaare
   occurrences: 1
-  ma:
-  - 419.62
-  - 421.6
+  ma: [419.62, 421.6]
+  id: ohesaare-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -68,7 +64,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Katoporus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Katoporus

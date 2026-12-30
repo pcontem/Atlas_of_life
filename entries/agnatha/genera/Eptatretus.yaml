@@ -362,6 +362,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BR, CA, CL, JP, NZ, TW, US, ZA]
+  introduced: []
+  records: 4154
+  gbif_key: 2498592
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-30: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -418,33 +428,38 @@ sources:
 - kind: literature
   text: D. S. Jordan. 1963. The Genera of Fishes and a Classification of Fishes. Stanford University Press
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: literature
-  text: 'Mincarone, M M; Plachetzki, D; McCord, C L; Winegard, T M; Fernholm, B; Gonzalez, C J; Fudge, D S 2021. Review of
-    the hagfishes (Myxinidae) from the Galapagos Islands, with descriptions of four new species and their phylogenetic relationships.
-    Zoological Journal of the Linnean Society 192(2): 453–474. doi:10.1093/zoolinnean/zlaa178'
+  text: 'Mincarone, M M; Plachetzki, D; McCord, C L; Winegard, T M; Fernholm, B; Gonzalez, C J; Fudge, D S 2021.
+    Review of the hagfishes (Myxinidae) from the Galapagos Islands, with descriptions of four new species and their
+    phylogenetic relationships. Zoological Journal of the Linnean Society 192(2): 453–474. doi:10.1093/zoolinnean/zlaa178'
 - kind: literature
-  text: 'Polanco Fernandez, A. 2014. A New Species of Hagfish (Myxinidae: ''''Eptatretus'''') from the Colombian Caribbean.
-    Copeia 2014(3): 530–533. doi:10.1643/CI-12-147'
+  text: 'Polanco Fernandez, A. 2014. A New Species of Hagfish (Myxinidae: ''''Eptatretus'''') from the Colombian
+    Caribbean. Copeia 2014(3): 530–533. doi:10.1643/CI-12-147'
 - kind: literature
-  text: 'Fernholm, B. 2013. Hagfish phylogeny and taxonomy, with description of the new genus ''''Rubicundus'''' (Craniata,
-    Myxinidae). Journal of Zoological Systematics and Evolutionary Research 51(4): 296–307. doi:10.1111/jzs.12035'
+  text: 'Fernholm, B. 2013. Hagfish phylogeny and taxonomy, with description of the new genus ''''Rubicundus''''
+    (Craniata, Myxinidae). Journal of Zoological Systematics and Evolutionary Research 51(4): 296–307. doi:10.1111/jzs.12035'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eptatretus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eptatretus
 - kind: database
-  text: Catalogue of Life, latest release — Eptatretus Cloquet, 1819 and its accepted living species (downloaded 2026-12-30).
+  text: Catalogue of Life, latest release — Eptatretus Cloquet, 1819 and its accepted living species (downloaded
+    2026-12-30).
   url: https://www.catalogueoflife.org/data/taxon/KV9TY
 - kind: encyclopedia
   text: Wikipedia contributors. “Eptatretus”. English Wikipedia, revision 1386052104.
   url: https://en.wikipedia.org/w/index.php?title=Eptatretus&oldid=1386052104
+- kind: database
+  text: GBIF.org — occurrence records of Eptatretus per country (GBIF occurrence search, downloaded 2026-12-30).
+  url: https://www.gbif.org/species/2498592
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

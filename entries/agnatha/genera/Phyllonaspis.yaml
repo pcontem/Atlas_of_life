@@ -39,29 +39,22 @@ species:
 formations:
 - formation: Lost Burro
   group: ''
-  members:
-  - Lippincott
+  members: [Lippincott]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Emsian
   occurrences: 3
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: lost-burro-united-states
 - formation: Sevy Dolomite
   group: ''
-  members:
-  - Sandy
+  members: [Sandy]
   country: United States
-  regions:
-  - Nevada
-  - Utah
+  regions: [Nevada, Utah]
   interval: Late Emsian
   occurrences: 3
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: sevy-dolomite-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -80,8 +73,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. K. Elliott. 2016. The Boothiaspidinae, a new agnathan subfamily (Heterostraci, Cyathaspididae) from the late Silurian
-    and Early Devonian of the western United States and the Canadian Arctic. Journal of Paleontology 90(6):1212-1224
+  text: D. K. Elliott. 2016. The Boothiaspidinae, a new agnathan subfamily (Heterostraci, Cyathaspididae) from the
+    late Silurian and Early Devonian of the western United States and the Canadian Arctic. Journal of Paleontology
+    90(6):1212-1224
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Phyllonaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phyllonaspis

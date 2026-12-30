@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: xitun-china
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J.-Q. Wang, S.-T. Wang, and M. Zhu. 2009. A new galeaspid agnathan from Lower Devonian of Guangxi, China. Vertebrata
-    PalAsiatica 47(3):234-239
+  text: J.-Q. Wang, S.-T. Wang, and M. Zhu. 2009. A new galeaspid agnathan from Lower Devonian of Guangxi, China.
+    Vertebrata PalAsiatica 47(3):234-239
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Diploholcaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diploholcaspis
@@ -68,6 +66,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

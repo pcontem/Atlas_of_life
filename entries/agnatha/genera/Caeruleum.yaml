@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
+  regions: [Hebei]
   interval: Early Cretaceous
   occurrences: 2
-  ma:
-  - 100.5
-  - 143.1
+  ma: [100.5, 143.1]
+  id: jiufotang-china
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: W. Huang, Z. Ma, L. Fu, and S. Guo. 2024. A new species of lamprey from Cretaceous semisaline environment in China.
-    Historical Biology
+  text: W. Huang, Z. Ma, L. Fu, and S. Guo. 2024. A new species of lamprey from Cretaceous semisaline environment
+    in China. Historical Biology
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Caeruleum (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caeruleum
@@ -68,6 +66,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

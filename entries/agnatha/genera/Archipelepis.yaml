@@ -35,25 +35,20 @@ formations:
   group: Delorme
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
-  - Nunavut
+  regions: [Northwest Territories, Nunavut]
   interval: Llandovery
   occurrences: 4
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: [delorme-group-canada, unnamed-bf1-107-m-baumann-fiord-canada]
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Sheinwoodian
   occurrences: 2
-  ma:
-  - 430.6
-  - 432.9
+  ma: [430.6, 432.9]
+  id: cape-phillips-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -87,13 +82,14 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: K. L. Soehn, T. Märss, M. W. Caldwell, and M. V. H. Wilson. 2001. New and biostratigraphically useful thelodonts from
-    the Silurian of the Mackenzie Mountains, Northwest Territories, Canada. Journal of Vertebrate Paleontology 21(4):651-659
+  text: K. L. Soehn, T. Märss, M. W. Caldwell, and M. V. H. Wilson. 2001. New and biostratigraphically useful thelodonts
+    from the Silurian of the Mackenzie Mountains, Northwest Territories, Canada. Journal of Vertebrate Paleontology
+    21(4):651-659
 - kind: literature
   text: Ferrón 2017. Squamation and ecology of thelodonts. PLOS ONE 12(2). doi:10.1371/journal.pone.0172781
 - kind: literature
-  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns of
-    ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
+  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns
+    of ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Archipelepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archipelepis
@@ -106,6 +102,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

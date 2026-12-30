@@ -33,16 +33,13 @@ species:
 formations:
 - formation: Xishancun
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: xishancun-china
 - formation: Guanshanpo
   group: ''
   members: []
@@ -50,9 +47,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: guanshanpo-china
 - formation: Haikou
   group: ''
   members: []
@@ -60,9 +56,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: haikou-china
 fossil_material:
   holotype: ''
   material: ''
@@ -84,7 +79,8 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in China 2(2):151-169
+  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in
+    China 2(2):151-169
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Dongfangaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dongfangaspis
@@ -94,6 +90,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

@@ -29,24 +29,20 @@ formations:
   group: Delorme
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: delorme-group-canada
 - formation: Road River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: road-river-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -113,8 +109,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: K. L. Soehn and M. V. H. Wilson. 1990. A complete, articulated heterostracan from Wenlockian (Silurian) beds of the
-    Delorme Group, Mackenzie Mountains, Northwest Territories, Canada. Journal of Vertebrate Paleontology 10(4):405-419
+  text: K. L. Soehn and M. V. H. Wilson. 1990. A complete, articulated heterostracan from Wenlockian (Silurian)
+    beds of the Delorme Group, Mackenzie Mountains, Northwest Territories, Canada. Journal of Vertebrate Paleontology
+    10(4):405-419
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Athenaegis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Athenaegis
@@ -124,6 +121,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

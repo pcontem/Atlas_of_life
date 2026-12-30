@@ -8,9 +8,7 @@ type_species: Mesomyzon mengae
 type_species_note: The only valid species.
 summary: Early Cretaceous freshwater lamprey of China, so well preserved that its larvae are known.
 size:
-  length_m:
-  - 0.217
-  - 0.217
+  length_m: [0.217, 0.217]
   note: Greatest known length (cited Wikipedia revision of a related genus).
 age:
   first_ma: 125.77
@@ -31,13 +29,11 @@ formations:
   group: Jehol
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Late Barremian–Early Aptian
   occurrences: 1
-  ma:
-  - 119.57
-  - 125.77
+  ma: [119.57, 125.77]
+  id: yixian-china
 fossil_material:
   holotype: ''
   material: ''
@@ -106,19 +102,19 @@ sources:
 - kind: original
   text: M. Chang, J. Zhang, and D. Miao. 2006. A lamprey from the Cretaceous Jehol biota of China. Nature 441:972-974
 - kind: literature
-  text: 'Wu, Feixiang; Chang, Mee-Mann; Janvier, Philippe 2021. A new look at the Cretaceous Lamprey ''''Mesomyzon'''' Chang,
-    Zhang & Miao, 2006 from the Jehol Biota. Geodiversitas 43(23): 1293–1307. doi:10.5252/geodiversitas2021v43a23'
+  text: 'Wu, Feixiang; Chang, Mee-Mann; Janvier, Philippe 2021. A new look at the Cretaceous Lamprey ''''Mesomyzon''''
+    Chang, Zhang & Miao, 2006 from the Jehol Biota. Geodiversitas 43(23): 1293–1307. doi:10.5252/geodiversitas2021v43a23'
 - kind: literature
   text: 'Wu, Feixiang; Janvier, Philippe; Zhang, Chi 2023. The rise of predation in Jurassic lampreys. Nature Communications
     14(1): 6652. doi:10.1038/s41467-023-42251-0'
 - kind: literature
-  text: 'Miyashita, Tetsuto; Coates, Michael I.; Farrar, Robert; Larson, Peter; Manning, Phillip L.; Wogelius, Roy A.; Edwards,
-    Nicholas P.; Anné, Jennifer; Bergmann, Uwe; Palmer, A. Richard; Currie, Philip J. 2019. Hagfish from the Cretaceous Tethys
-    Sea and a reconciliation of the morphological–molecular conflict in early vertebrate phylogeny. Proceedings of the National
-    Academy of Sciences 116(6): 2146–2151. doi:10.1073/pnas.1814794116'
+  text: 'Miyashita, Tetsuto; Coates, Michael I.; Farrar, Robert; Larson, Peter; Manning, Phillip L.; Wogelius, Roy
+    A.; Edwards, Nicholas P.; Anné, Jennifer; Bergmann, Uwe; Palmer, A. Richard; Currie, Philip J. 2019. Hagfish
+    from the Cretaceous Tethys Sea and a reconciliation of the morphological–molecular conflict in early vertebrate
+    phylogeny. Proceedings of the National Academy of Sciences 116(6): 2146–2151. doi:10.1073/pnas.1814794116'
 - kind: literature
-  text: 'Brownstein, C. D.; Near, T. J. 2022. Phylogenetics and the Cenozoic radiation of lampreys. Current Biology 33(2):
-    397–404.e3. doi:10.1016/j.cub.2022.12.018'
+  text: 'Brownstein, C. D.; Near, T. J. 2022. Phylogenetics and the Cenozoic radiation of lampreys. Current Biology
+    33(2): 397–404.e3. doi:10.1016/j.cub.2022.12.018'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Mesomyzon (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesomyzon
@@ -131,6 +127,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -53,49 +53,38 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian–Early Emsian
   occurrences: 5
-  ma:
-  - 399.5
-  - 419.62
+  ma: [399.5, 419.62]
+  id: delorme-canada
 - formation: Somerset Island
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ludlow–Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 426.7
+  ma: [413.02, 426.7]
+  id: somerset-island-canada
 - formation: Peel Sound
   group: ''
-  members:
-  - 1/2
+  members: [1/2]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: peel-sound-canada
 - formation: Devon Island
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: devon-island-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -114,7 +103,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'R. Denison. 1964. The Cyathaspididae: a family of Silurian and Devonian jawless vertebrates. Fieldiana: Geology 13:309-473'
+  text: 'R. Denison. 1964. The Cyathaspididae: a family of Silurian and Devonian jawless vertebrates. Fieldiana:
+    Geology 13:309-473'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pionaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pionaspis

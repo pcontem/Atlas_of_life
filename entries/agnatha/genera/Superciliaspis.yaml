@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: road-river-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -54,11 +52,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'J. M. Adrain and M. V. H. Wilson. 1994. Early Devonian cephalaspids (Vertebrata: Osteostraci: Cornuata) from the
-    southern MacKenzie Mountains, N.W.T., Canada. Journal of Vertebrate Paleontology 14(3):301-319'
+  text: 'J. M. Adrain and M. V. H. Wilson. 1994. Early Devonian cephalaspids (Vertebrata: Osteostraci: Cornuata)
+    from the southern MacKenzie Mountains, N.W.T., Canada. Journal of Vertebrate Paleontology 14(3):301-319'
 - kind: literature
-  text: 'Jonathan M. Adrain & Mark V. H. Wilson 1994. Early Devonian cephalaspids (Vertebrata: Osteostraci: Cornuata) from
-    the southern Mackenzie Mountains, N.W.T., Canada. Journal of Vertebrate Paleontology 14(3): 301–319. doi:10.1080/02724634.1994.10011561'
+  text: 'Jonathan M. Adrain & Mark V. H. Wilson 1994. Early Devonian cephalaspids (Vertebrata: Osteostraci: Cornuata)
+    from the southern Mackenzie Mountains, N.W.T., Canada. Journal of Vertebrate Paleontology 14(3): 301–319. doi:10.1080/02724634.1994.10011561'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Superciliaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Superciliaspis
@@ -71,6 +69,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

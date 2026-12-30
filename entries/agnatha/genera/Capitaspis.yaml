@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Somerset Island
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: somerset-island-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -55,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. Elliott. 2013. A new cyathaspid (Agnatha, Heterostraci) with an articulated oral cover from the Late Silurian of
-    the Canadian Arctic. Journal of Vertebrate Paleontology 33:29-34
+  text: D. Elliott. 2013. A new cyathaspid (Agnatha, Heterostraci) with an articulated oral cover from the Late
+    Silurian of the Canadian Arctic. Journal of Vertebrate Paleontology 33:29-34
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Capitaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Capitaspis
@@ -69,6 +66,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

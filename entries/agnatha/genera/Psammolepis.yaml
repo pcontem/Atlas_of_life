@@ -65,36 +65,32 @@ formations:
   group: ''
   members: []
   country: Belarus
-  regions:
-  - Brest
-  - Gormel
+  regions: [Brest, Gormel]
   interval: Late Emsian–Givetian
   occurrences: 4
-  ma:
-  - 382.31
-  - 399.5
+  ma: [382.31, 399.5]
+  id:
+  - unnamed-berdyzh1-borehole-230-8-234m-belarus
+  - unnamed-korma-1-borehole-323-6m-belarus
+  - unnamed-pinsk-10-borehole-142-9-146-0m-belarus
 - formation: Gauja
   group: ''
-  members:
-  - ' Lode'
+  members: [' Lode']
   country: Latvia
   regions: []
   interval: Late Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 383.4
+  ma: [382.31, 383.4]
+  id: gauja-latvia
 - formation: Burtnieki
   group: ''
-  members:
-  - Abava
+  members: [Abava]
   country: Estonia
   regions: []
   interval: Late Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 383.4
+  ma: [382.31, 383.4]
+  id: burtnieki-estonia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -102,9 +98,8 @@ formations:
   regions: []
   interval: Eifelian–Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: [unnamed-joksi-muur-estonia, unnamed-tori-porgu-estonia]
 - formation: Lepel
   group: ''
   members: []
@@ -112,9 +107,8 @@ formations:
   regions: []
   interval: Late Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: lepel-belarus
 - formation: Gremyashchij
   group: ''
   members: []
@@ -122,9 +116,8 @@ formations:
   regions: []
   interval: Late Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 383.4
+  ma: [382.31, 383.4]
+  id: gremyashchij-russia
 - formation: Vstrechnaya
   group: ''
   members: []
@@ -132,9 +125,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: vstrechnaya-russia
 - formation: Vatutin
   group: ''
   members: []
@@ -142,9 +134,8 @@ formations:
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: vatutin-russia
 - formation: Pärnu
   group: ''
   members: []
@@ -152,21 +143,17 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: parnu-estonia
 - formation: Tordalen
   group: Mimerdalen
-  members:
-  - Fiskekløfta
+  members: [Fiskekløfta]
   country: Svalbard
-  regions:
-  - Spitsbergen
+  regions: [Spitsbergen]
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: tordalen-svalbard
 - formation: Unnamed unit
   group: ''
   members: []
@@ -174,31 +161,26 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: unnamed-boghole-muckle-burn-united-kingdom
 - formation: Nathorst Fjord
   group: ''
-  members:
-  - Red Siltstone
+  members: [Red Siltstone]
   country: Greenland
   regions: []
   interval: Eifelian–Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: nathorst-fjord-greenland
 - formation: Yam-Tesovo
   group: ''
   members: []
   country: Russia
-  regions:
-  - Leningrad Oblast
+  regions: [Leningrad Oblast]
   interval: Early Frasnian
   occurrences: 1
-  ma:
-  - 379.0
-  - 382.31
+  ma: [379.0, 382.31]
+  id: yam-tesovo-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -315,8 +297,9 @@ sources:
 - kind: original
   text: L. Agassiz. 1843. Recherches Sur Les Poissons Fossiles. Tome I (18me livraison)
 - kind: literature
-  text: 'Johanson Z, Smith M, Kearsley A, Pilecki P, Mark-Kurik E, Howard C 2013. Origins of bone repair in the armour of
-    fossil fish: response to a deep wound by cells depositing dentine instead of dermal bone. Biology letters. doi:10.1098/rsbl.2013.0144'
+  text: 'Johanson Z, Smith M, Kearsley A, Pilecki P, Mark-Kurik E, Howard C 2013. Origins of bone repair in the
+    armour of fossil fish: response to a deep wound by cells depositing dentine instead of dermal bone. Biology
+    letters. doi:10.1098/rsbl.2013.0144'
   url: https://doi.org/10.1098/rsbl.2013.0144
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Psammolepis (downloaded 2026-12-30).
@@ -327,6 +310,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

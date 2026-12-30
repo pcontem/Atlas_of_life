@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Streamlined armoured jawless fish of the Early Devonian with a pointed snout and a spine on the back.
 size:
-  length_m:
-  - 0.27
-  - 0.27
+  length_m: [0.27, 0.27]
   note: Largest specimens (cited Wikipedia revision).
 age:
   first_ma: 419.62
@@ -52,20 +50,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: [babin-sandstone-ukraine, unnamed-crisceatec-podoli-ukraine]
 - formation: Old Red Sandstone
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Herefordshire
+  regions: [Herefordshire]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-sandstone-united-kingdom
 - formation: Bunte Ebbe
   group: ''
   members: []
@@ -73,31 +68,26 @@ formations:
   regions: []
   interval: Gedinnine
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: bunte-ebbe-germany
 - formation: Unnamed unit
   group: Ditton
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lochkovian–Early Devonian
   occurrences: 2
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: ditton-group-united-kingdom
 - formation: St. Maughans
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: st-maughans-united-kingdom
 - formation: Ivane Suite
   group: ''
   members: []
@@ -105,32 +95,26 @@ formations:
   regions: []
   interval: Lochkovian–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id: ivane-suite-ukraine
 - formation: Hunsrück Slate
   group: ''
   members: []
   country: Germany
-  regions:
-  - Gemuenden
+  regions: [Gemuenden]
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: hunsruck-slate-germany
 - formation: Maecuru
   group: ''
-  members:
-  - Lontra
+  members: [Lontra]
   country: Brazil
-  regions:
-  - Para
+  regions: [Para]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: maecuru-brazil
 - formation: Babin Sandstone
   group: Driester
   members: []
@@ -138,9 +122,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: babin-sandstone-ukraine
 - formation: Freshwater West
   group: ''
   members: []
@@ -148,9 +131,8 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: freshwater-west-united-kingdom
 - formation: Bedruthan
   group: ''
   members: []
@@ -158,20 +140,17 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: bedruthan-united-kingdom
 - formation: Scone Sandstone
   group: Arbuthnott-Garvock
-  members:
-  - Sheriffmuir
+  members: [Sheriffmuir]
   country: United Kingdom
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: scone-sandstone-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -310,12 +289,14 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Lankester, E. R. 1870. I.—On a New Cephalaspis Discovered in America, etc. Geological Magazine 7(75): 397–399. doi:10.1017/S0016756800209485'
+  text: 'Lankester, E. R. 1870. I.—On a New Cephalaspis Discovered in America, etc. Geological Magazine 7(75): 397–399.
+    doi:10.1017/S0016756800209485'
 - kind: literature
-  text: 'White, E. I. 1938. New Pteraspids from South Wales. Quarterly Journal of the Geological Society 94(1–4): 85–116.
-    doi:10.1144/GSL.JGS.1938.094.01-04.05'
+  text: 'White, E. I. 1938. New Pteraspids from South Wales. Quarterly Journal of the Geological Society 94(1–4):
+    85–116. doi:10.1144/GSL.JGS.1938.094.01-04.05'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pteraspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pteraspis
@@ -328,6 +309,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

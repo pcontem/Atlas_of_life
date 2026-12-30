@@ -53,25 +53,20 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: xitun-china
 - formation: Xishancun
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: xishancun-china
 fossil_material:
   holotype: ''
   material: ''
@@ -90,9 +85,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'N. Wang. 1997. Restudy of thelodont microfossils from the lower part of the Cuifengshan Group of Qujing, eastern
-
-    Yunnan, China. Vertebrata PalAsiatica 35:1-17'
+  text: |-
+    N. Wang. 1997. Restudy of thelodont microfossils from the lower part of the Cuifengshan Group of Qujing, eastern
+    Yunnan, China. Vertebrata PalAsiatica 35:1-17
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Parathelodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parathelodus

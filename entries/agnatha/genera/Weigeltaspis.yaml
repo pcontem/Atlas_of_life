@@ -39,51 +39,40 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Unnamed unit
   group: Ditton
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ditton-group-united-kingdom
 - formation: Old Red Sandstone
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Herefordshire
+  regions: [Herefordshire]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-sandstone-united-kingdom
 - formation: Peel Sound
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: peel-sound-canada
 - formation: Freshwater West
   group: ''
   members: []
@@ -91,9 +80,8 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: freshwater-west-united-kingdom
 - formation: Psammosteus Limestone
   group: ''
   members: []
@@ -101,9 +89,8 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: psammosteus-limestone-united-kingdom
 - formation: Ivanie
   group: Tyver
   members: []
@@ -111,9 +98,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -135,9 +121,9 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: 'A. R. M. Blieck, V. N. Karatajute-Talimaa, and E. Mark-Kurik. 2002. Upper Silurian and Devonian heterostracan pteraspidomorphs
-    (Vertebrata) from Severnaya Zemlya (Russia): a preliminary report with biogeographical and biostratigraphical implications.
-    Geodiversitas 24(4):805-820'
+  text: 'A. R. M. Blieck, V. N. Karatajute-Talimaa, and E. Mark-Kurik. 2002. Upper Silurian and Devonian heterostracan
+    pteraspidomorphs (Vertebrata) from Severnaya Zemlya (Russia): a preliminary report with biogeographical and
+    biostratigraphical implications. Geodiversitas 24(4):805-820'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Weigeltaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Weigeltaspis
@@ -150,6 +136,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

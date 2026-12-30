@@ -134,20 +134,21 @@ formations:
   regions: []
   interval: Givetian–Frasnian
   occurrences: 4
-  ma:
-  - 372.15
-  - 387.95
+  ma: [372.15, 387.95]
+  id:
+  - unnamed-andoma-hill-russia
+  - unnamed-borzovka-russia
+  - unnamed-luuga-river-outcrops-russia
+  - unnamed-mikhailovskii-mine-zheleznogorsk-russia
 - formation: Yam-Tesovo
   group: ''
   members: []
   country: Russia
-  regions:
-  - Leningrad Oblast
+  regions: [Leningrad Oblast]
   interval: Early Frasnian
   occurrences: 3
-  ma:
-  - 379.0
-  - 382.31
+  ma: [379.0, 382.31]
+  id: yam-tesovo-russia
 - formation: Amata
   group: ''
   members: []
@@ -155,43 +156,37 @@ formations:
   regions: []
   interval: Givetian–Early Frasnian
   occurrences: 2
-  ma:
-  - 379.0
-  - 387.95
+  ma: [379.0, 387.95]
+  id: amata-latvia
 - formation: Burtnieki
   group: ''
-  members:
-  - Abava
-  - Härma
+  members: [Abava, Härma]
   country: Estonia
   regions: []
   interval: Early Givetian–Late Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: burtnieki-estonia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Belarus
-  regions:
-  - Gormel
+  regions: [Gormel]
   interval: Emsian–Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 410.62
+  ma: [382.31, 410.62]
+  id:
+  - unnamed-berdyzh1-borehole-230-8-234m-belarus
+  - unnamed-drazhnya-1-borehole-431-9m-belarus
 - formation: Pļaviņas
   group: ''
-  members:
-  - Snetnaya Gora
+  members: [Snetnaya Gora]
   country: Russia
   regions: []
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: plavinas-russia
 - formation: Gremyashchij
   group: ''
   members: []
@@ -199,9 +194,8 @@ formations:
   regions: []
   interval: Late Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 383.4
+  ma: [382.31, 383.4]
+  id: gremyashchij-russia
 - formation: Matusevich
   group: ''
   members: []
@@ -209,9 +203,8 @@ formations:
   regions: []
   interval: Early Frasnian
   occurrences: 1
-  ma:
-  - 379.0
-  - 382.31
+  ma: [379.0, 382.31]
+  id: matusevich-russia
 - formation: Vavilov
   group: ''
   members: []
@@ -219,9 +212,8 @@ formations:
   regions: []
   interval: Late Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 375.2
+  ma: [372.15, 375.2]
+  id: vavilov-russia
 - formation: Vstrechnaya
   group: ''
   members: []
@@ -229,9 +221,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: vstrechnaya-russia
 - formation: Vatutin
   group: ''
   members: []
@@ -239,9 +230,8 @@ formations:
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: vatutin-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -249,9 +239,8 @@ formations:
   regions: []
   interval: Pennsylvanian
   occurrences: 1
-  ma:
-  - 298.9
-  - 323.4
+  ma: [298.9, 323.4]
+  id: unnamed-kesh-river-banagh-fermanagh-ireland
 - formation: Unnamed unit
   group: ''
   members: []
@@ -259,9 +248,8 @@ formations:
   regions: []
   interval: Pennsylvanian
   occurrences: 1
-  ma:
-  - 298.9
-  - 323.4
+  ma: [298.9, 323.4]
+  id: unnamed-fallaghloon-maghera-united-kingdom
 - formation: Lan'
   group: ''
   members: []
@@ -269,9 +257,8 @@ formations:
   regions: []
   interval: Late Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 383.4
+  ma: [382.31, 383.4]
+  id: lan-belarus
 - formation: Zoologdalen/Andersson Land
   group: ''
   members: []
@@ -279,9 +266,8 @@ formations:
   regions: []
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: zoologdalen-greenland
 - formation: Prilovat´
   group: ''
   members: []
@@ -289,32 +275,26 @@ formations:
   regions: []
   interval: Late Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 375.2
+  ma: [372.15, 375.2]
+  id: prilovat-russia
 - formation: Tordalen
   group: Mimerdalen
-  members:
-  - Fiskekløfta
+  members: [Fiskekløfta]
   country: Svalbard
-  regions:
-  - Spitsbergen
+  regions: [Spitsbergen]
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: tordalen-svalbard
 - formation: Dubniki
   group: ''
   members: []
   country: Russia
-  regions:
-  - Saint Petersburg
+  regions: [Saint Petersburg]
   interval: Middle Frasnian
   occurrences: 1
-  ma:
-  - 375.2
-  - 379.0
+  ma: [375.2, 379.0]
+  id: dubniki-russia
 - formation: Alves Beds
   group: ''
   members: []
@@ -322,9 +302,8 @@ formations:
   regions: []
   interval: Middle Frasnian–Late Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 379.0
+  ma: [372.15, 379.0]
+  id: alves-beds-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
@@ -332,9 +311,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-essi-cliff-estonia
 - formation: Malovisherskaya
   group: ''
   members: []
@@ -342,9 +320,8 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: malovisherskaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -399,9 +376,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'A. R. M. Blieck, V. N. Karatajute-Talimaa, and E. Mark-Kurik. 2002. Upper Silurian and Devonian heterostracan pteraspidomorphs
-    (Vertebrata) from Severnaya Zemlya (Russia): a preliminary report with biogeographical and biostratigraphical implications.
-    Geodiversitas 24(4):805-820'
+  text: 'A. R. M. Blieck, V. N. Karatajute-Talimaa, and E. Mark-Kurik. 2002. Upper Silurian and Devonian heterostracan
+    pteraspidomorphs (Vertebrata) from Severnaya Zemlya (Russia): a preliminary report with biogeographical and
+    biostratigraphical implications. Geodiversitas 24(4):805-820'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Psammosteus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Psammosteus
@@ -411,7 +388,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'The PBDB range is very long: it probably includes old, wide uses of the name; check it against a recent revision.'
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

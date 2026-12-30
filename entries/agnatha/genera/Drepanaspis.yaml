@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Flat, ray-like heterostracan of the Early Devonian Hunsrück Slate of Germany.
 size:
-  length_m:
-  - 0.1
-  - 0.3
+  length_m: [0.1, 0.3]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 413.02
@@ -55,24 +53,20 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Gemuenden
+  regions: [Gemuenden]
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: hunsruck-slate-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Alken
+  regions: [Alken]
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: unnamed-alken-3-nellen-koepfchen-beds-germany-germany
 - formation: Hunsruck Slate
   group: ''
   members: []
@@ -80,20 +74,17 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: hunsruck-slate-germany
 - formation: Wahnbach
   group: ''
   members: []
   country: Germany
-  regions:
-  - North Rhine-Westphalia
+  regions: [North Rhine-Westphalia]
   interval: Siegen
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: wahnbach-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -223,17 +214,17 @@ sources:
   text: C. Schluter. 1887. Uber Panzerfische und legte neue Arten ausdem Rheinisch-Westfalischen Devon vor. Verhandlungendes
     Naturhistorischen Vereines der preussischen Rheinlandeund Westphalens(Naturwi ss. sect.), Sitz 44:120-128
 - kind: literature
-  text: 'Blieck, Alain; Tarrant, Peter R. 2001. Protopteraspis Gosseleti (Vertebrata: Pteraspidomorphi: Heterostraci) from
-    the Lower Devonian of Shropshire, England. Geologica Belgica 44(1): 95–112. doi:10.1111/1475-4983.00171'
+  text: 'Blieck, Alain; Tarrant, Peter R. 2001. Protopteraspis Gosseleti (Vertebrata: Pteraspidomorphi: Heterostraci)
+    from the Lower Devonian of Shropshire, England. Geologica Belgica 44(1): 95–112. doi:10.1111/1475-4983.00171'
 - kind: literature
-  text: 'Romer, Alfred Sherwood; Williams, George C. 1976. The Early Evolution of Fishes. The Quarterly Review of Biology
-    51: 202–240. doi:10.1086/408998'
+  text: 'Romer, Alfred Sherwood; Williams, George C. 1976. The Early Evolution of Fishes. The Quarterly Review of
+    Biology 51: 202–240. doi:10.1086/408998'
 - kind: literature
-  text: 'Traquair, R. H. 1905. XXX.— The Lower Devonian Fishes of Gemünden. Transactions of the Royal Society of Edinburgh
-    40(4): 723–739. doi:10.1017/S0080456800034797'
+  text: 'Traquair, R. H. 1905. XXX.— The Lower Devonian Fishes of Gemünden. Transactions of the Royal Society of
+    Edinburgh 40(4): 723–739. doi:10.1017/S0080456800034797'
 - kind: literature
-  text: Denison, Robert H. 1964. The Cyathaspididae; a family of Silurian and Devonian jawless vertebrates / Robert H. Denison
-    --. Chicago Natural History Museum Press. doi:10.5962/bhl.title.7242
+  text: Denison, Robert H. 1964. The Cyathaspididae; a family of Silurian and Devonian jawless vertebrates / Robert
+    H. Denison --. Chicago Natural History Museum Press. doi:10.5962/bhl.title.7242
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Drepanaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Drepanaspis
@@ -246,6 +237,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

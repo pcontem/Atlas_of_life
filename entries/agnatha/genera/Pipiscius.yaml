@@ -2,7 +2,8 @@ name: Pipiscius
 rank: genus
 parent: vertebrata
 incertae_sedis: true
-placement_note: Compared with lampreys; on the stem of the cyclostomes in the analysis of Miyashita and colleagues (2019).
+placement_note: Compared with lampreys; on the stem of the cyclostomes in the analysis of Miyashita and colleagues
+  (2019).
 authority: Bardack and Richardson 1977
 type_species: Pipiscius zangerli
 type_species_note: The only valid species.
@@ -27,16 +28,13 @@ species:
 formations:
 - formation: Carbondale
   group: Kewanee
-  members:
-  - Francis Creek Shale
+  members: [Francis Creek Shale]
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -70,14 +68,14 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: D. Bardack and E. S. Richardson. 1977. New agnathous fishes from the Pennsylvanian of Illinois / David Bardack --
-    and Eugene S. Richardson, Jr. --.
+  text: D. Bardack and E. S. Richardson. 1977. New agnathous fishes from the Pennsylvanian of Illinois / David Bardack
+    -- and Eugene S. Richardson, Jr. --.
 - kind: literature
-  text: 'Shu, D.; Conway Morris, S.; Zhang, X-L.; Chen, L.; Li, Y.; Han, J. 1999. A pipiscid-like fossil from the Lower Cambrian
-    of south China. Nature 400(6746): 746. doi:10.1038/23445'
+  text: 'Shu, D.; Conway Morris, S.; Zhang, X-L.; Chen, L.; Li, Y.; Han, J. 1999. A pipiscid-like fossil from the
+    Lower Cambrian of south China. Nature 400(6746): 746. doi:10.1038/23445'
 - kind: literature
-  text: 'Gabbott, Sarah E.; Sansom, Robert S.; Purnell, Mark A. 2021. Systematic analysis of exceptionally preserved fossils:
-    correlated patterns of decay and preservation. Palaeontology 64(6): 789–803. doi:10.1111/pala.12571'
+  text: 'Gabbott, Sarah E.; Sansom, Robert S.; Purnell, Mark A. 2021. Systematic analysis of exceptionally preserved
+    fossils: correlated patterns of decay and preservation. Palaeontology 64(6): 789–803. doi:10.1111/pala.12571'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pipiscius (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pipiscius
@@ -90,7 +88,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'Sources disagree on validity: GBIF: doubtful.'
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

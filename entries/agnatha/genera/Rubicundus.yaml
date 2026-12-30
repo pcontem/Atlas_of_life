@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 7562835
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-30: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -64,33 +74,37 @@ sources:
 - kind: original
   text: J. S. Nelson, T. C. Grande, and M. V. H. Wilson. 2016. Fishes of the World
 - kind: literature
-  text: 'Miyashita, Tetsuto; Coates, Michael I.; Farrar, Robert; Larson, Peter; Manning, Phillip L.; Wogelius, Roy A.; Edwards,
-    Nicholas P.; Anné, Jennifer; Bergmann, Uwe; Palmer, A. Richard; Currie, Philip J. 2019. Hagfish from the Cretaceous Tethys
-    Sea and a reconciliation of the morphological–molecular conflict in early vertebrate phylogeny. Proceedings of the National
-    Academy of Sciences 116(6): 2146–2151. doi:10.1073/pnas.1814794116'
+  text: 'Miyashita, Tetsuto; Coates, Michael I.; Farrar, Robert; Larson, Peter; Manning, Phillip L.; Wogelius, Roy
+    A.; Edwards, Nicholas P.; Anné, Jennifer; Bergmann, Uwe; Palmer, A. Richard; Currie, Philip J. 2019. Hagfish
+    from the Cretaceous Tethys Sea and a reconciliation of the morphological–molecular conflict in early vertebrate
+    phylogeny. Proceedings of the National Academy of Sciences 116(6): 2146–2151. doi:10.1073/pnas.1814794116'
 - kind: literature
-  text: 'Brownstein, Chase Doran; Near, Thomas 2024. Colonization of the ocean floor by jawless vertebrates across three mass
-    extinctions. BMC Ecology and Evolution 24(1): 79. doi:10.1186/s12862-024-02253-y'
+  text: 'Brownstein, Chase Doran; Near, Thomas 2024. Colonization of the ocean floor by jawless vertebrates across
+    three mass extinctions. BMC Ecology and Evolution 24(1): 79. doi:10.1186/s12862-024-02253-y'
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rubicundus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rubicundus
 - kind: database
-  text: Catalogue of Life, latest release — Rubicundus Fernholm, Norén, Kullander, Quattrini, Zintzen, Roberts, Mok & Kuo,
-    2013 and its accepted living species (downloaded 2026-12-30).
+  text: Catalogue of Life, latest release — Rubicundus Fernholm, Norén, Kullander, Quattrini, Zintzen, Roberts,
+    Mok & Kuo, 2013 and its accepted living species (downloaded 2026-12-30).
   url: https://www.catalogueoflife.org/data/taxon/KVR8F
 - kind: encyclopedia
   text: Wikipedia contributors. “Rubicundus”. English Wikipedia, revision 1362569030.
   url: https://en.wikipedia.org/w/index.php?title=Rubicundus&oldid=1362569030
+- kind: database
+  text: GBIF.org — occurrence records of Rubicundus per country (GBIF occurrence search, downloaded 2026-12-30).
+  url: https://www.gbif.org/species/7562835
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
-  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Fernholm''); authority; holotype;
-    material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Fernholm''); authority;
+    holotype; material; biology; completeness.'
   reviews: []

@@ -116,9 +116,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 6
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Ben Nevis
   group: ''
   members: []
@@ -126,31 +125,26 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Delorme
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian–Early Emsian
   occurrences: 5
-  ma:
-  - 399.5
-  - 419.62
+  ma: [399.5, 419.62]
+  id: delorme-canada
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 - formation: Pod''emnaya
   group: ''
   members: []
@@ -158,9 +152,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: Ivanie
   group: Tyver
   members: []
@@ -168,34 +161,26 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Peel Sound
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ludlow–Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 426.7
+  ma: [419.62, 426.7]
+  id: peel-sound-canada
 - formation: Lievin
   group: Lievin
   members: []
@@ -203,9 +188,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lievin-france
 - formation: Spokojnaya
   group: ''
   members: []
@@ -213,9 +197,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: spokojnaya-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -223,21 +206,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-crisceatec-podoli-ukraine
 - formation: Lost Burro
   group: ''
-  members:
-  - Lippincott
+  members: [Lippincott]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: lost-burro-united-states
 - formation: Psammosteus Limestone
   group: ''
   members: []
@@ -245,20 +224,17 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: psammosteus-limestone-united-kingdom
 - formation: Old Red Sandstone
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Herefordshire
+  regions: [Herefordshire]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-sandstone-united-kingdom
 - formation: Chortkiv/Ivanie
   group: ''
   members: []
@@ -266,9 +242,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: chortkiv-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -311,11 +286,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. Kiaer. 1932. The Downtonian and Devonian vertebrates of Spitsbergen. IV, Suborder Cyathaspida. Skrifter Om Svalbard
-    Og Ishavet 52:1-26
+  text: J. Kiaer. 1932. The Downtonian and Devonian vertebrates of Spitsbergen. IV, Suborder Cyathaspida. Skrifter
+    Om Svalbard Og Ishavet 52:1-26
 - kind: literature
-  text: 'David K. Elliott & Michael A. Petriello 2011. New poraspids (Agnatha, Heterostraci) from the Early Devonian of the
-    western United States. Journal of Vertebrate Paleontology 31(3): 518–530. doi:10.1080/02724634.2011.557113'
+  text: 'David K. Elliott & Michael A. Petriello 2011. New poraspids (Agnatha, Heterostraci) from the Early Devonian
+    of the western United States. Journal of Vertebrate Paleontology 31(3): 518–530. doi:10.1080/02724634.2011.557113'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Poraspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Poraspis
@@ -328,6 +303,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

@@ -51,17 +51,13 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 9
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Babin Sandstone
   group: Driester
   members: []
@@ -69,9 +65,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: babin-sandstone-ukraine
 - formation: Ivanie
   group: Tyver
   members: []
@@ -79,9 +74,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -100,7 +94,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: V. Voichyshyn. 2011. The Early Devonian armoured agnathans of Podolia, Ukraine. Palaeontologia Polonica 66:1-211
+  text: V. Voichyshyn. 2011. The Early Devonian armoured agnathans of Podolia, Ukraine. Palaeontologia Polonica
+    66:1-211
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Zychaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zychaspis
@@ -113,6 +108,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

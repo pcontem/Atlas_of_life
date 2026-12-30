@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Lost Burro
   group: ''
-  members:
-  - Lippincott
+  members: [Lippincott]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: lost-burro-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -67,20 +64,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. K. Elliott and R. R. Ilyes. 1996. New Early Devonian pteraspidids (Agnatha, Heterostraci) from Death Valley National
-    Monument, southeastern California. Journal of Paleontology 70(1):152-161
+  text: D. K. Elliott and R. R. Ilyes. 1996. New Early Devonian pteraspidids (Agnatha, Heterostraci) from Death
+    Valley National Monument, southeastern California. Journal of Paleontology 70(1):152-161
 - kind: literature
-  text: 'Sanchez-Sanchez, Vicente; Sanisidro, Oscar; Ferrón, Humberto G. 2025. Functional aspects of the headshield processes
-    in ostracoderms. Paleobiology 51(2): 310–322. doi:10.1017/pab.2025.5'
+  text: 'Sanchez-Sanchez, Vicente; Sanisidro, Oscar; Ferrón, Humberto G. 2025. Functional aspects of the headshield
+    processes in ostracoderms. Paleobiology 51(2): 310–322. doi:10.1017/pab.2025.5'
 - kind: literature
-  text: Botella, Héctor; Fariña, Richard A.; Huera-Huarte, Francisco 2024. Delta wing design in earliest nektonic vertebrates.
-    Communications Biology 7(1). doi:10.1038/s42003-024-06837-8
+  text: Botella, Héctor; Fariña, Richard A.; Huera-Huarte, Francisco 2024. Delta wing design in earliest nektonic
+    vertebrates. Communications Biology 7(1). doi:10.1038/s42003-024-06837-8
 - kind: literature
   text: 'Pernègre, Vincent N.; Elliott, David K. 2008. Phylogeny of the Pteraspidiformes (Heterostraci), Silurian–Devonian
     jawless vertebrates. Zoologica Scripta 37(4): 391–403. doi:10.1111/j.1463-6409.2008.00333.x'
 - kind: literature
-  text: 'Randle, Emma; Sansom, Robert S 2017. Phylogenetic relationships of the ''higher heterostracans'' (Heterostraci: Pteraspidiformes
-    and Cyathaspididae), extinct jawless vertebrates. Zoological Journal of the Linnean Society 181(4): 910–926. doi:10.1093/zoolinnean/zlx025'
+  text: 'Randle, Emma; Sansom, Robert S 2017. Phylogenetic relationships of the ''higher heterostracans'' (Heterostraci:
+    Pteraspidiformes and Cyathaspididae), extinct jawless vertebrates. Zoological Journal of the Linnean Society
+    181(4): 910–926. doi:10.1093/zoolinnean/zlx025'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Panamintaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Panamintaspis
@@ -93,6 +91,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

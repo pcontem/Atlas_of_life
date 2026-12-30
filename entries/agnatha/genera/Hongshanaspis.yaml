@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Wuhan
+  regions: [Wuhan]
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: fentou-china
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: Y. Liu, L. Huang, R. Zong, and Y. Gong. 2021. New material of galeaspids from the Silurian Llandovery from Wuhan in
-    South China. Journal of Earth Science 46:3307-3320
+  text: Y. Liu, L. Huang, R. Zong, and Y. Gong. 2021. New material of galeaspids from the Silurian Llandovery from
+    Wuhan in South China. Journal of Earth Science 46:3307-3320
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hongshanaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hongshanaspis

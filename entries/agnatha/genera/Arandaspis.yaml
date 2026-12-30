@@ -8,9 +8,7 @@ type_species: Arandaspis prionotolepis
 type_species_note: Wikipedia taxobox, revision 1393287470.
 summary: One of the oldest vertebrates with bony armour, from the Middle Ordovician of central Australia.
 size:
-  length_m:
-  - 0.12
-  - 0.14
+  length_m: [0.12, 0.14]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 477.1
@@ -31,24 +29,20 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - Northern Territory
+  regions: [Northern Territory]
   interval: Arenig–Llanvirn
   occurrences: 3
-  ma:
-  - 458.2
-  - 477.1
+  ma: [458.2, 477.1]
+  id: stairway-sandstone-australia
 - formation: Rowena
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: rowena-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -127,13 +121,14 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: A. Ritchie and J. Gilbert-Tomlinson. 1977. First Ordovician vertebrates from the Southern Hemisphere. Alcheringa 1:351-368
+  text: A. Ritchie and J. Gilbert-Tomlinson. 1977. First Ordovician vertebrates from the Southern Hemisphere. Alcheringa
+    1:351-368
 - kind: literature
-  text: Hagiwara, Wahei; Sallan, Lauren 2026. Mass extinction triggered the early radiations of jawed vertebrates and their
-    jawless relatives (gnathostomes). Science Advances 12(2). doi:10.1126/sciadv.aeb2297
+  text: Hagiwara, Wahei; Sallan, Lauren 2026. Mass extinction triggered the early radiations of jawed vertebrates
+    and their jawless relatives (gnathostomes). Science Advances 12(2). doi:10.1126/sciadv.aeb2297
 - kind: literature
-  text: 'Pradel, Alan; Sansom, Ivan. J; Gagnier, Pierre-Yves; Cespedes, Ricardo; Janvier, Philippe 2006. The tail of the Ordovician
-    fish ''''Sacabambaspis''''. Biology Letters 3(1): 73–76. doi:10.1098/rsbl.2006.0557'
+  text: 'Pradel, Alan; Sansom, Ivan. J; Gagnier, Pierre-Yves; Cespedes, Ricardo; Janvier, Philippe 2006. The tail
+    of the Ordovician fish ''''Sacabambaspis''''. Biology Letters 3(1): 73–76. doi:10.1098/rsbl.2006.0557'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Arandaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Arandaspis
@@ -146,6 +141,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

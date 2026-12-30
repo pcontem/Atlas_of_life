@@ -92,9 +92,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 4
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: Fraenkelryggen
   group: ''
   members: []
@@ -102,9 +101,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Ben Nevis
   group: ''
   members: []
@@ -112,9 +110,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Aztec Siltstone
   group: ''
   members: []
@@ -122,21 +119,19 @@ formations:
   regions: []
   interval: Emsian–Givetian
   occurrences: 3
-  ma:
-  - 382.31
-  - 410.62
+  ma: [382.31, 410.62]
+  id: aztec-siltstone-antarctica
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - South Australia
-  - Western Australia
+  regions: [South Australia, Western Australia]
   interval: Lochkovian–Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id:
+  - unnamed-munyarai-1-borehole-738-860m-australia
+  - unnamed-wendy-1-core-1-367-368-m-australia
 - formation: Ivanie
   group: Tyver
   members: []
@@ -144,20 +139,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 - formation: Unnamed unit
   group: Upper Downton
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-besom-farm-quarry-shropshire-lower-cornstone-united-kingdom
 - formation: Psammosteus Limestone
   group: ''
   members: []
@@ -165,20 +157,17 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 2
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: psammosteus-limestone-united-kingdom
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 - formation: Chortkiv
   group: ''
   members: []
@@ -186,9 +175,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: chortkiv-ukraine
 - formation: Catavi
   group: ''
   members: []
@@ -196,20 +184,17 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 1
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: catavi-bolivia
 - formation: Dundee Flagstone
   group: Arbuthnott
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: dundee-flagstone-united-kingdom
 - formation: Lievin
   group: Lievin
   members: []
@@ -217,9 +202,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lievin-france
 - formation: Spokojnaya
   group: ''
   members: []
@@ -227,31 +211,26 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: spokojnaya-russia
 - formation: Gneudna
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: gneudna-australia
 - formation: Tandalgoo
   group: ''
   members: []
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Lochkovian–Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: tandalgoo-australia
 - formation: Raglan Marl
   group: ''
   members: []
@@ -259,98 +238,80 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: raglan-marl-united-kingdom
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
+  members: [Khmeleva]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Silverband
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Gedinnine–Early Frasnian
   occurrences: 1
-  ma:
-  - 379.0
-  - 419.62
+  ma: [379.0, 419.62]
+  id: silverband-australia
 - formation: Cravens Peak Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Emsian–Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 410.62
+  ma: [387.95, 410.62]
+  id: cravens-peak-limestone-australia
 - formation: Nogueras
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
+  regions: [Aragon]
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: nogueras-spain
 - formation: Heyuanzhai
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Eifelian–Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: heyuanzhai-china
 - formation: Malutang
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: malutang-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Iran
-  regions:
-  - Esfahan
+  regions: [Esfahan]
   interval: Early Frasnian
   occurrences: 1
-  ma:
-  - 379.0
-  - 382.31
+  ma: [379.0, 382.31]
+  id: unnamed-chahriseh-sample-gi4-iran
 - formation: Corradigbee
   group: Hatchery Creek
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Late Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: corradigbee-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -360,8 +321,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: D. L. Dineley and S. J. Metcalfe. 1999. Chapter 4. Early Devonian fossil fishes sites of the Welsh Borders. Fossil
-    Fishes of Great Britain
+  text: D. L. Dineley and S. J. Metcalfe. 1999. Chapter 4. Early Devonian fossil fishes sites of the Welsh Borders.
+    Fossil Fishes of Great Britain
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Turinia (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Turinia
@@ -371,6 +332,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

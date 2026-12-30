@@ -39,40 +39,31 @@ species:
 formations:
 - formation: Peel Sound
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ludlow–Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 426.7
+  ma: [413.02, 426.7]
+  id: peel-sound-canada
 - formation: Somerset Island
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ludlow–Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 426.7
+  ma: [413.02, 426.7]
+  id: somerset-island-canada
 - formation: Devon Island
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: devon-island-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -91,8 +82,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. S. Broad. 1973. Amphiaspidiformes (Heterostraci) from the Silurian of the Canadian Arctic archipelago. Contributions
-    to Canadian Palaeontology 222:35-43
+  text: D. S. Broad. 1973. Amphiaspidiformes (Heterostraci) from the Silurian of the Canadian Arctic archipelago.
+    Contributions to Canadian Palaeontology 222:35-43
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Boothiaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Boothiaspis

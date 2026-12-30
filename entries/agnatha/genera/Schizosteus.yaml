@@ -6,8 +6,8 @@ placement_note: ''
 authority: Obruchev 1940
 type_species: ''
 type_species_note: ''
-summary: Flat broad-bodied psammosteid jawless fish of the Early Devonian to Middle Devonian of Belarus, Latvia, Estonia and
-  other countries, with 6 species listed by PBDB.
+summary: Flat broad-bodied psammosteid jawless fish of the Early Devonian to Middle Devonian of Belarus, Latvia,
+  Estonia and other countries, with 6 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -60,40 +60,33 @@ formations:
   group: ''
   members: []
   country: Belarus
-  regions:
-  - Brest
-  - Gormel
-  - Vitebsk
+  regions: [Brest, Gormel, Vitebsk]
   interval: Emsian–Givetian
   occurrences: 5
-  ma:
-  - 382.31
-  - 410.62
+  ma: [382.31, 410.62]
+  id:
+  - unnamed-berdyzh1-borehole-230-8-234m-belarus
+  - unnamed-drazhnya-1-borehole-431-9m-belarus
+  - unnamed-murovshchina-1-borehole-belarus
+  - unnamed-pinsk-10-borehole-142-9-146-0m-belarus
 - formation: Narva
   group: ''
-  members:
-  - Kernavė
-  - Leivu
-  - Vadja
+  members: [Kernavė, Leivu, Vadja]
   country: Latvia
   regions: []
   interval: Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: narva-latvia
 - formation: Aruküla
   group: ''
-  members:
-  - Kureküla
-  - Viljandi
+  members: [Kureküla, Viljandi]
   country: Latvia
   regions: []
   interval: Early Givetian
   occurrences: 2
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: arukula-latvia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -101,9 +94,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: [unnamed-gorodenka-rapids-estonia, unnamed-tori-porgu-estonia]
 - formation: Vstrechnaya
   group: ''
   members: []
@@ -111,9 +103,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: vstrechnaya-russia
 - formation: Pärnu
   group: ''
   members: []
@@ -121,31 +112,26 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: parnu-estonia
 - formation: Narva
   group: ''
-  members:
-  - Leivu
+  members: [Leivu]
   country: Estonia
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: narva-estonia
 - formation: Polotsk
   group: ''
-  members:
-  - Stolin
+  members: [Stolin]
   country: Belarus
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: polotsk-belarus
 - formation: Rēzekne
   group: ''
   members: []
@@ -153,9 +139,8 @@ formations:
   regions: []
   interval: Late Emsian–Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 399.5
+  ma: [387.95, 399.5]
+  id: rezekne-latvia
 - formation: Trebotov
   group: ''
   members: []
@@ -163,9 +148,8 @@ formations:
   regions: []
   interval: Late Emsian–Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 399.5
+  ma: [387.95, 399.5]
+  id: trebotov-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -173,20 +157,17 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-luuga-river-outcrops-russia
 - formation: Spring Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Idaho
+  regions: [Idaho]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: spring-mountain-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -205,7 +186,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Schizosteus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Schizosteus

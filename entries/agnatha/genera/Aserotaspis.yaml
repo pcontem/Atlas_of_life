@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian–Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 419.62
+  ma: [399.5, 419.62]
+  id: delorme-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. Dineley and W. Loeffler. 1976. Ostracoderm faunas of the Delorne and associated Siluri-Devonian Formations, North
-    Western Territories, Canada. Special Papers in Palaeontology
+  text: D. Dineley and W. Loeffler. 1976. Ostracoderm faunas of the Delorne and associated Siluri-Devonian Formations,
+    North Western Territories, Canada. Special Papers in Palaeontology
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aserotaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aserotaspis
@@ -68,6 +66,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

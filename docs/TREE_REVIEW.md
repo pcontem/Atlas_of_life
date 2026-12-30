@@ -1746,3 +1746,12 @@ Sources: the Wikipedia revisions cited in the clade entries (with the cladograms
 - **Phyllolepida** is nested in Arthrodira (Dupret and colleagues 2009). PBDB's order Phlyctaeniiformes is not used.
 - **Brachythoraci** > Homostiidae, Buchanosteidae, **Eubrachythoraci** > Coccosteomorphi (Coccosteidae, Panxiosteidae, Incisoscutoidea) and Pachyosteomorphi (Dunkleosteoidea, Aspinothoracidi), after Zhu and colleagues 2016.
 - Against PBDB: *Eastmanosteus*, *Westralichthys* and *Kiangyousteus* in Dunkleosteidae; *Compagopiscis* in Incisoscutoidea; *Protitanichthys* in Coccosteidae; *Goodradigbeeon* in Buchanosteidae; *Brachyosteus* in Selenosteidae; *Tapinosteus* in Aspinothoracidi; *Tiaraspis* in Groenlandaspididae.
+
+## 2026-12-30 — Jawless vertebrates
+Sources: the Wikipedia revisions cited in the clade entries (with the trees of Miyashita and colleagues 2019, Reeves and colleagues 2023, Randle and colleagues 2025, Sansom 2009, Wilson and Märss 2009 and Zhang and colleagues 2026) and PBDB.
+- The node **Ostracoderms** leaves the backbone without a clade entry (a series of branches); its groups hang from Vertebrata: Pteraspidomorphi, Thelodonti, Anaspida, Galeaspida, Pituriaspida, Osteostraci, and Euphaneropidae and Myllokunmingiidae.
+- **Cyclostomi** replaces the node Cyclostomata, a name also used for an order of moss animals. It holds Petromyzontiformes and Myxinidae; Geotria and Mordacia, single genera of their families, stand in Petromyzontiformes.
+- PBDB places Anaspida in Cyclostomata; analyses disagree, so it hangs from Vertebrata, like *Jamoytius* and *Lasanius*.
+- **Heterostraci**: Amphiaspidida beside Cyathaspidiformes (Randle and colleagues 2025). Protopteraspididae is paraphyletic and has no clade. Psammosteids are united in Psammosteidae in the wide sense.
+- **Thelodontiformes** in the wide sense of Wilson and Märss 2009; the orders Loganelliiformes, Phlebolepidiformes and Shieliiformes of PBDB are inside.
+- **Osteostraci**: *Ateleaspis*, *Hirella*, *Hemicyclaspis*, *Cephalaspis* and other genera outside Zenaspidida, Benneviaspidida and Thyestiida stand directly in the group. *Zychaspis* moves out of Scolenaspididae.

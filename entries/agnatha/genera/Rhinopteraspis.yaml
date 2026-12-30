@@ -35,13 +35,11 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Alken
+  regions: [Alken]
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: unnamed-alken-3-nellen-koepfchen-beds-germany-germany
 - formation: Bensberg
   group: ''
   members: []
@@ -49,20 +47,17 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: bensberg-germany
 - formation: Wahnbach
   group: ''
   members: []
   country: Germany
-  regions:
-  - North Rhine-Westphalia
+  regions: [North Rhine-Westphalia]
   interval: Siegen
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: wahnbach-germany
 - formation: Bunte Ebbe
   group: ''
   members: []
@@ -70,9 +65,8 @@ formations:
   regions: []
   interval: Gedinnine
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: bunte-ebbe-germany
 - formation: Freshwater West
   group: ''
   members: []
@@ -80,9 +74,8 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: freshwater-west-united-kingdom
 - formation: Bois d'Ausse
   group: ''
   members: []
@@ -90,9 +83,8 @@ formations:
   regions: []
   interval: Late Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 414.6
+  ma: [413.02, 414.6]
+  id: bois-d-ausse-belgium
 - formation: Odenspiel
   group: ''
   members: []
@@ -100,9 +92,8 @@ formations:
   regions: []
   interval: Pragian–Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: odenspiel-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -217,8 +208,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique et
-    des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
+  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique
+    et des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhinopteraspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhinopteraspis
@@ -231,6 +222,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

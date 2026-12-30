@@ -38,9 +38,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 5
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: halla-sweden
 - formation: Sundvollen
   group: ''
   members: []
@@ -48,9 +47,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: sundvollen-norway
 - formation: Klinteberg
   group: ''
   members: []
@@ -58,9 +56,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: klinteberg-sweden
 - formation: Unnamed unit
   group: ''
   members: []
@@ -68,9 +65,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: unnamed-ringerike-norway
 fossil_material:
   holotype: ''
   material: ''
@@ -137,8 +133,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: J. Kiaer. 1911. Silurian and earliest Devonian birkeniid anaspids from the Northern Hemisphere. Transactions of the
-    Royal Society of Edinburgh Earth Sciences 92(3):263-323
+  text: J. Kiaer. 1911. Silurian and earliest Devonian birkeniid anaspids from the Northern Hemisphere. Transactions
+    of the Royal Society of Edinburgh Earth Sciences 92(3):263-323
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhyncholepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhyncholepis
@@ -151,6 +147,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

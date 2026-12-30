@@ -6,7 +6,8 @@ placement_note: ''
 authority: Stensio 1932
 type_species: ''
 type_species_note: ''
-summary: Flat-shielded osteostracan of the Early Devonian of the United Kingdom and Norway, with 4 species listed by PBDB.
+summary: Flat-shielded osteostracan of the Early Devonian of the United Kingdom and Norway, with 4 species listed
+  by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -45,15 +46,13 @@ species:
 formations:
 - formation: Scone Sandstone
   group: Arbuthnott-Garvock
-  members:
-  - Sheriffmuir
+  members: [Sheriffmuir]
   country: United Kingdom
   regions: []
   interval: Pragian
   occurrences: 2
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: scone-sandstone-united-kingdom
 - formation: Ben Nevis
   group: ''
   members: []
@@ -61,9 +60,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Senni Beds
   group: ''
   members: []
@@ -71,9 +69,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: senni-beds-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
@@ -81,9 +78,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-lever-hill-united-kingdom
 fossil_material:
   holotype: ''
   material: ''

@@ -38,32 +38,26 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 3
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: lower-leintwardine-united-kingdom
 - formation: Himmiste
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saaremaa
+  regions: [Saaremaa]
   interval: Paadla
   occurrences: 2
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: himmiste-estonia
 - formation: Hemse Beds
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: hemse-beds-sweden
 - formation: Viita Beds
   group: ''
   members: []
@@ -71,9 +65,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: viita-beds-estonia
 - formation: Sauvere
   group: ''
   members: []
@@ -81,9 +74,8 @@ formations:
   regions: []
   interval: Paadla
   occurrences: 1
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: sauvere-estonia
 - formation: Sundvollen
   group: ''
   members: []
@@ -91,9 +83,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: sundvollen-norway
 - formation: Kuba
   group: ''
   members: []
@@ -101,9 +92,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: kuba-russia
 - formation: Ust'-Spokojnaya
   group: ''
   members: []
@@ -111,31 +101,26 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: ust-spokojnaya-russia
 - formation: När
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: nar-sweden
 - formation: Petes
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Gorstian
   occurrences: 1
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: petes-sweden
 - formation: Velikoretskaya
   group: ''
   members: []
@@ -143,9 +128,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: velikoretskaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -212,15 +196,16 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
   text: 'Wilson, Mark V. H.; Märss, Tiiu 2012. Anatomy of the Silurian thelodont ''''Phlebolepis'''' elegans ''''Pander''''.
     Estonian Journal of Earth Sciences 61(4): 261–276. doi:10.3176/earth.2012.4.06'
 - kind: literature
   text: Ferrón 2017. Squamation and ecology of thelodonts. PLOS ONE 12(2). doi:10.1371/journal.pone.0172781
 - kind: literature
-  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns of
-    ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
+  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns
+    of ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Phlebolepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phlebolepis
@@ -233,6 +218,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

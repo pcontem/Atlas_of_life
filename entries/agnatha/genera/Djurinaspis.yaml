@@ -33,16 +33,13 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
+  members: [Khmeleva]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Ivanie
   group: Tyver
   members: []
@@ -50,20 +47,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -82,13 +76,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: L. Novitskaya. 1983. Morphology of Fossil Agnathans (Heterostracans and the Problem of Relationship of Jawless and
-    Jawed Vertebrates).
+  text: L. Novitskaya. 1983. Morphology of Fossil Agnathans (Heterostracans and the Problem of Relationship of Jawless
+    and Jawed Vertebrates).
 - kind: literature
   text: 'L. I. Novitskaya 2007. Evolution of generic and species diversity in agnathans (Heterostraci: Orders Cyathaspidiformes,
     Pteraspidiformes). Paleontological Journal 41(3): 268–280. doi:10.1134/S0031030107030069'
 - kind: literature
-  text: 'Victor Voichyshyn 2011. The early Devonian Agnathans of Podolia, Ukraine. Palaeontologia Polonica 66: 1–211. doi:10.4202/pp.2011.66_001'
+  text: 'Victor Voichyshyn 2011. The early Devonian Agnathans of Podolia, Ukraine. Palaeontologia Polonica 66: 1–211.
+    doi:10.4202/pp.2011.66_001'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Djurinaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Djurinaspis
@@ -101,6 +96,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

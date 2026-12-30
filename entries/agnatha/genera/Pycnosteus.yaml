@@ -45,40 +45,31 @@ species:
 formations:
 - formation: Aruküla
   group: ''
-  members:
-  - Kureküla
-  - Viljandi
+  members: [Kureküla, Viljandi]
   country: Latvia
   regions: []
   interval: Early Givetian
   occurrences: 3
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: arukula-latvia
 - formation: Aruküla
   group: ''
-  members:
-  - Kureküla
-  - Viljandi
+  members: [Kureküla, Viljandi]
   country: Estonia
   regions: []
   interval: Early Givetian
   occurrences: 2
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: arukula-estonia
 - formation: Gorodok
   group: ''
-  members:
-  - '2'
-  - '3'
+  members: ['2', '3']
   country: Belarus
   regions: []
   interval: Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: gorodok-belarus
 - formation: Unnamed unit
   group: ''
   members: []
@@ -86,21 +77,19 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-tamme-cliff-estonia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Belarus
-  regions:
-  - Brest
-  - Gormel
+  regions: [Brest, Gormel]
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id:
+  - unnamed-berdyzh1-borehole-230-8-234m-belarus
+  - unnamed-pinsk-10-borehole-142-9-146-0m-belarus
 - formation: Vstrechnaya
   group: ''
   members: []
@@ -108,42 +97,35 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: vstrechnaya-russia
 - formation: Narva
   group: ''
-  members:
-  - Leivu
+  members: [Leivu]
   country: Estonia
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: narva-estonia
 - formation: Polotsk
   group: ''
-  members:
-  - Stolin
+  members: [Stolin]
   country: Belarus
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: polotsk-belarus
 - formation: Burtnieki
   group: ''
-  members:
-  - Härma
+  members: [Härma]
   country: Estonia
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: burtnieki-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -174,7 +156,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pycnosteus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pycnosteus
@@ -187,6 +170,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

@@ -6,7 +6,8 @@ placement_note: ''
 authority: Stensiu 1958
 type_species: ''
 type_species_note: ''
-summary: Pteraspid jawless fish of the Early Devonian of Ukraine, the United States and Norway, with 2 species listed by PBDB.
+summary: Pteraspid jawless fish of the Early Devonian of Ukraine, the United States and Norway, with 2 species listed
+  by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,39 +34,31 @@ species:
 formations:
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Holland Quarry Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Lochkovian–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id: holland-quarry-shale-united-states
 - formation: Wood Bay
   group: ''
   members: []
@@ -73,9 +66,8 @@ formations:
   regions: []
   interval: Pragian–Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: wood-bay-norway
 fossil_material:
   holotype: ''
   material: ''
@@ -94,8 +86,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique et
-    des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
+  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique
+    et des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Zascinaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zascinaspis

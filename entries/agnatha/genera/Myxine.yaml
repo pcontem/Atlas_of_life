@@ -176,6 +176,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, CA, GB, 'NO', NZ, PM, SE, US]
+  introduced: []
+  records: 10846
+  gbif_key: 2498655
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-30: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -268,12 +278,12 @@ sources:
 - kind: literature
   text: D. S. Jordan. 1963. The Genera of Fishes and a Classification of Fishes. Stanford University Press
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: literature
-  text: 'Mincarone, M M; Plachetzki, D; McCord, C L; Winegard, T M; Fernholm, B; Gonzalez, C J; Fudge, D S 2021. Review of
-    the hagfishes (Myxinidae) from the Galapagos Islands, with descriptions of four new species and their phylogenetic relationships.
-    Zoological Journal of the Linnean Society 192(2): 453–474. doi:10.1093/zoolinnean/zlaa178'
+  text: 'Mincarone, M M; Plachetzki, D; McCord, C L; Winegard, T M; Fernholm, B; Gonzalez, C J; Fudge, D S 2021.
+    Review of the hagfishes (Myxinidae) from the Galapagos Islands, with descriptions of four new species and their
+    phylogenetic relationships. Zoological Journal of the Linnean Society 192(2): 453–474. doi:10.1093/zoolinnean/zlaa178'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Myxine (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Myxine
@@ -283,12 +293,16 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Myxine”. English Wikipedia, revision 1386057371.
   url: https://en.wikipedia.org/w/index.php?title=Myxine&oldid=1386057371
+- kind: database
+  text: GBIF.org — occurrence records of Myxine per country (GBIF occurrence search, downloaded 2026-12-30).
+  url: https://www.gbif.org/species/2498655
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -107,13 +107,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Ludlow–Early Emsian
   occurrences: 11
-  ma:
-  - 399.5
-  - 426.7
+  ma: [399.5, 426.7]
+  id: delorme-canada
 - formation: Fraenkelryggen
   group: ''
   members: []
@@ -121,68 +119,53 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Peel Sound
   group: ''
-  members:
-  - 1/2
-  - Lower
+  members: [1/2, Lower]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ludlow–Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 426.7
+  ma: [413.02, 426.7]
+  id: peel-sound-canada
 - formation: Somerset Island
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ludlow–Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 426.7
+  ma: [413.02, 426.7]
+  id: somerset-island-canada
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: cape-phillips-canada
 - formation: Knoydart
   group: Arisaig
   members: []
   country: Canada
-  regions:
-  - Nova Scotia
+  regions: [Nova Scotia]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: knoydart-canada
 - formation: Cowie
   group: Stonehaven
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: cowie-united-kingdom
 - formation: Chortkov
   group: ''
   members: []
@@ -190,9 +173,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: chortkov-ukraine
 - formation: Ben Nevis
   group: ''
   members: []
@@ -200,20 +182,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Devon Island
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: devon-island-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -247,8 +226,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: J. Kiaer. 1932. The Downtonian and Devonian vertebrates of Spitsbergen. IV, Suborder Cyathaspida. Skrifter Om Svalbard
-    Og Ishavet 52:1-26
+  text: J. Kiaer. 1932. The Downtonian and Devonian vertebrates of Spitsbergen. IV, Suborder Cyathaspida. Skrifter
+    Om Svalbard Og Ishavet 52:1-26
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Traquairaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Traquairaspis
@@ -261,6 +240,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

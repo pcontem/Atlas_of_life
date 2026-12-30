@@ -44,20 +44,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: Barlow Inlet
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: barlow-inlet-canada
 - formation: Fraenkelryggen
   group: ''
   members: []
@@ -65,20 +62,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Windmill Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Early Devonian
   occurrences: 1
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: windmill-limestone-united-states
 - formation: Ben Nevis
   group: ''
   members: []
@@ -86,32 +80,26 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Somerset Island
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: somerset-island-canada
 - formation: Drake Bay
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: drake-bay-canada
 - formation: Chester Bjerg
   group: ''
   members: []
@@ -119,9 +107,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: chester-bjerg-greenland
 fossil_material:
   holotype: ''
   material: ''
@@ -140,17 +127,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'J. Vieth. 1980. Thelodontier-, Acanthodier-, und Elasmobranchier- Schuppen aus dem Unter-devon der
-
-    Kanadischen Arktis (Agnatha, Pisces). G6ttinger Arbeiten zur Geologie und Palaeontologie 23:1/69'
+  text: |-
+    J. Vieth. 1980. Thelodontier-, Acanthodier-, und Elasmobranchier- Schuppen aus dem Unter-devon der
+    Kanadischen Arktis (Agnatha, Pisces). G6ttinger Arbeiten zur Geologie und Palaeontologie 23:1/69
 - kind: literature
-  text: 'Märss, T. 1999. A New Late Silurian or Early Devonian Thelodont from the Boothia Peninsula, Arctic Canada. Palaeontology
-    42(6): 1079–1099. doi:10.1111/1475-4983.00111'
+  text: 'Märss, T. 1999. A New Late Silurian or Early Devonian Thelodont from the Boothia Peninsula, Arctic Canada.
+    Palaeontology 42(6): 1079–1099. doi:10.1111/1475-4983.00111'
 - kind: literature
   text: Ferrón 2017. Squamation and ecology of thelodonts. PLOS ONE 12(2). doi:10.1371/journal.pone.0172781
 - kind: literature
-  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns of
-    ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
+  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns
+    of ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Canonia (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Canonia
@@ -163,6 +150,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -3,18 +3,38 @@ name: Peel Sound
 rank: formation
 group: ''
 country: Canada
-regions: [Nunavut]
+regions: [Nunavat, Nunavut]
 location:
-  lat: 73.774
-  lng: -98.554
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 73.45
+  lng: -96.998
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 419.62
-  last_ma: 413.02
+  first_ma: 426.7
+  last_ma: 410.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., fluvial-deltaic indet.]
-lithology: [not reported]
-pbdb_collections: ['238034', '238035', '238036', '238128']
+environment:
+- fluvial indet.
+- delta plain
+- fluvial-deltaic indet.
+- alluvial fan
+- terrestrial indet.
+- marine indet.
+lithology: [sandstone, not reported]
+pbdb_collections:
+- '90324'
+- '204935'
+- '237773'
+- '237776'
+- '237777'
+- '237785'
+- '238034'
+- '238035'
+- '238036'
+- '238041'
+- '238128'
+- '238129'
+- '239104'
+- '239407'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -35,48 +35,38 @@ formations:
   group: Mascarene
   members: []
   country: Canada
-  regions:
-  - New Brunswick
+  regions: [New Brunswick]
   interval: Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: cunningham-creek-canada
 - formation: Read Bay
   group: ''
-  members:
-  - A
+  members: [A]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Wenlock–Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 432.9
+  ma: [422.7, 432.9]
+  id: read-bay-canada
 - formation: Downton Castle Sandstone
   group: ''
-  members:
-  - Platyschisma Beds
+  members: [Platyschisma Beds]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: downton-castle-sandstone-united-kingdom
 - formation: Delorme
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: delorme-canada
 - formation: Whitcliffe
   group: ''
   members: []
@@ -84,9 +74,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: whitcliffe-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -129,10 +118,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Märss, Tiiu 2019. Silurian cyathaspidid heterostracans of Northern Eurasia; pp. 113–146. Estonian Journal of Earth
-    Sciences 68(3): 113–146. doi:10.3176/earth.2019.11'
+  text: 'Märss, Tiiu 2019. Silurian cyathaspidid heterostracans of Northern Eurasia; pp. 113–146. Estonian Journal
+    of Earth Sciences 68(3): 113–146. doi:10.3176/earth.2019.11'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cyathaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyathaspis
@@ -145,6 +135,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

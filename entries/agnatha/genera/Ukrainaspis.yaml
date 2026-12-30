@@ -6,8 +6,8 @@ placement_note: ''
 authority: Sansom 2009
 type_species: Ukrainaspis kozlowskii
 type_species_note: The only valid species.
-summary: Osteostracan related to Scolenaspis of the Early Devonian to Middle Devonian of Ukraine, with one species listed
-  by PBDB.
+summary: Osteostracan related to Scolenaspis of the Early Devonian to Middle Devonian of Ukraine, with one species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -28,28 +28,22 @@ species:
 formations:
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Ivane Suite
   group: ''
   members: []
@@ -57,9 +51,8 @@ formations:
   regions: []
   interval: Lochkovian–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id: ivane-suite-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -78,7 +71,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: V. Voichyshyn. 2011. The Early Devonian armoured agnathans of Podolia, Ukraine. Palaeontologia Polonica 66:1-211
+  text: V. Voichyshyn. 2011. The Early Devonian armoured agnathans of Podolia, Ukraine. Palaeontologia Polonica
+    66:1-211
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ukrainaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ukrainaspis

@@ -6,8 +6,8 @@ placement_note: ''
 authority: Denison 1951
 type_species: ''
 type_species_note: ''
-summary: Osteostracan related to Zenaspis of the Early Devonian of Ukraine and the United Kingdom, with 2 species listed by
-  PBDB.
+summary: Osteostracan related to Zenaspis of the Early Devonian of Ukraine and the United Kingdom, with 2 species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -34,17 +34,13 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 7
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Freshwater West
   group: ''
   members: []
@@ -52,9 +48,8 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 2
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: freshwater-west-united-kingdom
 - formation: St. Maughans
   group: Ditton
   members: []
@@ -62,9 +57,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: st-maughans-united-kingdom
 - formation: Ivanie
   group: Tyver
   members: []
@@ -72,20 +66,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 fossil_material:
   holotype: ''
   material: ''

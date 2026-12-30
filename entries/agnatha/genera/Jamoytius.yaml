@@ -27,17 +27,13 @@ species:
 formations:
 - formation: Patrick Burn
   group: Priesthill
-  members:
-  - Jamoytius Horizon
+  members: [Jamoytius Horizon]
   country: United Kingdom
-  regions:
-  - Scotland
-  - South Lanarkshire
+  regions: [Scotland, South Lanarkshire]
   interval: Llandovery–Wenlock
   occurrences: 3
-  ma:
-  - 426.7
-  - 443.1
+  ma: [426.7, 443.1]
+  id: patrick-burn-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -80,10 +76,12 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: Reeves JC, Wogelius RA, Edwards NP, Manning PL, Sansom RS 2026. Early vertebrate biomineralization and eye structure
-    determined by synchrotron X-ray analyses of Silurian jawless fish. Proceedings. Biological sciences. doi:10.1098/rspb.2025.2248
+  text: Reeves JC, Wogelius RA, Edwards NP, Manning PL, Sansom RS 2026. Early vertebrate biomineralization and eye
+    structure determined by synchrotron X-ray analyses of Silurian jawless fish. Proceedings. Biological sciences.
+    doi:10.1098/rspb.2025.2248
   url: https://doi.org/10.1098/rspb.2025.2248
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Jamoytius (downloaded 2026-12-30).
@@ -97,7 +95,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'Sources disagree on validity: GBIF: doubtful.'
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

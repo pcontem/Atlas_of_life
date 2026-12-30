@@ -6,8 +6,8 @@ placement_note: ''
 authority: Robertson 1935
 type_species: Oeselaspis pustulata
 type_species_note: The only valid species.
-summary: Osteostracan with a long smooth shield of the Silurian (Wenlock) to late Silurian of Estonia and Sweden, with one
-  species listed by PBDB.
+summary: Osteostracan with a long smooth shield of the Silurian (Wenlock) to late Silurian of Estonia and Sweden,
+  with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saaremaa
+  regions: [Saaremaa]
   interval: Paadla
   occurrences: 2
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: himmiste-estonia
 - formation: Halla
   group: ''
   members: []
@@ -44,9 +42,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 2
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: halla-sweden
 - formation: Vesiku Beds
   group: ''
   members: []
@@ -54,9 +51,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: vesiku-beds-estonia
 fossil_material:
   holotype: ''
   material: ''

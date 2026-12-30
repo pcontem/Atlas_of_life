@@ -80,9 +80,8 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 18
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: psammosteus-limestone-united-kingdom
 - formation: Fraenkelryggen
   group: ''
   members: []
@@ -90,9 +89,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Ben Nevis
   group: ''
   members: []
@@ -100,20 +98,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Knoydart
   group: Arisaig
   members: []
   country: Canada
-  regions:
-  - Nova Scotia
+  regions: [Nova Scotia]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: knoydart-canada
 - formation: Lievin
   group: Lievin
   members: []
@@ -121,9 +116,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lievin-france
 - formation: Pod''emnaya
   group: ''
   members: []
@@ -131,32 +125,26 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: Drake Bay
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: drake-bay-canada
 - formation: Rivieratoppen
   group: Red Bay
-  members:
-  - Wulffberget
+  members: [Wulffberget]
   country: Svalbard
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rivieratoppen-svalbard
 fossil_material:
   holotype: ''
   material: ''
@@ -199,8 +187,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: M. Leriche. 1924. Les Pteraspis du Devonien de la Belgique. Bulletin de la Société belge de géologie, de paléontologie
-    et d'hydrologie 33:143-159
+  text: M. Leriche. 1924. Les Pteraspis du Devonien de la Belgique. Bulletin de la Société belge de géologie, de
+    paléontologie et d'hydrologie 33:143-159
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Protopteraspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protopteraspis
@@ -213,6 +201,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

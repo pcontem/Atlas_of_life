@@ -8,9 +8,7 @@ type_species: Thelodus parvidens
 type_species_note: Wikipedia taxobox, revision 1371892762.
 summary: Thelodont whose tiny tooth-like scales are common in Silurian rocks of the Northern Hemisphere.
 size:
-  length_m:
-  - 0.05
-  - 0.15
+  length_m: [0.05, 0.15]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 443.1
@@ -121,38 +119,29 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ludfordian–Whitcliffe
   occurrences: 39
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id: whitcliffe-united-kingdom
 - formation: Upper Whitcliffe
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ludfordian
   occurrences: 38
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: upper-whitcliffe-united-kingdom
 - formation: Downton Castle Sandstone
   group: Whitcliffe
-  members:
-  - Ludlow Bone Bed
-  - Platyschisma Beds
-  - Platyschisma Shale
+  members: [Ludlow Bone Bed, Platyschisma Beds, Platyschisma Shale]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pridoli
   occurrences: 33
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: downton-castle-sandstone-united-kingdom
 - formation: Ludlow Bone Bed
   group: ''
   members: []
@@ -160,9 +149,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 32
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: ludlow-bone-bed-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
@@ -170,21 +158,20 @@ formations:
   regions: []
   interval: Jaagarahu–Ohesaare
   occurrences: 13
-  ma:
-  - 419.62
-  - 431.2
+  ma: [419.62, 431.2]
+  id:
+  - kuressaare-estonia
+  - ohesaare-estonia
+  - unnamed-vertebrates-of-j2-stage-in-estonia-estonia
 - formation: Tahula
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Pärnu
-  - Saare
+  regions: [Pärnu, Saare]
   interval: Kuressaare
   occurrences: 9
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: tahula-estonia
 - formation: Pagegiai
   group: ''
   members: []
@@ -192,20 +179,17 @@ formations:
   regions: []
   interval: Ludlow–Kaugetuma
   occurrences: 9
-  ma:
-  - 421.6
-  - 426.7
+  ma: [421.6, 426.7]
+  id: pagegiai-estonia
 - formation: Unnamed unit
   group: Downton
   members: []
   country: United Kingdom
-  regions:
-  - Shropshire
+  regions: [Shropshire]
   interval: Pridoli
   occurrences: 7
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: downton-group-united-kingdom
 - formation: Lower Whitcliffe
   group: ''
   members: []
@@ -213,9 +197,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 7
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: lower-whitcliffe-united-kingdom
 - formation: Elton
   group: ''
   members: []
@@ -223,42 +206,35 @@ formations:
   regions: []
   interval: Gorstian
   occurrences: 7
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: elton-united-kingdom
 - formation: Himmiste
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saaremaa
+  regions: [Saaremaa]
   interval: Paadla
   occurrences: 6
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: himmiste-estonia
 - formation: Causemountain
   group: ''
-  members:
-  - Wallop Hall
+  members: [Wallop Hall]
   country: United Kingdom
   regions: []
   interval: Pridoli
   occurrences: 6
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: causemountain-united-kingdom
 - formation: Kudjape
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Kuressaare
   occurrences: 5
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: kudjape-estonia
 - formation: Vesiku Beds
   group: ''
   members: []
@@ -266,9 +242,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 4
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: vesiku-beds-estonia
 - formation: Ust'-Spokojnaya
   group: ''
   members: []
@@ -276,9 +251,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 4
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: ust-spokojnaya-russia
 - formation: Halla
   group: ''
   members: []
@@ -286,9 +260,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 4
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: halla-sweden
 - formation: Viita Beds
   group: ''
   members: []
@@ -296,9 +269,8 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 3
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: viita-beds-estonia
 - formation: Uduvere Beds
   group: ''
   members: []
@@ -306,9 +278,8 @@ formations:
   regions: []
   interval: Paadla
   occurrences: 3
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: uduvere-beds-estonia
 - formation: Clun Forest
   group: ''
   members: []
@@ -316,9 +287,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 3
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: clun-forest-united-kingdom
 - formation: Upper Bringewood
   group: ''
   members: []
@@ -326,9 +296,8 @@ formations:
   regions: []
   interval: Gorstian
   occurrences: 3
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: upper-bringewood-united-kingdom
 - formation: Leintwardine
   group: ''
   members: []
@@ -336,9 +305,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 3
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: leintwardine-united-kingdom
 - formation: Bringewood
   group: ''
   members: []
@@ -346,9 +314,8 @@ formations:
   regions: []
   interval: Gorstian
   occurrences: 3
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: bringewood-united-kingdom
 - formation: Sauvere
   group: ''
   members: []
@@ -356,9 +323,8 @@ formations:
   regions: []
   interval: Paadla
   occurrences: 2
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: sauvere-estonia
 - formation: Loo Beds
   group: ''
   members: []
@@ -366,9 +332,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: loo-beds-estonia
 - formation: Samojlovich
   group: ''
   members: []
@@ -376,53 +341,44 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 2
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: samojlovich-russia
 - formation: Cunningham Creek
   group: Mascarene
   members: []
   country: Canada
-  regions:
-  - New Brunswick
+  regions: [New Brunswick]
   interval: Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: cunningham-creek-canada
 - formation: Long Quarry
   group: ''
-  members:
-  - Ludlow Bonebed
+  members: [Ludlow Bonebed]
   country: United Kingdom
   regions: []
   interval: Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: long-quarry-united-kingdom
 - formation: Paadla
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saaremaa
+  regions: [Saaremaa]
   interval: Paadla–Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: paadla-estonia
 - formation: Ohesaare
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Ohesaare
   occurrences: 2
-  ma:
-  - 419.62
-  - 421.6
+  ma: [419.62, 421.6]
+  id: ohesaare-estonia
 - formation: Gorsley Limestone
   group: ''
   members: []
@@ -430,9 +386,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 2
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: gorsley-limestone-united-kingdom
 - formation: Upper Bodenham Bone bed
   group: ''
   members: []
@@ -440,9 +395,8 @@ formations:
   regions: []
   interval: Leintwardine–Whitcliffe
   occurrences: 2
-  ma:
-  - 419.62
-  - 421.3
+  ma: [419.62, 421.3]
+  id: upper-bodenham-bone-bed-united-kingdom
 - formation: Sedgley Limestone
   group: ''
   members: []
@@ -450,9 +404,8 @@ formations:
   regions: []
   interval: Leintwardine
   occurrences: 2
-  ma:
-  - 419.62
-  - 421.3
+  ma: [419.62, 421.3]
+  id: sedgley-limestone-united-kingdom
 - formation: Top Ornatella Bone Bed
   group: ''
   members: []
@@ -460,44 +413,35 @@ formations:
   regions: []
   interval: Leintwardine
   occurrences: 2
-  ma:
-  - 419.62
-  - 421.3
+  ma: [419.62, 421.3]
+  id: top-ornatella-bone-bed-united-kingdom
 - formation: Kuressaare
   group: ''
-  members:
-  - Tahula
+  members: [Tahula]
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Kuressaare
   occurrences: 2
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: kuressaare-estonia
 - formation: Overton
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: overton-united-kingdom
 - formation: Hemse Beds
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: hemse-beds-sweden
 - formation: Aigu
   group: ''
   members: []
@@ -505,9 +449,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: aigu-estonia
 - formation: Sundvollen
   group: ''
   members: []
@@ -515,20 +458,17 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: sundvollen-norway
 - formation: Temeside Shale
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: temeside-shale-united-kingdom
 - formation: Vodopad
   group: ''
   members: []
@@ -536,9 +476,8 @@ formations:
   regions: []
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: vodopad-russia
 - formation: Srednii
   group: ''
   members: []
@@ -546,9 +485,8 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: srednii-russia
 - formation: Klinteberg
   group: ''
   members: []
@@ -556,9 +494,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: klinteberg-sweden
 - formation: Upper Llangibby Beds
   group: ''
   members: []
@@ -566,9 +503,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: upper-llangibby-beds-united-kingdom
 - formation: Lower Leintwardine
   group: ''
   members: []
@@ -576,9 +512,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: lower-leintwardine-united-kingdom
 - formation: Coalbrookdale
   group: ''
   members: []
@@ -586,31 +521,26 @@ formations:
   regions: []
   interval: Sheinwoodian
   occurrences: 1
-  ma:
-  - 430.6
-  - 432.9
+  ma: [430.6, 432.9]
+  id: coalbrookdale-united-kingdom
 - formation: Yujiadashan
   group: ''
   members: []
   country: China
-  regions:
-  - Junnan
+  regions: [Junnan]
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: yujiadashan-china
 - formation: Kaugatuma
   group: ''
-  members:
-  - Äigu
+  members: [Äigu]
   country: Estonia
   regions: []
   interval: Kaugetuma
   occurrences: 1
-  ma:
-  - 421.6
-  - 422.7
+  ma: [421.6, 422.7]
+  id: kaugatuma-estonia
 - formation: Sirvinta
   group: ''
   members: []
@@ -618,9 +548,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: sirvinta-lithuania
 - formation: Lower Nevezis
   group: ''
   members: []
@@ -628,32 +557,26 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: lower-nevezis-lithuania
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Sheinwoodian
   occurrences: 1
-  ma:
-  - 430.6
-  - 432.9
+  ma: [430.6, 432.9]
+  id: cape-phillips-canada
 - formation: Haugh Wood
   group: ''
-  members:
-  - Petalocrinus Limestone
+  members: [Petalocrinus Limestone]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Rhuddanian
   occurrences: 1
-  ma:
-  - 440.5
-  - 443.1
+  ma: [440.5, 443.1]
+  id: haugh-wood-united-kingdom
 - formation: Woolhope Limestone
   group: ''
   members: []
@@ -661,9 +584,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: woolhope-limestone-united-kingdom
 - formation: Wenlock Limestone
   group: ''
   members: []
@@ -671,9 +593,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: wenlock-limestone-united-kingdom
 - formation: Aymestry
   group: ''
   members: []
@@ -681,9 +602,8 @@ formations:
   regions: []
   interval: Bringewood
   occurrences: 1
-  ma:
-  - 421.3
-  - 422.7
+  ma: [421.3, 422.7]
+  id: aymestry-united-kingdom
 - formation: Lower Bodenham Bone Bed
   group: ''
   members: []
@@ -691,9 +611,8 @@ formations:
   regions: []
   interval: Leintwardine
   occurrences: 1
-  ma:
-  - 419.62
-  - 421.3
+  ma: [419.62, 421.3]
+  id: lower-bodenham-bone-bed-united-kingdom
 - formation: Kuimov
   group: ''
   members: []
@@ -701,9 +620,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: kuimov-russia
 - formation: Tahula
   group: ''
   members: []
@@ -711,9 +629,8 @@ formations:
   regions: []
   interval: Kuressaare
   occurrences: 1
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: tahula-latvia
 - formation: Kuressaare
   group: ''
   members: []
@@ -721,9 +638,8 @@ formations:
   regions: []
   interval: Kuressaare
   occurrences: 1
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: kuressaare-latvia
 - formation: Pagegiai
   group: ''
   members: []
@@ -731,9 +647,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: pagegiai-latvia
 - formation: Minija
   group: ''
   members: []
@@ -741,9 +656,8 @@ formations:
   regions: []
   interval: Kaugetuma
   occurrences: 1
-  ma:
-  - 421.6
-  - 422.7
+  ma: [421.6, 422.7]
+  id: minija-estonia
 - formation: Velikoretskaya
   group: ''
   members: []
@@ -751,9 +665,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: velikoretskaya-russia
 - formation: Maizass
   group: ''
   members: []
@@ -761,9 +674,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: maizass-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -845,12 +757,13 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
   text: Ferrón 2017. Squamation and ecology of thelodonts. PLOS ONE 12(2). doi:10.1371/journal.pone.0172781
 - kind: literature
-  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns of
-    ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
+  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns
+    of ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thelodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thelodus
@@ -863,7 +776,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - Coelolepis and Pachylepis, listed by PBDB without species, are old names included here after Wikipedia.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

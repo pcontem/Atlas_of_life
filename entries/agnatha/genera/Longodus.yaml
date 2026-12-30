@@ -27,15 +27,13 @@ species:
 formations:
 - formation: Kuressaare
   group: ''
-  members:
-  - Tahula
+  members: [Tahula]
   country: Estonia
   regions: []
   interval: Kuressaare
   occurrences: 2
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: kuressaare-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -45,14 +43,14 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: T. Märss. 2006. Thelodonts (Agnatha) from the basal beds of the Kuressaare Stage, Ludlow, Upper Silurian of Estonia.
-    Proceedings of the Estonian Academy of Sciences. Geology 55(1):43
+  text: T. Märss. 2006. Thelodonts (Agnatha) from the basal beds of the Kuressaare Stage, Ludlow, Upper Silurian
+    of Estonia. Proceedings of the Estonian Academy of Sciences. Geology 55(1):43
 - kind: literature
-  text: 'T. Märss 2006. Thelodonts (Agnatha) from the basal beds of the Kuressaare Stage, Ludlow, Upper Silurian of Estonia.
-    Proceedings of the Estonian Academy of Sciences, Geology 55(1): 43–66. doi:10.3176/geol.2006.1.03'
+  text: 'T. Märss 2006. Thelodonts (Agnatha) from the basal beds of the Kuressaare Stage, Ludlow, Upper Silurian
+    of Estonia. Proceedings of the Estonian Academy of Sciences, Geology 55(1): 43–66. doi:10.3176/geol.2006.1.03'
 - kind: literature
-  text: 'Mark V. H. Wilson 2009. Thelodont phylogeny revisited, with inclusion of key scale-based taxa. Estonian Journal of
-    Earth Sciences 58(4): 297–310. doi:10.3176/earth.2009.4.08'
+  text: 'Mark V. H. Wilson 2009. Thelodont phylogeny revisited, with inclusion of key scale-based taxa. Estonian
+    Journal of Earth Sciences 58(4): 297–310. doi:10.3176/earth.2009.4.08'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Longodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Longodus
@@ -65,6 +63,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

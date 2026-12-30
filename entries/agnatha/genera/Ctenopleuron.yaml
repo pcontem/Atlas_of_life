@@ -23,13 +23,11 @@ formations:
   group: Mascarene
   members: []
   country: Canada
-  regions:
-  - New Brunswick
+  regions: [New Brunswick]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: cunningham-creek-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -48,8 +46,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: C. Burrow. 2011. A partial articulated acanthodian from the Silurian of New Brunswick, Canada. Canadian Journal of
-    Earth Sciences 48:1329-1341
+  text: C. Burrow. 2011. A partial articulated acanthodian from the Silurian of New Brunswick, Canada. Canadian
+    Journal of Earth Sciences 48:1329-1341
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ctenopleuron (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ctenopleuron
@@ -62,6 +60,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

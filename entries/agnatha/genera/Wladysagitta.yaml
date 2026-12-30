@@ -27,28 +27,22 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Khmeleva
-  - Ustechko
+  members: [Khmeleva, Ustechko]
   country: Ukraine
-  regions:
-  - Ternopil
+  regions: [Ternopil]
   interval: Lochkovian–Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
 - formation: Old Red
   group: Dniester
-  members:
-  - Ustechko
+  members: [Ustechko]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: old-red-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -106,8 +100,8 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal of Systematic
-    Palaeontology 7(1):95-115
+  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal
+    of Systematic Palaeontology 7(1):95-115
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Wladysagitta (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wladysagitta
@@ -120,6 +114,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

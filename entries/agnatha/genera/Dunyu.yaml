@@ -41,24 +41,20 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Chongqing
+  regions: [Chongqing]
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: huixingshao-china
 - formation: Kuanti
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: kuanti-china
 - formation: Xiaoxi
   group: ''
   members: []
@@ -66,9 +62,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: xiaoxi-china
 fossil_material:
   holotype: ''
   material: ''
@@ -104,7 +99,8 @@ images:
   file: Dunyu tianlu life restoration.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dunyu_tianlu_life_restoration.png/960px-Dunyu_tianlu_life_restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Dunyu_tianlu_life_restoration.png
-  artist: Qiang Li, Xianren Shan, Zhikun Gai, Yang Chen, Lijian Peng, Jiaqi Zheng, Xianghong Lin, Wenjin Zhao and Min Zhu
+  artist: Qiang Li, Xianren Shan, Zhikun Gai, Yang Chen, Lijian Peng, Jiaqi Zheng, Xianghong Lin, Wenjin Zhao and
+    Min Zhu
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2024-12-24'
@@ -128,7 +124,8 @@ images:
   file: Dunyu sp. headshield.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Dunyu_sp._headshield.png/960px-Dunyu_sp._headshield.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Dunyu_sp._headshield.png
-  artist: Qiang Li, Xianren Shan, Zhikun Gai, Yang Chen, Lijian Peng, Jiaqi Zheng, Xianghong Lin, Wenjin Zhao and Min Zhu
+  artist: Qiang Li, Xianren Shan, Zhikun Gai, Yang Chen, Lijian Peng, Jiaqi Zheng, Xianghong Lin, Wenjin Zhao and
+    Min Zhu
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2024-12-24'
@@ -140,7 +137,8 @@ images:
   file: Dunyu tianlu fossils.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Dunyu_tianlu_fossils.png/960px-Dunyu_tianlu_fossils.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Dunyu_tianlu_fossils.png
-  artist: Qiang Li, Xianren Shan, Zhikun Gai, Yang Chen, Lijian Peng, Jiaqi Zheng, Xianghong Lin, Wenjin Zhao and Min Zhu
+  artist: Qiang Li, Xianren Shan, Zhikun Gai, Yang Chen, Lijian Peng, Jiaqi Zheng, Xianghong Lin, Wenjin Zhao and
+    Min Zhu
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2024-12-24'
@@ -152,7 +150,8 @@ images:
   file: Dunyu tianlu headshield reconstruction.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dunyu_tianlu_headshield_reconstruction.png/960px-Dunyu_tianlu_headshield_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Dunyu_tianlu_headshield_reconstruction.png
-  artist: Qiang Li, Xianren Shan, Zhikun Gai, Yang Chen, Lijian Peng, Jiaqi Zheng, Xianghong Lin, Wenjin Zhao and Min Zhu
+  artist: Qiang Li, Xianren Shan, Zhikun Gai, Yang Chen, Lijian Peng, Jiaqi Zheng, Xianghong Lin, Wenjin Zhao and
+    Min Zhu
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2024-12-24'
@@ -162,8 +161,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: M. Zhu, Y. Liu, L. Jia, and Z. Gai. 2012. A new genus of eugaleaspidiforms (Agnatha:Galeaspida) from the Ludlow, Silurian
-    of Qujing, Yunnan, Southwestern China. Vertebrata PalAsiatica 50:1-7
+  text: M. Zhu, Y. Liu, L. Jia, and Z. Gai. 2012. A new genus of eugaleaspidiforms (Agnatha:Galeaspida) from the
+    Ludlow, Silurian of Qujing, Yunnan, Southwestern China. Vertebrata PalAsiatica 50:1-7
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Dunyu (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dunyu
@@ -176,7 +175,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'Sources disagree on validity: GBIF: doubtful.'
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

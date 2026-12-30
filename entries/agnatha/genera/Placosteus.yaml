@@ -6,8 +6,8 @@ placement_note: ''
 authority: Agassiz 1843
 type_species: ''
 type_species_note: ''
-summary: Flat broad-bodied psammosteid jawless fish of the Middle Devonian to Late Devonian of Estonia, Latvia and Russia,
-  with 2 species listed by PBDB.
+summary: Flat broad-bodied psammosteid jawless fish of the Middle Devonian to Late Devonian of Estonia, Latvia and
+  Russia, with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -39,9 +39,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-joksi-muur-estonia
 - formation: Amata
   group: ''
   members: []
@@ -49,31 +48,26 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: amata-latvia
 - formation: Gauja
   group: ''
-  members:
-  - ' Sietini'
+  members: [' Sietini']
   country: Latvia
   regions: []
   interval: Late Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 383.4
+  ma: [382.31, 383.4]
+  id: gauja-latvia
 - formation: Yam-Tesovo
   group: ''
   members: []
   country: Russia
-  regions:
-  - Leningrad Oblast
+  regions: [Leningrad Oblast]
   interval: Early Frasnian
   occurrences: 1
-  ma:
-  - 379.0
-  - 382.31
+  ma: [379.0, 382.31]
+  id: yam-tesovo-russia
 fossil_material:
   holotype: ''
   material: ''

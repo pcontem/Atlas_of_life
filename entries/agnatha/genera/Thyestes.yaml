@@ -32,20 +32,17 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 4
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: halla-sweden
 - formation: Ledbury
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: ledbury-united-kingdom
 - formation: Klinteberg
   group: ''
   members: []
@@ -53,9 +50,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: klinteberg-sweden
 - formation: Velikoretskaya
   group: ''
   members: []
@@ -63,9 +59,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: velikoretskaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -123,10 +118,11 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Afanassieva, O. B. 2014. Development of the Exoskeleton in Osteostracans (Agnatha, Vertebrata): New Evidence of Growth.
-    Paleontological Journal 48: 973–979. doi:10.1134/S0031030114090020'
+  text: 'Afanassieva, O. B. 2014. Development of the Exoskeleton in Osteostracans (Agnatha, Vertebrata): New Evidence
+    of Growth. Paleontological Journal 48: 973–979. doi:10.1134/S0031030114090020'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thyestes (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thyestes
@@ -139,6 +135,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

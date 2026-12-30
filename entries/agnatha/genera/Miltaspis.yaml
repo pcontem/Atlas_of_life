@@ -32,9 +32,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Spokojnaya
   group: ''
   members: []
@@ -42,9 +41,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: spokojnaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -75,10 +73,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'A. Blieck. 1982. Les Hétérostracés (Vertébrés Agnathes) de l''horizon Vogti (Groupe de Red Bay, Dévonien inférieur
-    du
-
-    Spitsberg).'
+  text: |-
+    A. Blieck. 1982. Les Hétérostracés (Vertébrés Agnathes) de l'horizon Vogti (Groupe de Red Bay, Dévonien inférieur du
+    Spitsberg).
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Miltaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miltaspis

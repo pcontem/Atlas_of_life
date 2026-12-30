@@ -6,8 +6,8 @@ placement_note: ''
 authority: Märss and Ritchie 1998
 type_species: ''
 type_species_note: ''
-summary: Thelodont, a scale-covered jawless fish of the Silurian (Wenlock) to late Silurian of Canada, the United Kingdom
-  and Russia, with 4 species listed by PBDB.
+summary: Thelodont, a scale-covered jawless fish of the Silurian (Wenlock) to late Silurian of Canada, the United
+  Kingdom and Russia, with 4 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -48,24 +48,20 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Sheinwoodian
   occurrences: 2
-  ma:
-  - 430.6
-  - 432.9
+  ma: [430.6, 432.9]
+  id: cape-phillips-canada
 - formation: Slot Burn
   group: Waterhead
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Ludlow
   occurrences: 2
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: slot-burn-united-kingdom
 - formation: Samojlovich
   group: ''
   members: []
@@ -73,9 +69,8 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: samojlovich-russia
 - formation: Fish Bed
   group: Glenbuck
   members: []
@@ -83,9 +78,8 @@ formations:
   regions: []
   interval: Sheinwoodian
   occurrences: 1
-  ma:
-  - 430.6
-  - 432.9
+  ma: [430.6, 432.9]
+  id: fish-bed-united-kingdom
 - formation: Dippal Burn
   group: ''
   members: []
@@ -93,9 +87,8 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: dippal-burn-united-kingdom
 fossil_material:
   holotype: ''
   material: ''

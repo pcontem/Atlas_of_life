@@ -6,7 +6,8 @@ placement_note: ''
 authority: Brotzen 1936
 type_species: Brachipteraspis latissima
 type_species_note: The only valid species.
-summary: Pteraspid jawless fish related to Pteraspis of the Early Devonian of Ukraine, with one species listed by PBDB.
+summary: Pteraspid jawless fish related to Pteraspis of the Early Devonian of Ukraine, with one species listed by
+  PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -27,16 +28,13 @@ species:
 formations:
 - formation: Dniester
   group: ''
-  members:
-  - Smerkliv
-  - Strypa
+  members: [Smerkliv, Strypa]
   country: Ukraine
   regions: []
   interval: Lochkovian–Pragian
   occurrences: 6
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id: dniester-ukraine
 - formation: Babin Sandstone
   group: Driester
   members: []
@@ -44,9 +42,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: babin-sandstone-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -65,8 +62,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: M. Dumbrava and A. Blieck. 2005. Review of the Pteraspidiform heterostracans (Vertebrata, Agnatha) from the Devonian
-    of Podolia, Ukraine, in the Theodor Vascautanu Collection, Bucharest, Romania. Acta Palaeontologica Romanniae 5:163-171
+  text: M. Dumbrava and A. Blieck. 2005. Review of the Pteraspidiform heterostracans (Vertebrata, Agnatha) from
+    the Devonian of Podolia, Ukraine, in the Theodor Vascautanu Collection, Bucharest, Romania. Acta Palaeontologica
+    Romanniae 5:163-171
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Brachipteraspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brachipteraspis

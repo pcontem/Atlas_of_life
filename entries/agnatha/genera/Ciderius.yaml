@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Wenlock–Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 432.9
+  ma: [422.7, 432.9]
+  id: fish-bed-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -66,8 +64,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: G. van der Brugghen. 2015. Ciderius cooperi gen. nov., sp. nov., the earliest known euphaneropid from the Lower Silurian
-    of Scotland. Netherlands Journal of Geosciences 94(3):279-288
+  text: G. van der Brugghen. 2015. Ciderius cooperi gen. nov., sp. nov., the earliest known euphaneropid from the
+    Lower Silurian of Scotland. Netherlands Journal of Geosciences 94(3):279-288
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ciderius (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ciderius
@@ -80,6 +78,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

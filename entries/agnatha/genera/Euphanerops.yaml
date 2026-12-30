@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Quebec
+  regions: [Quebec]
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: escuminac-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -66,10 +64,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: R. W. Gess, M. I. Coates, and B. S. Rubidge. 2006. A lamprey from the Devonian period of South Africa. Nature 443:981-984
+  text: R. W. Gess, M. I. Coates, and B. S. Rubidge. 2006. A lamprey from the Devonian period of South Africa. Nature
+    443:981-984
 - kind: literature
-  text: Sansom RS, Gabbott SE, Purnell MA 2013. Unusual anal fin in a Devonian jawless vertebrate reveals complex origins
-    of paired appendages. Biology letters. doi:10.1098/rsbl.2013.0002
+  text: Sansom RS, Gabbott SE, Purnell MA 2013. Unusual anal fin in a Devonian jawless vertebrate reveals complex
+    origins of paired appendages. Biology letters. doi:10.1098/rsbl.2013.0002
   url: https://doi.org/10.1098/rsbl.2013.0002
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Euphanerops (downloaded 2026-12-30).
@@ -80,6 +79,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

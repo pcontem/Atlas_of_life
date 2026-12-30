@@ -6,8 +6,8 @@ placement_note: ''
 authority: Janvier and Lelievre 1994
 type_species: Aestiaspis viitaensis
 type_species_note: The only valid species.
-summary: Osteostracan with a long smooth shield of the Silurian (Wenlock) to Middle Devonian of Estonia and Russia, with one
-  species listed by PBDB.
+summary: Osteostracan with a long smooth shield of the Silurian (Wenlock) to Middle Devonian of Estonia and Russia,
+  with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -28,16 +28,13 @@ species:
 formations:
 - formation: Rootsiküla
   group: ''
-  members:
-  - Viita
+  members: [Viita]
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: rootsikula-estonia
 - formation: Vstrechnaya
   group: ''
   members: []
@@ -45,9 +42,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: vstrechnaya-russia
 - formation: Vesiku Beds
   group: ''
   members: []
@@ -55,31 +51,26 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: vesiku-beds-estonia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Saare
+  regions: [Saare]
   interval: Paadla
   occurrences: 1
-  ma:
-  - 423.0
-  - 426.7
+  ma: [423.0, 426.7]
+  id: unnamed-silma-estonia
 - formation: Viita
   group: Rootsiküla
   members: []
   country: Estonia
-  regions:
-  - Saaremaa Island
+  regions: [Saaremaa Island]
   interval: Rootsikula
   occurrences: 1
-  ma:
-  - 426.7
-  - 428.6
+  ma: [426.7, 428.6]
+  id: viita-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -89,8 +80,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: P. Janvier and H. Lelievre. 1994. A new tremataspid osteostracan, Aestiaspis viitaensis n. g., n. sp., from the Silurian
-    of Saaremaa, Estonia. Proceedings of the Estonian Academy of Sciences 43:122-128
+  text: P. Janvier and H. Lelievre. 1994. A new tremataspid osteostracan, Aestiaspis viitaensis n. g., n. sp., from
+    the Silurian of Saaremaa, Estonia. Proceedings of the Estonian Academy of Sciences 43:122-128
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aestiaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aestiaspis

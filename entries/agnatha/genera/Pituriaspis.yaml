@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Pragian–Early Eifelian
   occurrences: 1
-  ma:
-  - 390.5
-  - 413.02
+  ma: [390.5, 413.02]
+  id: cravens-peak-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -90,8 +88,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: G. Young. 1991. The first armoured agnathan vertebrates from the Devonian of Australia. Early Vertebrates and Related
-    Problems of Evolutionary Biology
+  text: G. Young. 1991. The first armoured agnathan vertebrates from the Devonian of Australia. Early Vertebrates
+    and Related Problems of Evolutionary Biology
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pituriaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pituriaspis
@@ -104,6 +102,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Small Early Devonian heterostracan with a rounded, comb-ridged shield, from Arctic lands and Ukraine.
 size:
-  length_m:
-  - 0.1
-  - 0.4
+  length_m: [0.1, 0.4]
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 419.62
@@ -70,21 +68,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 6
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Peel Sound
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian–Pragian
   occurrences: 3
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id: peel-sound-canada
 - formation: Pod''emnaya
   group: ''
   members: []
@@ -92,9 +86,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: Fraenkelryggen
   group: ''
   members: []
@@ -102,31 +95,26 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 - formation: Snowblind
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: snowblind-canada
 - formation: Tyver
   group: ''
-  members:
-  - Ivanie
+  members: [Ivanie]
   country: Ukraine
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
 fossil_material:
   holotype: ''
   material: ''
@@ -157,7 +145,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. Kiaer. 1930. Ctenaspis, a new genus of cyathaspidian fishes. A preliminary report. Skr. Svalb. Ishav 33:1-7
+  text: J. Kiaer. 1930. Ctenaspis, a new genus of cyathaspidian fishes. A preliminary report. Skr. Svalb. Ishav
+    33:1-7
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ctenaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ctenaspis
@@ -170,6 +159,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

@@ -39,15 +39,13 @@ species:
 formations:
 - formation: Wood Bay
   group: ''
-  members:
-  - C Kjeldsen division
+  members: [C Kjeldsen division]
   country: Svalbard
   regions: []
   interval: Pragian–Emsian
   occurrences: 5
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: wood-bay-svalbard
 - formation: Spokojnaya
   group: ''
   members: []
@@ -55,9 +53,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: spokojnaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -76,7 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. Heintz. 1962. Gigantaspis – a new genus of fam. Pteraspididae from Spitsbergen. Norsk Polarinstitutt Arbok 1960:22-27
+  text: A. Heintz. 1962. Gigantaspis – a new genus of fam. Pteraspididae from Spitsbergen. Norsk Polarinstitutt
+    Arbok 1960:22-27
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gigantaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gigantaspis

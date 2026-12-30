@@ -6,8 +6,8 @@ placement_note: ''
 authority: Karatajute-Talimaa 1967
 type_species: ''
 type_species_note: ''
-summary: Thelodont, a scale-covered jawless fish of the late Silurian to Early Devonian of Canada, Russia, Germany and other
-  countries, with 5 species listed by PBDB.
+summary: Thelodont, a scale-covered jawless fish of the late Silurian to Early Devonian of Canada, Russia, Germany
+  and other countries, with 5 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -54,13 +54,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: barlow-inlet-canada
 - formation: Eptarma
   group: ''
   members: []
@@ -68,9 +66,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: eptarma-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -78,9 +75,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: unnamed-graptolithengestein-glacial-erratics-at-rostock-germany
 - formation: Targale
   group: ''
   members: []
@@ -88,9 +84,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: targale-latvia
 - formation: Luzni
   group: ''
   members: []
@@ -98,9 +93,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: luzni-latvia
 fossil_material:
   holotype: ''
   material: ''
@@ -119,8 +113,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: V. V. Karatajute-Talimaa. 1967. Vertebrate fauna of the Juura beds (Downtonian) of Lithuania and of synchronous deposits
-    of Northern Timan. Palaeontology and stratigraphy of the Baltic and Byeloruss 2:7
+  text: V. V. Karatajute-Talimaa. 1967. Vertebrate fauna of the Juura beds (Downtonian) of Lithuania and of synchronous
+    deposits of Northern Timan. Palaeontology and stratigraphy of the Baltic and Byeloruss 2:7
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Trimerolepis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trimerolepis

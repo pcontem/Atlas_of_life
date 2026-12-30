@@ -53,37 +53,29 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: beartooth-butte-united-states
 - formation: Water Canyon
   group: ''
-  members:
-  - Grassy Flat
-  - Lower Grassy Flat
+  members: [Grassy Flat, Lower Grassy Flat]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: water-canyon-united-states
 - formation: Holland Quarry Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Lochkovian–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id: holland-quarry-shale-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -114,7 +106,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'R. Denison. 1964. The Cyathaspididae: a family of Silurian and Devonian jawless vertebrates. Fieldiana: Geology 13:309-473'
+  text: 'R. Denison. 1964. The Cyathaspididae: a family of Silurian and Devonian jawless vertebrates. Fieldiana:
+    Geology 13:309-473'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Allocryptaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Allocryptaspis

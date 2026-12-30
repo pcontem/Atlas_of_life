@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The sea lamprey, a large parasite of fishes on both sides of the North Atlantic.
 extant: true
 size:
-  length_m:
-  - 1.2
-  - 1.2
+  length_m: [1.2, 1.2]
   note: Greatest length of adults, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BE, CA, DE, DK, ES, FR, GB, IE, NL, 'NO', PT, SE, US]
+  introduced: []
+  records: 10826
+  gbif_key: 2421261
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-30: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -130,23 +138,28 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Petromyzon (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Petromyzon
 - kind: database
-  text: Catalogue of Life, latest release — Petromyzon Linnaeus, 1758 and its accepted living species (downloaded 2026-12-30).
+  text: Catalogue of Life, latest release — Petromyzon Linnaeus, 1758 and its accepted living species (downloaded
+    2026-12-30).
   url: https://www.catalogueoflife.org/data/taxon/KVNG8
 - kind: encyclopedia
   text: Wikipedia contributors. “Sea lamprey”. English Wikipedia, revision 1389958661.
   url: https://en.wikipedia.org/w/index.php?title=Sea_lamprey&oldid=1389958661
+- kind: database
+  text: GBIF.org — occurrence records of Petromyzon per country (GBIF occurrence search, downloaded 2026-12-30).
+  url: https://www.gbif.org/species/2421261
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

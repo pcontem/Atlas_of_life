@@ -32,9 +32,8 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 5
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: psammosteus-limestone-united-kingdom
 - formation: Pod''emnaya
   group: ''
   members: []
@@ -42,20 +41,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: St. Maughans
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: st-maughans-united-kingdom
 - formation: Freshwater West
   group: ''
   members: []
@@ -63,9 +59,8 @@ formations:
   regions: []
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: freshwater-west-united-kingdom
 - formation: Lower Red Downton Sandstone
   group: ''
   members: []
@@ -73,9 +68,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: lower-red-downton-sandstone-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
@@ -83,9 +77,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-man-brook-united-kingdom
 - formation: Raglan Marl
   group: ''
   members: []
@@ -93,9 +86,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: raglan-marl-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -129,9 +121,9 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: 'A. R. M. Blieck, V. N. Karatajute-Talimaa, and E. Mark-Kurik. 2002. Upper Silurian and Devonian heterostracan pteraspidomorphs
-    (Vertebrata) from Severnaya Zemlya (Russia): a preliminary report with biogeographical and biostratigraphical implications.
-    Geodiversitas 24(4):805-820'
+  text: 'A. R. M. Blieck, V. N. Karatajute-Talimaa, and E. Mark-Kurik. 2002. Upper Silurian and Devonian heterostracan
+    pteraspidomorphs (Vertebrata) from Severnaya Zemlya (Russia): a preliminary report with biogeographical and
+    biostratigraphical implications. Geodiversitas 24(4):805-820'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Phialaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phialaspis
@@ -141,6 +133,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

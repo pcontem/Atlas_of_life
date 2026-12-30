@@ -6,8 +6,8 @@ placement_note: ''
 authority: Strand 1934
 type_species: ''
 type_species_note: ''
-summary: Cyathaspid jawless fish of the early Silurian to Early Devonian of Norway, Canada and Russia, with 2 species listed
-  by PBDB.
+summary: Cyathaspid jawless fish of the early Silurian to Early Devonian of Norway, Canada and Russia, with 2 species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -39,20 +39,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 4
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
 - formation: Delorme
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Ludlow–Early Emsian
   occurrences: 3
-  ma:
-  - 399.5
-  - 426.7
+  ma: [399.5, 426.7]
+  id: delorme-canada
 - formation: Pod''emnaya
   group: ''
   members: []
@@ -60,20 +57,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pod-emnaya-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Yukon
+  regions: [Yukon]
   interval: Silurian
   occurrences: 1
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: unnamed-beaver-river-canada
 - formation: Fraenkelryggen
   group: ''
   members: []
@@ -81,9 +75,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
 fossil_material:
   holotype: ''
   material: ''
@@ -102,9 +95,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'A. R. M. Blieck, V. N. Karatajute-Talimaa, and E. Mark-Kurik. 2002. Upper Silurian and Devonian heterostracan pteraspidomorphs
-    (Vertebrata) from Severnaya Zemlya (Russia): a preliminary report with biogeographical and biostratigraphical implications.
-    Geodiversitas 24(4):805-820'
+  text: 'A. R. M. Blieck, V. N. Karatajute-Talimaa, and E. Mark-Kurik. 2002. Upper Silurian and Devonian heterostracan
+    pteraspidomorphs (Vertebrata) from Severnaya Zemlya (Russia): a preliminary report with biogeographical and
+    biostratigraphical implications. Geodiversitas 24(4):805-820'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Homalaspidella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homalaspidella

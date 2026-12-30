@@ -53,35 +53,29 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: xitun-china
 - formation: Xiaoxiyu
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: xiaoxiyu-china
 - formation: Xishancun
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: xishancun-china
 - formation: Xujiachong
   group: ''
   members: []
@@ -89,20 +83,17 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: xujiachong-china
 - formation: Xujiachong (also called Longhuashan)
   group: Cuifengshan
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: xujiachong-china
 fossil_material:
   holotype: ''
   material: ''
@@ -124,8 +115,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: S. Liu. 1980. A nomenclatural note on Eugaleaspis for Galeaspis Liu, 1965; Eugaleaspidae for Galeaspidae Liu, 1965;
-    Eugaleaspiformes for Galeaspiformes Liu, 1965. Vertebrata PalAsiatica 18:256-257
+  text: S. Liu. 1980. A nomenclatural note on Eugaleaspis for Galeaspis Liu, 1965; Eugaleaspidae for Galeaspidae
+    Liu, 1965; Eugaleaspiformes for Galeaspiformes Liu, 1965. Vertebrata PalAsiatica 18:256-257
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eugaleaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eugaleaspis
@@ -135,6 +126,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []
