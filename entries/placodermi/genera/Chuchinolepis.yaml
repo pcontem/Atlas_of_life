@@ -1,0 +1,132 @@
+name: Chuchinolepis
+rank: genus
+parent: antiarchi
+incertae_sedis: false
+placement_note: ''
+authority: Chang 1978
+type_species: ''
+type_species_note: ''
+summary: Antiarch of the Early Devonian of China and Vietnam, with 5 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Chuchinolepis dongmoensis
+  authority: Thanh and Janvier 1990
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+- name: Chuchinolepis gracilis
+  authority: (Chang 1978)
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Chuchinolepis qujingensis
+  authority: (Zhang 1984)
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Chuchinolepis robusta
+  authority: Zhu 1996
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Chuchinolepis sulcata
+  authority: Zhu 1996
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Xitun
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 5
+  ma: [413.02, 419.62]
+  id: xitun-china
+- formation: Lianhuashan
+  group: ''
+  members: [Hengxian]
+  country: China
+  regions: [Guangxi]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: lianhuashan-china
+- formation: Xishancun
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: xishancun-china
+- formation: Bac Bun
+  group: ''
+  members: [Lower]
+  country: Vietnam
+  regions: []
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: bac-bun-vietnam
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Chuchinolepis and friends.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Chuchinolepis_and_friends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Chuchinolepis_and_friends.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-09-19'
+  caption: Chuchinolepis and friends
+  width: 600
+  height: 776
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Antiarchi
+  genus_level: false
+sources:
+- kind: literature
+  text: M. Zhu. 1996. The phylogeny of the Antiarcha (Placodermi, Pisces), with the description of Early Devonian
+    antiarchs from Qujing, Yunnan, China. Bulletin du Muséum national d'histoire naturelle. Section C, Sciences
+    de la terre, paléontologie, géologie, minéralogie 18(2-3):233-347
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chuchinolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chuchinolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

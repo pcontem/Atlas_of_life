@@ -1,0 +1,77 @@
+name: Oeselaspis
+rank: genus
+parent: tremataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Robertson 1935
+type_species: Oeselaspis pustulata
+type_species_note: The only valid species.
+summary: Osteostracan with a long smooth shield of the Silurian (Wenlock) to late Silurian of Estonia and Sweden,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 430.6
+  last_ma: 423
+  early_interval: Homerian
+  late_interval: Ludlow
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Oeselaspis pustulata
+  authority: Robertson 1935
+  first_ma: 430.6
+  last_ma: 423
+  interval: Homerian–Ludlow
+  reference: original description
+formations:
+- formation: Himmiste
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Saaremaa]
+  interval: Paadla
+  occurrences: 2
+  ma: [423.0, 426.7]
+  id: himmiste-estonia
+- formation: Halla
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Homerian
+  occurrences: 2
+  ma: [426.7, 430.6]
+  id: halla-sweden
+- formation: Vesiku Beds
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Rootsikula
+  occurrences: 1
+  ma: [426.7, 428.6]
+  id: vesiku-beds-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Robertson. 1935. Oeselaspis, a new genus of ostracoderm. American Journal of Science 29:453-461
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oeselaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oeselaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

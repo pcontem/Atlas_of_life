@@ -1,0 +1,72 @@
+name: Qingmenaspis
+rank: genus
+parent: huananaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Pan and Wang 1981
+type_species: Qingmenaspis microculus
+type_species_note: The only valid species.
+summary: Galeaspid with a long snout and side wings of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 410.62
+  early_interval: Pragian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Qingmenaspis microculus
+  authority: Pan and Wang 1981
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: original description
+formations:
+- formation: Posongchong
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: posongchong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Huananaspid.png
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Huananaspid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Huananaspid.png
+  artist: Publication illustrated by Aijuan Shi, Dinghua Yang, and RD Zhao. Published by Zhikun Gai, Liwu Lu, Wenjin
+    Zhao, Min Zhu
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: 19 Septemb
+  caption: Huananaspid
+  width: 214
+  height: 304
+  review: unreviewed
+sources:
+- kind: original
+  text: J. Pan and S. Wang. 1981. New discoveries of polybranchiaspids from Yunnan Province. Vertebrata PalAsiatica
+    19:113-121
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Qingmenaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Qingmenaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

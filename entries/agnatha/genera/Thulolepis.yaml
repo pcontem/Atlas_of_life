@@ -1,0 +1,68 @@
+name: Thulolepis
+rank: genus
+parent: loganelliidae
+incertae_sedis: false
+placement_note: ''
+authority: Blom 1999
+type_species: Thulolepis striaspina
+type_species_note: The only valid species.
+summary: Thelodont related to Loganellia of the Early Devonian of Greenland, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Thulolepis striaspina
+  authority: Blom 1999
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Chester Bjerg
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: chester-bjerg-greenland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/348a0f0e-d92c-4571-94b0-38d0517bc1a8/vector.svg
+  png: https://images.phylopic.org/images/348a0f0e-d92c-4571-94b0-38d0517bc1a8/raster/512x160.png
+  page: https://www.phylopic.org/images/348a0f0e-d92c-4571-94b0-38d0517bc1a8
+  attribution: Will Toosey
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Loganellia scotica
+  matched: Loganelliidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. Blom. 1999. Vertebrate remains from Upper Silurian – Lower Devonian beds of Hall Land, North Greenland.
+    Geology of Greenland Survey Bulletin 182(20093):1-80
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Thulolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thulolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

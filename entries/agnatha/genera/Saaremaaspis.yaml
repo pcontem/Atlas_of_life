@@ -1,0 +1,96 @@
+name: Saaremaaspis
+rank: genus
+parent: tremataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Robertson 1938
+type_species: Saaremaaspis mickwitzi
+type_species_note: The only valid species.
+summary: Osteostracan with a long smooth shield of the Silurian (Wenlock) of Sweden and Estonia, with one species
+  listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 430.6
+  last_ma: 426.7
+  early_interval: Homerian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Saaremaaspis mickwitzi
+  authority: Robertson 1938
+  first_ma: 430.6
+  last_ma: 426.7
+  interval: Homerian
+  reference: original description
+formations:
+- formation: Halla
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Homerian
+  occurrences: 3
+  ma: [426.7, 430.6]
+  id: halla-sweden
+- formation: Viita Beds
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Rootsikula
+  occurrences: 1
+  ma: [426.7, 428.6]
+  id: viita-beds-estonia
+- formation: Vesiku Beds
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Rootsikula
+  occurrences: 1
+  ma: [426.7, 428.6]
+  id: vesiku-beds-estonia
+- formation: Rootsiküla
+  group: ''
+  members: [Viita]
+  country: Estonia
+  regions: [Saare]
+  interval: Rootsikula
+  occurrences: 1
+  ma: [426.7, 428.6]
+  id: rootsikula-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89/vector.svg
+  png: https://images.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89/raster/679x1024.png
+  page: https://www.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89
+  attribution: Tree of Life App
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Acrotomaspis
+  matched: Thyestiida
+  genus_level: false
+sources:
+- kind: original
+  text: G. Robertson. 1938. New Genera of Ostracoderms from the Upper Silurian of Oesel. Journal of Paleontology
+    12:486-493
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Saaremaaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saaremaaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

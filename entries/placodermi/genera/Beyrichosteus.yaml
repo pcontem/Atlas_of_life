@@ -1,0 +1,68 @@
+name: Beyrichosteus
+rank: genus
+parent: brachythoraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Phlyctaeniiformes.
+authority: Otto 2005
+type_species: Beyrichosteus radiatus
+type_species_note: The only valid species.
+summary: Brachythoracid arthrodire of the Middle Devonian of Germany, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 393.47
+  last_ma: 387.95
+  early_interval: Eifelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Beyrichosteus radiatus
+  authority: Otto 2005
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: original description
+formations:
+- formation: Loogh
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: loogh-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/vector.svg
+  png: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/raster/512x117.png
+  page: https://www.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Coccosteus decipiens
+  matched: Brachythoraci
+  genus_level: false
+sources:
+- kind: original
+  text: M. Otto. 2005. Beyrichosteus radiatus n. g., n. sp., ein brachythoraker Arthrodire mit vollständig verknöchertem
+    Endokranium aus dem höheren Mittel-Devon (Givetium) der Eifel. Paläontologische Zeitschrift 79:493–505
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Beyrichosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Beyrichosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

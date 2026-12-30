@@ -1,0 +1,69 @@
+name: Doseyosteus
+rank: genus
+parent: brachythoraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Phlyctaeniiformes.
+authority: Young 2004
+type_species: Doseyosteus talenti
+type_species_note: The only valid species.
+summary: Brachythoracid arthrodire of the Early Devonian to Middle Devonian of Australia, with one species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 399.5
+  last_ma: 390.5
+  early_interval: Early Devonian-Middle Devonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Doseyosteus talenti
+  authority: Young 2004
+  first_ma: 399.5
+  last_ma: 390.5
+  interval: Early Devonian-Middle Devonian
+  reference: original description
+formations:
+- formation: Lomandra Limestone or Dosey Limestone
+  group: Broken River
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Late Emsian–Early Eifelian
+  occurrences: 1
+  ma: [390.5, 399.5]
+  id: lomandra-limestone-or-dosey-limestone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/vector.svg
+  png: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/raster/512x117.png
+  page: https://www.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Coccosteus decipiens
+  matched: Brachythoraci
+  genus_level: false
+sources:
+- kind: original
+  text: G. Young. 2004. A Devonian brachythoracid arthrodire skull (placoderm fish) from the Broken River area,
+    Queensland. Proceedings of the Linnean Society of New South Wales 125:43-56
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Doseyosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Doseyosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,108 @@
+name: Sherbonaspis
+rank: genus
+parent: pterichthyodidae
+incertae_sedis: false
+placement_note: ''
+authority: Young and Gorter 1981
+type_species: ''
+type_species_note: ''
+summary: Small antiarch related to Pterichthyodes of the Early Devonian to Middle Devonian of Australia, Kazakhstan
+  and Belarus, with 3 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 382.31
+  early_interval: Early Devonian
+  late_interval: Givetian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Sherbonaspis andreannae
+  authority: Panteleyev 1993
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Sherbonaspis hillsi
+  authority: Young and Gorter 1981
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Sherbonaspis talimaae
+  authority: Plax and Luksevics 2023
+  first_ma: 419.62
+  last_ma: 393.47
+  interval: Early Devonian
+  reference: ''
+formations:
+- formation: Corradigbee
+  group: Hatchery Creek
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Late Emsian
+  occurrences: 2
+  ma: [393.47, 399.5]
+  id: corradigbee-australia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-limestone-australia
+- formation: Aidarly
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: aidarly-kazakhstan
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belarus
+  regions: [Vitebsk]
+  interval: Early Devonian
+  occurrences: 1
+  ma: [393.47, 419.62]
+  id: lepel-belarus
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Antiarchi
+  genus_level: false
+sources:
+- kind: original
+  text: G. Young and J. Gorter. 1981. A new fish fauna of Middle Devonian age from the Taemas Wee Jasper region
+    of New South Wales. Bulletin of Bureau of Mineral Resources, Geology and Geophysics, Australia 209:83-147
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sherbonaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sherbonaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

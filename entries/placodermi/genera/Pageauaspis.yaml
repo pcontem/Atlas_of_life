@@ -1,0 +1,73 @@
+name: Pageauaspis
+rank: genus
+parent: phlyctaeniidae
+incertae_sedis: false
+placement_note: ''
+authority: Denison 1978
+type_species: Pageauaspis russelli
+type_species_note: The only valid species.
+summary: Small arthrodire related to Phlyctaenius of the Early Devonian of Canada, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pageauaspis russelli
+  authority: Pageau 1969
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Gaspé Sandstone
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: gaspe-sandstone-group-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: skeletal
+  file: Pageauaspis skullroof.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pageauaspis_skullroof.jpg/960px-Pageauaspis_skullroof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Pageauaspis_skullroof.jpg
+  artist: Placoderm2
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2022-08-21'
+  caption: Pageauaspis skullroof
+  width: 2740
+  height: 3213
+  review: unreviewed
+sources:
+- kind: original
+  text: R. Denison. 1978. Placodermi.  In H.-P. Schultze (ed.), Handbook of Palaeoichthyology 2:1-128
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pageauaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pageauaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pageauaspis”. English Wikipedia, revision 1350817680.
+  url: https://en.wikipedia.org/w/index.php?title=Pageauaspis&oldid=1350817680
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

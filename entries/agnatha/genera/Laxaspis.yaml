@@ -1,0 +1,95 @@
+name: Laxaspis
+rank: genus
+parent: polybranchiaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Liu 1975
+type_species: ''
+type_species_note: ''
+summary: Galeaspid related to Polybranchiaspis of the Early Devonian of China and Vietnam, with 2 species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Laxaspis qujingensis
+  authority: Liu 1975
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Laxaspis yulongssus
+  authority: Liu 1975
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Xitun
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: xitun-china
+- formation: Xishancun
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: xishancun-china
+- formation: Khao Loc
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Late Lochkovian
+  occurrences: 1
+  ma: [413.02, 414.6]
+  id: khao-loc-vietnam
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Laxaspis qujingensis 415 maf Yunnan.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Laxaspis_qujingensis_415_maf_Yunnan.jpg/960px-Laxaspis_qujingensis_415_maf_Yunnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Laxaspis_qujingensis_415_maf_Yunnan.jpg
+  artist: Ghedo
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2019-06-20'
+  caption: Laxaspis qujingensis 415 maf Yunnan
+  width: 1882
+  height: 1893
+  review: unreviewed
+sources:
+- kind: original
+  text: Y. Liu. 1975. Lower Devonian Agnathans of Yunnan and Sichuan. Vertebrata PalAsiatica 13:202-216
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Laxaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Laxaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

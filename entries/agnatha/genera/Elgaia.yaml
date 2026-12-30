@@ -1,0 +1,69 @@
+name: Elgaia
+rank: genus
+parent: psammosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Glinskiy 2017
+type_species: Elgaia luhai
+type_species_note: The only valid species.
+summary: Flat broad-bodied psammosteid jawless fish of the Middle Devonian of Estonia, with one species listed by
+  PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Elgaia luhai
+  authority: Glinskiy 2017
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: unnamed-haaslava-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/vector.svg
+  png: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/raster/512x112.png
+  page: https://www.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pteraspis stensioei
+  matched: Pteraspidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: V. Glinskiy. 2017. Phylogenetic relationships of psammosteid heterostracans (Pteraspidiformes), Devonian
+    jawless vertebrates. Biological Communications 62(4):219–243
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Elgaia (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elgaia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

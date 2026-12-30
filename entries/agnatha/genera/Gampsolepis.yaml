@@ -1,0 +1,67 @@
+name: Gampsolepis
+rank: genus
+parent: furcacaudiformes
+incertae_sedis: false
+placement_note: ''
+authority: Karatajute-Talimaa 1978
+type_species: Gampsolepis insueta
+type_species_note: The only valid species.
+summary: Furcacaudiform thelodont of the Early Devonian of Ukraine, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gampsolepis insueta
+  authority: Karatajute-Talimaa 1978
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Ivanie
+  group: Tyver
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c95df590-a750-479e-bf79-8f42d9fdfe0b/vector.svg
+  png: https://images.phylopic.org/images/c95df590-a750-479e-bf79-8f42d9fdfe0b/raster/512x208.png
+  page: https://www.phylopic.org/images/c95df590-a750-479e-bf79-8f42d9fdfe0b
+  attribution: Mark V. H. Wilson and Michael W. Caldwell (vectorized by Russell Engelman)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Furcacauda fredholmae
+  matched: Furcacaudiformes
+  genus_level: false
+sources:
+- kind: original
+  text: V. V. Karatajute-Talimaa. 1978. Silurian and Devonian thelodonts of the USSR and Spitsbergen.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gampsolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gampsolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,58 @@
+name: Timanaspis
+rank: genus
+parent: tremataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Kossovoi and Obruchev 1962
+type_species: Timanaspis kossovoii
+type_species_note: The only valid species.
+summary: Osteostracan with a long smooth shield of the late Silurian of Russia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 422.7
+  last_ma: 419.62
+  early_interval: Pridoli
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Timanaspis kossovoii
+  authority: Kossovoi and Obruchev 1962
+  first_ma: 422.7
+  last_ma: 419.62
+  interval: Pridoli
+  reference: original description
+formations:
+- formation: Eptarma
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: eptarma-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Kossovoi and D. Obruchev. 1962. O nizhnem devone Severnogo Timana. Doklady Akademii Nauk SSSR 147:1147-1150
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Timanaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Timanaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

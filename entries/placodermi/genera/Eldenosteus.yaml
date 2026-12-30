@@ -1,0 +1,68 @@
+name: Eldenosteus
+rank: genus
+parent: coccosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Hussakof 1942
+type_species: Eldenosteus arizonensis
+type_species_note: The only valid species.
+summary: Arthrodire related to Coccosteus of the Late Devonian of the United States, with one species listed by
+  PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 372.15
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eldenosteus arizonensis
+  authority: Hussakof 1942
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Martin
+  group: ''
+  members: [Jerome]
+  country: United States
+  regions: [Arizona]
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: martin-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/vector.svg
+  png: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/raster/512x117.png
+  page: https://www.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Coccosteus decipiens
+  matched: Coccosteidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Hussakof. 1942. Fishes from the Devonian of Arizona. American Museum of Natural History Novitates 1186:1-9
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eldenosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eldenosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

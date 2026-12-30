@@ -1,0 +1,95 @@
+name: Aethaspis
+rank: genus
+parent: arthrodira
+incertae_sedis: false
+placement_note: ''
+authority: Denison 1958
+type_species: ''
+type_species_note: ''
+summary: Early arthrodire of the Early Devonian of Utah and Wyoming, with a wide and flat shield.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 393.47
+  early_interval: Lochkovian
+  late_interval: Emsian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Aethaspis major
+  authority: Denison 1958
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Aethaspis utahensis
+  authority: Denison 1958
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+formations:
+- formation: Water Canyon
+  group: ''
+  members: [Lower Grassy Flat]
+  country: United States
+  regions: [Utah]
+  interval: Emsian
+  occurrences: 2
+  ma: [393.47, 410.62]
+  id: water-canyon-united-states
+- formation: Holland Quarry Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Ohio]
+  interval: Lochkovian–Pragian
+  occurrences: 1
+  ma: [410.62, 419.62]
+  id: holland-quarry-shale-united-states
+- formation: Beartooth Butte
+  group: ''
+  members: ['"Cottonwood Canyon"']
+  country: United States
+  regions: [Wyoming]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: beartooth-butte-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450/vector.svg
+  png: https://images.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450/raster/687x1024.png
+  page: https://www.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Actinolepididae
+  matched: Actinolepididae
+  genus_level: false
+sources:
+- kind: original
+  text: R. H. Denison. 1958. The Devonian vertebrates of Utah, Part 3 ARTHRODIRA. Fieldiana 11(9):491-551
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aethaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aethaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Aethaspis”. English Wikipedia, revision 1235559490.
+  url: https://en.wikipedia.org/w/index.php?title=Aethaspis&oldid=1235559490
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

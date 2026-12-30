@@ -1,0 +1,83 @@
+name: Simosteus
+rank: genus
+parent: camuropiscidae
+incertae_sedis: false
+placement_note: ''
+authority: Dennis and Miles 1982
+type_species: Simosteus tuberculatus
+type_species_note: The only valid species.
+summary: Slender long-snouted arthrodire of the Late Devonian of Australia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 379
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Simosteus tuberculatus
+  authority: Dennis and Miles 1982
+  first_ma: 382.31
+  last_ma: 379
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Gogo
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Early Frasnian
+  occurrences: 1
+  ma: [379.0, 382.31]
+  id: gogo-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Simosteus tuberculatus.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8b/Simosteus_tuberculatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Simosteus_tuberculatus.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-09-30'
+  caption: Simosteus tuberculatus
+  width: 822
+  height: 428
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/0e1d96ec-f835-44d2-b053-855173debd8f/vector.svg
+  png: https://images.phylopic.org/images/0e1d96ec-f835-44d2-b053-855173debd8f/raster/512x128.png
+  page: https://www.phylopic.org/images/0e1d96ec-f835-44d2-b053-855173debd8f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Camuropiscis
+  matched: Camuropiscidae
+  genus_level: false
+sources:
+- kind: original
+  text: K. Dennis and R. S. Miles. 1982. A eubrachythoracid arthrodire with a snubnose from Gogo, Western Australia.
+    Zoological Journal of the Linnean Society 75(2):153-166
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Simosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Simosteus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Simosteus”. English Wikipedia, revision 1392345439.
+  url: https://en.wikipedia.org/w/index.php?title=Simosteus&oldid=1392345439
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

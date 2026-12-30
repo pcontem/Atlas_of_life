@@ -1,0 +1,60 @@
+name: Boomeraspis
+rank: genus
+parent: groenlandaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Long 1995
+type_species: Boomeraspis goujeti
+type_species_note: The only valid species.
+summary: Groenlandaspidid arthrodire of the Early Devonian to Middle Devonian of Antarctica, with one species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 382.31
+  early_interval: Early Devonian-Middle Devonian
+  late_interval: Givetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Boomeraspis goujeti
+  authority: Long 1995
+  first_ma: 410.62
+  last_ma: 382.31
+  interval: Early Devonian-Middle Devonian–Givetian
+  reference: original description
+formations:
+- formation: Aztec Siltstone
+  group: ''
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Emsian–Givetian
+  occurrences: 2
+  ma: [382.31, 410.62]
+  id: aztec-siltstone-antarctica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: G. C. Young and J. A. Long. 2014. New arthrodires (placoderm fishes) from the Aztec Siltstone (late Middle
+    Devonian) of southern Victoria Land, Antarctica. Australian Journal of Zoology 62:44-62
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Boomeraspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Boomeraspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

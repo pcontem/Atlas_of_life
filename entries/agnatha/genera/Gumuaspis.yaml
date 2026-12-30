@@ -1,0 +1,76 @@
+name: Gumuaspis
+rank: genus
+parent: gumuaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Wang and Wang 1992
+type_species: Gumuaspis rostrata
+type_species_note: The only valid species.
+summary: Polybranchiaspiform galeaspid of the Early Devonian to Middle Devonian of China, with one species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 382.31
+  early_interval: Early Devonian-Middle Devonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Gumuaspis rostrata
+  authority: Wang and Wang 1992
+  first_ma: 413.02
+  last_ma: 382.31
+  interval: Early Devonian-Middle Devonian
+  reference: original description
+formations:
+- formation: Posongchong
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Pragian–Middle Devonian
+  occurrences: 1
+  ma: [382.31, 413.02]
+  id: posongchong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: skeletal
+  file: Restoration of Gumuaspis (A) and Pseudolaxaspis (B).tif
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Restoration_of_Gumuaspis_%28A%29_and_Pseudolaxaspis_%28B%29.tif/lossy-page1-960px-Restoration_of_Gumuaspis_%28A%29_and_Pseudolaxaspis_%28B%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Restoration_of_Gumuaspis_(A)_and_Pseudolaxaspis_(B).tif
+  artist: Illustrated by Dinghua Yang; published by Zhikun Gai, Liwu Lu, Wenjin Zhao, Min Zhu
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2018-09-19'
+  caption: Restoration of Gumuaspis (A) and Pseudolaxaspis (B)
+  width: 2136
+  height: 1512
+  review: unreviewed
+sources:
+- kind: original
+  text: J. Wang and N. Wang. 1992. Early Devonian galeaspid Agnatha from southeast of Yunnan, China. Vertebrata
+    PalAsiatica 30(3):185-194
+- kind: literature
+  text: 'Gai Z, Lu L, Zhao W, Zhu M 2018. New polybranchiaspiform fishes (Agnatha: Galeaspida) from the Middle Palaeozoic
+    of China and their ecomorphological implications. PloS one. doi:10.1371/journal.pone.0202217'
+  url: https://doi.org/10.1371/journal.pone.0202217
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gumuaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gumuaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

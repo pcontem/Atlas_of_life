@@ -1,0 +1,69 @@
+name: Hyrcanaspis
+rank: genus
+parent: euantiarcha
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Antiarchi.
+authority: Janvier and Jiang 1982
+type_species: Hyrcanaspis bliecki
+type_species_note: The only valid species.
+summary: Antiarch of the Middle Devonian of Iran, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 393.47
+  last_ma: 387.95
+  early_interval: Eifelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hyrcanaspis bliecki
+  authority: Janvier and Jiang 1982
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: original description
+formations:
+- formation: Kush Yeilagh
+  group: ''
+  members: []
+  country: Iran
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: kush-yeilagh-iran
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Antiarchi
+  genus_level: false
+sources:
+- kind: original
+  text: P. Janvier and P. Jiang. 1982. Hyrcanaspis bliecki n.g.n.sp., a new primitive euantiarch (Antiarcha, Placodermi)
+    from the Middle Devonian of northeastern Iran, with a discussion on antiarch phylogeny. Neues Jahrbuch für
+    Geologie und Paläontologie - Abhandlungen 164(3):364-392
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hyrcanaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hyrcanaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
