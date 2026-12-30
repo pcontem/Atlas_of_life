@@ -1,0 +1,70 @@
+name: Vesperalia
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Vesperaliidae.
+authority: Valiukevicius 2004
+type_species: Vesperalia perplexa
+type_species_note: The only valid species.
+summary: Late Silurian "acanthodian" of the Baltic known from scales.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 422.7
+  last_ma: 419.62
+  early_interval: Pridoli
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Vesperalia perplexa
+  authority: Valiukevicius 2004
+  first_ma: 422.7
+  last_ma: 419.62
+  interval: Pridoli
+  reference: original description
+formations:
+- formation: Jura
+  group: Varmia
+  members: [Geniai, Lasai, Rietavas]
+  country: Lithuania
+  regions: []
+  interval: Pridoli
+  occurrences: 3
+  ma: [419.62, 422.7]
+  id: jura-lithuania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Climatiiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. Valiukevicius. 2004. New Wenlock-Pridoli (Silurian) acanthodian fishes from Lithuania. Acta Palaeontologica
+    Polonica 49(1):147-160
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vesperalia (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vesperalia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

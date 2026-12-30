@@ -1,0 +1,93 @@
+name: Uraniacanthus
+rank: genus
+parent: diplacanthiformes
+incertae_sedis: true
+placement_note: PBDB files it in Ischnacanthidae; the Wikipedia article on Diplacanthiformes lists it, with a question
+  mark, next to Gladiobranchus.
+authority: Miles 1973
+type_species: ''
+type_species_note: ''
+summary: Large-cheeked Early Devonian "acanthodian" of Britain and Canada.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 393.47
+  early_interval: Lochkovian
+  late_interval: Early Devonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Uraniacanthus curtus
+  authority: Powrie 1870
+  first_ma: 419.62
+  last_ma: 393.47
+  interval: Lochkovian–Early Devonian
+  reference: ''
+- name: Uraniacanthus spinosus
+  authority: Miles 1973
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Dundee Flagstone
+  group: Arbuthnott-Garvock
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Lochkovian–Early Devonian
+  occurrences: 3
+  ma: [393.47, 419.62]
+  id: dundee-flagstone-united-kingdom
+- formation: Old Red Sandstone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Herefordshire]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: old-red-sandstone-united-kingdom
+- formation: Unnamed unit
+  group: Arbuthnott-Garvock
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Early Devonian
+  occurrences: 1
+  ma: [393.47, 419.62]
+  id: arbuthnott-garvock-group-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309/vector.svg
+  png: https://images.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309/raster/512x159.png
+  page: https://www.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309
+  attribution: RPDearden
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ischnacanthus gracilis
+  matched: Ischnacanthidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. Denison. 1979. Handbook of Paleoichthyology Volume 5 Acanthodii.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Uraniacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Uraniacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

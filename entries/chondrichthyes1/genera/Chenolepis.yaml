@@ -1,0 +1,59 @@
+name: Chenolepis
+rank: genus
+parent: shiqianolepidae
+incertae_sedis: false
+placement_note: ''
+authority: Sansom et al. 2000
+type_species: Chenolepis asketa
+type_species_note: The only valid species.
+summary: Fish known only from scales, filed with the mongolepids of the Silurian of China.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 438.6
+  last_ma: 430.6
+  early_interval: Telychian
+  late_interval: Llandovery-Wenlock
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Chenolepis asketa
+  authority: Sansom et al. 2000
+  first_ma: 438.6
+  last_ma: 430.6
+  interval: Telychian–Llandovery-Wenlock
+  reference: original description
+formations:
+- formation: Yimugantawu
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Telychian–Sheinwoodian
+  occurrences: 2
+  ma: [430.6, 438.6]
+  id: yimugantawu-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: P. S. Andreev, W. Zhao, N. Wang, M. M. Smith, Q. Li, X. Cui, M. Zhu, and I. J. Sansom. 2020. Early Silurian
+    chondrichthyans from the Tarim Basin (Xinjiang, China). PLOS ONE 15(2):e0228589
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chenolepis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chenolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

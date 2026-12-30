@@ -1,0 +1,79 @@
+name: Natarapax
+rank: genus
+parent: elasmobranchii
+incertae_sedis: true
+placement_note: Described as a Cretaceous ctenacanth; other authors take the teeth for those of modern-type sharks.
+authority: Feichtinger et al. 2018
+type_species: Natarapax trivortex
+type_species_note: The only valid species.
+summary: Early Cretaceous shark of France known from cladodont-like teeth, a possible late ctenacanth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 137.05
+  last_ma: 132.6
+  early_interval: Valanginian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Natarapax trivortex
+  authority: Feichtinger et al. 2018
+  first_ma: 137.05
+  last_ma: 132.6
+  interval: Valanginian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Gard]
+  interval: Early Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: unnamed-mas-dantrigoule-farm-la-cadiere-et-cambo-france
+- formation: Steinmühl
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Early Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: steinmuhl-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a/vector.svg
+  png: https://images.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a/raster/512x161.png
+  page: https://www.phylopic.org/images/d426e324-f30a-4886-a762-2f7c3f235e6a
+  attribution: Gasmasque
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Ctenacanthus concinnus
+  matched: Ctenacanthiformes
+  genus_level: false
+sources:
+- kind: original
+  text: I. Feichtinger, A. Engelbrecht, A. Lukeneder, and J. Kriwet. 2018. New chondrichthyans characterised by
+    cladodont-like tooth morphologies from the Early Cretaceous of Austria, with remarks on the microstructural
+    diversity of enameloid. Historical Biology 32:823-836
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Natarapax (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Natarapax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

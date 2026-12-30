@@ -1,0 +1,86 @@
+name: Watsonacanthus
+rank: genus
+parent: climatiidae
+incertae_sedis: false
+placement_note: ''
+authority: Valiukevičius 1979
+type_species: Watsonacanthus oervigi
+type_species_note: The only valid species.
+summary: Climatiid "acanthodian" of the Early Devonian to Middle Devonian of Russia, Latvia and other countries.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 399.5
+  last_ma: 387.95
+  early_interval: Emsian
+  late_interval: Early Devonian-Middle Devonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Watsonacanthus oervigi
+  authority: Valiukevičius 1979
+  first_ma: 399.5
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Shanda Horizon
+  group: ''
+  members: [Lower Shanda Beds]
+  country: Russia
+  regions: []
+  interval: Late Emsian
+  occurrences: 2
+  ma: [393.47, 399.5]
+  id: shanda-horizon-russia
+- formation: Rēzekne
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Late Emsian–Eifelian
+  occurrences: 1
+  ma: [387.95, 399.5]
+  id: rezekne-latvia
+- formation: Corradigbee
+  group: Hatchery Creek
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: corradigbee-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Climatiiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: L. Sallan, M. Friedman, R. S. Sansom, C. M. Bird, and I. J. Sansom. 2018. The nearshore cradle of early
+    vertebrate diversification. Science 362(6413):460-464
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Watsonacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Watsonacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

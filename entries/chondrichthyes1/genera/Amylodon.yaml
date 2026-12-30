@@ -1,0 +1,87 @@
+name: Amylodon
+rank: genus
+parent: rhinochimaeridae
+incertae_sedis: false
+placement_note: ''
+authority: Storms 1894
+type_species: Amylodon karamysh
+type_species_note: The only valid species.
+summary: Extinct long-nosed chimaera of the Late Cretaceous and Palaeogene of Europe, known from tooth plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 41.03
+  early_interval: Campanian
+  late_interval: Lutetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Amylodon karamysh
+  authority: Averianov and Popov 1995
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Rybushka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Saratov]
+  interval: Early Campanian
+  occurrences: 3
+  ma: [72.2, 83.6]
+  id: rybushka-russia
+- formation: Selsey
+  group: Bracklesham
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d0b48a07-2396-4665-b2bf-2527dc0a282b/vector.svg
+  png: https://images.phylopic.org/images/d0b48a07-2396-4665-b2bf-2527dc0a282b/raster/512x107.png
+  page: https://www.phylopic.org/images/d0b48a07-2396-4665-b2bf-2527dc0a282b
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Harriotta raleighana
+  matched: Rhinochimaeridae
+  genus_level: false
+  w: 512
+  h: 107
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: Popov, Evgeny V.; Johns, Marjorie J.; Suntok, Stephen 2020. A New Genus of Chimaerid Fish (Holocephali,
+    Chimaeridae) from the Upper Oligocene Sooke Formation of British Columbia, Canada. Journal of Vertebrate Paleontology
+    40(1). doi:10.1080/02724634.2020.1772275
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amylodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amylodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Amylodon”. English Wikipedia, revision 1393608907.
+  url: https://en.wikipedia.org/w/index.php?title=Amylodon&oldid=1393608907
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

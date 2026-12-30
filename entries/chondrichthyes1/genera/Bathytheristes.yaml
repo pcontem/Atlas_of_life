@@ -1,0 +1,75 @@
+name: Bathytheristes
+rank: genus
+parent: callorhinchidae
+incertae_sedis: false
+placement_note: ''
+authority: Duffin 1995
+type_species: Bathytheristes gracilis
+type_species_note: The only valid species.
+summary: Early Jurassic chimaera of the Posidonia Shale, whose name means "reaper of the deep".
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 184.2
+  last_ma: 182.9
+  early_interval: Toarcian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bathytheristes gracilis
+  authority: Duffin 1995
+  first_ma: 184.2
+  last_ma: 182.9
+  interval: Toarcian
+  reference: original description
+formations:
+- formation: Posidonia Shale
+  group: ''
+  members: [Lias Epsilon II/6]
+  country: Germany
+  regions: [Baden-Württenburg]
+  interval: Falciferum
+  occurrences: 1
+  ma: [182.9, 184.2]
+  id: posidonia-shale-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34/vector.svg
+  png: https://images.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34/raster/512x182.png
+  page: https://www.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34
+  attribution: Tambja (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Callorhinchus callorynchus
+  matched: Callorhinchidae
+  genus_level: false
+  w: 512
+  h: 182
+sources:
+- kind: original
+  text: C. J. Duffin. 1995. Holocephalans in the Staatliches Museum für Naturkunde in Stuttgart 3. First chimaeroid
+    from the Lias of Baden-Württemberg (Early Toarcian of Ohmden). Stuttgarter Beiträge zur Naturkunde Serie B (Geologie
+    und Paläontologie) 231:1-12
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bathytheristes (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bathytheristes
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bathytheristes”. English Wikipedia, revision 1306213880.
+  url: https://en.wikipedia.org/w/index.php?title=Bathytheristes&oldid=1306213880
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

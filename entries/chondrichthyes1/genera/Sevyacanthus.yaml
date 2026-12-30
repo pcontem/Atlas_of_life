@@ -1,0 +1,86 @@
+name: Sevyacanthus
+rank: genus
+parent: climatiidae
+incertae_sedis: false
+placement_note: ''
+authority: Burrow 2007
+type_species: Sevyacanthus elliotti
+type_species_note: The only valid species.
+summary: Climatiid "acanthodian" of the Early Devonian of the United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Sevyacanthus elliotti
+  authority: Burrow 2007
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Sevy Dolomite
+  group: ''
+  members: [Sandy]
+  country: United States
+  regions: [Nevada]
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: sevy-dolomite-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: unnamed-south-lakeside-mountains-united-states
+- formation: Water Canyon
+  group: ''
+  members: [' Grassy Flat']
+  country: United States
+  regions: [Utah]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: water-canyon-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Climatiiformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. Burrow. 2007. Early Devonian (Emsian) acanthodian faunas of the Western USA. Journal of Paleontology
+    81(5):824-840
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sevyacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sevyacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

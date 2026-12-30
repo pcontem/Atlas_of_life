@@ -1,0 +1,69 @@
+name: Pristicladodus
+rank: genus
+parent: janassidae
+incertae_sedis: false
+placement_note: ''
+authority: M'Coy 1848
+type_species: Pristicladodus goughi
+type_species_note: The only valid species.
+summary: Janassid petalodont known from isolated remains of the Early Carboniferous of the United Kingdom.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 358.86
+  last_ma: 323.4
+  early_interval: Mississippian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pristicladodus goughi
+  authority: M'Coy 1848
+  first_ma: 358.86
+  last_ma: 323.4
+  interval: Mississippian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Mississippian
+  occurrences: 1
+  ma: [323.4, 358.86]
+  id: unnamed-kettlewell-kendal-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/vector.svg
+  png: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/raster/512x207.png
+  page: https://www.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32
+  attribution: SeismicShrimp
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Janassa bituminosa
+  matched: Janassidae
+  genus_level: false
+sources:
+- kind: literature
+  text: F. M'Coy. 1855. A synopsis of the classification of the British Palaeozoic rocks, with a systematic description
+    of the British Palaeozoic fossils.Fasciculus 3, Mollusca and Palaeozoic fishes. British Palaeozoic Fossils,
+    Part II. Palaeontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pristicladodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pristicladodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

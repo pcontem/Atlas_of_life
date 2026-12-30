@@ -3,18 +3,31 @@ name: Kössen
 rank: formation
 group: ''
 country: Switzerland
-regions: [Canton Grisons]
+regions: [Canton Grisons, Savognin]
 location:
-  lat: 46.62
-  lng: 9.64
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: 46.64
+  lng: 9.68
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 211.18
   last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet., shallow subtidal indet.]
-lithology: ['"limestone"', '"shale"', not reported, lime mudstone]
-pbdb_collections: ['87874', '138750', '189823', '195671', '195672']
+lithology: ['"limestone"', not reported, '"shale"', lime mudstone]
+pbdb_collections:
+- '87874'
+- '138750'
+- '138949'
+- '138950'
+- '138951'
+- '138952'
+- '138953'
+- '138954'
+- '138955'
+- '138956'
+- '189823'
+- '195671'
+- '195672'
 includes: []
 summary: ''
 paleoenvironment: ''

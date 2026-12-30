@@ -1,0 +1,68 @@
+name: Cypripediodens
+rank: genus
+parent: janassidae
+incertae_sedis: false
+placement_note: ''
+authority: Duffin and Ward 2017
+type_species: Cypripediodens cristatus
+type_species_note: The only valid species.
+summary: Janassid petalodont known from isolated remains of the Early Carboniferous of the United Kingdom.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 335.9
+  last_ma: 330.3
+  early_interval: Visean
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cypripediodens cristatus
+  authority: Duffin and Ward 2017
+  first_ma: 335.9
+  last_ma: 330.3
+  interval: Visean
+  reference: original description
+formations:
+- formation: Eyan Limestone
+  group: Peak Limestone
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Brigantian
+  occurrences: 1
+  ma: [330.3, 335.9]
+  id: eyan-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/vector.svg
+  png: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/raster/512x207.png
+  page: https://www.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32
+  attribution: SeismicShrimp
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Janassa bituminosa
+  matched: Janassidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. J. Duffin and D. J. Ward. 2017. A new janassid petalodont chondrichthyan from the Early Carboniferous
+    of Derbyshire, UK. Proceedings of the Geologists' Association 128(5-6):809-814
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cypripediodens (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cypripediodens
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

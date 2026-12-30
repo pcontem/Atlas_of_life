@@ -1,0 +1,92 @@
+name: Streblodus
+rank: genus
+parent: cochliodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Agassiz 1843
+type_species: ''
+type_species_note: ''
+summary: Shell-crushing cochliodont known from tooth plates of the Late Carboniferous of the United Kingdom and
+  the United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 323.4
+  last_ma: 298.9
+  early_interval: Pennsylvanian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Streblodus angustus
+  authority: Eastman 1903
+  first_ma: 307
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: ''
+- name: Streblodus colei
+  authority: Davis 1883
+  first_ma: 323.4
+  last_ma: 298.9
+  interval: Pennsylvanian
+  reference: ''
+- name: Streblodus egertoni
+  authority: Davis 1883
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Streblodus oblongus
+  authority: (Agassiz 1843)
+  first_ma: 358.86
+  last_ma: 323.4
+  interval: Mississippian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Mississippian–Pennsylvanian
+  occurrences: 5
+  ma: [298.9, 358.86]
+  id:
+  - unnamed-armagh-united-kingdom
+  - unnamed-ticknall-near-melbourne-south-derbyshire-united-kingdom
+  - unnamed-wensleydale-yorkshire-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Kasimovian
+  occurrences: 2
+  ma: [303.7, 307.0]
+  id:
+  - unnamed-cedar-creek-atchison-shale-united-states
+  - unnamed-louisville-atchison-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: C. R. Eastman. 1903. Carboniferous fishes from the central western States. Bulletin of the Museum of Comparative
+    Zoology 39:163-226
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Streblodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Streblodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
