@@ -1,0 +1,96 @@
+name: Lophobatis
+rank: genus
+parent: myliobatidae
+incertae_sedis: false
+placement_note: ''
+authority: Cappetta 1986
+type_species: Lophobatis phosphaticus
+type_species_note: The only valid species.
+summary: Eocene eagle ray of North Africa known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Lophobatis phosphaticus
+  authority: Cappetta 1986
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Birket Qarun
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: Priabonian
+  occurrences: 3
+  ma: [33.9, 37.71]
+  id: birket-qarun-egypt
+- formation: Qasr el-Sagha
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: Priabonian
+  occurrences: 3
+  ma: [33.9, 37.71]
+  id: qasr-el-sagha-egypt
+- formation: Stone City
+  group: Claiborne
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: stone-city-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: unnamed-ouled-bou-ali-grand-daoui-area-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/vector.svg
+  png: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/raster/512x429.png
+  page: https://www.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aetobatus
+  matched: Myliobatidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. Cappetta. 1986. Myliobatide nouveaux (Neoselachii, Batomorphii) de l'Ypreésian des Ouled Abdoun, Maroc.
+    Geologica et Palaeontologica 20:185-207
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lophobatis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lophobatis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

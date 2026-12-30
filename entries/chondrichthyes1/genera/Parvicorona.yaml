@@ -1,0 +1,79 @@
+name: Parvicorona
+rank: genus
+parent: elasmobranchii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Elasmobranchii.
+authority: Chen and Cuny 2003
+type_species: Parvicorona dacrysulca
+type_species_note: The only valid species.
+summary: Late Triassic shark of southwest China known only from skin denticles.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 233.6
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Parvicorona dacrysulca
+  authority: Chen and Cuny 2003
+  first_ma: 237
+  last_ma: 233.6
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Zhuganpo
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Julian
+  occurrences: 2
+  ma: [233.6, 237.0]
+  id: zhuganpo-china
+- formation: Wayao
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Julian
+  occurrences: 1
+  ma: [233.6, 237.0]
+  id: wayao-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/vector.svg
+  png: https://images.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417/raster/512x252.png
+  page: https://www.phylopic.org/images/d5c50aee-e11c-4063-8903-cc6604a6b417
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diademodus hydei
+  matched: Elasmobranchii
+  genus_level: false
+sources:
+- kind: original
+  text: L. Chen and G. Cuny. 2003. Discovery of the Middle-Late Triassic elasmobranch ichthyoliths from the Guanling
+    area, Guizhou, SW China. Geological Bulletin of China 22(4):237-247
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parvicorona (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parvicorona
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

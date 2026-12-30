@@ -1,0 +1,72 @@
+name: Brachymylus
+rank: genus
+parent: callorhinchidae
+incertae_sedis: false
+placement_note: ''
+authority: Smith Woodward 1894
+type_species: Brachymylus latus
+type_species_note: The only valid species.
+summary: Jurassic chimaera of Europe close to the living elephantfishes, known from tooth plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 192.9
+  last_ma: 184.2
+  early_interval: Pliensbachian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Brachymylus latus
+  authority: Duffin 1996
+  first_ma: 192.9
+  last_ma: 184.2
+  interval: Pliensbachian
+  reference: original description
+formations:
+- formation: Amaltheus Shale
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Spinatum
+  occurrences: 1
+  ma: [184.2, 192.9]
+  id: amaltheus-shale-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34/vector.svg
+  png: https://images.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34/raster/512x182.png
+  page: https://www.phylopic.org/images/ca376e77-d339-4dcc-9719-b09d346eee34
+  attribution: Tambja (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Callorhinchus callorynchus
+  matched: Callorhinchidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brachymylus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brachymylus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Brachymylus”. English Wikipedia, revision 1386246042.
+  url: https://en.wikipedia.org/w/index.php?title=Brachymylus&oldid=1386246042
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

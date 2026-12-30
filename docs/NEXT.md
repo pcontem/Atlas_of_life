@@ -5,6 +5,49 @@
 
 
 
+# Chondrichthyes III — rays, skates and sawfishes (2026-12-29)
+
+Done: atlas.yml run 101, 35 clade entries, 279 genus drafts, 66 excluded names. One-line summaries written by hand from the harvested text and general knowledge of the group (nine composed from the PBDB record); ages and countries compared with the data by script;
+every entry carries a note to check them. Present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Neoselachii of Chondrichthyes II: merge I and II first. With it the cartilaginous fishes have their genus volumes.
+
+Open:
+- **Pteromylaeus** (for the owner): kept by the Catalogue of Life, included in Aetomylaeus by English Wikipedia; both have entries.
+- **Xiphotrygon** is probably the same as Heliobatis: find the reference and move it to the excluded names.
+- **Sawskates**: thirteen genera that PBDB files in Sclerorhynchidae have no family in recent work and stand in Sclerorhynchoidei, *incertae sedis*.
+- **Asterodermidae** is a natural group in one analysis of 2025 and a series of branches in another.
+- **Disc width**: most stingrays are measured by the width of the disc. The atlas has no field for it, so they have no size.
+- PBDB ranges of Raja, Dasyatis, Rhinobatos, Pristis, Gymnura and Rhinoptera reach too far back (old, wide use of the names).
+- Images were looked at on contact sheets (Greek vases and paintings of the god Hypnos, maps, egg cases, a king of the title Raja taken out); drawings of living rays are filed as `life`: check them in the triage page.
+
+# Chondrichthyes II — hybodonts and sharks (2026-12-29)
+
+Done: atlas.yml runs 97, 100 and 102, 64 clade entries, 477 genus drafts, 110 excluded names. One-line summaries of about 435 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB record;
+ages and countries compared with the data by script; every entry carries a note to check them. Present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Elasmobranchii of Chondrichthyes I, which must be merged first.
+
+Open:
+- **For the owner, one genus or two**: *Galeolamna* (Catalogue of Life; a synonym of Carcharhinus for PBDB), *Cosmopolitodus* and Carcharodon, *Carcharomodus* and Isurus, *Megaselachus* and Otodus, *Centroselachus* and Centroscymnus.
+- **PBDB ranges that are too old**: many living genera (Carcharodon, Isurus, Squalus, Squatina, Etmopterus, Hemipristis...) carry Mesozoic records from the old, wide use of the names. Each has a note.
+- **"Heterodontidae" of PBDB** holds a dozen Palaeozoic and Mesozoic spines and teeth (Hoplonchus, Lepracanthus, Lispacanthus...); they stand in Euselachii, *incertae sedis*. Some may be nomina dubia.
+- **Hybodont families** need a recent revision; *Hybodus*, *Lissodus* and *Polyacrodus* are collective names.
+- **Protospinax, Palaeocarcharias, Paraorthacodus** and the family Orthacodontidae: studies disagree, see their placement notes.
+- **Formation names that are probably one unit**: this volume brings Dakota Sandstone (beside Dakota) and Headon Beds (beside Headon Hill) from PBDB; add them to `ALIASES` in `make_formations.py` after checking.
+- Images were looked at on contact sheets (maps, jaws and X-rays of living sharks, dishes, portraits taken out); drawings of living sharks are filed as `life`: check them in the triage page.
+
+# Chondrichthyes I — acanthodians, chimaeras and Palaeozoic sharks (2026-12-29)
+
+Done: atlas.yml runs 96 and 99, 58 clade entries, 478 genus drafts, 30 excluded names. One-line summaries of about 300 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB record (group, age, countries);
+ages and countries of all summaries were compared with the data by script; every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. The volume opens Chondrichthyes: II and III hang from it.
+
+Open:
+- **Thrinacodus** (for the owner): the Devonian shark has the same name as the living rodent entry of Rodentia II. It has no entry until the owner chooses how to tell homonyms apart (see also *Leiodon*, *Aulacocephalus*); *Thrinacoselache*, now usually included in it, has one.
+- **About 115 names without an age**: old names from Jordan's and Sepkoski's lists (Apodometes, Hoplodus, Mylax, Ochlodus, Pternodus...) with an authority and nothing else. Many are nomina dubia: read the Handbook of Paleoichthyology (Stahl 1999; Ginter, Hampe and Duffin 2010).
+- **Euctenius** is more likely part of an amphibian than a eugeneodont; **Palaeospondylus** stands in Gnathostomata because no study agrees with another.
+- **Psammodontidae and Copodontidae**: the contents follow PBDB; recent work keeps one or two genera in each.
+- **Tomodus** and **Oracanthus** (Carboniferous holocephalans) are free names now but were not in the harvest: ask for them with `extra`. Other names found in the clade articles and missing here: Teslepis, Sodolepis, Solinalepis, Heslerodoides, Hokomata.
+- **Prognathodus** is a holocephalan name in PBDB (a synonym of Myriacanthus) but also a well-known mosasaur without an entry in Lepidosauria I: harvest the mosasaur.
+- **Areyongalepis** waits for the volume of jawless vertebrates.
+- Images were looked at on contact sheets (ferns, a city, a poem, a snail, faunal charts taken out); drawings of living chimaeras are filed as `life`: check them in the triage page.
+
 # Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes (2026-12-29)
 
 Done: atlas.yml runs 89, 92 and 95, 73 clade entries, 591 genus drafts, 23 excluded names. One-line summaries written by hand from general knowledge of the group and compared with the harvested text; every entry carries a note to check them. Greatest lengths

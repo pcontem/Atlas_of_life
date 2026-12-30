@@ -1,0 +1,79 @@
+name: Onychoselache
+rank: genus
+parent: hybodontiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Hybodontiformes.
+authority: Dick 1978
+type_species: Onychoselache traquairi
+type_species_note: The only valid species.
+summary: Early Carboniferous hybodont of Scotland with large leg-like pectoral fins for moving on the bottom.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 346.7
+  last_ma: 335.9
+  early_interval: Visean
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Onychoselache traquairi
+  authority: Dick 1978
+  first_ma: 346.7
+  last_ma: 335.9
+  interval: Visean
+  reference: original description
+formations:
+- formation: Glencartholm Volcanic Beds
+  group: Upper Border
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Arundian
+  occurrences: 1
+  ma: [339.9, 346.7]
+  id: glencartholm-volcanic-beds-united-kingdom
+- formation: Gullane
+  group: Strathclyde
+  members: [Wardie shales]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Asbian
+  occurrences: 1
+  ma: [335.9, 339.9]
+  id: gullane-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Hybodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. R. F. Dick. 1978. On the Carboniferous shark Tristychius arcuatus Agassiz from Scotland. Transactions
+    of the Royal Society of Edinburgh 70(4):63-108
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Onychoselache (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Onychoselache
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

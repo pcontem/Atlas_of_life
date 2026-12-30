@@ -1,0 +1,91 @@
+name: Platyrhizodon
+rank: genus
+parent: carcharhiniformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Carcharhiniformes.
+authority: Guinot et al. 2013
+type_species: ''
+type_species_note: ''
+summary: Late Cretaceous ground shark of Europe known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  early_interval: Santonian
+  late_interval: Campanian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Platyrhizodon barbei
+  authority: Guinot et al. 2013
+  first_ma: 85.7
+  last_ma: 72.2
+  interval: Santonian–Campanian
+  reference: ''
+- name: Platyrhizodon gracilis
+  authority: Guinot et al. 2013
+  first_ma: 85.7
+  last_ma: 72.2
+  interval: Santonian–Campanian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Aisne, Ardennes, Somme]
+  interval: Late Santonian–Early Campanian
+  occurrences: 5
+  ma: [72.2, 85.7]
+  id:
+  - unnamed-hallencourt-lower-horizon-france
+  - unnamed-seru-france
+  - unnamed-villers-devant-le-thour-france
+- formation: Newhaven Chalk
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: newhaven-chalk-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Carcharhiniformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Guinot, C. J. Underwood, H. Cappetta, and D. J. Ward. 2013. Sharks (Elasmobranchii: Euselachii) from
+    the Late Cretaceous of France and the UK. Journal of Systematic Palaeontology 11:589-671'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Platyrhizodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platyrhizodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Carcharhiniformes”. English Wikipedia, revision 1389839659.
+  url: https://en.wikipedia.org/w/index.php?title=Carcharhiniformes&oldid=1389839659
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

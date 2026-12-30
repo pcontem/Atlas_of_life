@@ -1189,3 +1189,13 @@ wide sense; **Teleostei XV** = Labriformes, Centrarchiformes and Acropomatiforme
   (Synapsida) were taken out of those `excluded.yaml` files, since the names are valid for the fishes. Two genera with entries cannot share a name yet: see docs/NEXT.md.
 - **Formations named with a landscape word** ("Ridge") no longer claim every site with that word in its name (`PLACE_WORDS` in `scripts/make_formations.py`).
 - *Mioplosus*, harvested with the perches because PBDB files it in Percidae, is written in Latidae (Teleostei XI).
+
+## 2026-12-29 — After the bony fishes: Chondrichthyes I, II and III
+The owner asked for the next three volumes without naming them. The bony fishes are complete, so the next group along the tree is Chondrichthyes, the cartilaginous fishes, with about 1,240 genera. It is cut at its natural divisions:
+**Chondrichthyes I** = the acanthodians and other stem chondrichthyans, Holocephali, the symmoriiforms and the elasmobranchs outside Euselachii (about 480 genera); **Chondrichthyes II** = Euselachii without the rays: hybodonts and
+sharks (about 480); **Chondrichthyes III** = Batomorphi, the rays (about 280). II hangs from Elasmobranchii of volume I, III from Neoselachii of volume II: merge in that order. A census of Placodermi (388 genera) was made on the branch
+`data/placodermi`: it is the next group.
+- **Acanthodians** are a series of branches on the stem of the cartilaginous fishes, so Acanthodii and Climatiiformes, both paraphyletic, get no clade; their families and the other orders stand in Chondrichthyes.
+- **Homonyms among the excluded names**: *Isurus* (Teleostei X), *Oxynotus* (Aves VI), *Tomodus* (Sanu) and *Oracanthus* (Xenarthra) leave those `excluded.yaml` files, since the names are valid for cartilaginous fishes.
+- **Two PBDB records with one genus name**: the harvest keeps the last one. For *Oxynotus* and *Rhina* the drafts take the record of the cartilaginous fish that PBDB treats as valid.
+- **Old names of living genera** that PBDB lists as valid without species (*Notidanus*, *Scyllium*, *Uraptera*...) get no entry when GBIF names the senior genus: they are in `excluded.yaml`, the others in `data/census/not_written.yaml`.

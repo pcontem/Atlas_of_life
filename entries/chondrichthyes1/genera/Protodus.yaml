@@ -1,0 +1,70 @@
+name: Protodus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Protodontidae.
+authority: Woodward 1892
+type_species: Protodus jexi
+type_species_note: The only valid species.
+summary: Early Devonian cartilaginous fish of Canada known from small single-cusped teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 393.47
+  early_interval: Lochkovian
+  late_interval: Early Devonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Protodus jexi
+  authority: Woodward 1892
+  first_ma: 413.02
+  last_ma: 393.47
+  interval: Early Devonian
+  reference: original description
+formations:
+- formation: Campbellton
+  group: ''
+  members: []
+  country: Canada
+  regions: [New Brunswick]
+  interval: Pragian–Emsian
+  occurrences: 1
+  ma: [393.47, 413.02]
+  id: campbellton-canada
+- formation: Ben Nevis
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. Turner and R. F. Miller. 2008. Protodus jexi Woodward, 1892 (Chondrichthyes), from the Lower Devonian
+    Campbellton Formation, New Brunswick, Canada. Acta Geologica Polonica 58(2):133-145
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

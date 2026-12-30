@@ -1,0 +1,77 @@
+name: Cacheacanthus
+rank: genus
+parent: ischnacanthidae
+incertae_sedis: false
+placement_note: ''
+authority: Burrow 2007
+type_species: Cacheacanthus utahensis
+type_species_note: The only valid species.
+summary: Ischnacanthid "acanthodian" with teeth fused to the jaws of the Early Devonian of the United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Cacheacanthus utahensis
+  authority: Burrow 2007
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Water Canyon
+  group: ''
+  members: [' Grassy Flat', Lower Grassy Flat]
+  country: United States
+  regions: [Utah]
+  interval: Emsian
+  occurrences: 2
+  ma: [393.47, 410.62]
+  id: water-canyon-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: unnamed-south-lakeside-mountains-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309/vector.svg
+  png: https://images.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309/raster/512x159.png
+  page: https://www.phylopic.org/images/f9e685c9-54a4-4fbc-a37f-82dd5f765309
+  attribution: RPDearden
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ischnacanthus gracilis
+  matched: Ischnacanthidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Burrow. 2007. Early Devonian (Emsian) acanthodian faunas of the Western USA. Journal of Paleontology
+    81(5):824-840
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cacheacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cacheacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

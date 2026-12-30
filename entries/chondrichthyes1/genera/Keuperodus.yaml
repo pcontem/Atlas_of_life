@@ -1,0 +1,70 @@
+name: Keuperodus
+rank: genus
+parent: jalodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Ivanov et al. 2021
+type_species: Keuperodus brodiei
+type_species_note: The only valid species.
+summary: Late Triassic jalodont of England, the youngest member of its family.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 227.3
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Keuperodus brodiei
+  authority: (Woodward 1893)
+  first_ma: 237
+  last_ma: 227.3
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Arden Sandstone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Carnian
+  occurrences: 4
+  ma: [227.3, 237.0]
+  id: arden-sandstone-united-kingdom
+- formation: Grabfield
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: grabfield-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. O. Ivanov, C. J. Duffin, and M. Richter. 2021. Youngest jalodontid shark from the Triassic of Europe
+    and a revision of the Jalodontidae. Journal of Vertebrate Paleontology 41(e1931259)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Keuperodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Keuperodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,106 @@
+name: Amtaaguar
+rank: genus
+parent: myliobatidae
+incertae_sedis: false
+placement_note: ''
+authority: De Pasqua et al. 2025
+type_species: Amtaaguar crassus
+type_species_note: The only valid species.
+summary: Palaeogene eagle ray known from tooth plates.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 5.333
+  early_interval: Thanetian
+  late_interval: Messinian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Amtaaguar crassus
+  authority: (Gervais 1852)
+  first_ma: 59.24
+  last_ma: 5.333
+  interval: Thanetian–Messinian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Portugal
+  regions: []
+  interval: MN 5–Late Miocene
+  occurrences: 2
+  ma: [5.333, 15.98]
+  id: [unnamed-penedo-portugal, unnamed-quinta-do-farinheira-portugal]
+- formation: Vincentown
+  group: ''
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: vincentown-united-states
+- formation: Coosawatchie
+  group: Hawthorne
+  members: []
+  country: United States
+  regions: [South Carolina]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: coosawatchie-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Algeria
+  regions: []
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: unnamed-les-planteurs-algeria
+- formation: Gran Bajo del Gualicho
+  group: ''
+  members: [Saladar]
+  country: Argentina
+  regions: [Río Negro]
+  interval: Early Miocene–Middle Miocene
+  occurrences: 1
+  ma: [11.63, 23.04]
+  id: gran-bajo-del-gualicho-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/vector.svg
+  png: https://images.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3/raster/512x429.png
+  page: https://www.phylopic.org/images/ebdc09b9-659e-40e7-9323-1ac53d650aa3
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aetobatus
+  matched: Myliobatidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. De Pasqua, A. M. Aranciaga Rolando, F. L. Agnolín, L. C. Gaetano, and S. Bogan. 2025. A new Myliobatiformes
+    (Chondrichthyes, Batoidea) from the Miocene of Río Negro Province, Argentina and a review of the fossil Myliobatiformes
+    of Argentina. Historical Biology 37(3):529-547
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amtaaguar (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amtaaguar
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

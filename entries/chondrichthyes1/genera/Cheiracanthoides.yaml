@@ -1,0 +1,104 @@
+name: Cheiracanthoides
+rank: genus
+parent: climatiidae
+incertae_sedis: false
+placement_note: ''
+authority: Wells 1944
+type_species: Cheiracanthoides comptus
+type_species_note: The only valid species.
+summary: Climatiid "acanthodian" of the Early Devonian to Middle Devonian of Russia, Estonia and other countries.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 387.95
+  early_interval: Emsian
+  late_interval: Eifelian
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Cheiracanthoides comptus
+  authority: Wells 1944
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Shanda Horizon
+  group: ''
+  members: [Lower Shanda Beds]
+  country: Russia
+  regions: []
+  interval: Late Emsian
+  occurrences: 6
+  ma: [393.47, 399.5]
+  id: shanda-horizon-russia
+- formation: Salairka Horizon
+  group: ''
+  members: [Lower Salairka Beds, Middle Salairka Beds, Upper Salairka Beds]
+  country: Russia
+  regions: []
+  interval: Early Emsian
+  occurrences: 5
+  ma: [399.5, 410.62]
+  id: salairka-horizon-russia
+- formation: Belovo Horizon
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Early Emsian
+  occurrences: 3
+  ma: [399.5, 410.62]
+  id: belovo-horizon-russia
+- formation: Narva
+  group: ''
+  members: [Vadja]
+  country: Estonia
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: narva-estonia
+- formation: Osveya
+  group: ''
+  members: []
+  country: Belarus
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: osveya-belarus
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Climatiiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cheiracanthoides (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cheiracanthoides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Saltirius
+rank: genus
+parent: myliobatiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Dasyatoidea.
+authority: Cook et al. 2014
+type_species: Saltirius utahensis
+type_species_note: The only valid species.
+summary: Eocene freshwater stingray of Utah known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 39.7
+  last_ma: 37
+  early_interval: Eocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Saltirius utahensis
+  authority: Cook et al. 2014
+  first_ma: 39.7
+  last_ma: 37
+  interval: Eocene
+  reference: original description
+formations:
+- formation: '"Brian Head"'
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Duchesnean
+  occurrences: 1
+  ma: [37.0, 39.7]
+  id: brian-head-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/vector.svg
+  png: https://images.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e/raster/994x1024.png
+  page: https://www.phylopic.org/images/da785df5-d023-420e-9597-59dbdbc0d29e
+  attribution: A. R. McCulloch (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Dasyatis brevicaudata
+  matched: Dasyatoidea
+  genus_level: false
+sources:
+- kind: original
+  text: T. D. Cook, J. G. Eaton, M. G. Newbrey, and M. V. H. Wilson. 2014. A new genus and species of freshwater
+    stingray (Myliobatiformes, Dasyatoidea) from the latest middle Eocene of Utah, U.S.A. Journal of Paleontology
+    88(3):497-503
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Saltirius (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saltirius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

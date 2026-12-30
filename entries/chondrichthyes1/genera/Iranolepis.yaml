@@ -1,0 +1,68 @@
+name: Iranolepis
+rank: genus
+parent: climatiidae
+incertae_sedis: false
+placement_note: ''
+authority: Hairapetian et al. 2006
+type_species: Iranolepis ginteri
+type_species_note: The only valid species.
+summary: Climatiid "acanthodian" of the Late Devonian of Iran.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 379
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Iranolepis ginteri
+  authority: Hairapetian et al. 2006
+  first_ma: 382.31
+  last_ma: 379
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Iran
+  regions: [Esfahan]
+  interval: Early Frasnian
+  occurrences: 2
+  ma: [379.0, 382.31]
+  id: unnamed-chahriseh-sample-gi4-iran
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Climatiiformes
+  genus_level: false
+sources:
+- kind: original
+  text: V. Hairapetian, J. Valiukevičius, and C. J. Burrow. 2006. Early Frasnian acanthodians from central Iran.
+    Acta Palaeontologica Polonica 51(3):499-520
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Iranolepis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Iranolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

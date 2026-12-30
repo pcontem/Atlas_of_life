@@ -1,0 +1,96 @@
+name: Clerolamna
+rank: genus
+parent: mitsukurinidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhelezko 1999
+type_species: Clerolamna umovae
+type_species_note: The only valid species.
+summary: Eocene goblin shark relative of the Urals region.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 33.9
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Clerolamna umovae
+  authority: Zhelezko 1999
+  first_ma: 48.07
+  last_ma: 33.9
+  interval: Lutetian–Priabonian
+  reference: original description
+formations:
+- formation: Osinovaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: osinovaya-russia
+- formation: Tavda
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sverdlovsk Oblast]
+  interval: Middle Eocene–Priabonian
+  occurrences: 2
+  ma: [33.9, 48.07]
+  id: tavda-russia
+- formation: Kiev
+  group: ''
+  members: [upper]
+  country: Ukraine
+  regions: [Kirovograd]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: kiev-ukraine
+- formation: Buchak
+  group: ''
+  members: []
+  country: Ukraine
+  regions: [Luhansk]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: buchak-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/41f62d55-3c86-4204-b753-dfff8f11c6d3/vector.svg
+  png: https://images.phylopic.org/images/41f62d55-3c86-4204-b753-dfff8f11c6d3/raster/512x117.png
+  page: https://www.phylopic.org/images/41f62d55-3c86-4204-b753-dfff8f11c6d3
+  attribution: Haplochromis (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Mitsukurina owstoni
+  matched: Mitsukurinidae
+  genus_level: false
+sources:
+- kind: original
+  text: V. I. Zhelezko. 1999. Taxonomic names, in Elasmobranchii and Palaeogene biostratigraphy of Trans Urals and
+    central Asia. Materials on the Stratigraphy and Paleontology of the Urals 3:1-323
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Clerolamna (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Clerolamna
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

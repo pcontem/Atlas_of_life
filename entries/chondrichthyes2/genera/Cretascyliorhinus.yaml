@@ -1,0 +1,116 @@
+name: Cretascyliorhinus
+rank: genus
+parent: scyliorhinidae
+incertae_sedis: false
+placement_note: ''
+authority: Underwood and Mitchell 1999
+type_species: Cretascyliorhinus destombesi
+type_species_note: The only valid species.
+summary: Cretaceous catshark of Europe known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 85.7
+  early_interval: Albian
+  late_interval: Coniacian
+  pbdb_occurrences: 27
+  note: ''
+species:
+- name: Cretascyliorhinus destombesi
+  authority: (Cappetta 1977)
+  first_ma: 113.2
+  last_ma: 85.7
+  interval: Albian–Coniacian
+  reference: original description
+formations:
+- formation: Hunstanton
+  group: ''
+  members: [Dulcey Dock, Queen Rocks, Red Cliff Hole, Speeton Beck]
+  country: United Kingdom
+  regions: [England]
+  interval: Middle Albian–Early Cenomanian
+  occurrences: 15
+  ma: [93.9, 110.1]
+  id: hunstanton-united-kingdom
+- formation: Speeton Clay
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Early Albian–Middle Albian
+  occurrences: 4
+  ma: [106.3, 113.2]
+  id: speeton-clay-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Marne]
+  interval: Early Albian–Late Albian
+  occurrences: 3
+  ma: [100.5, 113.2]
+  id: unnamed-pargny-sur-saulx-horizon-h0-france
+- formation: Hibernian Greensand
+  group: ''
+  members: [Kilcoan Sands]
+  country: United Kingdom
+  regions: [Northern Ireland]
+  interval: Coniacian
+  occurrences: 2
+  ma: [85.7, 89.8]
+  id: hibernian-greensand-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Middle Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id:
+  - unnamed-barrington-channel-united-kingdom
+  - unnamed-southerham-grey-pit-lewes-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-ascheloh-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Scyliorhinidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. J. Underwood and S. F. Mitchell. 1999. Albian and Cenomanian selachian assemblages from north-east England.
+    Special Papers in Palaeontology 60:9-59
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cretascyliorhinus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cretascyliorhinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

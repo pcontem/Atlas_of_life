@@ -1,0 +1,114 @@
+name: Moerigaleus
+rank: genus
+parent: hemigaleidae
+incertae_sedis: false
+placement_note: ''
+authority: Underwood and Ward 2011
+type_species: Moerigaleus vitreodon
+type_species_note: The only valid species.
+summary: Eocene and Oligocene weasel shark of Egypt known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Moerigaleus vitreodon
+  authority: Underwood and Ward 2011
+  first_ma: 48.07
+  last_ma: 33.9
+  interval: Lutetian–Priabonian
+  reference: original description
+formations:
+- formation: Birket Qarun
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: Priabonian
+  occurrences: 3
+  ma: [33.9, 37.71]
+  id: birket-qarun-egypt
+- formation: Wadi Garawi
+  group: Maadi
+  members: []
+  country: Egypt
+  regions: []
+  interval: Priabonian
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: wadi-garawi-egypt
+- formation: Ashawaq
+  group: ''
+  members: [Shizar]
+  country: Oman
+  regions: [Dhofar]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: ashawaq-oman
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Tunisia
+  regions: [Sidi Bouzid Township]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: unnamed-keb-1-djebel-el-kebar-tunisia
+- formation: Midra Shale
+  group: ''
+  members: []
+  country: QA
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: midra-shale-qa
+- formation: ElQurn
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: elqurn-egypt
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Carcharhiniformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. J. Underwood and D. J. Ward. 2011. New hemigaleid shark form the late Eocene of Wadi Al-Hitan, Egypt.
+    Journal of Vertebrate Paleontology 31(3):707-711
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Moerigaleus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Moerigaleus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

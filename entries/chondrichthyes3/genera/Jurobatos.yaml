@@ -1,0 +1,88 @@
+name: Jurobatos
+rank: genus
+parent: batomorphi
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Galeomorphii.
+authority: Thies 1983
+type_species: Jurobatos cappettai
+type_species_note: The only valid species.
+summary: Early Jurassic ray of Germany known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 182.9
+  last_ma: 170.9
+  early_interval: Toarcian
+  late_interval: Aalenian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Jurobatos cappettai
+  authority: Thies 1983
+  first_ma: 182.9
+  last_ma: 170.9
+  interval: Toarcian–Aalenian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Aalenian
+  occurrences: 1
+  ma: [170.9, 174.7]
+  id: unnamed-moorberg-near-hannover-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Luxembourg
+  regions: []
+  interval: Bifrons
+  occurrences: 1
+  ma: [174.7, 182.9]
+  id: unnamed-dudelange-zoufftgen-section-bed-4-luxembourg
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Bifrons
+  occurrences: 1
+  ma: [174.7, 182.9]
+  id: unnamed-halanzy-rue-des-vergers-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Galeomorphii
+  genus_level: false
+sources:
+- kind: original
+  text: D. Thies. 1983. Jurazeitliche Neoselachier aus Deutschland und S-England (Jurassic neoselachians from German
+    and S-England). Courier Forschungsinstitut Senckenberg 58:1-116
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jurobatos (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jurobatos
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

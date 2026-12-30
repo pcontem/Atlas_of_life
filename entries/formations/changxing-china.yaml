@@ -5,17 +5,32 @@ group: ''
 country: China
 regions: [Jiangxi, Zhejiang]
 location:
-  lat: 31.081
+  lat: 31.08
   lng: 119.707
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 254.14
   last_ma: 251.902
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore, offshore ramp, carbonate indet., marine indet.]
+environment: [offshore, offshore ramp, deep subtidal ramp, carbonate indet., marine indet.]
 lithology: ['"limestone"', lime mudstone]
-pbdb_collections: ['119467', '119468', '119476', '119490', '119491', '119493', '119494', '119495', '123424', '123522',
-  '146334']
+pbdb_collections:
+- '119467'
+- '119468'
+- '119476'
+- '119490'
+- '119491'
+- '119493'
+- '119494'
+- '119495'
+- '119812'
+- '121648'
+- '123424'
+- '123522'
+- '146334'
+- '149441'
+- '149442'
+- '160011'
 includes: []
 summary: ''
 paleoenvironment: ''

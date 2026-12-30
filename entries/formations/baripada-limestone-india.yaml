@@ -1,22 +1,25 @@
 id: baripada-limestone-india
 name: Baripada Limestone
 rank: formation
-group: ''
+group: Khari
 country: India
-regions: [Gujarat, Orissa]
+regions: [Andhra Pradesh, Gujarat, Odisha, Orissa]
 location:
-  lat: 21.893
-  lng: 86.724
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 21.881
+  lng: 86.727
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., paralic indet.]
-lithology: ['"limestone"', '"shale"']
-pbdb_collections: ['42842', '46365']
+environment: [paralic indet., carbonate indet., lagoonal/restricted shallow subtidal]
+lithology: ['"shale"', '"limestone"']
+pbdb_collections: ['42842', '46343', '46356', '46360', '46365', '46366']
 includes:
+- PBDB collection “Mahulia Local, Unit 3, Baripada Beds” has no formation but is a locality of the Baripada Limestone.
+- PBDB collection “Mukurmatia Local, Unit 1, Baripada Beds” has no formation but is a locality of the Baripada Limestone.
 - PBDB collection “Mukurmatia Local, Unit 3, Baripada Beds” has no formation but is a locality of the Baripada Limestone.
+- PBDB collection “Satpautia Local, Unit 1, Baripada Beds” has no formation but is a locality of the Baripada Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -1,0 +1,70 @@
+name: Crassodus
+rank: genus
+parent: hybodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Maisch and Matzke 2016
+type_species: Crassodus reifi
+type_species_note: The only valid species.
+summary: Large Early Jurassic hybodont of the Posidonia Shale of Germany.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 184.2
+  last_ma: 182.9
+  early_interval: Toarcian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Crassodus reifi
+  authority: Maisch and Matzke 2016
+  first_ma: 184.2
+  last_ma: 182.9
+  interval: Toarcian
+  reference: original description
+formations:
+- formation: Posidonienschiefer
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württenburg]
+  interval: Falciferum
+  occurrences: 1
+  ma: [182.9, 184.2]
+  id: posidonia-shale-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/aebde98f-9f35-412e-b0a8-cffa7ad24e1c/vector.svg
+  png: https://images.phylopic.org/images/aebde98f-9f35-412e-b0a8-cffa7ad24e1c/raster/512x133.png
+  page: https://www.phylopic.org/images/aebde98f-9f35-412e-b0a8-cffa7ad24e1c
+  attribution: François-Louis PELISSIER
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Meristodonoides
+  matched: Hybodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. W. Maisch and A. T. Matzke. 2016. A new hybodontid shark (Chondrichthyes, Hybodontiformes) from the Lower
+    Jurassic Posidonienschiefer Formation of Dotternhausen, SW Germany. Neues Jahrbuch für Geologie und Paläontologie
+    - Abhandlungen 280:241-257
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Crassodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crassodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

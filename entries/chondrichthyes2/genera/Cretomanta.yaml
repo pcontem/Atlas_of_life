@@ -1,0 +1,153 @@
+name: Cretomanta
+rank: genus
+parent: aquilolamnidae
+incertae_sedis: false
+placement_note: Compared with Aquilolamna; known from teeth only.
+authority: Case et al. 1990
+type_species: Cretomanta canadensis
+type_species_note: The only valid species.
+summary: Tiny hooked teeth of a Late Cretaceous plankton feeder, perhaps a relative of the eagle shark.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 66
+  early_interval: Cenomanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 32
+  note: ''
+species:
+- name: Cretomanta canadensis
+  authority: Case et al. 1990
+  first_ma: 100.5
+  last_ma: 85.7
+  interval: Cenomanian–Coniacian
+  reference: original description
+formations:
+- formation: Greenhorn Limestone
+  group: Colorado
+  members: [Hartland Shale, Lincoln Limestone, Pfeifer Shale]
+  country: United States
+  regions: [Colorado, Kansas]
+  interval: Middle Cenomanian–Middle Turonian
+  occurrences: 9
+  ma: [89.8, 100.5]
+  id: greenhorn-limestone-united-states
+- formation: Greenhorn
+  group: ''
+  members: [Orman Lake]
+  country: United States
+  regions: [South Dakota]
+  interval: Late Cenomanian–Middle Turonian
+  occurrences: 5
+  ma: [89.8, 100.5]
+  id: greenhorn-united-states
+- formation: Carlile Shale
+  group: Colorado
+  members: [Blue Hill, Codell Sandstone, Fairport, Pool Creek]
+  country: United States
+  regions: [Kansas, Montana, Nebraska, South Dakota]
+  interval: Middle Turonian
+  occurrences: 4
+  ma: [89.8, 93.9]
+  id: carlile-shale-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 4
+  ma: [66.0, 72.2]
+  id: unnamed-level-2-benguerir-morocco
+- formation: Unnamed unit
+  group: Benton
+  members: []
+  country: United States
+  regions: [South Dakota, Texas]
+  interval: Late Turonian
+  occurrences: 3
+  ma: [89.8, 93.9]
+  id:
+  - dakota-sandstone-united-states
+  - unnamed-kiest-boulevard-united-states
+  - unnamed-txi-quarry-midlothian-united-states
+- formation: Graneros Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Kansas, Nebraska]
+  interval: Middle Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: graneros-shale-united-states
+- formation: Dakota
+  group: ''
+  members: []
+  country: United States
+  regions: [Kansas, Nebraska]
+  interval: Middle Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: dakota-united-states
+- formation: Niobrara
+  group: Colorado
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Coniacian
+  occurrences: 1
+  ma: [85.7, 89.8]
+  id: niobrara-canada
+- formation: Ashville
+  group: ''
+  members: [Belle Fourche]
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: ashville-canada
+- formation: Belle Fourche
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: belle-fourche-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b65312ae-91b5-45b1-9553-c192f1000aba/vector.svg
+  png: https://images.phylopic.org/images/b65312ae-91b5-45b1-9553-c192f1000aba/raster/512x212.png
+  page: https://www.phylopic.org/images/b65312ae-91b5-45b1-9553-c192f1000aba
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Cretoxyrhina mantelli
+  matched: Lamniformes
+  genus_level: false
+sources:
+- kind: original
+  text: G. R. Case, T. T. Tokaryk, and D. Baird. 1990. Selachians from the Niobrara Formation of the Upper Cretaceous
+    (Coniacian) of Carrot River, Saskatchewan, Canada. Canadian Journal of Earth Sciences (27):1084-1094
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cretomanta (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cretomanta
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

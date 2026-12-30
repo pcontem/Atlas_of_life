@@ -1,0 +1,105 @@
+name: Woellsteinia
+rank: genus
+parent: mitsukurinidae
+incertae_sedis: false
+placement_note: ''
+authority: Reinecke et al. 2001
+type_species: Woellsteinia kozlovi
+type_species_note: The only valid species.
+summary: Palaeogene goblin shark relative of Europe known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 61.66
+  last_ma: 37.71
+  early_interval: Paleocene
+  late_interval: Bartonian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Woellsteinia kozlovi
+  authority: Adnet 2006
+  first_ma: 56
+  last_ma: 37.71
+  interval: Eocene–Bartonian
+  reference: original description
+formations:
+- formation: Marnes de Donzacq
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Lutetian
+  occurrences: 7
+  ma: [41.03, 48.07]
+  id: marnes-de-donzacq-france
+- formation: Waipara Greensand
+  group: ''
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Selandian–Thanetian
+  occurrences: 3
+  ma: [56.0, 61.66]
+  id: waipara-greensand-new-zealand
+- formation: Ilundain Marls
+  group: ''
+  members: []
+  country: Spain
+  regions: []
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: ilundain-marls-spain
+- formation: Lillebælt Clay
+  group: ''
+  members: []
+  country: Denmark
+  regions: []
+  interval: Ypresian–Lutetian
+  occurrences: 1
+  ma: [41.03, 56.0]
+  id: lilleblt-clay-denmark
+- formation: Kressenberg
+  group: ''
+  members: [Weitwies]
+  country: Austria
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: kressenberg-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/41f62d55-3c86-4204-b753-dfff8f11c6d3/vector.svg
+  png: https://images.phylopic.org/images/41f62d55-3c86-4204-b753-dfff8f11c6d3/raster/512x117.png
+  page: https://www.phylopic.org/images/41f62d55-3c86-4204-b753-dfff8f11c6d3
+  attribution: Haplochromis (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Mitsukurina owstoni
+  matched: Mitsukurinidae
+  genus_level: false
+sources:
+- kind: literature
+  text: A. A. Mannering and N. Hiller. 2008. An early Cenozoic neoselachian shark fauna from the South Pacific.
+    Palaeontology 51(6):1341-1365
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Woellsteinia (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Woellsteinia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,69 @@
+name: Reifella
+rank: genus
+parent: anachronistidae
+incertae_sedis: false
+placement_note: ''
+authority: Ivanov 2021
+type_species: Reifella lata
+type_species_note: The only valid species.
+summary: Middle Permian anachronistid shark of Texas known from tiny teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 266.9
+  early_interval: Roadian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Reifella lata
+  authority: Ivanov 2021
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: original description
+formations:
+- formation: Cutoff
+  group: ''
+  members: [Williams Ranch]
+  country: United States
+  regions: [Texas]
+  interval: Roadian
+  occurrences: 2
+  ma: [266.9, 274.4]
+  id: cutoff-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0d8e714e-e17b-4239-a479-7a6a543b6818/vector.svg
+  png: https://images.phylopic.org/images/0d8e714e-e17b-4239-a479-7a6a543b6818/raster/512x248.png
+  page: https://www.phylopic.org/images/0d8e714e-e17b-4239-a479-7a6a543b6818
+  attribution: Tree of Life App
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Cooleyella peculiaris
+  matched: Anachronistidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. O. Ivanov. 2021. Taxonomic names, in Fish microremains from the Cutoff Formation (Roadian, Middle Permian)
+    of the Guadalupe Mountains, West Texas, USA. Micropaleontology 67:365-402
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Reifella (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Reifella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

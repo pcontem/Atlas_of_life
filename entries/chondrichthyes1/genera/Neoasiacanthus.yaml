@@ -1,0 +1,72 @@
+name: Neoasiacanthus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Acanthodii.
+authority: Wang et al. 1980
+type_species: ''
+type_species_note: ''
+summary: Early Silurian "acanthodian" of China known from fin spines.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 438.6
+  last_ma: 432.9
+  early_interval: Telychian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species: []
+formations:
+- formation: Rongxi
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: rongxi-china
+- formation: Tataaiertage
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: tataaiertage-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Acanthodii
+  genus_level: false
+sources:
+- kind: literature
+  text: Z. Min. 1998. Early Silurian sinacanths (Chondrichthyes) from China. Palaeontology 41(1):157-171
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neoasiacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neoasiacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

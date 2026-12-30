@@ -1,0 +1,121 @@
+name: Lagarodus
+rank: genus
+parent: holocephali
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Lagarodontidae.
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: Late Carboniferous holocephalan with triangular crushing teeth, best known from Russia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 323.4
+  last_ma: 303.7
+  early_interval: Bashkirian
+  late_interval: Kasimovian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Lagarodus angustus
+  authority: (Romanovsky 1864)
+  first_ma: 315.2
+  last_ma: 303.7
+  interval: Moscovian–Kasimovian
+  reference: ''
+- name: Lagarodus specularis
+  authority: (Trautschold 1874)
+  first_ma: 315.2
+  last_ma: 307
+  interval: Moscovian
+  reference: ''
+formations:
+- formation: Mospyne
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Bashkirian
+  occurrences: 2
+  ma: [315.2, 323.4]
+  id: mospyne-ukraine
+- formation: Unnamed unit
+  group: Lower Marine
+  members: []
+  country: Greenland
+  regions: []
+  interval: Moscovian
+  occurrences: 1
+  ma: [307.0, 315.2]
+  id: lower-marine-group-greenland
+- formation: Naco
+  group: ''
+  members: []
+  country: United States
+  regions: [Arizona]
+  interval: Moscovian
+  occurrences: 1
+  ma: [307.0, 315.2]
+  id: naco-united-states
+- formation: Altamont Limestone
+  group: Marmaton
+  members: [Lake Neosho Shale]
+  country: United States
+  regions: [Kansas]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: altamont-limestone-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Moscovian
+  occurrences: 1
+  ma: [307.0, 315.2]
+  id: unnamed-kolumna-district-moscow-russia
+- formation: Foldedal
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Moscovian
+  occurrences: 1
+  ma: [307.0, 315.2]
+  id: foldedal-greenland
+- formation: Ebbadalen
+  group: ''
+  members: [Trikolorfjellet]
+  country: Svalbard
+  regions: []
+  interval: Bashkirian
+  occurrences: 1
+  ma: [315.2, 323.4]
+  id: ebbadalen-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lagarodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lagarodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  reviews: []

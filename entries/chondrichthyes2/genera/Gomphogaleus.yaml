@@ -1,0 +1,79 @@
+name: Gomphogaleus
+rank: genus
+parent: triakidae
+incertae_sedis: false
+placement_note: ''
+authority: Adnet and Cappetta 2008
+type_species: Gomphogaleus rodgersi
+type_species_note: The only valid species.
+summary: Early Eocene houndshark of the United States and France known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gomphogaleus rodgersi
+  authority: (Case 1994)
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Tuscahoma
+  group: ''
+  members: []
+  country: United States
+  regions: [Mississippi]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: tuscahoma-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Picardie]
+  interval: MP 10
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: unnamed-premontre-level-2-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964/vector.svg
+  png: https://images.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964/raster/512x122.png
+  page: https://www.phylopic.org/images/7f26031d-169a-4438-8f17-7d5e418f5964
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Galeorhinus galeus
+  matched: Triakidae
+  genus_level: false
+sources:
+- kind: original
+  text: S. Adnet and H. Cappetta. 2008. New fossil triakid sharks from the early Eocene of Prémontré, France,
+    and comments on fossil record of the family. Acta Palaeontologica Polonica 53:433-448
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gomphogaleus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gomphogaleus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

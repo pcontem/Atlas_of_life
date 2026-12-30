@@ -1,0 +1,70 @@
+name: Diprosopovenator
+rank: genus
+parent: carcharhiniformes
+incertae_sedis: false
+placement_note: ''
+authority: Stumpf et al. 2019
+type_species: Diprosopovenator hilperti
+type_species_note: The only valid species.
+summary: Late Cretaceous ground shark of Germany known from a partial skeleton.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Diprosopovenator hilperti
+  authority: Stumpf et al. 2019
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Hesseltal
+  group: ''
+  members: []
+  country: Germany
+  regions: [Lower Saxony]
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: hesseltal-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Carcharhiniformes
+  genus_level: false
+sources:
+- kind: original
+  text: S. Stumpf, U. Scheer, and J. Kriwet. 2019. A new genus and species of extinct ground shark, †Diprosopovenator
+    hilperti, gen. et sp. nov. (Carcharhiniformes, †Pseudoscyliorhinidae, fam. nov.), from the Upper Cretaceous
+    of Germany. Journal of Vertebrate Paleontology 39(2):e1593185
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Diprosopovenator (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diprosopovenator
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

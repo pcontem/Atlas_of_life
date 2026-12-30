@@ -5,16 +5,44 @@ group: ''
 country: Poland
 regions: [Subcarpathia, Subcarpathian Voivodeship]
 location:
-  lat: 49.672
-  lng: 22.436
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  lat: 49.63
+  lng: 22.235
+  basis: median of 22 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., coastal indet., terrestrial indet., carbonate indet.]
+environment:
+- marine indet.
+- carbonate indet.
+- offshore
+- terrestrial indet.
+- coastal indet.
+- basinal (siliciclastic)
 lithology: ['"shale"', claystone, marl]
-pbdb_collections: ['125331', '174689', '210157', '226876', '226878', '227377', '227378', '241754']
+pbdb_collections:
+- '104941'
+- '125331'
+- '174689'
+- '210157'
+- '226876'
+- '226878'
+- '227377'
+- '227378'
+- '241754'
+- '276528'
+- '276529'
+- '276530'
+- '276531'
+- '276532'
+- '276543'
+- '276544'
+- '276545'
+- '277604'
+- '280427'
+- '280428'
+- '280429'
+- '280430'
 includes: []
 summary: ''
 paleoenvironment: ''

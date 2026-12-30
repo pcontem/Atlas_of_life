@@ -1,0 +1,126 @@
+name: Centrosqualus
+rank: genus
+parent: squalidae
+incertae_sedis: false
+placement_note: ''
+authority: Signeux 1950
+type_species: ''
+type_species_note: ''
+summary: Late Cretaceous dogfish of Lebanon known from whole bodies.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 66
+  early_interval: Santonian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Centrosqualus appendiculatus
+  authority: (Agassiz 1835)
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: ''
+- name: Centrosqualus mustardi
+  authority: Cappetta et al. 2019
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+- name: Centrosqualus primaevus
+  authority: (Pictet 1850)
+  first_ma: 85.7
+  last_ma: 83.6
+  interval: Santonian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Santonian
+  occurrences: 4
+  ma: [83.6, 85.7]
+  id: unnamed-sahil-alma-lebanon
+- formation: Unnamed unit
+  group: ''
+  members: [Jauche]
+  country: Belgium
+  regions: [Brabant]
+  interval: Campanian–Late Maastrichtian
+  occurrences: 3
+  ma: [66.0, 83.6]
+  id: unnamed-folx-les-caves-belgium
+- formation: Northumberland
+  group: Nanaimo
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Late Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: northumberland-canada
+- formation: Mishash
+  group: ''
+  members: []
+  country: Israel
+  regions: []
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: mishash-israel
+- formation: Trivières Chalk
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Early Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: trivieres-chalk-belgium
+- formation: Maastricht
+  group: ''
+  members: [Valkenburg Chalk]
+  country: Belgium
+  regions: [Limburg]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: maastricht-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4b7f790f-6063-4bc2-9f16-68df3a750134/vector.svg
+  png: https://images.phylopic.org/images/4b7f790f-6063-4bc2-9f16-68df3a750134/raster/512x144.png
+  page: https://www.phylopic.org/images/4b7f790f-6063-4bc2-9f16-68df3a750134
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Squalus acanthias acanthias
+  matched: Squalidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Centrosqualus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Centrosqualus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

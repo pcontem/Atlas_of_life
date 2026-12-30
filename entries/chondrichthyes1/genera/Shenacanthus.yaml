@@ -1,0 +1,87 @@
+name: Shenacanthus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Chondrichthyes.
+authority: Zhu et al. 2022
+type_species: Shenacanthus vermiformis
+type_species_note: The only valid species.
+summary: Early Silurian fish of China, a few centimetres long, with a shark-like body and large plates over the
+  shoulders.
+size:
+  length_m: [0.022, 0.022]
+  note: The only specimen, from the cited Wikipedia revision.
+age:
+  first_ma: 438.6
+  last_ma: 432.9
+  early_interval: Telychian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Shenacanthus vermiformis
+  authority: Zhu et al. 2022
+  first_ma: 438.6
+  last_ma: 432.9
+  interval: Telychian
+  reference: original description
+formations:
+- formation: Huixingshao
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: huixingshao-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Shenacanthus vermiformis.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Shenacanthus_vermiformis.jpg/960px-Shenacanthus_vermiformis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Shenacanthus_vermiformis.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2023-01-12'
+  caption: Shenacanthus vermiformis
+  width: 4909
+  height: 6374
+  review: unreviewed
+  local: img/gallery/Shenacanthus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/vector.svg
+  png: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/raster/512x125.png
+  page: https://www.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa
+  attribution: Lankester Edwin Ray (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cladoselache fyleri
+  matched: Chondrichthyes
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Zhu, Q. Li, J. Lu, Y. Chen, J. Wang, Z. Gai, W. Zhao, G. Wei, Y. Yu, P. E. Ahlberg, and M. Zhu. 2022.
+    The oldest complete jawed vertebrates from the early Silurian of China. Nature 609(7929):954-958
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Shenacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Shenacanthus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Shenacanthus”. English Wikipedia, revision 1382299605.
+  url: https://en.wikipedia.org/w/index.php?title=Shenacanthus&oldid=1382299605
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

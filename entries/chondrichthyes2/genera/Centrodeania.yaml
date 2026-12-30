@@ -1,0 +1,102 @@
+name: Centrodeania
+rank: genus
+parent: centrophoridae
+incertae_sedis: false
+placement_note: ''
+authority: Feichtinger et al. 2024
+type_species: ''
+type_species_note: ''
+summary: Gulper shark relative of the end of the Cretaceous and Palaeocene of Europe.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 61.66
+  early_interval: Maastrichtian
+  late_interval: Danian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Centrodeania annae
+  authority: Feichtinger et al. 2024
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: ''
+- name: Centrodeania perchensis
+  authority: Feichtinger et al. 2025
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: ''
+- name: Centrodeania rugosa
+  authority: Feichtinger et al. 2024
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: ''
+formations:
+- formation: Oiching
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Danian
+  occurrences: 4
+  ma: [61.66, 66.0]
+  id: oiching-austria
+- formation: Gerhartsreit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 4
+  ma: [66.0, 72.2]
+  id: gerhartsreit-germany
+- formation: Byala
+  group: ''
+  members: []
+  country: Bulgaria
+  regions: []
+  interval: Late Maastrichtian–Danian
+  occurrences: 2
+  ma: [61.66, 72.2]
+  id: byala-bulgaria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/89591189-a856-4565-a384-820f99f165eb/vector.svg
+  png: https://images.phylopic.org/images/89591189-a856-4565-a384-820f99f165eb/raster/512x81.png
+  page: https://www.phylopic.org/images/89591189-a856-4565-a384-820f99f165eb
+  attribution: Ignacio Contreras
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Deania calcea
+  matched: Centrophoridae
+  genus_level: false
+  w: 512
+  h: 81
+sources:
+- kind: original
+  text: I. Feichtinger, J. Pollerspöck, M. Harzhauser, G. Auer, S. Ćorić, M. Kranner, B. Beaury, and G. Guinot.
+    2024. Earliest Danian outer neritic elasmobranch assemblages reveal an environmentally controlled faunal turnover
+    at the Cretaceous-Palaeogene boundary in the northern Tethyan Realm (Austria). Papers in Palaeontology 10(e1547)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Centrodeania (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Centrodeania
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

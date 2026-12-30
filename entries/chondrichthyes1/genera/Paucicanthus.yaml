@@ -1,0 +1,69 @@
+name: Paucicanthus
+rank: genus
+parent: chondrichthyes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Acanthodii.
+authority: Hanke 2002
+type_species: Paucicanthus vanelsti
+type_species_note: The only valid species.
+summary: Little-known stem chondrichthyan of the Early Devonian of Canada.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Paucicanthus vanelsti
+  authority: Hanke 2002
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Road River
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: road-river-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/vector.svg
+  png: https://images.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8/raster/512x161.png
+  page: https://www.phylopic.org/images/db19e645-0508-41fe-a78d-a2f59dd0b5a8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ptomacanthus anglicus
+  matched: Acanthodii
+  genus_level: false
+sources:
+- kind: original
+  text: G. F. Hanke. 2002. Paucicanthus vanelsti gen. et sp. nov., an Early Devonian (Lochkovian) acanthodian that
+    lacks paired fin-spines. Canadian Journal of Earth Sciences 39(7):1071-1083
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paucicanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paucicanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

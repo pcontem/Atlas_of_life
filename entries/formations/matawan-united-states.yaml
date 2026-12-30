@@ -1,21 +1,36 @@
 id: matawan-united-states
 name: Matawan
 rank: formation
-group: ''
+group: Jackson, Matawan, Selma
 country: United States
-regions: [Maryland]
+regions:
+- Alabama
+- Arkansas
+- Delaware
+- Florida
+- Georgia
+- Louisiana
+- Maryland
+- Missouri
+- New Jersey
+- New Mexico
+- North Carolina
+- South Dakota
+- Texas
+- Virginia
 location:
-  lat: 39.11
-  lng: -76.54
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 39.088
+  lng: -76.505
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
 lithology: [not reported]
-pbdb_collections: ['127182']
-includes: []
+pbdb_collections: ['127182', '127191', '127192', '127193']
+includes:
+- PBDB collection “Post 218, 205, Summit Bridge (Matawan Gp.)” has no formation but is a locality of the Matawan.
 summary: ''
 paleoenvironment: ''
 sources:

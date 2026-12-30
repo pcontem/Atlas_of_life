@@ -1,0 +1,59 @@
+name: Taklamakanolepis
+rank: genus
+parent: mongolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Andreev et al. 2020
+type_species: Taklamakanolepis asiaticus
+type_species_note: The only valid species.
+summary: Fish known only from scales, filed with the mongolepids of the Silurian of China.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 438.6
+  last_ma: 432.9
+  early_interval: Telychian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Taklamakanolepis asiaticus
+  authority: Andreev et al. 2020
+  first_ma: 438.6
+  last_ma: 432.9
+  interval: Telychian
+  reference: original description
+formations:
+- formation: Yimugantawu
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: yimugantawu-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: P. S. Andreev, W. Zhao, N. Wang, M. M. Smith, Q. Li, X. Cui, M. Zhu, and I. J. Sansom. 2020. Early Silurian
+    chondrichthyans from the Tarim Basin (Xinjiang, China). PLOS ONE 15(2):e0228589
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Taklamakanolepis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Taklamakanolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

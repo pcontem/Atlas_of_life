@@ -1,0 +1,79 @@
+name: Fortscottella
+rank: genus
+parent: elasmobranchii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Selachii.
+authority: Gunnell 1931
+type_species: Fortscottella gemmicula
+type_species_note: The only valid species.
+summary: Late Carboniferous fish of the United States named from microscopic remains, thought to come from a shark.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 312.8
+  last_ma: 303.7
+  early_interval: Pennsylvanian
+  late_interval: Kasimovian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Fortscottella gemmicula
+  authority: Gunnell 1933
+  first_ma: 307
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: original description
+formations:
+- formation: Cherryvale Shale
+  group: Kansas City
+  members: [Quivira]
+  country: United States
+  regions: [Missouri]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
+- formation: Minturn
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Desmoinesian
+  occurrences: 1
+  ma: [306.0, 312.8]
+  id: minturn-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/vector.svg
+  png: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/raster/512x110.png
+  page: https://www.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hexanchus griseus
+  matched: Selachii
+  genus_level: false
+sources:
+- kind: literature
+  text: F. H. Gunnell. 1933. Conodonts and fish remains from the Cherokee, Kansas City, and Wabaunsee Groups of
+    Missouri and Kansas. Journal of Paleontology 7(3):261-297
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Fortscottella (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fortscottella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

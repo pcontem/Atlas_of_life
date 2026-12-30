@@ -1,0 +1,88 @@
+name: Curvorudentis
+rank: genus
+parent: galeomorphi
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Galeomorphii.
+authority: Begat et al. 2026
+type_species: Curvorudentis prorogatus
+type_species_note: The only valid species.
+summary: Little-known shark known from isolated remains of the Middle Jurassic to Late Jurassic of Poland and Germany.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 165.3
+  last_ma: 152.21
+  early_interval: Callovian
+  late_interval: Kimmeridgian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Curvorudentis prorogatus
+  authority: (Kriwet 2003)
+  first_ma: 165.3
+  last_ma: 152.21
+  interval: Callovian–Kimmeridgian
+  reference: original description
+formations:
+- formation: Jasna Gora
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Late Callovian
+  occurrences: 2
+  ma: [161.5, 165.3]
+  id: jasna-gora-poland
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Late Callovian
+  occurrences: 1
+  ma: [161.5, 165.3]
+  id: unnamed-keby-1-37-drill-core-golczewo-poland
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Early Kimmeridgian
+  occurrences: 1
+  ma: [152.21, 154.8]
+  id: unnamed-mahlstetten-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Galeomorphii
+  genus_level: false
+sources:
+- kind: original
+  text: A. Begat, E. Villalobos-Segura, M. Amadori, S. Klug, and J. Kriwet. 2026. Revision of the extinct shark
+    Synechodus prorogatus Kriwet, 2003 (Chondrichthyes, Elasmobranchii) and its galeomorph affiliation. Swiss Journal
+    of Palaeontology 145:303-311
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Curvorudentis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Curvorudentis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

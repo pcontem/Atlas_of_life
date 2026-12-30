@@ -1,0 +1,78 @@
+name: Proheterodontus
+rank: genus
+parent: heterodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Underwood and Ward 2004
+type_species: Proheterodontus sylvestris
+type_species_note: The only valid species.
+summary: Middle Jurassic bullhead shark of England known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 165.3
+  early_interval: Bathonian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Proheterodontus sylvestris
+  authority: Underwood and Ward 2004
+  first_ma: 168.2
+  last_ma: 165.3
+  interval: Bathonian
+  reference: original description
+formations:
+- formation: White Limestone
+  group: Great Oolite
+  members: [Bladon]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 2
+  ma: [165.3, 168.2]
+  id: white-limestone-united-kingdom
+- formation: Forest Marble
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: forest-marble-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c7fc467a-12ab-4034-9da0-62d225d835f4/vector.svg
+  png: https://images.phylopic.org/images/c7fc467a-12ab-4034-9da0-62d225d835f4/raster/512x202.png
+  page: https://www.phylopic.org/images/c7fc467a-12ab-4034-9da0-62d225d835f4
+  attribution: M Kolmann
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Heterodontus
+  matched: Heterodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. J. Underwood and D. J. Ward. 2004. Neoselachian sharks and rays from the British Bathonian (Middle Jurassic).
+    Palaeontology 47(3):447-501
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proheterodontus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proheterodontus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

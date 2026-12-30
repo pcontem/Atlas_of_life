@@ -1,0 +1,72 @@
+name: Serratodus
+rank: genus
+parent: petalodontiformes
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: Petalodont known from teeth of the Permian of the United States and Japan.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 293.52
+  last_ma: 290.1
+  early_interval: Sakmarian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species: []
+formations:
+- formation: Wreford Limestone
+  group: Chase
+  members: [Havensville Shale]
+  country: United States
+  regions: [Kansas]
+  interval: Sakmarian
+  occurrences: 1
+  ma: [290.1, 293.52]
+  id: wreford-limestone-united-states
+- formation: Ryozensan limestone
+  group: ''
+  members: []
+  country: Japan
+  regions: []
+  interval: Sakmarian
+  occurrences: 1
+  ma: [290.1, 293.52]
+  id: ryozensan-limestone-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/vector.svg
+  png: https://images.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32/raster/512x207.png
+  page: https://www.phylopic.org/images/dc8bf8b2-e16f-46a7-b6f1-a7f9da6f0d32
+  attribution: SeismicShrimp
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Janassa bituminosa
+  matched: Petalodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Serratodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Serratodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
+  reviews: []

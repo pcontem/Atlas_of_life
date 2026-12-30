@@ -1,0 +1,68 @@
+name: Macrodontacanthus
+rank: genus
+parent: holocephali
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Holocephali.
+authority: Romer 1942
+type_species: Macrodontacanthus kingi
+type_species_note: The only valid species.
+summary: Little-known holocephalan of the Permian of the United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 290.1
+  last_ma: 283.3
+  early_interval: Artinskian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Macrodontacanthus kingi
+  authority: Romer 1942
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Wichita
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: wichita-group-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a8b60e4b-b934-47b6-a19a-98105d2d1087/vector.svg
+  png: https://images.phylopic.org/images/a8b60e4b-b934-47b6-a19a-98105d2d1087/raster/512x372.png
+  page: https://www.phylopic.org/images/a8b60e4b-b934-47b6-a19a-98105d2d1087
+  attribution: ДиБгд
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Deltoptychius armigerus
+  matched: Holocephali
+  genus_level: false
+sources:
+- kind: original
+  text: A. S. Romer. 1942. Notes on certain American Paleozoic Fishes. American Journal of Science 240(3):216-228
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Macrodontacanthus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Macrodontacanthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

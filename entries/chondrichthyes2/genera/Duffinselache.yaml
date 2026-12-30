@@ -1,0 +1,95 @@
+name: Duffinselache
+rank: genus
+parent: neoselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Neoselachii.
+authority: Andreev and Cuny 2012
+type_species: Duffinselache holwellensis
+type_species_note: The only valid species.
+summary: Late Triassic shark of southwestern England with blade-like teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 205.7
+  last_ma: 201.4
+  early_interval: Rhaetian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Duffinselache holwellensis
+  authority: (Duffin 1998)
+  first_ma: 205.7
+  last_ma: 201.4
+  interval: Rhaetian
+  reference: original description
+formations:
+- formation: Lilstock
+  group: ''
+  members: [Cotham]
+  country: United Kingdom
+  regions: [England]
+  interval: Rhaetian
+  occurrences: 2
+  ma: [201.4, 205.7]
+  id: lilstock-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: unnamed-microlestes-quarry-frome-united-kingdom
+- formation: Westbury
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: westbury-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/vector.svg
+  png: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/raster/512x110.png
+  page: https://www.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hexanchus griseus
+  matched: Neoselachii
+  genus_level: false
+sources:
+- kind: original
+  text: P. S. Andreev and G. Cuny. 2012. New Triassic stem Selachimorphs (Chondrichthyes, Elasmobranchii) and their
+    bearing on the evolution of dental enameloid in Neoselachii. Journal of Vertebrate Paleontology 32:255-266
+- kind: literature
+  text: 'Plamen S. Andreev & Gilles Cuny 2012. New Triassic stem selachimorphs (Chondrichthyes, Elasmobranchii)
+    and their bearing on the evolution of dental enameloid in Neoselachii. Journal of Vertebrate Paleontology 32(2):
+    255–266. doi:10.1080/02724634.2012.644646'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Duffinselache (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Duffinselache
+- kind: encyclopedia
+  text: Wikipedia contributors. “Duffinselache”. English Wikipedia, revision 1306945763.
+  url: https://en.wikipedia.org/w/index.php?title=Duffinselache&oldid=1306945763
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,79 @@
+name: Almascyllium
+rank: genus
+parent: hemiscylliidae
+incertae_sedis: false
+placement_note: ''
+authority: Cappetta 1980
+type_species: Almascyllium cheikheliasi
+type_species_note: The only valid species.
+summary: Late Cretaceous bamboo shark of Lebanon and Europe.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 83.6
+  early_interval: Cenomanian
+  late_interval: Santonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Almascyllium cheikheliasi
+  authority: (Signeux 1949)
+  first_ma: 85.7
+  last_ma: 83.6
+  interval: Santonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Santonian
+  occurrences: 2
+  ma: [83.6, 85.7]
+  id: unnamed-sahil-alma-lebanon
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Poitou-Charentes]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-font-de-benon-quarry-archingeay-les-nouillers-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/vector.svg
+  png: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/raster/512x203.png
+  page: https://www.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4
+  attribution: Shigehiro Kuraku
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chiloscyllium punctatum
+  matched: Hemiscylliidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'H. Cappetta. 1980. Les sélaciens du Crétacé supérieur du Liban. I: requins. Palaeontographica Abteilung
+    A 168:69-148'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Almascyllium (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Almascyllium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

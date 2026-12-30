@@ -1,0 +1,78 @@
+name: Microtoxodus
+rank: genus
+parent: neoselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Squalea.
+authority: Delsate 2003
+type_species: Microtoxodus gulakmani
+type_species_note: The only valid species.
+summary: Little-known shark known from isolated remains of the Early Jurassic of Luxembourg and Germany.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 184.2
+  last_ma: 174.7
+  early_interval: Toarcian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Microtoxodus gulakmani
+  authority: Delsate 2003
+  first_ma: 184.2
+  last_ma: 174.7
+  interval: Toarcian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Luxembourg
+  regions: []
+  interval: Levesquei
+  occurrences: 1
+  ma: [174.7, 182.9]
+  id: unnamed-dudelange-zoufftgen-section-bed-4-luxembourg
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Toarcian
+  occurrences: 1
+  ma: [174.7, 184.2]
+  id: unnamed-schomberg-wurttemberg-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/vector.svg
+  png: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/raster/512x110.png
+  page: https://www.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hexanchus griseus
+  matched: Squalea
+  genus_level: false
+sources:
+- kind: original
+  text: D. Delsate. 2003. Une nouvelle faune des poissons et requins Toarciens du sud du Luxembourg (Dudelange)
+    et de L'Allemange (Schömberg). Bulletin de l'Académie Lorrain des Sciences 42:13-49
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microtoxodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microtoxodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

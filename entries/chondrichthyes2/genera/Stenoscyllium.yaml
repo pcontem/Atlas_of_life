@@ -1,0 +1,79 @@
+name: Stenoscyllium
+rank: genus
+parent: scyliorhinidae
+incertae_sedis: false
+placement_note: ''
+authority: Noubhani and Cappetta 1997
+type_species: Stenoscyllium priemi
+type_species_note: The only valid species.
+summary: Eocene catshark of Morocco known from narrow teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Eocene
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Stenoscyllium priemi
+  authority: Noubhani and Cappetta 1997
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Eocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Ypresian
+  occurrences: 6
+  ma: [48.07, 56.0]
+  id: unnamed-sidi-daoui-intercalaire-c1-c2-morocco
+- formation: Tallahatta
+  group: ''
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Ypresian–Lutetian
+  occurrences: 1
+  ma: [41.03, 56.0]
+  id: tallahatta-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Scyliorhinidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Noubhani and H. Cappetta. 1997. Les Orectolobiformes, Carcharhiniformes et Myliobatiformes (Elasmobranchii,
+    Neoselachii) des bassins à phosphate du Maroc (Maastrichtien-Lutétien basal). Systématique, biostratigraphie,
+    évolution et dynamique des faunes. Palaeo Ichthyologica 8:1-327
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stenoscyllium (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stenoscyllium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,89 @@
+name: Cervifurca
+rank: genus
+parent: iniopterygidae
+incertae_sedis: false
+placement_note: ''
+authority: Zangerl 1997
+type_species: Cervifurca nasuta
+type_species_note: The only valid species.
+summary: Iniopterygian of the Indiana black shales with forked spines on its fins.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 315.2
+  last_ma: 307
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Cervifurca nasuta
+  authority: Zangerl 1997
+  first_ma: 315.2
+  last_ma: 307
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Carbondale
+  group: ''
+  members: []
+  country: United States
+  regions: [Illinois, Indiana]
+  interval: Moscovian
+  occurrences: 3
+  ma: [307.0, 315.2]
+  id: carbondale-united-states
+- formation: Excello Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: excello-shale-united-states
+- formation: Linton
+  group: ''
+  members: [Mecca Quarry Shale]
+  country: United States
+  regions: [Indiana]
+  interval: Moscovian
+  occurrences: 1
+  ma: [307.0, 315.2]
+  id: linton-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/10174370-849f-4b3d-a118-8361ca412466/vector.svg
+  png: https://images.phylopic.org/images/10174370-849f-4b3d-a118-8361ca412466/raster/512x156.png
+  page: https://www.phylopic.org/images/10174370-849f-4b3d-a118-8361ca412466
+  attribution: Darius Nau
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sibyrhynchus denisoni
+  matched: Iniopterygia
+  genus_level: false
+  w: 512
+  h: 156
+sources:
+- kind: original
+  text: R. Zangerl. 1997. Cervifurca nasuta n. gen. et sp., an Interesting Member of the Iniopertygidae (Subterbranchialia,
+    Chondrichthyes) from the Pennsylvanian of Indiana, USA. Fieldiana Geology, New Series 35:1-23
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cervifurca (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cervifurca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
