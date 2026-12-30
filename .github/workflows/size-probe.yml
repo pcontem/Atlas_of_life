@@ -1,0 +1,14 @@
+name: size-probe
+on: { push: { branches: [data/invertebrate-sizes], paths: [.github/workflows/size-probe.yml, scripts/fetch/size_probe.py] } }
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch/size_probe.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/census/invertebrate_sizes.json && git commit -qm "Invertebrate group sizes from the Catalogue of Life" && git push -q
