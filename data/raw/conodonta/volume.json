@@ -7,8 +7,8 @@
 "census_date": "2026-12-30",
 "built": "2026-12-30",
 "counts": {
-"valid": 437,
-"extinct": 437,
+"valid": 438,
+"extinct": 438,
 "living": 0,
 "with_entry": 0,
 "gaps": {
@@ -19,7 +19,7 @@
 "formations": 62,
 "wikipedia": 323,
 "literature": 316,
-"images": 415,
+"images": 416,
 "silhouette": 95,
 "distribution": 0
 }
@@ -69135,6 +69135,116 @@
 "literature",
 "images",
 "silhouette"
+]
+},
+"Taphrognathus": {
+"name": "Taphrognathus",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Branson and Mehl 1941",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Taphrognathus varians",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Taphrognathus varians",
+"authority": "Branson and Mehl 1941",
+"first_ma": 351.9,
+"last_ma": 335.4
+}
+],
+"age": {
+"first_ma": 351.9,
+"last_ma": 335.4,
+"early": "Mississippian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Leaning Rock",
+"country": "United States",
+"interval": "Osagean–Meramecian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Cavusgnathidae",
+"family": "Cavusgnathidae",
+"order": "Ozarkodinida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "E. B. Branson and M. G. Mehl. 1941. Conodonts from the Keokuk Formation. Denison University Bulletin, Journal of the Scientific Laboratories 35:179-188",
+"wikipedia": {
+"title": "Taphrognathus",
+"revid": 1335616223,
+"lead": "Taphrognathus is an extinct genus of conodonts from the Dinantian (Lower Carboniferous). == Synonyms == In 1947 the name Taphrognathus was also used to describe a prehistoric amphibian from the Middle Triassic of Arizona, but the amphibian was renamed Hadrokkosaurus in 1957 after the synonymy was realized. == See also == == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Ruta",
+"year": "2008",
+"title": "The brachyopoid ''Hadrokkosaurus bradyi'' from the Early Middle Triassic of Arizona, and a phylogenetic analys",
+"doi": "10.4202/app.2008.0403"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2013,
+"authors": "Kate S. Pound, Richard J. Norris, C. A. Landis",
+"title": "Eyre Creek Mélange: an accretionary prism shear‐zone mélange in Caples Terrane rocks, Eyre Creek, northern Southland, New Zealand",
+"doi": "10.1080/00288306.2013.837395",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1993,
+"authors": "Sonny Baxter",
+"title": "INDEX CONODONTS OF THE LOWER CARBONIFEROUS",
+"doi": "10.6010/geoinformatics1990.4.3_309",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1959,
+"authors": "Alec L. Panchen",
+"title": "A new armoured amphibian from the Upper Permian of East Africa",
+"doi": "10.1098/rstb.1959.0005",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/conodonta: Taphrognathus.jpg"
+},
+"silhouette": {
+"matched": "Cavusgnathidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
 ]
 },
 "Tardogondolella": {

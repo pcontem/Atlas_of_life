@@ -1,6 +1,6 @@
 ## Atlas census: conodonta — Conodonta (2026-12-30)
 
-**442 valid genera** (442 extinct, 0 living; 0 already have an entry), 0 doubtful, 45 rejected, 2 left to other volumes.
+**443 valid genera** (443 extinct, 0 living; 0 already have an entry), 0 doubtful, 44 rejected, 2 left to other volumes.
 
 - Sources: PBDB 476 valid + 1 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 117 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 326, Wikipedia 15, COL 0.
@@ -58,7 +58,6 @@
 | *Stenodontus* | PBDB: replaced by Diaphanodus |
 | *Stultodontus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Sweetina* | PBDB: subjective synonym of Stepanovites |
-| *Taphrognathus* | excluded.yaml: junior synonym |
 | *Vanwamelodus* | PBDB: replaced by Diaphanodus |
 | *Ventricodus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Youngquistina* | PBDB: subjective synonym of Archeognathus |
