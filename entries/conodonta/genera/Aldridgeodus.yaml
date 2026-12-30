@@ -29,58 +29,47 @@ formations:
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Gorstian
   occurrences: 10
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: petes-sweden
 - formation: Unnamed unit
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Homerian–Ludfordian
   occurrences: 4
-  ma:
-  - 422.7
-  - 430.6
+  ma: [422.7, 430.6]
+  id: hemse-group-sweden
 - formation: Etelhem
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 3
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: etelhem-sweden
 - formation: När
   group: Hemse
-  members:
-  - Millklint
+  members: [Millklint]
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: nar-sweden
 - formation: Burgsvik
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: burgsvik-sweden
 fossil_material:
   holotype: ''
   material: ''
@@ -99,8 +88,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: M. Calner, M. E. Eriksson, E. N. K. Clarkson, and L. Jeppsson. 2008. An atypical intra-platform environment and biota
-    from the Silurian of Gotland, Sweden. Gff 130(2):79-86
+  text: M. Calner, M. E. Eriksson, E. N. K. Clarkson, and L. Jeppsson. 2008. An atypical intra-platform environment
+    and biota from the Silurian of Gotland, Sweden. Gff 130(2):79-86
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aldridgeodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aldridgeodus

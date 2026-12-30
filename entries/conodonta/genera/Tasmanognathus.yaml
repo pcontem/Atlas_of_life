@@ -6,7 +6,8 @@ placement_note: ''
 authority: Burrett 1979
 type_species: Tasmanognathus careyi
 type_species_note: The only valid species.
-summary: Conodont with fan-like elements of the Late Ordovician of China and Australia, with one species listed by PBDB.
+summary: Conodont with fan-like elements of the Late Ordovician of China and Australia, with one species listed
+  by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -29,48 +30,38 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Shaanxi
+  regions: [Shaanxi]
   interval: Katian
   occurrences: 4
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: zhaolaoyu-china
 - formation: Benjamin Limestone
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Australia
-  regions:
-  - Tasmania
+  regions: [Tasmania]
   interval: Gisbornian
   occurrences: 3
-  ma:
-  - 452.3
-  - 458.2
+  ma: [452.3, 458.2]
+  id: benjamin-limestone-australia
 - formation: FengFeng
   group: ''
   members: []
   country: China
-  regions:
-  - HeNan
+  regions: [HeNan]
   interval: Caradoc
   occurrences: 1
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: fengfeng-china
 - formation: Yaoxian
   group: ''
-  members:
-  - '5'
+  members: ['5']
   country: China
-  regions:
-  - Shaanxi
+  regions: [Shaanxi]
   interval: Sandbian
   occurrences: 1
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: yaoxian-china
 fossil_material:
   holotype: ''
   material: ''
@@ -89,7 +80,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tasmanognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tasmanognathus

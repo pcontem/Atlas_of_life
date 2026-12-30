@@ -116,22 +116,28 @@ formations:
   regions: []
   interval: Sevatian–Rhaetian
   occurrences: 42
-  ma:
-  - 201.4
-  - 211.18
+  ma: [201.4, 211.18]
+  id: slatnik-slovenia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Crete
-  - Hydra
+  regions: [Chios, Crete, Hydra]
   interval: Late Devonian–Triassic
   occurrences: 39
-  ma:
-  - 201.4
-  - 382.31
+  ma: [201.4, 382.31]
+  id:
+  - unnamed-anavatos-greece
+  - unnamed-katavasi-greece
+  - unnamed-korakaris-greece
+  - unnamed-marathovouno-greece
+  - unnamed-myrsini-greece
+  - unnamed-petassi-island-greece
+  - unnamed-rema-armenis-greece
+  - unnamed-sfinari-greece
+  - unnamed-skafi-greece
+  - unnamed-skopi-greece
+  - unnamed-voutas-greece
 - formation: Bac Thuy
   group: ''
   members: []
@@ -139,9 +145,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 37
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: bac-thuy-vietnam
 - formation: Unnamed unit
   group: ''
   members: []
@@ -149,32 +154,26 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 21
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: unnamed-oyuklu-96-154-turkey
 - formation: Zhitkov
   group: ''
   members: []
   country: Russia
-  regions:
-  - Primorye
+  regions: [Primorye]
   interval: Dienerian–Smithian
   occurrences: 19
-  ma:
-  - 248.6
-  - 251.1
+  ma: [248.6, 251.1]
+  id: zhitkov-russia
 - formation: Vardebukta
   group: Sassendalen
-  members:
-  - Siksaken
-  - Wibebreen
+  members: [Siksaken, Wibebreen]
   country: Svalbard
   regions: []
   interval: Dienerian
   occurrences: 13
-  ma:
-  - 250.8
-  - 251.1
+  ma: [250.8, 251.1]
+  id: vardebukta-svalbard
 - formation: Unnamed unit
   group: ''
   members: []
@@ -182,57 +181,47 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 12
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: unnamed-katsuyama-section-inuyama-kb1-japan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Primorsky Krai
+  regions: [Primorsky Krai]
   interval: Dienerian–Ladinian
   occurrences: 10
-  ma:
-  - 237.0
-  - 251.1
+  ma: [237.0, 251.1]
+  id:
+  - unnamed-river-rudnaya-at-dalnegorsk-russia
+  - unnamed-sikhote-alin-dalnegorsk-2-1-russia
+  - unnamed-sikhote-alin-dalnegorsk-2-11-russia
 - formation: Thinigaon
   group: ''
-  members:
-  - A
+  members: [A]
   country: Nepal
   regions: []
   interval: Smithian–Spathian
   occurrences: 8
-  ma:
-  - 247.0
-  - 250.8
+  ma: [247.0, 250.8]
+  id: thinigaon-nepal
 - formation: Khunamuh
   group: ''
-  members:
-  - E3
-  - F
+  members: [E3, F]
   country: India
-  regions:
-  - Kashmir
+  regions: [Kashmir]
   interval: Griesbachian–Dienerian
   occurrences: 7
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: khunamuh-india
 - formation: Daye
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: China
-  regions:
-  - Guizhou
-  - Hunan
+  regions: [Guizhou, Hunan]
   interval: Dienerian–Smithian
   occurrences: 7
-  ma:
-  - 248.6
-  - 251.1
+  ma: [248.6, 251.1]
+  id: daye-china
 - formation: Tamba Kurkur
   group: ''
   members: []
@@ -240,20 +229,17 @@ formations:
   regions: []
   interval: Dienerian–Smithian
   occurrences: 4
-  ma:
-  - 248.6
-  - 251.1
+  ma: [248.6, 251.1]
+  id: tamba-kurkur-nepal
 - formation: Unnamed unit
   group: ''
-  members:
-  - Crinoiden-kalk
+  members: [Crinoiden-kalk]
   country: Austria
   regions: []
   interval: Pelsonian–Rhaetian
   occurrences: 4
-  ma:
-  - 201.4
-  - 244.4
+  ma: [201.4, 244.4]
+  id: [unnamed-gk-40-gosaukamm-margin-austria, unnamed-reutte-tirol-austria]
 - formation: Obnica
   group: ''
   members: []
@@ -261,31 +247,26 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 3
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: obnica-serbia
 - formation: Vikinghogda
   group: Sassendalen
-  members:
-  - Deltadalen
+  members: [Deltadalen]
   country: Svalbard
   regions: []
   interval: Dienerian
   occurrences: 3
-  ma:
-  - 250.8
-  - 251.1
+  ma: [250.8, 251.1]
+  id: vikinghogda-svalbard
 - formation: Tobizin
   group: ''
   members: []
   country: Russia
-  regions:
-  - Primorye
+  regions: [Primorye]
   interval: Smithian
   occurrences: 2
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: tobizin-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -293,20 +274,19 @@ formations:
   regions: []
   interval: Tuvalian–Norian
   occurrences: 2
-  ma:
-  - 205.7
-  - 233.6
+  ma: [205.7, 233.6]
+  id:
+  - unnamed-39-5-m-trench-silicka-brezova-slovakia
+  - unnamed-53-4-m-trench-silicka-brezova-slovakia
 - formation: Unnamed unit
   group: Hantaishan
   members: []
   country: China
-  regions:
-  - Qinghai
+  regions: [Qinghai]
   interval: Spathian
   occurrences: 2
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: hantaishan-group-china
 - formation: Kamura
   group: ''
   members: []
@@ -314,9 +294,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 2
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: kamura-japan
 - formation: Unnamed unit
   group: ''
   members: []
@@ -324,9 +303,10 @@ formations:
   regions: []
   interval: Spathian–Carnian
   occurrences: 2
-  ma:
-  - 227.3
-  - 248.6
+  ma: [227.3, 248.6]
+  id:
+  - unnamed-tm-91805-western-manatuto-tl
+  - unnamed-tm-91806-western-manatuto-tl
 - formation: Unnamed unit
   group: ''
   members: []
@@ -334,9 +314,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 2
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: unnamed-plavno-section-plv-4-sample-croatia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -344,20 +323,17 @@ formations:
   regions: []
   interval: Alaunian
   occurrences: 1
-  ma:
-  - 211.18
-  - 215.38
+  ma: [211.18, 215.38]
+  id: unnamed-pokljuka-reef-slovenia-slovenia
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Spathian
   occurrences: 1
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: unnamed-usgs-m5027-golden-zone-mine-healy-a-6-quadrangle-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -365,9 +341,8 @@ formations:
   regions: []
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: unnamed-zvornik-bosnia-and-herzegovina
 - formation: Unnamed unit
   group: ''
   members: []
@@ -375,32 +350,26 @@ formations:
   regions: []
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: unnamed-strapari-serbia-serbia
 - formation: Lazurnaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Primorye
+  regions: [Primorye]
   interval: Dienerian
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.1
+  ma: [250.8, 251.1]
+  id: lazurnaya-russia
 - formation: Kangshare
   group: ''
-  members:
-  - Otoceras Bed
+  members: [Otoceras Bed]
   country: China
-  regions:
-  - Xizang
+  regions: [Xizang]
   interval: Changhsingian–Griesbachian
   occurrences: 1
-  ma:
-  - 251.1
-  - 254.14
+  ma: [251.1, 254.14]
+  id: kangshare-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -408,9 +377,8 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: unnamed-csovar-section-bed-4-radiolarians-and-condonts-hungary
 - formation: Füred
   group: ''
   members: []
@@ -418,9 +386,8 @@ formations:
   regions: []
   interval: Julian
   occurrences: 1
-  ma:
-  - 233.6
-  - 237.0
+  ma: [233.6, 237.0]
+  id: fured-hungary
 - formation: Väszoly
   group: ''
   members: []
@@ -428,9 +395,8 @@ formations:
   regions: []
   interval: Fassanian
   occurrences: 1
-  ma:
-  - 239.48
-  - 241.464
+  ma: [239.48, 241.464]
+  id: vaszoly-hungary
 - formation: Buchenstein
   group: ''
   members: []
@@ -438,9 +404,8 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: buchenstein-hungary
 - formation: Korytnica Limestones
   group: ''
   members: []
@@ -448,9 +413,8 @@ formations:
   regions: []
   interval: Julian
   occurrences: 1
-  ma:
-  - 233.6
-  - 237.0
+  ma: [233.6, 237.0]
+  id: korytnica-limestones-slovakia
 - formation: Kossen
   group: ''
   members: []
@@ -458,9 +422,8 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: kossen-austria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -468,9 +431,8 @@ formations:
   regions: []
   interval: Middle Triassic
   occurrences: 1
-  ma:
-  - 237.0
-  - 247.0
+  ma: [237.0, 247.0]
+  id: unnamed-southeast-of-niti-pass-painkhanda-india
 - formation: Shabaowan
   group: ''
   members: []
@@ -478,20 +440,17 @@ formations:
   regions: []
   interval: Dienerian
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.1
+  ma: [250.8, 251.1]
+  id: shabaowan-china
 - formation: Tvillingodden
   group: Sassendalen
-  members:
-  - Iskletten
+  members: [Iskletten]
   country: Svalbard
   regions: []
   interval: Spathian
   occurrences: 1
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: tvillingodden-svalbard
 - formation: Unnamed unit
   group: ''
   members: []
@@ -499,9 +458,8 @@ formations:
   regions: []
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: unnamed-northern-peri-tethys-basin-conodonts-upper-silesia-poland
 - formation: Kamenushka
   group: ''
   members: []
@@ -509,9 +467,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 1
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: kamenushka-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -530,10 +487,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Takumi Maekawa 2018. Early Triassic conodonts from the Tahogawa Member of the Taho Formation, Ehime Prefecture, southwest
-    Japan. Paleontological Research 22(s1): 1–62. doi:10.2517/2018PR001'
+  text: 'Takumi Maekawa 2018. Early Triassic conodonts from the Tahogawa Member of the Taho Formation, Ehime Prefecture,
+    southwest Japan. Paleontological Research 22(s1): 1–62. doi:10.2517/2018PR001'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Neospathodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neospathodus
@@ -546,6 +504,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

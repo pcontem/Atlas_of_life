@@ -6,8 +6,8 @@ placement_note: ''
 authority: Lindström 1955
 type_species: Stolodus stola
 type_species_note: The only valid species.
-summary: Conodont with slender cone-like elements of the Early Ordovician to Middle Ordovician of Argentina, the United States,
-  Canada and other countries.
+summary: Conodont with slender cone-like elements of the Early Ordovician to Middle Ordovician of Argentina, the
+  United States, Canada and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,79 +33,62 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 2
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Fillmore
   group: Pogonip
-  members:
-  - '5'
+  members: ['5']
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Tulean–Blackhillsian
   occurrences: 2
-  ma:
-  - 471.3
-  - 481.7
+  ma: [471.3, 481.7]
+  id: fillmore-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 2
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: unnamed-section-2-scs-98-16-canada
 - formation: Dawan
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: dawan-china
 - formation: Leetse
   group: ''
-  members:
-  - Päite
+  members: [Päite]
   country: Russia
   regions: []
   interval: Billingen
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.6
+  ma: [471.3, 475.6]
+  id: leetse-russia
 - formation: Toila
   group: ''
-  members:
-  - Päite
+  members: [Päite]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Billingen
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.6
+  ma: [471.3, 475.6]
+  id: toila-estonia
 - formation: Leetse
   group: ''
-  members:
-  - Maëkula
+  members: [Maëkula]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Billingen
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.6
+  ma: [471.3, 475.6]
+  id: leetse-estonia
 fossil_material:
   holotype: ''
   material: ''
@@ -115,7 +98,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Stolodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stolodus

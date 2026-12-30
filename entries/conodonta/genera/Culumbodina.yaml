@@ -23,102 +23,83 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Katian
   occurrences: 19
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: welling-united-states
 - formation: Zagornyi
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Caradoc
   occurrences: 2
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: zagornyi-russia
 - formation: Portage Chute
   group: Bad Cache Rapids
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Chatfieldian–Edenian
   occurrences: 2
-  ma:
-  - 450.2
-  - 453.8
+  ma: [450.2, 453.8]
+  id: portage-chute-canada
 - formation: Hanson Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Edenian–Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 451.0
+  ma: [445.5, 451.0]
+  id: hanson-creek-united-states
 - formation: Glenwood, Platteville, Decorah
   group: Galena
   members: []
   country: United States
-  regions:
-  - Minnesota
+  regions: [Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 1
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: glenwood-platteville-decorah-united-states
 - formation: Mangazea
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Caradoc
   occurrences: 1
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: mangazea-russia
 - formation: Irene Bay
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Caradoc
   occurrences: 1
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: irene-bay-canada
 - formation: Whittaker
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Edenian–Maysvillian
   occurrences: 1
-  ma:
-  - 449.6
-  - 451.0
+  ma: [449.6, 451.0]
+  id: whittaker-canada
 - formation: Dzerom
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Sandbian–Katian
   occurrences: 1
-  ma:
-  - 445.2
-  - 458.2
+  ma: [445.2, 458.2]
+  id: dzerom-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -128,7 +109,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Culumbodina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Culumbodina
@@ -141,6 +123,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

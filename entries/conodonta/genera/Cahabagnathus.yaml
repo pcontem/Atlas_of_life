@@ -6,8 +6,8 @@ placement_note: ''
 authority: Bergström 1983
 type_species: ''
 type_species_note: ''
-summary: Conodont with lobed platform elements of the Middle Ordovician to Late Ordovician of the United States, Russia, Canada
-  and other countries, with 2 species listed by PBDB.
+summary: Conodont with lobed platform elements of the Middle Ordovician to Late Ordovician of the United States,
+  Russia, Canada and other countries, with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -34,72 +34,58 @@ species:
 formations:
 - formation: Antelope Valley
   group: Pogonip
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Whiterockian
   occurrences: 4
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
 - formation: Chertovskaya
   group: Chertovskoi
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Late Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: chertovskaya-russia
 - formation: Bromide
   group: ''
-  members:
-  - Mountain Lake
+  members: [Mountain Lake]
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Blackriveran
   occurrences: 1
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: bromide-united-states
 - formation: Skoki
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Middle Ordovician
   occurrences: 1
-  ma:
-  - 458.2
-  - 471.3
+  ma: [458.2, 471.3]
+  id: skoki-canada
 - formation: Sularp
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Skania
+  regions: [Skania]
   interval: Kukruse
   occurrences: 1
-  ma:
-  - 456.8
-  - 458.0
+  ma: [456.8, 458.0]
+  id: sularp-sweden
 - formation: Crown Point Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Vermont
+  regions: [Vermont]
   interval: Whiterockian
   occurrences: 1
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: crown-point-limestone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -118,7 +104,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cahabagnathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cahabagnathus

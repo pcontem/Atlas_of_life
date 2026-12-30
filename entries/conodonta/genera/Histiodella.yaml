@@ -68,68 +68,53 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 12
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 6
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: Shallow Bay
   group: Cow Head
-  members:
-  - Factory Cove
+  members: [Factory Cove]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 3
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
 - formation: Willara
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Darriwilian
   occurrences: 3
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: willara-australia
 - formation: Green Point
   group: Cow Head
-  members:
-  - St. Pauls
+  members: [St. Pauls]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: green-point-canada
 - formation: Antelope Valley
   group: Pogonip
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Whiterockian
   occurrences: 2
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
 - formation: Naiman
   group: ''
   members: []
@@ -137,120 +122,98 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: naiman-kazakhstan
 - formation: Xia Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: xia-majiagou-china
 - formation: Kimaiskii
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: kimaiskii-russia
 - formation: Iltyk
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Dapingian
   occurrences: 1
-  ma:
-  - 469.4
-  - 471.3
+  ma: [469.4, 471.3]
+  id: iltyk-russia
 - formation: Angir
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: angir-russia
 - formation: Esbataottine
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: esbataottine-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: unnamed-district-of-mackenzie-keele-range-canada
 - formation: Komstad
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Sweden
   regions: []
   interval: Kunda
   occurrences: 1
-  ma:
-  - 464.3
-  - 469.1
+  ma: [464.3, 469.1]
+  id: komstad-sweden
 - formation: Tekhten'
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: tekhten-russia
 - formation: Tekhten
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Katian
   occurrences: 1
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: tekhten-russia
 - formation: Sandaokan
   group: ''
   members: []
   country: China
-  regions:
-  - Inner Mongolia
+  regions: [Inner Mongolia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: sandaokan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -281,7 +244,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Histiodella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Histiodella
@@ -294,6 +258,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
   reviews: []

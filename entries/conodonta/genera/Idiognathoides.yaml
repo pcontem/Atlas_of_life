@@ -3,7 +3,7 @@ rank: genus
 parent: idiognathodontidae
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Harris and Hollingsworth 1933
 type_species: Idiognathoides sulcatus
 type_species_note: The only valid species.
 summary: Early Late Carboniferous conodont with a grooved, ridged platform.
@@ -29,129 +29,104 @@ formations:
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Kinderscoutian–Myachkovian
   occurrences: 7
-  ma:
-  - 307.0
-  - 321.8
+  ma: [307.0, 321.8]
+  id:
+  - unnamed-loc-10-js-91-151-sierra-santa-teresa-mexico
+  - unnamed-loc-18-js-91-147-sierra-santa-teresa-section-5-mexico
+  - unnamed-loc-9-js-91-152-sierra-santa-teresa-mexico
 - formation: Amsden
   group: ''
-  members:
-  - Ranchester
+  members: [Ranchester]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Morrowan
   occurrences: 4
-  ma:
-  - 318.6
-  - 323.4
+  ma: [318.6, 323.4]
+  id: amsden-united-states
 - formation: Four Corners
   group: ''
-  members:
-  - Magoffin
+  members: [Magoffin]
   country: United States
-  regions:
-  - Kentucky
+  regions: [Kentucky]
   interval: Moscovian
   occurrences: 3
-  ma:
-  - 307.0
-  - 315.2
+  ma: [307.0, 315.2]
+  id: four-corners-united-states
 - formation: Tsingyuan
   group: ''
-  members:
-  - Middle
-  - Upper
+  members: [Middle, Upper]
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Chokierian–Bashkirian
   occurrences: 2
-  ma:
-  - 315.2
-  - 323.6
+  ma: [315.2, 323.6]
+  id: tsingyuan-china
 - formation: Dagangou
   group: ''
   members: []
   country: China
-  regions:
-  - Qinghai
+  regions: [Qinghai]
   interval: Pennsylvanian
   occurrences: 2
-  ma:
-  - 298.9
-  - 323.4
+  ma: [298.9, 323.4]
+  id: dagangou-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Crete
+  regions: [Chios, Crete]
   interval: Carboniferous–Triassic
   occurrences: 2
-  ma:
-  - 201.4
-  - 358.86
+  ma: [201.4, 358.86]
+  id: [unnamed-sfinari-greece, unnamed-vrontados-greece]
 - formation: Bird Spring
   group: ''
-  members:
-  - '1'
+  members: ['1']
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Morrowan
   occurrences: 1
-  ma:
-  - 318.6
-  - 323.4
+  ma: [318.6, 323.4]
+  id: bird-spring-united-states
 - formation: Hale
   group: ''
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Morrowan
   occurrences: 1
-  ma:
-  - 318.6
-  - 323.4
+  ma: [318.6, 323.4]
+  id: hale-united-states
 - formation: Djebel Ouarkziz
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Morocco
   regions: []
   interval: Bashkirian
   occurrences: 1
-  ma:
-  - 315.2
-  - 323.4
+  ma: [315.2, 323.4]
+  id: djebel-ouarkziz-morocco
 - formation: Panching limestone
   group: Kuantan
   members: []
   country: Malaysia
-  regions:
-  - Pahang
+  regions: [Pahang]
   interval: Namurian
   occurrences: 1
-  ma:
-  - 318.7
-  - 330.3
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
 - formation: Glen Eyrie
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Desmoinesian
   occurrences: 1
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: glen-eyrie-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -170,7 +145,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Idiognathoides (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Idiognathoides
@@ -183,6 +159,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
-  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

@@ -27,15 +27,13 @@ species:
 formations:
 - formation: Cedarburg
   group: Table Mountain
-  members:
-  - Soom Shale
+  members: [Soom Shale]
   country: South Africa
   regions: []
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: cedarburg-south-africa
 fossil_material:
   holotype: ''
   material: ''
@@ -66,14 +64,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: P. C. J. Donoghue, M. A. Purnell, R. J. Aldridge, and S. Zhang. 2008. The interrelationships of 'complex' conodonts
-    (Vertebrata). Journal of Systematic Palaeontology 6(2):119-153
+  text: P. C. J. Donoghue, M. A. Purnell, R. J. Aldridge, and S. Zhang. 2008. The interrelationships of 'complex'
+    conodonts (Vertebrata). Journal of Systematic Palaeontology 6(2):119-153
 - kind: literature
-  text: 'Gabbott, S.E. 1998. Chitinozoan chains and cocoons from the Upper Ordovician Soom Shale lagerstatte, South Africa;
-    implications for affinity. Journal of the Geological Society 155(3): 447–452. doi:10.1144/gsjgs.155.3.0447'
+  text: 'Gabbott, S.E. 1998. Chitinozoan chains and cocoons from the Upper Ordovician Soom Shale lagerstatte, South
+    Africa; implications for affinity. Journal of the Geological Society 155(3): 447–452. doi:10.1144/gsjgs.155.3.0447'
 - kind: literature
-  text: 'Gabbott, S.E. 1995. A giant conodont with preserved muscle tissue from the Upper Ordovician of South Africa. Nature
-    374(6525): 800–803. doi:10.1038/374800a0'
+  text: 'Gabbott, S.E. 1995. A giant conodont with preserved muscle tissue from the Upper Ordovician of South Africa.
+    Nature 374(6525): 800–803. doi:10.1038/374800a0'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Promissum (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Promissum
@@ -86,6 +84,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

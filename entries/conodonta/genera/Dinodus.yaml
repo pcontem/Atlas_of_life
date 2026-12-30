@@ -21,39 +21,31 @@ species: []
 formations:
 - formation: Wangyou
   group: ''
-  members:
-  - Lasha
+  members: [Lasha]
   country: China
-  regions:
-  - Guangxi
-  - Guizhou
+  regions: [Guangxi, Guizhou]
   interval: Tournaisian
   occurrences: 10
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: wangyou-china
 - formation: Tongchejiang
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Carboniferous–Visean
   occurrences: 2
-  ma:
-  - 330.3
-  - 358.86
+  ma: [330.3, 358.86]
+  id: tongchejiang-china
 - formation: Laoyefen
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: laoyefen-china
 - formation: Wocklum Limestone
   group: ''
   members: []
@@ -61,9 +53,8 @@ formations:
   regions: []
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: wocklum-limestone-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -82,8 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: P. C. J. Donoghue, M. A. Purnell, R. J. Aldridge, and S. Zhang. 2008. The interrelationships of 'complex' conodonts
-    (Vertebrata). Journal of Systematic Palaeontology 6(2):119-153
+  text: P. C. J. Donoghue, M. A. Purnell, R. J. Aldridge, and S. Zhang. 2008. The interrelationships of 'complex'
+    conodonts (Vertebrata). Journal of Systematic Palaeontology 6(2):119-153
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Dinodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinodus

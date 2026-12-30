@@ -6,7 +6,8 @@ placement_note: ''
 authority: Stouge 1984
 type_species: ''
 type_species_note: ''
-summary: Conodont with simple cone-like elements of the Middle Ordovician of Argentina, Sweden, New Zealand and other countries.
+summary: Conodont with simple cone-like elements of the Middle Ordovician of Argentina, Sweden, New Zealand and
+  other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -26,20 +27,17 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 9
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 7
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: Öland C
   group: ''
   members: []
@@ -47,9 +45,8 @@ formations:
   regions: []
   interval: Aluoja–Aseri
   occurrences: 5
-  ma:
-  - 461.4
-  - 465.9
+  ma: [461.4, 465.9]
+  id: oland-c-sweden
 - formation: Slaty Creek
   group: ''
   members: []
@@ -57,21 +54,17 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 4
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: slaty-creek-new-zealand
 - formation: Shallow Bay
   group: Cow Head
-  members:
-  - Factory Cove
+  members: [Factory Cove]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -81,7 +74,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Parapaltodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parapaltodus

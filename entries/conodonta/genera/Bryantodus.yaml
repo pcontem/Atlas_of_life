@@ -6,8 +6,8 @@ placement_note: ''
 authority: ''
 type_species: ''
 type_species_note: ''
-summary: Conodont of the family Balognathidae of the Middle Devonian to Late Carboniferous of China, the United States, Western
-  Sahara and other countries.
+summary: Conodont of the family Balognathidae of the Middle Devonian to Late Carboniferous of China, the United
+  States, Western Sahara and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -72,24 +72,20 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Givetian–Middle Frasnian
   occurrences: 6
-  ma:
-  - 375.2
-  - 387.95
+  ma: [375.2, 387.95]
+  id: laoyefen-china
 - formation: Sweetland Creek Shale
   group: New Albany
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Frasnian
   occurrences: 6
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: sweetland-creek-shale-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -97,21 +93,19 @@ formations:
   regions: []
   interval: Late Frasnian
   occurrences: 5
-  ma:
-  - 372.15
-  - 375.2
+  ma: [372.15, 375.2]
+  id:
+  - unnamed-shh-11-saguia-el-hamra-western-sahara
+  - unnamed-shh-8a-raudat-el-hach-western-sahara
 - formation: Cherryvale shale
   group: Kansas City
-  members:
-  - Quivira shale
+  members: [Quivira shale]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 4
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -119,20 +113,17 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 3
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-col-de-tribes-s-43-france
 - formation: Sappington
   group: ''
   members: []
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Kinderhookian
   occurrences: 2
-  ma:
-  - 351.9
-  - 358.86
+  ma: [351.9, 358.86]
+  id: sappington-united-states
 - formation: Upper Setul Limestone
   group: ''
   members: []
@@ -140,54 +131,44 @@ formations:
   regions: []
   interval: Silurian
   occurrences: 2
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: upper-setul-limestone-malaysia
 - formation: Donggangling
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: donggangling-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Puebla
+  regions: [Puebla]
   interval: Late Pennsylvanian
   occurrences: 1
-  ma:
-  - 298.9
-  - 307.0
+  ma: [298.9, 307.0]
+  id: unnamed-sample-pp24-patlanoaya-section-san-salvador-mexico
 - formation: Dennis
   group: Kansas City
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 1
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: dennis-united-states
 - formation: Cherryvale Shale
   group: Kansas City
-  members:
-  - Quivira
+  members: [Quivira]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 1
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
 - formation: Singa
   group: ''
   members: []
@@ -195,9 +176,8 @@ formations:
   regions: []
   interval: Carboniferous
   occurrences: 1
-  ma:
-  - 298.9
-  - 358.86
+  ma: [298.9, 358.86]
+  id: singa-malaysia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -205,9 +185,8 @@ formations:
   regions: []
   interval: Early Famennian
   occurrences: 1
-  ma:
-  - 368.5
-  - 372.15
+  ma: [368.5, 372.15]
+  id: unnamed-preslavtsi-2-well-level-1614-85-bulgaria
 fossil_material:
   holotype: ''
   material: ''
@@ -226,10 +205,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: R. William Orr 1964. CONODONTS FROM THE DEVONIAN LINGLE AND ALTO FORMATIONS OF SOUTHERN. Illinois Digital Environment
-    for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign).
+  text: R. William Orr 1964. CONODONTS FROM THE DEVONIAN LINGLE AND ALTO FORMATIONS OF SOUTHERN. Illinois Digital
+    Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign).
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bryantodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bryantodus

@@ -2,8 +2,8 @@ name: Westergaardodina
 rank: genus
 parent: conodonta
 incertae_sedis: true
-placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors of
-  Euconodonta and probably not a natural group, so the order has no entry.'
+placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors
+  of Euconodonta and probably not a natural group, so the order has no entry.'
 authority: Müller 1959
 type_species: Westergaardodina bicuspidata
 type_species_note: The only valid species.
@@ -28,212 +28,166 @@ species:
 formations:
 - formation: Alum Shale
   group: ''
-  members:
-  - A
-  - B
-  - D
+  members: [A, B, D]
   country: Sweden
   regions: []
   interval: Furongian–Stage 10
   occurrences: 22
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: alum-shale-sweden
 - formation: Huaqiao
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Guzhangian–Paibian
   occurrences: 11
-  ma:
-  - 494.2
-  - 500.5
+  ma: [494.2, 500.5]
+  id: huaqiao-china
 - formation: Kushan
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
+  regions: [Hebei]
   interval: Guzhangian
   occurrences: 8
-  ma:
-  - 497.0
-  - 500.5
+  ma: [497.0, 500.5]
+  id: kushan-china
 - formation: Alum Shale
   group: ''
   members: []
   country: Norway
-  regions:
-  - Oslo-Asker
+  regions: [Oslo-Asker]
   interval: Furongian
   occurrences: 6
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: alum-shale-norway
 - formation: Fengshan
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
-  - Jilin
+  regions: [Hebei, Jilin]
   interval: Taoyuanian
   occurrences: 4
-  ma:
-  - 486.85
-  - 495.2
+  ma: [486.85, 495.2]
+  id: fengshan-china
 - formation: Dawan
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Arenig
   occurrences: 3
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: dawan-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Amgan–Menevian
   occurrences: 3
-  ma:
-  - 499.5
-  - 508.2
+  ma: [499.5, 508.2]
+  id: unnamed-collection-81-abe-52a-usgs-9475-co-central-brooks-range-dutro-jr-et-1984-united-states
 - formation: Shallow Bay
   group: Cow Head
-  members:
-  - Tuckers Cove
+  members: [Tuckers Cove]
   country: Canada
-  regions:
-  - Newfoundland and Labrador
+  regions: [Newfoundland and Labrador]
   interval: Franconian
   occurrences: 3
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: shallow-bay-canada
 - formation: Sablinskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Leningrad Oblast
+  regions: [Leningrad Oblast]
   interval: Amgan–Mayan
   occurrences: 3
-  ma:
-  - 499.5
-  - 508.2
+  ma: [499.5, 508.2]
+  id: sablinskaya-russia
 - formation: Ladoga
   group: ''
   members: []
   country: Russia
-  regions:
-  - Leningrad Oblast
+  regions: [Leningrad Oblast]
   interval: Ayusokkanian–Aksaian
   occurrences: 3
-  ma:
-  - 491.5
-  - 499.5
+  ma: [491.5, 499.5]
+  id: ladoga-russia
 - formation: Snowy Range
   group: ''
-  members:
-  - Sage
+  members: [Sage]
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Franconian
   occurrences: 2
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: snowy-range-united-states
 - formation: Gorge
   group: ''
   members: []
   country: United States
-  regions:
-  - Vermont
+  regions: [Vermont]
   interval: Merioneth
   occurrences: 2
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: gorge-united-states
 - formation: Changshan
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
+  regions: [Hebei]
   interval: Taoyuanian
   occurrences: 2
-  ma:
-  - 486.85
-  - 495.2
+  ma: [486.85, 495.2]
+  id: changshan-china
 - formation: Kamlak
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Russia
-  regions:
-  - Gorny Altai
-  - Siberia
+  regions: [Gorny Altai, Siberia]
   interval: Furongian
   occurrences: 2
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: kamlak-russia
 - formation: Kallavere
   group: ''
-  members:
-  - Rannu
+  members: [Rannu]
   country: Estonia
   regions: []
   interval: Pakerort
   occurrences: 2
-  ma:
-  - 483.8
-  - 486.85
+  ma: [483.8, 486.85]
+  id: kallavere-estonia
 - formation: Guniutan
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Early Llanvirn
   occurrences: 1
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: guniutan-china
 - formation: Andrarum Limestone
   group: ''
   members: []
   country: Denmark
-  regions:
-  - Bornholm
+  regions: [Bornholm]
   interval: Menevian
   occurrences: 1
-  ma:
-  - 499.5
-  - 504.5
+  ma: [499.5, 504.5]
+  id: andrarum-limestone-denmark
 - formation: Alum
   group: ''
-  members:
-  - Upper Shale
+  members: [Upper Shale]
   country: Denmark
-  regions:
-  - Bornholm
+  regions: [Bornholm]
   interval: Menevian
   occurrences: 1
-  ma:
-  - 499.5
-  - 504.5
+  ma: [499.5, 504.5]
+  id: alum-denmark
 - formation: Tsitre
   group: ''
   members: []
@@ -241,9 +195,8 @@ formations:
   regions: []
   interval: Furongian
   occurrences: 1
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: tsitre-estonia
 - formation: Hwajeol
   group: Taebaek
   members: []
@@ -251,44 +204,35 @@ formations:
   regions: []
   interval: Furongian
   occurrences: 1
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: hwajeol-south-korea
 - formation: Kechika
   group: ''
-  members:
-  - Quentin
+  members: [Quentin]
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: kechika-canada
 - formation: Green Point
   group: Cow Head
-  members:
-  - Martin Point
+  members: [Martin Point]
   country: Canada
-  regions:
-  - Newfoundland and Labrador
+  regions: [Newfoundland and Labrador]
   interval: Trempealeauan
   occurrences: 1
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: green-point-canada
 - formation: Lomashkin
   group: ''
   members: []
   country: Russia
-  regions:
-  - Leningrad Oblast
+  regions: [Leningrad Oblast]
   interval: Aksaian–Batyrbaian
   occurrences: 1
-  ma:
-  - 486.85
-  - 492.8
+  ma: [486.85, 492.8]
+  id: lomashkin-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -307,14 +251,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Murdock, Duncan J. E.; Dong, Xi-Ping; Repetski, John E.; Marone, Federica; Stampanoni, Marco; Donoghue, Philip C.
-    J. 2013. Descriptive terminology of paraconodont and euconodont elements. : The origin of conodonts and of vertebrate
-    mineralized skeletons : Nature : Nature Publishing Group. Nature 502(7472): 546–549. doi:10.1038/nature12645'
+  text: 'Murdock, Duncan J. E.; Dong, Xi-Ping; Repetski, John E.; Marone, Federica; Stampanoni, Marco; Donoghue,
+    Philip C. J. 2013. Descriptive terminology of paraconodont and euconodont elements. : The origin of conodonts
+    and of vertebrate mineralized skeletons : Nature : Nature Publishing Group. Nature 502(7472): 546–549. doi:10.1038/nature12645'
 - kind: literature
-  text: Xiping, D.; Repetski, J. E.; Bergström, S. M. 2004. Conodont Biostratigraphy of the Middle Cambrian through Lowermost
-    Ordovician in Hunan, South China. Acta Geologica Sinica - English Edition 78(6). doi:10.1111/j.1755-6724.2004.tb00776.x
+  text: Xiping, D.; Repetski, J. E.; Bergström, S. M. 2004. Conodont Biostratigraphy of the Middle Cambrian through
+    Lowermost Ordovician in Hunan, South China. Acta Geologica Sinica - English Edition 78(6). doi:10.1111/j.1755-6724.2004.tb00776.x
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Westergaardodina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Westergaardodina
@@ -327,6 +272,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

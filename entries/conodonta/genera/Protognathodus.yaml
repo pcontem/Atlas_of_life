@@ -50,9 +50,8 @@ formations:
   regions: []
   interval: Late Famennian–Hastarian
   occurrences: 14
-  ma:
-  - 353.7
-  - 365.2
+  ma: [353.7, 365.2]
+  id: pal-grande-austria
 - formation: Rongxian
   group: ''
   members: []
@@ -60,9 +59,8 @@ formations:
   regions: []
   interval: Late Famennian–Tournaisian
   occurrences: 7
-  ma:
-  - 346.7
-  - 365.2
+  ma: [346.7, 365.2]
+  id: rongxian-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -70,77 +68,62 @@ formations:
   regions: []
   interval: Tournaisian
   occurrences: 3
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: unnamed-buschteich-quarry-schleiz-gattendorfia-subinvoluta-zone-thuringia-germany
 - formation: Daihua
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Late Famennian
   occurrences: 3
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: daihua-china
 - formation: Black Rock Limestone
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Wales
+  regions: [Wales]
   interval: Ivorian
   occurrences: 2
-  ma:
-  - 346.7
-  - 353.7
+  ma: [346.7, 353.7]
+  id: black-rock-limestone-united-kingdom
 - formation: Wangyou
   group: ''
-  members:
-  - Lasha
-  - Tangkou
+  members: [Lasha, Tangkou]
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Hastarian–Mississippian
   occurrences: 2
-  ma:
-  - 323.4
-  - 358.86
+  ma: [323.4, 358.86]
+  id: wangyou-china
 - formation: Stockum
   group: ''
   members: []
   country: Germany
-  regions:
-  - Nordrhein-Westfalen
+  regions: [Nordrhein-Westfalen]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: stockum-germany
 - formation: Yonghsien
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: yonghsien-china
 - formation: Whiteway Mudstone
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: whiteway-mudstone-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -159,7 +142,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Protognathodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protognathodus
@@ -172,6 +156,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

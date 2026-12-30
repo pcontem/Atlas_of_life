@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Werfen
   group: ''
-  members:
-  - Mazzin
-  - Tesero
+  members: [Mazzin, Tesero]
   country: Italy
   regions: []
   interval: Changhsingian–Griesbachian
   occurrences: 17
-  ma:
-  - 251.1
-  - 254.14
+  ma: [251.1, 254.14]
+  id: werfen-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -44,9 +41,10 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 13
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id:
+  - unnamed-98-47-coquina-limestone-wadi-wasit-oman
+  - unnamed-asselah-boulder-oman
 - formation: Majiaoling
   group: ''
   members: []
@@ -54,31 +52,26 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 10
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: majiaoling-china
 - formation: Daye
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Griesbachian–Dienerian
   occurrences: 6
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: daye-china
 - formation: Feixianguan
   group: ''
   members: []
   country: China
-  regions:
-  - Sichuan
+  regions: [Sichuan]
   interval: Griesbachian
   occurrences: 4
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: feixianguan-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -86,32 +79,26 @@ formations:
   regions: []
   interval: Griesbachian–Dienerian
   occurrences: 4
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: unnamed-dorasham-2-section-beds-13b-azerbaijan
 - formation: Qinglong
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Griesbachian
   occurrences: 3
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: qinglong-china
 - formation: Khunamuh
   group: ''
-  members:
-  - E3
+  members: [E3]
   country: India
-  regions:
-  - Kashmir
+  regions: [Kashmir]
   interval: Griesbachian
   occurrences: 2
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: khunamuh-india
 - formation: Dalong
   group: ''
   members: []
@@ -119,9 +106,8 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 2
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: dalong-china
 - formation: Werfen
   group: ''
   members: []
@@ -129,21 +115,17 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 1
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: werfen-austria
 - formation: Kangshare
   group: ''
-  members:
-  - Otoceras Bed
+  members: [Otoceras Bed]
   country: China
-  regions:
-  - Xizang
+  regions: [Xizang]
   interval: Changhsingian–Griesbachian
   occurrences: 1
-  ma:
-  - 251.1
-  - 254.14
+  ma: [251.1, 254.14]
+  id: kangshare-china
 - formation: Gerennavar Limestone
   group: ''
   members: []
@@ -151,9 +133,8 @@ formations:
   regions: []
   interval: Griesbachian–Dienerian
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: gerennavar-limestone-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -161,9 +142,8 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 1
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: unnamed-dajiang-i-great-bank-of-guizhou-china
 fossil_material:
   holotype: ''
   material: ''
@@ -182,10 +162,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: Yang Shouren, Hao Weicheng, Jiang Dayong 2000. Early triassic conodonts from Luolou Formation in Luolou, Lingyun,
-    Guangxi. Gu sheng wu xue bao = Acta palaeontologica Sinica.
+  text: Yang Shouren, Hao Weicheng, Jiang Dayong 2000. Early triassic conodonts from Luolou Formation in Luolou,
+    Lingyun, Guangxi. Gu sheng wu xue bao = Acta palaeontologica Sinica.
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Isarcicella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Isarcicella
@@ -195,6 +176,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
   reviews: []

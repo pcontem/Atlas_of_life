@@ -6,7 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: ''
 type_species: ''
 type_species_note: ''
-summary: Conodont of uncertain order of the Early Carboniferous to Late Carboniferous of Malaysia and the United States.
+summary: Conodont of uncertain order of the Early Carboniferous to Late Carboniferous of Malaysia and the United
+  States.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -23,47 +24,38 @@ formations:
   group: Kuantan
   members: []
   country: Malaysia
-  regions:
-  - Pahang
+  regions: [Pahang]
   interval: Namurian
   occurrences: 2
-  ma:
-  - 318.7
-  - 330.3
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
 - formation: Carey
   group: ''
-  members:
-  - Sand Branch
+  members: [Sand Branch]
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: carey-united-states
 - formation: Cove Creek Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: cove-creek-limestone-united-states
 - formation: Glen Dean
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
+  regions: [Kentucky]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: glen-dean-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -82,17 +74,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Oliveira J, Rocha CF, Santos Santana JK, Rodrigues Menezes AL, Galvão C, Aristeu da Rosa J, Alevi KCC 2024. Chagas
-    Disease Vectors of Alagoas, Brazil: First Report of Panstrongylus geniculatus (Latreille, 1811) (Hemiptera, Triatominae)
-    in the Brazilian State and Update of the Dichotomous Key Based on Cytogenetic Data. The American journal of tropical medicine
-    and hygiene. doi:10.4269/ajtmh.23-0433'
+  text: 'Oliveira J, Rocha CF, Santos Santana JK, Rodrigues Menezes AL, Galvão C, Aristeu da Rosa J, Alevi KCC 2024.
+    Chagas Disease Vectors of Alagoas, Brazil: First Report of Panstrongylus geniculatus (Latreille, 1811) (Hemiptera,
+    Triatominae) in the Brazilian State and Update of the Dichotomous Key Based on Cytogenetic Data. The American
+    journal of tropical medicine and hygiene. doi:10.4269/ajtmh.23-0433'
   url: https://doi.org/10.4269/ajtmh.23-0433
 - kind: literature
-  text: 'Caicedo-Garzón V, Salgado-Roa FC, Sánchez-Herrera M, Hernández C, Arias-Giraldo LM, García L, Vallejo G, Cantillo
-    O, Tovar C, Aristeu da Rosa J, Carrasco HJ, Segovia M, Salazar C, Ramírez JD 2019. Genetic diversification of Panstrongylus
-    geniculatus (Reduviidae: Triatominae) in northern South America. PloS one. doi:10.1371/journal.pone.0223963'
+  text: 'Caicedo-Garzón V, Salgado-Roa FC, Sánchez-Herrera M, Hernández C, Arias-Giraldo LM, García L, Vallejo G,
+    Cantillo O, Tovar C, Aristeu da Rosa J, Carrasco HJ, Segovia M, Salazar C, Ramírez JD 2019. Genetic diversification
+    of Panstrongylus geniculatus (Reduviidae: Triatominae) in northern South America. PloS one. doi:10.1371/journal.pone.0223963'
   url: https://doi.org/10.1371/journal.pone.0223963
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Geniculatus (downloaded 2026-12-30).
@@ -105,5 +98,6 @@ curation:
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
   - Named as a form genus for one kind of element; it may belong to the apparatus of another genus.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

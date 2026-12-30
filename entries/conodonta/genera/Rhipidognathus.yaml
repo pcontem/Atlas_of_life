@@ -35,25 +35,20 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Sichuan
+  regions: [Sichuan]
   interval: Floian
   occurrences: 15
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: honghuayuan-china
 - formation: Red Head Rapids
   group: Churchill River
   members: []
   country: Canada
-  regions:
-  - Manitoba
-  - Northwest Territories
+  regions: [Manitoba, Northwest Territories]
   interval: Richmondian–Gamachian
   occurrences: 7
-  ma:
-  - 443.1
-  - 449.6
+  ma: [443.1, 449.6]
+  id: red-head-rapids-canada
 - formation: Shiyanhe
   group: ''
   members: []
@@ -61,20 +56,17 @@ formations:
   regions: []
   interval: Katian
   occurrences: 7
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: shiyanhe-china
 - formation: Sundre
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian–Pridoli
   occurrences: 4
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id: sundre-sweden
 - formation: Tureso
   group: ''
   members: []
@@ -82,88 +74,71 @@ formations:
   regions: []
   interval: Richmondian
   occurrences: 3
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: tureso-greenland
 - formation: Strojnaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Severnaya Zemlya
+  regions: [Severnaya Zemlya]
   interval: Late Ordovician
   occurrences: 2
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: strojnaya-russia
 - formation: Nirunda
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Pusgillian
   occurrences: 1
-  ma:
-  - 449.2
-  - 449.5
+  ma: [449.2, 449.5]
+  id: nirunda-russia
 - formation: Bur
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Cautleyan–Rawtheyan
   occurrences: 1
-  ma:
-  - 445.2
-  - 449.2
+  ma: [445.2, 449.2]
+  id: bur-russia
 - formation: Vaureal
   group: Jolliet
-  members:
-  - Grindstone
+  members: [Grindstone]
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: vaureal-canada
 - formation: Ellis Bay
   group: Jolliet
-  members:
-  - '2'
+  members: ['2']
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: ellis-bay-canada
 - formation: Unnamed unit
   group: Matapedia
   members: []
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: matapedia-group-canada
 - formation: Caution Creek
   group: Churchill River
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: caution-creek-canada
 - formation: Turesø
   group: ''
   members: []
@@ -171,66 +146,53 @@ formations:
   regions: []
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: tures-greenland
 - formation: Allen Bay
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ashgill–Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 449.5
+  ma: [426.7, 449.5]
+  id: allen-bay-canada
 - formation: Hamra?
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: hamra-sweden
 - formation: Madaoyu
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: madaoyu-china
 - formation: Hunghuayuan
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadocian
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: hunghuayuan-china
 - formation: Georgian Bay
   group: ''
-  members:
-  - Kagawong
+  members: [Kagawong]
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: georgian-bay-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -249,7 +211,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhipidognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhipidognathus
@@ -259,6 +222,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

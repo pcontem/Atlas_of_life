@@ -6,8 +6,8 @@ placement_note: ''
 authority: Männik 1992
 type_species: Icriognathus cornutus
 type_species_note: The only valid species.
-summary: Conodont with ledged blade elements of the Late Ordovician to early Silurian of Estonia and Sweden, with one species
-  listed by PBDB.
+summary: Conodont with ledged blade elements of the Late Ordovician to early Silurian of Estonia and Sweden, with
+  one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,20 +33,17 @@ formations:
   regions: []
   interval: Llandovery
   occurrences: 3
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: nurmekund-estonia
 - formation: Kogsta
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Jamtland
+  regions: [Jamtland]
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: kogsta-sweden
 fossil_material:
   holotype: ''
   material: ''
@@ -65,8 +62,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: P. Männik. 1992. A new conodont from the lower Llandovery of Estonia. Proceedings of Estonian Academy of Sciences
-    41:23-28
+  text: P. Männik. 1992. A new conodont from the lower Llandovery of Estonia. Proceedings of Estonian Academy of
+    Sciences 41:23-28
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Icriognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Icriognathus

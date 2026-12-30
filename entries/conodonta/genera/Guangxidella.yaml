@@ -6,8 +6,8 @@ placement_note: ''
 authority: Zhang and Yang 1991
 type_species: Guangxidella bransoni
 type_species_note: The only valid species.
-summary: Gondolellid conodont of the Early Triassic to Middle Triassic of Vietnam, the United States, Timor-Leste and other
-  countries, with one species listed by PBDB.
+summary: Gondolellid conodont of the Early Triassic to Middle Triassic of Vietnam, the United States, Timor-Leste
+  and other countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,20 +33,17 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 15
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: bac-thuy-vietnam
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Smithian
   occurrences: 3
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: unnamed-dinner-springs-canyon-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -54,31 +51,26 @@ formations:
   regions: []
   interval: Aegean
   occurrences: 2
-  ma:
-  - 245.19
-  - 247.0
+  ma: [245.19, 247.0]
+  id: unnamed-tm-91302-mota-mutin-uai-ulo-confluence-tl
 - formation: Unnamed unit
   group: ''
   members: []
   country: Serbia
-  regions:
-  - Serbia
+  regions: [Serbia]
   interval: Early Triassic
   occurrences: 1
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: unnamed-brasina-serbia-serbia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
+  regions: [Chios]
   interval: Olenekian–Ladinian
   occurrences: 1
-  ma:
-  - 237.0
-  - 250.8
+  ma: [237.0, 250.8]
+  id: unnamed-anavatos-greece
 fossil_material:
   holotype: ''
   material: ''
@@ -97,9 +89,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: T. Maekawa and H. Igo. 2014. Conodonts.  In Y. Shigeta, T. Komatsu, T. Maekawa, H. T. Dang (eds.), Olenekian (Early
-    Triassic) stratigraphy and fossil assemblages in northeastern Vietnam. National Museum of Nature and Science Monographs
-    45:190-271
+  text: T. Maekawa and H. Igo. 2014. Conodonts.  In Y. Shigeta, T. Komatsu, T. Maekawa, H. T. Dang (eds.), Olenekian
+    (Early Triassic) stratigraphy and fossil assemblages in northeastern Vietnam. National Museum of Nature and
+    Science Monographs 45:190-271
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Guangxidella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Guangxidella

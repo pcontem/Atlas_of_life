@@ -6,8 +6,8 @@ placement_note: ''
 authority: Lindström 1955
 type_species: Gothodus costulatus
 type_species_note: The only valid species.
-summary: Conodont with several kinds of elements of the Early Ordovician to Middle Ordovician of Canada, China, Mexico and
-  other countries, with one species listed by PBDB.
+summary: Conodont with several kinds of elements of the Early Ordovician to Middle Ordovician of Canada, China,
+  Mexico and other countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -28,158 +28,121 @@ species:
 formations:
 - formation: Green Point
   group: Cow Head
-  members:
-  - St. Pauls
+  members: [St. Pauls]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Dapingian–Darriwilian
   occurrences: 9
-  ma:
-  - 458.2
-  - 471.3
+  ma: [458.2, 471.3]
+  id: green-point-canada
 - formation: Dawan
   group: ''
-  members:
-  - Lower
-  - Middle
+  members: [Lower, Middle]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Floian–Dapingian
   occurrences: 6
-  ma:
-  - 469.4
-  - 477.1
+  ma: [469.4, 477.1]
+  id: dawan-china
 - formation: Xia Majiagou
   group: ''
-  members:
-  - '2'
-  - '3'
+  members: ['2', '3']
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig–Llanvirn
   occurrences: 3
-  ma:
-  - 458.2
-  - 477.1
+  ma: [458.2, 477.1]
+  id: xia-majiagou-china
 - formation: Tinu
   group: ''
-  members:
-  - lower
+  members: [lower]
   country: Mexico
-  regions:
-  - Oaxaca
+  regions: [Oaxaca]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: tinu-mexico
 - formation: Shan Majiagou
   group: ''
-  members:
-  - '2'
+  members: ['2']
   country: China
-  regions:
-  - HeBei
-  - ShanXi
+  regions: [HeBei, ShanXi]
   interval: Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: shan-majiagou-china
 - formation: Qumes
   group: ''
-  members:
-  - Gerd-Kuh
-  - Raziabad
+  members: [Gerd-Kuh, Raziabad]
   country: Iran
   regions: []
   interval: Floian–Dapingian
   occurrences: 2
-  ma:
-  - 469.4
-  - 477.1
+  ma: [469.4, 477.1]
+  id: qumes-iran
 - formation: Uzunbulak
   group: ''
-  members:
-  - Unit 3
+  members: [Unit 3]
   country: Kazakhstan
   regions: []
   interval: Abereiddian
   occurrences: 2
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: uzunbulak-kazakhstan
 - formation: Komstad
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Sweden
   regions: []
   interval: Kunda
   occurrences: 2
-  ma:
-  - 464.3
-  - 469.1
+  ma: [464.3, 469.1]
+  id: komstad-sweden
 - formation: Guragir
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llanvirn
   occurrences: 1
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: guragir-russia
 - formation: Fillmore
   group: Pogonip
-  members:
-  - '5'
+  members: ['5']
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Blackhillsian
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.3
+  ma: [471.3, 475.3]
+  id: fillmore-united-states
 - formation: Lashkarak
   group: ''
-  members:
-  - Cheshmeh-Ali
+  members: [Cheshmeh-Ali]
   country: Iran
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: lashkarak-iran
 - formation: Shallow Bay
   group: Cow Head
-  members:
-  - Factory Cove
+  members: [Factory Cove]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
 - formation: San José
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Peru
   regions: []
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: san-jose-peru
 fossil_material:
   holotype: ''
   material: ''

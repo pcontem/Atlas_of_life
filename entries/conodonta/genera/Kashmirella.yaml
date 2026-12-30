@@ -33,27 +33,22 @@ species:
 formations:
 - formation: Vardebukta
   group: Sassendalen
-  members:
-  - Siksaken
-  - Wibebreen
+  members: [Siksaken, Wibebreen]
   country: Svalbard
   regions: []
   interval: Dienerian
   occurrences: 6
-  ma:
-  - 250.8
-  - 251.1
+  ma: [250.8, 251.1]
+  id: vardebukta-svalbard
 - formation: Vikinghogda
   group: Sassendalen
-  members:
-  - Deltadalen
+  members: [Deltadalen]
   country: Svalbard
   regions: []
   interval: Dienerian
   occurrences: 2
-  ma:
-  - 250.8
-  - 251.1
+  ma: [250.8, 251.1]
+  id: vikinghogda-svalbard
 fossil_material:
   holotype: ''
   material: ''
@@ -72,8 +67,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: H. W. Kozur, H. Mostler, and K. Krainer. 1998. Sweetospathodus n. gen. and Triassospathodus n. gen., two important
-    Lower Triassic conodont genera. Geologia Croatica 51(1):1-5
+  text: H. W. Kozur, H. Mostler, and K. Krainer. 1998. Sweetospathodus n. gen. and Triassospathodus n. gen., two
+    important Lower Triassic conodont genera. Geologia Croatica 51(1):1-5
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Kashmirella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kashmirella

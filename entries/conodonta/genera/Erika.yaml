@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: Murphy and Matti 1982
 type_species: Erika divarica
 type_species_note: The only valid species.
-summary: Conodont with several kinds of elements of the late Silurian to Early Devonian of the United States and Sweden, with
-  one species listed by PBDB.
+summary: Conodont with several kinds of elements of the late Silurian to Early Devonian of the United States and
+  Sweden, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,35 +30,29 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 11
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: windmill-limestone-united-states
 - formation: Sundre
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian–Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id: sundre-sweden
 - formation: Hamra
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: hamra-sweden
 fossil_material:
   holotype: ''
   material: ''
@@ -77,8 +71,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: M. A. Murphy and J. C. Matti. 1982. Lower Devonian Conodonts (hesperius-kindlei Zones), Central Nevada. University
-    of California Publications in Geological Sciences 123:1-83
+  text: M. A. Murphy and J. C. Matti. 1982. Lower Devonian Conodonts (hesperius-kindlei Zones), Central Nevada.
+    University of California Publications in Geological Sciences 123:1-83
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Erika (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Erika

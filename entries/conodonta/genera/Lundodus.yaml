@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Floian
   occurrences: 2
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: zitai-china
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. A. Rasmussen. 2001. Conodont biostratigraphy and taxonomy of the Ordovician shelf margin deposits in the Scandinavian
-    Caledonides. Fossils and Strata 48:1-179
+  text: J. A. Rasmussen. 2001. Conodont biostratigraphy and taxonomy of the Ordovician shelf margin deposits in
+    the Scandinavian Caledonides. Fossils and Strata 48:1-179
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lundodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lundodus

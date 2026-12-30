@@ -21,38 +21,31 @@ species: []
 formations:
 - formation: När
   group: Hemse
-  members:
-  - Millklint
+  members: [Millklint]
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 20
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: nar-sweden
 - formation: Henryhouse
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Ludfordian
   occurrences: 11
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: henryhouse-united-states
 - formation: Roberts Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Ludfordian
   occurrences: 10
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: roberts-mountain-united-states
 - formation: Kopanina
   group: ''
   members: []
@@ -60,31 +53,26 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 8
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: kopanina-czech-republic
 - formation: Etelhem
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Gorstian–Ludfordian
   occurrences: 6
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: etelhem-sweden
 - formation: Bainbridge
   group: ''
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Ludfordian
   occurrences: 4
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: bainbridge-united-states
 - formation: Cardiola
   group: ''
   members: []
@@ -92,42 +80,37 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 3
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: cardiola-austria
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
+  regions: [Chios]
   interval: Silurian–Late Devonian
   occurrences: 3
-  ma:
-  - 358.86
-  - 443.1
+  ma: [358.86, 443.1]
+  id: [unnamed-agia-anna-greece, unnamed-kardamyla-greece]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Wenlock–Ludlow
   occurrences: 2
-  ma:
-  - 422.7
-  - 432.9
+  ma: [422.7, 432.9]
+  id:
+  - unnamed-cardiola-community-upper-wenlock-to-ludlow-italy
+  - unnamed-entomis-migrans-community-upper-ludlow-italy
 - formation: Byron
   group: ''
   members: []
   country: United States
-  regions:
-  - Wisconsin
+  regions: [Wisconsin]
   interval: Aeronian–Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: byron-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -135,9 +118,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-fauna-of-level-1-anti-atlas-morocco
 - formation: Unnamed unit
   group: ''
   members: []
@@ -145,20 +127,17 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: unnamed-s-d-localities-6-7-northwestern-thailand-thailand
 - formation: Fluminimaggiore
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Wenlock–Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 432.9
+  ma: [419.62, 432.9]
+  id: fluminimaggiore-italy
 - formation: Vrabcha
   group: ''
   members: []
@@ -166,20 +145,17 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: vrabcha-bulgaria
 - formation: Petes
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Gorstian
   occurrences: 1
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: petes-sweden
 fossil_material:
   holotype: ''
   material: ''
@@ -198,8 +174,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: E. B. Branson and M. G. Mehl. 1933. Conodonts from the Bainbridge (Silurian) of Missouri. University of Missouri Studies
-    8:39-52
+  text: E. B. Branson and M. G. Mehl. 1933. Conodonts from the Bainbridge (Silurian) of Missouri. University of
+    Missouri Studies 8:39-52
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Polygnathoides (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polygnathoides
@@ -209,6 +185,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

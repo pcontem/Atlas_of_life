@@ -21,16 +21,13 @@ species: []
 formations:
 - formation: Hodder Mudstone
   group: ''
-  members:
-  - Rain Gill Limestone
+  members: [Rain Gill Limestone]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Arundian
   occurrences: 5
-  ma:
-  - 339.9
-  - 346.7
+  ma: [339.9, 346.7]
+  id: hodder-mudstone-united-kingdom
 - formation: Aleksin
   group: ''
   members: []
@@ -38,53 +35,44 @@ formations:
   regions: []
   interval: Visean
   occurrences: 4
-  ma:
-  - 330.3
-  - 346.7
+  ma: [330.3, 346.7]
+  id: aleksin-russia
 - formation: Black Rock Limestone
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Wales
+  regions: [Wales]
   interval: Chadian
   occurrences: 2
-  ma:
-  - 339.9
-  - 346.7
+  ma: [339.9, 346.7]
+  id: black-rock-limestone-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Komi
+  regions: [Komi]
   interval: Visean
   occurrences: 2
-  ma:
-  - 330.3
-  - 346.7
+  ma: [330.3, 346.7]
+  id: unnamed-nearpolar-urals-kozhim-river-russia
 - formation: Muhua
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: muhua-china
 - formation: Alba
   group: ''
-  members:
-  - San Adrian
+  members: [San Adrian]
   country: Spain
   regions: []
   interval: Arnsbergian
   occurrences: 1
-  ma:
-  - 323.6
-  - 326.9
+  ma: [323.6, 326.9]
+  id: alba-spain
 fossil_material:
   holotype: ''
   material: ''
@@ -103,7 +91,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Mestognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mestognathus
@@ -114,6 +103,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Bischoff''); authority; type species;
-    species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Bischoff''); authority;
+    type species; species list; holotype; material; biology; completeness.'
   reviews: []

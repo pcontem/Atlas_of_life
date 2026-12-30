@@ -6,8 +6,8 @@ placement_note: ''
 authority: Orchard 1980
 type_species: Birksfeldia circumplicata
 type_species_note: The only valid species.
-summary: Conodont of the family Balognathidae of the Late Ordovician of Sweden, Austria, the Czech Republic and other countries,
-  with one species listed by PBDB.
+summary: Conodont of the family Balognathidae of the Late Ordovician of Sweden, Austria, the Czech Republic and
+  other countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Dalarne
+  regions: [Dalarne]
   interval: Pirgu
   occurrences: 2
-  ma:
-  - 445.2
-  - 449.5
+  ma: [445.2, 449.5]
+  id: jonstorp-sweden
 - formation: Wolayer
   group: ''
   members: []
@@ -44,9 +42,8 @@ formations:
   regions: []
   interval: Late Ordovician
   occurrences: 2
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: wolayer-austria
 - formation: Loka
   group: ''
   members: []
@@ -54,44 +51,35 @@ formations:
   regions: []
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: loka-sweden
 - formation: Kraluv Dvur
   group: ''
-  members:
-  - Pernik Beds
+  members: [Pernik Beds]
   country: Czech Republic
-  regions:
-  - Praha
+  regions: [Praha]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
 - formation: Domusnovas
   group: ''
-  members:
-  - Punta S'Argiola
+  members: [Punta S'Argiola]
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: domusnovas-italy
 - formation: Portrane Limestone
   group: Duncannon
   members: []
   country: Ireland
-  regions:
-  - Leinster
+  regions: [Leinster]
   interval: Cautleyan
   occurrences: 1
-  ma:
-  - 448.8
-  - 449.2
+  ma: [448.8, 449.2]
+  id: portrane-limestone-ireland
 fossil_material:
   holotype: ''
   material: ''
@@ -110,9 +98,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'S. M. Bergström. 2007. The Ordovician conodont biostratigraphy in the Siljan region, south-central Sweden: a brief
-    review of an international reference standard.  In J. O. Ebbestad, L. Wickström & A. Högström (eds.), WOGOGOB 2007. 9th
-    meeting of the Working Group on Ordovician Geology of Baltoscandia 128:26-41'
+  text: 'S. M. Bergström. 2007. The Ordovician conodont biostratigraphy in the Siljan region, south-central Sweden:
+    a brief review of an international reference standard.  In J. O. Ebbestad, L. Wickström & A. Högström (eds.),
+    WOGOGOB 2007. 9th meeting of the Working Group on Ordovician Geology of Baltoscandia 128:26-41'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Birksfeldia (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Birksfeldia

@@ -65,72 +65,62 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Wales
+  regions: [Wales]
   interval: Ivorian–Chadian
   occurrences: 17
-  ma:
-  - 339.9
-  - 353.7
+  ma: [339.9, 353.7]
+  id: black-rock-limestone-united-kingdom
 - formation: Daihua
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Late Famennian
   occurrences: 11
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: daihua-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Crete
+  regions: [Chios, Crete]
   interval: Silurian–Triassic
   occurrences: 10
-  ma:
-  - 201.4
-  - 443.1
+  ma: [201.4, 443.1]
+  id:
+  - unnamed-katavasi-greece
+  - unnamed-kipouries-greece
+  - unnamed-korakaris-greece
+  - unnamed-melaniosagio-galas-greece
+  - unnamed-sfinari-greece
+  - unnamed-volisos-greece
 - formation: Wangyou
   group: ''
-  members:
-  - Lasha
-  - Tangkou
+  members: [Lasha, Tangkou]
   country: China
-  regions:
-  - Guangxi
-  - Guizhou
+  regions: [Guangxi, Guizhou]
   interval: Tournaisian–Mississippian
   occurrences: 9
-  ma:
-  - 323.4
-  - 358.86
+  ma: [323.4, 358.86]
+  id: wangyou-china
 - formation: Wuzhishan
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Middle Famennian–Late Famennian
   occurrences: 8
-  ma:
-  - 358.86
-  - 368.5
+  ma: [358.86, 368.5]
+  id: wuzhishan-china
 - formation: Burlington Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Tournaisian
   occurrences: 7
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: burlington-limestone-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -138,20 +128,20 @@ formations:
   regions: []
   interval: Ludfordian–Pridoli
   occurrences: 5
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id:
+  - unnamed-shh-20-atuila-western-sahara
+  - unnamed-shh-24-uad-jneig-ramla-western-sahara
+  - unnamed-shh-60-uad-el-feida-western-sahara
 - formation: Krtiny Limestone
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Early Famennian
   occurrences: 4
-  ma:
-  - 368.5
-  - 372.15
+  ma: [368.5, 372.15]
+  id: krtiny-limestone-czech-republic
 - formation: Upper Setul Limestone
   group: ''
   members: []
@@ -159,47 +149,37 @@ formations:
   regions: []
   interval: Silurian
   occurrences: 4
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: upper-setul-limestone-malaysia
 - formation: Tin Mountain
   group: ''
-  members:
-  - t1
-  - t2
-  - t4
+  members: [t1, t2, t4]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Early Mississippian–Osagean
   occurrences: 4
-  ma:
-  - 342.9
-  - 358.86
+  ma: [342.9, 358.86]
+  id: tin-mountain-united-states
 - formation: Kinkaid
   group: ''
   members: []
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Chesterian
   occurrences: 4
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: kinkaid-united-states
 - formation: Unnamed unit
   group: Bluefield
-  members:
-  - Kinkaid
+  members: [Kinkaid]
   country: United States
-  regions:
-  - Illinois
-  - West Virginia
+  regions: [Illinois, West Virginia]
   interval: Chesterian
   occurrences: 4
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id:
+  - bluefield-group-united-states
+  - unnamed-locality-3-unit-a-cave-hill-locality-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -207,9 +187,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rauchkofel-austria
 - formation: Kess Kess
   group: ''
   members: []
@@ -217,165 +196,134 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: kess-kess-morocco
 - formation: Leaning Rock
   group: Perdido
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Osagean–Meramecian
   occurrences: 3
-  ma:
-  - 335.4
-  - 351.9
+  ma: [335.4, 351.9]
+  id: leaning-rock-united-states
 - formation: Bluefield Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 3
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: bluefield-shale-united-states
 - formation: Panching limestone
   group: Kuantan
   members: []
   country: Malaysia
-  regions:
-  - Pahang
+  regions: [Pahang]
   interval: Namurian
   occurrences: 3
-  ma:
-  - 318.7
-  - 330.3
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
 - formation: Big Stone Gap Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Hastarian–Kinderhookian
   occurrences: 2
-  ma:
-  - 351.9
-  - 358.86
+  ma: [351.9, 358.86]
+  id: big-stone-gap-shale-united-states
 - formation: Na Quan
   group: Ban Pap
-  members:
-  - Lower
+  members: [Lower]
   country: Vietnam
   regions: []
   interval: Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: na-quan-vietnam
 - formation: Sappington
   group: ''
   members: []
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Kinderhookian
   occurrences: 2
-  ma:
-  - 351.9
-  - 358.86
+  ma: [351.9, 358.86]
+  id: sappington-united-states
 - formation: Hendricks
   group: Burnt Bluff
   members: []
   country: United States
-  regions:
-  - Wisconsin
+  regions: [Wisconsin]
   interval: Aeronian
   occurrences: 2
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: hendricks-united-states
 - formation: Bainbridge
   group: ''
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: bainbridge-united-states
 - formation: Wych
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: wych-united-kingdom
 - formation: Dzerom
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Sandbian–Katian
   occurrences: 2
-  ma:
-  - 445.2
-  - 458.2
+  ma: [445.2, 458.2]
+  id: dzerom-russia
 - formation: Dasberg
   group: ''
   members: []
   country: Germany
-  regions:
-  - Ostsauerländer
+  regions: [Ostsauerländer]
   interval: Late Famennian
   occurrences: 2
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: dasberg-germany
 - formation: Hidden Valley Dolomite
   group: ''
-  members:
-  - h6
+  members: [h6]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Llandovery–Late Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 443.1
+  ma: [393.47, 443.1]
+  id: hidden-valley-dolomite-united-states
 - formation: Glen Dean
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
+  regions: [Kentucky]
   interval: Chesterian
   occurrences: 2
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: glen-dean-united-states
 - formation: Mauch Chunk
   group: ''
-  members:
-  - Wymps Gap
+  members: [Wymps Gap]
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Brigantian–Pendleian
   occurrences: 1
-  ma:
-  - 326.9
-  - 335.9
+  ma: [326.9, 335.9]
+  id: mauch-chunk-united-states
 - formation: Conularia Sandstone
   group: ''
   members: []
@@ -383,20 +331,17 @@ formations:
   regions: []
   interval: Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: conularia-sandstone-jordan
 - formation: Tongchejiang
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Carboniferous–Visean
   occurrences: 1
-  ma:
-  - 330.3
-  - 358.86
+  ma: [330.3, 358.86]
+  id: tongchejiang-china
 - formation: Kotys Limestone
   group: ''
   members: []
@@ -404,9 +349,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: kotys-limestone-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -414,31 +358,26 @@ formations:
   regions: []
   interval: Pridoli–Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 422.7
+  ma: [413.02, 422.7]
+  id: unnamed-s-d-locality-8-northwestern-thailand-thailand
 - formation: Louisville
   group: ''
   members: []
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Niagaran
   occurrences: 1
-  ma:
-  - 422.7
-  - 439.4
+  ma: [422.7, 439.4]
+  id: louisville-united-states
 - formation: Road River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Yukon
+  regions: [Yukon]
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: road-river-canada
 - formation: Unnamed unit
   group: ''
   members: []
@@ -446,9 +385,8 @@ formations:
   regions: []
   interval: Gorstian
   occurrences: 1
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: unnamed-salopina-lunata-community-podolia-ukraine
 - formation: Varnitsa Suite
   group: ''
   members: []
@@ -456,9 +394,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: varnitsa-suite-ukraine
 - formation: Kalvitza
   group: ''
   members: []
@@ -466,44 +403,35 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: kalvitza-russia
 - formation: Ellis Bay
   group: Jolliet
-  members:
-  - '6'
+  members: ['6']
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: ellis-bay-canada
 - formation: Unnamed unit
   group: Matapedia
   members: []
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: matapedia-group-canada
 - formation: Taravale
   group: Buchan
-  members:
-  - Murrindal Limestone
+  members: [Murrindal Limestone]
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Pragian–Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: taravale-australia
 - formation: Kellerwand
   group: ''
   members: []
@@ -511,9 +439,8 @@ formations:
   regions: []
   interval: Helderbergian–Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: kellerwand-austria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -521,9 +448,8 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: unnamed-coglians-north-section-hercynella-zone-central-carnic-alps-italy
 - formation: Seewarte Kalk
   group: ''
   members: []
@@ -531,121 +457,98 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: seewarte-kalk-italy
 - formation: Portilla
   group: ''
-  members:
-  - C
+  members: [C]
   country: Spain
-  regions:
-  - Castile and Leon
+  regions: [Castile and Leon]
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: portilla-spain
 - formation: Kuanti
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: kuanti-china
 - formation: Miaokao
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: miaokao-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Ludlow–Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 426.7
+  ma: [419.62, 426.7]
+  id: unnamed-unnamed-argillaceous-limestone-at-hunshuitang-near-baoshan-yunnan-province-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Nordrhein-Westfalen
+  regions: [Nordrhein-Westfalen]
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: unnamed-hasselbachtal-d-c-boundary-section-famennian-part-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Serbia
-  regions:
-  - Kosovo
+  regions: [Kosovo]
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: unnamed-decanska-bistrica-valley-serbia
 - formation: Holder
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Virgilian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: holder-united-states
 - formation: Bachu
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: China
-  regions:
-  - Xinjiang
+  regions: [Xinjiang]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: bachu-china
 - formation: Solonchatskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburgskaya Oblast
+  regions: [Orenburgskaya Oblast]
   interval: Early Frasnian
   occurrences: 1
-  ma:
-  - 379.0
-  - 382.31
+  ma: [379.0, 382.31]
+  id: solonchatskaya-russia
 - formation: Black Prince Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Arizona
+  regions: [Arizona]
   interval: Westphalian A–Westphalian B
   occurrences: 1
-  ma:
-  - 314.6
-  - 318.7
+  ma: [314.6, 318.7]
+  id: black-prince-limestone-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -653,98 +556,80 @@ formations:
   regions: []
   interval: Mississippian
   occurrences: 1
-  ma:
-  - 323.4
-  - 358.86
+  ma: [323.4, 358.86]
+  id: unnamed-dasht-e-nawar-lake-afghanistan
 - formation: McCann Hill
   group: ''
   members: []
   country: Canada
-  regions:
-  - Yukon
+  regions: [Yukon]
   interval: Devonian
   occurrences: 1
-  ma:
-  - 358.86
-  - 419.62
+  ma: [358.86, 419.62]
+  id: mccann-hill-canada
 - formation: Névremont
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: nevremont-belgium
 - formation: Laketown Dolomite
   group: ''
-  members:
-  - Jack Valley
+  members: [Jack Valley]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: laketown-dolomite-united-states
 - formation: Rushville
   group: ''
   members: []
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Osagean
   occurrences: 1
-  ma:
-  - 342.9
-  - 351.9
+  ma: [342.9, 351.9]
+  id: rushville-united-states
 - formation: Burlington
   group: ''
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Mississippian
   occurrences: 1
-  ma:
-  - 323.4
-  - 358.86
+  ma: [323.4, 358.86]
+  id: burlington-united-states
 - formation: Yonghsien
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: yonghsien-china
 - formation: Cove Creek Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: cove-creek-limestone-united-states
 - formation: Minturn
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Desmoinesian
   occurrences: 1
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: minturn-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -763,9 +648,10 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: G. A. Stepanova. 1990. Brakhiopody opornogo razreza pogranichnykh otlozhenii srednego i verkhnego Devona na vostochnom
-    sklone Yuzhnogo Urala [Brachiopods from the reference section of the Middle/Upper Devonian boundary deposits on the eastern
-    slope of the Southern Urals]. Ezhegodnik Vsesoyuznogo Paleontologicheskogo Obshchestva 33:79-93
+  text: G. A. Stepanova. 1990. Brakhiopody opornogo razreza pogranichnykh otlozhenii srednego i verkhnego Devona
+    na vostochnom sklone Yuzhnogo Urala [Brachiopods from the reference section of the Middle/Upper Devonian boundary
+    deposits on the eastern slope of the Southern Urals]. Ezhegodnik Vsesoyuznogo Paleontologicheskogo Obshchestva
+    33:79-93
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Spathognathodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spathognathodus
@@ -778,7 +664,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'The PBDB range is very long: it probably includes old, wide uses of the name; check it against a recent revision.'
   - Named as a form genus for one kind of element; it may belong to the apparatus of another genus.
   - Usually included in Ozarkodina today; PBDB and Wikipedia keep it.

@@ -6,8 +6,8 @@ placement_note: ''
 authority: Youngquist 1945
 type_species: ''
 type_species_note: ''
-summary: Conodont related to Polygnathus of the Middle Devonian to Late Devonian of the United States, Canada, Poland and
-  other countries.
+summary: Conodont related to Polygnathus of the Middle Devonian to Late Devonian of the United States, Canada, Poland
+  and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -24,48 +24,38 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Iowa
-  - Nebraska
+  regions: [Iowa, Nebraska]
   interval: Early Famennian–Famennian
   occurrences: 13
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: sheffield-maple-mill-united-states
 - formation: Lime Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - Iowa
-  - Nebraska
+  regions: [Iowa, Nebraska]
   interval: Frasnian
   occurrences: 12
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: lime-creek-united-states
 - formation: Wadleigh Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Eifelian–Late Frasnian
   occurrences: 7
-  ma:
-  - 372.15
-  - 393.47
+  ma: [372.15, 393.47]
+  id: wadleigh-limestone-united-states
 - formation: Long Rapids
   group: ''
   members: []
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Frasnian
   occurrences: 6
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: long-rapids-canada
 - formation: Telatyn
   group: ''
   members: []
@@ -73,65 +63,56 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 6
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: telatyn-poland
 - formation: Pinyon Peak Limestone
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Late Famennian
   occurrences: 6
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: pinyon-peak-limestone-united-states
 - formation: Wuzhishan
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Late Famennian
   occurrences: 5
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: wuzhishan-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions:
-  - Carinthia
+  regions: [Carinthia]
   interval: Late Frasnian–Famennian
   occurrences: 5
-  ma:
-  - 358.86
-  - 375.2
+  ma: [358.86, 375.2]
+  id:
+  - unnamed-pramosio-a-section-pra0-sample-italy
+  - unnamed-pramosio-a-section-pra12-sample-italy
+  - unnamed-pramosio-a-section-pra29-sample-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Poland
-  regions:
-  - Swietokrzyskie
+  regions: [Swietokrzyskie]
   interval: Givetian–Late Famennian
   occurrences: 2
-  ma:
-  - 358.86
-  - 387.95
+  ma: [358.86, 387.95]
+  id: unnamed-ostrowka-quarry-galezice-middle-expansa-zone-poland
 - formation: Coumiac
   group: ''
   members: []
   country: France
-  regions:
-  - Alsace
+  regions: [Alsace]
   interval: Late Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 375.2
+  ma: [372.15, 375.2]
+  id: coumiac-france
 - formation: Buregi
   group: ''
   members: []
@@ -139,9 +120,8 @@ formations:
   regions: []
   interval: Middle Frasnian
   occurrences: 1
-  ma:
-  - 375.2
-  - 379.0
+  ma: [375.2, 379.0]
+  id: buregi-russia
 - formation: Syas
   group: ''
   members: []
@@ -149,31 +129,26 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: syas-russia
 - formation: Barreirinha
   group: ''
-  members:
-  - Abacaxis
+  members: [Abacaxis]
   country: Brazil
   regions: []
   interval: Late Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 375.2
+  ma: [372.15, 375.2]
+  id: barreirinha-brazil
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Early Famennian
   occurrences: 1
-  ma:
-  - 368.5
-  - 372.15
+  ma: [368.5, 372.15]
+  id: unnamed-greybank-volcanics-australia
 - formation: Wocklum Limestone
   group: ''
   members: []
@@ -181,43 +156,35 @@ formations:
   regions: []
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: wocklum-limestone-germany
 - formation: Unnamed unit
   group: Pinyon Peak Limestone
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: pinyon-peak-limestone-group-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Udine
+  regions: [Udine]
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: unnamed-pramosio-a-section-pra29-sample-italy
 - formation: English River
   group: ''
   members: []
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: english-river-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -236,7 +203,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Mehlina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mehlina

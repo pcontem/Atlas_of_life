@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group.
 authority: Bassler 1925
 type_species: Palmatodella paridens
 type_species_note: The only valid species.
-summary: Conodont of uncertain order of the Late Devonian of China, the Czech Republic and Western Sahara, with one species
-  listed by PBDB.
+summary: Conodont of uncertain order of the Late Devonian of China, the Czech Republic and Western Sahara, with
+  one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,24 +30,20 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Late Famennian
   occurrences: 3
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: wuzhishan-china
 - formation: Krtiny Limestone
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Frasnian–Middle Famennian
   occurrences: 2
-  ma:
-  - 365.2
-  - 382.31
+  ma: [365.2, 382.31]
+  id: krtiny-limestone-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -55,9 +51,10 @@ formations:
   regions: []
   interval: Late Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 375.2
+  ma: [372.15, 375.2]
+  id:
+  - unnamed-shh-11-saguia-el-hamra-western-sahara
+  - unnamed-shh-8a-raudat-el-hach-western-sahara
 fossil_material:
   holotype: ''
   material: ''
@@ -76,8 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: R. L. Ethington and W. M. Furnish. 1962. Silurian and Devonian conodonts from Spanish Sahara. Journal of Paleontology
-    36:1253-1290
+  text: R. L. Ethington and W. M. Furnish. 1962. Silurian and Devonian conodonts from Spanish Sahara. Journal of
+    Paleontology 36:1253-1290
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Palmatodella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palmatodella

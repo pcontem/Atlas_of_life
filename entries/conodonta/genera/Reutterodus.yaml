@@ -21,27 +21,22 @@ species: []
 formations:
 - formation: Dawan
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Arenig
   occurrences: 3
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: dawan-china
 - formation: Zitai
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Floian
   occurrences: 3
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: zitai-china
 - formation: San Juan
   group: ''
   members: []
@@ -49,20 +44,17 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 2
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Honghuayuan
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -81,7 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Reutterodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Reutterodus
@@ -92,5 +85,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

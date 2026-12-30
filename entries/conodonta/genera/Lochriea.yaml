@@ -33,118 +33,97 @@ species:
 formations:
 - formation: Alba
   group: ''
-  members:
-  - Millaro
-  - Olaja
-  - San Adrian
+  members: [Millaro, Olaja, San Adrian]
   country: Spain
   regions: []
   interval: Arnsbergian
   occurrences: 17
-  ma:
-  - 323.6
-  - 326.9
+  ma: [323.6, 326.9]
+  id: alba-spain
 - formation: Doulingshan
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Carboniferous
   occurrences: 9
-  ma:
-  - 298.9
-  - 358.86
+  ma: [298.9, 358.86]
+  id: doulingshan-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
+  regions: [Chios]
   interval: Late Devonian–Carboniferous
   occurrences: 9
-  ma:
-  - 298.9
-  - 382.31
+  ma: [298.9, 382.31]
+  id:
+  - unnamed-keramos-greece
+  - unnamed-kipouries-greece
+  - unnamed-melaniosagio-galas-greece
 - formation: Hodder Mudstone
   group: ''
-  members:
-  - Rain Gill Limestone
+  members: [Rain Gill Limestone]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Arundian
   occurrences: 5
-  ma:
-  - 339.9
-  - 346.7
+  ma: [339.9, 346.7]
+  id: hodder-mudstone-united-kingdom
 - formation: Panching limestone
   group: Kuantan
   members: []
   country: Malaysia
-  regions:
-  - Pahang
+  regions: [Pahang]
   interval: Namurian
   occurrences: 4
-  ma:
-  - 318.7
-  - 330.3
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Komi
+  regions: [Komi]
   interval: Visean–Serpukhovian
   occurrences: 3
-  ma:
-  - 323.4
-  - 346.7
+  ma: [323.4, 346.7]
+  id: unnamed-nearpolar-urals-kozhim-river-russia
 - formation: Tsingyuan
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Ningxia
+  regions: [Ningxia]
   interval: Arnsbergian
   occurrences: 2
-  ma:
-  - 323.6
-  - 326.9
+  ma: [323.6, 326.9]
+  id: tsingyuan-china
 - formation: Bluefield Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 2
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: bluefield-shale-united-states
 - formation: Bangor Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: bangor-limestone-united-states
 - formation: Great Blue
   group: ''
   members: []
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Pennsylvanian
   occurrences: 1
-  ma:
-  - 298.9
-  - 323.4
+  ma: [298.9, 323.4]
+  id: great-blue-united-states
 - formation: Venev
   group: ''
   members: []
@@ -152,9 +131,8 @@ formations:
   regions: []
   interval: Visean
   occurrences: 1
-  ma:
-  - 330.3
-  - 346.7
+  ma: [330.3, 346.7]
+  id: venev-russia
 - formation: Venev ?
   group: ''
   members: []
@@ -162,43 +140,35 @@ formations:
   regions: []
   interval: Visean–Serpukhovian
   occurrences: 1
-  ma:
-  - 323.4
-  - 346.7
+  ma: [323.4, 346.7]
+  id: venev-russia
 - formation: Ust'-Parnok
   group: ''
   members: []
   country: Russia
-  regions:
-  - Komi
+  regions: [Komi]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: ust-parnok-russia
 - formation: Steshev
   group: ''
-  members:
-  - Glazechnya
+  members: [Glazechnya]
   country: Russia
-  regions:
-  - Moscow
+  regions: [Moscow]
   interval: Pendleian–Arnsbergian
   occurrences: 1
-  ma:
-  - 323.6
-  - 330.3
+  ma: [323.6, 330.3]
+  id: steshev-russia
 - formation: Cove Creek Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: cove-creek-limestone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -217,10 +187,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: Zhuravlev, Andrey V. 2024. A new species, Lochriea monocarinata n. sp., and its position in the morphospace of the
-    genus Lochriea Scott, 1942 (Conodonta, Mississippian). Geodiversitas 46(18). doi:10.5252/geodiversitas2024v46a18
+  text: Zhuravlev, Andrey V. 2024. A new species, Lochriea monocarinata n. sp., and its position in the morphospace
+    of the genus Lochriea Scott, 1942 (Conodonta, Mississippian). Geodiversitas 46(18). doi:10.5252/geodiversitas2024v46a18
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lochriea (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lochriea
@@ -233,6 +204,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

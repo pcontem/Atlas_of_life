@@ -27,77 +27,58 @@ species:
 formations:
 - formation: Nanjinguan
   group: ''
-  members:
-  - Lower
-  - Middle
-  - Upper
+  members: [Lower, Middle, Upper]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadoc
   occurrences: 5
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: nanjinguan-china
 - formation: Fort Cassin
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Jeffersonian–Cassinian
   occurrences: 3
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: fort-cassin-united-states
 - formation: Shangouchong
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Tremadocian
   occurrences: 3
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: shangouchong-china
 - formation: Fengxiang
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: fengxiang-china
 - formation: Beauharnois
   group: Beekmantown
-  members:
-  - Ogdensburg
+  members: [Ogdensburg]
   country: Canada
-  regions:
-  - Quebec
+  regions: [Quebec]
   interval: Cassinian
   occurrences: 2
-  ma:
-  - 471.3
-  - 483.4
+  ma: [471.3, 483.4]
+  id: beauharnois-canada
 - formation: Kechika
   group: ''
-  members:
-  - Grey Peak
+  members: [Grey Peak]
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: kechika-canada
 - formation: San Juan
   group: ''
   members: []
@@ -105,9 +86,8 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: san-juan-argentina
 - formation: La Silla
   group: ''
   members: []
@@ -115,43 +95,35 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: la-silla-argentina
 - formation: Kimaiskii
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: kimaiskii-russia
 - formation: Deadwood
   group: ''
   members: []
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Demingian
   occurrences: 1
-  ma:
-  - 483.4
-  - 486.85
+  ma: [483.4, 486.85]
+  id: deadwood-united-states
 - formation: Fillmore
   group: Pogonip
-  members:
-  - '5'
+  members: ['5']
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Blackhillsian
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.3
+  ma: [471.3, 475.3]
+  id: fillmore-united-states
 - formation: Ponon Trehue
   group: ''
   members: []
@@ -159,9 +131,8 @@ formations:
   regions: []
   interval: Stairsian
   occurrences: 1
-  ma:
-  - 481.7
-  - 483.4
+  ma: [481.7, 483.4]
+  id: ponon-trehue-argentina
 - formation: Dumugol
   group: Taebaek
   members: []
@@ -169,32 +140,26 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: dumugol-south-korea
 - formation: Green Point
   group: Cow Head
-  members:
-  - St. Paul's
+  members: [St. Paul's]
   country: Canada
-  regions:
-  - Newfoundland and Labrador
+  regions: [Newfoundland and Labrador]
   interval: Tremadocian
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: green-point-canada
 - formation: Cheshuitong
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Stage 10
   occurrences: 1
-  ma:
-  - 486.85
-  - 491.0
+  ma: [486.85, 491.0]
+  id: cheshuitong-china
 fossil_material:
   holotype: ''
   material: ''
@@ -216,8 +181,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: D. J. Kennedy. 1994. Colaptoconus (Conodonta), a replacement name for Glyptoconus Kennedy, 1981, non Glyptoconus von
-    Moellendorff, 1894. Journal of Paleontology 68(6):1417-1417
+  text: D. J. Kennedy. 1994. Colaptoconus (Conodonta), a replacement name for Glyptoconus Kennedy, 1981, non Glyptoconus
+    von Moellendorff, 1894. Journal of Paleontology 68(6):1417-1417
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Colaptoconus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Colaptoconus
@@ -230,6 +195,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

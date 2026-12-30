@@ -6,8 +6,8 @@ placement_note: ''
 authority: Cullison 1938
 type_species: ''
 type_species_note: ''
-summary: Conodont of warm shallow seas of the Early Ordovician to late Silurian of the United States, China, Malaysia and
-  other countries.
+summary: Conodont of warm shallow seas of the Early Ordovician to late Silurian of the United States, China, Malaysia
+  and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -22,27 +22,22 @@ species: []
 formations:
 - formation: Antelope Valley
   group: Pogonip
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Rangerian–Whiterockian
   occurrences: 6
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
 - formation: Xia Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 2
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: xia-majiagou-china
 - formation: Upper Setul Limestone
   group: ''
   members: []
@@ -50,31 +45,26 @@ formations:
   regions: []
   interval: Silurian
   occurrences: 2
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: upper-setul-limestone-malaysia
 - formation: St. Peter Sandstone
   group: ''
   members: []
   country: United States
-  regions:
-  - Minnesota
+  regions: [Minnesota]
   interval: Blackriveran
   occurrences: 1
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: st-peter-sandstone-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: unnamed-moyero-river-outcrop-71-krivolukian-o2kv-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -93,7 +83,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Multioistodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Multioistodus

@@ -6,8 +6,8 @@ placement_note: ''
 authority: Müller and Müller 1957
 type_species: ''
 type_species_note: ''
-summary: Conodont related to Polygnathus of the Early Devonian to Middle Devonian of Australia, Austria, the United States
-  and other countries.
+summary: Conodont related to Polygnathus of the Early Devonian to Middle Devonian of Australia, Austria, the United
+  States and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -24,24 +24,20 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pragian
   occurrences: 26
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: garra-limestone-australia
 - formation: Chinaman Creek Limestone
   group: 'Broken River '
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Emsian–Eifelian
   occurrences: 15
-  ma:
-  - 387.95
-  - 410.62
+  ma: [387.95, 410.62]
+  id: chinaman-creek-limestone-australia
 - formation: Rauchkofel
   group: ''
   members: []
@@ -49,89 +45,71 @@ formations:
   regions: []
   interval: Lochkovian–Early Devonian
   occurrences: 11
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: rauchkofel-austria
 - formation: Rabbit Hill Limestone
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 11
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rabbit-hill-limestone-united-states
 - formation: Lockup Well limestone
   group: Broken River
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Eifelian
   occurrences: 10
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: lockup-well-limestone-australia
 - formation: Jessey Springs Limestone
   group: 'Broken River '
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Eifelian–Givetian
   occurrences: 6
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: jessey-springs-limestone-australia
 - formation: Denay Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Eifelian
   occurrences: 5
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: denay-limestone-united-states
 - formation: Shanda Horizon
   group: ''
-  members:
-  - Lower Shanda Beds
+  members: [Lower Shanda Beds]
   country: Russia
   regions: []
   interval: Late Emsian
   occurrences: 5
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: shanda-horizon-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Lochkovian
   occurrences: 5
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: [unnamed-sample-3-australia, unnamed-wcam-sample-193-3-australia]
 - formation: Salairka Horizon
   group: ''
-  members:
-  - Lower Salairka Beds
-  - Middle Salairka Beds
-  - Upper Salairka Beds
+  members: [Lower Salairka Beds, Middle Salairka Beds, Upper Salairka Beds]
   country: Russia
   regions: []
   interval: Early Emsian
   occurrences: 4
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: salairka-horizon-russia
 - formation: Hohe Warte
   group: ''
   members: []
@@ -139,9 +117,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 4
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: hohe-warte-austria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -149,57 +126,46 @@ formations:
   regions: []
   interval: Lochkovian–Pragian
   occurrences: 4
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id:
+  - unnamed-outcrop-2-sample-m35-russia
+  - unnamed-outcrop-3-sample-m40a-russia
 - formation: Coils Creek Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: coils-creek-limestone-united-states
 - formation: Lochkov
   group: ''
-  members:
-  - Radotin Limestone
+  members: [Radotin Limestone]
   country: Czech Republic
-  regions:
-  - Prague
+  regions: [Prague]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lochkov-czech-republic
 - formation: Unnamed unit
   group: ''
-  members:
-  - Chynice Limestone
-  - Dvorce-Prokop Limestone
-  - Trebotov Limestone
+  members: [Chynice Limestone, Dvorce-Prokop Limestone, Trebotov Limestone]
   country: Czech Republic
-  regions:
-  - Barrandia
+  regions: [Barrandia]
   interval: Early Devonian–Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 419.62
+  ma: [387.95, 419.62]
+  id: unnamed-chynice-limestone-taxon-list-czech-republic
 - formation: Douglas Creek Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Emsian
   occurrences: 3
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: douglas-creek-limestone-australia
 - formation: Vrabcha
   group: ''
   members: []
@@ -207,43 +173,35 @@ formations:
   regions: []
   interval: Pragian–Emsian
   occurrences: 3
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: vrabcha-bulgaria
 - formation: Zlichov Limestone
   group: ''
-  members:
-  - Chapel
+  members: [Chapel]
   country: Czech Republic
-  regions:
-  - Barrandia
+  regions: [Barrandia]
   interval: Zlichovian
   occurrences: 2
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: zlichov-limestone-czech-republic
 - formation: Karheen
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Pragian
   occurrences: 2
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: karheen-united-states
 - formation: Sinelnikov Horizon
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Late Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: sinelnikov-horizon-russia
 - formation: Syas
   group: ''
   members: []
@@ -251,21 +209,17 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: syas-russia
 - formation: McColley Canyon
   group: ''
-  members:
-  - Bartine
+  members: [Bartine]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Early Emsian
   occurrences: 2
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: mccolley-canyon-united-states
 - formation: Telatyn
   group: ''
   members: []
@@ -273,20 +227,17 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: telatyn-poland
 - formation: Ukalunda Beds
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Early Emsian
   occurrences: 2
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: ukalunda-beds-australia
 - formation: Tsagaanbulag
   group: ''
   members: []
@@ -294,9 +245,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tsagaanbulag-mongolia
 - formation: La Valute
   group: ''
   members: []
@@ -304,20 +254,17 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 2
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: la-valute-austria
 - formation: Garra
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: garra-australia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -325,20 +272,17 @@ formations:
   regions: []
   interval: Helderbergian–Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 419.62
+  ma: [399.5, 419.62]
+  id: unnamed-nowakia-styliolina-community-lower-devonian-sardinia-italy
 - formation: Mason Porcus
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: mason-porcus-italy
 - formation: Belovo Horizon
   group: ''
   members: []
@@ -346,98 +290,80 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: belovo-horizon-russia
 - formation: Pyatipaltsevskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pyatipaltsevskaya-russia
 - formation: Morzhovaya Bay
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: morzhovaya-bay-russia
 - formation: Valnev Horizon
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: valnev-horizon-russia
 - formation: Valnev
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: valnev-russia
 - formation: Sinelnikov
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: sinelnikov-russia
 - formation: Cabanin Horizon
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Late Emsian–Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 399.5
+  ma: [387.95, 399.5]
+  id: cabanin-horizon-russia
 - formation: Nanook
   group: ''
-  members:
-  - '8'
+  members: ['8']
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: nanook-united-states
 - formation: Windmill Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: windmill-limestone-united-states
 - formation: Orgol
   group: ''
   members: []
@@ -445,20 +371,17 @@ formations:
   regions: []
   interval: Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: orgol-mongolia
 - formation: Camelford Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 422.7
+  ma: [410.62, 422.7]
+  id: camelford-limestone-australia
 - formation: Bahram
   group: ''
   members: []
@@ -466,31 +389,26 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: bahram-iran
 - formation: Dyer Dolomite
   group: Chaffee Group
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: dyer-dolomite-united-states
 - formation: Geremgandzha
   group: ''
   members: []
   country: Russia
-  regions:
-  - Sakha Republic
+  regions: [Sakha Republic]
   interval: Late Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: geremgandzha-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -509,8 +427,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: K. J. Müller and E. M. Müller. 1957. Early Upper Devonian (Independence) Conodonts from Iowa, Part I. Journal of Paleontology
-    31(6):1069-1108
+  text: K. J. Müller and E. M. Müller. 1957. Early Upper Devonian (Independence) Conodonts from Iowa, Part I. Journal
+    of Paleontology 31(6):1069-1108
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pandorinellina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pandorinellina

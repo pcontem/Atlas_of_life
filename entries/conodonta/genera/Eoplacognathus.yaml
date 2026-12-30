@@ -38,46 +38,35 @@ formations:
   regions: []
   interval: Aluoja–Aseri
   occurrences: 8
-  ma:
-  - 461.4
-  - 465.9
+  ma: [461.4, 465.9]
+  id: oland-c-sweden
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
-  - Punta Algarrobo
+  members: [Lower, Punta Algarrobo]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 5
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: Guniutan
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
-  - JiangSu
+  regions: [Hubei, JiangSu]
   interval: Llanvirn–Late Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: guniutan-china
 - formation: Voskresenka
   group: Batun
-  members:
-  - Loktevka-Batun 2
+  members: [Loktevka-Batun 2]
   country: Russia
-  regions:
-  - Gorny Altai
-  - Siberia
+  regions: [Gorny Altai, Siberia]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: voskresenka-russia
 - formation: San Juan
   group: ''
   members: []
@@ -85,20 +74,17 @@ formations:
   regions: []
   interval: Early Llanvirn
   occurrences: 1
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: san-juan-argentina
 - formation: La Cantera
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Early Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: la-cantera-argentina
 - formation: Unnamed unit
   group: ''
   members: []
@@ -106,20 +92,17 @@ formations:
   regions: []
   interval: Early Llanvirn
   occurrences: 1
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: gualcamayo-argentina
 - formation: Gualcamayo
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: gualcamayo-argentina
 - formation: Capillas
   group: ''
   members: []
@@ -127,53 +110,44 @@ formations:
   regions: []
   interval: Early Llanvirn
   occurrences: 1
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: capillas-argentina
 - formation: Shan Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shan-majiagou-china
 - formation: Krivaya Luka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: krivaya-luka-russia
 - formation: Esbataottine
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: esbataottine-canada
 - formation: Ospika
   group: Road River
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: ospika-canada
 - formation: Naiman
   group: ''
   members: []
@@ -181,31 +155,26 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: naiman-kazakhstan
 - formation: Vexin
   group: ''
   members: []
   country: Russia
-  regions:
-  - Kostroma oblast
+  regions: [Kostroma oblast]
   interval: Kunda–Aseri
   occurrences: 1
-  ma:
-  - 461.4
-  - 469.1
+  ma: [461.4, 469.1]
+  id: vexin-russia
 - formation: Crown Point Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Whiterockian
   occurrences: 1
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: crown-point-limestone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -224,7 +193,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eoplacognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eoplacognathus
@@ -234,6 +204,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

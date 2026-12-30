@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group.
 authority: Armstrong 1990
 type_species: Pseudobelodella silurica
 type_species_note: The only valid species.
-summary: Conodont of uncertain order of the Late Ordovician to Silurian (Wenlock) of Greenland and Canada, with one species
-  listed by PBDB.
+summary: Conodont of uncertain order of the Late Ordovician to Silurian (Wenlock) of Greenland and Canada, with
+  one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,54 +33,44 @@ formations:
   regions: []
   interval: Aeronian–Telychian
   occurrences: 4
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: lafayette-bugt-greenland
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ashgill–Gedinnine
   occurrences: 3
-  ma:
-  - 413.02
-  - 449.5
+  ma: [413.02, 449.5]
+  id: cape-phillips-canada
 - formation: Allen Bay
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ashgill–Wenlock
   occurrences: 2
-  ma:
-  - 426.7
-  - 449.5
+  ma: [426.7, 449.5]
+  id: allen-bay-canada
 - formation: Laurier
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: laurier-canada
 - formation: Wulff Land
   group: ''
-  members:
-  - Mound Core
+  members: [Mound Core]
   country: Greenland
   regions: []
   interval: Telychian–Sheinwoodian
   occurrences: 1
-  ma:
-  - 430.6
-  - 438.6
+  ma: [430.6, 438.6]
+  id: wulff-land-greenland
 - formation: Unnamed unit
   group: ''
   members: []
@@ -88,9 +78,8 @@ formations:
   regions: []
   interval: Aeronian–Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: unnamed-ggu-216856-kap-schuchert-washington-land-greenland
 - formation: Pentamerus Bjerg
   group: ''
   members: []
@@ -98,9 +87,8 @@ formations:
   regions: []
   interval: Aeronian–Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: pentamerus-bjerg-greenland
 - formation: Cap Schuchert
   group: ''
   members: []
@@ -108,9 +96,8 @@ formations:
   regions: []
   interval: Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: cap-schuchert-greenland
 fossil_material:
   holotype: ''
   material: ''
@@ -129,8 +116,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: H. A. Armstrong. 1990. Conodonts from the Upper Ordovician–lower Silurian carbonate platform of North Greenland. Grønlands
-    Geologiske Undersøgelse 159:1-151
+  text: H. A. Armstrong. 1990. Conodonts from the Upper Ordovician–lower Silurian carbonate platform of North Greenland.
+    Grønlands Geologiske Undersøgelse 159:1-151
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pseudobelodella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudobelodella

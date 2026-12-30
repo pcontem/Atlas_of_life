@@ -3,7 +3,7 @@ rank: genus
 parent: ozarkodinida
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Klapper and Philip 1971
 type_species: ''
 type_species_note: ''
 summary: Late Devonian conodont of the United States and Brazil with comb-like elements.
@@ -21,15 +21,13 @@ species: []
 formations:
 - formation: Barreirinha
   group: ''
-  members:
-  - Abacaxis
+  members: [Abacaxis]
   country: Brazil
   regions: []
   interval: Late Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 375.2
+  ma: [372.15, 375.2]
+  id: barreirinha-brazil
 fossil_material:
   holotype: ''
   material: ''
@@ -48,7 +46,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cryptotaxis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cryptotaxis
@@ -61,6 +60,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

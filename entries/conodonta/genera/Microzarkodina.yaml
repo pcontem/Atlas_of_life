@@ -27,30 +27,22 @@ species:
 formations:
 - formation: Toila
   group: ''
-  members:
-  - Lahapere
-  - Saka
-  - Telinõmme
+  members: [Lahapere, Saka, Telinõmme]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Volkhov
   occurrences: 12
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: toila-estonia
 - formation: Komstad
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: Sweden
   regions: []
   interval: Volkhov–Kunda
   occurrences: 12
-  ma:
-  - 464.3
-  - 471.3
+  ma: [464.3, 471.3]
+  id: komstad-sweden
 - formation: Öland C
   group: ''
   members: []
@@ -58,46 +50,35 @@ formations:
   regions: []
   interval: Aluoja–Aseri
   occurrences: 8
-  ma:
-  - 461.4
-  - 465.9
+  ma: [461.4, 465.9]
+  id: oland-c-sweden
 - formation: Dawan
   group: ''
-  members:
-  - Lower
-  - Middle
-  - Upper
+  members: [Lower, Middle, Upper]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Arenig
   occurrences: 7
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: dawan-china
 - formation: Volkhov
   group: ''
-  members:
-  - Dikari
-  - Zheltjaki
+  members: [Dikari, Zheltjaki]
   country: Russia
   regions: []
   interval: Volkhov
   occurrences: 7
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: volkhov-russia
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 5
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: San Juan
   group: ''
   members: []
@@ -105,9 +86,8 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 3
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
 - formation: Slaty Creek
   group: ''
   members: []
@@ -115,110 +95,89 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: slaty-creek-new-zealand
 - formation: Guniutan
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Early Llanvirn
   occurrences: 1
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: guniutan-china
 - formation: Iltyk
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Dapingian
   occurrences: 1
-  ma:
-  - 469.4
-  - 471.3
+  ma: [469.4, 471.3]
+  id: iltyk-russia
 - formation: Volkhov Stage
   group: ''
-  members:
-  - Zheltjaki
+  members: [Zheltjaki]
   country: Russia
   regions: []
   interval: Volkhov
   occurrences: 1
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: volkhov-stage-russia
 - formation: Langevoja limestone
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Kalmar
+  regions: [Kalmar]
   interval: Volkhov
   occurrences: 1
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: langevoja-limestone-sweden
 - formation: Skoki
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 1
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: skoki-canada
 - formation: Turnbull Mountain
   group: ''
-  members:
-  - Lower Birch Island
+  members: [Lower Birch Island]
   country: Canada
-  regions:
-  - New Brunswick
+  regions: [New Brunswick]
   interval: Fennian
   occurrences: 1
-  ma:
-  - 468.0
-  - 470.7
+  ma: [468.0, 470.7]
+  id: turnbull-mountain-canada
 - formation: Lashkarak
   group: ''
-  members:
-  - Cheshmeh-Ali
+  members: [Cheshmeh-Ali]
   country: Iran
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: lashkarak-iran
 - formation: Vexin
   group: ''
   members: []
   country: Russia
-  regions:
-  - Kostroma oblast
+  regions: [Kostroma oblast]
   interval: Kunda–Aseri
   occurrences: 1
-  ma:
-  - 461.4
-  - 469.1
+  ma: [461.4, 469.1]
+  id: vexin-russia
 - formation: Obukhovskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Novgorod Oblast
+  regions: [Novgorod Oblast]
   interval: Kunda
   occurrences: 1
-  ma:
-  - 464.3
-  - 469.1
+  ma: [464.3, 469.1]
+  id: obukhovskaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -237,7 +196,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Microzarkodina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microzarkodina
@@ -250,6 +210,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

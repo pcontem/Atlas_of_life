@@ -63,145 +63,112 @@ species:
 formations:
 - formation: Leetse
   group: ''
-  members:
-  - Lakity
-  - Mäeküla
+  members: [Lakity, Mäeküla]
   country: Russia
-  regions:
-  - St. Petersburg
+  regions: [St. Petersburg]
   interval: Hunneberg–Billingen
   occurrences: 10
-  ma:
-  - 471.3
-  - 482.9
+  ma: [471.3, 482.9]
+  id: leetse-russia
 - formation: Honghuayuan
   group: ''
   members: []
   country: China
-  regions:
-  - Sichuan
+  regions: [Sichuan]
   interval: Floian
   occurrences: 6
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: honghuayuan-china
 - formation: Valhallfonna
   group: ''
-  members:
-  - Olenidsletta
-  - Uppermost Olenidsletta
+  members: [Olenidsletta, Uppermost Olenidsletta]
   country: Norway
-  regions:
-  - Svalbard
+  regions: [Svalbard]
   interval: Arenig
   occurrences: 4
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: valhallfonna-norway
 - formation: Dawan
   group: ''
   members: []
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Dawan
   occurrences: 3
-  ma:
-  - 466.6
-  - 478.8
+  ma: [466.6, 478.8]
+  id: dawan-china
 - formation: Leetse
   group: ''
-  members:
-  - Joa
-  - Maëkula
+  members: [Joa, Maëkula]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Hunneberg–Billingen
   occurrences: 3
-  ma:
-  - 471.3
-  - 482.9
+  ma: [471.3, 482.9]
+  id: leetse-estonia
 - formation: Unnamed unit
   group: Cherokee
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Moscovian
   occurrences: 2
-  ma:
-  - 307.0
-  - 315.2
+  ma: [307.0, 315.2]
+  id: cherokee-group-united-states
 - formation: Ospika
   group: Road River
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: ospika-canada
 - formation: Antelope Valley
   group: Pogonip
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Whiterockian
   occurrences: 2
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
 - formation: Burlington
   group: ''
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Mississippian
   occurrences: 2
-  ma:
-  - 323.4
-  - 358.86
+  ma: [323.4, 358.86]
+  id: burlington-united-states
 - formation: Naples
   group: Cashaqua-Gardeau
-  members:
-  - Upper Black Band
+  members: [Upper Black Band]
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Late Devonian
   occurrences: 2
-  ma:
-  - 358.86
-  - 382.31
+  ma: [358.86, 382.31]
+  id: naples-united-states
 - formation: Baota
   group: ''
-  members:
-  - DaTianBa
+  members: [DaTianBa]
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Longvillian
   occurrences: 1
-  ma:
-  - 455.0
-  - 457.2
+  ma: [455.0, 457.2]
+  id: baota-china
 - formation: Guniutan
   group: ''
   members: []
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: guniutan-china
 - formation: San Juan
   group: ''
   members: []
@@ -209,21 +176,17 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Bromide
   group: ''
-  members:
-  - Mountain Lake
+  members: [Mountain Lake]
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Blackriveran
   occurrences: 1
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: bromide-united-states
 - formation: Kandle
   group: ''
   members: []
@@ -231,9 +194,8 @@ formations:
   regions: []
   interval: Aseri
   occurrences: 1
-  ma:
-  - 461.4
-  - 464.3
+  ma: [461.4, 464.3]
+  id: kandle-estonia
 - formation: Vaginatumkalk
   group: ''
   members: []
@@ -241,9 +203,8 @@ formations:
   regions: []
   interval: Kunda
   occurrences: 1
-  ma:
-  - 464.3
-  - 469.1
+  ma: [464.3, 469.1]
+  id: vaginatumkalk-estonia
 - formation: Katkoyeh
   group: ''
   members: []
@@ -251,31 +212,26 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: katkoyeh-iran
 - formation: Esbataottine
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: esbataottine-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: unnamed-district-of-mackenzie-keele-range-canada
 - formation: Chingiztau
   group: ''
   members: []
@@ -283,111 +239,89 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: chingiztau-kazakhstan
 - formation: Galesburg Shale
   group: Kansas City
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 1
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: galesburg-shale-united-states
 - formation: Cherryvale Shale
   group: Kansas City
-  members:
-  - Quivira
+  members: [Quivira]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 1
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
 - formation: Johns Valley
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Bashkirian
   occurrences: 1
-  ma:
-  - 315.2
-  - 323.4
+  ma: [315.2, 323.4]
+  id: johns-valley-united-states
 - formation: Kirtonryggen
   group: ''
-  members:
-  - Nordporten
+  members: [Nordporten]
   country: Norway
-  regions:
-  - Svalbard
+  regions: [Svalbard]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: kirtonryggen-norway
 - formation: Loobu
   group: ''
   members: []
   country: Estonia
-  regions:
-  - Harjumaa
+  regions: [Harjumaa]
   interval: Kunda
   occurrences: 1
-  ma:
-  - 464.3
-  - 469.1
+  ma: [464.3, 469.1]
+  id: loobu-estonia
 - formation: Bulltinden
   group: ''
-  members:
-  - Limestone
+  members: [Limestone]
   country: Svalbard
   regions: []
   interval: Early Ordovician
   occurrences: 1
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: bulltinden-svalbard
 - formation: Toila
   group: ''
-  members:
-  - Päite
+  members: [Päite]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Billingen
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.6
+  ma: [471.3, 475.6]
+  id: toila-estonia
 - formation: Sluice Box
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - Maruia
+  regions: [Maruia]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: sluice-box-new-zealand
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: unnamed-moyero-river-outcrop-71-krivolukian-o2kv-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -395,42 +329,35 @@ formations:
   regions: []
   interval: Ordovician
   occurrences: 1
-  ma:
-  - 443.1
-  - 486.85
+  ma: [443.1, 486.85]
+  id: unnamed-sose-dam-germany
 - formation: Madaoyu
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: madaoyu-china
 - formation: Polometsky
   group: ''
   members: []
   country: Russia
-  regions:
-  - Novgorod Oblast
+  regions: [Novgorod Oblast]
   interval: Aseri–Uhaku
   occurrences: 1
-  ma:
-  - 458.0
-  - 464.3
+  ma: [458.0, 464.3]
+  id: polometsky-russia
 - formation: Sweetland Creek Shale
   group: New Albany
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: sweetland-creek-shale-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -449,7 +376,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Prioniodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prioniodus
@@ -462,7 +390,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'The PBDB range is very long: it probably includes old, wide uses of the name; check it against a recent revision.'
   - Named as a form genus for one kind of element; it may belong to the apparatus of another genus.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'

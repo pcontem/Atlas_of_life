@@ -5,6 +5,22 @@
 
 
 
+# Conodonta — conodonts and paraconodonts (2026-12-30)
+
+Done: atlas.yml runs 105 (census), 120 and 123, 40 clade entries, 436 genus drafts, 38 excluded names. One-line summaries of 141 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB
+record; every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. With it all large groups of vertebrates have their genus volumes.
+
+Open:
+- **Form genera**: many old names stand for one kind of element and belong to the apparatus of another genus (Hindeodina, Lonchodina, Trichonodella, Zygognathus...). PBDB keeps them as valid; about 40 entries carry a note. For the owner: keep them, or move them to the excluded names group by group with a revision in hand?
+- **PBDB ranges that are too long**: old, wide use of the names stretches many ranges (a note in each entry); the composed summaries use the central 80 % of the occurrences.
+- **Budurovignathus, Misikella and Polygnathodella** are synonyms in PBDB and valid in Wikipedia; the first two are in wide use, the third probably goes to the excluded names.
+- **Spathognathodus** is mostly included in Ozarkodina today.
+- **Paraconodonts** (Furnishina, Westergaardodina...) stand directly in Conodonta, *incertae sedis*; protoconodonts (Protohertzina, Phakelodus, Gapparodus, Mongolodus) are left out as relatives of arrow worms. Hertzina may be one of them.
+- **Position of the group**: hangs from Vertebrata because analyses disagree (stem cyclostomes, stem jawed vertebrates, or outside).
+- **Families** follow PBDB; Gondolellidae, Ellisoniidae and Bactrognathidae are placed in Prioniodinida by some authors. Pterospathodus stands in Pterospathodontidae against PBDB.
+- Few images: about 25 genera have one. Look for figures in open-access papers.
+- *Clarkina* and *Dvorakia* share their names with a sea cucumber and a plant genus; the plant does not matter for the zoological code.
+
 # Jawless vertebrates — ostracoderms, lampreys, hagfishes and the first vertebrates (2026-12-30)
 
 Done: atlas.yml runs 104 and 121 (census) and 122, 56 clade entries, 456 genus drafts, 82 excluded names (most of them old names of living lampreys and hagfishes). One-line summaries of 158 genera written by hand from the harvested text and

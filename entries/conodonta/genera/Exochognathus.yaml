@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: Pollock et al. 1970
 type_species: ''
 type_species_note: ''
-summary: Conodont of uncertain order of the early Silurian of the United States, Russia and China, with 2 species listed by
-  PBDB.
+summary: Conodont of uncertain order of the early Silurian of the United States, Russia and China, with 2 species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -36,84 +36,65 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
-  - Ohio
+  regions: [Kentucky, Ohio]
   interval: Llandovery
   occurrences: 77
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: esill-shale-united-states
 - formation: Brassfield
   group: ''
-  members:
-  - Lee Creek
+  members: [Lee Creek]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Llandovery
   occurrences: 11
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: brassfield-united-states
 - formation: Salamonie Dolomite
   group: ''
-  members:
-  - Osgood
-  - Osgood Shale
+  members: [Osgood, Osgood Shale]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Telychian–Sheinwoodian
   occurrences: 4
-  ma:
-  - 430.6
-  - 438.6
+  ma: [430.6, 438.6]
+  id: salamonie-dolomite-united-states
 - formation: Salamonie
   group: ''
-  members:
-  - Osgood
+  members: [Osgood]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Llandovery–Silurian
   occurrences: 4
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: salamonie-united-states
 - formation: Khaastyrka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Rhuddanian–Aeronian
   occurrences: 4
-  ma:
-  - 438.6
-  - 443.1
+  ma: [438.6, 443.1]
+  id: khaastyrka-russia
 - formation: Moyerokan
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Rhuddanian–Aeronian
   occurrences: 2
-  ma:
-  - 438.6
-  - 443.1
+  ma: [438.6, 443.1]
+  id: moyerokan-russia
 - formation: Hidden Valley Dolomite
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Llandovery
   occurrences: 2
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: hidden-valley-dolomite-united-states
 - formation: Longdanyan
   group: ''
   members: []
@@ -121,9 +102,8 @@ formations:
   regions: []
   interval: Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: longdanyan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -142,8 +122,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: C. B. Rexroad and R. S. Nicoll. 1972. Conodonts from the Estill Shale (Silurian, Kentucky and Ohio) and their Bearing
-    on Multielement Taxonomy. Geologlca et Palaeontologlca SB1:57-74
+  text: C. B. Rexroad and R. S. Nicoll. 1972. Conodonts from the Estill Shale (Silurian, Kentucky and Ohio) and
+    their Bearing on Multielement Taxonomy. Geologlca et Palaeontologlca SB1:57-74
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Exochognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Exochognathus

@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: Orchard 1980
 type_species: Eocarniodus gracilis
 type_species_note: The only valid species.
-summary: Conodont of uncertain order of the Late Ordovician of the United States, Austria, China and other countries, with
-  one species listed by PBDB.
+summary: Conodont of uncertain order of the Late Ordovician of the United States, Austria, China and other countries,
+  with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Hirnantian
   occurrences: 9
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: keel-united-states
 - formation: Wolayer
   group: ''
   members: []
@@ -44,20 +42,17 @@ formations:
   regions: []
   interval: Late Ordovician
   occurrences: 2
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: wolayer-austria
 - formation: Baota
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Soudleyan–Marshbrookian
   occurrences: 1
-  ma:
-  - 454.0
-  - 458.2
+  ma: [454.0, 458.2]
+  id: baota-china
 - formation: Tirekhtyakh
   group: ''
   members: []
@@ -65,53 +60,44 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: tirekhtyakh-russia
 - formation: Fjacka
   group: ''
   members: []
   country: Denmark
-  regions:
-  - Bornholm
+  regions: [Bornholm]
   interval: Vormsi
   occurrences: 1
-  ma:
-  - 449.5
-  - 449.9
+  ma: [449.5, 449.9]
+  id: fjacka-denmark
 - formation: Portrane Limestone
   group: Duncannon
   members: []
   country: Ireland
-  regions:
-  - Leinster
+  regions: [Leinster]
   interval: Cautleyan
   occurrences: 1
-  ma:
-  - 448.8
-  - 449.2
+  ma: [448.8, 449.2]
+  id: portrane-limestone-ireland
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Cornwallis Island
+  regions: [Cornwallis Island]
   interval: Katian
   occurrences: 1
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: cape-phillips-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Málaga
+  regions: [Málaga]
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: unnamed-ardales-table-2-spain
 fossil_material:
   holotype: ''
   material: ''
@@ -130,7 +116,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eocarniodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocarniodus

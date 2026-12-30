@@ -21,118 +21,94 @@ species: []
 formations:
 - formation: Bromide
   group: ''
-  members:
-  - Mountain Lake
-  - Pooleville
+  members: [Mountain Lake, Pooleville]
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Blackriveran
   occurrences: 9
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: bromide-united-states
 - formation: Glenwood, Platteville, Decorah
   group: Galena
   members: []
   country: United States
-  regions:
-  - Iowa
-  - Minnesota
+  regions: [Iowa, Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 2
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: glenwood-platteville-decorah-united-states
 - formation: Krivaya Luka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian–Late Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: krivaya-luka-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Whiterockian–Late Ordovician
   occurrences: 2
-  ma:
-  - 443.1
-  - 471.3
+  ma: [443.1, 471.3]
+  id: [unnamed-section-3-gc-99-6-canada, unnamed-section-3-gc-99-7-canada]
 - formation: Crown Point Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Whiterockian–Turinian
   occurrences: 2
-  ma:
-  - 453.8
-  - 471.3
+  ma: [453.8, 471.3]
+  id: crown-point-limestone-united-states
 - formation: Platteville, Decorah
   group: ''
   members: []
   country: United States
-  regions:
-  - Minnesota
+  regions: [Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 1
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: platteville-decorah-united-states
 - formation: Macy
   group: Plattin
-  members:
-  - Zell
+  members: [Zell]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Turinian
   occurrences: 1
-  ma:
-  - 453.8
-  - 457.3
+  ma: [453.8, 457.3]
+  id: macy-united-states
 - formation: Beaverfoot
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Late Ordovician
   occurrences: 1
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: beaverfoot-canada
 - formation: Skoki
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Middle Ordovician
   occurrences: 1
-  ma:
-  - 458.2
-  - 471.3
+  ma: [458.2, 471.3]
+  id: skoki-canada
 - formation: Orwell
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Turinian
   occurrences: 1
-  ma:
-  - 453.8
-  - 457.3
+  ma: [453.8, 457.3]
+  id: orwell-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -142,7 +118,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Curtognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Curtognathus
@@ -155,6 +132,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

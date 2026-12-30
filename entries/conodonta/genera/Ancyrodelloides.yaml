@@ -6,8 +6,8 @@ placement_note: ''
 authority: Bischoff and Sannemann 1958
 type_species: ''
 type_species_note: ''
-summary: Conodont related to Polygnathus of the Early Devonian of the United States, the Czech Republic, Germany and other
-  countries, with 4 species listed by PBDB.
+summary: Conodont related to Polygnathus of the Early Devonian of the United States, the Czech Republic, Germany
+  and other countries, with 4 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -48,26 +48,20 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 49
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: windmill-limestone-united-states
 - formation: Lochkov
   group: ''
-  members:
-  - Kotys Limestone
-  - Radotin Limestone
+  members: [Kotys Limestone, Radotin Limestone]
   country: Czech Republic
-  regions:
-  - Prague
+  regions: [Prague]
   interval: Lochkovian
   occurrences: 42
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lochkov-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -75,9 +69,8 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 27
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: unnamed-flemersbach-frankenwald-bed-2a-germany
 - formation: Rauchkofel
   group: ''
   members: []
@@ -85,9 +78,8 @@ formations:
   regions: []
   interval: Lochkovian–Early Devonian
   occurrences: 18
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: rauchkofel-austria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -95,9 +87,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 17
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-outcrop-2-sample-m35-russia
 - formation: La Valute
   group: ''
   members: []
@@ -105,21 +96,17 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 14
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: la-valute-austria
 - formation: Rabbit Hill Limestone
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 11
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rabbit-hill-limestone-united-states
 - formation: La Valute
   group: ''
   members: []
@@ -127,9 +114,8 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 5
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: la-valute-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -137,9 +123,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rauchkofel-austria
 - formation: Kess Kess
   group: ''
   members: []
@@ -147,31 +132,26 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: kess-kess-morocco
 - formation: Camelford Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 422.7
+  ma: [410.62, 422.7]
+  id: camelford-limestone-australia
 - formation: Garra Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: garra-limestone-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -190,8 +170,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: G. Bischoff and G. Sannemann. 1958. Unterdevonische Conodonten aus dem Frankenwald. Notizblatt des hessischen Landesamtes
-    für Bodenforschung 86:87-110
+  text: G. Bischoff and G. Sannemann. 1958. Unterdevonische Conodonten aus dem Frankenwald. Notizblatt des hessischen
+    Landesamtes für Bodenforschung 86:87-110
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ancyrodelloides (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ancyrodelloides

@@ -26,42 +26,35 @@ formations:
   regions: []
   interval: Katian
   occurrences: 25
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: shiyanhe-china
 - formation: Gongwusu
   group: ''
   members: []
   country: China
-  regions:
-  - Inner Mongolia
+  regions: [Inner Mongolia]
   interval: Sandbian
   occurrences: 2
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: gongwusu-china
 - formation: Pagoda
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Katian
   occurrences: 2
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: pagoda-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Late Ordovician
   occurrences: 1
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: unnamed-uc11-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -80,7 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Yaoxianognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yaoxianognathus
@@ -90,6 +84,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

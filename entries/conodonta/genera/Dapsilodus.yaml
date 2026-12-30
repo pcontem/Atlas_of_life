@@ -6,8 +6,8 @@ placement_note: ''
 authority: Cooper 1976
 type_species: ''
 type_species_note: ''
-summary: Conodont with slender cone-like elements of the Late Ordovician to late Silurian of the United States, Canada, Poland
-  and other countries, with 6 species listed by PBDB.
+summary: Conodont with slender cone-like elements of the Late Ordovician to late Silurian of the United States,
+  Canada, Poland and other countries, with 6 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -58,112 +58,90 @@ species:
 formations:
 - formation: Wayne
   group: ''
-  members:
-  - Lego
-  - Maddox
-  - Waldron
+  members: [Lego, Maddox, Waldron]
   country: United States
-  regions:
-  - Tennessee
+  regions: [Tennessee]
   interval: Wenlock–Ludlow
   occurrences: 95
-  ma:
-  - 422.7
-  - 432.9
+  ma: [422.7, 432.9]
+  id: wayne-united-states
 - formation: Unnamed unit
   group: Matapedia
   members: []
   country: Canada
-  regions:
-  - British Columbia
-  - Cape Manning
-  - Nunavut
-  - Québec
+  regions: [British Columbia, Cape Manning, Nunavut, Québec]
   interval: Caradoc–Homerian
   occurrences: 36
-  ma:
-  - 426.7
-  - 458.2
+  ma: [426.7, 458.2]
+  id:
+  - matapedia-group-canada
+  - skoki-group-canada
+  - unnamed-abbot-river-west-section-1-arw-3-canada
+  - unnamed-cape-manning-section-2-cm2-3-canada
+  - unnamed-cape-manning-section-3-cm3-8-canada
 - formation: Wink
   group: Wristen
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Homerian
   occurrences: 32
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: wink-united-states
 - formation: Henryhouse
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Gorstian–Ludfordian
   occurrences: 28
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: henryhouse-united-states
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Cornwallis Island
-  - Nunavut
+  regions: [Cornwallis Island, Nunavut]
   interval: Ashgill–Gedinnine
   occurrences: 20
-  ma:
-  - 413.02
-  - 449.5
+  ma: [413.02, 449.5]
+  id: cape-phillips-canada
 - formation: Welling
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Katian
   occurrences: 19
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: welling-united-states
 - formation: Clarita
   group: Hunton
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Homerian
   occurrences: 18
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: clarita-united-states
 - formation: Zalesie
   group: ''
   members: []
   country: Poland
-  regions:
-  - Sandomierz
+  regions: [Sandomierz]
   interval: Vormsi–Porkuni
   occurrences: 17
-  ma:
-  - 443.1
-  - 449.9
+  ma: [443.1, 449.9]
+  id: zalesie-poland
 - formation: Salamonie
   group: ''
-  members:
-  - Laurel
-  - Osgood
+  members: [Laurel, Osgood]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Llandovery–Silurian
   occurrences: 16
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: salamonie-united-states
 - formation: Alticola
   group: ''
   members: []
@@ -171,20 +149,17 @@ formations:
   regions: []
   interval: Ludlow–Pridoli
   occurrences: 16
-  ma:
-  - 419.62
-  - 426.7
+  ma: [419.62, 426.7]
+  id: alticola-austria
 - formation: Megaerella
   group: ''
   members: []
   country: Italy
-  regions:
-  - Italy/Carnia
+  regions: [Italy/Carnia]
   interval: Pridoli
   occurrences: 14
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: megaerella-italy
 - formation: Pa Kae
   group: Thung Song
   members: []
@@ -192,9 +167,8 @@ formations:
   regions: []
   interval: Caradoc
   occurrences: 11
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: pa-kae-thailand
 - formation: Nölbling
   group: ''
   members: []
@@ -202,9 +176,8 @@ formations:
   regions: []
   interval: Wenlock–Pridoli
   occurrences: 11
-  ma:
-  - 419.62
-  - 432.9
+  ma: [419.62, 432.9]
+  id: nolbling-italy
 - formation: Kaki Bukit
   group: ''
   members: []
@@ -212,20 +185,17 @@ formations:
   regions: []
   interval: Late Ordovician
   occurrences: 10
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: kaki-bukit-malaysia
 - formation: Jonstorp
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Dalarne
+  regions: [Dalarne]
   interval: Pirgu
   occurrences: 9
-  ma:
-  - 445.2
-  - 449.5
+  ma: [445.2, 449.5]
+  id: jonstorp-sweden
 - formation: Unnamed unit
   group: ''
   members: []
@@ -233,9 +203,8 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 9
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: unnamed-godap-core-wenlock-conodonts-poland
 - formation: Kok
   group: ''
   members: []
@@ -243,20 +212,17 @@ formations:
   regions: []
   interval: Wenlock–Ludlow
   occurrences: 9
-  ma:
-  - 422.7
-  - 432.9
+  ma: [422.7, 432.9]
+  id: kok-austria
 - formation: Keel
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Hirnantian
   occurrences: 9
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: keel-united-states
 - formation: Coalbrookdale
   group: ''
   members: []
@@ -264,9 +230,8 @@ formations:
   regions: []
   interval: Sheinwoodian
   occurrences: 8
-  ma:
-  - 430.6
-  - 432.9
+  ma: [430.6, 432.9]
+  id: coalbrookdale-united-kingdom
 - formation: Öland C
   group: ''
   members: []
@@ -274,9 +239,8 @@ formations:
   regions: []
   interval: Aluoja–Aseri
   occurrences: 8
-  ma:
-  - 461.4
-  - 465.9
+  ma: [461.4, 465.9]
+  id: oland-c-sweden
 - formation: Kopanina
   group: ''
   members: []
@@ -284,98 +248,80 @@ formations:
   regions: []
   interval: Gorstian–Ludfordian
   occurrences: 7
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: kopanina-czech-republic
 - formation: Bainbridge
   group: ''
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Ludfordian
   occurrences: 7
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: bainbridge-united-states
 - formation: Pagoda
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Katian
   occurrences: 7
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: pagoda-china
 - formation: Alticola
   group: ''
   members: []
   country: Italy
-  regions:
-  - Italy/Carnia
+  regions: [Italy/Carnia]
   interval: Ludfordian
   occurrences: 6
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: alticola-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli
   occurrences: 6
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-wcam-sample-0-6-australia
 - formation: Kenny
   group: Road River
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Llandovery
   occurrences: 6
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: kenny-canada
 - formation: Roberts Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Telychian–Ludfordian
   occurrences: 6
-  ma:
-  - 422.7
-  - 438.6
+  ma: [422.7, 438.6]
+  id: roberts-mountain-united-states
 - formation: Allen Bay
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ashgill–Wenlock
   occurrences: 6
-  ma:
-  - 426.7
-  - 449.5
+  ma: [426.7, 449.5]
+  id: allen-bay-canada
 - formation: Cobra
   group: Taralga
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Llandovery
   occurrences: 6
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: cobra-australia
 - formation: Remte
   group: ''
   members: []
@@ -383,82 +329,62 @@ formations:
   regions: []
   interval: Juuru
   occurrences: 6
-  ma:
-  - 440.8
-  - 443.1
+  ma: [440.8, 443.1]
+  id: remte-latvia
 - formation: Bad Cache Rapids
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Blackriveran–Kirkfieldian
   occurrences: 5
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: bad-cache-rapids-canada
 - formation: Halla
   group: ''
-  members:
-  - Djupvik
-  - Mulde Brick-clay
+  members: [Djupvik, Mulde Brick-clay]
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Homerian
   occurrences: 5
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: halla-sweden
 - formation: Salamonie Dolomite
   group: Edgewood
-  members:
-  - Osgood
-  - Osgood Shale
+  members: [Osgood, Osgood Shale]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Telychian–Sheinwoodian
   occurrences: 5
-  ma:
-  - 430.6
-  - 438.6
+  ma: [430.6, 438.6]
+  id: salamonie-dolomite-united-states
 - formation: St. Clair
   group: ''
   members: []
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Llandovery–Wenlock
   occurrences: 5
-  ma:
-  - 426.7
-  - 443.1
+  ma: [426.7, 443.1]
+  id: st-clair-united-states
 - formation: Saarde
   group: ''
-  members:
-  - Heinaste
-  - Kolka
-  - Slitere
+  members: [Heinaste, Kolka, Slitere]
   country: Estonia
   regions: []
   interval: Raikkula
   occurrences: 5
-  ma:
-  - 438.8
-  - 440.8
+  ma: [438.8, 440.8]
+  id: saarde-estonia
 - formation: Guniutan
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
-  - Hubei
+  regions: [Guizhou, Hubei]
   interval: Darriwilian–Late Llanvirn
   occurrences: 4
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: guniutan-china
 - formation: Riga
   group: ''
   members: []
@@ -466,9 +392,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 4
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: riga-lithuania
 - formation: Siesartis
   group: ''
   members: []
@@ -476,20 +401,17 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 4
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: siesartis-lithuania
 - formation: Whittaker
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Rhuddanian
   occurrences: 4
-  ma:
-  - 440.5
-  - 443.1
+  ma: [440.5, 443.1]
+  id: whittaker-canada
 - formation: Lower Setul Limestone
   group: ''
   members: []
@@ -497,9 +419,8 @@ formations:
   regions: []
   interval: Llandeilian–Katian
   occurrences: 4
-  ma:
-  - 445.2
-  - 461.1
+  ma: [445.2, 461.1]
+  id: lower-setul-limestone-malaysia
 - formation: Upper Setul Limestone
   group: ''
   members: []
@@ -507,20 +428,17 @@ formations:
   regions: []
   interval: Silurian
   occurrences: 4
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: upper-setul-limestone-malaysia
 - formation: Esill Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
+  regions: [Kentucky]
   interval: Llandovery
   occurrences: 4
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: esill-shale-united-states
 - formation: Aleqatsiaq Fjord
   group: ''
   members: []
@@ -528,9 +446,8 @@ formations:
   regions: []
   interval: Rhuddanian
   occurrences: 4
-  ma:
-  - 440.5
-  - 443.1
+  ma: [440.5, 443.1]
+  id: aleqatsiaq-fjord-greenland
 - formation: Unnamed unit
   group: ''
   members: []
@@ -538,68 +455,56 @@ formations:
   regions: []
   interval: Ludfordian–Pridoli
   occurrences: 4
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id:
+  - unnamed-shh-20-atuila-western-sahara
+  - unnamed-shh-24-uad-jneig-ramla-western-sahara
+  - unnamed-shh-60-uad-el-feida-western-sahara
 - formation: Denley Limestone
   group: Lower Trenton
-  members:
-  - Glendale
-  - Poland
+  members: [Glendale, Poland]
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Shermanian
   occurrences: 3
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: denley-limestone-united-states
 - formation: Maut
   group: ''
-  members:
-  - R
+  members: [R]
   country: Russia
   regions: []
   interval: Rhuddanian
   occurrences: 3
-  ma:
-  - 440.5
-  - 443.1
+  ma: [440.5, 443.1]
+  id: maut-russia
 - formation: Skoki
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Middle Ordovician–Late Ordovician
   occurrences: 3
-  ma:
-  - 443.1
-  - 471.3
+  ma: [443.1, 471.3]
+  id: skoki-canada
 - formation: Brassfield
   group: ''
-  members:
-  - Lee Creek
+  members: [Lee Creek]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Llandovery
   occurrences: 3
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: brassfield-united-states
 - formation: Burgsvik
   group: Sudret
-  members:
-  - Lower
+  members: [Lower]
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 3
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: burgsvik-sweden
 - formation: Dobele
   group: ''
   members: []
@@ -607,67 +512,53 @@ formations:
   regions: []
   interval: Raikkula
   occurrences: 3
-  ma:
-  - 438.8
-  - 440.8
+  ma: [438.8, 440.8]
+  id: dobele-latvia
 - formation: Miaopo
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Middle Llandeilo–Late Llandeilo
   occurrences: 2
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: miaopo-china
 - formation: Glenwood, Platteville, Decorah
   group: Galena
   members: []
   country: United States
-  regions:
-  - Iowa
-  - Minnesota
+  regions: [Iowa, Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 2
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: glenwood-platteville-decorah-united-states
 - formation: Sugar River Limestone
   group: Lower Trenton
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Chatfieldian
   occurrences: 2
-  ma:
-  - 451.0
-  - 453.8
+  ma: [451.0, 453.8]
+  id: sugar-river-limestone-united-states
 - formation: Klinteberg
   group: ''
-  members:
-  - Hunninge
+  members: [Hunninge]
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Homerian
   occurrences: 2
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: klinteberg-sweden
 - formation: Kraluv Dvur
   group: ''
-  members:
-  - Pernik Beds
+  members: [Pernik Beds]
   country: Czech Republic
-  regions:
-  - Praha
+  regions: [Praha]
   interval: Kralodvorian
   occurrences: 2
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
 - formation: Pozary
   group: ''
   members: []
@@ -675,9 +566,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: pozary-czech-republic
 - formation: Whitcliffe
   group: ''
   members: []
@@ -685,9 +575,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: whitcliffe-united-kingdom
 - formation: Wulf Land
   group: ''
   members: []
@@ -695,9 +584,8 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: wulf-land-greenland
 - formation: Lafayette Bugt
   group: ''
   members: []
@@ -705,20 +593,17 @@ formations:
   regions: []
   interval: Aeronian–Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: lafayette-bugt-greenland
 - formation: Hauge Bjerge
   group: ''
-  members:
-  - Kap Independence
+  members: [Kap Independence]
   country: Greenland
   regions: []
   interval: Aeronian–Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: hauge-bjerge-greenland
 - formation: Kap Morton
   group: ''
   members: []
@@ -726,9 +611,8 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 2
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: kap-morton-greenland
 - formation: Cap Schuchert
   group: ''
   members: []
@@ -736,53 +620,44 @@ formations:
   regions: []
   interval: Aeronian
   occurrences: 2
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: cap-schuchert-greenland
 - formation: Montu
   group: ''
   members: []
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Nabala
   occurrences: 2
-  ma:
-  - 449.9
-  - 450.5
+  ma: [449.9, 450.5]
+  id: montu-sweden
 - formation: Kuldiga
   group: ''
   members: []
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Porkuni
   occurrences: 2
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: kuldiga-sweden
 - formation: Eke
   group: Sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: eke-sweden
 - formation: Hamra
   group: Sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: hamra-sweden
 - formation: Wolayer
   group: ''
   members: []
@@ -790,9 +665,8 @@ formations:
   regions: []
   interval: Late Ordovician
   occurrences: 2
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: wolayer-austria
 - formation: Barciany
   group: ''
   members: []
@@ -800,9 +674,8 @@ formations:
   regions: []
   interval: Rhuddanian
   occurrences: 2
-  ma:
-  - 440.5
-  - 443.1
+  ma: [440.5, 443.1]
+  id: barciany-poland
 - formation: Plöcken
   group: ''
   members: []
@@ -810,64 +683,53 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 2
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: plocken-austria
 - formation: Caballos Novaculite
   group: ''
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: caballos-novaculite-united-states
 - formation: Linxiang
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Pusgillian
   occurrences: 1
-  ma:
-  - 449.2
-  - 449.5
+  ma: [449.2, 449.5]
+  id: linxiang-china
 - formation: Baota
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Soudleyan–Marshbrookian
   occurrences: 1
-  ma:
-  - 454.0
-  - 458.2
+  ma: [454.0, 458.2]
+  id: baota-china
 - formation: Hanson Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Edenian–Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 451.0
+  ma: [445.5, 451.0]
+  id: hanson-creek-united-states
 - formation: Road River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Yukon Territory
+  regions: [Yukon Territory]
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: road-river-canada
 - formation: Unnamed unit
   group: ''
   members: []
@@ -875,31 +737,26 @@ formations:
   regions: []
   interval: Llandovery–Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 443.1
+  ma: [426.7, 443.1]
+  id: unnamed-dicoelosia-paralata-skenidioides-sp-community-podolia-ukraine
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-mason-porcus-east-mp2-through-mp5a-italy
 - formation: Amadjuak
   group: Bad Cache Rapids
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Edenian–Maysvillian
   occurrences: 1
-  ma:
-  - 449.6
-  - 451.0
+  ma: [449.6, 451.0]
+  id: amadjuak-canada
 - formation: Motala
   group: ''
   members: []
@@ -907,9 +764,8 @@ formations:
   regions: []
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: motala-sweden
 - formation: Loka
   group: ''
   members: []
@@ -917,9 +773,8 @@ formations:
   regions: []
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: loka-sweden
 - formation: Pelplin
   group: ''
   members: []
@@ -927,9 +782,8 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: pelplin-poland
 - formation: Pelplin Mudstone
   group: ''
   members: []
@@ -937,9 +791,8 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: pelplin-mudstone-poland
 - formation: Dubysa
   group: ''
   members: []
@@ -947,9 +800,8 @@ formations:
   regions: []
   interval: Gorstian
   occurrences: 1
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: dubysa-lithuania
 - formation: Unnamed unit
   group: ''
   members: []
@@ -957,43 +809,35 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: unnamed-a-shale-ragakre-sweden
 - formation: Robb
   group: Road River
-  members:
-  - Sidenius
+  members: [Sidenius]
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: robb-canada
 - formation: Camelford
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: camelford-australia
 - formation: Odins Fjord
   group: ''
-  members:
-  - Bure Iskappe
+  members: [Bure Iskappe]
   country: Greenland
   regions: []
   interval: Aeronian–Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: odins-fjord-greenland
 - formation: Silurian Carbonate 3
   group: ''
   members: []
@@ -1001,9 +845,8 @@ formations:
   regions: []
   interval: Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: silurian-carbonate-3-greenland
 - formation: Cape Schuchert
   group: ''
   members: []
@@ -1011,9 +854,8 @@ formations:
   regions: []
   interval: Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: cape-schuchert-greenland
 - formation: Samuelsen Hoj
   group: ''
   members: []
@@ -1021,32 +863,26 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: samuelsen-hoj-greenland
 - formation: Tudulinna
   group: ''
   members: []
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Vormsi
   occurrences: 1
-  ma:
-  - 449.5
-  - 449.9
+  ma: [449.5, 449.9]
+  id: tudulinna-sweden
 - formation: Ohne
   group: ''
-  members:
-  - Ruja
+  members: [Ruja]
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Juuru
   occurrences: 1
-  ma:
-  - 440.8
-  - 443.1
+  ma: [440.8, 443.1]
+  id: ohne-sweden
 - formation: Downton Castle Sandstone
   group: ''
   members: []
@@ -1054,9 +890,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: downton-castle-sandstone-united-kingdom
 - formation: Tamaghrout
   group: ''
   members: []
@@ -1064,9 +899,8 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: tamaghrout-morocco
 - formation: Hossei
   group: ''
   members: []
@@ -1074,20 +908,17 @@ formations:
   regions: []
   interval: Ludlow–Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 426.7
+  ma: [419.62, 426.7]
+  id: hossei-morocco
 - formation: Bulltinden
   group: ''
-  members:
-  - Limestone
+  members: [Limestone]
   country: Svalbard
   regions: []
   interval: Early Ordovician
   occurrences: 1
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: bulltinden-svalbard
 - formation: Cardiola
   group: ''
   members: []
@@ -1095,122 +926,98 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: cardiola-austria
 - formation: '? Allen Bay'
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ashgill–Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 449.5
+  ma: [426.7, 449.5]
+  id: allen-bay-canada
 - formation: Domusnovas
   group: ''
-  members:
-  - Punta S'Argiola
+  members: [Punta S'Argiola]
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: domusnovas-italy
 - formation: Sundre
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian–Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id: sundre-sweden
 - formation: La Chilca
   group: ''
   members: []
   country: Argentina
-  regions:
-  - San Juan
+  regions: [San Juan]
   interval: Rhuddanian
   occurrences: 1
-  ma:
-  - 440.5
-  - 443.1
+  ma: [440.5, 443.1]
+  id: la-chilca-argentina
 - formation: Yenwashan
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Sandbian
   occurrences: 1
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: yenwashan-china
 - formation: Yaoxian
   group: ''
-  members:
-  - '5'
+  members: ['5']
   country: China
-  regions:
-  - Shaanxi
+  regions: [Shaanxi]
   interval: Sandbian
   occurrences: 1
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: yaoxian-china
 - formation: Schmiedefeld
   group: ''
-  members:
-  - Kalkbank
+  members: [Kalkbank]
   country: Germany
   regions: []
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: schmiedefeld-germany
 - formation: Portrane Limestone
   group: Duncannon
   members: []
   country: Ireland
-  regions:
-  - Leinster
+  regions: [Leinster]
   interval: Cautleyan
   occurrences: 1
-  ma:
-  - 448.8
-  - 449.2
+  ma: [448.8, 449.2]
+  id: portrane-limestone-ireland
 - formation: Gongwusu
   group: ''
   members: []
   country: China
-  regions:
-  - Inner Mongolia
+  regions: [Inner Mongolia]
   interval: Sandbian
   occurrences: 1
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: gongwusu-china
 - formation: Hidden Valley Dolomite
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: hidden-valley-dolomite-united-states
 - formation: Wolayer Limestone
   group: ''
   members: []
@@ -1218,9 +1025,8 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: wolayer-limestone-austria
 - formation: Uggwa Limestone
   group: ''
   members: []
@@ -1228,42 +1034,35 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: uggwa-limestone-austria
 - formation: Glens Falls Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Chatfieldian
   occurrences: 1
-  ma:
-  - 451.0
-  - 453.8
+  ma: [451.0, 453.8]
+  id: glens-falls-limestone-united-states
 - formation: Dawan
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Dapingian
   occurrences: 1
-  ma:
-  - 469.4
-  - 471.3
+  ma: [469.4, 471.3]
+  id: dawan-china
 - formation: Kuniutan
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: kuniutan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -1273,11 +1072,11 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: B. J. Cooper. 1976. Multielement Conodonts from the St. Clair Limestone (Silurian) of Southern Illinois. Journal of
-    Paleontology 50(2):205-217
+  text: B. J. Cooper. 1976. Multielement Conodonts from the St. Clair Limestone (Silurian) of Southern Illinois.
+    Journal of Paleontology 50(2):205-217
 - kind: literature
-  text: Not Provided, Daniel Holguin, Neo E.B. McAdams 2020. GEOMETRIC MORPHOMETRIC ANALYSIS OF THE SB-C ELEMENTS OF DAPSILODUS
-    OBLIQUICOSTATUS. Abstracts with programs - Geological Society of America. doi:10.1130/abs/2020am-356404
+  text: Not Provided, Daniel Holguin, Neo E.B. McAdams 2020. GEOMETRIC MORPHOMETRIC ANALYSIS OF THE SB-C ELEMENTS
+    OF DAPSILODUS OBLIQUICOSTATUS. Abstracts with programs - Geological Society of America. doi:10.1130/abs/2020am-356404
   url: https://doi.org/10.1130/abs/2020am-356404
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Dapsilodus (downloaded 2026-12-30).

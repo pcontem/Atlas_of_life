@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group.
 authority: Zhang 1998
 type_species: Oslodus semisymmetricus
 type_species_note: The only valid species.
-summary: Conodont of uncertain order of the Middle Ordovician to Late Ordovician of Canada, China, Estonia and other countries,
-  with one species listed by PBDB.
+summary: Conodont of uncertain order of the Middle Ordovician to Late Ordovician of Canada, China, Estonia and other
+  countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,81 +30,65 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician–Late Ordovician
   occurrences: 3
-  ma:
-  - 443.1
-  - 486.85
+  ma: [443.1, 486.85]
+  id: skoki-canada
 - formation: Gongwusu
   group: ''
   members: []
   country: China
-  regions:
-  - Inner Mongolia
+  regions: [Inner Mongolia]
   interval: Sandbian
   occurrences: 3
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: gongwusu-china
 - formation: Väo
   group: ''
-  members:
-  - Kostivore
-  - Rebala
+  members: [Kostivore, Rebala]
   country: Estonia
   regions: []
   interval: Lasnamagi
   occurrences: 2
-  ma:
-  - 459.7
-  - 461.4
+  ma: [459.7, 461.4]
+  id: vao-estonia
 - formation: Robb
   group: Road River
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Late Ordovician
   occurrences: 1
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: robb-canada
 - formation: Adze
   group: ''
   members: []
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Haljala
   occurrences: 1
-  ma:
-  - 453.9
-  - 456.8
+  ma: [453.9, 456.8]
+  id: adze-sweden
 - formation: Viivikonna
   group: ''
-  members:
-  - Kiviõli
+  members: [Kiviõli]
   country: Estonia
-  regions:
-  - Kohtla-Nõmme
+  regions: [Kohtla-Nõmme]
   interval: Kukruse
   occurrences: 1
-  ma:
-  - 456.8
-  - 458.0
+  ma: [456.8, 458.0]
+  id: viivikonna-estonia
 - formation: Väo
   group: ''
-  members:
-  - Pae
+  members: [Pae]
   country: Lithuania
   regions: []
   interval: Lasnamagi
   occurrences: 1
-  ma:
-  - 459.7
-  - 461.4
+  ma: [459.7, 461.4]
+  id: vao-lithuania
 fossil_material:
   holotype: ''
   material: ''
@@ -123,8 +107,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: L. J. Pyle and C. R. Barnes. 2003. Conodonts from a platform-to-basin transect, Lower Ordovician to Lower Silurian,
-    northeastern British Columbia, Canada. Journal of Paleontology 77(1):146-171
+  text: L. J. Pyle and C. R. Barnes. 2003. Conodonts from a platform-to-basin transect, Lower Ordovician to Lower
+    Silurian, northeastern British Columbia, Canada. Journal of Paleontology 77(1):146-171
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Oslodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oslodus

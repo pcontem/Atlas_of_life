@@ -21,51 +21,40 @@ species: []
 formations:
 - formation: Bell Canyon
   group: ''
-  members:
-  - Rader
+  members: [Rader]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Capitanian
   occurrences: 11
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id: bell-canyon-united-states
 - formation: Chandalaz
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: Russia
   regions: []
   interval: Wordian–Capitanian
   occurrences: 2
-  ma:
-  - 259.857
-  - 266.9
+  ma: [259.857, 266.9]
+  id: chandalaz-russia
 - formation: Maokou
   group: ''
   members: []
   country: China
-  regions:
-  - Sichuan
+  regions: [Sichuan]
   interval: Capitanian
   occurrences: 2
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id: maokou-china
 - formation: Cherry Canyon
   group: ''
-  members:
-  - South Wells
+  members: [South Wells]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Wordian
   occurrences: 2
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: cherry-canyon-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -84,8 +73,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'G. V. Kotlyar, G. C. Belyansky, V. I. Burago, A. P. Nikitina, Y. D. Zakharov, and A. V. Zhuravlev. 2006. South Primorye,
-    Far East Russia: A key region for global Permian correlation. Journal of Asian Earth Sciences 26(3–4):280-293'
+  text: 'G. V. Kotlyar, G. C. Belyansky, V. I. Burago, A. P. Nikitina, Y. D. Zakharov, and A. V. Zhuravlev. 2006.
+    South Primorye, Far East Russia: A key region for global Permian correlation. Journal of Asian Earth Sciences
+    26(3–4):280-293'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Jinogondolella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jinogondolella
@@ -98,6 +88,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

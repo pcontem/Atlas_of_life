@@ -23,13 +23,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: roberts-mountain-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -48,8 +46,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: G. Klapper and M. A. Murphy. 1974. Silurian-Lower Devonian conodont sequence in the Roberts Mountains Formation of
-    central Nevada. University of California Publications in Geological Sciences 111:1-62
+  text: G. Klapper and M. A. Murphy. 1974. Silurian-Lower Devonian conodont sequence in the Roberts Mountains Formation
+    of central Nevada. University of California Publications in Geological Sciences 111:1-62
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhynchognathodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhynchognathodus

@@ -6,8 +6,8 @@ placement_note: ''
 authority: ''
 type_species: Astropentagnathus irregularis
 type_species_note: The only valid species.
-summary: Conodont with ledged blade elements of the early Silurian of Greenland, the United States and Canada, with one species
-  listed by PBDB.
+summary: Conodont with ledged blade elements of the early Silurian of Greenland, the United States and Canada, with
+  one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -28,27 +28,22 @@ species:
 formations:
 - formation: Odins Fjord
   group: ''
-  members:
-  - Bure Iskappe
-  - Melville Land
+  members: [Bure Iskappe, Melville Land]
   country: Greenland
   regions: []
   interval: Aeronian–Telychian
   occurrences: 4
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: odins-fjord-greenland
 - formation: Roberts Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: roberts-mountain-united-states
 - formation: Ymers Gletscher
   group: ''
   members: []
@@ -56,9 +51,8 @@ formations:
   regions: []
   interval: Aeronian–Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: ymers-gletscher-greenland
 - formation: Lafayette Bugt
   group: ''
   members: []
@@ -66,20 +60,17 @@ formations:
   regions: []
   interval: Aeronian–Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: lafayette-bugt-greenland
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Aeronian–Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: cape-phillips-canada
 - formation: Wulf Land
   group: ''
   members: []
@@ -87,20 +78,17 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: wulf-land-greenland
 - formation: Samuelsen
   group: ''
-  members:
-  - Mound Core
+  members: [Mound Core]
   country: Greenland
   regions: []
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: samuelsen-greenland
 fossil_material:
   holotype: ''
   material: ''
@@ -119,7 +107,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Astropentagnathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Astropentagnathus

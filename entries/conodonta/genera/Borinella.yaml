@@ -6,8 +6,8 @@ placement_note: ''
 authority: Budurov and Sudar 1994
 type_species: ''
 type_species_note: ''
-summary: Gondolellid conodont of the Early Carboniferous to Late Triassic of Russia, Oman and Greece, with 2 species listed
-  by PBDB.
+summary: Gondolellid conodont of the Early Carboniferous to Late Triassic of Russia, Oman and Greece, with 2 species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -39,9 +39,8 @@ formations:
   regions: []
   interval: Dienerian
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.1
+  ma: [250.8, 251.1]
+  id: zhitkov-russia
 - formation: Monom
   group: ''
   members: []
@@ -49,9 +48,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 1
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: monom-russia
 - formation: Al Jil
   group: ''
   members: []
@@ -59,9 +57,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 1
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: al-jil-oman
 - formation: Unnamed unit
   group: ''
   members: []
@@ -69,20 +66,17 @@ formations:
   regions: []
   interval: Spathian
   occurrences: 1
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: unnamed-wadi-bani-khalid-wbk-11-sample-oman
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Carboniferous–Triassic
   occurrences: 1
-  ma:
-  - 201.4
-  - 358.86
+  ma: [201.4, 358.86]
+  id: unnamed-sfinari-greece
 fossil_material:
   holotype: ''
   material: ''
@@ -101,12 +95,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'H. Igo. 2009. Systematic Paleontology: Conodonts. The Lower Triassic System in the Abrek Bay area, south Primorye,
-    Russia'
+  text: 'H. Igo. 2009. Systematic Paleontology: Conodonts. The Lower Triassic System in the Abrek Bay area, south
+    Primorye, Russia'
 - kind: literature
-  text: 'Marc Leu, Morgane Brosse, Aymon Baud, Ghulam Mohd Bhat, Torsten Walter Vennemann, Hugo Bucher, Nicolas Goudemand
-    2025. Conodont diversity, biostratigraphy, and environmental dynamics: Unravelling the Smithian-Spathian transition at
-    Guryul Ravine, Kashmir. Gondwana Research. doi:10.1016/j.gr.2025.02.028'
+  text: 'Marc Leu, Morgane Brosse, Aymon Baud, Ghulam Mohd Bhat, Torsten Walter Vennemann, Hugo Bucher, Nicolas
+    Goudemand 2025. Conodont diversity, biostratigraphy, and environmental dynamics: Unravelling the Smithian-Spathian
+    transition at Guryul Ravine, Kashmir. Gondwana Research. doi:10.1016/j.gr.2025.02.028'
   url: https://doi.org/10.1016/j.gr.2025.02.028
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Borinella (downloaded 2026-12-30).

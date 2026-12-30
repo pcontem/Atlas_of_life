@@ -6,8 +6,8 @@ placement_note: ''
 authority: Lindstrom 1955
 type_species: ''
 type_species_note: ''
-summary: Conodont of the family Balognathidae of the Early Ordovician to Late Ordovician of China, the United States, Canada
-  and other countries.
+summary: Conodont of the family Balognathidae of the Early Ordovician to Late Ordovician of China, the United States,
+  Canada and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -24,168 +24,137 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Dawan
   occurrences: 3
-  ma:
-  - 466.6
-  - 478.8
+  ma: [466.6, 478.8]
+  id: dawan-china
 - formation: Guniutan
   group: ''
   members: []
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: guniutan-china
 - formation: Antelope Valley
   group: Pogonip
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Whiterockian
   occurrences: 2
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
 - formation: Esbataottine
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: esbataottine-canada
 - formation: Baota
   group: ''
-  members:
-  - DaTianBa
+  members: [DaTianBa]
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Longvillian
   occurrences: 1
-  ma:
-  - 455.0
-  - 457.2
+  ma: [455.0, 457.2]
+  id: baota-china
 - formation: Platteville, Decorah
   group: ''
   members: []
   country: United States
-  regions:
-  - Minnesota
+  regions: [Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 1
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: platteville-decorah-united-states
 - formation: Glenwood, Platteville, Decorah
   group: Galena
   members: []
   country: United States
-  regions:
-  - Minnesota
+  regions: [Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 1
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: glenwood-platteville-decorah-united-states
 - formation: Xia Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: xia-majiagou-china
 - formation: Shan Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: shan-majiagou-china
 - formation: Bur
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Cautleyan–Rawtheyan
   occurrences: 1
-  ma:
-  - 445.2
-  - 449.2
+  ma: [445.2, 449.2]
+  id: bur-russia
 - formation: Pelmatozoan limestone
   group: ''
   members: []
   country: Spain
-  regions:
-  - Sevilla
+  regions: [Sevilla]
   interval: Kralodvorian–Rawtheyan
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: pelmatozoan-limestone-spain
 - formation: Cystoid Limestone
   group: ''
   members: []
   country: Spain
-  regions:
-  - Zaragoza
+  regions: [Zaragoza]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: cystoid-limestone-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: unnamed-district-of-mackenzie-keele-range-canada
 - formation: Lower Road River
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Arenigian–Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 477.1
+  ma: [458.2, 477.1]
+  id: lower-road-river-united-states
 - formation: Dzerom
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Sandbian–Katian
   occurrences: 1
-  ma:
-  - 445.2
-  - 458.2
+  ma: [445.2, 458.2]
+  id: dzerom-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -204,8 +173,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: S. Stouge and G. Bagnoli. 1999. The suprageneric dassifìcation of some Ordovician prioniodontid conodonts. Bollettino
-    della Società Paleontologica Italiana 37(2-3):145-158
+  text: S. Stouge and G. Bagnoli. 1999. The suprageneric dassifìcation of some Ordovician prioniodontid conodonts.
+    Bollettino della Società Paleontologica Italiana 37(2-3):145-158
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tetraprioniodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tetraprioniodus

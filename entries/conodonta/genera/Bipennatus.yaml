@@ -6,8 +6,8 @@ placement_note: ''
 authority: Mawson 1993
 type_species: ''
 type_species_note: ''
-summary: Conodont related to Polygnathus of the Middle Devonian of Australia, Belgium, Tajikistan and other countries, with
-  2 species listed by PBDB.
+summary: Conodont related to Polygnathus of the Middle Devonian of Australia, Belgium, Tajikistan and other countries,
+  with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -36,68 +36,56 @@ formations:
   group: Broken River
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Eifelian–Givetian
   occurrences: 19
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: lockup-well-limestone-australia
 - formation: Jessey Springs Limestone
   group: 'Broken River '
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Eifelian–Givetian
   occurrences: 9
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: jessey-springs-limestone-australia
 - formation: Névremont
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Givetian
   occurrences: 8
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: nevremont-belgium
 - formation: Chinaman Creek Limestone
   group: 'Broken River '
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Eifelian–Givetian
   occurrences: 5
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: chinaman-creek-limestone-australia
 - formation: Claminforge
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: claminforge-belgium
 - formation: Trois - Fontaines
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: trois-fontaines-belgium
 - formation: Kanaitart
   group: ''
   members: []
@@ -105,20 +93,17 @@ formations:
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: kanaitart-tajikistan
 - formation: Hagen-Balve
   group: ''
-  members:
-  - Binolen
+  members: [Binolen]
   country: Germany
   regions: []
   interval: Early Givetian
   occurrences: 1
-  ma:
-  - 385.9
-  - 387.95
+  ma: [385.9, 387.95]
+  id: hagen-balve-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -137,11 +122,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. Mawson. 1993. Bipennatus, a new genus of mid-Devonian conodonts. Association of Australasian Palaeontologists Memoires
-    15:137-140
+  text: R. Mawson. 1993. Bipennatus, a new genus of mid-Devonian conodonts. Association of Australasian Palaeontologists
+    Memoires 15:137-140
 - kind: literature
-  text: Bruno Granier 2018. A new and unique bodyplan in fossil Bryopsidales, with description of Jaffrezocodium bipennatus
-    n. gen., n. sp., an ( ?) Albian-Cenomanian calcareous green alga. Cretaceous Research. doi:10.1016/j.cretres.2018.01.011
+  text: Bruno Granier 2018. A new and unique bodyplan in fossil Bryopsidales, with description of Jaffrezocodium
+    bipennatus n. gen., n. sp., an ( ?) Albian-Cenomanian calcareous green alga. Cretaceous Research. doi:10.1016/j.cretres.2018.01.011
   url: https://doi.org/10.1016/j.cretres.2018.01.011
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bipennatus (downloaded 2026-12-30).

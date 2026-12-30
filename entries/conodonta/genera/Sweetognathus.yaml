@@ -3,7 +3,7 @@ rank: genus
 parent: sweetognathidae
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Clark 1972
 type_species: Sweetognathus subsymmetricus
 type_species_note: The only valid species.
 summary: Permian conodont with dumbbell-shaped ridges on a narrow platform, a key fossil of the early Permian.
@@ -32,9 +32,8 @@ formations:
   regions: []
   interval: Sakmarian
   occurrences: 2
-  ma:
-  - 290.1
-  - 293.52
+  ma: [290.1, 293.52]
+  id: chili-iran
 - formation: E-Lert
   group: ''
   members: []
@@ -42,9 +41,8 @@ formations:
   regions: []
   interval: Kungurian–Roadian
   occurrences: 2
-  ma:
-  - 266.9
-  - 283.3
+  ma: [266.9, 283.3]
+  id: e-lert-thailand
 - formation: Safetdara
   group: ''
   members: []
@@ -52,31 +50,26 @@ formations:
   regions: []
   interval: Kungurian
   occurrences: 2
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: safetdara-tajikistan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Permian
   occurrences: 1
-  ma:
-  - 251.902
-  - 298.9
+  ma: [251.902, 298.9]
+  id: unnamed-loc-3-20-f16-4j-sierra-santa-teresa-mexico
 - formation: Qixia
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Artinskian
   occurrences: 1
-  ma:
-  - 283.3
-  - 290.1
+  ma: [283.3, 290.1]
+  id: qixia-china
 - formation: Zweikofel
   group: ''
   members: []
@@ -84,20 +77,17 @@ formations:
   regions: []
   interval: Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 293.52
+  ma: [290.1, 293.52]
+  id: zweikofel-austria
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Permian–Early Triassic
   occurrences: 1
-  ma:
-  - 247.0
-  - 298.9
+  ma: [247.0, 298.9]
+  id: unnamed-myrsini-greece
 fossil_material:
   holotype: ''
   material: ''
@@ -116,10 +106,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Petryshen, W.; Henderson, C. M.; De Baets, K.; Jarochowska, E. 2020. Evidence of parallel evolution in the dental
-    elements of Sweetognathus conodonts. Proceedings of the Royal Society B: Biological Sciences 287(1939). doi:10.1098/rspb.2020.1922'
+  text: 'Petryshen, W.; Henderson, C. M.; De Baets, K.; Jarochowska, E. 2020. Evidence of parallel evolution in
+    the dental elements of Sweetognathus conodonts. Proceedings of the Royal Society B: Biological Sciences 287(1939).
+    doi:10.1098/rspb.2020.1922'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sweetognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sweetognathus
@@ -132,6 +124,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
-  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

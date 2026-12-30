@@ -2,8 +2,8 @@ name: Problematoconites
 rank: genus
 parent: conodonta
 incertae_sedis: true
-placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors of
-  Euconodonta and probably not a natural group, so the order has no entry.'
+placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors
+  of Euconodonta and probably not a natural group, so the order has no entry.'
 authority: Mueller 1959
 type_species: ''
 type_species_note: ''
@@ -22,73 +22,58 @@ species: []
 formations:
 - formation: Alum Shale
   group: ''
-  members:
-  - A
-  - B
-  - D
+  members: [A, B, D]
   country: Sweden
   regions: []
   interval: Furongian–Stage 10
   occurrences: 10
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: alum-shale-sweden
 - formation: Alum Shale
   group: ''
   members: []
   country: Norway
-  regions:
-  - Oslo-Asker
+  regions: [Oslo-Asker]
   interval: Furongian
   occurrences: 2
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: alum-shale-norway
 - formation: Windfall
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Furongian
   occurrences: 2
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: windfall-united-states
 - formation: Gorge
   group: ''
   members: []
   country: United States
-  regions:
-  - Vermont
+  regions: [Vermont]
   interval: Merioneth
   occurrences: 1
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: gorge-united-states
 - formation: Green Point
   group: Cow Head
-  members:
-  - Martin Point
+  members: [Martin Point]
   country: Canada
-  regions:
-  - Newfoundland and Labrador
+  regions: [Newfoundland and Labrador]
   interval: Trempealeauan
   occurrences: 1
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: green-point-canada
 - formation: Ladoga
   group: ''
   members: []
   country: Russia
-  regions:
-  - Leningrad Oblast
+  regions: [Leningrad Oblast]
   interval: Ayusokkanian–Aksaian
   occurrences: 1
-  ma:
-  - 491.5
-  - 499.5
+  ma: [491.5, 499.5]
+  id: ladoga-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -107,7 +92,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Problematoconites (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Problematoconites

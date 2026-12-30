@@ -26,9 +26,14 @@ formations:
   regions: []
   interval: Givetian–Frasnian
   occurrences: 53
-  ma:
-  - 372.15
-  - 387.95
+  ma: [372.15, 387.95]
+  id:
+  - bou-tchrafine-group-morocco
+  - unnamed-ait-ou-amar-36-1-morocco
+  - unnamed-ait-ou-amar-36-4-morocco
+  - unnamed-hassi-nebch-32-morocco
+  - unnamed-jbel-amelane-1-top-morocco
+  - unnamed-quidane-chebbi-3a-b-morocco
 - formation: Comabella
   group: ''
   members: []
@@ -36,32 +41,26 @@ formations:
   regions: []
   interval: Givetian–Frasnian
   occurrences: 17
-  ma:
-  - 372.15
-  - 387.95
+  ma: [372.15, 387.95]
+  id: comabella-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Arnsberg
-  - Hessen
+  regions: [Arnsberg, Hessen]
   interval: Givetian
   occurrences: 15
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: [unnamed-burgberg-5-germany, unnamed-syring-11b-germany]
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Languedoc-Roussillon
+  regions: [Languedoc-Roussillon]
   interval: Givetian
   occurrences: 11
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-col-de-tribes-s-43-france
 - formation: Bouia
   group: Achguig
   members: []
@@ -69,42 +68,35 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 10
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: bouia-morocco
 - formation: Cardano
   group: Carrion
   members: []
   country: Spain
-  regions:
-  - Palencia
+  regions: [Palencia]
   interval: Givetian–Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 387.95
+  ma: [372.15, 387.95]
+  id: cardano-spain
 - formation: Donggangling
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: donggangling-china
 - formation: Red Hill Beds
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Late Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 383.4
+  ma: [382.31, 383.4]
+  id: red-hill-beds-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -123,7 +115,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Schmidtognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Schmidtognathus
@@ -134,5 +127,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

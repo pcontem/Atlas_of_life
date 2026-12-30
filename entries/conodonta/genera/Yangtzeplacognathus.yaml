@@ -33,54 +33,44 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 3
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
 - formation: Komstad
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Sweden
   regions: []
   interval: Kunda
   occurrences: 1
-  ma:
-  - 464.3
-  - 469.1
+  ma: [464.3, 469.1]
+  id: komstad-sweden
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: Shallow Bay
   group: Cow Head
-  members:
-  - Factory Cove
+  members: [Factory Cove]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
 - formation: Väo
   group: ''
-  members:
-  - Kostivore
+  members: [Kostivore]
   country: Estonia
   regions: []
   interval: Lasnamagi
   occurrences: 1
-  ma:
-  - 459.7
-  - 461.4
+  ma: [459.7, 461.4]
+  id: vao-estonia
 - formation: Naiman
   group: ''
   members: []
@@ -88,9 +78,8 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: naiman-kazakhstan
 fossil_material:
   holotype: ''
   material: ''
@@ -109,9 +98,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: N. A. Feltes, G. L. Albanesi, and S. M. Bergström. 2016. Conodont biostratigraphy and global correlation of the middle
-    Darriwilian-lower Sandbian (Ordovician) Las Aguaditas Formation, Precordillera of San Juan, Argentina. Andean Geology
-    43(1):60-85
+  text: N. A. Feltes, G. L. Albanesi, and S. M. Bergström. 2016. Conodont biostratigraphy and global correlation
+    of the middle Darriwilian-lower Sandbian (Ordovician) Las Aguaditas Formation, Precordillera of San Juan, Argentina.
+    Andean Geology 43(1):60-85
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Yangtzeplacognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yangtzeplacognathus

@@ -26,9 +26,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 8
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: hohe-warte-austria
 - formation: Rechoua
   group: ''
   members: []
@@ -36,9 +35,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 6
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: rechoua-morocco
 - formation: Unnamed unit
   group: ''
   members: []
@@ -46,9 +44,8 @@ formations:
   regions: []
   interval: Emsian–Eifelian
   occurrences: 5
-  ma:
-  - 387.95
-  - 410.62
+  ma: [387.95, 410.62]
+  id: [unnamed-btw-1-morocco, unnamed-hamer-el-khdad-1-morocco]
 - formation: Oued Akkrech
   group: ''
   members: []
@@ -56,9 +53,8 @@ formations:
   regions: []
   interval: Pragian–Emsian
   occurrences: 5
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: oued-akkrech-morocco
 - formation: Safsaf
   group: ''
   members: []
@@ -66,9 +62,8 @@ formations:
   regions: []
   interval: Pragian–Emsian
   occurrences: 5
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: safsaf-morocco
 - formation: Tsagaanbulag
   group: ''
   members: []
@@ -76,9 +71,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tsagaanbulag-mongolia
 - formation: Hossei
   group: ''
   members: []
@@ -86,9 +80,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: hossei-morocco
 - formation: Oued Akrech
   group: ''
   members: []
@@ -96,9 +89,8 @@ formations:
   regions: []
   interval: Pragian–Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: oued-akrech-morocco
 - formation: Tiflet
   group: ''
   members: []
@@ -106,9 +98,8 @@ formations:
   regions: []
   interval: Emsian
   occurrences: 2
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: tiflet-morocco
 - formation: Bou Regreg
   group: ''
   members: []
@@ -116,9 +107,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: bou-regreg-morocco
 - formation: Zemmour
   group: ''
   members: []
@@ -126,20 +116,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: zemmour-morocco
 - formation: Oued Kibane
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Morocco
   regions: []
   interval: Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: oued-kibane-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -158,9 +145,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: T. J. Suttner. 2007. Conodont Stratigraphy, Facies-Related Distribution Patterns and Stable Isotopes (Carbon and Oxygen)of
-    the Uppermost Silurian to Lower Devonian Seewarte Section(Carnic Alps, Carinthia, Austria). Abhandlungen der Geologischen
-    Bundesanstalt (59):1-111
+  text: T. J. Suttner. 2007. Conodont Stratigraphy, Facies-Related Distribution Patterns and Stable Isotopes (Carbon
+    and Oxygen)of the Uppermost Silurian to Lower Devonian Seewarte Section(Carnic Alps, Carinthia, Austria). Abhandlungen
+    der Geologischen Bundesanstalt (59):1-111
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Caudicriodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caudicriodus
@@ -170,6 +157,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

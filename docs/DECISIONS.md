@@ -1208,3 +1208,5 @@ The owner approved a plan for the three volumes that complete the large groups o
 - **Conodonts hang from Vertebrata** with a note on the other proposals (owner, 2026-12-30).
 - **Galeaspids in PBDB** are filed under names such as Eugaleaspidiformes and Polybranchiaspidiformes, not under Galeaspida: a census with the class name alone finds almost none of them.
 - **Census bases that bring other animals**: "Cephalaspida" is also an order of sea slugs in PBDB, and "Agnatha" includes the conodonts.
+- **Summaries of genera with stretched ranges** use the central 80 % of the PBDB occurrences, while the age field keeps the full PBDB range with a note.
+- *Taphrognathus* (excluded in Tetrapoda I as a preoccupied name) is given back to the conodont that owns it.

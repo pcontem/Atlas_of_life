@@ -23,13 +23,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Lacian–Sevatian
   occurrences: 23
-  ma:
-  - 205.7
-  - 227.3
+  ma: [205.7, 227.3]
+  id: pardonet-canada
 - formation: Slatnik
   group: ''
   members: []
@@ -37,9 +35,8 @@ formations:
   regions: []
   interval: Sevatian–Rhaetian
   occurrences: 21
-  ma:
-  - 201.4
-  - 211.18
+  ma: [201.4, 211.18]
+  id: slatnik-slovenia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -47,9 +44,8 @@ formations:
   regions: []
   interval: Norian
   occurrences: 15
-  ma:
-  - 205.7
-  - 227.3
+  ma: [205.7, 227.3]
+  id: unnamed-53-4-m-trench-silicka-brezova-slovakia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -57,31 +53,26 @@ formations:
   regions: []
   interval: Lacian
   occurrences: 7
-  ma:
-  - 215.38
-  - 227.3
+  ma: [215.38, 227.3]
+  id: unnamed-sample-77-draxllehen-quarry-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Hydra
+  regions: [Hydra]
   interval: Anisian–Norian
   occurrences: 4
-  ma:
-  - 205.7
-  - 247.0
+  ma: [205.7, 247.0]
+  id: unnamed-agia-marina-greece
 - formation: Transitional Beds
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Lacian
   occurrences: 3
-  ma:
-  - 215.38
-  - 227.3
+  ma: [215.38, 227.3]
+  id: transitional-beds-canada
 - formation: Unnamed unit
   group: ''
   members: []
@@ -89,9 +80,8 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: unnamed-csovar-section-bed-4-radiolarians-and-condonts-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -99,20 +89,17 @@ formations:
   regions: []
   interval: Sevatian
   occurrences: 1
-  ma:
-  - 205.7
-  - 211.18
+  ma: [205.7, 211.18]
+  id: unnamed-sirogojno-melange-in-the-zlatibor-mountain-serbia
 - formation: Hosselkus
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Carnian
   occurrences: 1
-  ma:
-  - 227.3
-  - 237.0
+  ma: [227.3, 237.0]
+  id: hosselkus-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -131,9 +118,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. Pálfy, A. Demény, J. Haas, E. S. Carter, Á. Görög, D. Halász, A. Oravecz-Scheffer, M. Hetényi, E. Márton, M. J.
-    Orchard, P. Ozsvárt, I. Veto, and N. Zajzon. 2007. Triassic-Jurassic boundary events inferred from integrated stratigraphy
-    of the Csövár section, Hungary. Palaeogeography, Palaeoclimatology, Palaeoecology 244:11-33
+  text: J. Pálfy, A. Demény, J. Haas, E. S. Carter, Á. Görög, D. Halász, A. Oravecz-Scheffer, M. Hetényi, E. Márton,
+    M. J. Orchard, P. Ozsvárt, I. Veto, and N. Zajzon. 2007. Triassic-Jurassic boundary events inferred from integrated
+    stratigraphy of the Csövár section, Hungary. Palaeogeography, Palaeoclimatology, Palaeoecology 244:11-33
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Norigondolella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Norigondolella
@@ -144,5 +131,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

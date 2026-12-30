@@ -65,24 +65,24 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Lombardy
+  regions: [Lombardy]
   interval: Illyrian–Fassanian
   occurrences: 72
-  ma:
-  - 239.48
-  - 243.43
+  ma: [239.48, 243.43]
+  id: buchenstein-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Hydra
+  regions: [Hydra]
   interval: Olenekian–Norian
   occurrences: 24
-  ma:
-  - 205.7
-  - 250.8
+  ma: [205.7, 250.8]
+  id:
+  - unnamed-agia-marina-greece
+  - unnamed-agia-triada-greece
+  - unnamed-petassi-island-greece
+  - unnamed-zogeika-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -90,33 +90,37 @@ formations:
   regions: []
   interval: Longobardian–Tuvalian
   occurrences: 23
-  ma:
-  - 227.3
-  - 239.48
+  ma: [227.3, 239.48]
+  id:
+  - unnamed-inuyama-mp-n-e2-japan
+  - unnamed-inuyama-tr4a-oy-8-japan
+  - unnamed-inuyama-tr4a-oy5-japan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Khabarovsk Krai
-  - Primorskiy Kray
-  - Primorsky Krai
+  regions: [Khabarovsk Krai, Primorskiy Kray, Primorsky Krai]
   interval: Middle Triassic–Norian
   occurrences: 21
-  ma:
-  - 205.7
-  - 247.0
+  ma: [205.7, 247.0]
+  id:
+  - unnamed-central-pit-datolite-mine-dalnegorsk-russia
+  - unnamed-kamennye-vorota-dalnegorsk-russia
+  - unnamed-margarosmilia-melnikovae-beds-near-dalnegorsk-russia
+  - unnamed-river-anyuy-khabarovsk-russia
+  - unnamed-river-gur-khabarovsk-russia
+  - unnamed-river-ussuri-along-road-to-koksharovka-russia
+  - unnamed-sikhote-alin-dalnegorsk-2-4-russia
+  - unnamed-verkhniy-reef-dalnegorsk-russia
 - formation: Pratotondo Limestone
   group: ''
   members: []
   country: Italy
-  regions:
-  - Lombardy
+  regions: [Lombardy]
   interval: Carnian
   occurrences: 15
-  ma:
-  - 227.3
-  - 237.0
+  ma: [227.3, 237.0]
+  id: pratotondo-limestone-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -124,9 +128,8 @@ formations:
   regions: []
   interval: Tuvalian
   occurrences: 10
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: unnamed-39-5-m-trench-silicka-brezova-slovakia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -134,9 +137,10 @@ formations:
   regions: []
   interval: Bithynian–Illyrian
   occurrences: 8
-  ma:
-  - 241.464
-  - 245.19
+  ma: [241.464, 245.19]
+  id:
+  - unnamed-rma40-ras-momi-section-socotra-yemen
+  - unnamed-rma80-ras-momi-section-socotra-yemen
 - formation: Unnamed unit
   group: ''
   members: []
@@ -144,9 +148,10 @@ formations:
   regions: []
   interval: Anisian
   occurrences: 8
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id:
+  - unnamed-northern-peri-tethys-basin-conodonts-holy-cross-poland
+  - unnamed-northern-peri-tethys-basin-conodonts-upper-silesia-poland
 - formation: Unnamed unit
   group: ''
   members: []
@@ -154,9 +159,12 @@ formations:
   regions: []
   interval: Pelsonian–Illyrian
   occurrences: 6
-  ma:
-  - 241.464
-  - 244.4
+  ma: [241.464, 244.4]
+  id:
+  - unnamed-duboki-potok-serbia
+  - unnamed-gradesica-serbia
+  - unnamed-ladna-voda-serbia
+  - unnamed-vrelo-serbia
 - formation: Karadagtepe
   group: Akgöl
   members: []
@@ -164,20 +172,17 @@ formations:
   regions: []
   interval: Anisian
   occurrences: 5
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: karadagtepe-turkey
 - formation: Buchenstein Beds
   group: ''
   members: []
   country: Italy
-  regions:
-  - Lombardy
+  regions: [Lombardy]
   interval: Fassanian
   occurrences: 4
-  ma:
-  - 239.48
-  - 241.464
+  ma: [239.48, 241.464]
+  id: buchenstein-beds-italy
 - formation: Väszoly
   group: ''
   members: []
@@ -185,9 +190,8 @@ formations:
   regions: []
   interval: Fassanian
   occurrences: 1
-  ma:
-  - 239.48
-  - 241.464
+  ma: [239.48, 241.464]
+  id: vaszoly-hungary
 - formation: Buchenstein
   group: ''
   members: []
@@ -195,20 +199,17 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: buchenstein-hungary
 - formation: Episkopi
   group: ''
   members: []
   country: Greece
-  regions:
-  - Attica
+  regions: [Attica]
   interval: Wuchiapingian
   occurrences: 1
-  ma:
-  - 254.14
-  - 259.857
+  ma: [254.14, 259.857]
+  id: episkopi-greece
 fossil_material:
   holotype: ''
   material: ''
@@ -227,11 +228,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: U. K. Tekin. 1999. Biostratigraphy and Systematics of late Middle to Late Triassic Radiolarians from the Taurus Mountains
-    and Ankara Region, Turkey. Geologisch-Paläontologische Mitteilungen Innsbruck 5:1-296
+  text: U. K. Tekin. 1999. Biostratigraphy and Systematics of late Middle to Late Triassic Radiolarians from the
+    Taurus Mountains and Ankara Region, Turkey. Geologisch-Paläontologische Mitteilungen Innsbruck 5:1-296
 - kind: literature
-  text: Wang Hongmei, Wang Xingli, Li Rongxi, Wei Jiayong 2005. Triassic conodont succession and stage subdivision of the
-    Guandao section, Bianyang, Luodian, Guizhou. Gu sheng wu xue bao = Acta palaeontologica Sinica.
+  text: Wang Hongmei, Wang Xingli, Li Rongxi, Wei Jiayong 2005. Triassic conodont succession and stage subdivision
+    of the Guandao section, Bianyang, Luodian, Guizhou. Gu sheng wu xue bao = Acta palaeontologica Sinica.
 - kind: literature
   text: Yang Shouren, Hao Weicheng, Jiang Dayong 2002. Conodonts of the . Geological Review.
 - kind: database
@@ -243,6 +244,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

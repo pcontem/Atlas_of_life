@@ -6,8 +6,8 @@ placement_note: ''
 authority: Zhang 1998
 type_species: Baltoplacognathus reclinatus
 type_species_note: The only valid species.
-summary: Conodont with lobed platform elements of the Middle Ordovician of Sweden, Estonia and Lithuania, with one species
-  listed by PBDB.
+summary: Conodont with lobed platform elements of the Middle Ordovician of Sweden, Estonia and Lithuania, with one
+  species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -28,38 +28,31 @@ species:
 formations:
 - formation: Elnes
   group: ''
-  members:
-  - Engervik
+  members: [Engervik]
   country: Sweden
-  regions:
-  - Jämtland
+  regions: [Jämtland]
   interval: Lasnamagi
   occurrences: 1
-  ma:
-  - 459.7
-  - 461.4
+  ma: [459.7, 461.4]
+  id: elnes-sweden
 - formation: Väo
   group: ''
-  members:
-  - Rebala
+  members: [Rebala]
   country: Estonia
   regions: []
   interval: Lasnamagi
   occurrences: 1
-  ma:
-  - 459.7
-  - 461.4
+  ma: [459.7, 461.4]
+  id: vao-estonia
 - formation: Väo
   group: ''
-  members:
-  - Pae
+  members: [Pae]
   country: Lithuania
   regions: []
   interval: Lasnamagi
   occurrences: 1
-  ma:
-  - 459.7
-  - 461.4
+  ma: [459.7, 461.4]
+  id: vao-lithuania
 fossil_material:
   holotype: ''
   material: ''
@@ -78,9 +71,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: Y. Y. Zhen, Z. H. Wang, Y. D. Zhang, S. M. Bergström, I. G. Percival, and J. Cheng. 2011. Middle to Late Ordovician
-    (Darriwilian-Sandbian) conodonts from the Dawangou section, Kalpin area of the Tarim Basin, northwestern China. Records
-    of the Australian Museum 63(3):203-266
+  text: Y. Y. Zhen, Z. H. Wang, Y. D. Zhang, S. M. Bergström, I. G. Percival, and J. Cheng. 2011. Middle to Late
+    Ordovician (Darriwilian-Sandbian) conodonts from the Dawangou section, Kalpin area of the Tarim Basin, northwestern
+    China. Records of the Australian Museum 63(3):203-266
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Baltoplacognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Baltoplacognathus

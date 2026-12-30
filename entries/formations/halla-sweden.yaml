@@ -3,18 +3,42 @@ name: Halla
 rank: formation
 group: ''
 country: Sweden
-regions: []
+regions: [Gotland]
 location:
-  lat: 57.609
-  lng: 18.796
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 57.367
+  lng: 18.225
+  basis: median of 20 PBDB collections that yielded the atlas genera
 age:
   first_ma: 430.6
   last_ma: 426.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, sand shoal]
-lithology: [rudstone, grainstone, lime mudstone]
-pbdb_collections: ['179987', '179988', '179989', '179990']
+environment:
+- deep subtidal ramp
+- lagoonal/restricted shallow subtidal
+- open shallow subtidal
+- sand shoal
+lithology: [wackestone, grainstone, '"limestone"', lime mudstone]
+pbdb_collections:
+- '163529'
+- '163530'
+- '163531'
+- '163532'
+- '163537'
+- '163538'
+- '163539'
+- '163540'
+- '163541'
+- '163542'
+- '163543'
+- '163544'
+- '163545'
+- '163546'
+- '179981'
+- '179982'
+- '179987'
+- '179988'
+- '179989'
+- '179990'
 includes: []
 summary: ''
 paleoenvironment: ''

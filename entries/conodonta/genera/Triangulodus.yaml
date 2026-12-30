@@ -6,8 +6,8 @@ placement_note: ''
 authority: van Wamel 1974
 type_species: ''
 type_species_note: ''
-summary: Early conodont with ribbed cone-like elements of the Early Ordovician to Middle Ordovician of China, Estonia, Sweden
-  and other countries, with 6 species listed by PBDB.
+summary: Early conodont with ribbed cone-like elements of the Early Ordovician to Middle Ordovician of China, Estonia,
+  Sweden and other countries, with 6 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -60,41 +60,29 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
-  - Hubei
-  - Sichuan
+  regions: [Anhui, Hubei, Sichuan]
   interval: Arenig
   occurrences: 40
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
 - formation: Toila
   group: ''
-  members:
-  - Lahapere
-  - Saka
-  - Telinõmme
+  members: [Lahapere, Saka, Telinõmme]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Volkhov
   occurrences: 11
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: toila-estonia
 - formation: Komstad
   group: ''
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: Sweden
   regions: []
   interval: Volkhov–Kunda
   occurrences: 8
-  ma:
-  - 464.3
-  - 471.3
+  ma: [464.3, 471.3]
+  id: komstad-sweden
 - formation: Kaki Bukit
   group: ''
   members: []
@@ -102,31 +90,26 @@ formations:
   regions: []
   interval: Middle Ordovician
   occurrences: 6
-  ma:
-  - 458.2
-  - 471.3
+  ma: [458.2, 471.3]
+  id: kaki-bukit-malaysia
 - formation: Volkhov
   group: ''
-  members:
-  - Zheltjaki
+  members: [Zheltjaki]
   country: Russia
   regions: []
   interval: Volkhov
   occurrences: 5
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: volkhov-russia
 - formation: Fenxing
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Tremadocian
   occurrences: 5
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: fenxing-china
 - formation: Slaty Creek
   group: ''
   members: []
@@ -134,112 +117,89 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 4
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: slaty-creek-new-zealand
 - formation: Dawan
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Arenig
   occurrences: 3
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: dawan-china
 - formation: Willara
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Darriwilian
   occurrences: 3
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: willara-australia
 - formation: Fengxiang
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: fengxiang-china
 - formation: Shan MaJiaGou
   group: ''
   members: []
   country: China
-  regions:
-  - HeNan
+  regions: [HeNan]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: shan-majiagou-china
 - formation: Volkhov Stage
   group: ''
-  members:
-  - Zheltjaki
+  members: [Zheltjaki]
   country: Russia
   regions: []
   interval: Volkhov
   occurrences: 1
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: volkhov-stage-russia
 - formation: Skoki
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 1
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: skoki-canada
 - formation: Ospika
   group: Road River
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: ospika-canada
 - formation: Voskresenka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Floian–Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 477.1
+  ma: [458.2, 477.1]
+  id: voskresenka-russia
 - formation: Alto del Cóndor
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Argentina
-  regions:
-  - Jujuy
+  regions: [Jujuy]
   interval: Floian–Dapingian
   occurrences: 1
-  ma:
-  - 469.4
-  - 477.1
+  ma: [469.4, 477.1]
+  id: alto-del-condor-argentina
 - formation: Dumugol
   group: Taebaek
   members: []
@@ -247,31 +207,26 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: dumugol-south-korea
 - formation: Crown Point Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Whiterockian
   occurrences: 1
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: crown-point-limestone-united-states
 - formation: Shangouchong
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Tremadocian
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: shangouchong-china
 fossil_material:
   holotype: ''
   material: ''
@@ -290,8 +245,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. A. Rasmussen. 2001. Conodont biostratigraphy and taxonomy of the Ordovician shelf margin deposits in the Scandinavian
-    Caledonides. Fossils and Strata 48:1-179
+  text: J. A. Rasmussen. 2001. Conodont biostratigraphy and taxonomy of the Ordovician shelf margin deposits in
+    the Scandinavian Caledonides. Fossils and Strata 48:1-179
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Triangulodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Triangulodus

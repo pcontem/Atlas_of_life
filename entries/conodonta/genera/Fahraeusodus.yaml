@@ -6,8 +6,8 @@ placement_note: ''
 authority: Stouge and Bagnoli 1988
 type_species: Fahraeusodus marathonensis
 type_species_note: The only valid species.
-summary: Conodont with several kinds of elements of the Early Ordovician to Middle Ordovician of Argentina, Canada, the United
-  States and other countries.
+summary: Conodont with several kinds of elements of the Early Ordovician to Middle Ordovician of Argentina, Canada,
+  the United States and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -28,15 +28,13 @@ species:
 formations:
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 11
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: San Juan
   group: ''
   members: []
@@ -44,68 +42,53 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 10
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
 - formation: Shallow Bay
   group: Cow Head
-  members:
-  - Factory Cove
+  members: [Factory Cove]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 5
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
 - formation: Skoki
   group: ''
-  members:
-  - Sikanni Chief
+  members: [Sikanni Chief]
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician–Blackhillsian
   occurrences: 4
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: skoki-canada
 - formation: Green Point
   group: Cow Head
-  members:
-  - St. Pauls
+  members: [St. Pauls]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Dapingian–Darriwilian
   occurrences: 3
-  ma:
-  - 458.2
-  - 471.3
+  ma: [458.2, 471.3]
+  id: green-point-canada
 - formation: Fort Cassin
   group: Beekmantown
-  members:
-  - Sciota
+  members: [Sciota]
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Cassinian
   occurrences: 1
-  ma:
-  - 471.3
-  - 483.4
+  ma: [471.3, 483.4]
+  id: fort-cassin-united-states
 - formation: Kechika
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 1
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: kechika-canada
 - formation: Ponon Trehue
   group: ''
   members: []
@@ -113,21 +96,17 @@ formations:
   regions: []
   interval: Blackhillsian
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.3
+  ma: [471.3, 475.3]
+  id: ponon-trehue-argentina
 - formation: Willara
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: willara-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -146,8 +125,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: D. Lehnert, M. Keller, and D. Bordonaro. 1998. Early Ordovician conodonts from the southern Cuyania terrane (Mendoza
-    Province, Argentina). Palaeontologia Polonica 58:47-65
+  text: D. Lehnert, M. Keller, and D. Bordonaro. 1998. Early Ordovician conodonts from the southern Cuyania terrane
+    (Mendoza Province, Argentina). Palaeontologia Polonica 58:47-65
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Fahraeusodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fahraeusodus

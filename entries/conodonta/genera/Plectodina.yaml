@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: Stauffer 1935
 type_species: ''
 type_species_note: ''
-summary: Conodont with several kinds of elements of the Late Ordovician of the United States, China, Canada and other countries,
-  with 2 species listed by PBDB.
+summary: Conodont with several kinds of elements of the Late Ordovician of the United States, China, Canada and
+  other countries, with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -36,13 +36,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Katian
   occurrences: 58
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: welling-united-states
 - formation: Shiyanhe
   group: ''
   members: []
@@ -50,205 +48,164 @@ formations:
   regions: []
   interval: Katian
   occurrences: 29
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: shiyanhe-china
 - formation: Whittaker
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Late Ordovician
   occurrences: 20
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: whittaker-canada
 - formation: Noix Limestone
   group: Edgewood
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Gamachian
   occurrences: 8
-  ma:
-  - 443.1
-  - 445.5
+  ma: [443.1, 445.5]
+  id: noix-limestone-united-states
 - formation: Portage Chute
   group: Bad Cache Rapids
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Chatfieldian–Edenian
   occurrences: 5
-  ma:
-  - 450.2
-  - 453.8
+  ma: [450.2, 453.8]
+  id: portage-chute-canada
 - formation: Keel
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Hirnantian
   occurrences: 5
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: keel-united-states
 - formation: Glenwood, Platteville, Decorah
   group: Galena
   members: []
   country: United States
-  regions:
-  - Iowa
-  - Minnesota
+  regions: [Iowa, Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 4
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: glenwood-platteville-decorah-united-states
 - formation: Allen Bay
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ashgill–Wenlock
   occurrences: 4
-  ma:
-  - 426.7
-  - 449.5
+  ma: [426.7, 449.5]
+  id: allen-bay-canada
 - formation: Crown Point Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
-  - Vermont
+  regions: [New York, Vermont]
   interval: Whiterockian–Turinian
   occurrences: 4
-  ma:
-  - 453.8
-  - 471.3
+  ma: [453.8, 471.3]
+  id: crown-point-limestone-united-states
 - formation: Baota
   group: ''
-  members:
-  - BaoTa
-  - DaTianBa
+  members: [BaoTa, DaTianBa]
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Longvillian–Marshbrookian
   occurrences: 3
-  ma:
-  - 454.0
-  - 457.2
+  ma: [454.0, 457.2]
+  id: baota-china
 - formation: Hanson Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Edenian–Richmondian
   occurrences: 3
-  ma:
-  - 445.5
-  - 451.0
+  ma: [445.5, 451.0]
+  id: hanson-creek-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
-  - Northwest Territories
+  regions: [British Columbia, Northwest Territories]
   interval: Late Ordovician–Gamachian
   occurrences: 3
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id:
+  - amadjuak-canada
+  - unnamed-akpatok-island-section-5-gsc-loc-c-147499-canada
+  - unnamed-section-3-gc-99-7-canada
 - formation: Caution Creek
   group: Churchill River
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Richmondian
   occurrences: 3
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: caution-creek-canada
 - formation: Advance
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Turinian
   occurrences: 3
-  ma:
-  - 453.8
-  - 457.3
+  ma: [453.8, 457.3]
+  id: advance-canada
 - formation: Platteville, Decorah
   group: ''
   members: []
   country: United States
-  regions:
-  - Minnesota
+  regions: [Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 2
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: platteville-decorah-united-states
 - formation: Xia Majiagou
   group: ''
-  members:
-  - '2'
-  - '3'
+  members: ['2', '3']
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig–Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 477.1
+  ma: [458.2, 477.1]
+  id: xia-majiagou-china
 - formation: Bad Cache Rapids
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Blackriveran–Kirkfieldian
   occurrences: 2
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: bad-cache-rapids-canada
 - formation: Red Head Rapids
   group: ''
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Gamachian
   occurrences: 2
-  ma:
-  - 443.1
-  - 445.5
+  ma: [443.1, 445.5]
+  id: red-head-rapids-canada
 - formation: Chasm Creek
   group: Churchill River
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Richmondian
   occurrences: 2
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: chasm-creek-canada
 - formation: Wolayer
   group: ''
   members: []
@@ -256,53 +213,44 @@ formations:
   regions: []
   interval: Late Ordovician
   occurrences: 2
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: wolayer-austria
 - formation: Glens Falls
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Turinian
   occurrences: 2
-  ma:
-  - 453.8
-  - 457.3
+  ma: [453.8, 457.3]
+  id: glens-falls-united-states
 - formation: Valcour
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Turinian
   occurrences: 2
-  ma:
-  - 453.8
-  - 457.3
+  ma: [453.8, 457.3]
+  id: valcour-united-states
 - formation: Kings Falls
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Middle Ordovician
   occurrences: 1
-  ma:
-  - 458.2
-  - 471.3
+  ma: [458.2, 471.3]
+  id: kings-falls-united-states
 - formation: Waynesville
   group: ''
   members: []
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: waynesville-united-states
 - formation: San Juan
   group: ''
   members: []
@@ -310,190 +258,152 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Empozada
   group: ''
-  members:
-  - Top
+  members: [Top]
   country: Argentina
   regions: []
   interval: Longvillian–Onnian
   occurrences: 1
-  ma:
-  - 449.5
-  - 457.2
+  ma: [449.5, 457.2]
+  id: empozada-argentina
 - formation: Vinini
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Maysvillian–Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 450.2
+  ma: [445.5, 450.2]
+  id: vinini-united-states
 - formation: Taoqipo
   group: ''
   members: []
   country: China
-  regions:
-  - Shaanxi
+  regions: [Shaanxi]
   interval: Soudleyan–Marshbrookian
   occurrences: 1
-  ma:
-  - 454.0
-  - 458.2
+  ma: [454.0, 458.2]
+  id: taoqipo-china
 - formation: Amarkan
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: amarkan-russia
 - formation: Ust’Stolbovaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: uststolbovaya-russia
 - formation: Shan MaJiaGou
   group: ''
   members: []
   country: China
-  regions:
-  - HeNan
+  regions: [HeNan]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: shan-majiagou-china
 - formation: Vaureal
   group: Jolliet
   members: []
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: vaureal-canada
 - formation: Amadjuak
   group: Bad Cache Rapids
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Edenian–Maysvillian
   occurrences: 1
-  ma:
-  - 449.6
-  - 451.0
+  ma: [449.6, 451.0]
+  id: amadjuak-canada
 - formation: Kraluv Dvur
   group: ''
-  members:
-  - Pernik Beds
+  members: [Pernik Beds]
   country: Czech Republic
-  regions:
-  - Praha
+  regions: [Praha]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
 - formation: Macy
   group: Plattin
-  members:
-  - Zell
+  members: [Zell]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Turinian
   occurrences: 1
-  ma:
-  - 453.8
-  - 457.3
+  ma: [453.8, 457.3]
+  id: macy-united-states
 - formation: Winnipeg
   group: ''
-  members:
-  - South Piney
+  members: [South Piney]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Mohawkian
   occurrences: 1
-  ma:
-  - 451.0
-  - 457.3
+  ma: [451.0, 457.3]
+  id: winnipeg-united-states
 - formation: Bulltinden
   group: ''
-  members:
-  - Boulder Conglomerate
+  members: [Boulder Conglomerate]
   country: Svalbard
   regions: []
   interval: Early Ordovician
   occurrences: 1
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: bulltinden-svalbard
 - formation: Domusnovas
   group: ''
-  members:
-  - Punta S'Argiola
+  members: [Punta S'Argiola]
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: domusnovas-italy
 - formation: Green Point
   group: Cow Head
-  members:
-  - St. Pauls
+  members: [St. Pauls]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Dapingian
   occurrences: 1
-  ma:
-  - 469.4
-  - 471.3
+  ma: [469.4, 471.3]
+  id: green-point-canada
 - formation: Portrane Limestone
   group: Duncannon
   members: []
   country: Ireland
-  regions:
-  - Leinster
+  regions: [Leinster]
   interval: Cautleyan
   occurrences: 1
-  ma:
-  - 448.8
-  - 449.2
+  ma: [448.8, 449.2]
+  id: portrane-limestone-ireland
 - formation: Ely Springs
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Cincinnatian–Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 451.0
+  ma: [432.9, 451.0]
+  id: ely-springs-united-states
 - formation: Wolayer Limestone
   group: ''
   members: []
@@ -501,21 +411,17 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: wolayer-limestone-austria
 - formation: Dawson Point
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: dawson-point-canada
 fossil_material:
   holotype: ''
   material: ''

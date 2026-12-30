@@ -26,9 +26,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 55
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rauchkofel-italy
 - formation: Lochkov
   group: ''
   members: []
@@ -36,9 +35,8 @@ formations:
   regions: []
   interval: Pridoli–Lochkovian
   occurrences: 40
-  ma:
-  - 413.02
-  - 422.7
+  ma: [413.02, 422.7]
+  id: lochkov-czech-republic
 - formation: La Valute
   group: ''
   members: []
@@ -46,9 +44,8 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 26
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: la-valute-austria
 - formation: Alticola
   group: ''
   members: []
@@ -56,9 +53,8 @@ formations:
   regions: []
   interval: Pridoli–Early Devonian
   occurrences: 22
-  ma:
-  - 393.47
-  - 422.7
+  ma: [393.47, 422.7]
+  id: alticola-austria
 - formation: La Valute
   group: ''
   members: []
@@ -66,20 +62,17 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 14
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: la-valute-italy
 - formation: Megaerella
   group: ''
   members: []
   country: Italy
-  regions:
-  - Italy/Carnia
+  regions: [Italy/Carnia]
   interval: Pridoli–Lochkovian
   occurrences: 12
-  ma:
-  - 413.02
-  - 422.7
+  ma: [413.02, 422.7]
+  id: megaerella-italy
 - formation: Alticola
   group: ''
   members: []
@@ -87,9 +80,8 @@ formations:
   regions: []
   interval: Pridoli–Lochkovian
   occurrences: 12
-  ma:
-  - 413.02
-  - 422.7
+  ma: [413.02, 422.7]
+  id: alticola-italy
 - formation: Rauchkofel
   group: ''
   members: []
@@ -97,9 +89,8 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 11
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: rauchkofel-austria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -107,9 +98,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 6
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-sample-eol-5-germany
 - formation: Kopanina
   group: ''
   members: []
@@ -117,9 +107,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 4
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: kopanina-czech-republic
 - formation: Pozary
   group: ''
   members: []
@@ -127,9 +116,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 4
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: pozary-czech-republic
 - formation: Nölbling
   group: ''
   members: []
@@ -137,31 +125,26 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: nolbling-italy
 - formation: Sundre
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian–Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id: sundre-sweden
 - formation: Burgsvik
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: burgsvik-sweden
 - formation: Unnamed unit
   group: ''
   members: []
@@ -169,9 +152,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-outcrop-2-sample-m35-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -190,8 +172,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: L. Slavik and P. Carls. 2012. Post-Lau Event (lateLudfordian, Silurian) recovery of conodont faunas of Bohemia. Bulletin
-    of Geosciences 87(4):815-832
+  text: L. Slavik and P. Carls. 2012. Post-Lau Event (lateLudfordian, Silurian) recovery of conodont faunas of Bohemia.
+    Bulletin of Geosciences 87(4):815-832
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Zieglerodina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zieglerodina
@@ -204,6 +186,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

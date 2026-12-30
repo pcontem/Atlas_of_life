@@ -23,59 +23,47 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 3
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: xia-majiagou-china
 - formation: Lianjiashan
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: lianjiashan-china
 - formation: Xia MaJiaGou
   group: ''
   members: []
   country: China
-  regions:
-  - HeNan
+  regions: [HeNan]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: xia-majiagou-china
 - formation: Yingshan
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: China
-  regions:
-  - 'XinJiang, Prov '
+  regions: ['XinJiang, Prov ']
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: yingshan-china
 - formation: Willara
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: willara-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -94,7 +82,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tangshanodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tangshanodus

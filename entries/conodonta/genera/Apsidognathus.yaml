@@ -6,8 +6,8 @@ placement_note: ''
 authority: Walliser 1964
 type_species: ''
 type_species_note: ''
-summary: Conodont with ledged blade elements of the early Silurian to Silurian (Wenlock) of Canada, Estonia, Greenland and
-  other countries, with 2 species listed by PBDB.
+summary: Conodont with ledged blade elements of the early Silurian to Silurian (Wenlock) of Canada, Estonia, Greenland
+  and other countries, with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -36,13 +36,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Cornwallis Island
+  regions: [Cornwallis Island]
   interval: Telychian
   occurrences: 17
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: cape-phillips-canada
 - formation: Velise
   group: ''
   members: []
@@ -50,9 +48,8 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 4
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: velise-estonia
 - formation: Lafayette Bugt
   group: ''
   members: []
@@ -60,144 +57,116 @@ formations:
   regions: []
   interval: Aeronian–Telychian
   occurrences: 3
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: lafayette-bugt-greenland
 - formation: Irondequoit Limestone
   group: ''
-  members:
-  - Rockway
+  members: [Rockway]
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Wenlock
   occurrences: 2
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: irondequoit-limestone-united-states
 - formation: Anse a Pierre-Loiselle
   group: Chaleurs
   members: []
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Niagaran
   occurrences: 2
-  ma:
-  - 422.7
-  - 439.4
+  ma: [422.7, 439.4]
+  id: anse-a-pierre-loiselle-canada
 - formation: Severn River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Aeronian–Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: severn-river-canada
 - formation: Ekwan River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Sheinwoodian–Homerian
   occurrences: 2
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: ekwan-river-canada
 - formation: Laurier
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Llandovery
   occurrences: 2
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: laurier-canada
 - formation: LaPorte City
   group: ''
-  members:
-  - Buck Creek Quarry
+  members: [Buck Creek Quarry]
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Llandovery–Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: laporte-city-united-states
 - formation: Samuelsen
   group: ''
-  members:
-  - Mound Core
+  members: [Mound Core]
   country: Greenland
   regions: []
   interval: Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: samuelsen-greenland
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: unnamed-abbot-river-east-section-are-5-canada
 - formation: Williamson Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: williamson-shale-united-states
 - formation: Gun River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Quebec
+  regions: [Quebec]
   interval: Rhuddanian–Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 443.1
+  ma: [438.6, 443.1]
+  id: gun-river-canada
 - formation: Salamonie
   group: ''
-  members:
-  - Osgood
+  members: [Osgood]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Silurian
   occurrences: 1
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: salamonie-united-states
 - formation: Wulff Land
   group: ''
-  members:
-  - Mound Core
+  members: [Mound Core]
   country: Greenland
   regions: []
   interval: Telychian–Sheinwoodian
   occurrences: 1
-  ma:
-  - 430.6
-  - 438.6
+  ma: [430.6, 438.6]
+  id: wulff-land-greenland
 - formation: Silurian Carbonate 3
   group: ''
   members: []
@@ -205,9 +174,8 @@ formations:
   regions: []
   interval: Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: silurian-carbonate-3-greenland
 - formation: Silurian Carbonate 2
   group: ''
   members: []
@@ -215,9 +183,8 @@ formations:
   regions: []
   interval: Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: silurian-carbonate-2-greenland
 - formation: Kap Morton
   group: ''
   members: []
@@ -225,20 +192,17 @@ formations:
   regions: []
   interval: Homerian
   occurrences: 1
-  ma:
-  - 426.7
-  - 430.6
+  ma: [426.7, 430.6]
+  id: kap-morton-greenland
 - formation: Wych
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: wych-united-kingdom
 - formation: Xiushan
   group: ''
   members: []
@@ -246,42 +210,35 @@ formations:
   regions: []
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: xiushan-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: unnamed-uc3-australia
 - formation: Agidyl
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: agidyl-russia
 - formation: Khaastyrka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Rhuddanian–Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 443.1
+  ma: [438.6, 443.1]
+  id: khaastyrka-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -300,7 +257,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: O. H. Walliser. 1964. Conodonten des Silurs. Abhandlungen des Hessischen Landesamtes für Bodenforschung 41:1-106
+  text: O. H. Walliser. 1964. Conodonten des Silurs. Abhandlungen des Hessischen Landesamtes für Bodenforschung
+    41:1-106
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Apsidognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Apsidognathus

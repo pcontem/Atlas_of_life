@@ -47,40 +47,43 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
-  - Hydra
+  regions: [Crete, Hydra]
   interval: Carboniferous–Triassic
   occurrences: 26
-  ma:
-  - 201.4
-  - 358.86
+  ma: [201.4, 358.86]
+  id:
+  - unnamed-agia-marina-greece
+  - unnamed-kaminia-greece
+  - unnamed-mandraki-greece
+  - unnamed-sfinari-greece
+  - unnamed-voutas-greece
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Khabarovsk Krai
-  - Khabarovsky Krai
-  - Primorskiy Kray
-  - Primorsky Krai
-  - Primorye
+  regions: [Khabarovsk Krai, Khabarovsky Krai, Primorskiy Kray, Primorsky Krai, Primorye]
   interval: Carnian–Norian
   occurrences: 25
-  ma:
-  - 205.7
-  - 237.0
+  ma: [205.7, 237.0]
+  id:
+  - unnamed-central-pit-datolite-mine-dalnegorsk-russia
+  - unnamed-kamennye-vorota-dalnegorsk-russia
+  - unnamed-margarosmilia-melnikovae-beds-near-dalnegorsk-russia
+  - unnamed-partizansky-reef-massif-dalnegorsk-russia
+  - unnamed-river-anyuy-khabarovsk-russia
+  - unnamed-river-gur-khabarovsk-russia
+  - unnamed-river-katen-khabarovsky-russia
+  - unnamed-river-ussuri-along-road-to-koksharovka-russia
+  - unnamed-verkhniy-reef-dalnegorsk-russia
 - formation: Transitional Beds
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Tuvalian–Lacian
   occurrences: 24
-  ma:
-  - 215.38
-  - 233.6
+  ma: [215.38, 233.6]
+  id: transitional-beds-canada
 - formation: Unnamed unit
   group: ''
   members: []
@@ -88,31 +91,26 @@ formations:
   regions: []
   interval: Tuvalian
   occurrences: 10
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: unnamed-sample-28-draxllehen-quarry-germany
 - formation: Pardonet
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Lacian
   occurrences: 8
-  ma:
-  - 215.38
-  - 227.3
+  ma: [215.38, 227.3]
+  id: pardonet-canada
 - formation: Buchenstein
   group: ''
-  members:
-  - Nemesvámos Limestone
+  members: [Nemesvámos Limestone]
   country: Hungary
   regions: []
   interval: Ladinian
   occurrences: 5
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: buchenstein-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -120,9 +118,8 @@ formations:
   regions: []
   interval: Tuvalian
   occurrences: 5
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: unnamed-inuyama-mp-n-e2-japan
 - formation: Kodiang Limestone
   group: ''
   members: []
@@ -130,31 +127,26 @@ formations:
   regions: []
   interval: Ladinian
   occurrences: 4
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: kodiang-limestone-malaysia
 - formation: Zhuganpo
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Longobardian–Tuvalian
   occurrences: 3
-  ma:
-  - 227.3
-  - 239.48
+  ma: [227.3, 239.48]
+  id: zhuganpo-china
 - formation: Luning
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Kaihikuan–Norian
   occurrences: 3
-  ma:
-  - 205.7
-  - 238.0
+  ma: [205.7, 238.0]
+  id: luning-united-states
 - formation: Fekete-hegy Limestone
   group: ''
   members: []
@@ -162,9 +154,8 @@ formations:
   regions: []
   interval: Norian
   occurrences: 2
-  ma:
-  - 205.7
-  - 227.3
+  ma: [205.7, 227.3]
+  id: fekete-hegy-limestone-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -172,31 +163,26 @@ formations:
   regions: []
   interval: Norian
   occurrences: 2
-  ma:
-  - 205.7
-  - 227.3
+  ma: [205.7, 227.3]
+  id: unnamed-grimming-austria
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Tuvalian
   occurrences: 1
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: unnamed-locality-154-healy-a-6-quadrangle-late-carnian-early-norian-united-states
 - formation: Ludington
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Tuvalian
   occurrences: 1
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: ludington-canada
 - formation: Dachstein
   group: ''
   members: []
@@ -204,20 +190,17 @@ formations:
   regions: []
   interval: Carnian–Norian
   occurrences: 1
-  ma:
-  - 205.7
-  - 237.0
+  ma: [205.7, 237.0]
+  id: dachstein-austria
 - formation: Unnamed unit
   group: ''
   members: []
   country: Indonesia
-  regions:
-  - Nusa Tenggara Timur
+  regions: [Nusa Tenggara Timur]
   interval: Tuvalian
   occurrences: 1
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: unnamed-baun-timor-m1-indonesia
 - formation: Hallstätt
   group: ''
   members: []
@@ -225,9 +208,8 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: hallstatt-slovakia
 - formation: Rezi Dolomite
   group: ''
   members: []
@@ -235,9 +217,8 @@ formations:
   regions: []
   interval: Norian
   occurrences: 1
-  ma:
-  - 205.7
-  - 227.3
+  ma: [205.7, 227.3]
+  id: rezi-dolomite-hungary
 fossil_material:
   holotype: ''
   material: ''
@@ -256,9 +237,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'X. Wang, G. H. Bachmann, H. Hagdorn, P. M. Sanders, G. Cuny, X. Chen, C. Wang, L. Chen, L. Cheng, F. Meng, and G.
-    Xu. 2008. The Late Triassic black shales of the Guanling area, Guizhou province, south-west China: a unique marine reptile
-    and pelagic crinoid fossil lagerstätte. Palaeontology 51(1):27-61'
+  text: 'X. Wang, G. H. Bachmann, H. Hagdorn, P. M. Sanders, G. Cuny, X. Chen, C. Wang, L. Chen, L. Cheng, F. Meng,
+    and G. Xu. 2008. The Late Triassic black shales of the Guanling area, Guizhou province, south-west China: a
+    unique marine reptile and pelagic crinoid fossil lagerstätte. Palaeontology 51(1):27-61'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Metapolygnathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Metapolygnathus
@@ -271,6 +252,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

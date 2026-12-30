@@ -21,17 +21,13 @@ species: []
 formations:
 - formation: Kechika
   group: ''
-  members:
-  - Grey Peak
-  - Quentin
+  members: [Grey Peak, Quentin]
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Tremadoc
   occurrences: 5
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: kechika-canada
 - formation: Simeh-Kuh
   group: ''
   members: []
@@ -39,21 +35,17 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: simeh-kuh-iran
 - formation: Tribes Hill
   group: Beekmantown
-  members:
-  - Wolf Hollow
+  members: [Wolf Hollow]
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Tremadocian
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: tribes-hill-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -75,7 +67,8 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Laurentoscandodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Laurentoscandodus

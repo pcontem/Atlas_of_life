@@ -6,8 +6,8 @@ placement_note: ''
 authority: Kozur 1975
 type_species: ''
 type_species_note: ''
-summary: Conodont with stout comb-like elements of the early Permian to late Permian of Russia, Iran, Mexico and other countries,
-  with 2 species listed by PBDB.
+summary: Conodont with stout comb-like elements of the early Permian to late Permian of Russia, Iran, Mexico and
+  other countries, with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -39,43 +39,37 @@ formations:
   regions: []
   interval: Roadian
   occurrences: 6
-  ma:
-  - 266.9
-  - 274.4
+  ma: [266.9, 274.4]
+  id: nemda-russia
 - formation: Baitugan
   group: ''
-  members:
-  - Lingula Shale
-  - Spiny Limestone
+  members: [Lingula Shale, Spiny Limestone]
   country: Russia
   regions: []
   interval: Roadian–Wordian
   occurrences: 4
-  ma:
-  - 264.28
-  - 274.4
+  ma: [264.28, 274.4]
+  id: baitugan-russia
 - formation: Hambast
   group: ''
   members: []
   country: Iran
-  regions:
-  - Abadeh
+  regions: [Abadeh]
   interval: Wuchiapingian–Changhsingian
   occurrences: 3
-  ma:
-  - 251.902
-  - 259.857
+  ma: [251.902, 259.857]
+  id: hambast-iran
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Vereian–Permian
   occurrences: 2
-  ma:
-  - 251.902
-  - 314.8
+  ma: [251.902, 314.8]
+  id:
+  - unnamed-loc-3-20-f16-4j-sierra-santa-teresa-mexico
+  - unnamed-loc-9-js-91-152-sierra-santa-teresa-mexico
 - formation: E-Lert
   group: ''
   members: []
@@ -83,32 +77,26 @@ formations:
   regions: []
   interval: Kungurian–Roadian
   occurrences: 2
-  ma:
-  - 266.9
-  - 283.3
+  ma: [266.9, 283.3]
+  id: e-lert-thailand
 - formation: Prikazan
   group: Kazan
-  members:
-  - Sloistyi Kamen
-  - Yadrenyi Kamen
+  members: [Sloistyi Kamen, Yadrenyi Kamen]
   country: Russia
   regions: []
   interval: Wordian
   occurrences: 2
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: prikazan-russia
 - formation: Verkhnii Uslon
   group: Kazan
-  members:
-  - Podluzhnik
+  members: [Podluzhnik]
   country: Russia
   regions: []
   interval: Wordian
   occurrences: 1
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: verkhnii-uslon-russia
 - formation: Kamyshla
   group: ''
   members: []
@@ -116,9 +104,8 @@ formations:
   regions: []
   interval: Roadian
   occurrences: 1
-  ma:
-  - 266.9
-  - 274.4
+  ma: [266.9, 274.4]
+  id: kamyshla-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -137,8 +124,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: A. V. Zhuravlev. 2005. Conodont associations of the Nemda Formation (Kazanian Stage, Volga-Vyatka area). Regionalnaya
-    geologia i metallogeniya (23):69-73
+  text: A. V. Zhuravlev. 2005. Conodont associations of the Nemda Formation (Kazanian Stage, Volga-Vyatka area).
+    Regionalnaya geologia i metallogeniya (23):69-73
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Stepanovites (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stepanovites

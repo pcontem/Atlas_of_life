@@ -3,7 +3,7 @@ rank: genus
 parent: gondolellidae
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Kozur 1980
 type_species: ''
 type_species_note: ''
 summary: Middle Triassic conodont whose whole feeding apparatus is known from clusters found in China.
@@ -41,14 +41,16 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Hydra
+  regions: [Chios, Hydra]
   interval: Olenekian–Norian
   occurrences: 12
-  ma:
-  - 205.7
-  - 250.8
+  ma: [205.7, 250.8]
+  id:
+  - unnamed-agia-marina-greece
+  - unnamed-agia-triada-greece
+  - unnamed-anavatos-greece
+  - unnamed-rema-armenis-greece
+  - unnamed-zogeika-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -56,20 +58,19 @@ formations:
   regions: []
   interval: Julian–Tuvalian
   occurrences: 9
-  ma:
-  - 227.3
-  - 237.0
+  ma: [227.3, 237.0]
+  id: [unnamed-inuyama-mp-n-e2-japan, unnamed-inuyama-tr4a-oy5-japan]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Primorsky Krai
+  regions: [Primorsky Krai]
   interval: Early Triassic–Anisian
   occurrences: 8
-  ma:
-  - 241.464
-  - 251.902
+  ma: [241.464, 251.902]
+  id:
+  - unnamed-river-rudnaya-at-dalnegorsk-russia
+  - unnamed-river-ussuri-along-road-to-koksharovka-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -77,20 +78,19 @@ formations:
   regions: []
   interval: Anisian
   occurrences: 7
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id:
+  - unnamed-northern-peri-tethys-basin-conodonts-holy-cross-poland
+  - unnamed-northern-peri-tethys-basin-conodonts-upper-silesia-poland
 - formation: Yangliujing
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Pelsonian
   occurrences: 2
-  ma:
-  - 243.43
-  - 244.4
+  ma: [243.43, 244.4]
+  id: yangliujing-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -98,20 +98,17 @@ formations:
   regions: []
   interval: Pelsonian
   occurrences: 2
-  ma:
-  - 243.43
-  - 244.4
+  ma: [243.43, 244.4]
+  id: unnamed-sample-66-zamostie-dubova-slovakia
 - formation: Unnamed unit
   group: ''
-  members:
-  - Crinoiden-kalk
+  members: [Crinoiden-kalk]
   country: Austria
   regions: []
   interval: Pelsonian
   occurrences: 1
-  ma:
-  - 243.43
-  - 244.4
+  ma: [243.43, 244.4]
+  id: unnamed-reutte-tirol-austria
 - formation: Gutenstein
   group: ''
   members: []
@@ -119,9 +116,8 @@ formations:
   regions: []
   interval: Pelsonian
   occurrences: 1
-  ma:
-  - 243.43
-  - 244.4
+  ma: [243.43, 244.4]
+  id: gutenstein-austria
 fossil_material:
   holotype: ''
   material: ''
@@ -140,15 +136,16 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Chen, Yanlong; Scholze, Frank; Richoz, Sylvain; Zhang, Zhifei 2019. Middle Triassic conodont assemblages from the
-    Germanic Basin: implications for multi-element taxonomy and biogeography. Journal of Systematic Palaeontology 17(5): 359–377.
-    doi:10.1080/14772019.2018.1424260'
+  text: 'Chen, Yanlong; Scholze, Frank; Richoz, Sylvain; Zhang, Zhifei 2019. Middle Triassic conodont assemblages
+    from the Germanic Basin: implications for multi-element taxonomy and biogeography. Journal of Systematic Palaeontology
+    17(5): 359–377. doi:10.1080/14772019.2018.1424260'
 - kind: literature
-  text: 'Huang, Jin-Yuan; Martínez-Pérez, Carlos; Hu, Shi-Xue; Donoghue, Philip C.J.; Zhang, Qi-Yue; Zhou, Chang-Yong; Wen,
-    Wen; Benton, Michael J.; Luo, Mao; Yao, Hua-Zhou; Zhang, Ke-Xin 2019. Middle Triassic conodont apparatus architecture
-    revealed by synchrotron X-ray microtomography. Palaeoworld 28(4): 429–440. doi:10.1016/j.palwor.2018.08.003'
+  text: 'Huang, Jin-Yuan; Martínez-Pérez, Carlos; Hu, Shi-Xue; Donoghue, Philip C.J.; Zhang, Qi-Yue; Zhou, Chang-Yong;
+    Wen, Wen; Benton, Michael J.; Luo, Mao; Yao, Hua-Zhou; Zhang, Ke-Xin 2019. Middle Triassic conodont apparatus
+    architecture revealed by synchrotron X-ray microtomography. Palaeoworld 28(4): 429–440. doi:10.1016/j.palwor.2018.08.003'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nicoraella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nicoraella
@@ -161,6 +158,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
-  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

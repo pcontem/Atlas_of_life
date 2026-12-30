@@ -23,24 +23,20 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 38
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: windmill-limestone-united-states
 - formation: Garra Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pragian
   occurrences: 17
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: garra-limestone-australia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -48,43 +44,37 @@ formations:
   regions: []
   interval: Pridoli–Early Devonian
   occurrences: 14
-  ma:
-  - 393.47
-  - 422.7
+  ma: [393.47, 422.7]
+  id:
+  - unnamed-flemersbach-frankenwald-bed-2a-germany
+  - unnamed-sample-eol-5-germany
 - formation: Rabbit Hill Limestone
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 6
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rabbit-hill-limestone-united-states
 - formation: Garra
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: garra-australia
 - formation: Roberts Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: roberts-mountain-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -92,20 +82,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-outcrop-2-sample-m35-russia
 - formation: Camelford Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 422.7
+  ma: [410.62, 422.7]
+  id: camelford-limestone-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -124,7 +111,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Amydrotaxis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amydrotaxis
@@ -135,5 +123,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

@@ -6,8 +6,8 @@ placement_note: ''
 authority: Hirschmann 1959
 type_species: Cornudina latidentata
 type_species_note: The only valid species.
-summary: Gondolellid conodont of the Middle Triassic to Late Triassic of Greece, Hungary and Japan, with one species listed
-  by PBDB.
+summary: Gondolellid conodont of the Middle Triassic to Late Triassic of Greece, Hungary and Japan, with one species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,9 +33,14 @@ formations:
   regions: []
   interval: Anisian–Norian
   occurrences: 9
-  ma:
-  - 205.7
-  - 247.0
+  ma: [205.7, 247.0]
+  id:
+  - unnamed-asklipieion-epidaurus-greece
+  - unnamed-galaxidi-greece
+  - unnamed-mavrovouniprosimistefanion-greece
+  - unnamed-midhea-greece
+  - unnamed-mt-helicon-greece
+  - unnamed-mt-vardoussia-greece
 - formation: Füred
   group: ''
   members: []
@@ -43,9 +48,8 @@ formations:
   regions: []
   interval: Julian
   occurrences: 1
-  ma:
-  - 233.6
-  - 237.0
+  ma: [233.6, 237.0]
+  id: fured-hungary
 - formation: Väszoly
   group: ''
   members: []
@@ -53,9 +57,8 @@ formations:
   regions: []
   interval: Fassanian
   occurrences: 1
-  ma:
-  - 239.48
-  - 241.464
+  ma: [239.48, 241.464]
+  id: vaszoly-hungary
 - formation: Buchenstein
   group: ''
   members: []
@@ -63,20 +66,17 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: buchenstein-hungary
 - formation: Unnamed unit
   group: Kuzu Complex
   members: []
   country: Japan
-  regions:
-  - Tochigi
+  regions: [Tochigi]
   interval: Spathian
   occurrences: 1
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: kuzu-complex-group-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -95,16 +95,16 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'M. R. Orchard. 2005. Multielement conodont apparatuses of Triassic Gondolelloidea.  In M. A. Purnell, P. C. Donoghue
-    (eds.), Conodont biology and phylogeny: interpreting the fossil record 73:73-101'
+  text: 'M. R. Orchard. 2005. Multielement conodont apparatuses of Triassic Gondolelloidea.  In M. A. Purnell, P.
+    C. Donoghue (eds.), Conodont biology and phylogeny: interpreting the fossil record 73:73-101'
 - kind: literature
   text: Wu-Jun Xu, Zuo-Yu Sun, Shuang Liu, Cheng Ye Ji, Hao Lu, Zhao-Liang Ma, FengYan Wu, Shouming Chen 2025. Multielement
-    conodont apparatus (Cornudina) from the Lower Triassic of China, revealed by high-resolution X-ray microtomography. Palaeoworld.
-    doi:10.1016/j.palwor.2025.200964
+    conodont apparatus (Cornudina) from the Lower Triassic of China, revealed by high-resolution X-ray microtomography.
+    Palaeoworld. doi:10.1016/j.palwor.2025.200964
   url: https://doi.org/10.1016/j.palwor.2025.200964
 - kind: literature
-  text: Ali Murat Kılıç, Pablo Plasencia, Fuat Önder 2018. Debate on skeletal elements of the triassic conodont cornudina
-    hirschmann. Acta Geologica Polonica.
+  text: Ali Murat Kılıç, Pablo Plasencia, Fuat Önder 2018. Debate on skeletal elements of the triassic conodont
+    cornudina hirschmann. Acta Geologica Polonica.
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cornudina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cornudina

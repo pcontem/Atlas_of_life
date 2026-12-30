@@ -6,8 +6,8 @@ placement_note: ''
 authority: Sannemann 1955
 type_species: ''
 type_species_note: ''
-summary: Conodont related to Palmatolepis of the Middle Devonian to Late Devonian of the Czech Republic, China, Austria and
-  other countries.
+summary: Conodont related to Palmatolepis of the Middle Devonian to Late Devonian of the Czech Republic, China,
+  Austria and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -24,24 +24,20 @@ formations:
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Frasnian–Early Famennian
   occurrences: 2
-  ma:
-  - 368.5
-  - 382.31
+  ma: [368.5, 382.31]
+  id: vilemovice-limestone-czech-republic
 - formation: Wuzhishan
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Middle Famennian–Late Famennian
   occurrences: 2
-  ma:
-  - 358.86
-  - 368.5
+  ma: [358.86, 368.5]
+  id: wuzhishan-china
 - formation: Valentin
   group: ''
   members: []
@@ -49,42 +45,35 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: valentin-austria
 - formation: Daihua
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Late Famennian
   occurrences: 2
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: daihua-china
 - formation: Toc Tat
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Vietnam
   regions: []
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: toc-tat-vietnam
 - formation: Yonghsien
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: yonghsien-china
 fossil_material:
   holotype: ''
   material: ''
@@ -103,8 +92,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: T. J. Suttner, E. Kido, and A. W. W. Suttner. 2017. Icriodus marieae, a new icriodontid conodont species from the
-    Middle Devonian. Palaeontologische Zeitschrift 91:137-144
+  text: T. J. Suttner, E. Kido, and A. W. W. Suttner. 2017. Icriodus marieae, a new icriodontid conodont species
+    from the Middle Devonian. Palaeontologische Zeitschrift 91:137-144
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tripodellus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tripodellus

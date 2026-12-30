@@ -6,8 +6,8 @@ placement_note: ''
 authority: Weddige 1977
 type_species: ''
 type_species_note: ''
-summary: Conodont with blade-like elements of the Middle Devonian of Spain, Morocco, Germany and other countries, with 6 species
-  listed by PBDB.
+summary: Conodont with blade-like elements of the Middle Devonian of Spain, Morocco, Germany and other countries,
+  with 6 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -63,9 +63,8 @@ formations:
   regions: []
   interval: Eifelian–Givetian
   occurrences: 33
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: comabella-spain
 - formation: Unnamed unit
   group: ''
   members: []
@@ -73,32 +72,33 @@ formations:
   regions: []
   interval: Eifelian–Givetian
   occurrences: 21
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id:
+  - unnamed-eifelian-at-jebel-ouaoufilal-west-s-tafilalt-morocco
+  - unnamed-jbel-amelane-1-top-morocco
+  - unnamed-quidane-chebbi-3a-b-morocco
+  - unnamed-tiguisselt-10d-morocco
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Arnsberg
-  - Hessen
+  regions: [Arnsberg, Hessen]
   interval: Givetian
   occurrences: 19
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id:
+  - unnamed-blauer-bruch-15-germany
+  - unnamed-burgberg-5-germany
+  - unnamed-syring-11b-germany
 - formation: Denay Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Eifelian
   occurrences: 12
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: denay-limestone-united-states
 - formation: Valentin
   group: ''
   members: []
@@ -106,9 +106,8 @@ formations:
   regions: []
   interval: Eifelian–Givetian
   occurrences: 11
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: valentin-austria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -116,9 +115,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 8
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: [unnamed-col-de-tribes-s-43-france, unnamed-pic-de-vissou-26e-france]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -126,9 +124,10 @@ formations:
   regions: []
   interval: Eifelian–Givetian
   occurrences: 4
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id:
+  - unnamed-fs-nr-11-12-beds-marhouma-km-30-section-sw-algeria-algeria
+  - unnamed-fs-nr-20-beds-marhouma-km-30-section-sw-algeria-algeria
 - formation: Japhet
   group: ''
   members: []
@@ -136,9 +135,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 4
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: japhet-france
 - formation: B
   group: ''
   members: []
@@ -146,9 +144,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 4
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: b-morocco
 - formation: Junkerberg
   group: ''
   members: []
@@ -156,42 +153,35 @@ formations:
   regions: []
   interval: Late Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 390.5
+  ma: [387.95, 390.5]
+  id: junkerberg-germany
 - formation: Lockup Well limestone
   group: Broken River
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: lockup-well-limestone-australia
 - formation: Jessey Springs Limestone
   group: 'Broken River '
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: jessey-springs-limestone-australia
 - formation: Delay limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: delay-limestone-united-states
 - formation: Rahal Shale
   group: ''
   members: []
@@ -199,21 +189,17 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: rahal-shale-morocco
 - formation: Hare Indian
   group: ''
-  members:
-  - Bluefish
+  members: [Bluefish]
   country: Canada
-  regions:
-  - Yukon
+  regions: [Yukon]
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: hare-indian-canada
 - formation: Ahbach
   group: ''
   members: []
@@ -221,76 +207,62 @@ formations:
   regions: []
   interval: Late Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 390.5
+  ma: [387.95, 390.5]
+  id: ahbach-germany
 - formation: Coils Creek Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: coils-creek-limestone-united-states
 - formation: Wadleigh Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: wadleigh-limestone-united-states
 - formation: Chotec
   group: ''
-  members:
-  - Chotec Limestone
+  members: [Chotec Limestone]
   country: Czech Republic
-  regions:
-  - Barrandia
+  regions: [Barrandia]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: chotec-czech-republic
 - formation: Moyuela
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
+  regions: [Aragon]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: moyuela-spain
 - formation: Jemelle
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: jemelle-belgium
 - formation: Mechra Ben Abbou
   group: ''
-  members:
-  - 'Bouchhada '
+  members: ['Bouchhada ']
   country: Morocco
   regions: []
   interval: Eifelian–Middle Givetian
   occurrences: 1
-  ma:
-  - 383.4
-  - 393.47
+  ma: [383.4, 393.47]
+  id: mechra-ben-abbou-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -309,7 +281,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tortodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tortodus

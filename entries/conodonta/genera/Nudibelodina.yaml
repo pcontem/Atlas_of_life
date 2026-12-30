@@ -6,8 +6,8 @@ placement_note: ''
 authority: Jeppsson 1997
 type_species: Nudibelodina sensitiva
 type_species_note: The only valid species.
-summary: Conodont with grooved cone-like elements of the early Silurian of Estonia, Sweden and the United States, with one
-  species listed by PBDB.
+summary: Conodont with grooved cone-like elements of the early Silurian of Estonia, Sweden and the United States,
+  with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,32 +33,26 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 4
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: velise-estonia
 - formation: Lower Visby
   group: Visby
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: lower-visby-sweden
 - formation: Laketown Dolomite
   group: ''
-  members:
-  - Jack Valley
+  members: [Jack Valley]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: laketown-dolomite-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -68,8 +62,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: 'L. Jeppsson. 1997. A new latest Telychian, Sheinwoodian and Early Homerian (Early Silurian) Standard Conodont Zonation.
-    Transactions of the Royal Society of Edinburgh: Earth Sciences 88(2):91-114'
+  text: 'L. Jeppsson. 1997. A new latest Telychian, Sheinwoodian and Early Homerian (Early Silurian) Standard Conodont
+    Zonation. Transactions of the Royal Society of Edinburgh: Earth Sciences 88(2):91-114'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nudibelodina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nudibelodina

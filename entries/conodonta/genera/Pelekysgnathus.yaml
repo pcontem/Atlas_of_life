@@ -35,69 +35,62 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Eifelian
   occurrences: 67
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: denay-limestone-united-states
 - formation: Roberts Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Silurian–Pridoli
   occurrences: 30
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: roberts-mountain-united-states
 - formation: Sheffield-Maple Mill
   group: ''
   members: []
   country: United States
-  regions:
-  - Iowa
-  - Nebraska
+  regions: [Iowa, Nebraska]
   interval: Early Famennian–Famennian
   occurrences: 20
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: sheffield-maple-mill-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Udine
+  regions: [Udine]
   interval: Late Frasnian–Famennian
   occurrences: 13
-  ma:
-  - 358.86
-  - 375.2
+  ma: [358.86, 375.2]
+  id:
+  - unnamed-pramosio-a-section-pra0-sample-italy
+  - unnamed-pramosio-a-section-pra12-sample-italy
+  - unnamed-pramosio-a-section-pra29-sample-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions:
-  - Carinthia
+  regions: [Carinthia]
   interval: Late Frasnian–Famennian
   occurrences: 7
-  ma:
-  - 358.86
-  - 375.2
+  ma: [358.86, 375.2]
+  id:
+  - unnamed-pramosio-a-section-pra0-sample-italy
+  - unnamed-pramosio-a-section-pra12-sample-italy
+  - unnamed-pramosio-a-section-pra29-sample-italy
 - formation: Camelford
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli
   occurrences: 6
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: camelford-australia
 - formation: Lochkov
   group: ''
   members: []
@@ -105,20 +98,17 @@ formations:
   regions: []
   interval: Pridoli–Lochkovian
   occurrences: 6
-  ma:
-  - 413.02
-  - 422.7
+  ma: [413.02, 422.7]
+  id: lochkov-czech-republic
 - formation: Coils Creek Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Eifelian
   occurrences: 4
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: coils-creek-limestone-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -126,9 +116,11 @@ formations:
   regions: []
   interval: Famennian
   occurrences: 4
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id:
+  - unnamed-locality-zs-7-debnik-anticline-cracow-region-poland
+  - unnamed-plucki-beds-5-9-poland
+  - unnamed-trench-b-1-debnik-anticline-cracow-region-poland
 - formation: Hohe Warte
   group: ''
   members: []
@@ -136,45 +128,35 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 4
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: hohe-warte-austria
 - formation: Unnamed unit
   group: ''
-  members:
-  - Dvorce-Prokop Limestone
-  - Reporyje Limestone
-  - Slivenec
+  members: [Dvorce-Prokop Limestone, Reporyje Limestone, Slivenec]
   country: Czech Republic
-  regions:
-  - Prague
+  regions: [Prague]
   interval: Pragian
   occurrences: 3
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: unnamed-dvorce-prokop-limestone-of-the-pragian-czech-republic
 - formation: Kwataboahegan
   group: ''
   members: []
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Eifelian
   occurrences: 3
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: kwataboahegan-canada
 - formation: Karheen
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Pragian
   occurrences: 2
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: karheen-united-states
 - formation: Findenig
   group: ''
   members: []
@@ -182,108 +164,89 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 2
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: findenig-austria
 - formation: Parting Formation
   group: Chaffee Group
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Late Famennian
   occurrences: 2
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: parting-united-states
 - formation: Evtropina
   group: ''
   members: []
   country: Russia
-  regions:
-  - Northern Urals
+  regions: [Northern Urals]
   interval: Early Famennian
   occurrences: 1
-  ma:
-  - 368.5
-  - 372.15
+  ma: [368.5, 372.15]
+  id: evtropina-russia
 - formation: Luesma
   group: ''
-  members:
-  - d1c
+  members: [d1c]
   country: Spain
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: luesma-spain
 - formation: Coumiac
   group: ''
   members: []
   country: France
-  regions:
-  - Alsace
+  regions: [Alsace]
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: coumiac-france
 - formation: Lebanza
   group: Pineda
   members: []
   country: Spain
-  regions:
-  - Palencia
+  regions: [Palencia]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lebanza-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Early Famennian
   occurrences: 1
-  ma:
-  - 368.5
-  - 372.15
+  ma: [368.5, 372.15]
+  id: unnamed-qidong-section-lower-part-qidong-county-hunan-china
 - formation: Pyatipaltsevskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: pyatipaltsevskaya-russia
 - formation: Sinelnikov
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: sinelnikov-russia
 - formation: Plavsk
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Russia
   regions: []
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: plavsk-russia
 - formation: Rauchkofel
   group: ''
   members: []
@@ -291,9 +254,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: rauchkofel-austria
 - formation: Safsaf
   group: ''
   members: []
@@ -301,9 +263,8 @@ formations:
   regions: []
   interval: Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: safsaf-morocco
 - formation: Unnamed unit
   group: ''
   members: []
@@ -311,9 +272,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-outcrop-2-sample-m35-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -321,54 +281,44 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: unnamed-falcona-alta-coral-stromatoporoid-boundstone-micofacies-spain
 - formation: Mechra Ben Abbou
   group: ''
-  members:
-  - 'Bouchhada '
+  members: ['Bouchhada ']
   country: Morocco
   regions: []
   interval: Eifelian–Middle Givetian
   occurrences: 1
-  ma:
-  - 383.4
-  - 393.47
+  ma: [383.4, 393.47]
+  id: mechra-ben-abbou-morocco
 - formation: Dyer Dolomite
   group: Chaffee Group
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: dyer-dolomite-united-states
 - formation: Pinyon Peak Limestone
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: pinyon-peak-limestone-united-states
 - formation: Sette-Daban
   group: Nelyudimaya
   members: []
   country: Russia
-  regions:
-  - Sakha Republic
+  regions: [Sakha Republic]
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: sette-daban-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -387,7 +337,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pelekysgnathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pelekysgnathus
@@ -397,6 +348,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

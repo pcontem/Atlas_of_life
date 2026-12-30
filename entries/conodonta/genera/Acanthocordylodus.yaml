@@ -47,13 +47,11 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Sandbian–Katian
   occurrences: 15
-  ma:
-  - 445.2
-  - 458.2
+  ma: [445.2, 458.2]
+  id: dzerom-russia
 - formation: Dzherome
   group: ''
   members: []
@@ -61,42 +59,35 @@ formations:
   regions: []
   interval: Sandbian–Katian
   occurrences: 3
-  ma:
-  - 445.2
-  - 458.2
+  ma: [445.2, 458.2]
+  id: dzherome-russia
 - formation: Mangazea
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Caradoc
   occurrences: 1
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: mangazea-russia
 - formation: Dolbor
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Katian
   occurrences: 1
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: dolbor-russia
 - formation: Nirunda
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Pusgillian
   occurrences: 1
-  ma:
-  - 449.2
-  - 449.5
+  ma: [449.2, 449.5]
+  id: nirunda-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -115,7 +106,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Acanthocordylodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acanthocordylodus

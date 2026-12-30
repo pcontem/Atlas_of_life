@@ -44,9 +44,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 33
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lochkov-czech-republic
 - formation: La Valute
   group: ''
   members: []
@@ -54,9 +53,8 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 19
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: la-valute-austria
 - formation: Rauchkofel
   group: ''
   members: []
@@ -64,9 +62,8 @@ formations:
   regions: []
   interval: Lochkovian–Early Devonian
   occurrences: 14
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: rauchkofel-austria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -74,9 +71,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 13
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-outcrop-2-sample-m35-russia
 - formation: La Valute
   group: ''
   members: []
@@ -84,9 +80,8 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 6
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: la-valute-italy
 - formation: Rauchkofel
   group: ''
   members: []
@@ -94,20 +89,17 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rauchkofel-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-wcam-sample-193-3-australia
 - formation: Nölbling
   group: ''
   members: []
@@ -115,9 +107,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: nolbling-italy
 fossil_material:
   holotype: ''
   material: ''
@@ -136,9 +127,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: T. J. Suttner. 2007. Conodont Stratigraphy, Facies-Related Distribution Patterns and Stable Isotopes (Carbon and Oxygen)of
-    the Uppermost Silurian to Lower Devonian Seewarte Section(Carnic Alps, Carinthia, Austria). Abhandlungen der Geologischen
-    Bundesanstalt (59):1-111
+  text: T. J. Suttner. 2007. Conodont Stratigraphy, Facies-Related Distribution Patterns and Stable Isotopes (Carbon
+    and Oxygen)of the Uppermost Silurian to Lower Devonian Seewarte Section(Carnic Alps, Carinthia, Austria). Abhandlungen
+    der Geologischen Bundesanstalt (59):1-111
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lanea (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lanea
@@ -151,6 +142,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

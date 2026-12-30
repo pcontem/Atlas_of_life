@@ -32,20 +32,17 @@ formations:
   regions: []
   interval: Kungurian–Roadian
   occurrences: 3
-  ma:
-  - 266.9
-  - 283.3
+  ma: [266.9, 283.3]
+  id: e-lert-thailand
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Permian
   occurrences: 1
-  ma:
-  - 251.902
-  - 298.9
+  ma: [251.902, 298.9]
+  id: unnamed-loc-3-20-f16-4j-sierra-santa-teresa-mexico
 - formation: Unnamed unit
   group: ''
   members: []
@@ -53,9 +50,8 @@ formations:
   regions: []
   interval: Wordian
   occurrences: 1
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: unnamed-rupe-del-passo-di-burgio-sosio-valley-italy
 fossil_material:
   holotype: ''
   material: ''
@@ -74,8 +70,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: C. Burrett. 2015. Conodonts, in Conodonts, radiolarians and ostracodes in the Permian E-Lert Formation, Loei Fold
-    Belt, Indochina Terrane, Thailand. Geological Magazine 152:106-142
+  text: C. Burrett. 2015. Conodonts, in Conodonts, radiolarians and ostracodes in the Permian E-Lert Formation,
+    Loei Fold Belt, Indochina Terrane, Thailand. Geological Magazine 152:106-142
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Mesogondolella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesogondolella
@@ -88,6 +84,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

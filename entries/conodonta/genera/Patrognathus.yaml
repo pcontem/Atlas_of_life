@@ -3,7 +3,7 @@ rank: genus
 parent: cavusgnathidae
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Rhodes, Austin and Druce 1969
 type_species: ''
 type_species_note: ''
 summary: Early Carboniferous conodont of shallow seas that names several zones in Britain.
@@ -21,40 +21,31 @@ species: []
 formations:
 - formation: Edzhid
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Russia
-  regions:
-  - Komi
+  regions: [Komi]
   interval: Tournaisian
   occurrences: 2
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: edzhid-russia
 - formation: Hodder Mudstone
   group: ''
-  members:
-  - Rain Gill Limestone
+  members: [Rain Gill Limestone]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Arundian
   occurrences: 1
-  ma:
-  - 339.9
-  - 346.7
+  ma: [339.9, 346.7]
+  id: hodder-mudstone-united-kingdom
 - formation: Gilmore City Limestone
   group: ''
-  members:
-  - Humboldt
+  members: [Humboldt]
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Osagean
   occurrences: 1
-  ma:
-  - 342.9
-  - 351.9
+  ma: [342.9, 351.9]
+  id: gilmore-city-limestone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -73,7 +64,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Patrognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Patrognathus
@@ -86,6 +78,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

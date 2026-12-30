@@ -6,7 +6,8 @@ placement_note: ''
 authority: van Wamel 1974
 type_species: ''
 type_species_note: ''
-summary: Conodont with several kinds of elements of the Early Ordovician of Russia, Estonia, Argentina and other countries.
+summary: Conodont with several kinds of elements of the Early Ordovician of Russia, Estonia, Argentina and other
+  countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -21,30 +22,22 @@ species: []
 formations:
 - formation: Leetse
   group: ''
-  members:
-  - Lakity
-  - Mäeküla
+  members: [Lakity, Mäeküla]
   country: Russia
-  regions:
-  - St. Petersburg
+  regions: [St. Petersburg]
   interval: Hunneberg–Billingen
   occurrences: 26
-  ma:
-  - 471.3
-  - 482.9
+  ma: [471.3, 482.9]
+  id: leetse-russia
 - formation: Leetse
   group: ''
-  members:
-  - Joa
-  - Maëkula
+  members: [Joa, Maëkula]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Hunneberg–Billingen
   occurrences: 3
-  ma:
-  - 471.3
-  - 482.9
+  ma: [471.3, 482.9]
+  id: leetse-estonia
 - formation: San Juan
   group: ''
   members: []
@@ -52,20 +45,17 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Kechika
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 1
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: kechika-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -84,7 +74,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Oelandodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oelandodus

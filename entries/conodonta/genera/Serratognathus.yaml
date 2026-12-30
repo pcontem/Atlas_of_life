@@ -6,8 +6,8 @@ placement_note: ''
 authority: ''
 type_species: Serratognathus diversus
 type_species_note: The only valid species.
-summary: Conodont with simple cone-like elements of the Early Ordovician to Middle Ordovician of China, Australia and Malaysia,
-  with one species listed by PBDB.
+summary: Conodont with simple cone-like elements of the Early Ordovician to Middle Ordovician of China, Australia
+  and Malaysia, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,82 +30,65 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
-  - JiangSu
-  - Sichuan
+  regions: [Hubei, JiangSu, Sichuan]
   interval: Arenig
   occurrences: 24
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
 - formation: Fengxiang
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: fengxiang-china
 - formation: Hunghuayuan
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadocian–Floian
   occurrences: 2
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: hunghuayuan-china
 - formation: Lianjiashan
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: lianjiashan-china
 - formation: Emanuel
   group: ''
   members: []
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Bendigonian
   occurrences: 1
-  ma:
-  - 473.1
-  - 474.9
+  ma: [473.1, 474.9]
+  id: emanuel-australia
 - formation: Madaoyu
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: madaoyu-china
 - formation: Kaki Bukit
   group: ''
   members: []
   country: Malaysia
-  regions:
-  - Perlis
+  regions: [Perlis]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: kaki-bukit-malaysia
 fossil_material:
   holotype: ''
   material: ''
@@ -115,7 +98,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Serratognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Serratognathus

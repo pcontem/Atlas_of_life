@@ -6,8 +6,8 @@ placement_note: ''
 authority: Branson and Mehl 1943
 type_species: ''
 type_species_note: ''
-summary: Conodont of warm shallow seas of the Early Ordovician to Late Ordovician of the United States, Argentina, China and
-  other countries.
+summary: Conodont of warm shallow seas of the Early Ordovician to Late Ordovician of the United States, Argentina,
+  China and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -22,16 +22,13 @@ species: []
 formations:
 - formation: Bromide
   group: ''
-  members:
-  - Mountain Lake
+  members: [Mountain Lake]
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Blackriveran
   occurrences: 2
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: bromide-united-states
 - formation: San Juan
   group: ''
   members: []
@@ -39,65 +36,53 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Shan Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shan-majiagou-china
 - formation: Iltyk
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Dapingian
   occurrences: 1
-  ma:
-  - 469.4
-  - 471.3
+  ma: [469.4, 471.3]
+  id: iltyk-russia
 - formation: Mangazea
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Caradoc
   occurrences: 1
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: mangazea-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Whiterockian
   occurrences: 1
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: unnamed-section-3-gc-99-6-canada
 - formation: Antelope Valley
   group: Pogonip
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Whiterockian
   occurrences: 1
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -116,7 +101,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Leptochirognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leptochirognathus

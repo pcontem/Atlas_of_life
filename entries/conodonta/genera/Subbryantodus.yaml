@@ -6,7 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: ''
 type_species: ''
 type_species_note: ''
-summary: Conodont of uncertain order of the Early Carboniferous to Late Carboniferous of China, the United States and Malaysia.
+summary: Conodont of uncertain order of the Early Carboniferous to Late Carboniferous of China, the United States
+  and Malaysia.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -23,35 +24,29 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Carboniferous
   occurrences: 2
-  ma:
-  - 298.9
-  - 358.86
+  ma: [298.9, 358.86]
+  id: doulingshan-china
 - formation: Burlington
   group: ''
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Mississippian
   occurrences: 1
-  ma:
-  - 323.4
-  - 358.86
+  ma: [323.4, 358.86]
+  id: burlington-united-states
 - formation: Panching limestone
   group: Kuantan
   members: []
   country: Malaysia
-  regions:
-  - Pahang
+  regions: [Pahang]
   interval: Namurian
   occurrences: 1
-  ma:
-  - 318.7
-  - 330.3
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
 fossil_material:
   holotype: ''
   material: ''
@@ -70,7 +65,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Subbryantodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Subbryantodus
@@ -82,5 +78,6 @@ curation:
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
   - Named as a form genus for one kind of element; it may belong to the apparatus of another genus.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

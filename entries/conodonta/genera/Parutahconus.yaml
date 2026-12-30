@@ -21,16 +21,13 @@ species: []
 formations:
 - formation: Green Point
   group: Cow Head
-  members:
-  - Martin Point
+  members: [Martin Point]
   country: Canada
-  regions:
-  - Newfoundland and Labrador
+  regions: [Newfoundland and Labrador]
   interval: Trempealeauan
   occurrences: 1
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: green-point-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -40,7 +37,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Parutahconus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parutahconus

@@ -6,8 +6,8 @@ placement_note: ''
 authority: Ulrich and Bassler 1926
 type_species: Synprioniodina bicurvata
 type_species_note: The only valid species.
-summary: Conodont of the family Balognathidae of the early Silurian to Late Carboniferous of the United States, Western Sahara,
-  Malaysia and other countries.
+summary: Conodont of the family Balognathidae of the early Silurian to Late Carboniferous of the United States,
+  Western Sahara, Malaysia and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,14 +30,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
-  - Ohio
+  regions: [Kentucky, Ohio]
   interval: Llandovery
   occurrences: 5
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: esill-shale-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -45,34 +42,29 @@ formations:
   regions: []
   interval: Ludfordian–Pridoli
   occurrences: 4
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id:
+  - unnamed-shh-20-atuila-western-sahara
+  - unnamed-shh-24-uad-jneig-ramla-western-sahara
+  - unnamed-shh-60-uad-el-feida-western-sahara
 - formation: Panching limestone
   group: Kuantan
   members: []
   country: Malaysia
-  regions:
-  - Pahang
+  regions: [Pahang]
   interval: Namurian
   occurrences: 4
-  ma:
-  - 318.7
-  - 330.3
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
 - formation: Lochkov
   group: ''
-  members:
-  - Kotys Limestone
-  - Radotin
-  - Radotin Limestone
+  members: [Kotys Limestone, Radotin, Radotin Limestone]
   country: Czech Republic
-  regions:
-  - Prague
+  regions: [Prague]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lochkov-czech-republic
 - formation: Unnamed unit
   group: des Rich
   members: []
@@ -80,9 +72,8 @@ formations:
   regions: []
   interval: Pridoli–Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 422.7
+  ma: [413.02, 422.7]
+  id: [des-rich-group-morocco, unnamed-fauna-of-level-1-anti-atlas-morocco]
 - formation: Kess Kess
   group: ''
   members: []
@@ -90,77 +81,65 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: kess-kess-morocco
 - formation: Brassfield
   group: ''
-  members:
-  - Lee Creek
+  members: [Lee Creek]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Llandovery
   occurrences: 3
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: brassfield-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
+  regions: [Chios]
   interval: Silurian–Middle Triassic
   occurrences: 3
-  ma:
-  - 237.0
-  - 443.1
+  ma: [237.0, 443.1]
+  id:
+  - unnamed-agia-anna-greece
+  - unnamed-katavasi-greece
+  - unnamed-kipouries-greece
 - formation: Big Stone Gap Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Hastarian–Kinderhookian
   occurrences: 2
-  ma:
-  - 351.9
-  - 358.86
+  ma: [351.9, 358.86]
+  id: big-stone-gap-shale-united-states
 - formation: Road River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Yukon
+  regions: [Yukon]
   interval: Ludlow
   occurrences: 2
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: road-river-canada
 - formation: Ertang
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Late Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: ertang-china
 - formation: Wuzhishan
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Middle Famennian
   occurrences: 1
-  ma:
-  - 365.2
-  - 368.5
+  ma: [365.2, 368.5]
+  id: wuzhishan-china
 - formation: Pozary
   group: ''
   members: []
@@ -168,9 +147,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: pozary-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -178,20 +156,17 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-pure-limestone-facies-pridolian-barrandian-s-d-boundary-section-czech-republic
 - formation: Klenova
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Russia
   regions: []
   interval: Sheinwoodian
   occurrences: 1
-  ma:
-  - 430.6
-  - 432.9
+  ma: [430.6, 432.9]
+  id: klenova-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -199,9 +174,8 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: unnamed-atrypa-xystostrophia-community-padaukpin-burma-myanmar
 - formation: Unnamed unit
   group: ''
   members: []
@@ -209,20 +183,17 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: unnamed-coglians-north-section-hercynella-zone-central-carnic-alps-italy
 - formation: Murray Island
   group: ''
   members: []
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: murray-island-canada
 - formation: Ban Cai
   group: ''
   members: []
@@ -230,9 +201,8 @@ formations:
   regions: []
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: ban-cai-vietnam
 - formation: Xom Nha
   group: ''
   members: []
@@ -240,42 +210,35 @@ formations:
   regions: []
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: xom-nha-vietnam
 - formation: Antelope Valley
   group: Pogonip
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Whiterockian
   occurrences: 1
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
 - formation: Unnamed unit
   group: Cherokee
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Moscovian
   occurrences: 1
-  ma:
-  - 307.0
-  - 315.2
+  ma: [307.0, 315.2]
+  id: cherokee-group-united-states
 - formation: Névremont
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: nevremont-belgium
 - formation: Jaani
   group: ''
   members: []
@@ -283,32 +246,26 @@ formations:
   regions: []
   interval: Sheinwoodian
   occurrences: 1
-  ma:
-  - 430.6
-  - 432.9
+  ma: [430.6, 432.9]
+  id: jaani-estonia
 - formation: Salamonie
   group: ''
-  members:
-  - Osgood
+  members: [Osgood]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Silurian
   occurrences: 1
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: salamonie-united-states
 - formation: Bainbridge
   group: ''
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: bainbridge-united-states
 - formation: Upper Setul Limestone
   group: ''
   members: []
@@ -316,43 +273,35 @@ formations:
   regions: []
   interval: Silurian
   occurrences: 1
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: upper-setul-limestone-malaysia
 - formation: Wild Cow
   group: ''
-  members:
-  - Pine Shadow
+  members: [Pine Shadow]
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Pennsylvanian
   occurrences: 1
-  ma:
-  - 298.9
-  - 323.4
+  ma: [298.9, 323.4]
+  id: wild-cow-united-states
 - formation: Hidden Valley Dolomite
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: hidden-valley-dolomite-united-states
 - formation: Minturn
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Desmoinesian
   occurrences: 1
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: minturn-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -371,8 +320,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: F. H. Gunnell. 1933. Conodonts and fish remains from the Cherokee, Kansas City, and Wabaunsee Groups of Missouri and
-    Kansas. Journal of Paleontology 7(3):261-297
+  text: F. H. Gunnell. 1933. Conodonts and fish remains from the Cherokee, Kansas City, and Wabaunsee Groups of
+    Missouri and Kansas. Journal of Paleontology 7(3):261-297
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Synprioniodina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Synprioniodina

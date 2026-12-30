@@ -21,39 +21,31 @@ species: []
 formations:
 - formation: Dawan
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Hubei
-  - JiangSu
+  regions: [Hubei, JiangSu]
   interval: Dawan
   occurrences: 5
-  ma:
-  - 466.6
-  - 478.8
+  ma: [466.6, 478.8]
+  id: dawan-china
 - formation: Kechika
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 4
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: kechika-canada
 - formation: Zitai
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Floian
   occurrences: 4
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: zitai-china
 - formation: San Juan
   group: ''
   members: []
@@ -61,9 +53,8 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 3
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Ponon Trehue
   group: ''
   members: []
@@ -71,136 +62,107 @@ formations:
   regions: []
   interval: Tulean–Dapingian
   occurrences: 3
-  ma:
-  - 469.4
-  - 481.7
+  ma: [469.4, 481.7]
+  id: ponon-trehue-argentina
 - formation: Skoki
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 2
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: skoki-canada
 - formation: Leetse
   group: ''
-  members:
-  - Maëkula
+  members: [Maëkula]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Billingen
   occurrences: 2
-  ma:
-  - 471.3
-  - 475.6
+  ma: [471.3, 475.6]
+  id: leetse-estonia
 - formation: Guniutan
   group: ''
   members: []
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: guniutan-china
 - formation: Empozada
   group: ''
-  members:
-  - Rusconi
+  members: [Rusconi]
   country: Argentina
   regions: []
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: empozada-argentina
 - formation: Shan Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: shan-majiagou-china
 - formation: Beauharnois
   group: Beekmantown
-  members:
-  - Ogdensburg
+  members: [Ogdensburg]
   country: Canada
-  regions:
-  - Quebec
+  regions: [Quebec]
   interval: Cassinian
   occurrences: 1
-  ma:
-  - 471.3
-  - 483.4
+  ma: [471.3, 483.4]
+  id: beauharnois-canada
 - formation: Fort Cassin
   group: Beekmantown
-  members:
-  - Sciota
+  members: [Sciota]
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Cassinian
   occurrences: 1
-  ma:
-  - 471.3
-  - 483.4
+  ma: [471.3, 483.4]
+  id: fort-cassin-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: unnamed-district-of-mackenzie-keele-range-canada
 - formation: Fillmore
   group: Pogonip
-  members:
-  - '5'
+  members: ['5']
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Blackhillsian
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.3
+  ma: [471.3, 475.3]
+  id: fillmore-united-states
 - formation: Croisaphuill Fm.
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: croisaphuill-fm-united-kingdom
 - formation: Leetse
   group: ''
-  members:
-  - Päite
+  members: [Päite]
   country: Russia
-  regions:
-  - Ingria
+  regions: [Ingria]
   interval: Billingen
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.6
+  ma: [471.3, 475.6]
+  id: leetse-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -219,7 +181,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Oepikodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oepikodus
@@ -229,6 +192,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

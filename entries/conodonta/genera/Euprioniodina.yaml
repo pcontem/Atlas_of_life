@@ -26,91 +26,71 @@ formations:
   regions: []
   interval: Olenekian–Carnian
   occurrences: 6
-  ma:
-  - 227.3
-  - 250.8
+  ma: [227.3, 250.8]
+  id: unnamed-adhami-greece
 - formation: Tin Mountain
   group: ''
-  members:
-  - t1
-  - t2
-  - t4
+  members: [t1, t2, t4]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Kinderhookian–Osagean
   occurrences: 3
-  ma:
-  - 342.9
-  - 358.86
+  ma: [342.9, 358.86]
+  id: tin-mountain-united-states
 - formation: Sweetland Creek Shale
   group: New Albany
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: sweetland-creek-shale-united-states
 - formation: Cherryvale shale
   group: Kansas City
-  members:
-  - Quivira shale
+  members: [Quivira shale]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 1
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
 - formation: Foraker
   group: Council Grove
-  members:
-  - Americus
+  members: [Americus]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Gzhelian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: foraker-united-states
 - formation: Burlington
   group: ''
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Mississippian
   occurrences: 1
-  ma:
-  - 323.4
-  - 358.86
+  ma: [323.4, 358.86]
+  id: burlington-united-states
 - formation: Leaning Rock
   group: Perdido
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Osagean–Meramecian
   occurrences: 1
-  ma:
-  - 335.4
-  - 351.9
+  ma: [335.4, 351.9]
+  id: leaning-rock-united-states
 - formation: Minturn
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Desmoinesian
   occurrences: 1
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: minturn-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -129,7 +109,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Euprioniodina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Euprioniodina

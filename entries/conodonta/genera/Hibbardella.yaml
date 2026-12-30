@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: Bassler 1925
 type_species: ''
 type_species_note: ''
-summary: Conodont with several kinds of elements of the Late Devonian to Late Triassic of Greece, the United States, Malaysia
-  and other countries.
+summary: Conodont with several kinds of elements of the Late Devonian to Late Triassic of Greece, the United States,
+  Malaysia and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -24,51 +24,46 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Crete
+  regions: [Chios, Crete]
   interval: Induan–Norian
   occurrences: 14
-  ma:
-  - 205.7
-  - 251.902
+  ma: [205.7, 251.902]
+  id:
+  - unnamed-anavatos-greece
+  - unnamed-marathovouno-greece
+  - unnamed-rema-armenis-greece
+  - unnamed-skopi-greece
 - formation: Kinkaid
   group: ''
   members: []
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Chesterian
   occurrences: 10
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: kinkaid-united-states
 - formation: Panching limestone
   group: Kuantan
   members: []
   country: Malaysia
-  regions:
-  - Pahang
+  regions: [Pahang]
   interval: Namurian
   occurrences: 10
-  ma:
-  - 318.7
-  - 330.3
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
 - formation: Unnamed unit
   group: Bluefield
-  members:
-  - Kinkaid
+  members: [Kinkaid]
   country: United States
-  regions:
-  - Illinois
-  - Iowa
-  - Nevada
-  - West Virginia
+  regions: [Illinois, Iowa, Nevada, West Virginia]
   interval: Chesterian–Smithian
   occurrences: 9
-  ma:
-  - 248.6
-  - 335.4
+  ma: [248.6, 335.4]
+  id:
+  - bluefield-group-united-states
+  - unnamed-dinner-springs-canyon-united-states
+  - unnamed-locality-3-unit-a-cave-hill-locality-united-states
+  - unnamed-northwest-of-knoxville-united-states
 - formation: Väszoly
   group: ''
   members: []
@@ -76,9 +71,8 @@ formations:
   regions: []
   interval: Fassanian
   occurrences: 6
-  ma:
-  - 239.48
-  - 241.464
+  ma: [239.48, 241.464]
+  id: vaszoly-hungary
 - formation: Buchenstein
   group: ''
   members: []
@@ -86,9 +80,8 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 6
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: buchenstein-hungary
 - formation: Füred
   group: ''
   members: []
@@ -96,89 +89,71 @@ formations:
   regions: []
   interval: Julian
   occurrences: 5
-  ma:
-  - 233.6
-  - 237.0
+  ma: [233.6, 237.0]
+  id: fured-hungary
 - formation: Daihua
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Late Famennian
   occurrences: 4
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: daihua-china
 - formation: Minturn
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Desmoinesian
   occurrences: 4
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: minturn-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: India
-  regions:
-  - Jammu and Kashmir
+  regions: [Jammu and Kashmir]
   interval: Tournaisian
   occurrences: 3
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: unnamed-carboniferous-indian-conodonts-india
 - formation: Rushville
   group: ''
   members: []
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Osagean
   occurrences: 3
-  ma:
-  - 342.9
-  - 351.9
+  ma: [342.9, 351.9]
+  id: rushville-united-states
 - formation: Tin Mountain
   group: ''
-  members:
-  - t1
-  - t2
-  - t4
+  members: [t1, t2, t4]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Kinderhookian–Osagean
   occurrences: 3
-  ma:
-  - 342.9
-  - 358.86
+  ma: [342.9, 358.86]
+  id: tin-mountain-united-states
 - formation: Glen Dean
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
+  regions: [Kentucky]
   interval: Chesterian
   occurrences: 3
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: glen-dean-united-states
 - formation: Dennis
   group: Kansas City
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 2
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: dennis-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -186,55 +161,44 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: unnamed-estacao-de-cabrela-portugal
 - formation: Bluefield Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 2
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: bluefield-shale-united-states
 - formation: Mauch Chunk
   group: ''
-  members:
-  - Wymps Gap
+  members: [Wymps Gap]
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Brigantian–Pendleian
   occurrences: 1
-  ma:
-  - 326.9
-  - 335.9
+  ma: [326.9, 335.9]
+  id: mauch-chunk-united-states
 - formation: Amsden
   group: ''
-  members:
-  - Moffat Trail
+  members: [Moffat Trail]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Chesterian–Arnsbergian
   occurrences: 1
-  ma:
-  - 323.6
-  - 335.4
+  ma: [323.6, 335.4]
+  id: amsden-united-states
 - formation: Burlington Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: burlington-limestone-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -242,31 +206,26 @@ formations:
   regions: []
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: unnamed-atrypa-xystostrophia-community-padaukpin-burma-myanmar
 - formation: Murray Island
   group: ''
   members: []
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: murray-island-canada
 - formation: Sa'haronim
   group: Ramon
-  members:
-  - Limestone and Gypsum
+  members: [Limestone and Gypsum]
   country: Israel
   regions: []
   interval: Julian
   occurrences: 1
-  ma:
-  - 233.6
-  - 237.0
+  ma: [233.6, 237.0]
+  id: sa-haronim-israel
 - formation: Syas
   group: ''
   members: []
@@ -274,31 +233,26 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: syas-russia
 - formation: Toc Tat
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Vietnam
   regions: []
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: toc-tat-vietnam
 - formation: Esbataottine
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: esbataottine-canada
 - formation: Unnamed unit
   group: ''
   members: []
@@ -306,54 +260,44 @@ formations:
   regions: []
   interval: Oretian
   occurrences: 1
-  ma:
-  - 221.0
-  - 227.5
+  ma: [221.0, 227.5]
+  id: unnamed-au6397-pohangina-valley-new-zealand
 - formation: Tekhten
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Katian–Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 452.8
+  ma: [443.1, 452.8]
+  id: tekhten-russia
 - formation: Burlington
   group: ''
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Mississippian
   occurrences: 1
-  ma:
-  - 323.4
-  - 358.86
+  ma: [323.4, 358.86]
+  id: burlington-united-states
 - formation: Lost Burro
   group: ''
-  members:
-  - Quartz Spring Sandstone
+  members: [Quartz Spring Sandstone]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Late Devonian
   occurrences: 1
-  ma:
-  - 358.86
-  - 382.31
+  ma: [358.86, 382.31]
+  id: lost-burro-united-states
 - formation: Sweetland Creek Shale
   group: New Albany
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: sweetland-creek-shale-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -372,7 +316,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hibbardella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hibbardella

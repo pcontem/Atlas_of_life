@@ -59,62 +59,47 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Katian
   occurrences: 23
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: welling-united-states
 - formation: Zalesie
   group: ''
   members: []
   country: Poland
-  regions:
-  - Sandomierz
+  regions: [Sandomierz]
   interval: Vormsi–Porkuni
   occurrences: 17
-  ma:
-  - 443.1
-  - 449.9
+  ma: [443.1, 449.9]
+  id: zalesie-poland
 - formation: Allen Bay
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ashgill–Wenlock
   occurrences: 11
-  ma:
-  - 426.7
-  - 449.5
+  ma: [426.7, 449.5]
+  id: allen-bay-canada
 - formation: Jonstorp
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Dalarne
+  regions: [Dalarne]
   interval: Pirgu
   occurrences: 10
-  ma:
-  - 445.2
-  - 449.5
+  ma: [445.2, 449.5]
+  id: jonstorp-sweden
 - formation: White Head
   group: ''
-  members:
-  - '1'
-  - '2'
-  - '3'
-  - '4'
+  members: ['1', '2', '3', '4']
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Ashgill–Llandovery
   occurrences: 7
-  ma:
-  - 432.9
-  - 449.5
+  ma: [432.9, 449.5]
+  id: white-head-canada
 - formation: Wolayer
   group: ''
   members: []
@@ -122,65 +107,53 @@ formations:
   regions: []
   interval: Late Ordovician
   occurrences: 6
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: wolayer-austria
 - formation: Robb
   group: Road River
-  members:
-  - Sidenius
+  members: [Sidenius]
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Late Ordovician
   occurrences: 5
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: robb-canada
 - formation: Adze
   group: ''
   members: []
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Kukruse–Haljala
   occurrences: 5
-  ma:
-  - 453.9
-  - 458.0
+  ma: [453.9, 458.0]
+  id: adze-sweden
 - formation: Irene Bay
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Caradoc
   occurrences: 5
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: irene-bay-canada
 - formation: Portrane Limestone
   group: Duncannon
   members: []
   country: Ireland
-  regions:
-  - Leinster
+  regions: [Leinster]
   interval: Cautleyan
   occurrences: 5
-  ma:
-  - 448.8
-  - 449.2
+  ma: [448.8, 449.2]
+  id: portrane-limestone-ireland
 - formation: Pagoda
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Katian
   occurrences: 5
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: pagoda-china
 - formation: Tirekhtyakh
   group: ''
   members: []
@@ -188,125 +161,98 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 4
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: tirekhtyakh-russia
 - formation: Kraluv Dvur
   group: ''
-  members:
-  - Pernik Beds
+  members: [Pernik Beds]
   country: Czech Republic
-  regions:
-  - Praha
+  regions: [Praha]
   interval: Kralodvorian
   occurrences: 4
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
 - formation: Noix Limestone
   group: Edgewood
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Gamachian
   occurrences: 4
-  ma:
-  - 443.1
-  - 445.5
+  ma: [443.1, 445.5]
+  id: noix-limestone-united-states
 - formation: Denley Limestone
   group: Lower Trenton
-  members:
-  - Glendale
-  - Poland
+  members: [Glendale, Poland]
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Shermanian
   occurrences: 3
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: denley-limestone-united-states
 - formation: Baota
   group: ''
-  members:
-  - DaTianBa
+  members: [DaTianBa]
   country: China
-  regions:
-  - Hubei
-  - JiangSu
+  regions: [Hubei, JiangSu]
   interval: Soudleyan–Marshbrookian
   occurrences: 3
-  ma:
-  - 454.0
-  - 458.2
+  ma: [454.0, 458.2]
+  id: baota-china
 - formation: Guniutan
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
-  - JiangSu
+  regions: [Hubei, JiangSu]
   interval: Early Llanvirn–Late Llanvirn
   occurrences: 3
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: guniutan-china
 - formation: Caution Creek
   group: Churchill River
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Richmondian
   occurrences: 3
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: caution-creek-canada
 - formation: Chasm Creek
   group: Churchill River
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Richmondian
   occurrences: 3
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: chasm-creek-canada
 - formation: Montu
   group: ''
   members: []
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Nabala
   occurrences: 3
-  ma:
-  - 449.9
-  - 450.5
+  ma: [449.9, 450.5]
+  id: montu-sweden
 - formation: Schmiedefeld
   group: ''
-  members:
-  - Kalkbank
+  members: [Kalkbank]
   country: Germany
   regions: []
   interval: Hirnantian
   occurrences: 3
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: schmiedefeld-germany
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Cornwallis Island
+  regions: [Cornwallis Island]
   interval: Katian–Hirnantian
   occurrences: 3
-  ma:
-  - 443.1
-  - 452.8
+  ma: [443.1, 452.8]
+  id: cape-phillips-canada
 - formation: Uggwa Limestone
   group: ''
   members: []
@@ -314,125 +260,98 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 3
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: uggwa-limestone-austria
 - formation: Dawan
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Arenig
   occurrences: 2
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: dawan-china
 - formation: Harding
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Caradoc
   occurrences: 2
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: harding-united-states
 - formation: Kirenskii-Kudrinskii
   group: Krivaya Luka
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Late Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: kirenskii-kudrinskii-russia
 - formation: Amarkan
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 2
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: amarkan-russia
 - formation: Vaureal
   group: Jolliet
-  members:
-  - Grindstone
+  members: [Grindstone]
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Richmondian
   occurrences: 2
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: vaureal-canada
 - formation: Ellis Bay
   group: Jolliet
-  members:
-  - '2'
-  - '3'
+  members: ['2', '3']
   country: Canada
-  regions:
-  - Québec
+  regions: [Québec]
   interval: Ashgill
   occurrences: 2
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: ellis-bay-canada
 - formation: Unnamed unit
   group: Matapedia
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
-  - Québec
+  regions: [Northwest Territories, Québec]
   interval: Edenian–Ashgill
   occurrences: 2
-  ma:
-  - 443.1
-  - 451.0
+  ma: [443.1, 451.0]
+  id: [amadjuak-canada, matapedia-group-canada]
 - formation: Red Head Rapids
   group: ''
   members: []
   country: Canada
-  regions:
-  - Manitoba
-  - Northwest Territories
+  regions: [Manitoba, Northwest Territories]
   interval: Richmondian–Gamachian
   occurrences: 2
-  ma:
-  - 443.1
-  - 449.6
+  ma: [443.1, 449.6]
+  id: red-head-rapids-canada
 - formation: Sugar River Limestone
   group: Lower Trenton
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Chatfieldian
   occurrences: 2
-  ma:
-  - 451.0
-  - 453.8
+  ma: [451.0, 453.8]
+  id: sugar-river-limestone-united-states
 - formation: Kuldiga
   group: ''
   members: []
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Porkuni
   occurrences: 2
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: kuldiga-sweden
 - formation: Kaki Bukit
   group: ''
   members: []
@@ -440,32 +359,26 @@ formations:
   regions: []
   interval: Late Ordovician
   occurrences: 2
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: kaki-bukit-malaysia
 - formation: Domusnovas
   group: ''
-  members:
-  - Punta S'Argiola
+  members: [Punta S'Argiola]
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Kralodvorian
   occurrences: 2
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: domusnovas-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
+  regions: [Chios]
   interval: Silurian–Carboniferous
   occurrences: 2
-  ma:
-  - 298.9
-  - 443.1
+  ma: [298.9, 443.1]
+  id: [unnamed-kipouries-greece, unnamed-volisos-greece]
 - formation: Plöcken
   group: ''
   members: []
@@ -473,20 +386,17 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 2
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: plocken-austria
 - formation: Sugar River
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Middle Ordovician
   occurrences: 1
-  ma:
-  - 458.2
-  - 471.3
+  ma: [458.2, 471.3]
+  id: sugar-river-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -494,109 +404,89 @@ formations:
   regions: []
   interval: Early Llanvirn
   occurrences: 1
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: gualcamayo-argentina
 - formation: Empozada
   group: ''
-  members:
-  - Top
+  members: [Top]
   country: Argentina
   regions: []
   interval: Longvillian–Onnian
   occurrences: 1
-  ma:
-  - 449.5
-  - 457.2
+  ma: [449.5, 457.2]
+  id: empozada-argentina
 - formation: Hanson Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Maysvillian–Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 450.2
+  ma: [445.5, 450.2]
+  id: hanson-creek-united-states
 - formation: Vinini
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Maysvillian–Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 450.2
+  ma: [445.5, 450.2]
+  id: vinini-united-states
 - formation: Glenwood, Platteville, Decorah
   group: Galena
   members: []
   country: United States
-  regions:
-  - Minnesota
+  regions: [Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 1
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: glenwood-platteville-decorah-united-states
 - formation: Shan Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: shan-majiagou-china
 - formation: Zagornyi
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: zagornyi-russia
 - formation: Pelmatozoan limestone
   group: ''
   members: []
   country: Spain
-  regions:
-  - Sevilla
+  regions: [Sevilla]
   interval: Kralodvorian–Rawtheyan
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: pelmatozoan-limestone-spain
 - formation: Cystoid Limestone
   group: ''
   members: []
   country: Spain
-  regions:
-  - Zaragoza
+  regions: [Zaragoza]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: cystoid-limestone-spain
 - formation: Boas River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: boas-river-canada
 - formation: Katkoyeh
   group: ''
   members: []
@@ -604,20 +494,17 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: katkoyeh-iran
 - formation: Esbataottine
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: esbataottine-canada
 - formation: Pa Kae
   group: Thung Song
   members: []
@@ -625,9 +512,8 @@ formations:
   regions: []
   interval: Caradoc
   occurrences: 1
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: pa-kae-thailand
 - formation: Loka
   group: ''
   members: []
@@ -635,65 +521,53 @@ formations:
   regions: []
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: loka-sweden
 - formation: Gabian
   group: ''
   members: []
   country: France
-  regions:
-  - Languedoc-Roussillon
+  regions: [Languedoc-Roussillon]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: gabian-france
 - formation: Aberdeen Lake
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: aberdeen-lake-canada
 - formation: Tsagaan Del
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Mongolia
-  regions:
-  - Bayanhongor
+  regions: [Bayanhongor]
   interval: Katian
   occurrences: 1
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: tsagaan-del-mongolia
 - formation: Portage Chute
   group: Bad Cache Rapids
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Chatfieldian–Edenian
   occurrences: 1
-  ma:
-  - 450.2
-  - 453.8
+  ma: [450.2, 453.8]
+  id: portage-chute-canada
 - formation: Whittaker
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Late Ordovician
   occurrences: 1
-  ma:
-  - 443.1
-  - 458.2
+  ma: [443.1, 458.2]
+  id: whittaker-canada
 - formation: Upper Setul Limestone
   group: ''
   members: []
@@ -701,88 +575,71 @@ formations:
   regions: []
   interval: Silurian
   occurrences: 1
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: upper-setul-limestone-malaysia
 - formation: Tudulinna
   group: ''
   members: []
   country: Sweden
-  regions:
-  - southern Gotland
+  regions: [southern Gotland]
   interval: Vormsi
   occurrences: 1
-  ma:
-  - 449.5
-  - 449.9
+  ma: [449.5, 449.9]
+  id: tudulinna-sweden
 - formation: Viivikonna
   group: ''
-  members:
-  - Kiviõli
+  members: [Kiviõli]
   country: Estonia
-  regions:
-  - Kohtla-Nõmme
+  regions: [Kohtla-Nõmme]
   interval: Kukruse
   occurrences: 1
-  ma:
-  - 456.8
-  - 458.0
+  ma: [456.8, 458.0]
+  id: viivikonna-estonia
 - formation: Sularp
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Skania
+  regions: [Skania]
   interval: Kukruse
   occurrences: 1
-  ma:
-  - 456.8
-  - 458.0
+  ma: [456.8, 458.0]
+  id: sularp-sweden
 - formation: Tekhten
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Katian–Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 452.8
+  ma: [443.1, 452.8]
+  id: tekhten-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: unnamed-moyero-river-outcrop-71-krivolukian-o2kv-russia
 - formation: Elnes
   group: ''
-  members:
-  - Engervik
+  members: [Engervik]
   country: Sweden
-  regions:
-  - Jämtland
+  regions: [Jämtland]
   interval: Lasnamagi
   occurrences: 1
-  ma:
-  - 459.7
-  - 461.4
+  ma: [459.7, 461.4]
+  id: elnes-sweden
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Málaga
+  regions: [Málaga]
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: unnamed-ardales-table-2-spain
 - formation: Wolayer Limestone
   group: ''
   members: []
@@ -790,9 +647,8 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: wolayer-limestone-austria
 - formation: Viivikonna
   group: ''
   members: []
@@ -800,9 +656,8 @@ formations:
   regions: []
   interval: Kukruse
   occurrences: 1
-  ma:
-  - 456.8
-  - 458.0
+  ma: [456.8, 458.0]
+  id: viivikonna-russia
 - formation: Kubenskaya
   group: ''
   members: []
@@ -810,43 +665,35 @@ formations:
   regions: []
   interval: Haljala
   occurrences: 1
-  ma:
-  - 453.9
-  - 456.8
+  ma: [453.9, 456.8]
+  id: kubenskaya-russia
 - formation: Pechurkinskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Pskov Oblast
+  regions: [Pskov Oblast]
   interval: Rakvere
   occurrences: 1
-  ma:
-  - 450.5
-  - 451.8
+  ma: [450.5, 451.8]
+  id: pechurkinskaya-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Poland
-  regions:
-  - Masovian
+  regions: [Masovian]
   interval: Keila
   occurrences: 1
-  ma:
-  - 452.8
-  - 453.9
+  ma: [452.8, 453.9]
+  id: unnamed-mochty-smok-zpal-o398-poland
 - formation: Dawson Point
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: dawson-point-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -865,7 +712,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Amorphognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amorphognathus
@@ -878,6 +726,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

@@ -6,8 +6,8 @@ placement_note: ''
 authority: Pander 1856
 type_species: ''
 type_species_note: ''
-summary: Conodont of the family Balognathidae of the Late Ordovician to Late Carboniferous of the United States, Mexico and
-  Russia.
+summary: Conodont of the family Balognathidae of the Late Ordovician to Late Carboniferous of the United States,
+  Mexico and Russia.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -24,93 +24,77 @@ formations:
   group: Cherokee
   members: []
   country: United States
-  regions:
-  - Iowa
-  - Missouri
-  - Nevada
+  regions: [Iowa, Missouri, Nevada]
   interval: Moscovian–Smithian
   occurrences: 3
-  ma:
-  - 248.6
-  - 315.2
+  ma: [248.6, 315.2]
+  id:
+  - cherokee-group-united-states
+  - unnamed-dinner-springs-canyon-united-states
+  - unnamed-northwest-of-knoxville-united-states
 - formation: Sweetland Creek Shale
   group: New Albany
   members: []
   country: United States
-  regions:
-  - Iowa
+  regions: [Iowa]
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: sweetland-creek-shale-united-states
 - formation: Bighorn
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Blackriveran–Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 457.3
+  ma: [445.5, 457.3]
+  id: bighorn-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Puebla
+  regions: [Puebla]
   interval: Late Pennsylvanian
   occurrences: 1
-  ma:
-  - 298.9
-  - 307.0
+  ma: [298.9, 307.0]
+  id: unnamed-sample-pp24-patlanoaya-section-san-salvador-mexico
 - formation: Cherryvale shale
   group: Kansas City
-  members:
-  - Quivira shale
+  members: [Quivira shale]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 1
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
 - formation: Johns Valley
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Bashkirian
   occurrences: 1
-  ma:
-  - 315.2
-  - 323.4
+  ma: [315.2, 323.4]
+  id: johns-valley-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: unnamed-moyero-river-outcrop-71-krivolukian-o2kv-russia
 - formation: Minturn
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Desmoinesian
   occurrences: 1
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: minturn-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -129,8 +113,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: F. H. Gunnell. 1933. Conodonts and fish remains from the Cherokee, Kansas City, and Wabaunsee Groups of Missouri and
-    Kansas. Journal of Paleontology 7(3):261-297
+  text: F. H. Gunnell. 1933. Conodonts and fish remains from the Cherokee, Kansas City, and Wabaunsee Groups of
+    Missouri and Kansas. Journal of Paleontology 7(3):261-297
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lonchodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lonchodus

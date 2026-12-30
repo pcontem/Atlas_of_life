@@ -6,8 +6,8 @@ placement_note: ''
 authority: Bardashev and Bardasheva 2012
 type_species: Zieglerina ovalis
 type_species_note: The only valid species.
-summary: Conodont related to Polygnathus of the Middle Devonian to Late Devonian of China, Spain, Germany and other countries,
-  with one species listed by PBDB.
+summary: Conodont related to Polygnathus of the Middle Devonian to Late Devonian of China, Spain, Germany and other
+  countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Early Frasnian–Middle Frasnian
   occurrences: 3
-  ma:
-  - 375.2
-  - 382.31
+  ma: [375.2, 382.31]
+  id: laoyefen-china
 - formation: Comabella
   group: ''
   members: []
@@ -44,9 +42,8 @@ formations:
   regions: []
   interval: Givetian–Frasnian
   occurrences: 3
-  ma:
-  - 372.15
-  - 387.95
+  ma: [372.15, 387.95]
+  id: comabella-spain
 - formation: Beul
   group: ''
   members: []
@@ -54,9 +51,8 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 3
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: beul-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -64,9 +60,8 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: unnamed-jbel-bou-ifraherioun-14-morocco
 - formation: Unnamed unit
   group: ''
   members: []
@@ -74,20 +69,19 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id:
+  - unnamed-arroyo-de-la-cruz-marbella-spain
+  - unnamed-falcona-alta-coral-stromatoporoid-boundstone-micofacies-spain
 - formation: Hagen-Balve
   group: ''
-  members:
-  - Eisborn
+  members: [Eisborn]
   country: Germany
   regions: []
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: hagen-balve-germany
 - formation: Bouia
   group: Achguig
   members: []
@@ -95,9 +89,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: bouia-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -116,9 +109,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: D. J. Fu, G. H. Tong, T. Dai, W. Liu, Y. N. Yang, Y. Zhang, L. H. Cui, L. Y. Li, H. Yun, Y. Wu, A. Sun, C. Liu, W.
-    R. Pei, R. R. Gaines, and X. L. Zhang. 2019. The Qingjiang biota - A Burgess Shale-type fossil Lagerstätte from the early
-    Cambrian of South China. Science 363(6433):1338-1442
+  text: D. J. Fu, G. H. Tong, T. Dai, W. Liu, Y. N. Yang, Y. Zhang, L. H. Cui, L. Y. Li, H. Yun, Y. Wu, A. Sun,
+    C. Liu, W. R. Pei, R. R. Gaines, and X. L. Zhang. 2019. The Qingjiang biota - A Burgess Shale-type fossil Lagerstätte
+    from the early Cambrian of South China. Science 363(6433):1338-1442
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Zieglerina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zieglerina

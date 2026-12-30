@@ -6,8 +6,8 @@ placement_note: ''
 authority: Müller and Müller 1957
 type_species: Pandorinella insita
 type_species_note: The only valid species.
-summary: Conodont related to Polygnathus of the Early Devonian to Late Devonian of Canada, Iran, Uzbekistan and other countries,
-  with one species listed by PBDB.
+summary: Conodont related to Polygnathus of the Early Devonian to Late Devonian of Canada, Iran, Uzbekistan and
+  other countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,13 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Yukon Territory
+  regions: [Yukon Territory]
   interval: Early Emsian–Late Emsian
   occurrences: 4
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id:
+  - unnamed-brachiopods-of-the-lower-zlichovian-of-royal-creek-canada
+  - unnamed-brachiopods-of-the-upper-zlichovian-of-royal-creek-canada
 - formation: Bahram
   group: ''
   members: []
@@ -44,20 +44,17 @@ formations:
   regions: []
   interval: Famennian
   occurrences: 3
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: bahram-iran
 - formation: Vendom Fiord
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: vendom-fiord-canada
 - formation: Madmon
   group: ''
   members: []
@@ -65,9 +62,8 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: madmon-uzbekistan
 - formation: Khodzha Khurgan
   group: ''
   members: []
@@ -75,32 +71,26 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: khodzha-khurgan-uzbekistan
 - formation: Mariposas
   group: ''
-  members:
-  - d4b
+  members: [d4b]
   country: Spain
-  regions:
-  - Aragon
+  regions: [Aragon]
   interval: Late Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 399.5
+  ma: [393.47, 399.5]
+  id: mariposas-spain
 - formation: Cabanin Horizon
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Late Emsian–Eifelian
   occurrences: 1
-  ma:
-  - 387.95
-  - 399.5
+  ma: [387.95, 399.5]
+  id: cabanin-horizon-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -119,8 +109,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: K. J. Müller and E. M. Müller. 1957. Early Upper Devonian (Independence) Conodonts from Iowa, Part I. Journal of Paleontology
-    31(6):1069-1108
+  text: K. J. Müller and E. M. Müller. 1957. Early Upper Devonian (Independence) Conodonts from Iowa, Part I. Journal
+    of Paleontology 31(6):1069-1108
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pandorinella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pandorinella

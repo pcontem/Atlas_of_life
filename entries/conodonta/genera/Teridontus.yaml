@@ -53,24 +53,24 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Jilin Provence
+  regions: [Jilin Provence]
   interval: Cambrian–Ordovician
   occurrences: 32
-  ma:
-  - 443.1
-  - 538.8
+  ma: [443.1, 538.8]
+  id:
+  - unnamed-collection-19-21-china
+  - unnamed-collection10-a-china
+  - unnamed-collection11-a-china
+  - unnamed-collection13-china
 - formation: Shangouchong
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Tremadocian
   occurrences: 12
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: shangouchong-china
 - formation: Hwajeol
   group: Taebaek
   members: []
@@ -78,104 +78,80 @@ formations:
   regions: []
   interval: Furongian
   occurrences: 10
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: hwajeol-south-korea
 - formation: Fengshan
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
-  - Jilin
-  - Jilin Provence
+  regions: [Hebei, Jilin, Jilin Provence]
   interval: Niuchehean
   occurrences: 9
-  ma:
-  - 486.85
-  - 491.0
+  ma: [486.85, 491.0]
+  id: fengshan-china
 - formation: Cheshuitong
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Stage 10
   occurrences: 9
-  ma:
-  - 486.85
-  - 491.0
+  ma: [486.85, 491.0]
+  id: cheshuitong-china
 - formation: Cass Fjord
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunuvat
+  regions: [Nunuvat]
   interval: Trempealeauan
   occurrences: 7
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: cass-fjord-canada
 - formation: Bliss Sandstone
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
-  - Texas
+  regions: [New Mexico, Texas]
   interval: Trempealeauan–Gasconadian
   occurrences: 7
-  ma:
-  - 477.1
-  - 490.2
+  ma: [477.1, 490.2]
+  id: bliss-sandstone-united-states
 - formation: Ust’Kut
   group: ''
-  members:
-  - Middle
-  - Upper
+  members: [Middle, Upper]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Tremadoc
   occurrences: 5
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: ustkut-russia
 - formation: Dayangcha
   group: ''
   members: []
   country: China
-  regions:
-  - Jilin Provence
+  regions: [Jilin Provence]
   interval: Datsonian–Warendian
   occurrences: 5
-  ma:
-  - 484.3
-  - 488.3
+  ma: [484.3, 488.3]
+  id: dayangcha-china
 - formation: Xilingxia
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadoc
   occurrences: 3
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: xilingxia-china
 - formation: Green Point
   group: Cow Head
-  members:
-  - Broom Point
-  - Martin Point
+  members: [Broom Point, Martin Point]
   country: Canada
-  regions:
-  - Newfoundland and Labrador
+  regions: [Newfoundland and Labrador]
   interval: Trempealeauan
   occurrences: 3
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: green-point-canada
 - formation: Cardonal
   group: ''
   members: []
@@ -183,112 +159,89 @@ formations:
   regions: []
   interval: Tremadocian
   occurrences: 3
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: cardonal-argentina
 - formation: Conococheague
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Trempealeauan–Gasconadian
   occurrences: 3
-  ma:
-  - 477.1
-  - 490.2
+  ma: [477.1, 490.2]
+  id: conococheague-united-states
 - formation: Kamlak
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Russia
-  regions:
-  - Gorny Altai
+  regions: [Gorny Altai]
   interval: Furongian–Tremadoc
   occurrences: 3
-  ma:
-  - 477.1
-  - 497.0
+  ma: [477.1, 497.0]
+  id: kamlak-russia
 - formation: Gorge
   group: ''
   members: []
   country: United States
-  regions:
-  - Vermont
+  regions: [Vermont]
   interval: Merioneth
   occurrences: 2
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: gorge-united-states
 - formation: Nanjinguan
   group: ''
-  members:
-  - Middle
-  - Upper
+  members: [Middle, Upper]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: nanjinguan-china
 - formation: Tochil’naya
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Arenig
   occurrences: 2
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: tochilnaya-russia
 - formation: Gola Beds
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Iverian
   occurrences: 2
-  ma:
-  - 491.0
-  - 494.2
+  ma: [491.0, 494.2]
+  id: gola-beds-australia
 - formation: Copes Bay
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Sunwaptan–Trempealeauan
   occurrences: 2
-  ma:
-  - 486.85
-  - 493.5
+  ma: [486.85, 493.5]
+  id: copes-bay-canada
 - formation: Dumugol
   group: Taebaek
   members: []
   country: South Korea
-  regions:
-  - Kangweondo
+  regions: [Kangweondo]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: dumugol-south-korea
 - formation: Stonehenge
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: stonehenge-united-states
 - formation: Santa Rosita
   group: ''
   members: []
@@ -296,56 +249,44 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: santa-rosita-argentina
 - formation: Fengxiang
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: fengxiang-china
 - formation: Wufeng
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Wufeng–Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.4
+  ma: [443.1, 449.4]
+  id: wufeng-china
 - formation: Honghuayuan
   group: ''
   members: []
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
 - formation: Baota
   group: ''
-  members:
-  - DaTianBa
+  members: [DaTianBa]
   country: China
-  regions:
-  - JiangSu
+  regions: [JiangSu]
   interval: Longvillian
   occurrences: 1
-  ma:
-  - 455.0
-  - 457.2
+  ma: [455.0, 457.2]
+  id: baota-china
 - formation: La Silla
   group: ''
   members: []
@@ -353,109 +294,89 @@ formations:
   regions: []
   interval: Tremadocian
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: la-silla-argentina
 - formation: Mansiiskii
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: mansiiskii-russia
 - formation: Ust'-Kut
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: ust-kut-russia
 - formation: Ust’kut
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: ustkut-russia
 - formation: Nyaiskii
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: nyaiskii-russia
 - formation: Ugorskii
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: ugorskii-russia
 - formation: YehLi
   group: ''
   members: []
   country: China
-  regions:
-  - HeNan
+  regions: [HeNan]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: yehli-china
 - formation: LiangJiaShan
   group: ''
   members: []
   country: China
-  regions:
-  - HeNan
+  regions: [HeNan]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: liangjiashan-china
 - formation: Ninmaroo
   group: ''
-  members:
-  - Lower beds
+  members: [Lower beds]
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Datsonian
   occurrences: 1
-  ma:
-  - 486.85
-  - 488.3
+  ma: [486.85, 488.3]
+  id: ninmaroo-australia
 - formation: Chatsworth Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Iverian–Payntonian
   occurrences: 1
-  ma:
-  - 488.3
-  - 494.2
+  ma: [488.3, 494.2]
+  id: chatsworth-limestone-australia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -463,66 +384,53 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: unnamed-handler-ridge-fossil-site-antarctica
 - formation: Unnamed unit
   group: ''
   members: []
   country: Norway
-  regions:
-  - Naersnes
+  regions: [Naersnes]
   interval: Cambrian
   occurrences: 1
-  ma:
-  - 486.85
-  - 538.8
+  ma: [486.85, 538.8]
+  id: unnamed-collection-beach-a-norway
 - formation: Survey Peak
   group: McKay
-  members:
-  - Basal Silty
+  members: [Basal Silty]
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Trempealeauan
   occurrences: 1
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: survey-peak-canada
 - formation: Kalladeina
   group: ''
   members: []
   country: Australia
-  regions:
-  - South Australia
+  regions: [South Australia]
   interval: Datsonian
   occurrences: 1
-  ma:
-  - 486.85
-  - 488.3
+  ma: [486.85, 488.3]
+  id: kalladeina-australia
 - formation: Rupasca
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Jujuy
+  regions: [Jujuy]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: rupasca-argentina
 - formation: Wilberns
   group: ''
-  members:
-  - San Saba
+  members: [San Saba]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Skullrockian
   occurrences: 1
-  ma:
-  - 483.4
-  - 488.9
+  ma: [483.4, 488.9]
+  id: wilberns-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -532,7 +440,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Teridontus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Teridontus
@@ -542,6 +451,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

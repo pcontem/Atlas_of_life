@@ -33,110 +33,85 @@ species:
 formations:
 - formation: Leetse
   group: ''
-  members:
-  - Joa
-  - Maëkula
+  members: [Joa, Maëkula]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Hunneberg–Billingen
   occurrences: 5
-  ma:
-  - 471.3
-  - 482.9
+  ma: [471.3, 482.9]
+  id: leetse-estonia
 - formation: Green Point
   group: Cow Head
-  members:
-  - St. Paul's
-  - St. Pauls
+  members: [St. Paul's, St. Pauls]
   country: Canada
-  regions:
-  - Newfoundland
-  - Newfoundland and Labrador
+  regions: [Newfoundland, Newfoundland and Labrador]
   interval: Tremadocian–Dapingian
   occurrences: 5
-  ma:
-  - 469.4
-  - 486.85
+  ma: [469.4, 486.85]
+  id: green-point-canada
 - formation: Zitai
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Floian
   occurrences: 3
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: zitai-china
 - formation: Kechika
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 2
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: kechika-canada
 - formation: Skoki
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 2
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: skoki-canada
 - formation: Toila
   group: ''
-  members:
-  - Päite
+  members: [Päite]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Billingen
   occurrences: 2
-  ma:
-  - 471.3
-  - 475.6
+  ma: [471.3, 475.6]
+  id: toila-estonia
 - formation: Ningkuo
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: ningkuo-china
 - formation: Shallow Bay
   group: Cow Head
-  members:
-  - Factory Cove
+  members: [Factory Cove]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 fossil_material:
   holotype: ''
   material: ''
@@ -155,7 +130,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tripodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tripodus
@@ -165,6 +141,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

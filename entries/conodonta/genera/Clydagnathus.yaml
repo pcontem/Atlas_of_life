@@ -3,7 +3,7 @@ rank: genus
 parent: cavusgnathidae
 incertae_sedis: false
 placement_note: PBDB leaves it without a family; Wikipedia places it in Cavusgnathidae.
-authority: ''
+authority: Rhodes, Austin and Druce 1969
 type_species: ''
 type_species_note: ''
 summary: Early Carboniferous conodont known from the first complete conodont animal, found near Edinburgh.
@@ -23,36 +23,29 @@ formations:
   group: Chaffee Group
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Late Famennian
   occurrences: 3
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: parting-united-states
 - formation: Pinyon Peak Limestone
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Late Famennian
   occurrences: 2
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: pinyon-peak-limestone-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: India
-  regions:
-  - Jammu and Kashmir
+  regions: [Jammu and Kashmir]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: unnamed-carboniferous-indian-conodonts-india
 - formation: Unnamed unit
   group: ''
   members: []
@@ -60,20 +53,17 @@ formations:
   regions: []
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: unnamed-mra17d-morocco
 - formation: Hutk
   group: ''
   members: []
   country: Iran
-  regions:
-  - Kerman
+  regions: [Kerman]
   interval: Hastarian–Ivorian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: hutk-iran
 fossil_material:
   holotype: ''
   material: ''
@@ -92,7 +82,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Clydagnathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Clydagnathus
@@ -105,6 +96,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Llandovery
   occurrences: 2
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: kenny-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: L. J. Pyle and C. R. Barnes. 2003. Conodonts from a platform-to-basin transect, Lower Ordovician to Lower Silurian,
-    northeastern British Columbia, Canada. Journal of Paleontology 77(1):146-171
+  text: L. J. Pyle and C. R. Barnes. 2003. Conodonts from a platform-to-basin transect, Lower Ordovician to Lower
+    Silurian, northeastern British Columbia, Canada. Journal of Paleontology 77(1):146-171
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Anticostiodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anticostiodus
@@ -68,6 +66,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

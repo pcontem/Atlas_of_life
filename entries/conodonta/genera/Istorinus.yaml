@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: Knüpfer 1967
 type_species: ''
 type_species_note: ''
-summary: Conodont of uncertain order of the Late Ordovician of Spain, the Czech Republic, Italy and other countries, with
-  5 species listed by PBDB.
+summary: Conodont of uncertain order of the Late Ordovician of Spain, the Czech Republic, Italy and other countries,
+  with 5 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -54,48 +54,38 @@ formations:
   group: ''
   members: []
   country: Spain
-  regions:
-  - Zaragoza
+  regions: [Zaragoza]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: cystoid-limestone-spain
 - formation: Kraluv Dvur
   group: ''
-  members:
-  - Pernik Beds
+  members: [Pernik Beds]
   country: Czech Republic
-  regions:
-  - Praha
+  regions: [Praha]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
 - formation: Domusnovas
   group: ''
-  members:
-  - Punta S'Argiola
+  members: [Punta S'Argiola]
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: domusnovas-italy
 - formation: Schmiedefeld
   group: ''
-  members:
-  - Kalkbank
+  members: [Kalkbank]
   country: Germany
   regions: []
   interval: Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: schmiedefeld-germany
 - formation: Plöcken
   group: ''
   members: []
@@ -103,9 +93,8 @@ formations:
   regions: []
   interval: Ashgill
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.5
+  ma: [443.1, 449.5]
+  id: plocken-austria
 fossil_material:
   holotype: ''
   material: ''
@@ -124,7 +113,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Istorinus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Istorinus

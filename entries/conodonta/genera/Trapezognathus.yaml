@@ -6,8 +6,8 @@ placement_note: ''
 authority: Lindström 1955
 type_species: ''
 type_species_note: ''
-summary: Conodont of the family Balognathidae of the Early Ordovician to Middle Ordovician of Estonia, Russia, Iran and other
-  countries, with 3 species listed by PBDB.
+summary: Conodont of the family Balognathidae of the Early Ordovician to Middle Ordovician of Estonia, Russia, Iran
+  and other countries, with 3 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -40,88 +40,67 @@ species:
 formations:
 - formation: Toila
   group: ''
-  members:
-  - Lahapere
-  - Saka
-  - Telinõmme
+  members: [Lahapere, Saka, Telinõmme]
   country: Estonia
-  regions:
-  - Harju
+  regions: [Harju]
   interval: Volkhov
   occurrences: 11
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: toila-estonia
 - formation: Volkhov Stage
   group: ''
-  members:
-  - Dikari
-  - Zheltjaki
+  members: [Dikari, Zheltjaki]
   country: Russia
-  regions:
-  - Leningrad
+  regions: [Leningrad]
   interval: Floian–Volkhov
   occurrences: 6
-  ma:
-  - 469.1
-  - 477.1
+  ma: [469.1, 477.1]
+  id: volkhov-stage-russia
 - formation: Qumes
   group: ''
-  members:
-  - Gerd-Kuh
-  - Raziabad
+  members: [Gerd-Kuh, Raziabad]
   country: Iran
   regions: []
   interval: Floian–Dapingian
   occurrences: 3
-  ma:
-  - 469.4
-  - 477.1
+  ma: [469.4, 477.1]
+  id: qumes-iran
 - formation: Volkhov
   group: ''
-  members:
-  - Zheltjaki
+  members: [Zheltjaki]
   country: Russia
   regions: []
   interval: Volkhov
   occurrences: 2
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: volkhov-russia
 - formation: Alto del Cóndor
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Argentina
-  regions:
-  - Jujuy
+  regions: [Jujuy]
   interval: Floian–Dapingian
   occurrences: 2
-  ma:
-  - 469.4
-  - 477.1
+  ma: [469.4, 477.1]
+  id: alto-del-condor-argentina
 - formation: Lianjiashan
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: lianjiashan-china
 - formation: San José
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Peru
   regions: []
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: san-jose-peru
 - formation: Santa Gertrudis
   group: ''
   members: []
@@ -129,9 +108,8 @@ formations:
   regions: []
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: santa-gertrudis-argentina
 fossil_material:
   holotype: ''
   material: ''
@@ -150,8 +128,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. A. Rasmussen. 2001. Conodont biostratigraphy and taxonomy of the Ordovician shelf margin deposits in the Scandinavian
-    Caledonides. Fossils and Strata 48:1-179
+  text: J. A. Rasmussen. 2001. Conodont biostratigraphy and taxonomy of the Ordovician shelf margin deposits in
+    the Scandinavian Caledonides. Fossils and Strata 48:1-179
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Trapezognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trapezognathus

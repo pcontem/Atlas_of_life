@@ -2,13 +2,13 @@ name: Prosagittodontus
 rank: genus
 parent: conodonta
 incertae_sedis: true
-placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors of
-  Euconodonta and probably not a natural group, so the order has no entry.'
+placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors
+  of Euconodonta and probably not a natural group, so the order has no entry.'
 authority: Müller and Nogami 1971
 type_species: Prosagittodontus dahlmani
 type_species_note: The only valid species.
-summary: Paraconodont of the late Cambrian of South Korea, Sweden, the United States and other countries, with one species
-  listed by PBDB.
+summary: Paraconodont of the late Cambrian of South Korea, Sweden, the United States and other countries, with one
+  species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -34,89 +34,71 @@ formations:
   regions: []
   interval: Furongian
   occurrences: 7
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: hwajeol-south-korea
 - formation: Alum Shale
   group: ''
-  members:
-  - A
-  - B
-  - D
+  members: [A, B, D]
   country: Sweden
   regions: []
   interval: Furongian
   occurrences: 6
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: alum-shale-sweden
 - formation: Gorge
   group: ''
   members: []
   country: United States
-  regions:
-  - Vermont
+  regions: [Vermont]
   interval: Merioneth
   occurrences: 3
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: gorge-united-states
 - formation: Fengshan
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
-  - Jilin
+  regions: [Hebei, Jilin]
   interval: Taoyuanian
   occurrences: 3
-  ma:
-  - 486.85
-  - 495.2
+  ma: [486.85, 495.2]
+  id: fengshan-china
 - formation: Huaqiao
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Guzhangian
   occurrences: 1
-  ma:
-  - 497.0
-  - 500.5
+  ma: [497.0, 500.5]
+  id: huaqiao-china
 - formation: Kushan
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
+  regions: [Hebei]
   interval: Guzhangian
   occurrences: 1
-  ma:
-  - 497.0
-  - 500.5
+  ma: [497.0, 500.5]
+  id: kushan-china
 - formation: Changshan
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
+  regions: [Hebei]
   interval: Taoyuanian
   occurrences: 1
-  ma:
-  - 486.85
-  - 495.2
+  ma: [486.85, 495.2]
+  id: changshan-china
 - formation: Gola Beds
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Iverian
   occurrences: 1
-  ma:
-  - 491.0
-  - 494.2
+  ma: [491.0, 494.2]
+  id: gola-beds-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -135,7 +117,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Prosagittodontus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prosagittodontus

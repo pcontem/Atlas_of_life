@@ -2,8 +2,8 @@ name: Hertzina
 rank: genus
 parent: conodonta
 incertae_sedis: true
-placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors of
-  Euconodonta and probably not a natural group, so the order has no entry.'
+placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors
+  of Euconodonta and probably not a natural group, so the order has no entry.'
 authority: Mueller 1959
 type_species: ''
 type_species_note: ''
@@ -40,167 +40,130 @@ species:
 formations:
 - formation: Lower Comley
   group: ''
-  members:
-  - Lower Limestone
-  - Protolenus Limestone
-  - Strenuella Limestone
+  members: [Lower Limestone, Protolenus Limestone, Strenuella Limestone]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Atdabanian–Branchian
   occurrences: 4
-  ma:
-  - 506.5
-  - 521.0
+  ma: [506.5, 521.0]
+  id: lower-comley-united-kingdom
 - formation: Fosters Point
   group: Bonavista
   members: []
   country: Canada
-  regions:
-  - Nova Scotia
+  regions: [Nova Scotia]
   interval: Tommotian–Atdabanian
   occurrences: 3
-  ma:
-  - 516.0
-  - 525.5
+  ma: [516.0, 525.5]
+  id: fosters-point-canada
 - formation: Browns Pond
   group: ''
   members: []
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Dyeran
   occurrences: 3
-  ma:
-  - 509.7
-  - 515.3
+  ma: [509.7, 515.3]
+  id: browns-pond-united-states
 - formation: Manykay
   group: ''
-  members:
-  - III
+  members: [III]
   country: Russia
-  regions:
-  - Krasnoyarsk
-  - Siberia
+  regions: [Krasnoyarsk, Siberia]
   interval: Nemakit-Daldynian
   occurrences: 3
-  ma:
-  - 525.5
-  - 538.8
+  ma: [525.5, 538.8]
+  id: manykay-russia
 - formation: Tinu
   group: ''
-  members:
-  - lower
+  members: [lower]
   country: Mexico
-  regions:
-  - Oaxaca
+  regions: [Oaxaca]
   interval: Tremadoc
   occurrences: 2
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: tinu-mexico
 - formation: Dengying
   group: ''
-  members:
-  - Mofangyan
+  members: [Mofangyan]
   country: China
-  regions:
-  - Sichuan
+  regions: [Sichuan]
   interval: Meishucunian
   occurrences: 2
-  ma:
-  - 521.0
-  - 530.7
+  ma: [521.0, 530.7]
+  id: dengying-china
 - formation: Cuslett
   group: ''
-  members:
-  - '4'
+  members: ['4']
   country: Canada
-  regions:
-  - Nova Scotia
+  regions: [Nova Scotia]
   interval: Atdabanian
   occurrences: 1
-  ma:
-  - 516.0
-  - 521.0
+  ma: [516.0, 521.0]
+  id: cuslett-canada
 - formation: Brigus
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nova Scotia
+  regions: [Nova Scotia]
   interval: Atdabanian–Botomian
   occurrences: 1
-  ma:
-  - 512.1
-  - 521.0
+  ma: [512.1, 521.0]
+  id: brigus-canada
 - formation: Yangjiaping
   group: ''
-  members:
-  - '"Nisha"'
+  members: ['"Nisha"']
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Nemakit-Daldynian
   occurrences: 1
-  ma:
-  - 525.5
-  - 538.8
+  ma: [525.5, 538.8]
+  id: yangjiaping-china
 - formation: Hetang
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Meishucunian
   occurrences: 1
-  ma:
-  - 521.0
-  - 530.7
+  ma: [521.0, 530.7]
+  id: hetang-china
 - formation: Maidiping
   group: ''
   members: []
   country: China
-  regions:
-  - Sichuan
+  regions: [Sichuan]
   interval: Meishucunian
   occurrences: 1
-  ma:
-  - 521.0
-  - 530.7
+  ma: [521.0, 530.7]
+  id: maidiping-china
 - formation: Yanjiahe
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tommotian
   occurrences: 1
-  ma:
-  - 521.0
-  - 525.5
+  ma: [521.0, 525.5]
+  id: yanjiahe-china
 - formation: Aftenstjernesø
   group: Brønlund Fjord
   members: []
   country: Greenland
-  regions:
-  - Peary Land
+  regions: [Peary Land]
   interval: Dyeran
   occurrences: 1
-  ma:
-  - 509.7
-  - 515.3
+  ma: [509.7, 515.3]
+  id: aftenstjernes-greenland
 - formation: Windfall
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Furongian
   occurrences: 1
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: windfall-united-states
 - formation: Henson Gletscher
   group: ''
   members: []
@@ -208,9 +171,8 @@ formations:
   regions: []
   interval: Wuliuan
   occurrences: 1
-  ma:
-  - 504.5
-  - 506.5
+  ma: [504.5, 506.5]
+  id: henson-gletscher-greenland
 fossil_material:
   holotype: ''
   material: ''
@@ -229,7 +191,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hertzina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hertzina
@@ -242,7 +205,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - Sometimes treated as a protoconodont, a relative of arrow worms; if so, it leaves the volume.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

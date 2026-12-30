@@ -6,8 +6,8 @@ placement_note: ''
 authority: March et al. 1988
 type_species: ''
 type_species_note: ''
-summary: Gondolellid conodont of the Middle Triassic to Late Triassic of Italy, Greece, Malaysia and other countries, with
-  2 species listed by PBDB.
+summary: Gondolellid conodont of the Middle Triassic to Late Triassic of Italy, Greece, Malaysia and other countries,
+  with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -34,26 +34,22 @@ species:
 formations:
 - formation: San Cassiano
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Italy
   regions: []
   interval: Ladinian–Carnian
   occurrences: 15
-  ma:
-  - 227.3
-  - 241.464
+  ma: [227.3, 241.464]
+  id: san-cassiano-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Hydra
+  regions: [Hydra]
   interval: Olenekian–Carnian
   occurrences: 6
-  ma:
-  - 227.3
-  - 250.8
+  ma: [227.3, 250.8]
+  id: unnamed-agia-triada-greece
 - formation: Kodiang Limestone
   group: ''
   members: []
@@ -61,65 +57,55 @@ formations:
   regions: []
   interval: Ladinian
   occurrences: 3
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: kodiang-limestone-malaysia
 - formation: Sa'haronim
   group: Ramon
-  members:
-  - Limestone and Gypsum
+  members: [Limestone and Gypsum]
   country: Israel
   regions: []
   interval: Julian
   occurrences: 2
-  ma:
-  - 233.6
-  - 237.0
+  ma: [233.6, 237.0]
+  id: sa-haronim-israel
 - formation: Pratotondo Limestone
   group: ''
   members: []
   country: Italy
-  regions:
-  - Lombardy
+  regions: [Lombardy]
   interval: Carnian
   occurrences: 2
-  ma:
-  - 227.3
-  - 237.0
+  ma: [227.3, 237.0]
+  id: pratotondo-limestone-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Slovenia
-  regions:
-  - Tolmin
+  regions: [Tolmin]
   interval: Fassanian–Longobardian
   occurrences: 2
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: unnamed-ne-of-oblakovega-slovenia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Primorskiy Kray
-  - Primorsky Krai
+  regions: [Primorskiy Kray, Primorsky Krai]
   interval: Middle Triassic–Norian
   occurrences: 2
-  ma:
-  - 205.7
-  - 247.0
+  ma: [205.7, 247.0]
+  id:
+  - unnamed-central-pit-datolite-mine-dalnegorsk-russia
+  - unnamed-verkhniy-reef-dalnegorsk-russia
 - formation: Cabo Cope
   group: ''
-  members:
-  - Carbonate
+  members: [Carbonate]
   country: Spain
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: cabo-cope-spain
 - formation: Füred
   group: ''
   members: []
@@ -127,9 +113,8 @@ formations:
   regions: []
   interval: Julian
   occurrences: 1
-  ma:
-  - 233.6
-  - 237.0
+  ma: [233.6, 237.0]
+  id: fured-hungary
 - formation: Buchenstein
   group: ''
   members: []
@@ -137,9 +122,8 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: buchenstein-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -147,32 +131,26 @@ formations:
   regions: []
   interval: Fassanian
   occurrences: 1
-  ma:
-  - 239.48
-  - 241.464
+  ma: [239.48, 241.464]
+  id: unnamed-rma80-ras-momi-section-socotra-yemen
 - formation: Muschelkalk
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Ladinian
   occurrences: 1
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: muschelkalk-italy
 - formation: Saharonim
   group: ''
-  members:
-  - Limestone and Gypsum
+  members: [Limestone and Gypsum]
   country: Israel
-  regions:
-  - Negev
+  regions: [Negev]
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: saharonim-israel
 - formation: Unnamed unit
   group: ''
   members: []
@@ -180,9 +158,8 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: unnamed-inuyama-tr4a-oy-8-japan
 fossil_material:
   holotype: ''
   material: ''

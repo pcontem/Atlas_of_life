@@ -32,9 +32,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 3
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: unnamed-plavno-section-plv-4-sample-croatia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -42,20 +41,17 @@ formations:
   regions: []
   interval: Spathian
   occurrences: 2
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: unnamed-wadi-bani-khalid-wbk-11-sample-oman
 - formation: Unnamed unit
   group: ''
   members: []
   country: Serbia
-  regions:
-  - Serbia
+  regions: [Serbia]
   interval: Early Triassic
   occurrences: 1
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: unnamed-brasina-serbia-serbia
 - formation: Zhitkov
   group: ''
   members: []
@@ -63,9 +59,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 1
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: zhitkov-russia
 - formation: Obnica
   group: ''
   members: []
@@ -73,9 +68,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 1
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: obnica-serbia
 - formation: Al Jil
   group: ''
   members: []
@@ -83,9 +77,8 @@ formations:
   regions: []
   interval: Smithian
   occurrences: 1
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: al-jil-oman
 fossil_material:
   holotype: ''
   material: ''
@@ -104,8 +97,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'H. Igo. 2009. Systematic Paleontology: Conodonts. The Lower Triassic System in the Abrek Bay area, south Primorye,
-    Russia'
+  text: 'H. Igo. 2009. Systematic Paleontology: Conodonts. The Lower Triassic System in the Abrek Bay area, south
+    Primorye, Russia'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Foliella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Foliella
@@ -118,6 +111,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

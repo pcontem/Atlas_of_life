@@ -6,8 +6,8 @@ placement_note: ''
 authority: Link and Druce 1972
 type_species: Coryssognathus dubius
 type_species_note: The only valid species.
-summary: Conodont with branched platform elements of the early Silurian to late Silurian of the United Kingdom, Sweden, Australia
-  and other countries.
+summary: Conodont with branched platform elements of the early Silurian to late Silurian of the United Kingdom,
+  Sweden, Australia and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,66 +33,53 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 30
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: whitcliffe-united-kingdom
 - formation: När
   group: Hemse
-  members:
-  - Millklint
+  members: [Millklint]
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 25
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: nar-sweden
 - formation: Downton Castle Sandstone
   group: Whitcliffe
-  members:
-  - Ludlow Bone Bed
-  - Platyschisma Shale
+  members: [Ludlow Bone Bed, Platyschisma Shale]
   country: United Kingdom
   regions: []
   interval: Pridoli
   occurrences: 22
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: downton-castle-sandstone-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli
   occurrences: 15
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-wcam-sample-0-6-australia
 - formation: Camelford
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli
   occurrences: 12
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: camelford-australia
 - formation: Upper Whitcliffe
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ludfordian
   occurrences: 8
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: upper-whitcliffe-united-kingdom
 - formation: Lower Whitcliffe
   group: ''
   members: []
@@ -100,9 +87,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 6
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: lower-whitcliffe-united-kingdom
 - formation: Velise
   group: ''
   members: []
@@ -110,9 +96,8 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 5
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: velise-estonia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -120,9 +105,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 5
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-sample-eol-5-germany
 - formation: Kok
   group: ''
   members: []
@@ -130,9 +114,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 4
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: kok-austria
 - formation: Leintwardine
   group: ''
   members: []
@@ -140,9 +123,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 3
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: leintwardine-united-kingdom
 - formation: Upper Bringewood
   group: ''
   members: []
@@ -150,9 +132,8 @@ formations:
   regions: []
   interval: Gorstian
   occurrences: 3
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: upper-bringewood-united-kingdom
 - formation: Lafayette Bugt
   group: ''
   members: []
@@ -160,20 +141,17 @@ formations:
   regions: []
   interval: Aeronian–Telychian
   occurrences: 3
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: lafayette-bugt-greenland
 - formation: Megaerella
   group: ''
   members: []
   country: Italy
-  regions:
-  - Italy/Carnia
+  regions: [Italy/Carnia]
   interval: Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: megaerella-italy
 - formation: Bringewood
   group: ''
   members: []
@@ -181,9 +159,8 @@ formations:
   regions: []
   interval: Gorstian
   occurrences: 2
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: bringewood-united-kingdom
 - formation: Wulf Land
   group: ''
   members: []
@@ -191,42 +168,35 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: wulf-land-greenland
 - formation: Cape Phillips
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Aeronian–Telychian
   occurrences: 2
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: cape-phillips-canada
 - formation: Etelhem
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Gorstian
   occurrences: 2
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: etelhem-sweden
 - formation: Unnamed unit
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Gorstian
   occurrences: 2
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: hemse-group-sweden
 - formation: Unnamed unit
   group: ''
   members: []
@@ -234,9 +204,8 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 432.9
+  ma: [426.7, 432.9]
+  id: unnamed-godap-core-wenlock-conodonts-poland
 - formation: Clun Forest
   group: ''
   members: []
@@ -244,31 +213,26 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: clun-forest-united-kingdom
 - formation: Roberts Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: roberts-mountain-united-states
 - formation: Causemountain
   group: ''
-  members:
-  - Wallop Hall
+  members: [Wallop Hall]
   country: United Kingdom
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: causemountain-united-kingdom
 - formation: Upper Llangibby Beds
   group: ''
   members: []
@@ -276,9 +240,8 @@ formations:
   regions: []
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: upper-llangibby-beds-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
@@ -286,9 +249,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-prior-s-frome-24b-1-united-kingdom
 - formation: Lower Leintwardine
   group: ''
   members: []
@@ -296,42 +258,35 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: lower-leintwardine-united-kingdom
 - formation: Odins Fjord
   group: ''
-  members:
-  - Melville Land
+  members: [Melville Land]
   country: Greenland
   regions: []
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: odins-fjord-greenland
 - formation: Wulff Land
   group: ''
-  members:
-  - Mound Core
+  members: [Mound Core]
   country: Greenland
   regions: []
   interval: Telychian–Sheinwoodian
   occurrences: 1
-  ma:
-  - 430.6
-  - 438.6
+  ma: [430.6, 438.6]
+  id: wulff-land-greenland
 - formation: Hauge Bjerge
   group: ''
-  members:
-  - Kap Independence
+  members: [Kap Independence]
   country: Greenland
   regions: []
   interval: Aeronian–Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 440.5
+  ma: [432.9, 440.5]
+  id: hauge-bjerge-greenland
 - formation: Samuelsen Hoj
   group: ''
   members: []
@@ -339,9 +294,8 @@ formations:
   regions: []
   interval: Telychian
   occurrences: 1
-  ma:
-  - 432.9
-  - 438.6
+  ma: [432.9, 438.6]
+  id: samuelsen-hoj-greenland
 - formation: Upper Ludlow
   group: ''
   members: []
@@ -349,54 +303,44 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: upper-ludlow-united-kingdom
 - formation: Petes
   group: Hemse
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Gorstian
   occurrences: 1
-  ma:
-  - 425.0
-  - 426.7
+  ma: [425.0, 426.7]
+  id: petes-sweden
 - formation: Allen Bay
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Ashgill–Wenlock
   occurrences: 1
-  ma:
-  - 426.7
-  - 449.5
+  ma: [426.7, 449.5]
+  id: allen-bay-canada
 - formation: Cobra
   group: Taralga
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Llandovery
   occurrences: 1
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: cobra-australia
 - formation: Hamra
   group: Sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: hamra-sweden
 fossil_material:
   holotype: ''
   material: ''
@@ -415,8 +359,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. G. Link and E. C. Druce. 1972. Ludlovian and Gedinnian conodont stratigraphy of the Yass Basin, New South Wales.
-    BAIR Geology and Geophysics Bulletin 134:1-136
+  text: A. G. Link and E. C. Druce. 1972. Ludlovian and Gedinnian conodont stratigraphy of the Yass Basin, New South
+    Wales. BAIR Geology and Geophysics Bulletin 134:1-136
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Coryssognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coryssognathus

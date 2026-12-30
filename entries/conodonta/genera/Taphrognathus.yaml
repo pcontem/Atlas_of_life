@@ -29,13 +29,11 @@ formations:
   group: Perdido
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Osagean–Meramecian
   occurrences: 1
-  ma:
-  - 335.4
-  - 351.9
+  ma: [335.4, 351.9]
+  id: leaning-rock-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -54,12 +52,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: E. B. Branson and M. G. Mehl. 1941. Conodonts from the Keokuk Formation. Denison University Bulletin, Journal of the
-    Scientific Laboratories 35:179-188
+  text: E. B. Branson and M. G. Mehl. 1941. Conodonts from the Keokuk Formation. Denison University Bulletin, Journal
+    of the Scientific Laboratories 35:179-188
 - kind: literature
-  text: 'Ruta, M.; Bolt, J. R. 2008. The brachyopoid ''''Hadrokkosaurus bradyi'''' from the Early Middle Triassic of Arizona,
-    and a phylogenetic analysis of lower jaw characters in temnospondyl amphibians. Acta Palaeontologica Polonica 53(4): 579.
-    doi:10.4202/app.2008.0403'
+  text: 'Ruta, M.; Bolt, J. R. 2008. The brachyopoid ''''Hadrokkosaurus bradyi'''' from the Early Middle Triassic
+    of Arizona, and a phylogenetic analysis of lower jaw characters in temnospondyl amphibians. Acta Palaeontologica
+    Polonica 53(4): 579. doi:10.4202/app.2008.0403'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Taphrognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Taphrognathus
@@ -72,6 +70,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

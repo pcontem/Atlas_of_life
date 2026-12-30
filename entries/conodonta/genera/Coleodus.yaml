@@ -23,81 +23,65 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 4
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: unnamed-moyero-river-outcrop-71-krivolukian-o2kv-russia
 - formation: Krivaya Luka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: krivaya-luka-russia
 - formation: Dawan
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: dawan-china
 - formation: Bighorn
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Blackriveran–Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 457.3
+  ma: [445.5, 457.3]
+  id: bighorn-united-states
 - formation: Lianjiashan
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: lianjiashan-china
 - formation: Guragir
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llanvirn
   occurrences: 1
-  ma:
-  - 461.1
-  - 468.0
+  ma: [461.1, 468.0]
+  id: guragir-russia
 - formation: Winnipeg
   group: ''
-  members:
-  - South Piney
+  members: [South Piney]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Mohawkian
   occurrences: 1
-  ma:
-  - 451.0
-  - 457.3
+  ma: [451.0, 457.3]
+  id: winnipeg-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -107,7 +91,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Coleodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coleodus
@@ -120,6 +105,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

@@ -6,8 +6,8 @@ placement_note: ''
 authority: Miller 1980
 type_species: Monocostodus sevierensis
 type_species_note: The only valid species.
-summary: Conodont with simple cone-like elements of the late Cambrian to Early Ordovician of China, Argentina, Canada and
-  other countries, with one species listed by PBDB.
+summary: Conodont with simple cone-like elements of the late Cambrian to Early Ordovician of China, Argentina, Canada
+  and other countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,35 +30,29 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Jiangshanian–Stage 10
   occurrences: 6
-  ma:
-  - 486.85
-  - 494.2
+  ma: [486.85, 494.2]
+  id: cheshuitong-china
 - formation: Xilingxia
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadoc
   occurrences: 4
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: xilingxia-china
 - formation: Shangouchong
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Tremadocian
   occurrences: 4
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: shangouchong-china
 - formation: Cardonal
   group: ''
   members: []
@@ -66,110 +60,89 @@ formations:
   regions: []
   interval: Tremadocian
   occurrences: 3
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: cardonal-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: China
-  regions:
-  - Jilin Provence
+  regions: [Jilin Provence]
   interval: Cambrian–Ordovician
   occurrences: 3
-  ma:
-  - 443.1
-  - 538.8
+  ma: [443.1, 538.8]
+  id: [unnamed-collection11-a-china, unnamed-collection13-china]
 - formation: Cass Fjord
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunuvat
+  regions: [Nunuvat]
   interval: Trempealeauan
   occurrences: 3
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: cass-fjord-canada
 - formation: Kalladeina
   group: ''
   members: []
   country: Australia
-  regions:
-  - South Australia
+  regions: [South Australia]
   interval: Datsonian–Lancefieldian
   occurrences: 2
-  ma:
-  - 474.9
-  - 488.3
+  ma: [474.9, 488.3]
+  id: kalladeina-australia
 - formation: Wufeng
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Wufeng–Hirnantian
   occurrences: 1
-  ma:
-  - 443.1
-  - 449.4
+  ma: [443.1, 449.4]
+  id: wufeng-china
 - formation: Dayangcha
   group: ''
   members: []
   country: China
-  regions:
-  - Jilin Provence
+  regions: [Jilin Provence]
   interval: Datsonian
   occurrences: 1
-  ma:
-  - 486.85
-  - 488.3
+  ma: [486.85, 488.3]
+  id: dayangcha-china
 - formation: Copes Bay
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Sunwaptan
   occurrences: 1
-  ma:
-  - 488.9
-  - 493.5
+  ma: [488.9, 493.5]
+  id: copes-bay-canada
 - formation: Green Point
   group: Cow Head
-  members:
-  - Martin Point
+  members: [Martin Point]
   country: Canada
-  regions:
-  - Newfoundland and Labrador
+  regions: [Newfoundland and Labrador]
   interval: Trempealeauan
   occurrences: 1
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: green-point-canada
 - formation: Dumugol
   group: Taebaek
   members: []
   country: South Korea
-  regions:
-  - Kangweondo
+  regions: [Kangweondo]
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: dumugol-south-korea
 - formation: Bliss Sandstone
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Gasconadian
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: bliss-sandstone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -179,7 +152,8 @@ biology: ''
 images: []
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Monocostodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Monocostodus

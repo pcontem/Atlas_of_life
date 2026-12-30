@@ -6,8 +6,8 @@ placement_note: ''
 authority: Cooper 1981
 type_species: Jumudontus gananda
 type_species_note: The only valid species.
-summary: Conodont with bent blade-like cones of the Early Ordovician to Middle Ordovician of Canada, Argentina, Australia
-  and other countries, with one species listed by PBDB.
+summary: Conodont with bent blade-like cones of the Early Ordovician to Middle Ordovician of Canada, Argentina,
+  Australia and other countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,25 +30,20 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 4
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: kechika-canada
 - formation: Green Point
   group: Cow Head
-  members:
-  - St. Pauls
+  members: [St. Pauls]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Dapingian
   occurrences: 3
-  ma:
-  - 469.4
-  - 471.3
+  ma: [469.4, 471.3]
+  id: green-point-canada
 - formation: San Juan
   group: ''
   members: []
@@ -56,53 +51,44 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 2
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Emanuel
   group: ''
   members: []
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Bendigonian
   occurrences: 2
-  ma:
-  - 473.1
-  - 474.9
+  ma: [473.1, 474.9]
+  id: emanuel-australia
 - formation: Skoki
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Early Ordovician
   occurrences: 1
-  ma:
-  - 471.3
-  - 486.85
+  ma: [471.3, 486.85]
+  id: skoki-canada
 - formation: Lower Setul
   group: ''
-  members:
-  - H
+  members: [H]
   country: Malaysia
   regions: []
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: lower-setul-malaysia
 - formation: Dounans Limestone
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Cassinian
   occurrences: 1
-  ma:
-  - 471.3
-  - 483.4
+  ma: [471.3, 483.4]
+  id: dounans-limestone-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -121,7 +107,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Jumudontus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jumudontus

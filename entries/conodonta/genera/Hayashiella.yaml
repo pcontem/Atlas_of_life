@@ -6,8 +6,8 @@ placement_note: ''
 authority: Kiliç et al. 2015
 type_species: Hayashiella nodosa
 type_species_note: The only valid species.
-summary: Gondolellid conodont of the Late Triassic of Canada, Germany, Russia and other countries, with one species listed
-  by PBDB.
+summary: Gondolellid conodont of the Late Triassic of Canada, Germany, Russia and other countries, with one species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Tuvalian–Lacian
   occurrences: 11
-  ma:
-  - 215.38
-  - 233.6
+  ma: [215.38, 233.6]
+  id: transitional-beds-canada
 - formation: Unnamed unit
   group: ''
   members: []
@@ -44,89 +42,74 @@ formations:
   regions: []
   interval: Tuvalian
   occurrences: 6
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: unnamed-sample-28-draxllehen-quarry-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Khabarovsk Krai
-  - Primorskiy Kray
-  - Primorsky Krai
+  regions: [Khabarovsk Krai, Primorskiy Kray, Primorsky Krai]
   interval: Carnian–Norian
   occurrences: 6
-  ma:
-  - 205.7
-  - 237.0
+  ma: [205.7, 237.0]
+  id:
+  - unnamed-central-pit-datolite-mine-dalnegorsk-russia
+  - unnamed-river-gur-khabarovsk-russia
+  - unnamed-verkhniy-reef-dalnegorsk-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Hydra
+  regions: [Hydra]
   interval: Olenekian–Norian
   occurrences: 5
-  ma:
-  - 205.7
-  - 250.8
+  ma: [205.7, 250.8]
+  id: [unnamed-kaminia-greece, unnamed-mandraki-greece]
 - formation: Pardonet
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Lacian
   occurrences: 2
-  ma:
-  - 215.38
-  - 227.3
+  ma: [215.38, 227.3]
+  id: pardonet-canada
 - formation: Ludington
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Tuvalian
   occurrences: 1
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: ludington-canada
 - formation: Martin Bridge
   group: ''
   members: []
   country: United States
-  regions:
-  - Oregon
+  regions: [Oregon]
   interval: Lacian
   occurrences: 1
-  ma:
-  - 215.38
-  - 227.3
+  ma: [215.38, 227.3]
+  id: martin-bridge-united-states
 - formation: Zhuganpo
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: zhuganpo-china
 - formation: Xiaowa
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Tuvalian
   occurrences: 1
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: xiaowa-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -134,9 +117,8 @@ formations:
   regions: []
   interval: Tuvalian
   occurrences: 1
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: unnamed-inuyama-mp-n-e2-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -155,8 +137,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. M. Kiliç, P. Ishida, K. Ishida, and F. Hirsch. 2015. The case of the Carnian (Triassic) conodont genus Metapolygnathus
-    Hayashi. Journal of Earth Science 26:219-223
+  text: A. M. Kiliç, P. Ishida, K. Ishida, and F. Hirsch. 2015. The case of the Carnian (Triassic) conodont genus
+    Metapolygnathus Hayashi. Journal of Earth Science 26:219-223
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hayashiella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hayashiella

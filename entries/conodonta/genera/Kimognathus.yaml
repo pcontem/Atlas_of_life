@@ -23,13 +23,11 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pragian
   occurrences: 7
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: garra-limestone-australia
 - formation: La Valute
   group: ''
   members: []
@@ -37,9 +35,8 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 6
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: la-valute-austria
 - formation: Tsagaanbulag
   group: ''
   members: []
@@ -47,9 +44,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: tsagaanbulag-mongolia
 - formation: La Valute
   group: ''
   members: []
@@ -57,9 +53,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: la-valute-italy
 - formation: Lochkov
   group: ''
   members: []
@@ -67,9 +62,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lochkov-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -77,9 +71,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-outcrop-2-sample-m35-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -98,7 +91,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Kimognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kimognathus
@@ -109,5 +103,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

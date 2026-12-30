@@ -6,8 +6,8 @@ placement_note: ''
 authority: ''
 type_species: ''
 type_species_note: ''
-summary: Early conodont with broad hollow elements of the early Cambrian to late Cambrian of China, the United States, Norway
-  and other countries.
+summary: Early conodont with broad hollow elements of the early Cambrian to late Cambrian of China, the United States,
+  Norway and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -24,46 +24,41 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Jilin Provence
+  regions: [Jilin Provence]
   interval: Cambrian–Ordovician
   occurrences: 4
-  ma:
-  - 443.1
-  - 538.8
+  ma: [443.1, 538.8]
+  id:
+  - unnamed-collection10-a-china
+  - unnamed-collection11-a-china
+  - unnamed-collection13-china
 - formation: Conococheague
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Trempealeauan
   occurrences: 2
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: conococheague-united-states
 - formation: Dayangcha
   group: ''
   members: []
   country: China
-  regions:
-  - Jilin Provence
+  regions: [Jilin Provence]
   interval: Niuchehean
   occurrences: 1
-  ma:
-  - 486.85
-  - 491.0
+  ma: [486.85, 491.0]
+  id: dayangcha-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Norway
-  regions:
-  - Naersnes
+  regions: [Naersnes]
   interval: Cambrian
   occurrences: 1
-  ma:
-  - 486.85
-  - 538.8
+  ma: [486.85, 538.8]
+  id: unnamed-collection-beach-a-norway
 - formation: Hwajeol
   group: Taebaek
   members: []
@@ -71,31 +66,26 @@ formations:
   regions: []
   interval: Furongian
   occurrences: 1
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: hwajeol-south-korea
 - formation: Cass Fjord
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunuvat
+  regions: [Nunuvat]
   interval: Trempealeauan
   occurrences: 1
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: cass-fjord-canada
 - formation: Bliss Sandstone
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Trempealeauan
   occurrences: 1
-  ma:
-  - 486.85
-  - 490.2
+  ma: [486.85, 490.2]
+  id: bliss-sandstone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -105,7 +95,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Fryxellodontus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fryxellodontus
@@ -116,5 +107,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

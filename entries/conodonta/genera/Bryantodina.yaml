@@ -6,8 +6,8 @@ placement_note: ''
 authority: Stauffer 1935
 type_species: ''
 type_species_note: ''
-summary: Conodont with several kinds of elements of the Middle Ordovician to Late Ordovician of Argentina, China, the United
-  States and other countries.
+summary: Conodont with several kinds of elements of the Middle Ordovician to Late Ordovician of Argentina, China,
+  the United States and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -27,20 +27,17 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 6
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 4
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: Shiyanhe
   group: ''
   members: []
@@ -48,100 +45,80 @@ formations:
   regions: []
   interval: Katian
   occurrences: 3
-  ma:
-  - 445.2
-  - 452.8
+  ma: [445.2, 452.8]
+  id: shiyanhe-china
 - formation: Platteville, Decorah
   group: ''
   members: []
   country: United States
-  regions:
-  - Minnesota
+  regions: [Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 2
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: platteville-decorah-united-states
 - formation: Glenwood, Platteville, Decorah
   group: Galena
   members: []
   country: United States
-  regions:
-  - Iowa
-  - Minnesota
+  regions: [Iowa, Minnesota]
   interval: Blackriveran–Shermanian
   occurrences: 2
-  ma:
-  - 449.6
-  - 457.3
+  ma: [449.6, 457.3]
+  id: glenwood-platteville-decorah-united-states
 - formation: Kirenskii-Kudrinskii
   group: Krivaya Luka
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Late Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: kirenskii-kudrinskii-russia
 - formation: Amarkan
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 2
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: amarkan-russia
 - formation: Bighorn
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Blackriveran–Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 457.3
+  ma: [445.5, 457.3]
+  id: bighorn-united-states
 - formation: Fengfeng
   group: ''
-  members:
-  - Badou
+  members: [Badou]
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Soudleyan–Marshbrookian
   occurrences: 1
-  ma:
-  - 454.0
-  - 458.2
+  ma: [454.0, 458.2]
+  id: fengfeng-china
 - formation: Shan Majiagou
   group: ''
-  members:
-  - '3'
+  members: ['3']
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: shan-majiagou-china
 - formation: Ust’Stolbovaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: uststolbovaya-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -160,7 +137,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bryantodina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bryantodina

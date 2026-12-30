@@ -6,7 +6,8 @@ placement_note: No recent analysis settles its place inside this group.
 authority: Ni 1983
 type_species: ''
 type_species_note: ''
-summary: Conodont of uncertain order of the Early Ordovician to Middle Ordovician of China, with 2 species listed by PBDB.
+summary: Conodont of uncertain order of the Early Ordovician to Middle Ordovician of China, with 2 species listed
+  by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -33,42 +34,31 @@ species:
 formations:
 - formation: Dawan
   group: ''
-  members:
-  - Lower
-  - Middle
-  - Upper
+  members: [Lower, Middle, Upper]
   country: China
-  regions:
-  - Anhui
-  - Hubei
+  regions: [Anhui, Hubei]
   interval: Arenig
   occurrences: 9
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: dawan-china
 - formation: Zitai
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Floian–Dapingian
   occurrences: 6
-  ma:
-  - 469.4
-  - 477.1
+  ma: [469.4, 477.1]
+  id: zitai-china
 - formation: Honghuayuan
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
-  - Sichuan
+  regions: [Anhui, Sichuan]
   interval: Floian
   occurrences: 6
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: honghuayuan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -87,8 +77,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'R. Wu, I. G. Percival, and R. B. Zhan. 2010. Biodiversification of Early to Middle Ordovician conodonts: a case study
-    from the Zitai Formation of Anhui Province, eastern China. Alcheringa 34(1):75-86'
+  text: 'R. Wu, I. G. Percival, and R. B. Zhan. 2010. Biodiversification of Early to Middle Ordovician conodonts:
+    a case study from the Zitai Formation of Anhui Province, eastern China. Alcheringa 34(1):75-86'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nasusgnathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nasusgnathus

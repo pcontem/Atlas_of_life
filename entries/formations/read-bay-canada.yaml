@@ -1,21 +1,23 @@
 id: read-bay-canada
 name: Read Bay
 rank: formation
-group: ''
+group: Matapedia
 country: Canada
-regions: [Nunavut]
+regions: [British Columbia, Cape Manning, Nunavut, Québec, Yukon]
 location:
-  lat: 75.0
-  lng: -95.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 74.25
+  lng: -97.5
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 432.9
-  last_ma: 422.7
+  last_ma: 419.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal]
+environment: [open shallow subtidal, shallow subtidal indet.]
 lithology: ['"limestone"']
-pbdb_collections: ['26882']
-includes: []
+pbdb_collections: ['26407', '26882']
+includes:
+- PBDB collection “Western Prince of Wales Island, Read Bay Fm. Equivalent, GSC loc. C-8245” has no formation but
+  is a locality of the Read Bay.
 summary: ''
 paleoenvironment: ''
 sources:

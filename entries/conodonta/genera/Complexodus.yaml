@@ -23,46 +23,38 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: krivaya-luka-russia
 - formation: Sularp
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Skania
+  regions: [Skania]
   interval: Kukruse
   occurrences: 1
-  ma:
-  - 456.8
-  - 458.0
+  ma: [456.8, 458.0]
+  id: sularp-sweden
 - formation: Yenwashan
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Sandbian
   occurrences: 1
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: yenwashan-china
 - formation: Gongwusu
   group: ''
   members: []
   country: China
-  regions:
-  - Inner Mongolia
+  regions: [Inner Mongolia]
   interval: Sandbian
   occurrences: 1
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: gongwusu-china
 fossil_material:
   holotype: ''
   material: ''
@@ -81,7 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Complexodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Complexodus
@@ -94,6 +87,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
   reviews: []

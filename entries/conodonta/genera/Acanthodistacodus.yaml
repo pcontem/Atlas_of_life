@@ -6,8 +6,8 @@ placement_note: ''
 authority: Tolmacheva et al. 2024
 type_species: ''
 type_species_note: ''
-summary: Conodont with simple cone-like elements of the Middle Ordovician to Late Ordovician of Russia, with 3 species listed
-  by PBDB.
+summary: Conodont with simple cone-like elements of the Middle Ordovician to Late Ordovician of Russia, with 3 species
+  listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -40,17 +40,13 @@ species:
 formations:
 - formation: Zagornyi
   group: ''
-  members:
-  - Lower
-  - Middle
+  members: [Lower, Middle]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Late Llandeilo–Caradoc
   occurrences: 5
-  ma:
-  - 449.5
-  - 461.1
+  ma: [449.5, 461.1]
+  id: zagornyi-russia
 - formation: Dzherome
   group: ''
   members: []
@@ -58,110 +54,89 @@ formations:
   regions: []
   interval: Sandbian–Katian
   occurrences: 5
-  ma:
-  - 445.2
-  - 458.2
+  ma: [445.2, 458.2]
+  id: dzherome-russia
 - formation: Ancherikovo
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Russia
   regions: []
   interval: Sandbian
   occurrences: 3
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: ancherikovo-russia
 - formation: Amarkan
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 2
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: amarkan-russia
 - formation: Mangazea
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Caradoc
   occurrences: 2
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: mangazea-russia
 - formation: Bratsk
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Russia
   regions: []
   interval: Sandbian–Caradoc
   occurrences: 2
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: bratsk-russia
 - formation: Chertovskaya
   group: Chertovskoi
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Late Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: chertovskaya-russia
 - formation: Krivaya Luka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: krivaya-luka-russia
 - formation: Iltyk
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Dapingian
   occurrences: 1
-  ma:
-  - 469.4
-  - 471.3
+  ma: [469.4, 471.3]
+  id: iltyk-russia
 - formation: Ust’Stolbovaya
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Late Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: uststolbovaya-russia
 - formation: Dzerom
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Sandbian–Katian
   occurrences: 1
-  ma:
-  - 445.2
-  - 458.2
+  ma: [445.2, 458.2]
+  id: dzerom-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -171,8 +146,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: T. Y. Tolmacheva, A. V. Dronov, and N. A. Lykov. 2024. Multielement Conodonts from the Upper Ordovician of the Siberian
-    Platform. Paleontological Journal 58(11):1242-1265
+  text: T. Y. Tolmacheva, A. V. Dronov, and N. A. Lykov. 2024. Multielement Conodonts from the Upper Ordovician
+    of the Siberian Platform. Paleontological Journal 58(11):1242-1265
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Acanthodistacodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acanthodistacodus

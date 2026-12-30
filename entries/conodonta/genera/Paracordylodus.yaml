@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Bendigonian
   occurrences: 2
-  ma:
-  - 473.1
-  - 474.9
+  ma: [473.1, 474.9]
+  id: emanuel-australia
 - formation: San Juan
   group: ''
   members: []
@@ -43,20 +41,17 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Xia Majiagou
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: xia-majiagou-china
 - formation: Kandle
   group: ''
   members: []
@@ -64,9 +59,8 @@ formations:
   regions: []
   interval: Aseri
   occurrences: 1
-  ma:
-  - 461.4
-  - 464.3
+  ma: [461.4, 464.3]
+  id: kandle-estonia
 - formation: Vaginatumkalk
   group: ''
   members: []
@@ -74,9 +68,8 @@ formations:
   regions: []
   interval: Kunda
   occurrences: 1
-  ma:
-  - 464.3
-  - 469.1
+  ma: [464.3, 469.1]
+  id: vaginatumkalk-estonia
 - formation: Ponon Trehue
   group: ''
   members: []
@@ -84,31 +77,26 @@ formations:
   regions: []
   interval: Blackhillsian
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.3
+  ma: [471.3, 475.3]
+  id: ponon-trehue-argentina
 - formation: Marcheta
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Tremadocian
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: marcheta-russia
 - formation: Madaoyu
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: madaoyu-china
 - formation: Dumugol
   group: Taebaek
   members: []
@@ -116,9 +104,8 @@ formations:
   regions: []
   interval: Tremadoc
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.4
+  ma: [477.1, 486.4]
+  id: dumugol-south-korea
 fossil_material:
   holotype: ''
   material: ''
@@ -137,12 +124,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Lindström, M. 1971. Vom Anfang, Hochstand und Ende eines Epikontinentalmeeres. Geol Rundsch 60(2): 419–438. doi:10.1007/BF02000464'
+  text: 'Lindström, M. 1971. Vom Anfang, Hochstand und Ende eines Epikontinentalmeeres. Geol Rundsch 60(2): 419–438.
+    doi:10.1007/BF02000464'
 - kind: literature
-  text: 'Tolmacheva, T.Y. 2002. Apparatus Composition, Growth, And Survivorship Of The Lower Ordovician Conodont paracordylodus
-    Gracilis. Palaeontology 45(2): 209–228. doi:10.1111/1475-4983.00234'
+  text: 'Tolmacheva, T.Y. 2002. Apparatus Composition, Growth, And Survivorship Of The Lower Ordovician Conodont
+    paracordylodus Gracilis. Palaeontology 45(2): 209–228. doi:10.1111/1475-4983.00234'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Paracordylodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paracordylodus
@@ -155,6 +144,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

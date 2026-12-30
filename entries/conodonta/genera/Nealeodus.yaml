@@ -27,28 +27,22 @@ species:
 formations:
 - formation: Shallow Bay
   group: Cow Head
-  members:
-  - Factory Cove
+  members: [Factory Cove]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 4
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
 - formation: Green Point
   group: Cow Head
-  members:
-  - St. Pauls
+  members: [St. Pauls]
   country: Canada
-  regions:
-  - Newfoundland
+  regions: [Newfoundland]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: green-point-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -67,11 +61,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: S. Stouge. 2012. Middle Ordovician (late Dapingian–Darriwilian) conodonts from the Cow Head Group and Lower Head Formation,
-    western Newfoundland, Canada. Canadian Journal of Earth Sciences 49:59-90
+  text: S. Stouge. 2012. Middle Ordovician (late Dapingian–Darriwilian) conodonts from the Cow Head Group and Lower
+    Head Formation, western Newfoundland, Canada. Canadian Journal of Earth Sciences 49:59-90
 - kind: literature
-  text: 'Svend Stouge 2012. Middle Ordovician (late Dapingian–Darriwilian) conodonts from the Cow Head Group and Lower Head
-    Formation, western Newfoundland, Canada. Canadian Journal of Earth Sciences 49(1): 59–90. doi:10.1139/e11-057'
+  text: 'Svend Stouge 2012. Middle Ordovician (late Dapingian–Darriwilian) conodonts from the Cow Head Group and
+    Lower Head Formation, western Newfoundland, Canada. Canadian Journal of Earth Sciences 49(1): 59–90. doi:10.1139/e11-057'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nealeodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nealeodus
@@ -84,6 +78,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

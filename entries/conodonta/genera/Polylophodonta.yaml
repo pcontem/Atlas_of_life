@@ -23,24 +23,20 @@ formations:
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Frasnian–Early Famennian
   occurrences: 2
-  ma:
-  - 368.5
-  - 382.31
+  ma: [368.5, 382.31]
+  id: vilemovice-limestone-czech-republic
 - formation: Krtiny Limestone
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Frasnian–Middle Famennian
   occurrences: 2
-  ma:
-  - 365.2
-  - 382.31
+  ma: [365.2, 382.31]
+  id: krtiny-limestone-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -48,9 +44,10 @@ formations:
   regions: []
   interval: Early Famennian
   occurrences: 2
-  ma:
-  - 368.5
-  - 372.15
+  ma: [368.5, 372.15]
+  id:
+  - unnamed-janczyce-poland
+  - unnamed-loc-pg-palkowa-gora-limestones-debnik-anticline-cracow-region-poland
 fossil_material:
   holotype: ''
   material: ''
@@ -69,7 +66,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Polylophodonta (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polylophodonta
@@ -80,5 +78,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

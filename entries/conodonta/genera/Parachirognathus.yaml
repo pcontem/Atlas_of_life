@@ -6,7 +6,8 @@ placement_note: ''
 authority: ''
 type_species: ''
 type_species_note: ''
-summary: Conodont with stout comb-like elements of the Late Devonian to Late Triassic of Greece, the United States and Serbia.
+summary: Conodont with stout comb-like elements of the Late Devonian to Late Triassic of Greece, the United States
+  and Serbia.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -23,36 +24,34 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Hydra
+  regions: [Chios, Hydra]
   interval: Late Devonian–Carnian
   occurrences: 6
-  ma:
-  - 227.3
-  - 382.31
+  ma: [227.3, 382.31]
+  id:
+  - unnamed-anavatos-greece
+  - unnamed-katavasi-greece
+  - unnamed-marathovouno-greece
+  - unnamed-petassi-island-greece
+  - unnamed-rema-armenis-greece
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Early Triassic
   occurrences: 2
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: unnamed-gulf-oil-company-no-1-dolly-vardes-well-nevada-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Serbia
-  regions:
-  - Serbia
+  regions: [Serbia]
   interval: Early Triassic
   occurrences: 2
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: unnamed-brasina-serbia-serbia
 fossil_material:
   holotype: ''
   material: ''
@@ -71,10 +70,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: Wang Hongmei, Wang Xingli, Li Rongxi, Wei Jiayong 2005. Triassic conodont succession and stage subdivision of the
-    Guandao section, Bianyang, Luodian, Guizhou. Gu sheng wu xue bao = Acta palaeontologica Sinica.
+  text: Wang Hongmei, Wang Xingli, Li Rongxi, Wei Jiayong 2005. Triassic conodont succession and stage subdivision
+    of the Guandao section, Bianyang, Luodian, Guizhou. Gu sheng wu xue bao = Acta palaeontologica Sinica.
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Parachirognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parachirognathus
@@ -85,5 +85,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

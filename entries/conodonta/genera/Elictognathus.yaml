@@ -6,8 +6,8 @@ placement_note: ''
 authority: Cooper 1939
 type_species: ''
 type_species_note: ''
-summary: Conodont with narrow blade-like elements of the Early Carboniferous of China, the United States, Austria and other
-  countries.
+summary: Conodont with narrow blade-like elements of the Early Carboniferous of China, the United States, Austria
+  and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -22,40 +22,31 @@ species: []
 formations:
 - formation: Wangyou
   group: ''
-  members:
-  - Lasha
+  members: [Lasha]
   country: China
-  regions:
-  - Guangxi
-  - Guizhou
+  regions: [Guangxi, Guizhou]
   interval: Hastarian
   occurrences: 11
-  ma:
-  - 353.7
-  - 358.86
+  ma: [353.7, 358.86]
+  id: wangyou-china
 - formation: Carey
   group: ''
-  members:
-  - Sand Branch
+  members: [Sand Branch]
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Chesterian
   occurrences: 2
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: carey-united-states
 - formation: Tongchejiang
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Carboniferous–Visean
   occurrences: 1
-  ma:
-  - 330.3
-  - 358.86
+  ma: [330.3, 358.86]
+  id: tongchejiang-china
 - formation: Pal Grande
   group: ''
   members: []
@@ -63,21 +54,17 @@ formations:
   regions: []
   interval: Hastarian
   occurrences: 1
-  ma:
-  - 353.7
-  - 358.86
+  ma: [353.7, 358.86]
+  id: pal-grande-austria
 - formation: Tin Mountain
   group: ''
-  members:
-  - t2
+  members: [t2]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Osagean
   occurrences: 1
-  ma:
-  - 342.9
-  - 351.9
+  ma: [342.9, 351.9]
+  id: tin-mountain-united-states
 - formation: Wocklum Limestone
   group: ''
   members: []
@@ -85,9 +72,8 @@ formations:
   regions: []
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: wocklum-limestone-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -106,9 +92,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: D.L. Clark, W.C. Sweet, S. M. Bergström, G. Klapper, R. L. Austin, F. H. T. Rhodes, K. J. Müller, W. Ziegler, M. Lindström,
-    J. F. Miller, and A. G. Harris. 1981. Miscellanea, Supplement 2, Conodonta.  In R. C. Moore (ed.), Treatise on Invertebrate
-    Paleontology W(2):1-202
+  text: D.L. Clark, W.C. Sweet, S. M. Bergström, G. Klapper, R. L. Austin, F. H. T. Rhodes, K. J. Müller, W. Ziegler,
+    M. Lindström, J. F. Miller, and A. G. Harris. 1981. Miscellanea, Supplement 2, Conodonta.  In R. C. Moore (ed.),
+    Treatise on Invertebrate Paleontology W(2):1-202
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Elictognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elictognathus

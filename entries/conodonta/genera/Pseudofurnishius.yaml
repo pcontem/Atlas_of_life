@@ -21,40 +21,31 @@ species: []
 formations:
 - formation: Sa'haronim
   group: Ramon
-  members:
-  - Limestone and Gypsum
+  members: [Limestone and Gypsum]
   country: Israel
   regions: []
   interval: Julian–Carnian
   occurrences: 4
-  ma:
-  - 227.3
-  - 237.0
+  ma: [227.3, 237.0]
+  id: sa-haronim-israel
 - formation: Saharonim
   group: ''
-  members:
-  - Fossiliferous Limestone
-  - Limestone and Gypsum
-  - Limestone-Marl
+  members: [Fossiliferous Limestone, Limestone and Gypsum, Limestone-Marl]
   country: Israel
-  regions:
-  - Negev
+  regions: [Negev]
   interval: Fassanian–Longobardian
   occurrences: 3
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: saharonim-israel
 - formation: Muschelkalk
   group: ''
   members: []
   country: Spain
-  regions:
-  - Alicante
+  regions: [Alicante]
   interval: Longobardian
   occurrences: 2
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: muschelkalk-spain
 - formation: Wengen
   group: ''
   members: []
@@ -62,9 +53,8 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: wengen-italy
 - formation: Kodiang Limestone
   group: ''
   members: []
@@ -72,20 +62,17 @@ formations:
   regions: []
   interval: Ladinian
   occurrences: 1
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: kodiang-limestone-malaysia
 - formation: Cañete
   group: Muschelkalk
   members: []
   country: Spain
-  regions:
-  - Cuenca
+  regions: [Cuenca]
   interval: Ladinian
   occurrences: 1
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: canete-spain
 - formation: Unnamed unit
   group: ''
   members: []
@@ -93,9 +80,8 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: unnamed-gradisce-and-sevnik-slovenia
 fossil_material:
   holotype: ''
   material: ''
@@ -114,7 +100,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pseudofurnishius (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudofurnishius
@@ -125,5 +112,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

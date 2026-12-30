@@ -6,8 +6,8 @@ placement_note: ''
 authority: ''
 type_species: Mesotaxis asymmetrica
 type_species_note: The only valid species.
-summary: Conodont related to Palmatolepis of the Middle Devonian to Late Devonian of China, Morocco, Spain and other countries,
-  with one species listed by PBDB.
+summary: Conodont related to Palmatolepis of the Middle Devonian to Late Devonian of China, Morocco, Spain and other
+  countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Givetian–Frasnian
   occurrences: 17
-  ma:
-  - 372.15
-  - 387.95
+  ma: [372.15, 387.95]
+  id: laoyefen-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -44,9 +42,12 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 13
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id:
+  - unnamed-ait-ou-amar-36-1-morocco
+  - unnamed-amessoui-14a-morocco
+  - unnamed-hassi-nebch-43-morocco
+  - unnamed-jbel-bou-ifraherioun-14-morocco
 - formation: Comabella
   group: ''
   members: []
@@ -54,9 +55,8 @@ formations:
   regions: []
   interval: Givetian–Frasnian
   occurrences: 7
-  ma:
-  - 372.15
-  - 387.95
+  ma: [372.15, 387.95]
+  id: comabella-spain
 - formation: Unnamed unit
   group: ''
   members: []
@@ -64,9 +64,10 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 7
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id:
+  - unnamed-arroyo-de-la-cruz-marbella-spain
+  - unnamed-falcona-alta-coral-stromatoporoid-boundstone-micofacies-spain
 - formation: Bouia
   group: Achguig
   members: []
@@ -74,87 +75,71 @@ formations:
   regions: []
   interval: Frasnian
   occurrences: 4
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: bouia-morocco
 - formation: Zhandr Horizon
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangel'skaya Oblast'
+  regions: [Arkhangel'skaya Oblast']
   interval: Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: zhandr-horizon-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Arnsberg
-  - Hessen
+  regions: [Arnsberg, Hessen]
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-burgberg-5-germany
 - formation: Hagen-Balve
   group: ''
-  members:
-  - Eisborn
+  members: [Eisborn]
   country: Germany
   regions: []
   interval: Early Frasnian–Frasnian
   occurrences: 2
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: hagen-balve-germany
 - formation: Rongxian
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Late Devonian
   occurrences: 1
-  ma:
-  - 358.86
-  - 382.31
+  ma: [358.86, 382.31]
+  id: rongxian-china
 - formation: Luijiang
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Late Devonian
   occurrences: 1
-  ma:
-  - 358.86
-  - 382.31
+  ma: [358.86, 382.31]
+  id: luijiang-china
 - formation: Williams Island
   group: ''
   members: []
   country: Canada
-  regions:
-  - Ontario
+  regions: [Ontario]
   interval: Givetian–Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 387.95
+  ma: [372.15, 387.95]
+  id: williams-island-canada
 - formation: Huesa
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
+  regions: [Aragon]
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: huesa-spain
 - formation: Unnamed unit
   group: ''
   members: []
@@ -162,9 +147,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-fs-nr-20-beds-marhouma-km-30-section-sw-algeria-algeria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -172,31 +156,26 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: unnamed-col-de-tribes-s-43-france
 - formation: Gogo
   group: ''
   members: []
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Frasnian
   occurrences: 1
-  ma:
-  - 372.15
-  - 382.31
+  ma: [372.15, 382.31]
+  id: gogo-australia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Iran
-  regions:
-  - Esfahan
+  regions: [Esfahan]
   interval: Early Frasnian
   occurrences: 1
-  ma:
-  - 379.0
-  - 382.31
+  ma: [379.0, 382.31]
+  id: unnamed-chahriseh-sample-gi4-iran
 fossil_material:
   holotype: ''
   material: ''
@@ -215,7 +194,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Mesotaxis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesotaxis

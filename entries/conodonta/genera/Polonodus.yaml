@@ -21,15 +21,13 @@ species: []
 formations:
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 7
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: San Juan
   group: ''
   members: []
@@ -37,9 +35,8 @@ formations:
   regions: []
   interval: Arenig–Darriwilian
   occurrences: 6
-  ma:
-  - 458.2
-  - 477.1
+  ma: [458.2, 477.1]
+  id: san-juan-argentina
 fossil_material:
   holotype: ''
   material: ''
@@ -58,7 +55,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Polonodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polonodus

@@ -59,27 +59,20 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
-  - Hubei
+  regions: [Guizhou, Hubei]
   interval: Griesbachian–Dienerian
   occurrences: 80
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: daye-china
 - formation: Changxing
   group: ''
   members: []
   country: China
-  regions:
-  - Chongqing
-  - Hubei
-  - Zhejiang
+  regions: [Chongqing, Hubei, Zhejiang]
   interval: Changhsingian
   occurrences: 56
-  ma:
-  - 251.902
-  - 254.14
+  ma: [251.902, 254.14]
+  id: changxing-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -87,9 +80,10 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 38
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id:
+  - unnamed-98-47-coquina-limestone-wadi-wasit-oman
+  - unnamed-asselah-boulder-oman
 - formation: Majiaoling
   group: ''
   members: []
@@ -97,81 +91,65 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 20
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: majiaoling-china
 - formation: Black Rock Limestone
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Wales
+  regions: [Wales]
   interval: Ivorian–Chadian
   occurrences: 18
-  ma:
-  - 339.9
-  - 353.7
+  ma: [339.9, 353.7]
+  id: black-rock-limestone-united-kingdom
 - formation: Khunamuh
   group: ''
-  members:
-  - E
-  - E1
-  - E2
-  - E3
+  members: [E, E1, E2, E3]
   country: India
-  regions:
-  - Kashmir
+  regions: [Kashmir]
   interval: Changhsingian–Griesbachian
   occurrences: 16
-  ma:
-  - 251.1
-  - 254.14
+  ma: [251.1, 254.14]
+  id: khunamuh-india
 - formation: Werfen
   group: ''
-  members:
-  - Mazzin
-  - Tesero
-  - Tesero Oolite
+  members: [Mazzin, Tesero, Tesero Oolite]
   country: Italy
   regions: []
   interval: Changhsingian–Griesbachian
   occurrences: 12
-  ma:
-  - 251.1
-  - 254.14
+  ma: [251.1, 254.14]
+  id: werfen-italy
 - formation: Talung
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Changhsingian
   occurrences: 12
-  ma:
-  - 251.902
-  - 254.14
+  ma: [251.902, 254.14]
+  id: talung-china
 - formation: Huangzhishan
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Changhsingian–Griesbachian
   occurrences: 10
-  ma:
-  - 251.1
-  - 254.14
+  ma: [251.1, 254.14]
+  id: huangzhishan-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Asbian–Kashirian
   occurrences: 8
-  ma:
-  - 311.46
-  - 339.9
+  ma: [311.46, 339.9]
+  id:
+  - unnamed-loc-10-js-91-151-sierra-santa-teresa-mexico
+  - unnamed-loc-18-js-91-147-sierra-santa-teresa-section-5-mexico
+  - unnamed-loc-19-js-92-39-sierra-santa-teresa-section-6-mexico
 - formation: Unnamed unit
   group: ''
   members: []
@@ -179,24 +157,19 @@ formations:
   regions: []
   interval: Changhsingian–Dienerian
   occurrences: 7
-  ma:
-  - 250.8
-  - 254.14
+  ma: [250.8, 254.14]
+  id:
+  - unnamed-dorasham-2-section-beds-13b-azerbaijan
+  - unnamed-dorasham-2-section-beds-5-12-azerbaijan
 - formation: Oread Limestone
   group: Shawnee
-  members:
-  - Leavenworth Limestone
+  members: [Leavenworth Limestone]
   country: United States
-  regions:
-  - Iowa
-  - Kansas
-  - Missouri
-  - Nebraska
+  regions: [Iowa, Kansas, Missouri, Nebraska]
   interval: Virgilian
   occurrences: 7
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: oread-limestone-united-states
 - formation: Werfen
   group: ''
   members: []
@@ -204,76 +177,62 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 5
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: werfen-austria
 - formation: Feixianguan
   group: ''
   members: []
   country: China
-  regions:
-  - Sichuan
+  regions: [Sichuan]
   interval: Griesbachian
   occurrences: 5
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: feixianguan-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Carboniferous–Triassic
   occurrences: 5
-  ma:
-  - 201.4
-  - 358.86
+  ma: [201.4, 358.86]
+  id: [unnamed-myrsini-greece, unnamed-sfinari-greece, unnamed-voutas-greece]
 - formation: Transitional Bed
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Changhsingian
   occurrences: 4
-  ma:
-  - 251.902
-  - 254.14
+  ma: [251.902, 254.14]
+  id: transitional-bed-china
 - formation: Qinglong
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Griesbachian
   occurrences: 4
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: qinglong-china
 - formation: Kangshare
   group: ''
-  members:
-  - Otoceras Bed
+  members: [Otoceras Bed]
   country: China
-  regions:
-  - Xizang
+  regions: [Xizang]
   interval: Changhsingian–Griesbachian
   occurrences: 3
-  ma:
-  - 251.1
-  - 254.14
+  ma: [251.1, 254.14]
+  id: kangshare-china
 - formation: Hambast
   group: ''
   members: []
   country: Iran
-  regions:
-  - Abadeh
+  regions: [Abadeh]
   interval: Wuchiapingian–Changhsingian
   occurrences: 3
-  ma:
-  - 251.902
-  - 259.857
+  ma: [251.902, 259.857]
+  id: hambast-iran
 - formation: Hashikadani
   group: ''
   members: []
@@ -281,32 +240,26 @@ formations:
   regions: []
   interval: Early Triassic
   occurrences: 3
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: hashikadani-japan
 - formation: Wild Cow
   group: Madera
-  members:
-  - Pine Shadow
+  members: [Pine Shadow]
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Pennsylvanian–Virgilian
   occurrences: 3
-  ma:
-  - 298.9
-  - 323.4
+  ma: [298.9, 323.4]
+  id: wild-cow-united-states
 - formation: Abu Durba
   group: ''
   members: []
   country: Egypt
-  regions:
-  - Janub Sina
+  regions: [Janub Sina]
   interval: Moscovian
   occurrences: 2
-  ma:
-  - 307.0
-  - 315.2
+  ma: [307.0, 315.2]
+  id: abu-durba-egypt
 - formation: Aleksin
   group: ''
   members: []
@@ -314,20 +267,17 @@ formations:
   regions: []
   interval: Visean
   occurrences: 2
-  ma:
-  - 330.3
-  - 346.7
+  ma: [330.3, 346.7]
+  id: aleksin-russia
 - formation: Gerennavar Limestone
   group: ''
-  members:
-  - '"transitional bedset"'
+  members: ['"transitional bedset"']
   country: Hungary
   regions: []
   interval: Changhsingian–Dienerian
   occurrences: 2
-  ma:
-  - 250.8
-  - 254.14
+  ma: [250.8, 254.14]
+  id: gerennavar-limestone-hungary
 - formation: E-Lert
   group: ''
   members: []
@@ -335,21 +285,17 @@ formations:
   regions: []
   interval: Kungurian–Roadian
   occurrences: 2
-  ma:
-  - 266.9
-  - 283.3
+  ma: [266.9, 283.3]
+  id: e-lert-thailand
 - formation: Hodder Mudstone
   group: ''
-  members:
-  - Rain Gill Limestone
+  members: [Rain Gill Limestone]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Arundian
   occurrences: 2
-  ma:
-  - 339.9
-  - 346.7
+  ma: [339.9, 346.7]
+  id: hodder-mudstone-united-kingdom
 - formation: Shabaowan
   group: ''
   members: []
@@ -357,43 +303,35 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 2
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: shabaowan-china
 - formation: Episkopi
   group: ''
   members: []
   country: Greece
-  regions:
-  - Attica
+  regions: [Attica]
   interval: Wuchiapingian
   occurrences: 2
-  ma:
-  - 254.14
-  - 259.857
+  ma: [254.14, 259.857]
+  id: episkopi-greece
 - formation: Mauch Chunk
   group: ''
-  members:
-  - Wymps Gap
+  members: [Wymps Gap]
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Brigantian–Pendleian
   occurrences: 1
-  ma:
-  - 326.9
-  - 335.9
+  ma: [326.9, 335.9]
+  id: mauch-chunk-united-states
 - formation: Bangor Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: bangor-limestone-united-states
 - formation: Wordie Creek
   group: ''
   members: []
@@ -401,9 +339,8 @@ formations:
   regions: []
   interval: Griesbachian–Dienerian
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: wordie-creek-greenland
 - formation: Venev
   group: ''
   members: []
@@ -411,9 +348,8 @@ formations:
   regions: []
   interval: Visean
   occurrences: 1
-  ma:
-  - 330.3
-  - 346.7
+  ma: [330.3, 346.7]
+  id: venev-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -421,54 +357,44 @@ formations:
   regions: []
   interval: Serpukhovian
   occurrences: 1
-  ma:
-  - 323.4
-  - 330.3
+  ma: [323.4, 330.3]
+  id: unnamed-polotnyany-zavod-quarry-loc-0505-bed-1-russia
 - formation: Kuzyama
   group: ''
   members: []
   country: Russia
-  regions:
-  - Komi
+  regions: [Komi]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: kuzyama-russia
 - formation: Maokou
   group: ''
   members: []
   country: China
-  regions:
-  - Sichuan
+  regions: [Sichuan]
   interval: Capitanian
   occurrences: 1
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id: maokou-china
 - formation: Bellerophon Limestone
   group: ''
-  members:
-  - Bulla
+  members: [Bulla]
   country: Italy
   regions: []
   interval: Changhsingian
   occurrences: 1
-  ma:
-  - 251.902
-  - 254.14
+  ma: [251.902, 254.14]
+  id: bellerophon-limestone-italy
 - formation: Moleen
   group: Ely
-  members:
-  - Unit 60
+  members: [Unit 60]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: moleen-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -476,9 +402,8 @@ formations:
   regions: []
   interval: Wordian
   occurrences: 1
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: unnamed-rupe-del-passo-di-burgio-sosio-valley-italy
 - formation: Pamucak
   group: ''
   members: []
@@ -486,9 +411,8 @@ formations:
   regions: []
   interval: Wordian
   occurrences: 1
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: pamucak-turkey
 - formation: '"Bituminous Limestone"'
   group: ''
   members: []
@@ -496,20 +420,17 @@ formations:
   regions: []
   interval: Changhsingian
   occurrences: 1
-  ma:
-  - 251.902
-  - 254.14
+  ma: [251.902, 254.14]
+  id: bituminous-limestone-serbia
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Kungurian
   occurrences: 1
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: unnamed-george-inlet-revillagigedo-island-united-states
 - formation: Khuff
   group: ''
   members: []
@@ -517,20 +438,17 @@ formations:
   regions: []
   interval: Wordian
   occurrences: 1
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: khuff-oman
 - formation: Zulla
   group: ''
-  members:
-  - Limestone and Shale
+  members: [Limestone and Shale]
   country: Oman
   regions: []
   interval: Olenekian–Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 250.8
+  ma: [241.464, 250.8]
+  id: zulla-oman
 - formation: Unnamed unit
   group: ''
   members: []
@@ -538,9 +456,8 @@ formations:
   regions: []
   interval: Induan
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: unnamed-horizon-r10-f177-2-4-whk1-section-waiheke-island-new-zealand
 - formation: Bamchi
   group: ''
   members: []
@@ -548,9 +465,8 @@ formations:
   regions: []
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: bamchi-south-korea
 - formation: Panjang
   group: ''
   members: []
@@ -558,42 +474,35 @@ formations:
   regions: []
   interval: Griesbachian
   occurrences: 1
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: panjang-nepal
 - formation: Vikinghogda
   group: Sassendalen
-  members:
-  - Deltadalen
+  members: [Deltadalen]
   country: Svalbard
   regions: []
   interval: Griesbachian
   occurrences: 1
-  ma:
-  - 251.1
-  - 251.902
+  ma: [251.1, 251.902]
+  id: vikinghogda-svalbard
 - formation: Kinkaid
   group: ''
   members: []
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: kinkaid-united-states
 - formation: Minturn
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Desmoinesian
   occurrences: 1
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: minturn-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -624,20 +533,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Bruce R. Wardlaw 2015. Conodont faunas from a complete basinal succession of the upper part of the Wordian (Middle
-    Permian, Guadalupian, West Texas). Micropaleontology 61(4–5): 257–292. doi:10.47894/mpal.61.4.02'
+  text: 'Bruce R. Wardlaw 2015. Conodont faunas from a complete basinal succession of the upper part of the Wordian
+    (Middle Permian, Guadalupian, West Texas). Micropaleontology 61(4–5): 257–292. doi:10.47894/mpal.61.4.02'
 - kind: literature
-  text: 'Yi-chun Zhang 2012. Implications of Kungurian (Early Permian) conodonts from Hatahoko, Japan, for correlation between
-    the Tethyan and international timescales. Micropaleontology 58(6): 505–522. doi:10.47894/mpal.58.6.03'
+  text: 'Yi-chun Zhang 2012. Implications of Kungurian (Early Permian) conodonts from Hatahoko, Japan, for correlation
+    between the Tethyan and international timescales. Micropaleontology 58(6): 505–522. doi:10.47894/mpal.58.6.03'
 - kind: literature
-  text: 'Nicoli R.S.. 2002. New species of the conodont Genus Hindeodus and the conodont biostratigraphy of the Permian–Triassic
-    boundary interval. Journal of Asian Earth Sciences 20(6): 609–631. doi:10.1016/S1367-9120(02)00021-4'
+  text: 'Nicoli R.S.. 2002. New species of the conodont Genus Hindeodus and the conodont biostratigraphy of the
+    Permian–Triassic boundary interval. Journal of Asian Earth Sciences 20(6): 609–631. doi:10.1016/S1367-9120(02)00021-4'
 - kind: literature
   text: 'Kozur H.W. 1995. The importance of ''''Hindeodus parvus'''' (Conodonta) for the definition of the Permian-Triassic
-    boundary and evaluation of the proposed sections for a global stratotype section and point (GSSP) for the base of the
-    Triassic. Geologija 38(37): 173–213. doi:10.5474/geologija.1995.007'
+    boundary and evaluation of the proposed sections for a global stratotype section and point (GSSP) for the base
+    of the Triassic. Geologija 38(37): 173–213. doi:10.5474/geologija.1995.007'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hindeodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hindeodus
@@ -650,7 +560,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'The PBDB range is very long: it probably includes old, wide uses of the name; check it against a recent revision.'
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

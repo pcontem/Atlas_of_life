@@ -3,7 +3,7 @@ rank: genus
 parent: gondolellidae
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Mosher 1968
 type_species: Cypridodella spengleri
 type_species_note: The only valid species.
 summary: Triassic conodont named for comb-like elements that belong to the apparatus of gondolellids.
@@ -29,15 +29,16 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Crete
-  - Hydra
+  regions: [Chios, Crete, Hydra]
   interval: Late Devonian–Norian
   occurrences: 18
-  ma:
-  - 205.7
-  - 382.31
+  ma: [205.7, 382.31]
+  id:
+  - unnamed-anavatos-greece
+  - unnamed-katavasi-greece
+  - unnamed-mandraki-greece
+  - unnamed-marathovouno-greece
+  - unnamed-myrsini-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -45,9 +46,8 @@ formations:
   regions: []
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: unnamed-studence-slovenia-slovenia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -55,20 +55,17 @@ formations:
   regions: []
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: unnamed-zvornik-bosnia-and-herzegovina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Serbia
-  regions:
-  - Serbia
+  regions: [Serbia]
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: unnamed-jasak-serbia-serbia
 - formation: Füred
   group: ''
   members: []
@@ -76,9 +73,8 @@ formations:
   regions: []
   interval: Julian
   occurrences: 1
-  ma:
-  - 233.6
-  - 237.0
+  ma: [233.6, 237.0]
+  id: fured-hungary
 - formation: Väszoly
   group: ''
   members: []
@@ -86,9 +82,8 @@ formations:
   regions: []
   interval: Fassanian
   occurrences: 1
-  ma:
-  - 239.48
-  - 241.464
+  ma: [239.48, 241.464]
+  id: vaszoly-hungary
 - formation: Buchenstein
   group: ''
   members: []
@@ -96,9 +91,8 @@ formations:
   regions: []
   interval: Longobardian
   occurrences: 1
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: buchenstein-hungary
 - formation: Kossen
   group: ''
   members: []
@@ -106,9 +100,8 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: kossen-austria
 fossil_material:
   holotype: ''
   material: ''
@@ -127,7 +120,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cypridodella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cypridodella
@@ -140,7 +134,9 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - Named as a form genus for one kind of element; it may belong to the apparatus of another genus.
-  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

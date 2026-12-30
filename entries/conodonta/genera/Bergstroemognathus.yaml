@@ -6,8 +6,8 @@ placement_note: ''
 authority: Serpagli 1974
 type_species: Bergstroemognathus extensus
 type_species_note: The only valid species.
-summary: Conodont with fan-like elements of the Early Ordovician to Middle Ordovician of China, Australia, Argentina and other
-  countries, with one species listed by PBDB.
+summary: Conodont with fan-like elements of the Early Ordovician to Middle Ordovician of China, Australia, Argentina
+  and other countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,38 +30,29 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
-  - Sichuan
+  regions: [Hubei, Sichuan]
   interval: Arenig
   occurrences: 26
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
 - formation: Dawan
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: China
-  regions:
-  - Hubei
-  - JiangSu
+  regions: [Hubei, JiangSu]
   interval: Dawan
   occurrences: 4
-  ma:
-  - 466.6
-  - 478.8
+  ma: [466.6, 478.8]
+  id: dawan-china
 - formation: Emanuel
   group: ''
   members: []
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Bendigonian
   occurrences: 3
-  ma:
-  - 473.1
-  - 474.9
+  ma: [473.1, 474.9]
+  id: emanuel-australia
 - formation: San Juan
   group: ''
   members: []
@@ -69,31 +60,26 @@ formations:
   regions: []
   interval: Arenig
   occurrences: 2
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
 - formation: Qumes
   group: ''
-  members:
-  - Raziabad
+  members: [Raziabad]
   country: Iran
   regions: []
   interval: Dapingian
   occurrences: 2
-  ma:
-  - 469.4
-  - 471.3
+  ma: [469.4, 471.3]
+  id: qumes-iran
 - formation: Zitai
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Floian
   occurrences: 2
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: zitai-china
 - formation: Ponon Trehue
   group: ''
   members: []
@@ -101,56 +87,44 @@ formations:
   regions: []
   interval: Tulean–Blackhillsian
   occurrences: 2
-  ma:
-  - 471.3
-  - 481.7
+  ma: [471.3, 481.7]
+  id: ponon-trehue-argentina
 - formation: Lianjiashan
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: lianjiashan-china
 - formation: Fort Cassin
   group: Beekmantown
-  members:
-  - Sciota
+  members: [Sciota]
   country: United States
-  regions:
-  - New York
+  regions: [New York]
   interval: Cassinian
   occurrences: 1
-  ma:
-  - 471.3
-  - 483.4
+  ma: [471.3, 483.4]
+  id: fort-cassin-united-states
 - formation: Kirtonryggen
   group: ''
-  members:
-  - Nordporten
+  members: [Nordporten]
   country: Norway
-  regions:
-  - Spitsbergen
+  regions: [Spitsbergen]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: kirtonryggen-norway
 - formation: Skoki
   group: ''
-  members:
-  - Sikanni Chief
+  members: [Sikanni Chief]
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Blackhillsian
   occurrences: 1
-  ma:
-  - 471.3
-  - 475.3
+  ma: [471.3, 475.3]
+  id: skoki-canada
 - formation: Kaki Bukit
   group: ''
   members: []
@@ -158,65 +132,53 @@ formations:
   regions: []
   interval: Middle Ordovician
   occurrences: 1
-  ma:
-  - 458.2
-  - 471.3
+  ma: [458.2, 471.3]
+  id: kaki-bukit-malaysia
 - formation: Lower Setul
   group: ''
-  members:
-  - H
+  members: [H]
   country: Malaysia
   regions: []
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: lower-setul-malaysia
 - formation: Sluice Box
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - Maruia
+  regions: [Maruia]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: sluice-box-new-zealand
 - formation: Willara
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: willara-australia
 - formation: Madaoyu
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Floian
   occurrences: 1
-  ma:
-  - 471.3
-  - 477.1
+  ma: [471.3, 477.1]
+  id: madaoyu-china
 - formation: Hunghuayuan
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Tremadocian
   occurrences: 1
-  ma:
-  - 477.1
-  - 486.85
+  ma: [477.1, 486.85]
+  id: hunghuayuan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -235,7 +197,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bergstroemognathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bergstroemognathus

@@ -6,8 +6,8 @@ placement_note: ''
 authority: Norby and Rexroad 1985
 type_species: ''
 type_species_note: ''
-summary: Ozarkodinid conodont of the Early Carboniferous to Late Carboniferous of the United Kingdom, the United States and
-  Malaysia, with 2 species listed by PBDB.
+summary: Ozarkodinid conodont of the Early Carboniferous to Late Carboniferous of the United Kingdom, the United
+  States and Malaysia, with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -34,60 +34,49 @@ species:
 formations:
 - formation: Hodder Mudstone
   group: ''
-  members:
-  - Rain Gill Limestone
+  members: [Rain Gill Limestone]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Arundian
   occurrences: 2
-  ma:
-  - 339.9
-  - 346.7
+  ma: [339.9, 346.7]
+  id: hodder-mudstone-united-kingdom
 - formation: Kinkaid
   group: ''
   members: []
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Chesterian
   occurrences: 2
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: kinkaid-united-states
 - formation: Big Snowy
   group: ''
   members: []
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: big-snowy-united-states
 - formation: Bluefield Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: bluefield-shale-united-states
 - formation: Panching limestone
   group: Kuantan
   members: []
   country: Malaysia
-  regions:
-  - Pahang
+  regions: [Pahang]
   interval: Namurian
   occurrences: 1
-  ma:
-  - 318.7
-  - 330.3
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
 fossil_material:
   holotype: ''
   material: ''
@@ -106,7 +95,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Vogelgnathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vogelgnathus

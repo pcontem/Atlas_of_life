@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: Dzik 2002
 type_species: ''
 type_species_note: ''
-summary: Ozarkodinid conodont of the late Silurian to Early Devonian of Canada, Austria, the United States and other countries,
-  with 2 species listed by PBDB.
+summary: Ozarkodinid conodont of the late Silurian to Early Devonian of Canada, Austria, the United States and other
+  countries, with 2 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -36,15 +36,18 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
-  - Yukon
-  - Yukon Territory
+  regions: [Nunavut, Yukon, Yukon Territory]
   interval: Pridoli–Lochkovian
   occurrences: 58
-  ma:
-  - 413.02
-  - 422.7
+  ma: [413.02, 422.7]
+  id:
+  - unnamed-baillie-hamilton-island-section-11-unit-8-gsc-loc-c26943-canada
+  - unnamed-baillie-hamilton-island-section-12-unit-15-gsc-loc-c26973-canada
+  - unnamed-brachiopods-of-the-pridolian-of-royal-creek-canada
+  - unnamed-quadrithyris-zone-brachiopods-prince-of-wales-is-gsc-loc-c8223-canada
+  - unnamed-royal-creek-ii-partial-section-at-145-5-146-1-m-canada
+  - unnamed-unnamed-fmn-120-m-beneath-unit-1-western-prince-of-wales-island-canada
+  - unnamed-western-prince-of-wales-island-section-7-unit-2-gsc-loc-c26848-canada
 - formation: Rauchkofel
   group: ''
   members: []
@@ -52,108 +55,89 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 34
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rauchkofel-austria
 - formation: Windmill Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 30
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: windmill-limestone-united-states
 - formation: Sundre
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian–Pridoli
   occurrences: 30
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id: sundre-sweden
 - formation: Roberts Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Ludfordian–Lochkovian
   occurrences: 17
-  ma:
-  - 413.02
-  - 425.0
+  ma: [413.02, 425.0]
+  id: roberts-mountain-united-states
 - formation: Hamra
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian
   occurrences: 17
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: hamra-sweden
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Lochkovian
   occurrences: 16
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: unnamed-wcam-sample-193-3-australia
 - formation: Delorme
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Lochkovian
   occurrences: 14
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: delorme-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Arnsberg
+  regions: [Arnsberg]
   interval: Early Devonian–Givetian
   occurrences: 11
-  ma:
-  - 382.31
-  - 419.62
+  ma: [382.31, 419.62]
+  id: unnamed-burgberg-5-germany
 - formation: Camelford
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli
   occurrences: 9
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: camelford-australia
 - formation: Denay Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Eifelian
   occurrences: 6
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: denay-limestone-united-states
 - formation: Unnamed unit
   group: Eisenberg
   members: []
@@ -161,9 +145,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 6
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: eisenberg-group-austria
 - formation: Pozary
   group: ''
   members: []
@@ -171,9 +154,8 @@ formations:
   regions: []
   interval: Ludfordian–Pridoli
   occurrences: 4
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id: pozary-czech-republic
 - formation: B
   group: ''
   members: []
@@ -181,33 +163,29 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 4
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: b-morocco
 - formation: Lochkov
   group: ''
-  members:
-  - Kotys Limestone
-  - Radotin Limestone
+  members: [Kotys Limestone, Radotin Limestone]
   country: Czech Republic
-  regions:
-  - Prague
+  regions: [Prague]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lochkov-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Ludfordian–Helderbergian
   occurrences: 3
-  ma:
-  - 393.47
-  - 425.0
+  ma: [393.47, 425.0]
+  id:
+  - unnamed-ceratiocaris-community-upper-ludlow-to-lochkovian-italy
+  - unnamed-kopaninoceras-community-lochkovian-italy
+  - unnamed-mason-porcus-east-mp2-through-mp5a-italy
 - formation: Megarella
   group: ''
   members: []
@@ -215,44 +193,35 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 3
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: megarella-austria
 - formation: Rabbit Hill Limestone
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rabbit-hill-limestone-united-states
 - formation: Greenfield
   group: ''
   members: []
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Ludlow
   occurrences: 2
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: greenfield-united-states
 - formation: Luesma
   group: ''
-  members:
-  - d1b
-  - d1c
+  members: [d1b, d1c]
   country: Spain
   regions: []
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: luesma-spain
 - formation: Kopanina
   group: ''
   members: []
@@ -260,20 +229,17 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: kopanina-czech-republic
 - formation: Garra
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: garra-australia
 - formation: Whitcliffe
   group: ''
   members: []
@@ -281,31 +247,26 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: whitcliffe-united-kingdom
 - formation: Wadleigh Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Eifelian–Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 393.47
+  ma: [382.31, 393.47]
+  id: wadleigh-limestone-united-states
 - formation: Road River
   group: ''
   members: []
   country: Canada
-  regions:
-  - Yukon
+  regions: [Yukon]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: road-river-canada
 - formation: Kalvitza
   group: ''
   members: []
@@ -313,76 +274,62 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: kalvitza-russia
 - formation: Fluminimaggiore
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Wenlock–Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 432.9
+  ma: [419.62, 432.9]
+  id: fluminimaggiore-italy
 - formation: Drake Bay
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: drake-bay-canada
 - formation: Carazo
   group: Pineda
-  members:
-  - upper
+  members: [upper]
   country: Spain
-  regions:
-  - Palencia
+  regions: [Palencia]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: carazo-spain
 - formation: Lebanza
   group: Pineda
   members: []
   country: Spain
-  regions:
-  - Palencia
+  regions: [Palencia]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lebanza-spain
 - formation: Blumau
   group: ''
   members: []
   country: Austria
-  regions:
-  - Burgenland
+  regions: [Burgenland]
   interval: Ludlow–Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 426.7
+  ma: [419.62, 426.7]
+  id: blumau-austria
 - formation: Soda Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: soda-creek-united-states
 - formation: Comabella
   group: ''
   members: []
@@ -390,9 +337,8 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: comabella-spain
 - formation: Hossei
   group: ''
   members: []
@@ -400,42 +346,35 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: hossei-morocco
 - formation: Camelford Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pridoli–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 422.7
+  ma: [410.62, 422.7]
+  id: camelford-limestone-australia
 - formation: Garra Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: garra-limestone-australia
 - formation: Hamra-Sundre
   group: sudret
   members: []
   country: Sweden
-  regions:
-  - Gotland
+  regions: [Gotland]
   interval: Ludfordian–Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 425.0
+  ma: [419.62, 425.0]
+  id: hamra-sundre-sweden
 - formation: Downton Castle Sandstone
   group: ''
   members: []
@@ -443,9 +382,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: downton-castle-sandstone-united-kingdom
 - formation: Upper Whitcliffe
   group: ''
   members: []
@@ -453,9 +391,8 @@ formations:
   regions: []
   interval: Ludfordian
   occurrences: 1
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: upper-whitcliffe-united-kingdom
 - formation: Pagegiai
   group: ''
   members: []
@@ -463,20 +400,17 @@ formations:
   regions: []
   interval: Kuressaare
   occurrences: 1
-  ma:
-  - 422.7
-  - 423.0
+  ma: [422.7, 423.0]
+  id: pagegiai-estonia
 - formation: Sette-Daban
   group: Nelyudimaya
   members: []
   country: Russia
-  regions:
-  - Sakha Republic
+  regions: [Sakha Republic]
   interval: Early Lochkovian
   occurrences: 1
-  ma:
-  - 416.8
-  - 419.62
+  ma: [416.8, 419.62]
+  id: sette-daban-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -495,8 +429,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: P. C. J. Donoghue, M. A. Purnell, R. J. Aldridge, and S. Zhang. 2008. The interrelationships of 'complex' conodonts
-    (Vertebrata). Journal of Systematic Palaeontology 6(2):119-153
+  text: P. C. J. Donoghue, M. A. Purnell, R. J. Aldridge, and S. Zhang. 2008. The interrelationships of 'complex'
+    conodonts (Vertebrata). Journal of Systematic Palaeontology 6(2):119-153
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nicollidina (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nicollidina

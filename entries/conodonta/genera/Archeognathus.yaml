@@ -33,28 +33,22 @@ species:
 formations:
 - formation: Dutchtown
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Cassinian
   occurrences: 2
-  ma:
-  - 471.3
-  - 483.4
+  ma: [471.3, 483.4]
+  id: dutchtown-united-states
 - formation: Winnipeg
   group: ''
-  members:
-  - South Piney
+  members: [South Piney]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Mohawkian
   occurrences: 2
-  ma:
-  - 451.0
-  - 457.3
+  ma: [451.0, 457.3]
+  id: winnipeg-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -113,6 +107,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

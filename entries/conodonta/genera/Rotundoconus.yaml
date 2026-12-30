@@ -26,32 +26,26 @@ formations:
   regions: []
   interval: Furongian
   occurrences: 7
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: hwajeol-south-korea
 - formation: Fengshan
   group: ''
   members: []
   country: China
-  regions:
-  - Jilin
-  - Jilin Provence
+  regions: [Jilin, Jilin Provence]
   interval: Niuchehean
   occurrences: 5
-  ma:
-  - 486.85
-  - 491.0
+  ma: [486.85, 491.0]
+  id: fengshan-china
 - formation: Bliss Sandstone
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Sunwaptan
   occurrences: 1
-  ma:
-  - 488.9
-  - 493.5
+  ma: [488.9, 493.5]
+  id: bliss-sandstone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -70,8 +64,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: B.-S. Lee and K.-S. Seo. 2008. Conodonts from the Hwajeol Formation (Upper Cambrian) in the Seokgaejae area, southeast
-    margin of the Taebaeksan Basin. Geosciences Journal 12(3):233-242
+  text: B.-S. Lee and K.-S. Seo. 2008. Conodonts from the Hwajeol Formation (Upper Cambrian) in the Seokgaejae area,
+    southeast margin of the Taebaeksan Basin. Geosciences Journal 12(3):233-242
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rotundoconus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rotundoconus

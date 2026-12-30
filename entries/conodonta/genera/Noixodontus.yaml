@@ -23,24 +23,20 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Hirnantian
   occurrences: 15
-  ma:
-  - 443.1
-  - 445.2
+  ma: [443.1, 445.2]
+  id: keel-united-states
 - formation: Noix Limestone
   group: Edgewood
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Gamachian
   occurrences: 4
-  ma:
-  - 443.1
-  - 445.5
+  ma: [443.1, 445.5]
+  id: noix-limestone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -59,8 +55,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. D. McCracken and C. R. Barnes. 1982. Restudy of conodonts (Late Ordovician – Early Silurian) from the Edgewood
-    Group, Clarksville, Missouri. Canadian Journal of Earth Sciences 19(7):1474-1485
+  text: A. D. McCracken and C. R. Barnes. 1982. Restudy of conodonts (Late Ordovician – Early Silurian) from the
+    Edgewood Group, Clarksville, Missouri. Canadian Journal of Earth Sciences 19(7):1474-1485
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Noixodontus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Noixodontus

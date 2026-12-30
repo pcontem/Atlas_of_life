@@ -26,9 +26,8 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: unnamed-katsuyama-section-inuyama-kb1-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -47,10 +46,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: Lars Fåhraeus, C. Christopher Ryley 1989. Multielement species of Misikella Kozur and Mock, 1974 and Axiothea n.gen.
-    (Conodonta) from the Mamonia Complex (Upper Triassic), Cyprus. Canadian Journal of Earth Sciences. doi:10.1139/e89-106
+  text: Lars Fåhraeus, C. Christopher Ryley 1989. Multielement species of Misikella Kozur and Mock, 1974 and Axiothea
+    n.gen. (Conodonta) from the Mamonia Complex (Upper Triassic), Cyprus. Canadian Journal of Earth Sciences. doi:10.1139/e89-106
   url: https://doi.org/10.1139/e89-106
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Axiothea (downloaded 2026-12-30).
@@ -65,5 +65,6 @@ curation:
   checked_on: ''
   notes:
   - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
-  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
   reviews: []

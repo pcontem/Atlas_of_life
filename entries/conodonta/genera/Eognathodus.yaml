@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group; PBDB fil
 authority: ''
 type_species: Eognathodus sulcatus
 type_species_note: The only valid species.
-summary: Ozarkodinid conodont of the Early Devonian of Australia, Germany, the United States and other countries, with one
-  species listed by PBDB.
+summary: Ozarkodinid conodont of the Early Devonian of Australia, Germany, the United States and other countries,
+  with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Pragian
   occurrences: 8
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: garra-limestone-australia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -44,20 +42,17 @@ formations:
   regions: []
   interval: Early Devonian
   occurrences: 3
-  ma:
-  - 393.47
-  - 419.62
+  ma: [393.47, 419.62]
+  id: unnamed-flemersbach-frankenwald-bed-2a-germany
 - formation: Karheen
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
+  regions: [Alaska]
   interval: Pragian
   occurrences: 2
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: karheen-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -65,53 +60,44 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 2
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: unnamed-outcrop-3-sample-m40a-russia
 - formation: Nagaoling
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Lochkovian–Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 419.62
+  ma: [410.62, 419.62]
+  id: nagaoling-china
 - formation: Saint-Cenere
   group: ''
   members: []
   country: France
-  regions:
-  - Mayenne
+  regions: [Mayenne]
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: saint-cenere-france
 - formation: Waratah Limestone
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Pragian–Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 413.02
+  ma: [399.5, 413.02]
+  id: waratah-limestone-australia
 - formation: Buchan Caves Limestone
   group: Buchan
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Pragian–Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 413.02
+  ma: [393.47, 413.02]
+  id: buchan-caves-limestone-australia
 - formation: Madmon
   group: ''
   members: []
@@ -119,32 +105,26 @@ formations:
   regions: []
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: madmon-uzbekistan
 - formation: Nakaoling
   group: ''
   members: []
   country: China
-  regions:
-  - Guangxi
+  regions: [Guangxi]
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: nakaoling-china
 - formation: Rabbit Hill Limestone
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: rabbit-hill-limestone-united-states
 - formation: B
   group: ''
   members: []
@@ -152,20 +132,17 @@ formations:
   regions: []
   interval: Givetian
   occurrences: 1
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: b-morocco
 - formation: Drake Bay
   group: ''
   members: []
   country: Canada
-  regions:
-  - Nunavut
+  regions: [Nunavut]
   interval: Pragian
   occurrences: 1
-  ma:
-  - 410.62
-  - 413.02
+  ma: [410.62, 413.02]
+  id: drake-bay-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -184,7 +161,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eognathodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eognathodus

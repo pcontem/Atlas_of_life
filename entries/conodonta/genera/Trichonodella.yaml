@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group.
 authority: Branson and Branson 1947
 type_species: ''
 type_species_note: ''
-summary: Conodont of uncertain order of the Late Ordovician to Early Devonian of the United States, Western Sahara, Greece
-  and other countries, with 4 species listed by PBDB.
+summary: Conodont of uncertain order of the Late Ordovician to Early Devonian of the United States, Western Sahara,
+  Greece and other countries, with 4 species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -48,39 +48,29 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
-  - Ohio
+  regions: [Kentucky, Ohio]
   interval: Llandovery
   occurrences: 42
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: esill-shale-united-states
 - formation: Brassfield
   group: ''
-  members:
-  - Lee Creek
+  members: [Lee Creek]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Llandovery
   occurrences: 28
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: brassfield-united-states
 - formation: Salamonie
   group: ''
-  members:
-  - Laurel
-  - Osgood
+  members: [Laurel, Osgood]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Silurian
   occurrences: 15
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: salamonie-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -88,58 +78,51 @@ formations:
   regions: []
   interval: Ludfordian–Late Frasnian
   occurrences: 5
-  ma:
-  - 372.15
-  - 425.0
+  ma: [372.15, 425.0]
+  id:
+  - unnamed-shh-11-saguia-el-hamra-western-sahara
+  - unnamed-shh-20-atuila-western-sahara
+  - unnamed-shh-60-uad-el-feida-western-sahara
+  - unnamed-shh-8a-raudat-el-hach-western-sahara
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
+  regions: [Chios]
   interval: Silurian–Middle Triassic
   occurrences: 4
-  ma:
-  - 237.0
-  - 443.1
+  ma: [237.0, 443.1]
+  id:
+  - unnamed-kardamyla-greece
+  - unnamed-katavasi-greece
+  - unnamed-kipouries-greece
 - formation: Lochkov
   group: ''
-  members:
-  - Kotys Limestone
-  - Radotin
-  - Radotin Limestone
+  members: [Kotys Limestone, Radotin, Radotin Limestone]
   country: Czech Republic
-  regions:
-  - Prague
+  regions: [Prague]
   interval: Lochkovian
   occurrences: 3
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: lochkov-czech-republic
 - formation: Amarkan
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 3
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: amarkan-russia
 - formation: Salamonie Dolomite
   group: ''
-  members:
-  - Osgood
-  - Osgood Shale
+  members: [Osgood, Osgood Shale]
   country: United States
-  regions:
-  - Indiana
+  regions: [Indiana]
   interval: Telychian–Sheinwoodian
   occurrences: 3
-  ma:
-  - 430.6
-  - 438.6
+  ma: [430.6, 438.6]
+  id: salamonie-dolomite-united-states
 - formation: Pozary
   group: ''
   members: []
@@ -147,9 +130,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: pozary-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -157,9 +139,8 @@ formations:
   regions: []
   interval: Pridoli
   occurrences: 2
-  ma:
-  - 419.62
-  - 422.7
+  ma: [419.62, 422.7]
+  id: unnamed-pure-limestone-facies-pridolian-barrandian-s-d-boundary-section-czech-republic
 - formation: Unnamed unit
   group: des Rich
   members: []
@@ -167,54 +148,44 @@ formations:
   regions: []
   interval: Pridoli–Lochkovian
   occurrences: 2
-  ma:
-  - 413.02
-  - 422.7
+  ma: [413.02, 422.7]
+  id: [des-rich-group-morocco, unnamed-fauna-of-level-1-anti-atlas-morocco]
 - formation: Zagornyi
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Late Llandeilo
   occurrences: 2
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: zagornyi-russia
 - formation: Névremont
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Givetian
   occurrences: 2
-  ma:
-  - 382.31
-  - 387.95
+  ma: [382.31, 387.95]
+  id: nevremont-belgium
 - formation: '''A'''
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Eifelian
   occurrences: 2
-  ma:
-  - 387.95
-  - 393.47
+  ma: [387.95, 393.47]
+  id: a-belgium
 - formation: Bainbridge
   group: ''
   members: []
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Ludfordian
   occurrences: 2
-  ma:
-  - 422.7
-  - 425.0
+  ma: [422.7, 425.0]
+  id: bainbridge-united-states
 - formation: Lower Setul Limestone
   group: ''
   members: []
@@ -222,31 +193,26 @@ formations:
   regions: []
   interval: Llandeilian–Katian
   occurrences: 2
-  ma:
-  - 445.2
-  - 461.1
+  ma: [445.2, 461.1]
+  id: lower-setul-limestone-malaysia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Darriwilian
   occurrences: 2
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: unnamed-moyero-river-outcrop-71-krivolukian-o2kv-russia
 - formation: Hidden Valley Dolomite
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Llandovery
   occurrences: 2
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: hidden-valley-dolomite-united-states
 - formation: Kotys Limestone
   group: ''
   members: []
@@ -254,9 +220,8 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: kotys-limestone-czech-republic
 - formation: Kess Kess
   group: ''
   members: []
@@ -264,75 +229,62 @@ formations:
   regions: []
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: kess-kess-morocco
 - formation: Ust’Stolbovaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Early Llandeilo
   occurrences: 1
-  ma:
-  - 458.2
-  - 461.1
+  ma: [458.2, 461.1]
+  id: uststolbovaya-russia
 - formation: Bur
   group: ''
   members: []
   country: Russia
-  regions:
-  - Siberia
+  regions: [Siberia]
   interval: Cautleyan–Rawtheyan
   occurrences: 1
-  ma:
-  - 445.2
-  - 449.2
+  ma: [445.2, 449.2]
+  id: bur-russia
 - formation: FengFeng
   group: ''
   members: []
   country: China
-  regions:
-  - HeNan
+  regions: [HeNan]
   interval: Caradoc
   occurrences: 1
-  ma:
-  - 449.5
-  - 458.2
+  ma: [449.5, 458.2]
+  id: fengfeng-china
 - formation: Mandagery Park
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Lochkovian
   occurrences: 1
-  ma:
-  - 413.02
-  - 419.62
+  ma: [413.02, 419.62]
+  id: mandagery-park-australia
 - formation: Pelmatozoan limestone
   group: ''
   members: []
   country: Spain
-  regions:
-  - Sevilla
+  regions: [Sevilla]
   interval: Kralodvorian–Rawtheyan
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: pelmatozoan-limestone-spain
 - formation: El Castro
   group: ''
   members: []
   country: Spain
-  regions:
-  - Asturias
+  regions: [Asturias]
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: el-castro-spain
 - formation: Seewarte Kalk
   group: ''
   members: []
@@ -340,9 +292,8 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: seewarte-kalk-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -350,87 +301,71 @@ formations:
   regions: []
   interval: Early Emsian
   occurrences: 1
-  ma:
-  - 399.5
-  - 410.62
+  ma: [399.5, 410.62]
+  id: unnamed-coglians-north-section-hercynella-zone-central-carnic-alps-italy
 - formation: Miaokao
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Ludlow
   occurrences: 1
-  ma:
-  - 422.7
-  - 426.7
+  ma: [422.7, 426.7]
+  id: miaokao-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Ludlow–Pridoli
   occurrences: 1
-  ma:
-  - 419.62
-  - 426.7
+  ma: [419.62, 426.7]
+  id: unnamed-unnamed-argillaceous-limestone-at-hunshuitang-near-baoshan-yunnan-province-china
 - formation: Na Quan
   group: Ban Pap
-  members:
-  - Lower
+  members: [Lower]
   country: Vietnam
   regions: []
   interval: Emsian
   occurrences: 1
-  ma:
-  - 393.47
-  - 410.62
+  ma: [393.47, 410.62]
+  id: na-quan-vietnam
 - formation: Copenhagen
   group: ''
-  members:
-  - B
+  members: [B]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Mohawkian
   occurrences: 1
-  ma:
-  - 451.0
-  - 457.3
+  ma: [451.0, 457.3]
+  id: copenhagen-united-states
 - formation: Antelope Valley
   group: Pogonip
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Whiterockian
   occurrences: 1
-  ma:
-  - 457.3
-  - 471.3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
 - formation: Copenhagen?
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Mohawkian
   occurrences: 1
-  ma:
-  - 451.0
-  - 457.3
+  ma: [451.0, 457.3]
+  id: copenhagen-united-states
 - formation: Caution Creek
   group: Churchill River
   members: []
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Richmondian
   occurrences: 1
-  ma:
-  - 445.5
-  - 449.6
+  ma: [445.5, 449.6]
+  id: caution-creek-canada
 - formation: Upper Setul Limestone
   group: ''
   members: []
@@ -438,21 +373,17 @@ formations:
   regions: []
   interval: Silurian
   occurrences: 1
-  ma:
-  - 419.62
-  - 443.1
+  ma: [419.62, 443.1]
+  id: upper-setul-limestone-malaysia
 - formation: Red Mountain
   group: ''
-  members:
-  - Birmingham
+  members: [Birmingham]
   country: United States
-  regions:
-  - Georgia
+  regions: [Georgia]
   interval: Aeronian
   occurrences: 1
-  ma:
-  - 438.6
-  - 440.5
+  ma: [438.6, 440.5]
+  id: red-mountain-united-states
 fossil_material:
   holotype: ''
   material: ''

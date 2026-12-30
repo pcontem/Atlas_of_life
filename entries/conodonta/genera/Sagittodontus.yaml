@@ -6,8 +6,8 @@ placement_note: No recent analysis settles its place inside this group.
 authority: Rhodes 1953
 type_species: ''
 type_species_note: ''
-summary: Conodont of uncertain order of the late Cambrian to early Silurian of Australia, the United States, China and other
-  countries.
+summary: Conodont of uncertain order of the late Cambrian to early Silurian of Australia, the United States, China
+  and other countries.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -24,37 +24,29 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Franconian–Trempealeauan
   occurrences: 4
-  ma:
-  - 486.85
-  - 497.0
+  ma: [486.85, 497.0]
+  id: gola-beds-australia
 - formation: Esill Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
+  regions: [Kentucky]
   interval: Llandovery
   occurrences: 3
-  ma:
-  - 432.9
-  - 443.1
+  ma: [432.9, 443.1]
+  id: esill-shale-united-states
 - formation: Xia Majiagou
   group: ''
-  members:
-  - '2'
-  - '3'
+  members: ['2', '3']
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig–Llanvirn
   occurrences: 2
-  ma:
-  - 458.2
-  - 477.1
+  ma: [458.2, 477.1]
+  id: xia-majiagou-china
 - formation: Santa Gertrudis
   group: ''
   members: []
@@ -62,54 +54,44 @@ formations:
   regions: []
   interval: Llanvirn
   occurrences: 1
-  ma:
-  - 458.2
-  - 468.0
+  ma: [458.2, 468.0]
+  id: santa-gertrudis-argentina
 - formation: Lianjiashan
   group: ''
   members: []
   country: China
-  regions:
-  - HeBei
+  regions: [HeBei]
   interval: Arenig
   occurrences: 1
-  ma:
-  - 468.0
-  - 477.1
+  ma: [468.0, 477.1]
+  id: lianjiashan-china
 - formation: Pelmatozoan limestone
   group: ''
   members: []
   country: Spain
-  regions:
-  - Sevilla
+  regions: [Sevilla]
   interval: Kralodvorian–Rawtheyan
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: pelmatozoan-limestone-spain
 - formation: Cystoid Limestone
   group: ''
   members: []
   country: Spain
-  regions:
-  - Zaragoza
+  regions: [Zaragoza]
   interval: Kralodvorian
   occurrences: 1
-  ma:
-  - 445.2
-  - 450.1
+  ma: [445.2, 450.1]
+  id: cystoid-limestone-spain
 - formation: Copenhagen
   group: ''
-  members:
-  - B
+  members: [B]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Mohawkian
   occurrences: 1
-  ma:
-  - 451.0
-  - 457.3
+  ma: [451.0, 457.3]
+  id: copenhagen-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -128,8 +110,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: G. Bagnoli and S. Stouge. 2014. Upper Furongian (Cambrian) conodonts from the Degerhamn quarry road section, southern
-    Öland, Sweden. Geologiska Föreningen 13(1):436-458
+  text: G. Bagnoli and S. Stouge. 2014. Upper Furongian (Cambrian) conodonts from the Degerhamn quarry road section,
+    southern Öland, Sweden. Geologiska Föreningen 13(1):436-458
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sagittodontus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sagittodontus

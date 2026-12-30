@@ -32,9 +32,8 @@ formations:
   regions: []
   interval: Sevatian–Rhaetian
   occurrences: 9
-  ma:
-  - 201.4
-  - 211.18
+  ma: [201.4, 211.18]
+  id: slatnik-slovenia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -42,32 +41,26 @@ formations:
   regions: []
   interval: Norian
   occurrences: 7
-  ma:
-  - 205.7
-  - 227.3
+  ma: [205.7, 227.3]
+  id: unnamed-53-4-m-trench-silicka-brezova-slovakia
 - formation: Gabbs
   group: ''
-  members:
-  - Nun Mine
+  members: [Nun Mine]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Rhaetian
   occurrences: 4
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: gabbs-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Primorsky Krai
+  regions: [Primorsky Krai]
   interval: Anisian–Ladinian
   occurrences: 2
-  ma:
-  - 237.0
-  - 247.0
+  ma: [237.0, 247.0]
+  id: unnamed-sikhote-alin-dalnegorsk-2-11-russia
 - formation: Kossen
   group: ''
   members: []
@@ -75,9 +68,8 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: kossen-austria
 - formation: Kayabuku
   group: ''
   members: []
@@ -85,9 +77,8 @@ formations:
   regions: []
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: kayabuku-turkey
 fossil_material:
   holotype: ''
   material: ''
@@ -106,12 +97,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: M. J. Orchard, E. S. Carter, S. G. Lucas, and D. G. Taylor. 2007. Rhaetian (Upper Triassic) conodonts and radiolarians
-    from New York Canyon, Nevada, USA. Albertiana 35:59-65
+  text: M. J. Orchard, E. S. Carter, S. G. Lucas, and D. G. Taylor. 2007. Rhaetian (Upper Triassic) conodonts and
+    radiolarians from New York Canyon, Nevada, USA. Albertiana 35:59-65
 - kind: literature
-  text: 'Karádi, Viktor; Cau, Andrea; Mazza, Michele; Rigo, Manuel 2020. The last phase of conodont evolution during the Late
-    Triassic: Integrating biostratigraphic and phylogenetic approaches. Palaeogeography, Palaeoclimatology, Palaeoecology
-    549: 109144. doi:10.1016/j.palaeo.2019.03.045'
+  text: 'Karádi, Viktor; Cau, Andrea; Mazza, Michele; Rigo, Manuel 2020. The last phase of conodont evolution during
+    the Late Triassic: Integrating biostratigraphic and phylogenetic approaches. Palaeogeography, Palaeoclimatology,
+    Palaeoecology 549: 109144. doi:10.1016/j.palaeo.2019.03.045'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Parvigondolella (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parvigondolella
@@ -124,6 +115,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

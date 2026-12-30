@@ -6,8 +6,8 @@ placement_note: ''
 authority: Löfgren 2006
 type_species: Venoistodus balticus
 type_species_note: The only valid species.
-summary: Conodont with sickle-shaped elements of the Middle Ordovician to Late Ordovician of Sweden, New Zealand, China and
-  other countries, with one species listed by PBDB.
+summary: Conodont with sickle-shaped elements of the Middle Ordovician to Late Ordovician of Sweden, New Zealand,
+  China and other countries, with one species listed by PBDB.
 size:
   length_m: null
   note: No length given in the harvested sources (pending).
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Dalarne
+  regions: [Dalarne]
   interval: Pirgu
   occurrences: 5
-  ma:
-  - 445.2
-  - 449.5
+  ma: [445.2, 449.5]
+  id: jonstorp-sweden
 - formation: Slaty Creek
   group: ''
   members: []
@@ -44,20 +42,17 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 5
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: slaty-creek-new-zealand
 - formation: Gongwusu
   group: ''
   members: []
   country: China
-  regions:
-  - Inner Mongolia
+  regions: [Inner Mongolia]
   interval: Sandbian
   occurrences: 5
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: gongwusu-china
 - formation: San Juan
   group: ''
   members: []
@@ -65,20 +60,17 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 4
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
 - formation: Las Aguaditas
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
   regions: []
   interval: Darriwilian
   occurrences: 4
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
 - formation: Wulalike
   group: ''
   members: []
@@ -86,31 +78,26 @@ formations:
   regions: []
   interval: Sandbian
   occurrences: 2
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: wulalike-china
 - formation: Yenwashan
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Sandbian
   occurrences: 1
-  ma:
-  - 452.8
-  - 458.2
+  ma: [452.8, 458.2]
+  id: yenwashan-china
 - formation: Väo
   group: ''
-  members:
-  - Kostivore
+  members: [Kostivore]
   country: Estonia
   regions: []
   interval: Lasnamagi
   occurrences: 1
-  ma:
-  - 459.7
-  - 461.4
+  ma: [459.7, 461.4]
+  id: vao-estonia
 - formation: Toila
   group: ''
   members: []
@@ -118,20 +105,17 @@ formations:
   regions: []
   interval: Volkhov
   occurrences: 1
-  ma:
-  - 469.1
-  - 471.3
+  ma: [469.1, 471.3]
+  id: toila-estonia
 - formation: Portrane Limestone
   group: Duncannon
   members: []
   country: Ireland
-  regions:
-  - Leinster
+  regions: [Leinster]
   interval: Cautleyan
   occurrences: 1
-  ma:
-  - 448.8
-  - 449.2
+  ma: [448.8, 449.2]
+  id: portrane-limestone-ireland
 - formation: Naiman
   group: ''
   members: []
@@ -139,31 +123,26 @@ formations:
   regions: []
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: naiman-kazakhstan
 - formation: Hulo
   group: ''
   members: []
   country: China
-  regions:
-  - Zhejiang
+  regions: [Zhejiang]
   interval: Darriwilian
   occurrences: 1
-  ma:
-  - 458.2
-  - 469.4
+  ma: [458.2, 469.4]
+  id: hulo-china
 - formation: Vexin
   group: ''
   members: []
   country: Russia
-  regions:
-  - Kostroma oblast
+  regions: [Kostroma oblast]
   interval: Kunda–Aseri
   occurrences: 1
-  ma:
-  - 461.4
-  - 469.1
+  ma: [461.4, 469.1]
+  id: vexin-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -173,8 +152,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: A. Löfgren. 2006. An Oistodus venustus-like conodont species from the Middle Ordovician of Baltoscandia. Paläontologische
-    Zeitschrift 80(1):12-21
+  text: A. Löfgren. 2006. An Oistodus venustus-like conodont species from the Middle Ordovician of Baltoscandia.
+    Paläontologische Zeitschrift 80(1):12-21
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Venoistodus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Venoistodus

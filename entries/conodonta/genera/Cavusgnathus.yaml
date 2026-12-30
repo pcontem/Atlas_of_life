@@ -41,48 +41,40 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Chesterian
   occurrences: 17
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: kinkaid-united-states
 - formation: Unnamed unit
   group: Bluefield
-  members:
-  - Kinkaid
+  members: [Kinkaid]
   country: United States
-  regions:
-  - Illinois
-  - West Virginia
+  regions: [Illinois, West Virginia]
   interval: Chesterian
   occurrences: 12
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id:
+  - bluefield-group-united-states
+  - unnamed-locality-3-unit-a-cave-hill-locality-united-states
 - formation: Bluefield Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 8
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: bluefield-shale-united-states
 - formation: Glen Dean
   group: ''
   members: []
   country: United States
-  regions:
-  - Kentucky
+  regions: [Kentucky]
   interval: Chesterian
   occurrences: 7
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: glen-dean-united-states
 - formation: Aleksin
   group: ''
   members: []
@@ -90,182 +82,143 @@ formations:
   regions: []
   interval: Visean
   occurrences: 5
-  ma:
-  - 330.3
-  - 346.7
+  ma: [330.3, 346.7]
+  id: aleksin-russia
 - formation: Cherryvale shale
   group: Kansas City
-  members:
-  - Quivira shale
+  members: [Quivira shale]
   country: United States
-  regions:
-  - Missouri
+  regions: [Missouri]
   interval: Kasimovian
   occurrences: 4
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
 - formation: Amsden
   group: ''
-  members:
-  - Moffat Trail
-  - Ranchester
+  members: [Moffat Trail, Ranchester]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Chesterian–Morrowan
   occurrences: 3
-  ma:
-  - 318.6
-  - 335.4
+  ma: [318.6, 335.4]
+  id: amsden-united-states
 - formation: Great Blue
   group: ''
   members: []
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Pennsylvanian
   occurrences: 3
-  ma:
-  - 298.9
-  - 323.4
+  ma: [298.9, 323.4]
+  id: great-blue-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Asbian–Chokierian
   occurrences: 3
-  ma:
-  - 322.8
-  - 339.9
+  ma: [322.8, 339.9]
+  id: unnamed-loc-19-js-92-39-sierra-santa-teresa-section-6-mexico
 - formation: Moleen
   group: Ely
-  members:
-  - Unit 60
+  members: [Unit 60]
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Chesterian
   occurrences: 3
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: moleen-united-states
 - formation: Big Snowy
   group: ''
   members: []
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Chesterian
   occurrences: 2
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: big-snowy-united-states
 - formation: Glen Eyrie
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Desmoinesian
   occurrences: 2
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: glen-eyrie-united-states
 - formation: Mauch Chunk
   group: ''
-  members:
-  - Wymps Gap
+  members: [Wymps Gap]
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Brigantian–Pendleian
   occurrences: 1
-  ma:
-  - 326.9
-  - 335.9
+  ma: [326.9, 335.9]
+  id: mauch-chunk-united-states
 - formation: Bangor Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: bangor-limestone-united-states
 - formation: Muhua
   group: ''
   members: []
   country: China
-  regions:
-  - Guizhou
+  regions: [Guizhou]
   interval: Tournaisian
   occurrences: 1
-  ma:
-  - 346.7
-  - 358.86
+  ma: [346.7, 358.86]
+  id: muhua-china
 - formation: Moorefield
   group: ''
-  members:
-  - Ruddle Shale
+  members: [Ruddle Shale]
   country: United States
-  regions:
-  - Arkansas
+  regions: [Arkansas]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: moorefield-united-states
 - formation: Hodder Mudstone
   group: ''
-  members:
-  - Rain Gill Limestone
+  members: [Rain Gill Limestone]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Arundian
   occurrences: 1
-  ma:
-  - 339.9
-  - 346.7
+  ma: [339.9, 346.7]
+  id: hodder-mudstone-united-kingdom
 - formation: Caddo Creek
   group: Canyon
-  members:
-  - Colony Creek
+  members: [Colony Creek]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Missourian
   occurrences: 1
-  ma:
-  - 303.7
-  - 306.0
+  ma: [303.7, 306.0]
+  id: caddo-creek-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Carboniferous–Triassic
   occurrences: 1
-  ma:
-  - 201.4
-  - 358.86
+  ma: [201.4, 358.86]
+  id: unnamed-sfinari-greece
 - formation: Cove Creek Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Chesterian
   occurrences: 1
-  ma:
-  - 323.4
-  - 335.4
+  ma: [323.4, 335.4]
+  id: cove-creek-limestone-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -296,7 +249,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cavusgnathus (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cavusgnathus
@@ -309,6 +263,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []
