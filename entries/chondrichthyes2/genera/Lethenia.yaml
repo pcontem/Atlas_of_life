@@ -1,0 +1,134 @@
+name: Lethenia
+rank: genus
+parent: lamnidae
+incertae_sedis: false
+placement_note: ''
+authority: Baut and Génault 1999
+type_species: Lethenia vandenbroecki
+type_species_note: The only valid species.
+summary: Eocene and Oligocene mackerel shark of Belgium known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Lethenia vandenbroecki
+  authority: (Winkler 1880)
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Boom Clay
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: boom-clay-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-vayres-sure-essone-france
+- formation: Sables de Kerniel
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: sables-de-kerniel-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-rumst-belgium
+- formation: Boom
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: boom-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Chile
+  regions: [Del Maule]
+  interval: Eocene–Oligocene
+  occurrences: 1
+  ma: [23.04, 56.0]
+  id: unnamed-loanco-point-d-chile
+- formation: Kressenberg
+  group: ''
+  members: [Weitwies]
+  country: Austria
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: kressenberg-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Lethenia carranzaensis holotype.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lethenia_carranzaensis_holotype.png/960px-Lethenia_carranzaensis_holotype.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Lethenia_carranzaensis_holotype.png
+  artist: Rodrigo A. Otero
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2025-09-05'
+  caption: Lethenia carranzaensis holotype
+  width: 4295
+  height: 5110
+  review: unreviewed
+  local: img/gallery/Lethenia_001.webp
+sources:
+- kind: original
+  text: J. Baut and B. Génault. 1999. Les Elasmobranches des Sables de Kerniel (Rupélien), à Gellik, nord est de
+    la Belgique. Memoirs of the Geological Survey of Belgium 45:1-61
+- kind: literature
+  text: Otero, R. A. 2025. New Paleogene records of cartilaginous fishes (Chondrichthyes) from central Chile, including
+    the oldest lamnid diversity from the southeastern Pacific. PeerJ 13. doi:10.7717/peerj.19996
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lethenia (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lethenia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lethenia”. English Wikipedia, revision 1388876952.
+  url: https://en.wikipedia.org/w/index.php?title=Lethenia&oldid=1388876952
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

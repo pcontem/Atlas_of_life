@@ -3,18 +3,23 @@ name: Unnamed beds, Alemannia quarry, Höver
 rank: formation
 group: ''
 country: Germany
-regions: [Lower Saxony, Niedersachsen]
+regions:
+- Baden-Württemberg
+- Lower Saxony
+- Mecklenburg-Vorpommern
+- Niedersachsen
+- Schleswig-Holstein
 location:
-  lat: 52.35
-  lng: 9.883
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 52.347
+  lng: 9.886
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore shelf]
-lithology: [marl]
-pbdb_collections: ['31992']
+environment: [carbonate indet., offshore shelf]
+lithology: [marl, lime mudstone]
+pbdb_collections: ['31992', '228233', '228234', '277288']
 includes: []
 summary: ''
 paleoenvironment: ''

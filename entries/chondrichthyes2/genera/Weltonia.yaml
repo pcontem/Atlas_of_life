@@ -1,0 +1,94 @@
+name: Weltonia
+rank: genus
+parent: hexanchidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: Palaeogene cow shark with many-cusped teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 41.03
+  early_interval: Danian
+  late_interval: Eocene
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Weltonia ancistrodon
+  authority: (Arambourg 1952)
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: ''
+- name: Weltonia burnhamensis
+  authority: Ward 1979
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Eocene
+  reference: ''
+formations:
+- formation: Lillebælt Clay
+  group: ''
+  members: []
+  country: Denmark
+  regions: []
+  interval: Ypresian–Lutetian
+  occurrences: 2
+  ma: [41.03, 56.0]
+  id: lilleblt-clay-denmark
+- formation: Hornerstown
+  group: Rancocas
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Early Paleocene
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: hornerstown-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Jordan
+  regions: []
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: unnamed-qasr-ouzaykhim-jordan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/vector.svg
+  png: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/raster/512x110.png
+  page: https://www.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hexanchus griseus
+  matched: Hexanchidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Weltonia (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Weltonia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  reviews: []

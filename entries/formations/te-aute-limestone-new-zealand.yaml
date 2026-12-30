@@ -3,19 +3,21 @@ name: Te Aute Limestone
 rank: formation
 group: ''
 country: New Zealand
-regions: [North Island]
+regions: [North Island, North Siland, South Island]
 location:
-  lat: -40.139
-  lng: 176.295
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -39.917
+  lng: 176.628
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 3.7
   last_ma: 2.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['219630']
-includes: []
+lithology: [not reported, '"limestone"']
+pbdb_collections: ['202249', '204286', '219630']
+includes:
+- PBDB collection “N141/f494 - Te Aute” has no formation but is a locality of the Te Aute Limestone.
+- PBDB collection “Te Aute” has no formation but is a locality of the Te Aute Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

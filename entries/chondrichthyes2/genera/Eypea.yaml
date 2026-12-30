@@ -1,0 +1,87 @@
+name: Eypea
+rank: genus
+parent: proscylliidae
+incertae_sedis: false
+placement_note: ''
+authority: Underwood and Ward 2004
+type_species: Eypea leesi
+type_species_note: The only valid species.
+summary: Middle Jurassic ground shark of England known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 165.3
+  early_interval: Bathonian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Eypea leesi
+  authority: Underwood and Ward 2004
+  first_ma: 168.2
+  last_ma: 165.3
+  interval: Bathonian
+  reference: original description
+formations:
+- formation: Frome Clay
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: frome-clay-united-kingdom
+- formation: Forest Marble
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: forest-marble-united-kingdom
+- formation: Upper Fullers Earth
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Middle Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: upper-fullers-earth-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Carcharhiniformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. J. Underwood and D. J. Ward. 2004. Neoselachian sharks and rays from the British Bathonian (Middle Jurassic).
+    Palaeontology 47(3):447-501
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eypea (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eypea
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

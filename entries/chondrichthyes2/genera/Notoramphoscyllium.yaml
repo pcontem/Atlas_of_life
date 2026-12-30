@@ -1,0 +1,82 @@
+name: Notoramphoscyllium
+rank: genus
+parent: hemiscylliidae
+incertae_sedis: false
+placement_note: ''
+authority: Engelbrecht et al. 2016
+type_species: Notoramphoscyllium woodwardi
+type_species_note: The only valid species.
+summary: Eocene bamboo shark of Antarctica, from the La Meseta Formation.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 33.9
+  early_interval: Bartonian
+  late_interval: Priabonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Notoramphoscyllium woodwardi
+  authority: Engelbrecht et al. 2016
+  first_ma: 41.03
+  last_ma: 33.9
+  interval: Bartonian–Priabonian
+  reference: original description
+formations:
+- formation: La Meseta
+  group: ''
+  members: [Cucullaea I, Telm 5]
+  country: Antarctica
+  regions: [Seymour Island]
+  interval: Bartonian
+  occurrences: 3
+  ma: [37.71, 41.03]
+  id: la-meseta-antarctica
+- formation: Submeseta
+  group: ''
+  members: [Telm 6]
+  country: Antarctica
+  regions: []
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: submeseta-antarctica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/vector.svg
+  png: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/raster/512x203.png
+  page: https://www.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4
+  attribution: Shigehiro Kuraku
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chiloscyllium punctatum
+  matched: Hemiscylliidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Engelbrecht, T. Mörs, M. A. Reguero, and J. Kriwet. 2016. Revision of Eocene Antarctic carpet sharks
+    (Elasmobranchii, Orectolobiformes) from Seymour Island, Antarctic Peninsula. Journal of Systematic Palaeontology
+    15:969-990
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Notoramphoscyllium (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notoramphoscyllium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Notoramphoscyllium”. English Wikipedia, revision 1393605601.
+  url: https://en.wikipedia.org/w/index.php?title=Notoramphoscyllium&oldid=1393605601
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

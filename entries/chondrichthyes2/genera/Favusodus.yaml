@@ -1,0 +1,97 @@
+name: Favusodus
+rank: genus
+parent: euselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Euselachii.
+authority: Li et al. 2022
+type_species: Favusodus orientalis
+type_species_note: The only valid species.
+summary: Late Permian to Middle Triassic shark of Japan known from small honeycombed teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 254.14
+  last_ma: 237
+  early_interval: Changhsingian
+  late_interval: Ladinian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Favusodus orientalis
+  authority: Li et al. 2022
+  first_ma: 254.14
+  last_ma: 237
+  interval: Changhsingian–Ladinian
+  reference: original description
+formations:
+- formation: Taho Limestone
+  group: ''
+  members: []
+  country: Japan
+  regions: [Ehime]
+  interval: Smithian–Anisian
+  occurrences: 6
+  ma: [241.464, 250.8]
+  id: taho-limestone-japan
+- formation: Falang
+  group: ''
+  members: [Zhuganpo]
+  country: China
+  regions: [Guizhou]
+  interval: Longobardian
+  occurrences: 5
+  ma: [237.0, 239.48]
+  id: falang-china
+- formation: Luolou
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Spathian
+  occurrences: 2
+  ma: [247.0, 248.6]
+  id: luolou-china
+- formation: Dalong
+  group: ''
+  members: []
+  country: China
+  regions: [Sichuan]
+  interval: Changhsingian
+  occurrences: 1
+  ma: [251.902, 254.14]
+  id: dalong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Euselachii
+  genus_level: false
+sources:
+- kind: original
+  text: J. C. Li, Z. Y. Sun, G. Cuny, C. Ji, D. Y. Jiang, and M. Zhou. 2022. An unusual shark assemblage from the
+    Ladinian-Carnian interval of South China. Papers in Palaeontology 8(e1404)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Favusodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Favusodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

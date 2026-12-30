@@ -1,0 +1,70 @@
+name: Tingaleus
+rank: genus
+parent: carcharhinidae
+incertae_sedis: false
+placement_note: ''
+authority: Cappetta 1993
+type_species: Tingaleus dakkai
+type_species_note: The only valid species.
+summary: Palaeocene requiem shark of Morocco known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tingaleus dakkai
+  authority: Cappetta 1993
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Jbel Guersif
+  group: Subatlas
+  members: []
+  country: Morocco
+  regions: [Meknès-Tafilalet]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: jbel-guersif-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232/vector.svg
+  png: https://images.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232/raster/512x162.png
+  page: https://www.phylopic.org/images/07eeaf0e-0284-4c1d-8415-ddd65a736232
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Carcharhinus obscurus
+  matched: Carcharhinidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. Cappetta. 1993. Sélaciens nouveaux (Chondrichthyes, Neoselachii) du Paléocène supérieur de la région
+    d'Ouarzazate, Maroc. Paläontologische Zeitschrift 67:109-122
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tingaleus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tingaleus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

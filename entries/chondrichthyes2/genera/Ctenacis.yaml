@@ -1,0 +1,81 @@
+name: Ctenacis
+rank: genus
+parent: proscylliidae
+incertae_sedis: false
+placement_note: ''
+authority: Compagno 1973
+type_species: Ctenacis fehlmanni
+type_species_note: The only valid species.
+summary: Harlequin catshark of the Horn of Africa, with a bold saddle pattern.
+extant: true
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Ctenacis fehlmanni
+  authority: (Springer 1968)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2418850
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-29: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Carcharhiniformes
+  genus_level: false
+sources:
+- kind: literature
+  text: L. J. V. Compagno. 1984. FAO species catalogue. Vol. 4. Sharks of the World. An annotated and illustrated
+    catalogue of shark species known to date. Part 2 - Carcharhiniformes. FAO Fisheries Synopsis, No. 125 4:251-655
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ctenacis (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ctenacis
+- kind: database
+  text: Catalogue of Life, latest release — Ctenacis Compagno, 1973 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/KV6N3
+- kind: encyclopedia
+  text: Wikipedia contributors. “Harlequin catshark”. English Wikipedia, revision 1367477965.
+  url: https://en.wikipedia.org/w/index.php?title=Harlequin_catshark&oldid=1367477965
+- kind: database
+  text: GBIF.org — occurrence records of Ctenacis per country (GBIF occurrence search, downloaded 2026-12-29).
+  url: https://www.gbif.org/species/2418850
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

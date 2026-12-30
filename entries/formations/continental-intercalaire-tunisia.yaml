@@ -3,19 +3,32 @@ name: Continental Intercalaire
 rank: formation
 group: ''
 country: Tunisia
-regions: [Medinine]
+regions: [Medinine, Tataouine]
 location:
-  lat: 28.892
-  lng: 4.075
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 29.25
+  lng: 7.442
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 125.77
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., delta plain]
+environment: [terrestrial indet., deltaic indet., delta plain]
 lithology: [not reported, claystone, sandstone, conglomerate]
-pbdb_collections: ['25137', '25139', '25191', '25192', '25222', '59341', '59689', '59690', '166013', '206286', '206287',
-  '206853']
+pbdb_collections:
+- '25137'
+- '25139'
+- '25146'
+- '25190'
+- '25191'
+- '25192'
+- '25222'
+- '59341'
+- '59689'
+- '59690'
+- '166013'
+- '206286'
+- '206287'
+- '206853'
 includes: []
 summary: ''
 paleoenvironment: ''

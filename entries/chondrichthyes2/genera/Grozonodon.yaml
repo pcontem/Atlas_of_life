@@ -1,0 +1,98 @@
+name: Grozonodon
+rank: genus
+parent: neoselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Neoselachii.
+authority: Cuny et al. 1998
+type_species: Grozonodon candaui
+type_species_note: The only valid species.
+summary: Late Triassic shark of Europe known from tiny teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 227.3
+  last_ma: 201.4
+  early_interval: Norian
+  late_interval: Rhaetian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Grozonodon candaui
+  authority: Cuny et al. 1998
+  first_ma: 227.3
+  last_ma: 201.4
+  interval: Norian–Rhaetian
+  reference: original description
+formations:
+- formation: Exter
+  group: ''
+  members: []
+  country: Germany
+  regions: [North Rhine-Westphalia]
+  interval: Rhaetian
+  occurrences: 2
+  ma: [201.4, 205.7]
+  id: exter-germany
+- formation: Marnes de Châlins
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: marnes-de-chalins-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Synechodus rhaeticus & Grozonodon candaui teeth from Bonenburg.webp
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Synechodus_rhaeticus_%26_Grozonodon_candaui_teeth_from_Bonenburg.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Synechodus_rhaeticus_%26_Grozonodon_candaui_teeth_from_Bonenburg.webp
+  artist: Thomas P. Vida, Jürgen Kriwet and Thomas Martin
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2025-10-09'
+  caption: Synechodus rhaeticus & Grozonodon candaui teeth from Bonenburg
+  width: 1498
+  height: 785
+  review: unreviewed
+  local: img/gallery/Grozonodon_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/vector.svg
+  png: https://images.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696/raster/512x110.png
+  page: https://www.phylopic.org/images/a14db634-f3d1-437a-9d0b-21c03bfd0696
+  attribution: Tony Ayling (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hexanchus griseus
+  matched: Neoselachii
+  genus_level: false
+sources:
+- kind: original
+  text: G. Cuny, M. Martin, R. Rauscher, and J. Mazin. 1998. A new neoselachian shark from the Upper Triassic of
+    Grozon (Jura, France). Geological Magazine 135(5):657-668
+- kind: literature
+  text: 'Vida, Thomas P.; Kriwet, Jürgen; Martin, Thomas 2025. A taxonomic and paleoecological review of the Rhaetian
+    chondrichthyan fauna of Bonenburg (NRW) Germany. PalZ 99(4): 503–528. doi:10.1007/s12542-025-00744-x'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Grozonodon (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Grozonodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Grozonodon”. English Wikipedia, revision 1392709101.
+  url: https://en.wikipedia.org/w/index.php?title=Grozonodon&oldid=1392709101
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

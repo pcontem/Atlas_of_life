@@ -1,0 +1,84 @@
+name: Similiteroscyllium
+rank: genus
+parent: orectolobiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Orectolobiformes.
+authority: Fuchs et al. 2018
+type_species: ''
+type_species_note: ''
+summary: Small carpet shark known from teeth of the Early Cretaceous of France and Austria.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 137.05
+  last_ma: 132.6
+  early_interval: Valanginian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Similiteroscyllium iniquus
+  authority: Fuchs et al. 2018
+  first_ma: 137.05
+  last_ma: 132.6
+  interval: Valanginian
+  reference: ''
+- name: Similiteroscyllium rugasimulatum
+  authority: (Guinot et al. 2014)
+  first_ma: 137.05
+  last_ma: 132.6
+  interval: Valanginian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Gard]
+  interval: Early Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: unnamed-mas-dantrigoule-farm-la-cadiere-et-cambo-france
+- formation: Steinmühl
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Early Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: steinmuhl-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/vector.svg
+  png: https://images.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4/raster/512x203.png
+  page: https://www.phylopic.org/images/2417e9e6-d4f1-475a-9028-91bc6867cba4
+  attribution: Shigehiro Kuraku
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chiloscyllium punctatum
+  matched: Orectolobiformes
+  genus_level: false
+sources:
+- kind: original
+  text: I. Fuchs, A. Engelbrecht, A. Lukeneder, and J. Kriwet. 2018. New Early Cretaceous sharks (Chondrichthyes,
+    Elasmobranchii) from deep-water deposits of Austria. Cretaceous Research 84:245-257
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Similiteroscyllium (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Similiteroscyllium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the group, age and countries of the PBDB record; rewrite it from the naming work.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

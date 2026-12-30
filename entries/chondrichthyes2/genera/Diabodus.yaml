@@ -1,0 +1,69 @@
+name: Diabodus
+rank: genus
+parent: lonchidiidae
+incertae_sedis: false
+placement_note: ''
+authority: Cuny et al. 2004
+type_species: Diabodus tataouinensis
+type_species_note: The only valid species.
+summary: Early Cretaceous freshwater hybodont of Tunisia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Diabodus tataouinensis
+  authority: Cuny et al. 2004
+  first_ma: 113.2
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Aïn el Guettar
+  group: ''
+  members: [Oum ed Diab]
+  country: Tunisia
+  regions: [Tataouine]
+  interval: Albian
+  occurrences: 2
+  ma: [100.5, 113.2]
+  id: ain-el-guettar-tunisia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Hybodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: G. Cuny, M. Ouaja, D. Srarfi, L. Schmitz, E. Buffetaut, and M. J. Benton. 2004. Fossil sharks from the Early
+    Cretaceous of Tunisia. Revue de Palèobiologie, Genève Spécial 9:127-142
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Diabodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diabodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

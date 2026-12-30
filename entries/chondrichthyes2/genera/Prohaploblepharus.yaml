@@ -1,0 +1,87 @@
+name: Prohaploblepharus
+rank: genus
+parent: scyliorhinidae
+incertae_sedis: false
+placement_note: ''
+authority: Underwood and Ward 2008
+type_species: Prohaploblepharus riegrafi
+type_species_note: The only valid species.
+summary: Late Cretaceous catshark of England and Europe known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 89.8
+  last_ma: 72.2
+  early_interval: Coniacian
+  late_interval: Campanian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Prohaploblepharus riegrafi
+  authority: (Müller 1989)
+  first_ma: 89.8
+  last_ma: 72.2
+  interval: Coniacian–Campanian
+  reference: original description
+formations:
+- formation: Newhaven Chalk
+  group: ''
+  members: [Taplow Phosphatic Chalk]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Santonian–Early Campanian
+  occurrences: 3
+  ma: [72.2, 85.7]
+  id: newhaven-chalk-united-kingdom
+- formation: Culver Chalk
+  group: ''
+  members: [Spetisbury]
+  country: United Kingdom
+  regions: [England]
+  interval: Early Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: culver-chalk-united-kingdom
+- formation: Hibernian Greensand
+  group: ''
+  members: [Kilcoan Sands]
+  country: United Kingdom
+  regions: [Northern Ireland]
+  interval: Coniacian
+  occurrences: 1
+  ma: [85.7, 89.8]
+  id: hibernian-greensand-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/vector.svg
+  png: https://images.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654/raster/512x120.png
+  page: https://www.phylopic.org/images/76d77c63-d04e-4667-846d-0e80db46c654
+  attribution: Birgit Lang
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scyliorhinus canicula
+  matched: Scyliorhinidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. J. Underwood and D. J. Ward. 2008. Sharks of the order Carcharhiniformes from the British Coniacian,
+    Santonian and Campanian (Upper Cretaceous). Palaeontology 51:509-536
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prohaploblepharus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prohaploblepharus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

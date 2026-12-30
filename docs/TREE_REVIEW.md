@@ -1720,3 +1720,12 @@ Sources: the Wikipedia revisions cited in the clade entries (with the studies th
 - **Ctenacanthiformes** follows Hodnett and colleagues 2024: *Glikmanius*, *Dracopristis*, *Kaibabvenator*, *Nanoskalme*, *Bythiacanthus*, *Avonacanthus* and *Glencartius* in Heslerodidae. **Xenacanthiformes** is kept apart, although several studies nest it among the ctenacanths.
 - **Phoebodontiformes** and **Jalodontidae** hang from Chondrichthyes. *Cladodus*, *Cladodoides* and other cladodont teeth stand in Elasmobranchii, *incertae sedis*.
 - *Palaeospondylus* stands in Gnathostomata, *incertae sedis*.
+
+## 2026-12-29 — Chondrichthyes II
+Sources: the Wikipedia revisions cited in the clade entries and PBDB.
+- **Euselachii** hangs from Elasmobranchii (Chondrichthyes I) and holds Hybodontiformes, Protacrodontidae, Sphenacanthidae and **Neoselachii** (Synechodontiformes, Selachii, and Batomorphi in Chondrichthyes III).
+- **Orthacodontidae**, *Paraorthacodus*, *Welcommia* and *Pseudonotidanus* stand in Neoselachii: studies disagree between Hexanchiformes and Synechodontiformes.
+- **Ptychodontidae** moves from the hybodonts or rays to Lamniformes, after the whole bodies of *Ptychodus* from Mexico.
+- **Catsharks** are split into Scyliorhinidae, Pentanchidae and Atelomycteridae; Carchariidae is separate from Odontaspididae; *Galeocerdo* stands outside Carcharhinidae. Eoptolamnidae is included in Pseudoscapanorhynchidae.
+- *Galeocorax* goes to Pseudocoracidae and *Striatolamia* to Odontaspididae, against PBDB. *Echinorhinus* and its fossils form Echinorhiniformes.
+- Families with one genus in the atlas (Stegostomatidae, Megachasmidae, Pseudocarchariidae, Leptochariidae, Oxynotidae...) get no clade.

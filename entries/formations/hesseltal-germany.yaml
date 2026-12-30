@@ -3,18 +3,23 @@ name: Hesseltal
 rank: formation
 group: ''
 country: Germany
-regions: [Westphalia]
+regions: [Lower Saxony, Westphalia]
 location:
-  lat: 52.177
-  lng: 7.904
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 52.075
+  lng: 8.345
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., offshore indet.]
-lithology: [marl]
-pbdb_collections: ['221234', '221238', '232607']
+environment:
+- offshore ramp
+- carbonate indet.
+- marine indet.
+- offshore indet.
+- deep subtidal ramp
+lithology: [marl, '"limestone"']
+pbdb_collections: ['210062', '221234', '221238', '232607', '276365', '276366', '276367']
 includes: []
 summary: ''
 paleoenvironment: ''

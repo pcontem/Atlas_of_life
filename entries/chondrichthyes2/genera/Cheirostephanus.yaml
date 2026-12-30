@@ -1,0 +1,79 @@
+name: Cheirostephanus
+rank: genus
+parent: neoselachii
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Euselachii.
+authority: Casier 1958
+type_species: Cheirostephanus hurzeleri
+type_species_note: The only valid species.
+summary: Late Eocene shark of Barbados named from hand-shaped microscopic denticles.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cheirostephanus hurzeleri
+  authority: Casier 1958
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Bissex Hill
+  group: ''
+  members: []
+  country: BB
+  regions: []
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: bissex-hill-bb
+- formation: Joe's River
+  group: ''
+  members: []
+  country: BB
+  regions: []
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: joe-s-river-bb
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Euselachii
+  genus_level: false
+sources:
+- kind: original
+  text: E. Casier. 1958. Contribution à l'étude des Poissons fossiles des Antiles. Mémoires Suisses de Paléontologie
+    74:1-95
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cheirostephanus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cheirostephanus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

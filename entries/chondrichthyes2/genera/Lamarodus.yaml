@@ -1,0 +1,70 @@
+name: Lamarodus
+rank: genus
+parent: hybodontiformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Hybodontiformes.
+authority: Ivanov 2020
+type_species: Lamarodus triangulus
+type_species_note: The only valid species.
+summary: Middle Permian hybodont-like shark of Texas known from teeth.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 264.28
+  last_ma: 259.857
+  early_interval: Capitanian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Lamarodus triangulus
+  authority: Ivanov 2020
+  first_ma: 264.28
+  last_ma: 259.857
+  interval: Capitanian
+  reference: original description
+formations:
+- formation: Bell Canyon
+  group: ''
+  members: [Reef Trail]
+  country: United States
+  regions: [Texas]
+  interval: Capitanian
+  occurrences: 4
+  ma: [259.857, 264.28]
+  id: bell-canyon-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/vector.svg
+  png: https://images.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91/raster/512x278.png
+  page: https://www.phylopic.org/images/6554147e-48ec-44c5-af25-fae5819d9f91
+  attribution: Zimices
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Strophodus rebecae
+  matched: Hybodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. O. Ivanov. 2020. Taxonomic names, in New fish assemblages from the Middle Permian from the Guadalupe
+    Mountains, West Texas, USA. Palaeoworld 29:239-256
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lamarodus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lamarodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

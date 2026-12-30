@@ -5,16 +5,21 @@ group: Jackson
 country: United States
 regions: [Alabama, Louisiana, Mississippi]
 location:
-  lat: 32.299
-  lng: -90.158
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lat: 32.292
+  lng: -90.171
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 41.03
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., coastal indet., offshore, marginal marine indet.]
-lithology: [sandstone, marl, not reported]
-pbdb_collections: ['3534', '45625', '61249', '84174', '84175', '84177', '162733', '237132', '237139']
+environment:
+- marine indet.
+- coastal indet.
+- offshore
+- marginal marine indet.
+- transition zone/lower shoreface
+lithology: [sandstone, marl, claystone, not reported]
+pbdb_collections: ['3534', '45625', '61249', '84174', '84175', '84177', '162733', '164232', '237132', '237139']
 includes: []
 summary: ''
 paleoenvironment: ''

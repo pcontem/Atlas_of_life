@@ -3,18 +3,31 @@ name: Brussel Sand
 rank: formation
 group: ''
 country: Belgium
-regions: []
+regions: [Brussels]
 location:
-  lat: 50.815
-  lng: 4.45
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 50.825
+  lng: 4.395
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 48.07
   last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet.]
+environment: [marine indet., coastal indet.]
 lithology: [sandstone]
-pbdb_collections: ['91575', '167763', '277875']
+pbdb_collections:
+- '91575'
+- '154113'
+- '167763'
+- '167775'
+- '242328'
+- '242330'
+- '242331'
+- '242333'
+- '277871'
+- '277873'
+- '277874'
+- '277875'
+- '277876'
 includes: []
 summary: ''
 paleoenvironment: ''

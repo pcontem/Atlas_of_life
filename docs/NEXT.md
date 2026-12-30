@@ -5,6 +5,20 @@
 
 
 
+# Chondrichthyes II — hybodonts and sharks (2026-12-29)
+
+Done: atlas.yml runs 97, 100 and 102, 64 clade entries, 477 genus drafts, 110 excluded names. One-line summaries of about 435 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB record;
+ages and countries compared with the data by script; every entry carries a note to check them. Present-day distribution from GBIF. Placement in docs/TREE_REVIEW.md. Hangs from Elasmobranchii of Chondrichthyes I, which must be merged first.
+
+Open:
+- **For the owner, one genus or two**: *Galeolamna* (Catalogue of Life; a synonym of Carcharhinus for PBDB), *Cosmopolitodus* and Carcharodon, *Carcharomodus* and Isurus, *Megaselachus* and Otodus, *Centroselachus* and Centroscymnus.
+- **PBDB ranges that are too old**: many living genera (Carcharodon, Isurus, Squalus, Squatina, Etmopterus, Hemipristis...) carry Mesozoic records from the old, wide use of the names. Each has a note.
+- **"Heterodontidae" of PBDB** holds a dozen Palaeozoic and Mesozoic spines and teeth (Hoplonchus, Lepracanthus, Lispacanthus...); they stand in Euselachii, *incertae sedis*. Some may be nomina dubia.
+- **Hybodont families** need a recent revision; *Hybodus*, *Lissodus* and *Polyacrodus* are collective names.
+- **Protospinax, Palaeocarcharias, Paraorthacodus** and the family Orthacodontidae: studies disagree, see their placement notes.
+- **Formation names that are probably one unit**: this volume brings Dakota Sandstone (beside Dakota) and Headon Beds (beside Headon Hill) from PBDB; add them to `ALIASES` in `make_formations.py` after checking.
+- Images were looked at on contact sheets (maps, jaws and X-rays of living sharks, dishes, portraits taken out); drawings of living sharks are filed as `life`: check them in the triage page.
+
 # Chondrichthyes I — acanthodians, chimaeras and Palaeozoic sharks (2026-12-29)
 
 Done: atlas.yml runs 96 and 99, 58 clade entries, 478 genus drafts, 30 excluded names. One-line summaries of about 300 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB record (group, age, countries);

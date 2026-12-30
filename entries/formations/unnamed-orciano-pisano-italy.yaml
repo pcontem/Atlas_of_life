@@ -24,16 +24,29 @@ regions:
 - Tuscany
 - Veneto
 location:
-  lat: 43.482
-  lng: 10.443
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lat: 43.496
+  lng: 10.513
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 7.246
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet., coastal indet., open shallow subtidal]
-lithology: [not reported, mudstone, marl, gypsum]
-pbdb_collections: ['47428', '52064', '76975', '186580', '186581', '210628', '220507', '222139', '223700']
+lithology: [not reported, marl, mudstone, claystone]
+pbdb_collections:
+- '47428'
+- '52064'
+- '76975'
+- '96761'
+- '96766'
+- '152244'
+- '152249'
+- '186580'
+- '186581'
+- '210628'
+- '220507'
+- '222139'
+- '223700'
 includes: []
 summary: ''
 paleoenvironment: ''

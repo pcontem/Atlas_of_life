@@ -1,0 +1,133 @@
+name: Centroselachus
+rank: genus
+parent: somniosidae
+incertae_sedis: false
+placement_note: ''
+authority: Garman 1913
+type_species: Centroselachus crepidater
+type_species_note: The only valid species.
+summary: Longnose velvet dogfish, a deep-water sleeper shark of cool seas.
+extant: true
+size:
+  length_m: [1.3, 1.3]
+  note: Greatest length given in the cited Wikipedia revision.
+age:
+  first_ma: 61.66
+  last_ma: 0
+  early_interval: Paleocene
+  late_interval: Calabrian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Centroselachus crepidater
+  authority: (Bocage and Capello 1864)
+  first_ma: 1.8
+  last_ma: 0.774
+  interval: Calabrian
+  reference: original description
+formations:
+- formation: Waipara Greensand
+  group: ''
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Selandian–Thanetian
+  occurrences: 4
+  ma: [56.0, 61.66]
+  id: waipara-greensand-new-zealand
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Calabrian
+  occurrences: 2
+  ma: [0.774, 1.8]
+  id: unnamed-fiumefreddo-nord-2-italy
+- formation: Iseyama
+  group: ''
+  members: []
+  country: Japan
+  regions: []
+  interval: Langhian
+  occurrences: 2
+  ma: [13.82, 15.98]
+  id: iseyama-japan
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-29
+  note: 'Not mapped: GBIF treats it as synonym.'
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Centroscymnus crepidater (Longnose velvet dogfish).gif
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Centroscymnus_crepidater_%28Longnose_velvet_dogfish%29.gif/960px-Centroscymnus_crepidater_%28Longnose_velvet_dogfish%29.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Centroscymnus_crepidater_(Longnose_velvet_dogfish).gif
+  artist: Dr Tony Ayling
+  license: CC BY-SA 1.0
+  license_url: https://creativecommons.org/licenses/by-sa/1.0
+  date: '1982'
+  caption: Centroscymnus crepidater (Longnose velvet dogfish)
+  width: 2366
+  height: 596
+  review: unreviewed
+  local: img/gallery/Centroselachus_001.webp
+- kind: photo
+  file: Deania hystricosa.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Deania_hystricosa.jpg/960px-Deania_hystricosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Deania_hystricosa.jpg
+  artist: duarte
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2016-02-16'
+  caption: Deania hystricosa
+  width: 2048
+  height: 1365
+  review: unreviewed
+  local: img/gallery/Centroselachus_002.webp
+silhouette:
+  src: https://images.phylopic.org/images/3a22ae8e-9da1-49fd-9ecf-0f9808d6e870/vector.svg
+  png: https://images.phylopic.org/images/3a22ae8e-9da1-49fd-9ecf-0f9808d6e870/raster/512x97.png
+  page: https://www.phylopic.org/images/3a22ae8e-9da1-49fd-9ecf-0f9808d6e870
+  attribution: Ignacio Contreras
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Centroselachus crepidater
+  matched: Centroselachus
+  genus_level: true
+  w: 512
+  h: 97
+sources:
+- kind: literature
+  text: A. A. Mannering and N. Hiller. 2008. An early Cenozoic neoselachian shark fauna from the South Pacific.
+    Palaeontology 51(6):1341-1365
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Centroselachus (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Centroselachus
+- kind: database
+  text: Catalogue of Life, latest release — Centroselachus Garman, 1913 and its accepted living species (downloaded
+    2026-12-29).
+  url: https://www.catalogueoflife.org/data/taxon/D52PK
+- kind: encyclopedia
+  text: Wikipedia contributors. “Longnose velvet dogfish”. English Wikipedia, revision 1362506059.
+  url: https://en.wikipedia.org/w/index.php?title=Longnose_velvet_dogfish&oldid=1362506059
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - Many authors include it in Centroscymnus (GBIF).
+  - 'Sources disagree on validity: GBIF: synonym of Centroscymnus Barbosa du Bocage & de Brito Capello, 1864.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

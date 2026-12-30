@@ -1,0 +1,165 @@
+name: Dallasiella
+rank: genus
+parent: lamniformes
+incertae_sedis: true
+placement_note: The sources consulted do not agree on, or do not give, a more precise position; PBDB files it in
+  Lamniformes.
+authority: Cappetta and Case 1999
+type_species: Dallasiella willistoni
+type_species_note: Wikipedia taxobox, revision 1388567212.
+summary: Late Cretaceous mackerel shark of Texas and Kansas and of Europe.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 72.2
+  early_interval: Early Cretaceous-Late Cretaceous
+  late_interval: Campanian
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Dallasiella brachyodon
+  authority: Siversson et al. 2022
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+- name: Dallasiella willistoni
+  authority: Cappetta and Case 1999
+  first_ma: 100.5
+  last_ma: 85.7
+  interval: Cenomanian–Coniacian
+  reference: original description
+formations:
+- formation: Carlile Shale
+  group: Colorado
+  members: [Codell Sandstone, Fairport]
+  country: United States
+  regions: [Kansas, Montana]
+  interval: Middle Turonian
+  occurrences: 3
+  ma: [89.8, 93.9]
+  id: carlile-shale-united-states
+- formation: Kaskapau
+  group: Smoky
+  members: [Vimy]
+  country: Canada
+  regions: [Alberta]
+  interval: Early Turonian
+  occurrences: 2
+  ma: [89.8, 93.9]
+  id: kaskapau-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Middle Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id:
+  - unnamed-barrington-channel-united-kingdom
+  - unnamed-southerham-grey-pit-lewes-united-kingdom
+- formation: Greenhorn Limestone
+  group: ''
+  members: [Pfeifer Shale]
+  country: United States
+  regions: [Kansas]
+  interval: Middle Turonian
+  occurrences: 2
+  ma: [89.8, 93.9]
+  id: greenhorn-limestone-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Late Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: unnamed-kiest-boulevard-united-states
+- formation: Dunvegan
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: dunvegan-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Ardennes]
+  interval: Middle Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: unnamed-justine-herbigny-france
+- formation: Atco
+  group: Austin
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Early Coniacian
+  occurrences: 1
+  ma: [85.7, 89.8]
+  id: atco-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Skåne]
+  interval: Early Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: unnamed-asen-sweden
+- formation: Kazhdumi
+  group: ''
+  members: []
+  country: Iran
+  regions: [Fars]
+  interval: Albian–Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 113.2]
+  id: kazhdumi-iran
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b65312ae-91b5-45b1-9553-c192f1000aba/vector.svg
+  png: https://images.phylopic.org/images/b65312ae-91b5-45b1-9553-c192f1000aba/raster/512x212.png
+  page: https://www.phylopic.org/images/b65312ae-91b5-45b1-9553-c192f1000aba
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Cretoxyrhina mantelli
+  matched: Lamniformes
+  genus_level: false
+sources:
+- kind: original
+  text: H. Cappetta and G. R. Case. 1999. Additions aux faunes de sélaciens du Crétacé du Texas (Albien supérieur-Campanien).
+    Palaeo Ichthyologica 9:5-111
+- kind: literature
+  text: 'Siversson, M.; Cederström, P.; Ryan, H.E. 2022. A new dallasiellid shark from the lower Campanian (Upper
+    Cretaceous) of Sweden. GFF 144(2): 118–125. doi:10.1080/11035897.2022.2097737'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dallasiella (downloaded 2026-12-29).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dallasiella
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dallasiella”. English Wikipedia, revision 1388567212.
+  url: https://en.wikipedia.org/w/index.php?title=Dallasiella&oldid=1388567212
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
