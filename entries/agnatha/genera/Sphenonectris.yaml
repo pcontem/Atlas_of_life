@@ -3,7 +3,7 @@ rank: genus
 parent: furcacaudidae
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Wilson and Caldwell 1998
 type_species: Sphenonectris turnerae
 type_species_note: The only valid species.
 summary: Wedge-shaped thelodont with a large tail fin from the Early Devonian of north-western Canada.
@@ -29,10 +29,13 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions: [Northwest Territories]
+  regions:
+  - Northwest Territories
   interval: Lochkovian
   occurrences: 1
-  ma: [413.02, 419.62]
+  ma:
+  - 413.02
+  - 419.62
   id: road-river-canada
 fossil_material:
   holotype: ''
@@ -112,17 +115,16 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
-    363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
 - kind: literature
-  text: 'Wilson, Mark V. H.; Caldwell, Michael W. 1998. The Furcacaudiformes: a new order of jawless vertebrates
-    with thelodont scales, based on articulated Silurian and Devonian fossils from northern Canada. Journal of Vertebrate
-    Paleontology 18(1): 10–29. doi:10.1080/02724634.1998.10011031'
+  text: 'Wilson, Mark V. H.; Caldwell, Michael W. 1998. The Furcacaudiformes: a new order of jawless vertebrates with thelodont
+    scales, based on articulated Silurian and Devonian fossils from northern Canada. Journal of Vertebrate Paleontology 18(1):
+    10–29. doi:10.1080/02724634.1998.10011031'
 - kind: literature
   text: Ferrón 2017. Squamation and ecology of thelodonts. PLOS ONE 12(2). doi:10.1371/journal.pone.0172781
 - kind: literature
-  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns
-    of ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
+  text: 'Ferrón, Humberto G; Martínez-Pérez, Carlos; Turner, Susan; Manzanares, Esther; Botella, Héctor 2018. Patterns of
+    ecological diversification in thelodonts. Palaeontology 61(2): 303–315. doi:10.1111/pala.12347'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sphenonectris (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sphenonectris
@@ -135,7 +137,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
-  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

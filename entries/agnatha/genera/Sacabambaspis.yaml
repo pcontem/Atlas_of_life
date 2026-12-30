@@ -3,12 +3,14 @@ rank: genus
 parent: arandaspididae
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Gagnier, Blieck and Rodrigo 1986
 type_species: Sacabambaspis janvieri
 type_species_note: The only valid species.
 summary: Ordovician armoured jawless fish of Bolivia and other southern lands, with eyes at the very front.
 size:
-  length_m: [0.35, 0.35]
+  length_m:
+  - 0.35
+  - 0.35
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 471.3
@@ -29,46 +31,61 @@ formations:
   group: Cochabamba
   members: []
   country: Bolivia
-  regions: [Punata]
+  regions:
+  - Punata
   interval: Caradoc
   occurrences: 4
-  ma: [449.5, 458.2]
+  ma:
+  - 449.5
+  - 458.2
   id: anzaldo-bolivia
 - formation: Amdeh
   group: ''
-  members: [Am5]
+  members:
+  - Am5
   country: Oman
   regions: []
   interval: Dapingian–Darriwilian
   occurrences: 2
-  ma: [458.2, 471.3]
+  ma:
+  - 458.2
+  - 471.3
   id: amdeh-oman
 - formation: La Cantera
   group: ''
-  members: [Lower]
+  members:
+  - Lower
   country: Argentina
   regions: []
   interval: Early Llandeilo
   occurrences: 1
-  ma: [458.2, 461.1]
+  ma:
+  - 458.2
+  - 461.1
   id: la-cantera-argentina
 - formation: Carmichael Sandstone
   group: ''
   members: []
   country: Australia
-  regions: [Northern Territory]
+  regions:
+  - Northern Territory
   interval: Caradoc
   occurrences: 1
-  ma: [449.5, 458.2]
+  ma:
+  - 449.5
+  - 458.2
   id: carmichael-sandstone-australia
 - formation: Stokes Siltstone
   group: ''
   members: []
   country: Australia
-  regions: [Northern Territory]
+  regions:
+  - Northern Territory
   interval: Darriwilian
   occurrences: 1
-  ma: [458.2, 469.4]
+  ma:
+  - 458.2
+  - 469.4
   id: stokes-siltstone-australia
 fossil_material:
   holotype: ''
@@ -208,20 +225,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
-    363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
 - kind: literature
-  text: Hagiwara, Wahei; Sallan, Lauren 2026. Mass extinction triggered the early radiations of jawed vertebrates
-    and their jawless relatives (gnathostomes). Science Advances 12(2). doi:10.1126/sciadv.aeb2297
+  text: Hagiwara, Wahei; Sallan, Lauren 2026. Mass extinction triggered the early radiations of jawed vertebrates and their
+    jawless relatives (gnathostomes). Science Advances 12(2). doi:10.1126/sciadv.aeb2297
 - kind: literature
-  text: 'Sansom, Ivan J.; Miller, C. Giles; Heward, Alan; Davies, Neil S.; Booth, Graham A.; Fortey, Richard A.;
-    Paris, Florentin 2009. Ordovician Fish from the Arabian Peninsula. Palaeontology 52(2): 337–342. doi:10.1111/j.1475-4983.2009.00846.x'
+  text: 'Sansom, Ivan J.; Miller, C. Giles; Heward, Alan; Davies, Neil S.; Booth, Graham A.; Fortey, Richard A.; Paris, Florentin
+    2009. Ordovician Fish from the Arabian Peninsula. Palaeontology 52(2): 337–342. doi:10.1111/j.1475-4983.2009.00846.x'
 - kind: literature
-  text: Randle, Emma; Keating, Joseph N.; Sansom, Robert S. 2025. A phylogeny for Heterostraci (stem‐gnathostomes).
-    Papers in Palaeontology 11(5). doi:10.1002/spp2.70030
+  text: Randle, Emma; Keating, Joseph N.; Sansom, Robert S. 2025. A phylogeny for Heterostraci (stem‐gnathostomes). Papers
+    in Palaeontology 11(5). doi:10.1002/spp2.70030
 - kind: literature
-  text: 'Gagnier, Pierre-Yves; Blieck, Alain R. M.; S., Gabriela Rodrigo 1986. First Ordovician vertebrate from
-    South America. Geobios 19(5): 629–634. doi:10.1016/S0016-6995(86)80058-4'
+  text: 'Gagnier, Pierre-Yves; Blieck, Alain R. M.; S., Gabriela Rodrigo 1986. First Ordovician vertebrate from South America.
+    Geobios 19(5): 629–634. doi:10.1016/S0016-6995(86)80058-4'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sacabambaspis (downloaded 2026-12-30).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sacabambaspis
@@ -234,7 +250,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
-  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []

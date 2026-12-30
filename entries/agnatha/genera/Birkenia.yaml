@@ -3,12 +3,14 @@ rank: genus
 parent: birkeniidae
 incertae_sedis: false
 placement_note: ''
-authority: ''
+authority: Traquair 1898
 type_species: Birkenia elegans
 type_species_note: Wikipedia taxobox, revision 1386053126.
 summary: Small Silurian anaspid of Scotland with a row of hooked scales along the back.
 size:
-  length_m: [0.1, 0.1]
+  length_m:
+  - 0.1
+  - 0.1
   note: Length given in the cited Wikipedia revision; the kind of length is not stated.
 age:
   first_ma: 438.6
@@ -33,39 +35,52 @@ species:
 formations:
 - formation: Kip Burn
   group: Priesthill
-  members: [Ceratiocaris Beds]
+  members:
+  - Ceratiocaris Beds
   country: United Kingdom
-  regions: [Scotland]
+  regions:
+  - Scotland
   interval: Telychian–Sheinwoodian
   occurrences: 2
-  ma: [430.6, 438.6]
+  ma:
+  - 430.6
+  - 438.6
   id: kip-burn-united-kingdom
 - formation: Fish Bed
   group: Glenbuck
   members: []
   country: United Kingdom
-  regions: [Scotland]
+  regions:
+  - Scotland
   interval: Wenlock–Ludlow
   occurrences: 2
-  ma: [422.7, 432.9]
+  ma:
+  - 422.7
+  - 432.9
   id: fish-bed-united-kingdom
 - formation: Slot Burn
   group: Waterhead
   members: []
   country: United Kingdom
-  regions: [Scotland]
+  regions:
+  - Scotland
   interval: Ludlow
   occurrences: 1
-  ma: [422.7, 426.7]
+  ma:
+  - 422.7
+  - 426.7
   id: slot-burn-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: United Kingdom
-  regions: [South Lanarkshire]
+  regions:
+  - South Lanarkshire
   interval: Telychian–Sheinwoodian
   occurrences: 1
-  ma: [430.6, 438.6]
+  ma:
+  - 430.6
+  - 438.6
   id: unnamed-logan-water-lesmahagow-united-kingdom
 - formation: Dippal Burn
   group: ''
@@ -74,7 +89,9 @@ formations:
   regions: []
   interval: Wenlock
   occurrences: 1
-  ma: [426.7, 432.9]
+  ma:
+  - 426.7
+  - 432.9
   id: dippal-burn-united-kingdom
 - formation: Vesiku Beds
   group: ''
@@ -83,7 +100,9 @@ formations:
   regions: []
   interval: Rootsikula
   occurrences: 1
-  ma: [426.7, 428.6]
+  ma:
+  - 426.7
+  - 428.6
   id: vesiku-beds-estonia
 fossil_material:
   holotype: ''
@@ -223,8 +242,7 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
-    363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
 - kind: literature
   text: 'Blom, Henning 2012. New birkeniid anaspid from the Lower Devonian of Scotland and its phylogenetic implications.
     Palaeontology 55(3): 641–652. doi:10.1111/j.1475-4983.2012.01142.x'
@@ -240,7 +258,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
-    sources.
-  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - Authority from the taxobox of the cited Wikipedia revision.
   reviews: []
