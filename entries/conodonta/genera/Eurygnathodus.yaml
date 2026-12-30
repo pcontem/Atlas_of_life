@@ -1,0 +1,114 @@
+name: Eurygnathodus
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Staesche 1964
+type_species: Eurygnathodus costatus
+type_species_note: The only valid species.
+summary: Gondolellid conodont of the early Permian to Middle Triassic of Greece, Russia, Serbia and other countries, with
+  one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 237
+  early_interval: Induan
+  late_interval: Early Triassic-Middle Triassic
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Eurygnathodus costatus
+  authority: Staesche 1964
+  first_ma: 251.902
+  last_ma: 237
+  interval: Induan–Early Triassic-Middle Triassic
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions:
+  - Chios
+  - Crete
+  interval: Permian–Ladinian
+  occurrences: 3
+  ma:
+  - 237.0
+  - 298.9
+- formation: Zhitkov
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Dienerian–Smithian
+  occurrences: 2
+  ma:
+  - 248.6
+  - 251.1
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Serbia
+  regions:
+  - Serbia
+  interval: Early Triassic
+  occurrences: 1
+  ma:
+  - 247.0
+  - 251.902
+- formation: Bac Thuy
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Smithian
+  occurrences: 1
+  ma:
+  - 248.6
+  - 250.8
+- formation: Daye
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Guizhou
+  interval: Dienerian
+  occurrences: 1
+  ma:
+  - 250.8
+  - 251.1
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: literature
+  text: 'H. Igo. 2009. Systematic Paleontology: Conodonts. The Lower Triassic System in the Abrek Bay area, south Primorye,
+    Russia'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eurygnathodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eurygnathodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

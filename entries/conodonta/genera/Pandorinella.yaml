@@ -1,0 +1,135 @@
+name: Pandorinella
+rank: genus
+parent: polygnathidae
+incertae_sedis: false
+placement_note: ''
+authority: Müller and Müller 1957
+type_species: Pandorinella insita
+type_species_note: The only valid species.
+summary: Conodont related to Polygnathus of the Early Devonian to Late Devonian of Canada, Iran, Uzbekistan and other countries,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 358.86
+  early_interval: Lochkovian
+  late_interval: Famennian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Pandorinella insita
+  authority: (Stauffer 1940)
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Yukon Territory
+  interval: Early Emsian–Late Emsian
+  occurrences: 4
+  ma:
+  - 393.47
+  - 410.62
+- formation: Bahram
+  group: ''
+  members: []
+  country: Iran
+  regions: []
+  interval: Famennian
+  occurrences: 3
+  ma:
+  - 358.86
+  - 372.15
+- formation: Vendom Fiord
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Northwest Territories
+  interval: Lochkovian
+  occurrences: 1
+  ma:
+  - 413.02
+  - 419.62
+- formation: Madmon
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: []
+  interval: Pragian
+  occurrences: 1
+  ma:
+  - 410.62
+  - 413.02
+- formation: Khodzha Khurgan
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: []
+  interval: Early Emsian
+  occurrences: 1
+  ma:
+  - 399.5
+  - 410.62
+- formation: Mariposas
+  group: ''
+  members:
+  - d4b
+  country: Spain
+  regions:
+  - Aragon
+  interval: Late Emsian
+  occurrences: 1
+  ma:
+  - 393.47
+  - 399.5
+- formation: Cabanin Horizon
+  group: ''
+  members: []
+  country: Russia
+  regions:
+  - Arkhangel'skaya Oblast'
+  interval: Late Emsian–Eifelian
+  occurrences: 1
+  ma:
+  - 387.95
+  - 399.5
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodonta
+  genus_level: false
+sources:
+- kind: original
+  text: K. J. Müller and E. M. Müller. 1957. Early Upper Devonian (Independence) Conodonts from Iowa, Part I. Journal of Paleontology
+    31(6):1069-1108
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pandorinella (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pandorinella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

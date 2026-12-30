@@ -1,0 +1,108 @@
+name: Diaphorodus
+rank: genus
+parent: acodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Kennedy 1980
+type_species: Diaphorodus delicatus
+type_species_note: The only valid species.
+summary: Early conodont with ribbed cone-like elements of the Early Ordovician to Middle Ordovician of Canada and the United
+  States, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 483.4
+  last_ma: 458.2
+  early_interval: Early Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Diaphorodus delicatus
+  authority: (Branson and Mehl 1933)
+  first_ma: 483.4
+  last_ma: 458.2
+  interval: Early Ordovician–Darriwilian
+  reference: original description
+formations:
+- formation: Green Point
+  group: Cow Head
+  members:
+  - St. Pauls
+  country: Canada
+  regions:
+  - Newfoundland
+  interval: Dapingian–Darriwilian
+  occurrences: 12
+  ma:
+  - 458.2
+  - 471.3
+- formation: Fort Cassin
+  group: Beekmantown
+  members:
+  - Sciota
+  country: United States
+  regions:
+  - New York
+  interval: Cassinian
+  occurrences: 2
+  ma:
+  - 471.3
+  - 483.4
+- formation: Beauharnois
+  group: Beekmantown
+  members:
+  - Ogdensburg
+  country: Canada
+  regions:
+  - Quebec
+  interval: Cassinian
+  occurrences: 1
+  ma:
+  - 471.3
+  - 483.4
+- formation: Shallow Bay
+  group: Cow Head
+  members:
+  - Factory Cove
+  country: Canada
+  regions:
+  - Newfoundland
+  interval: Darriwilian
+  occurrences: 1
+  ma:
+  - 458.2
+  - 469.4
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: S. Stouge. 2012. Middle Ordovician (late Dapingian–Darriwilian) conodonts from the Cow Head Group and Lower Head Formation,
+    western Newfoundland, Canada. Canadian Journal of Earth Sciences 49:59-90
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Diaphorodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diaphorodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

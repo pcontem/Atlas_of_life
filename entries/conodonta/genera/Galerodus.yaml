@@ -1,0 +1,78 @@
+name: Galerodus
+rank: genus
+parent: pterospathodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Tsyganko and Chermnyh 1987
+type_species: Galerodus magalius
+type_species_note: The only valid species.
+summary: Conodont with ledged blade elements of the early Silurian of China and Estonia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 443.1
+  last_ma: 432.9
+  early_interval: Llandovery
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Galerodus magalius
+  authority: Tsyganko and Chermnyh 1987
+  first_ma: 443.1
+  last_ma: 432.9
+  interval: Llandovery
+  reference: original description
+formations:
+- formation: Xiushan
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Llandovery
+  occurrences: 5
+  ma:
+  - 432.9
+  - 443.1
+- formation: Nurmekund
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Llandovery
+  occurrences: 2
+  ma:
+  - 432.9
+  - 443.1
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: original
+  text: V. S. Tsyganko and V. A. Chermnyh. 1987. Opornye razrezy verkhnego ordovika i nizlmego silura Pripolyarnogo Urala.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Galerodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Galerodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

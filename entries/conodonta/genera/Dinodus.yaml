@@ -1,0 +1,98 @@
+name: Dinodus
+rank: genus
+parent: ozarkodinida
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Ozarkodinida.
+authority: Cooper 1939
+type_species: ''
+type_species_note: ''
+summary: Ozarkodinid conodont of the Middle Devonian to Early Carboniferous of China and Germany.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 330.3
+  early_interval: Givetian
+  late_interval: Mississippian
+  pbdb_occurrences: 15
+  note: ''
+species: []
+formations:
+- formation: Wangyou
+  group: ''
+  members:
+  - Lasha
+  country: China
+  regions:
+  - Guangxi
+  - Guizhou
+  interval: Tournaisian
+  occurrences: 10
+  ma:
+  - 346.7
+  - 358.86
+- formation: Tongchejiang
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Guangxi
+  interval: Carboniferous–Visean
+  occurrences: 2
+  ma:
+  - 330.3
+  - 358.86
+- formation: Laoyefen
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Guangxi
+  interval: Givetian
+  occurrences: 2
+  ma:
+  - 382.31
+  - 387.95
+- formation: Wocklum Limestone
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Late Famennian
+  occurrences: 1
+  ma:
+  - 358.86
+  - 365.2
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Polygnathacea
+  genus_level: false
+sources:
+- kind: literature
+  text: P. C. J. Donoghue, M. A. Purnell, R. J. Aldridge, and S. Zhang. 2008. The interrelationships of 'complex' conodonts
+    (Vertebrata). Journal of Systematic Palaeontology 6(2):119-153
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dinodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,139 @@
+name: Oslodus
+rank: genus
+parent: euconodonta
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group.
+authority: Zhang 1998
+type_species: Oslodus semisymmetricus
+type_species_note: The only valid species.
+summary: Conodont of uncertain order of the Middle Ordovician to Late Ordovician of Canada, China, Estonia and other countries,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 443.1
+  early_interval: Early Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Oslodus semisymmetricus
+  authority: (Hamar 1966)
+  first_ma: 486.85
+  last_ma: 443.1
+  interval: Early Ordovician–Late Ordovician
+  reference: original description
+formations:
+- formation: Skoki
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - British Columbia
+  interval: Early Ordovician–Late Ordovician
+  occurrences: 3
+  ma:
+  - 443.1
+  - 486.85
+- formation: Gongwusu
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Inner Mongolia
+  interval: Sandbian
+  occurrences: 3
+  ma:
+  - 452.8
+  - 458.2
+- formation: Väo
+  group: ''
+  members:
+  - Kostivore
+  - Rebala
+  country: Estonia
+  regions: []
+  interval: Lasnamagi
+  occurrences: 2
+  ma:
+  - 459.7
+  - 461.4
+- formation: Robb
+  group: Road River
+  members: []
+  country: Canada
+  regions:
+  - British Columbia
+  interval: Late Ordovician
+  occurrences: 1
+  ma:
+  - 443.1
+  - 458.2
+- formation: Adze
+  group: ''
+  members: []
+  country: Sweden
+  regions:
+  - southern Gotland
+  interval: Haljala
+  occurrences: 1
+  ma:
+  - 453.9
+  - 456.8
+- formation: Viivikonna
+  group: ''
+  members:
+  - Kiviõli
+  country: Estonia
+  regions:
+  - Kohtla-Nõmme
+  interval: Kukruse
+  occurrences: 1
+  ma:
+  - 456.8
+  - 458.0
+- formation: Väo
+  group: ''
+  members:
+  - Pae
+  country: Lithuania
+  regions: []
+  interval: Lasnamagi
+  occurrences: 1
+  ma:
+  - 459.7
+  - 461.4
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodonta
+  genus_level: false
+sources:
+- kind: literature
+  text: L. J. Pyle and C. R. Barnes. 2003. Conodonts from a platform-to-basin transect, Lower Ordovician to Lower Silurian,
+    northeastern British Columbia, Canada. Journal of Paleontology 77(1):146-171
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oslodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oslodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

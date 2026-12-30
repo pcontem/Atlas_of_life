@@ -1,0 +1,85 @@
+name: Aduncodina
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Ding 1983
+type_species: Aduncodina unicosta
+type_species_note: The only valid species.
+summary: Gondolellid conodont of the Early Triassic of Japan and Oman, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 248.6
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Aduncodina unicosta
+  authority: Ding 1983
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Taho
+  group: ''
+  members: []
+  country: Japan
+  regions: []
+  interval: Spathian
+  occurrences: 1
+  ma:
+  - 247.0
+  - 248.6
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Oman
+  regions: []
+  interval: Spathian
+  occurrences: 1
+  ma:
+  - 247.0
+  - 248.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: literature
+  text: T. Koike. 1998. Triassic coniform conodont genera Aduncodina and Neostrachanognathus. Paleontological Research 2(2):120-129
+- kind: literature
+  text: Toshio Koike 1998. Triassic coniform conodont genera Aduncodina and Neostrachanognathus. Paleontological Research.
+    doi:10.2517/prpsj.2.120
+  url: https://doi.org/10.2517/prpsj.2.120
+- kind: literature
+  text: Jingxun Zuo 2003. Lower Triassic Conodont Biostratigraphical Sequence at West Pingdingshan Section, Chaohu, Anhui
+    Province, China. Earth Science-Journal of China University of Geosciences.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aduncodina (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aduncodina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

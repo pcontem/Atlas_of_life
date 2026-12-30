@@ -1,0 +1,84 @@
+name: Thrincodus
+rank: genus
+parent: panderodontida
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Panderodontida.
+authority: Bauer 1987
+type_species: Thrincodus palaris
+type_species_note: The only valid species.
+summary: Conodont with grooved cone-like elements of the Early Ordovician to Late Ordovician of Canada and the United States,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 443.1
+  early_interval: Early Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Thrincodus palaris
+  authority: Pyle and Barnes 2003
+  first_ma: 486.85
+  last_ma: 443.1
+  interval: Early Ordovician–Late Ordovician
+  reference: original description
+formations:
+- formation: Skoki
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - British Columbia
+  interval: Early Ordovician
+  occurrences: 2
+  ma:
+  - 471.3
+  - 486.85
+- formation: Beaverfoot
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - British Columbia
+  interval: Late Ordovician
+  occurrences: 1
+  ma:
+  - 443.1
+  - 458.2
+- formation: Crown Point Limestone
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - New York
+  interval: Whiterockian
+  occurrences: 1
+  ma:
+  - 457.3
+  - 471.3
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: L. J. Pyle and C. R. Barnes. 2003. Conodonts from a platform-to-basin transect, Lower Ordovician to Lower Silurian,
+    northeastern British Columbia, Canada. Journal of Paleontology 77(1):146-171
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Thrincodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thrincodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

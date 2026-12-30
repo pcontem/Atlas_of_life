@@ -1,0 +1,81 @@
+name: Icriognathus
+rank: genus
+parent: pterospathodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Männik 1992
+type_species: Icriognathus cornutus
+type_species_note: The only valid species.
+summary: Conodont with ledged blade elements of the Late Ordovician to early Silurian of Estonia and Sweden, with one species
+  listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 445.2
+  last_ma: 432.9
+  early_interval: Hirnantian
+  late_interval: Llandovery
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Icriognathus cornutus
+  authority: Männik 1992
+  first_ma: 445.2
+  last_ma: 432.9
+  interval: Hirnantian–Llandovery
+  reference: original description
+formations:
+- formation: Nurmekund
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Llandovery
+  occurrences: 3
+  ma:
+  - 432.9
+  - 443.1
+- formation: Kogsta
+  group: ''
+  members: []
+  country: Sweden
+  regions:
+  - Jamtland
+  interval: Hirnantian
+  occurrences: 1
+  ma:
+  - 443.1
+  - 445.2
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: original
+  text: P. Männik. 1992. A new conodont from the lower Llandovery of Estonia. Proceedings of Estonian Academy of Sciences
+    41:23-28
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Icriognathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Icriognathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

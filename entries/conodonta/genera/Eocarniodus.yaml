@@ -1,0 +1,145 @@
+name: Eocarniodus
+rank: genus
+parent: euconodonta
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Conodontophorida.
+authority: Orchard 1980
+type_species: Eocarniodus gracilis
+type_species_note: The only valid species.
+summary: Conodont of uncertain order of the Late Ordovician of the United States, Austria, China and other countries, with
+  one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 458.2
+  last_ma: 443.1
+  early_interval: Sandbian
+  late_interval: Hirnantian
+  pbdb_occurrences: 17
+  note: ''
+species:
+- name: Eocarniodus gracilis
+  authority: (Rhodes 1955)
+  first_ma: 458.2
+  last_ma: 443.1
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Keel
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Oklahoma
+  interval: Hirnantian
+  occurrences: 9
+  ma:
+  - 443.1
+  - 445.2
+- formation: Wolayer
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Late Ordovician
+  occurrences: 2
+  ma:
+  - 443.1
+  - 458.2
+- formation: Baota
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Hubei
+  interval: Soudleyan–Marshbrookian
+  occurrences: 1
+  ma:
+  - 454.0
+  - 458.2
+- formation: Tirekhtyakh
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Ashgill
+  occurrences: 1
+  ma:
+  - 443.1
+  - 449.5
+- formation: Fjacka
+  group: ''
+  members: []
+  country: Denmark
+  regions:
+  - Bornholm
+  interval: Vormsi
+  occurrences: 1
+  ma:
+  - 449.5
+  - 449.9
+- formation: Portrane Limestone
+  group: Duncannon
+  members: []
+  country: Ireland
+  regions:
+  - Leinster
+  interval: Cautleyan
+  occurrences: 1
+  ma:
+  - 448.8
+  - 449.2
+- formation: Cape Phillips
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Cornwallis Island
+  interval: Katian
+  occurrences: 1
+  ma:
+  - 445.2
+  - 452.8
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions:
+  - Málaga
+  interval: Hirnantian
+  occurrences: 1
+  ma:
+  - 443.1
+  - 445.2
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodontophorida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eocarniodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocarniodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

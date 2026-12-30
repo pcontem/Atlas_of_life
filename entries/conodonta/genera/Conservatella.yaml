@@ -1,0 +1,95 @@
+name: Conservatella
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Orchard 2005
+type_species: Conservatella conservativa
+type_species_note: The only valid species.
+summary: Gondolellid conodont of the Early Triassic of Vietnam, Timor-Leste and the United States, with one species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 245.19
+  early_interval: Olenekian
+  late_interval: Anisian
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Conservatella conservativa
+  authority: (Müller 1956)
+  first_ma: 250.8
+  last_ma: 245.19
+  interval: Olenekian–Anisian
+  reference: original description
+formations:
+- formation: Bac Thuy
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Smithian
+  occurrences: 12
+  ma:
+  - 248.6
+  - 250.8
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: TL
+  regions: []
+  interval: Smithian–Aegean
+  occurrences: 2
+  ma:
+  - 245.19
+  - 250.8
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Nevada
+  interval: Smithian
+  occurrences: 1
+  ma:
+  - 248.6
+  - 250.8
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. R. Orchard. 2005. Multielement conodont apparatuses of Triassic Gondolelloidea.  In M. A. Purnell, P. C. Donoghue
+    (eds.), Conodont biology and phylogeny: interpreting the fossil record 73:73-101'
+- kind: literature
+  text: Michael J. Orchard 2008. Lower Triassic conodonts from the Canadian Arctic, their intercalibration with ammonoid-based
+    stages and a comparison with other North American Olenekian faunas. Polar Research. doi:10.1111/j.1751-8369.2008.00072.x
+  url: https://doi.org/10.1111/j.1751-8369.2008.00072.x
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Conservatella (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Conservatella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

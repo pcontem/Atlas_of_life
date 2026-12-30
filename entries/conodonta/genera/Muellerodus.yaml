@@ -1,0 +1,150 @@
+name: Muellerodus
+rank: genus
+parent: conodonta
+incertae_sedis: true
+placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors of
+  Euconodonta and probably not a natural group, so the order has no entry.'
+authority: Miller 1980
+type_species: Muellerodus cambricus
+type_species_note: The only valid species.
+summary: Paraconodont of the early Cambrian to late Cambrian of Sweden, China, South Korea and other countries, with one species
+  listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 500.5
+  last_ma: 486.85
+  early_interval: Guzhangian
+  late_interval: Stage 10
+  pbdb_occurrences: 22
+  note: ''
+species:
+- name: Muellerodus cambricus
+  authority: (Müller 1959)
+  first_ma: 497
+  last_ma: 486.85
+  interval: Furongian
+  reference: original description
+formations:
+- formation: Alum Shale
+  group: ''
+  members:
+  - A
+  - B
+  - D
+  country: Sweden
+  regions: []
+  interval: Furongian
+  occurrences: 6
+  ma:
+  - 486.85
+  - 497.0
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Jilin Provence
+  interval: Cambrian
+  occurrences: 4
+  ma:
+  - 486.85
+  - 538.8
+- formation: Huaqiao
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Hunan
+  interval: Guzhangian–Paibian
+  occurrences: 3
+  ma:
+  - 494.2
+  - 500.5
+- formation: Fengshan
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Hebei
+  interval: Taoyuanian
+  occurrences: 3
+  ma:
+  - 486.85
+  - 495.2
+- formation: Changshan
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Hebei
+  interval: Paibian–Taoyuanian
+  occurrences: 2
+  ma:
+  - 486.85
+  - 497.0
+- formation: Hwajeol
+  group: Taebaek
+  members: []
+  country: South Korea
+  regions: []
+  interval: Furongian
+  occurrences: 2
+  ma:
+  - 486.85
+  - 497.0
+- formation: Shallow Bay
+  group: Cow Head
+  members:
+  - Tuckers Cove
+  country: Canada
+  regions:
+  - Newfoundland and Labrador
+  interval: Franconian
+  occurrences: 1
+  ma:
+  - 486.85
+  - 497.0
+- formation: Kushan
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Hebei
+  interval: Guzhangian
+  occurrences: 1
+  ma:
+  - 497.0
+  - 500.5
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Paraconodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Muellerodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Muellerodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

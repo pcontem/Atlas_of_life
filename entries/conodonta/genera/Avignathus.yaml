@@ -1,0 +1,79 @@
+name: Avignathus
+rank: genus
+parent: polygnathidae
+incertae_sedis: false
+placement_note: ''
+authority: Lys and Serre 1957
+type_species: Avignathus orthoptera
+type_species_note: The only valid species.
+summary: Conodont related to Polygnathus of the Late Devonian of Portugal and Germany, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 372.15
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Avignathus orthoptera
+  authority: Ziegler 1959
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Portugal
+  regions: []
+  interval: Frasnian
+  occurrences: 1
+  ma:
+  - 372.15
+  - 382.31
+- formation: Beul
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Frasnian
+  occurrences: 1
+  ma:
+  - 372.15
+  - 382.31
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: literature
+  text: M. van den Boogaard. 1983. Conodont faunas from Portugal and southwestern Spain / Part 7. A Frasnian conodont fauna
+    near the Estação de Cabrela (Portugal). Scripta Geologica 69
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Avignathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Avignathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

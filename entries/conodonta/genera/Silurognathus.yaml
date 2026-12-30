@@ -1,0 +1,70 @@
+name: Silurognathus
+rank: genus
+parent: euconodonta
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group.
+authority: Jeppsson 2005
+type_species: Silurognathus maximus
+type_species_note: The only valid species.
+summary: Conodont of uncertain order of the late Silurian of Sweden, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 425
+  last_ma: 422.7
+  early_interval: Ludfordian
+  late_interval: ''
+  pbdb_occurrences: 20
+  note: ''
+species:
+- name: Silurognathus maximus
+  authority: Jeppsson 2005
+  first_ma: 425
+  last_ma: 422.7
+  interval: Ludfordian
+  reference: original description
+formations:
+- formation: När
+  group: Hemse
+  members:
+  - Millklint
+  country: Sweden
+  regions:
+  - Gotland
+  interval: Ludfordian
+  occurrences: 20
+  ma:
+  - 422.7
+  - 425.0
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodonta
+  genus_level: false
+sources:
+- kind: original
+  text: L. Jeppsson. 2005. Conodont-based revisions of the Late Ludfordian on Gotland, Sweden. Gff 127(4):273-282
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Silurognathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Silurognathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

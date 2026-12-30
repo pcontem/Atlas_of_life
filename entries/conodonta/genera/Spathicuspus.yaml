@@ -1,0 +1,112 @@
+name: Spathicuspus
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Orchard 2005
+type_species: Spathicuspus spathi
+type_species_note: The only valid species.
+summary: Gondolellid conodont of the Early Triassic of Nepal, Oman and Russia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Spathicuspus spathi
+  authority: (Sweet 1970)
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Thinigaon
+  group: ''
+  members:
+  - A
+  country: Nepal
+  regions: []
+  interval: Spathian
+  occurrences: 4
+  ma:
+  - 247.0
+  - 248.6
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Oman
+  regions: []
+  interval: Spathian
+  occurrences: 2
+  ma:
+  - 247.0
+  - 248.6
+- formation: Zulla
+  group: ''
+  members:
+  - Limestone and Shale
+  country: Oman
+  regions: []
+  interval: Olenekian
+  occurrences: 1
+  ma:
+  - 247.0
+  - 250.8
+- formation: Al Jil
+  group: ''
+  members: []
+  country: Oman
+  regions: []
+  interval: Spathian
+  occurrences: 1
+  ma:
+  - 247.0
+  - 248.6
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions:
+  - Primorsky Krai
+  interval: Spathian
+  occurrences: 1
+  ma:
+  - 247.0
+  - 248.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. R. Orchard. 2005. Multielement conodont apparatuses of Triassic Gondolelloidea.  In M. A. Purnell, P. C. Donoghue
+    (eds.), Conodont biology and phylogeny: interpreting the fossil record 73:73-101'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Spathicuspus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spathicuspus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

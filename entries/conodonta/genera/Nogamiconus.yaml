@@ -1,0 +1,81 @@
+name: Nogamiconus
+rank: genus
+parent: conodonta
+incertae_sedis: true
+placement_note: 'A paraconodont: its elements lack the crown of true conodonts. Paraconodonts are relatives or ancestors of
+  Euconodonta and probably not a natural group, so the order has no entry.'
+authority: Miller 1980
+type_species: Nogamiconus sinensis
+type_species_note: The only valid species.
+summary: Paraconodont of the late Cambrian of China and Sweden, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 491
+  last_ma: 486.85
+  early_interval: Stage 10
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Nogamiconus sinensis
+  authority: (Nogami 1966)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Jilin Provence
+  interval: Cambrian
+  occurrences: 2
+  ma:
+  - 486.85
+  - 538.8
+- formation: Alum Shale
+  group: ''
+  members:
+  - B
+  country: Sweden
+  regions: []
+  interval: Stage 10
+  occurrences: 1
+  ma:
+  - 486.85
+  - 491.0
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Paraconodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nogamiconus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nogamiconus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
