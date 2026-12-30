@@ -5,27 +5,28 @@ group: ''
 country: Argentina
 regions: [Chubut]
 location:
-  lat: -43.377
-  lng: -65.322
-  basis: median of 14 PBDB collections that yielded the atlas genera
+  lat: -43.356
+  lng: -65.328
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- offshore
 - marine indet.
+- offshore
 - marginal marine indet.
-- shallow subtidal indet.
-- shoreface
 - estuary/bay
-lithology: [sandstone, not reported, siltstone, mudstone]
+- shoreface
+- shallow subtidal indet.
+lithology: [sandstone, siltstone, not reported, mudstone]
 pbdb_collections:
 - '45885'
 - '45886'
 - '47303'
 - '80914'
 - '87889'
+- '133690'
 - '142513'
 - '201438'
 - '203125'

@@ -7,7 +7,7 @@ regions: [England]
 location:
   lat: 50.6
   lng: -1.967
-  basis: median of 17 PBDB collections that yielded the atlas genera
+  basis: median of 20 PBDB collections that yielded the atlas genera
 age:
   first_ma: 145.06
   last_ma: 139.1
@@ -15,12 +15,13 @@ age:
 environment:
 - terrestrial indet.
 - marine indet.
+- lagoonal
 - fluvial-lacustrine indet.
+- wet floodplain
+- lacustrine - small
 - marginal marine indet.
 - lagoonal/restricted shallow subtidal
-- lacustrine - small
-- wet floodplain
-lithology: ['"limestone"', not reported, claystone, '"shale"']
+lithology: ['"limestone"', not reported, marl, claystone]
 pbdb_collections:
 - '28401'
 - '28995'
@@ -31,6 +32,9 @@ pbdb_collections:
 - '52312'
 - '55497'
 - '72142'
+- '90711'
+- '90712'
+- '90713'
 - '105966'
 - '118383'
 - '122769'
