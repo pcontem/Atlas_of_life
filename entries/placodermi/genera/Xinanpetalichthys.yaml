@@ -1,0 +1,59 @@
+name: Xinanpetalichthys
+rank: genus
+parent: petalichthyida
+incertae_sedis: false
+placement_note: ''
+authority: P’an and Wang 1978
+type_species: Xinanpetalichthys shendaowanensis
+type_species_note: The only valid species.
+summary: Petalichthyid placoderm of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 410.62
+  early_interval: Pragian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Xinanpetalichthys shendaowanensis
+  authority: P’an and Wang 1978
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: original description
+formations:
+- formation: Guanshanpo
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: guanshanpo-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: K. P’an and S. Wang. 1978. Devonian Agnatha and Pisces of South China. Symposium on the Devonian System
+    of South China
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Xinanpetalichthys (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xinanpetalichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

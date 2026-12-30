@@ -1,0 +1,83 @@
+name: Burrinjucosteus
+rank: genus
+parent: buchanosteidae
+incertae_sedis: false
+placement_note: ''
+authority: White 1978
+type_species: Burrinjucosteus asymmetricus
+type_species_note: The only valid species.
+summary: Buchanosteid arthrodire of the Early Devonian of Australia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Burrinjucosteus asymmetricus
+  authority: White 1978
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-limestone-australia
+- formation: Taemas
+  group: Murrumbidgee
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Burrinjucosteus asymmetricus.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Burrinjucosteus_asymmetricus.jpg/960px-Burrinjucosteus_asymmetricus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Burrinjucosteus_asymmetricus.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-07-12'
+  caption: Burrinjucosteus asymmetricus
+  width: 2387
+  height: 3055
+  review: unreviewed
+sources:
+- kind: original
+  text: E. I. White. 1978. The larger arthrodiran fishes from the area of the Burrinjuck Dam, N.S.W. The Transactions
+    of the Zoological Society of London 34(2):149-262
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Burrinjucosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Burrinjucosteus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Burrinjucosteus”. English Wikipedia, revision 1378415027.
+  url: https://en.wikipedia.org/w/index.php?title=Burrinjucosteus&oldid=1378415027
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

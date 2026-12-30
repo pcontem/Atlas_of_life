@@ -1,0 +1,77 @@
+name: Heteroyunnanolepis
+rank: genus
+parent: yunnanolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Wang 1994
+type_species: Heteroyunnanolepis qujingensis
+type_species_note: The only valid species.
+summary: Yunnanolepid antiarch of the Early Devonian of China and Vietnam, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Heteroyunnanolepis qujingensis
+  authority: Wang 1994
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Xishancun
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: xishancun-china
+- formation: Si Ka
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Late Lochkovian
+  occurrences: 1
+  ma: [413.02, 414.6]
+  id: si-ka-vietnam
+- formation: Khao Loc
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Late Lochkovian
+  occurrences: 1
+  ma: [413.02, 414.6]
+  id: khao-loc-vietnam
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Y. Wang. 1994. New discovery of yunnanolepids - Heteroyunnanolepis qujingensis (gen. et sp. nov.). Vertebrata
+    PalAsiatica 32(1):21-31
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heteroyunnanolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heteroyunnanolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

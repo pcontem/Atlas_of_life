@@ -1,0 +1,59 @@
+name: Grenfellaspis
+rank: genus
+parent: sinolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Ritchie et al. 1992
+type_species: Grenfellaspis branagani
+type_species_note: The only valid species.
+summary: Sinolepid antiarch of the Late Devonian of Australia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 372.15
+  last_ma: 358.86
+  early_interval: Famennian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Grenfellaspis branagani
+  authority: Ritchie et al. 1992
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: original description
+formations:
+- formation: Hunter Siltstone
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Famennian
+  occurrences: 5
+  ma: [358.86, 372.15]
+  id: hunter-siltstone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Ritchie, S. Wang, G. Young, and G. Zhang. 1992. The Sinolepidae, a family of antiarchs (placoderm fishes)
+    from the Devonian of South China and eastern Australia. Records of the Australian Museum 44(3):319-370
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Grenfellaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Grenfellaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

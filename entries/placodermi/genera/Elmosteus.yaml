@@ -1,0 +1,78 @@
+name: Elmosteus
+rank: genus
+parent: dunkleosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Jobbins et al. 2025
+type_species: Elmosteus lundarensis
+type_species_note: The only valid species.
+summary: Arthrodire related to Dunkleosteus of the Middle Devonian of Canada, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 390.5
+  last_ma: 385.9
+  early_interval: Middle Devonian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Elmosteus lundarensis
+  authority: (Hanke et al. 1996)
+  first_ma: 390.5
+  last_ma: 385.9
+  interval: Middle Devonian
+  reference: original description
+formations:
+- formation: Elm Point
+  group: Elk Point
+  members: []
+  country: Canada
+  regions: [Manitoba]
+  interval: Late Eifelian–Early Givetian
+  occurrences: 3
+  ma: [385.9, 390.5]
+  id: elm-point-canada
+- formation: Winnipegosis
+  group: Elk Point
+  members: [Upper]
+  country: Canada
+  regions: [Manitoba]
+  interval: Late Eifelian–Early Givetian
+  occurrences: 1
+  ma: [385.9, 390.5]
+  id: winnipegosis-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4596b37e-326c-4475-9fab-e34f1f8281d2/vector.svg
+  png: https://images.phylopic.org/images/4596b37e-326c-4475-9fab-e34f1f8281d2/raster/512x285.png
+  page: https://www.phylopic.org/images/4596b37e-326c-4475-9fab-e34f1f8281d2
+  attribution: Russell Engelman
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Dunkleosteus terrelli
+  matched: Dunkleosteidae
+  genus_level: false
+sources:
+- kind: original
+  text: "M. Jobbins, J. Moysiuk, P. Durkin, and K. Brink. 2025. Redescription of a Middle Devonian placoderm from\
+    \ Manitoba and comments on the polyphyly of\n Eastmanosteus \n (Arthrodira: Eubrachythoraci). Journal of Systematic\
+    \ Palaeontology 23(1):2511879"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Elmosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elmosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

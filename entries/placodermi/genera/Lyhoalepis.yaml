@@ -1,0 +1,73 @@
+name: Lyhoalepis
+rank: genus
+parent: phlyctaeniidae
+incertae_sedis: false
+placement_note: ''
+authority: Thang et al. 1994
+type_species: Lyhoalepis duckhoai
+type_species_note: The only valid species.
+summary: Small arthrodire related to Phlyctaenius of the Middle Devonian of Vietnam, with one species listed by
+  PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Lyhoalepis duckhoai
+  authority: Thanh et al. 1994
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Dong Tho
+  group: ''
+  members: []
+  country: Vietnam
+  regions: [Quảng Trị Province]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: dong-tho-vietnam
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e5b4bdb-5f88-470b-a30e-f51fa1791c79/vector.svg
+  png: https://images.phylopic.org/images/4e5b4bdb-5f88-470b-a30e-f51fa1791c79/raster/512x165.png
+  page: https://www.phylopic.org/images/4e5b4bdb-5f88-470b-a30e-f51fa1791c79
+  attribution: W. Hooker & A. Eliezer
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Turrisaspis elektor
+  matched: Phlyctaenii
+  genus_level: false
+sources:
+- kind: literature
+  text: P. Janvier, T. Thanh, T. H. Phuong, and D. N. Truong. 1997. The Devonian vertebrates (Placodermi, Sarcopterygii)
+    from Central Vietnam and their bearing on the Devonian palaeogeography of Southeast Asia. Journal of Asian Earth
+    Science 15(45):393-406
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lyhoalepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lyhoalepis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lyhoalepis”. English Wikipedia, revision 1350817657.
+  url: https://en.wikipedia.org/w/index.php?title=Lyhoalepis&oldid=1350817657
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

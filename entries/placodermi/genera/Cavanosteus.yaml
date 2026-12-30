@@ -1,0 +1,72 @@
+name: Cavanosteus
+rank: genus
+parent: homostiidae
+incertae_sedis: false
+placement_note: ''
+authority: Young 2004
+type_species: Cavanosteus australis
+type_species_note: The only valid species.
+summary: Early Devonian arthrodire of south-eastern Australia with nearly toothless lower jaws.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 393.47
+  early_interval: Early Devonian
+  late_interval: Emsian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Cavanosteus australis
+  authority: (McCoy 1876)
+  first_ma: 413.02
+  last_ma: 393.47
+  interval: Early Devonian–Emsian
+  reference: original description
+formations:
+- formation: Taemas
+  group: Murrumbidgee
+  members: [Bloomfield Limestone, Spinella yassensis]
+  country: Australia
+  regions: [New South Wales]
+  interval: Early Emsian–Emsian
+  occurrences: 2
+  ma: [393.47, 410.62]
+  id: taemas-australia
+- formation: Cavan Bluff Limestone
+  group: Murrumbidgee
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Pragian–Emsian
+  occurrences: 1
+  ma: [393.47, 413.02]
+  id: cavan-bluff-limestone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'G. C. Young. 2004. A homostiid arthrodire (placoderm fish) from the Early Devonian of the Burrinjuck area,
+    New South Wales. Alcheringa: An Australasian Journal of Palaeontology 28(1):129-146'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cavanosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cavanosteus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cavanosteus”. English Wikipedia, revision 1378415091.
+  url: https://en.wikipedia.org/w/index.php?title=Cavanosteus&oldid=1378415091
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

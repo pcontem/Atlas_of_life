@@ -1,0 +1,83 @@
+name: Paramylostoma
+rank: genus
+parent: selenosteidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Paramylostoma arcualis
+type_species_note: The only valid species.
+summary: Selenosteid arthrodire of the Late Devonian of the United States, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 365.2
+  last_ma: 358.86
+  early_interval: Famennian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Paramylostoma arcualis
+  authority: Dunkle and Bungart 1945
+  first_ma: 365.2
+  last_ma: 358.86
+  interval: Famennian
+  reference: original description
+formations:
+- formation: Ohio Shale
+  group: ''
+  members: [Cleveland Shale]
+  country: United States
+  regions: [ohio]
+  interval: Late Famennian
+  occurrences: 1
+  ma: [358.86, 365.2]
+  id: ohio-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Paramylostoma arcualis.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Paramylostoma_arcualis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Paramylostoma_arcualis.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-08-03'
+  caption: Paramylostoma arcualis
+  width: 491
+  height: 600
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/b8fdce81-d34a-419c-b444-ac11e8bdd768/vector.svg
+  png: https://images.phylopic.org/images/b8fdce81-d34a-419c-b444-ac11e8bdd768/raster/512x183.png
+  page: https://www.phylopic.org/images/b8fdce81-d34a-419c-b444-ac11e8bdd768
+  attribution: Melina Jobbins, Martin Rücklin, Humberto G. Ferrón & Christian Klug
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Amazichthys trinajsticae
+  matched: Selenosteidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paramylostoma (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paramylostoma
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paramylostoma”. English Wikipedia, revision 1329508122.
+  url: https://en.wikipedia.org/w/index.php?title=Paramylostoma&oldid=1329508122
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

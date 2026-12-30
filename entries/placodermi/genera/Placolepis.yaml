@@ -1,0 +1,114 @@
+name: Placolepis
+rank: genus
+parent: phyllolepida
+incertae_sedis: false
+placement_note: ''
+authority: Ritchie 1984
+type_species: ''
+type_species_note: ''
+summary: Flat phyllolepid of the Devonian of Australia and Antarctica, also found in Turkey and Venezuela.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 375.2
+  early_interval: Givetian
+  late_interval: Frasnian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Placolepis budawangensis
+  authority: Ritchie 1984
+  first_ma: 382.31
+  last_ma: 375.2
+  interval: Frasnian
+  reference: ''
+- name: Placolepis harajica
+  authority: Young 2005
+  first_ma: 419.62
+  last_ma: 358.86
+  interval: Early Devonian-Late Devonian
+  reference: ''
+- name: Placolepis tingeyi
+  authority: Young 2005
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+formations:
+- formation: Comerong Volcanics
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Early Frasnian–Middle Frasnian
+  occurrences: 1
+  ma: [375.2, 382.31]
+  id: comerong-volcanics-australia
+- formation: Parke Siltstone
+  group: Pertnjara
+  members: [Harajica Sandstone]
+  country: Australia
+  regions: [Northern Territory]
+  interval: Devonian
+  occurrences: 1
+  ma: [358.86, 419.62]
+  id: parke-siltstone-australia
+- formation: Aztec Siltstone
+  group: ''
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: aztec-siltstone-antarctica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Placolepis budawangensis.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/09/Placolepis_budawangensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Placolepis_budawangensis.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-17'
+  caption: Placolepis budawangensis
+  width: 449
+  height: 600
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Actinolepidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. Ritchie. 1984. A new placoderm, Placolepis gen. nov. (Phyllolepidae) from the Late Devonian of New South
+    Wales, Australia. Proceedings of the Linnean Society of New South Wales 107:321-353
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Placolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Placolepis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Placolepis”. English Wikipedia, revision 1381169999.
+  url: https://en.wikipedia.org/w/index.php?title=Placolepis&oldid=1381169999
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

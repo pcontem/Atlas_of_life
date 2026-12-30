@@ -1,0 +1,81 @@
+name: Wurungulepis
+rank: genus
+parent: pterichthyodidae
+incertae_sedis: false
+placement_note: ''
+authority: Young 1990
+type_species: Wurungulepis denisoni
+type_species_note: The only valid species.
+summary: Small antiarch related to Pterichthyodes of the Early Devonian to Middle Devonian of Australia, with one
+  species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 399.5
+  last_ma: 390.5
+  early_interval: Early Devonian-Middle Devonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Wurungulepis denisoni
+  authority: Young 1990
+  first_ma: 399.5
+  last_ma: 390.5
+  interval: Early Devonian-Middle Devonian
+  reference: original description
+formations:
+- formation: Bracteata Mudstone or Lomandra Limestone
+  group: Broken River
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Late Emsian–Early Eifelian
+  occurrences: 1
+  ma: [390.5, 399.5]
+  id: bracteata-mudstone-or-lomandra-limestone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Wurungulepis denisoni.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/33/Wurungulepis_denisoni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Wurungulepis_denisoni.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-17'
+  caption: Wurungulepis denisoni
+  width: 450
+  height: 600
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Antiarchi
+  genus_level: false
+sources:
+- kind: original
+  text: G. Young. 1990. New antiarchs (Devonian placoderm fishes) from Queensland, with comments on placoderm phylogeny
+    and biogeography. Memoirs of the Queensland Museum 28:35-50
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wurungulepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wurungulepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

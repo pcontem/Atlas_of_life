@@ -1,0 +1,71 @@
+name: Exutaspis
+rank: genus
+parent: buchanosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Liu and Wang 1981
+type_species: Exutaspis megista
+type_species_note: The only valid species.
+summary: Buchanosteid arthrodire of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 399.5
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Exutaspis megista
+  authority: Liu and Wang 1981
+  first_ma: 399.5
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Jiucheng
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: jiucheng-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a9f9ae22-fd6b-4250-841b-5ffdd79b40db/vector.svg
+  png: https://images.phylopic.org/images/a9f9ae22-fd6b-4250-841b-5ffdd79b40db/raster/912x1024.png
+  page: https://www.phylopic.org/images/a9f9ae22-fd6b-4250-841b-5ffdd79b40db
+  attribution: Stanton Fink
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Buchanosteus
+  matched: Buchanosteoidea
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Liu and J. Wang. 1981. On three new arthrodires from Middle Devonian of Yunnan. Vertebrata PalAsiatica
+    19:296-304
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Exutaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Exutaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Exutaspis”. English Wikipedia, revision 1392345392.
+  url: https://en.wikipedia.org/w/index.php?title=Exutaspis&oldid=1392345392
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

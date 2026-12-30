@@ -1,0 +1,59 @@
+name: Ellopetalichthys
+rank: genus
+parent: macropetalichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Orvig 1957
+type_species: Ellopetalichthys scheii
+type_species_note: The only valid species.
+summary: Petalichthyid placoderm of the Early Devonian of Canada, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 399.5
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ellopetalichthys scheii
+  authority: Kiaer 1915
+  first_ma: 399.5
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Bird Fiord
+  group: ''
+  members: [Baad Fjord]
+  country: Canada
+  regions: [Nunavut]
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: bird-fiord-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ellopetalichthys (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ellopetalichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
