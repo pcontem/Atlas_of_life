@@ -1199,3 +1199,10 @@ sharks (about 480); **Chondrichthyes III** = Batomorphi, the rays (about 280). I
 - **Homonyms among the excluded names**: *Isurus* (Teleostei X), *Oxynotus* (Aves VI), *Tomodus* (Sanu) and *Oracanthus* (Xenarthra) leave those `excluded.yaml` files, since the names are valid for cartilaginous fishes.
 - **Two PBDB records with one genus name**: the harvest keeps the last one. For *Oxynotus* and *Rhina* the drafts take the record of the cartilaginous fish that PBDB treats as valid.
 - **Old names of living genera** that PBDB lists as valid without species (*Notidanus*, *Scyllium*, *Uraptera*...) get no entry when GBIF names the senior genus: they are in `excluded.yaml`, the others in `data/census/not_written.yaml`.
+
+## 2026-12-30 — After the cartilaginous fishes: Placodermi, jawless vertebrates, Conodonta
+The owner approved a plan for the three volumes that complete the large groups of vertebrates: **Placodermi** (379 genera), the **jawless vertebrates** (folder `agnatha`, about 460: ostracoderms, lampreys, hagfishes, Cambrian vertebrates) and
+**Conodonta** (about 435). They hang from Gnathostomata and Vertebrata and do not depend on each other, but the branches are stacked in that order to avoid conflicts in the generated files.
+- **No clade entries for Placodermi and "Ostracoderms"** (owner, 2026-12-30): both are probably series of branches, as with Acanthodii. The names appear in the volume titles only.
+- **Homonyms**: a published replacement name is used when there is one; otherwise the genus waits without an entry (*Euryaspis*, *Palaeomylus*).
+- **Conodonts hang from Vertebrata** with a note on the other proposals (owner, 2026-12-30).

@@ -1,0 +1,74 @@
+name: Guangxipetalichthys
+rank: genus
+parent: macropetalichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Ji and Pan 1997
+type_species: ''
+type_species_note: ''
+summary: Petalichthyid placoderm of the Middle Devonian to Late Devonian of China, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 372.15
+  early_interval: Givetian
+  late_interval: Middle Devonian-Late Devonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Guangxipetalichthys bobaiensis
+  authority: Ji and Pan 1997
+  first_ma: 387.95
+  last_ma: 385.9
+  interval: Givetian
+  reference: ''
+- name: Guangxipetalichthys tiaomajianensis
+  authority: Ji and Pan 1997
+  first_ma: 387.95
+  last_ma: 372.15
+  interval: Middle Devonian-Late Devonian
+  reference: ''
+formations:
+- formation: Tiaomajian
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Givetian–Frasnian
+  occurrences: 1
+  ma: [372.15, 387.95]
+  id: tiaomajian-china
+- formation: Tonggangling
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Early Givetian
+  occurrences: 1
+  ma: [385.9, 387.95]
+  id: tonggangling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. Ji and J. Pan. 1997. The macropetalichthyids (Placodermi) from Guangxi and Hunan, China. Vertebrata PalAsiatica
+    35:18-34
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Guangxipetalichthys (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Guangxipetalichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

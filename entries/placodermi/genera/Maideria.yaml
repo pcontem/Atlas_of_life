@@ -1,0 +1,85 @@
+name: Maideria
+rank: genus
+parent: brachythoraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Phlyctaeniiformes.
+authority: Lelievre 1995
+type_species: Maideria falipoui
+type_species_note: The only valid species.
+summary: Brachythoracid arthrodire of the Late Devonian of Morocco, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 372.15
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Maideria falipoui
+  authority: Lelievre 1995
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: [South]
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: unnamed-maideria-type-locality-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Maideria falipoui.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/99/Maideria_falipoui.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Maideria_falipoui.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-07-27'
+  caption: Maideria falipoui
+  width: 800
+  height: 1014
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/vector.svg
+  png: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/raster/512x117.png
+  page: https://www.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Coccosteus decipiens
+  matched: Brachythoraci
+  genus_level: false
+sources:
+- kind: original
+  text: H. Lelievre. 1995. Description of Maideria falipoui n. g., n. sp., a long snouted brachythoracid (Vertebrata,
+    Placodermi, Arthrodira) from the Givetian of Maider (South Morocco), with a phylogenetic analysis of primitive
+    brachythoracids. Bulletin du Muséum national d'Histoire naturelle, 4ème série – section C – Sciences de la Terre,
+    Paléontologie, Géologie, Minéralogie 17:163-208
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Maideria (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Maideria
+- kind: encyclopedia
+  text: Wikipedia contributors. “Maideria”. English Wikipedia, revision 1374932869.
+  url: https://en.wikipedia.org/w/index.php?title=Maideria&oldid=1374932869
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

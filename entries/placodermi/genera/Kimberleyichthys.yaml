@@ -1,0 +1,87 @@
+name: Kimberleyichthys
+rank: genus
+parent: brachythoraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Arthrodira.
+authority: Dennis-Bryan and Miles 1983
+pbdb_name: Kimberia
+type_species: ''
+type_species_note: ''
+summary: Arthrodire of the Late Devonian Gogo Formation of Western Australia, with two species.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 379
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Kimberleyichthys bispicatus
+  authority: Dennis-Bryan and Miles 1983
+  first_ma: 382.31
+  last_ma: 379
+  interval: Frasnian
+  reference: ''
+- name: Kimberleyichthys whybrowi
+  authority: Dennis-Bryan and Miles 1983
+  first_ma: 382.31
+  last_ma: 379
+  interval: Frasnian
+  reference: ''
+formations:
+- formation: Gogo
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Early Frasnian
+  occurrences: 2
+  ma: [379.0, 382.31]
+  id: gogo-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: original
+  text: K. Dennis-Bryan and R. S. Miles. 1983. Further eubrachythoracid arthrodires from Gogo, Western Australia.
+    Zoological Journal of the Linnean Society 77(2):145-173
+- kind: literature
+  text: 'Bennis-Bryan, K.; Miles, R. S. 1983. Corrigendum: Renaming of Kimberia Dennis-Bryan & Miles, 1983. Zoological
+    Journal of the Linnean Society 78(4): 397–397. doi:10.1111/j.1096-3642.1975.tb02267.x'
+- kind: literature
+  text: 'Anderson, Philip S. L. 2009. Biomechanics, functional patterns, and disparity in Late Devonian arthrodires.
+    Paleobiology 35(3): 321–342. doi:10.1666/0094-8373-35.3.321'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kimberia (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kimberia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kimberleyichthys”. English Wikipedia, revision 1392509801.
+  url: https://en.wikipedia.org/w/index.php?title=Kimberleyichthys&oldid=1392509801
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - PBDB keeps the older name Kimberia Dennis-Bryan and Miles 1983 with the same two species; the ages, species
+    and occurrences come from that record.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

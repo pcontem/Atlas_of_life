@@ -1,0 +1,100 @@
+name: Zhanjilepis
+rank: genus
+parent: antiarchi
+incertae_sedis: false
+placement_note: ''
+authority: Zhang 1978
+type_species: Zhanjilepis aspratilis
+type_species_note: The only valid species.
+summary: Antiarch of the Early Devonian of China and Vietnam, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Zhanjilepis aspratilis
+  authority: Zhang 1978
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Xitun
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: xitun-china
+- formation: Xishancun
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: xishancun-china
+- formation: Khao Loc
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Late Lochkovian
+  occurrences: 1
+  ma: [413.02, 414.6]
+  id: khao-loc-vietnam
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Zhanjilepis aspartilis.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ac/Zhanjilepis_aspartilis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Zhanjilepis_aspartilis.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-17'
+  caption: Zhanjilepis aspartilis
+  width: 560
+  height: 750
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Antiarchi
+  genus_level: false
+sources:
+- kind: original
+  text: G. Zhang. 1978. The antiarchs from the Early Devonian of Yunnan. Vertebrata PalAsiatica 16:147-186
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Zhanjilepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zhanjilepis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Zhanjilepis”. English Wikipedia, revision 1020503228.
+  url: https://en.wikipedia.org/w/index.php?title=Zhanjilepis&oldid=1020503228
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

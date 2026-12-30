@@ -1,0 +1,106 @@
+name: Chelyophorus
+rank: genus
+parent: ptyctodontida
+incertae_sedis: false
+placement_note: ''
+authority: Agassiz 1845
+type_species: ''
+type_species_note: ''
+summary: Ptyctodontid placoderm of the Late Devonian to Late Carboniferous of the United Kingdom and Latvia, with
+  3 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 372.15
+  last_ma: 298.9
+  early_interval: Famennian
+  late_interval: Pennsylvanian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Chelyophorus griffithii
+  authority: M'Coy 1848
+  first_ma: 323.4
+  last_ma: 298.9
+  interval: Pennsylvanian
+  reference: ''
+- name: Chelyophorus pskovensis
+  authority: Obruchev 1947
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Chelyophorus verneuili
+  authority: Agassiz 1844
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Pennsylvanian
+  occurrences: 1
+  ma: [298.9, 323.4]
+  id: unnamed-cultra-holywood-near-belfast-united-kingdom
+- formation: Ketleri
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Famennian
+  occurrences: 1
+  ma: [358.86, 372.15]
+  id: ketleri-latvia
+- formation: Tērvete
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Famennian
+  occurrences: 1
+  ma: [358.86, 372.15]
+  id: tervete-latvia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/05727ccf-b1ab-45a0-a0c6-0c31a641a0f7/vector.svg
+  png: https://images.phylopic.org/images/05727ccf-b1ab-45a0-a0c6-0c31a641a0f7/raster/512x391.png
+  page: https://www.phylopic.org/images/05727ccf-b1ab-45a0-a0c6-0c31a641a0f7
+  attribution: Entelognathus
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Materpiscis attenboroughi
+  matched: Ptyctodontidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: Kate M. Trinajstic, John Albert Long, Alexander O. Ivanov, Elga Mark‐Kurik 2019. A new genus of ptyctodont
+    (Placodermi) from the Late Devonian of Baltic area. Palaeontologia Electronica. doi:10.26879/890
+  url: https://doi.org/10.26879/890
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chelyophorus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chelyophorus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ptyctodontida”. English Wikipedia, revision 1386246325.
+  url: https://en.wikipedia.org/w/index.php?title=Ptyctodontida&oldid=1386246325
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

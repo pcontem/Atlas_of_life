@@ -1,0 +1,59 @@
+name: Pampetalichthys
+rank: genus
+parent: macropetalichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhu 2000
+type_species: Pampetalichthys longhuaensis
+type_species_note: The only valid species.
+summary: Petalichthyid placoderm of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 399.5
+  early_interval: Pragian
+  late_interval: Emsian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pampetalichthys longhuaensis
+  authority: Zhu 2000
+  first_ma: 410.62
+  last_ma: 399.5
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Xujiachong
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Pragian–Early Emsian
+  occurrences: 2
+  ma: [399.5, 413.02]
+  id: xujiachong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. Zhu. 2000. Catalogue of Devonian vertebrates in China, with notes on bio-events. Courier-Forschungsinstitut
+    Senckenberg 2000:373-390
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pampetalichthys (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pampetalichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
