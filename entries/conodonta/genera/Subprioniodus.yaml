@@ -1,0 +1,81 @@
+name: Subprioniodus
+rank: genus
+parent: balognathidae
+incertae_sedis: false
+placement_note: ''
+authority: Smith 1907
+type_species: ''
+type_species_note: ''
+summary: Conodont of the family Balognathidae of the Late Carboniferous of the United States.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 298.9
+  early_interval: Kasimovian
+  late_interval: Gzhelian
+  pbdb_occurrences: 3
+  note: ''
+species: []
+formations:
+- formation: Holder
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Virgilian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: holder-united-states
+- formation: Cherryvale Shale
+  group: Kansas City
+  members: [Quivira]
+  country: United States
+  regions: [Missouri]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: cherryvale-shale-united-states
+- formation: Foraker
+  group: Council Grove
+  members: [Americus]
+  country: United States
+  regions: [Kansas]
+  interval: Gzhelian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: foraker-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: F. H. Gunnell. 1933. Conodonts and fish remains from the Cherokee, Kansas City, and Wabaunsee Groups of
+    Missouri and Kansas. Journal of Paleontology 7(3):261-297
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Subprioniodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Subprioniodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - Named as a form genus for one kind of element; it may belong to the apparatus of another genus.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,117 @@
+name: Pteracontiodus
+rank: genus
+parent: acodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Harris and Harris 1965
+type_species: ''
+type_species_note: ''
+summary: Early conodont with ribbed cone-like elements of the Middle Ordovician of Argentina, Canada, the United
+  States and other countries.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 483.4
+  last_ma: 458
+  early_interval: Early Ordovician
+  late_interval: Middle Ordovician-Late Ordovician
+  pbdb_occurrences: 21
+  note: ''
+species: []
+formations:
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Darriwilian
+  occurrences: 9
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
+- formation: Green Point
+  group: Cow Head
+  members: [St. Pauls]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Dapingian
+  occurrences: 6
+  ma: [469.4, 471.3]
+  id: green-point-canada
+- formation: Ponon Trehue
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Dapingian
+  occurrences: 2
+  ma: [469.4, 471.3]
+  id: ponon-trehue-argentina
+- formation: Fort Cassin
+  group: Beekmantown
+  members: [Sciota]
+  country: United States
+  regions: [New York]
+  interval: Cassinian
+  occurrences: 1
+  ma: [471.3, 483.4]
+  id: fort-cassin-united-states
+- formation: Shallow Bay
+  group: Cow Head
+  members: [Factory Cove]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
+- formation: Vexin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Kostroma oblast]
+  interval: Kunda–Aseri
+  occurrences: 1
+  ma: [461.4, 469.1]
+  id: vexin-russia
+- formation: Lunskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Aseri–Uhaku
+  occurrences: 1
+  ma: [458.0, 464.3]
+  id: lunskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pteracontiodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pteracontiodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

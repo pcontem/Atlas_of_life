@@ -1,0 +1,121 @@
+name: Discretella
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Orchard 2005
+type_species: ''
+type_species_note: ''
+summary: Gondolellid conodont of the Early Triassic of Vietnam, Oman, the United States and other countries, with
+  2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 248.6
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 50
+  note: ''
+species:
+- name: Discretella discreta
+  authority: (Müller 1956)
+  first_ma: 250.8
+  last_ma: 248.6
+  interval: Olenekian
+  reference: ''
+- name: Discretella robustus
+  authority: (Wang and Wang 1976)
+  first_ma: 250.8
+  last_ma: 248.6
+  interval: Olenekian
+  reference: ''
+formations:
+- formation: Bac Thuy
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Smithian
+  occurrences: 43
+  ma: [248.6, 250.8]
+  id: bac-thuy-vietnam
+- formation: Alwa
+  group: ''
+  members: []
+  country: Oman
+  regions: []
+  interval: Smithian
+  occurrences: 3
+  ma: [248.6, 250.8]
+  id: alwa-oman
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Smithian
+  occurrences: 1
+  ma: [248.6, 250.8]
+  id: unnamed-dinner-springs-canyon-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: TL
+  regions: []
+  interval: Smithian
+  occurrences: 1
+  ma: [248.6, 250.8]
+  id: unnamed-tm-91805-western-manatuto-tl
+- formation: Zhitkov
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Smithian
+  occurrences: 1
+  ma: [248.6, 250.8]
+  id: zhitkov-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Oman
+  regions: []
+  interval: Smithian
+  occurrences: 1
+  ma: [248.6, 250.8]
+  id: unnamed-wadi-bani-khalid-wbk-11-sample-oman
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: literature
+  text: T. Maekawa and H. Igo. 2014. Conodonts.  In Y. Shigeta, T. Komatsu, T. Maekawa, H. T. Dang (eds.), Olenekian
+    (Early Triassic) stratigraphy and fossil assemblages in northeastern Vietnam. National Museum of Nature and
+    Science Monographs 45:190-271
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Discretella (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Discretella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

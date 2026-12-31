@@ -1,0 +1,84 @@
+name: Nealeodus
+rank: genus
+parent: acodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Stouge 2012
+type_species: Nealeodus martinpointensis
+type_species_note: The only valid species.
+summary: Middle Ordovician conodont of Newfoundland, Canada.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 469.4
+  last_ma: 458.2
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Nealeodus martinpointensis
+  authority: (Johnston and Barnes 2000)
+  first_ma: 469.4
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Shallow Bay
+  group: Cow Head
+  members: [Factory Cove]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Darriwilian
+  occurrences: 4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
+- formation: Green Point
+  group: Cow Head
+  members: [St. Pauls]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Darriwilian
+  occurrences: 2
+  ma: [458.2, 469.4]
+  id: green-point-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: original
+  text: S. Stouge. 2012. Middle Ordovician (late Dapingian–Darriwilian) conodonts from the Cow Head Group and Lower
+    Head Formation, western Newfoundland, Canada. Canadian Journal of Earth Sciences 49:59-90
+- kind: literature
+  text: 'Svend Stouge 2012. Middle Ordovician (late Dapingian–Darriwilian) conodonts from the Cow Head Group and
+    Lower Head Formation, western Newfoundland, Canada. Canadian Journal of Earth Sciences 49(1): 59–90. doi:10.1139/e11-057'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nealeodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nealeodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nealeodus”. English Wikipedia, revision 1345251288.
+  url: https://en.wikipedia.org/w/index.php?title=Nealeodus&oldid=1345251288
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

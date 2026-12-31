@@ -1,0 +1,160 @@
+name: Zygognathus
+rank: genus
+parent: euconodonta
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group.
+authority: Branson et al. 1951
+type_species: Zygognathus manifestus
+type_species_note: The only valid species.
+summary: Conodont of uncertain order of the Late Ordovician of Russia, China, Spain and other countries, with one
+  species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 461.1
+  last_ma: 432.9
+  early_interval: Darriwilian
+  late_interval: Late Ordovician-Llandovery
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Zygognathus manifestus
+  authority: (Moskalenko 1973)
+  first_ma: 458.2
+  last_ma: 445.2
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Dzerom
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Sandbian–Katian
+  occurrences: 2
+  ma: [445.2, 458.2]
+  id: dzerom-russia
+- formation: Fengfeng
+  group: ''
+  members: [Badou]
+  country: China
+  regions: [HeBei]
+  interval: Soudleyan–Marshbrookian
+  occurrences: 1
+  ma: [454.0, 458.2]
+  id: fengfeng-china
+- formation: Shan Majiagou
+  group: ''
+  members: ['3']
+  country: China
+  regions: [ShanXi]
+  interval: Llandeilo
+  occurrences: 1
+  ma: [458.2, 461.1]
+  id: shan-majiagou-china
+- formation: Mangazea
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: mangazea-russia
+- formation: Dolbor
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: dolbor-russia
+- formation: Nirunda
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Pusgillian
+  occurrences: 1
+  ma: [449.2, 449.5]
+  id: nirunda-russia
+- formation: Bur
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Cautleyan–Rawtheyan
+  occurrences: 1
+  ma: [445.2, 449.2]
+  id: bur-russia
+- formation: Pelmatozoan limestone
+  group: ''
+  members: []
+  country: Spain
+  regions: [Sevilla]
+  interval: Kralodvorian–Rawtheyan
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: pelmatozoan-limestone-spain
+- formation: Cystoid Limestone
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: cystoid-limestone-spain
+- formation: Copenhagen?
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Mohawkian
+  occurrences: 1
+  ma: [451.0, 457.3]
+  id: copenhagen-united-states
+- formation: Ely Springs
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Cincinnatian–Llandovery
+  occurrences: 1
+  ma: [432.9, 451.0]
+  id: ely-springs-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodonta
+  genus_level: false
+sources:
+- kind: literature
+  text: H. A. Armstrong. 1990. Conodonts from the Upper Ordovician–lower Silurian carbonate platform of North Greenland.
+    Grønlands Geologiske Undersøgelse 159:1-151
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Zygognathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zygognathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - Named as a form genus for one kind of element; it may belong to the apparatus of another genus.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

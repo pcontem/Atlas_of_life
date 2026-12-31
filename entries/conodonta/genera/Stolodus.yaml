@@ -1,0 +1,114 @@
+name: Stolodus
+rank: genus
+parent: belodellidae
+incertae_sedis: false
+placement_note: ''
+authority: Lindström 1955
+type_species: Stolodus stola
+type_species_note: The only valid species.
+summary: Conodont with slender cone-like elements of the Early Ordovician to Middle Ordovician of Argentina, the
+  United States, Canada and other countries.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 468
+  early_interval: Early Ordovician
+  late_interval: Middle Ordovician
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Stolodus stola
+  authority: (Lindström 1955)
+  first_ma: 486.85
+  last_ma: 469.4
+  interval: Early Ordovician–Dapingian
+  reference: original description
+formations:
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Arenig
+  occurrences: 2
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
+- formation: Fillmore
+  group: Pogonip
+  members: ['5']
+  country: United States
+  regions: [Utah]
+  interval: Tulean–Blackhillsian
+  occurrences: 2
+  ma: [471.3, 481.7]
+  id: fillmore-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Early Ordovician
+  occurrences: 2
+  ma: [471.3, 486.85]
+  id: unnamed-section-2-scs-98-16-canada
+- formation: Dawan
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Hubei]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: dawan-china
+- formation: Leetse
+  group: ''
+  members: [Päite]
+  country: Russia
+  regions: []
+  interval: Billingen
+  occurrences: 1
+  ma: [471.3, 475.6]
+  id: leetse-russia
+- formation: Toila
+  group: ''
+  members: [Päite]
+  country: Estonia
+  regions: [Harju]
+  interval: Billingen
+  occurrences: 1
+  ma: [471.3, 475.6]
+  id: toila-estonia
+- formation: Leetse
+  group: ''
+  members: [Maëkula]
+  country: Estonia
+  regions: [Harju]
+  interval: Billingen
+  occurrences: 1
+  ma: [471.3, 475.6]
+  id: leetse-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stolodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stolodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

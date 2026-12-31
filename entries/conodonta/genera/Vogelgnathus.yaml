@@ -1,0 +1,111 @@
+name: Vogelgnathus
+rank: genus
+parent: ozarkodinida
+incertae_sedis: false
+placement_note: ''
+authority: Norby and Rexroad 1985
+type_species: ''
+type_species_note: ''
+summary: Ozarkodinid conodont of the Early Carboniferous to Late Carboniferous of the United Kingdom, the United
+  States and Malaysia, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 346.7
+  last_ma: 318.7
+  early_interval: Visean
+  late_interval: Mississippian-Pennsylvanian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Vogelgnathus campbelli
+  authority: (Rexroad 1957)
+  first_ma: 346.7
+  last_ma: 318.7
+  interval: Visean–Mississippian-Pennsylvanian
+  reference: ''
+- name: Vogelgnathus postcampbelli
+  authority: (Austin and Husri 1974)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Hodder Mudstone
+  group: ''
+  members: [Rain Gill Limestone]
+  country: United Kingdom
+  regions: [England]
+  interval: Arundian
+  occurrences: 2
+  ma: [339.9, 346.7]
+  id: hodder-mudstone-united-kingdom
+- formation: Kinkaid
+  group: ''
+  members: []
+  country: United States
+  regions: [Illinois]
+  interval: Chesterian
+  occurrences: 2
+  ma: [323.4, 335.4]
+  id: kinkaid-united-states
+- formation: Big Snowy
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana]
+  interval: Chesterian
+  occurrences: 1
+  ma: [323.4, 335.4]
+  id: big-snowy-united-states
+- formation: Bluefield Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Virginia]
+  interval: Chesterian
+  occurrences: 1
+  ma: [323.4, 335.4]
+  id: bluefield-shale-united-states
+- formation: Panching limestone
+  group: Kuantan
+  members: []
+  country: Malaysia
+  regions: [Pahang]
+  interval: Namurian
+  occurrences: 1
+  ma: [318.7, 330.3]
+  id: panching-limestone-malaysia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Polygnathacea
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vogelgnathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vogelgnathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

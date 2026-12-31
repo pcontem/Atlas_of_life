@@ -5,21 +5,23 @@ group: ''
 country: Egypt
 regions: [Fayum, Giza]
 location:
-  lat: 29.54
-  lng: 30.545
-  basis: median of 27 PBDB collections that yielded the atlas genera
+  lat: 29.531
+  lng: 30.529
+  basis: median of 39 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.71
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - marginal marine indet.
+- shallow subtidal indet.
 - marine indet.
 - lagoonal
-- lagoonal/restricted shallow subtidal
 - coastal indet.
+- offshore shelf
 - offshore indet.
-lithology: [not reported, sandstone, '"shale"', claystone]
+- lagoonal/restricted shallow subtidal
+lithology: [sandstone, not reported, '"shale"', claystone]
 pbdb_collections:
 - '47947'
 - '49919'
@@ -30,9 +32,20 @@ pbdb_collections:
 - '79698'
 - '79699'
 - '79700'
+- '137579'
+- '137580'
+- '137581'
+- '137582'
+- '137583'
+- '137584'
+- '137585'
+- '137586'
+- '137587'
+- '137588'
 - '140090'
 - '140092'
 - '140093'
+- '145984'
 - '175910'
 - '181545'
 - '181547'
@@ -47,6 +60,7 @@ pbdb_collections:
 - '181556'
 - '188991'
 - '215297'
+- '280383'
 - '280977'
 includes: []
 summary: ''

@@ -1,0 +1,69 @@
+name: Minimodus
+rank: genus
+parent: euconodonta
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group.
+authority: Rasmussen 2001
+type_species: Minimodus maocaopus
+type_species_note: The only valid species.
+summary: Conodont of uncertain order of the Middle Ordovician of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 469.4
+  last_ma: 458.2
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Minimodus maocaopus
+  authority: (Zhang 1998)
+  first_ma: 469.4
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Hulo
+  group: ''
+  members: []
+  country: China
+  regions: [Zhejiang]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: hulo-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodonta
+  genus_level: false
+sources:
+- kind: literature
+  text: R. Wu, S. Stouge, Y. Zhang, Z. Wang, and Y. Song. 2020. Biostratigraphy and palaeoecology of Middle and
+    Late Ordovician conodonts from the Hulo and Yenwashan formations, western Zhejiang, south‐eastern China. Geological
+    Journal 55:2995-3009
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Minimodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Minimodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

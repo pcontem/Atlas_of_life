@@ -3,18 +3,36 @@ name: Changxing
 rank: formation
 group: ''
 country: China
-regions: [Jiangxi, Zhejiang]
+regions: [Chongqing, Hubei, Jiangxi, Sichuan, Zhejiang]
 location:
-  lat: 31.08
-  lng: 119.707
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  lat: 30.166
+  lng: 114.772
+  basis: median of 50 PBDB collections that yielded the atlas genera
 age:
   first_ma: 254.14
   last_ma: 251.902
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore, offshore ramp, deep subtidal ramp, carbonate indet., marine indet.]
-lithology: ['"limestone"', lime mudstone]
+environment:
+- marine indet.
+- carbonate indet.
+- offshore
+- slope
+- offshore ramp
+- deep subtidal ramp
+- shallow subtidal indet.
+- reef, buildup or bioherm
+lithology: ['"limestone"', lime mudstone, '"reef rocks"', '"shale"']
 pbdb_collections:
+- '36221'
+- '61864'
+- '61865'
+- '61866'
+- '61867'
+- '61868'
+- '61869'
+- '61870'
+- '94982'
+- '105211'
 - '119467'
 - '119468'
 - '119476'
@@ -24,6 +42,9 @@ pbdb_collections:
 - '119494'
 - '119495'
 - '119812'
+- '119814'
+- '119815'
+- '119866'
 - '121648'
 - '123424'
 - '123522'
@@ -31,6 +52,27 @@ pbdb_collections:
 - '149441'
 - '149442'
 - '160011'
+- '160016'
+- '174676'
+- '204779'
+- '204780'
+- '204781'
+- '204782'
+- '204783'
+- '204784'
+- '218226'
+- '218229'
+- '218232'
+- '218237'
+- '218238'
+- '218240'
+- '218242'
+- '218243'
+- '218244'
+- '218246'
+- '218247'
+- '218249'
+- '218250'
 includes: []
 summary: ''
 paleoenvironment: ''

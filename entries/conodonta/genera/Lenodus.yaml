@@ -1,0 +1,123 @@
+name: Lenodus
+rank: genus
+parent: balognathidae
+incertae_sedis: false
+placement_note: ''
+authority: Sergeeva 1963
+type_species: Lenodus variabilis
+type_species_note: The only valid species.
+summary: Conodont of the family Balognathidae of the Middle Ordovician of Argentina, Sweden, Iran and other countries,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 482.9
+  last_ma: 458.2
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 24
+  note: ''
+species:
+- name: Lenodus variabilis
+  authority: (Sergeeva 1963)
+  first_ma: 482.9
+  last_ma: 458.2
+  interval: Early Ordovician-Middle Ordovician–Darriwilian
+  reference: original description
+formations:
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Darriwilian–Llanvirn
+  occurrences: 10
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
+- formation: Komstad
+  group: ''
+  members: [Lower, Upper]
+  country: Sweden
+  regions: []
+  interval: Volkhov–Kunda
+  occurrences: 8
+  ma: [464.3, 471.3]
+  id: komstad-sweden
+- formation: Lashkarak
+  group: ''
+  members: [Cheshmeh-Ali, Hajiabad]
+  country: Iran
+  regions: []
+  interval: Darriwilian
+  occurrences: 2
+  ma: [458.2, 469.4]
+  id: lashkarak-iran
+- formation: Las Aguaditas
+  group: ''
+  members: [Lower]
+  country: Argentina
+  regions: []
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
+- formation: Vexin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Kostroma oblast]
+  interval: Kunda–Aseri
+  occurrences: 1
+  ma: [461.4, 469.1]
+  id: vexin-russia
+- formation: Nefedovskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yaroslavl oblast]
+  interval: Hunneberg–Kunda
+  occurrences: 1
+  ma: [464.3, 482.9]
+  id: nefedovskaya-russia
+- formation: Obukhovskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Novgorod Oblast]
+  interval: Kunda
+  occurrences: 1
+  ma: [464.3, 469.1]
+  id: obukhovskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lenodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lenodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

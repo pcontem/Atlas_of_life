@@ -1,0 +1,123 @@
+name: Jumudontus
+rank: genus
+parent: oistodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Cooper 1981
+type_species: Jumudontus gananda
+type_species_note: The only valid species.
+summary: Conodont with bent blade-like cones of the Early Ordovician to Middle Ordovician of Canada, Argentina,
+  Australia and other countries, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 468
+  early_interval: Early Ordovician
+  late_interval: Middle Ordovician
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Jumudontus gananda
+  authority: Cooper 1981
+  first_ma: 486.85
+  last_ma: 469.4
+  interval: Early Ordovician–Dapingian
+  reference: original description
+formations:
+- formation: Kechika
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Early Ordovician
+  occurrences: 4
+  ma: [471.3, 486.85]
+  id: kechika-canada
+- formation: Green Point
+  group: Cow Head
+  members: [St. Pauls]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Dapingian
+  occurrences: 3
+  ma: [469.4, 471.3]
+  id: green-point-canada
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Arenig
+  occurrences: 2
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
+- formation: Emanuel
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Bendigonian
+  occurrences: 2
+  ma: [473.1, 474.9]
+  id: emanuel-australia
+- formation: Skoki
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Early Ordovician
+  occurrences: 1
+  ma: [471.3, 486.85]
+  id: skoki-canada
+- formation: Lower Setul
+  group: ''
+  members: [H]
+  country: Malaysia
+  regions: []
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: lower-setul-malaysia
+- formation: Dounans Limestone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Cassinian
+  occurrences: 1
+  ma: [471.3, 483.4]
+  id: dounans-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jumudontus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jumudontus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

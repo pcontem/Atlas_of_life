@@ -1755,3 +1755,10 @@ Sources: the Wikipedia revisions cited in the clade entries (with the trees of M
 - **Heterostraci**: Amphiaspidida beside Cyathaspidiformes (Randle and colleagues 2025). Protopteraspididae is paraphyletic and has no clade. Psammosteids are united in Psammosteidae in the wide sense.
 - **Thelodontiformes** in the wide sense of Wilson and Märss 2009; the orders Loganelliiformes, Phlebolepidiformes and Shieliiformes of PBDB are inside.
 - **Osteostraci**: *Ateleaspis*, *Hirella*, *Hemicyclaspis*, *Cephalaspis* and other genera outside Zenaspidida, Benneviaspidida and Thyestiida stand directly in the group. *Zychaspis* moves out of Scolenaspididae.
+
+## 2026-12-30 — Conodonta
+Sources: the Wikipedia revisions cited in the clade entries (with Sweet and Donoghue 2001 and Donoghue and colleagues 2008) and PBDB.
+- **Conodonta** hangs from Vertebrata. It is taken in the wide sense; the true conodonts form **Euconodonta** and the paraconodonts stand directly in Conodonta, *incertae sedis*, because Paraconodontida is probably the ancestral stock and not a natural group.
+- **Prioniodinida** and **Ozarkodinida** are nested in Prioniodontida, the "complex conodonts" (Donoghue and colleagues 2008); PBDB has Ozarkodinida beside it.
+- Families with one or few genera and no clear features (Ansellidae, Dapsilodontidae, Cornuodontidae, Serratognathidae, Vjalovognathidae, Mestognathidae...) have no clade (M6): their genera stand in the order.
+- Coleodontidae and Strachanognathidae have no agreed order: their genera stand in Euconodonta, *incertae sedis*.

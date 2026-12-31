@@ -1,0 +1,90 @@
+name: Erika
+rank: genus
+parent: prioniodontida
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Prioniodontida.
+authority: Murphy and Matti 1982
+type_species: Erika divarica
+type_species_note: The only valid species.
+summary: Conodont with several kinds of elements of the late Silurian to Early Devonian of the United States and
+  Sweden, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 425
+  last_ma: 413.02
+  early_interval: Ludfordian
+  late_interval: Lochkovian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Erika divarica
+  authority: Murphy and Matti 1982
+  first_ma: 425
+  last_ma: 413.02
+  interval: Ludfordian–Lochkovian
+  reference: original description
+formations:
+- formation: Windmill Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Lochkovian
+  occurrences: 11
+  ma: [413.02, 419.62]
+  id: windmill-limestone-united-states
+- formation: Sundre
+  group: sudret
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Ludfordian–Pridoli
+  occurrences: 2
+  ma: [419.62, 425.0]
+  id: sundre-sweden
+- formation: Hamra
+  group: sudret
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Ludfordian
+  occurrences: 1
+  ma: [422.7, 425.0]
+  id: hamra-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: original
+  text: M. A. Murphy and J. C. Matti. 1982. Lower Devonian Conodonts (hesperius-kindlei Zones), Central Nevada.
+    University of California Publications in Geological Sciences 123:1-83
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Erika (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Erika
+- kind: encyclopedia
+  text: Wikipedia contributors. “Erika”. English Wikipedia, revision 1393310420.
+  url: https://en.wikipedia.org/w/index.php?title=Erika&oldid=1393310420
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

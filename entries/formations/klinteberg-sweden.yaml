@@ -1,20 +1,42 @@
 id: klinteberg-sweden
 name: Klinteberg
 rank: formation
-group: ''
+group: buttle
 country: Sweden
-regions: []
+regions: [Gotland]
 location:
-  lat: 57.609
-  lng: 18.796
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 57.397
+  lng: 18.291
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 430.6
-  last_ma: 426.7
+  last_ma: 425.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal]
-lithology: [floatstone]
-pbdb_collections: ['179986']
+environment:
+- perireef or subreef
+- carbonate indet.
+- sand shoal
+- lagoonal/restricted shallow subtidal
+- reef, buildup or bioherm
+- deep subtidal indet.
+lithology: [rudstone, not reported, grainstone, floatstone]
+pbdb_collections:
+- '163298'
+- '163303'
+- '163525'
+- '163526'
+- '163527'
+- '163528'
+- '163533'
+- '163534'
+- '163535'
+- '163536'
+- '179983'
+- '179984'
+- '179985'
+- '179986'
+- '184494'
+- '184495'
 includes: []
 summary: ''
 paleoenvironment: ''

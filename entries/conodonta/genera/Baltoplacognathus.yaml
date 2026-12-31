@@ -1,0 +1,88 @@
+name: Baltoplacognathus
+rank: genus
+parent: polyplacognathidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhang 1998
+type_species: Baltoplacognathus reclinatus
+type_species_note: The only valid species.
+summary: Conodont with lobed platform elements of the Middle Ordovician of Sweden, Estonia and Lithuania, with one
+  species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 461.4
+  last_ma: 459.7
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Baltoplacognathus reclinatus
+  authority: (Fåhræus 1966)
+  first_ma: 461.4
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Elnes
+  group: ''
+  members: [Engervik]
+  country: Sweden
+  regions: [Jämtland]
+  interval: Lasnamagi
+  occurrences: 1
+  ma: [459.7, 461.4]
+  id: elnes-sweden
+- formation: Väo
+  group: ''
+  members: [Rebala]
+  country: Estonia
+  regions: []
+  interval: Lasnamagi
+  occurrences: 1
+  ma: [459.7, 461.4]
+  id: vao-estonia
+- formation: Väo
+  group: ''
+  members: [Pae]
+  country: Lithuania
+  regions: []
+  interval: Lasnamagi
+  occurrences: 1
+  ma: [459.7, 461.4]
+  id: vao-lithuania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: Y. Y. Zhen, Z. H. Wang, Y. D. Zhang, S. M. Bergström, I. G. Percival, and J. Cheng. 2011. Middle to Late
+    Ordovician (Darriwilian-Sandbian) conodonts from the Dawangou section, Kalpin area of the Tarim Basin, northwestern
+    China. Records of the Australian Museum 63(3):203-266
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Baltoplacognathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Baltoplacognathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

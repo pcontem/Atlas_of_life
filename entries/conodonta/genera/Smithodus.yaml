@@ -1,0 +1,94 @@
+name: Smithodus
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Budurov et al. 1988
+type_species: ''
+type_species_note: ''
+summary: Gondolellid conodont of the Early Carboniferous to Late Triassic of Vietnam, Greece and Russia, with 2
+  species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 227.3
+  early_interval: Olenekian
+  late_interval: Carnian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Smithodus clarki
+  authority: Buryi 1989
+  first_ma: 250.8
+  last_ma: 241.464
+  interval: Early Triassic-Middle Triassic
+  reference: ''
+- name: Smithodus longiusculus
+  authority: (Buryi 1979)
+  first_ma: 250.8
+  last_ma: 227.3
+  interval: Olenekian–Carnian
+  reference: ''
+formations:
+- formation: Bac Thuy
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Smithian
+  occurrences: 2
+  ma: [248.6, 250.8]
+  id: bac-thuy-vietnam
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Crete]
+  interval: Carboniferous–Triassic
+  occurrences: 2
+  ma: [201.4, 358.86]
+  id: [unnamed-sfinari-greece, unnamed-voutas-greece]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Primorsky Krai]
+  interval: Olenekian–Anisian
+  occurrences: 1
+  ma: [241.464, 250.8]
+  id: unnamed-river-rudnaya-at-dalnegorsk-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: literature
+  text: T. Maekawa and H. Igo. 2014. Conodonts.  In Y. Shigeta, T. Komatsu, T. Maekawa, H. T. Dang (eds.), Olenekian
+    (Early Triassic) stratigraphy and fossil assemblages in northeastern Vietnam. National Museum of Nature and
+    Science Monographs 45:190-271
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Smithodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Smithodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
