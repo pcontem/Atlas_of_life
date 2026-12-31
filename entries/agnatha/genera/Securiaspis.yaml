@@ -1,0 +1,104 @@
+name: Securiaspis
+rank: genus
+parent: benneviaspidida
+incertae_sedis: false
+placement_note: ''
+authority: Stensio 1932
+type_species: ''
+type_species_note: ''
+summary: Flat-shielded osteostracan of the Early Devonian of the United Kingdom and Norway, with 4 species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Securiaspis caledonica
+  authority: White 1963
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+- name: Securiaspis kingi
+  authority: Stensio 1932
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Securiaspis kitchini
+  authority: Stensio 1932
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+- name: Securiaspis waterstoni
+  authority: White 1963
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+formations:
+- formation: Scone Sandstone
+  group: Arbuthnott-Garvock
+  members: [Sheriffmuir]
+  country: United Kingdom
+  regions: []
+  interval: Pragian
+  occurrences: 2
+  ma: [410.62, 413.02]
+  id: scone-sandstone-united-kingdom
+- formation: Ben Nevis
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
+- formation: Senni Beds
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: senni-beds-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: unnamed-lever-hill-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E. Stensio. 1932. The Cephalaspids of Great Britain.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Securiaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Securiaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,84 @@
+name: Weejasperaspis
+rank: genus
+parent: weejasperaspididae
+incertae_sedis: false
+placement_note: ''
+authority: White 1978
+type_species: Weejasperaspis gavini
+type_species_note: The only valid species.
+summary: Acanthothoracid placoderm of the Early Devonian of Australia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Weejasperaspis gavini
+  authority: White 1978
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-limestone-australia
+- formation: Taemas
+  group: Murrumbidgee
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Murrindalaspis wallacei.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/91/Murrindalaspis_wallacei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Murrindalaspis_wallacei.jpg
+  artist: Apokryltaros at English Wikipedia
+  license: CC BY 2.5
+  license_url: https://creativecommons.org/licenses/by/2.5
+  date: 6 August 2
+  caption: Murrindalaspis wallacei
+  width: 450
+  height: 575
+  review: unreviewed
+  local: img/gallery/Weejasperaspis_001.webp
+sources:
+- kind: original
+  text: E. I. White. 1978. The larger arthrodiran fishes from the area of the Burrinjuck Dam, N.S.W. The Transactions
+    of the Zoological Society of London 34(2):149-262
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Weejasperaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Weejasperaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Weejasperaspis”. English Wikipedia, revision 1381723645.
+  url: https://en.wikipedia.org/w/index.php?title=Weejasperaspis&oldid=1381723645
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

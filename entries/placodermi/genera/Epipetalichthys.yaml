@@ -1,0 +1,59 @@
+name: Epipetalichthys
+rank: genus
+parent: macropetalichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Stensio 1925
+type_species: Epipetalichthys wildungensis
+type_species_note: The only valid species.
+summary: Petalichthyid placoderm of the Late Devonian of Germany, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 372.15
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Epipetalichthys wildungensis
+  authority: Stensio 1925
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Kellwasserkalk
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: kellwasserkalk-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E. Stensio. 1925. On the head of the Macropetalichthyids, with certain remarks on the head of the other
+    Arthrodires. Chicago. Field Mus. Nat. Hist., Publ. no. 232 4:4
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Epipetalichthys (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Epipetalichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

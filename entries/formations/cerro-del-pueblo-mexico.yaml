@@ -7,20 +7,21 @@ regions: [Coahuila]
 location:
   lat: 25.5
   lng: -101.4
-  basis: median of 19 PBDB collections that yielded the atlas genera
+  basis: median of 20 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- coastal indet.
 - marginal marine indet.
+- coastal indet.
 - estuary/bay
 - fluvial-deltaic indet.
-- '"channel"'
+- marine indet.
 - delta plain
-lithology: [not reported, mudstone, sandstone, siltstone]
+- '"channel"'
+lithology: [not reported, mudstone, '"shale"', sandstone]
 pbdb_collections:
 - '24257'
 - '24258'
@@ -31,6 +32,7 @@ pbdb_collections:
 - '59114'
 - '68039'
 - '76745'
+- '79607'
 - '136544'
 - '154161'
 - '154244'

@@ -1,0 +1,91 @@
+name: Hunanolepis
+rank: genus
+parent: asterolepidoidei
+incertae_sedis: false
+placement_note: ''
+authority: Wang 1991
+type_species: Hunanolepis tieni
+type_species_note: The only valid species.
+summary: Antiarch related to Asterolepis of the Middle Devonian to Late Devonian of China, with one species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 372.15
+  early_interval: Givetian
+  late_interval: Middle Devonian-Late Devonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Hunanolepis tieni
+  authority: Wang 1991
+  first_ma: 387.95
+  last_ma: 372.15
+  interval: Givetian–Middle Devonian-Late Devonian
+  reference: original description
+formations:
+- formation: Tiaomajian
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Givetian–Frasnian
+  occurrences: 1
+  ma: [372.15, 387.95]
+  id: tiaomajian-china
+- formation: Tonggangling
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Early Givetian
+  occurrences: 1
+  ma: [385.9, 387.95]
+  id: tonggangling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Hunanolepis tieni.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Hunanolepis_tieni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Hunanolepis_tieni.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-05-19'
+  caption: Hunanolepis tieni
+  width: 362
+  height: 500
+  review: unreviewed
+  local: img/gallery/Hunanolepis_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Antiarchi
+  genus_level: false
+sources:
+- kind: original
+  text: J. Wang. 1991. New material of Hunanolepis from the middle Devonian of Hunan.  In M. Chang (ed.), Early
+    Vertebrates and Related Problems of Evolutionary Biology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hunanolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hunanolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

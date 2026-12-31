@@ -1,0 +1,68 @@
+name: Kunmingolepis
+rank: genus
+parent: arthrodira
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Arthrodira.
+authority: Liu and Wang 1981
+type_species: Kunmingolepis lucaowanensis
+type_species_note: The only valid species.
+summary: Arthrodire of the Middle Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 393.47
+  last_ma: 387.95
+  early_interval: Eifelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kunmingolepis lucaowanensis
+  authority: Liu and Wang 1981
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: original description
+formations:
+- formation: Haikou
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: haikou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Liu and J. Wang. 1981. On three new arthrodires from Middle Devonian of Yunnan. Vertebrata PalAsiatica
+    19:296-304
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kunmingolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kunmingolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,69 @@
+name: Pircanchaspis
+rank: genus
+parent: arandaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Erdtmann et al. 2000
+type_species: Pircanchaspis rinconensis
+type_species_note: The only valid species.
+summary: Arandaspid, an early armoured jawless fish of the Early Ordovician of Bolivia, with one species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 473.8
+  early_interval: Floian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pircanchaspis rinconensis
+  authority: Erdtmann et al. 2000
+  first_ma: 477.1
+  last_ma: 473.8
+  interval: Floian
+  reference: original description
+formations:
+- formation: Pircancha
+  group: ''
+  members: []
+  country: Bolivia
+  regions: []
+  interval: Moridunian
+  occurrences: 1
+  ma: [473.8, 477.1]
+  id: pircancha-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f2e8bfa2-ebea-40f9-9f88-03ae5b97c1a0/vector.svg
+  png: https://images.phylopic.org/images/f2e8bfa2-ebea-40f9-9f88-03ae5b97c1a0/raster/512x97.png
+  page: https://www.phylopic.org/images/f2e8bfa2-ebea-40f9-9f88-03ae5b97c1a0
+  attribution: Mihai Dragos (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Jamoytius kerwoodi
+  matched: Agnatha
+  genus_level: false
+sources:
+- kind: original
+  text: B.-D. Erdtmann, B. Weber, H.-P. Schultze, and S. Egenhoff. 2000. A possible agnathan plate from the lower
+    Arenig (Lower Ordovician) of South Bolivia. Journal of Vertebrate Paleontology 20(2):394-399
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pircanchaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pircanchaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

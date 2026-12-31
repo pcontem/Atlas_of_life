@@ -5,16 +5,19 @@ group: ''
 country: Austria
 regions: []
 location:
-  lat: 46.65
-  lng: 9.68
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  lat: 46.77
+  lng: 9.715
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 205.7
   last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"limestone"', not reported, '"shale"']
+environment: [marine indet., carbonate indet., open shallow subtidal]
+lithology: ['"limestone"', marl, '"shale"', not reported]
 pbdb_collections:
+- '66977'
+- '100105'
+- '100107'
 - '138750'
 - '138949'
 - '138950'
@@ -24,6 +27,7 @@ pbdb_collections:
 - '138954'
 - '138955'
 - '138956'
+- '149552'
 - '189823'
 - '195671'
 - '195672'

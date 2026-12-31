@@ -1,0 +1,83 @@
+name: Kashmirella
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Budurov et al. 1988
+type_species: ''
+type_species_note: ''
+summary: Gondolellid conodont of the Early Triassic of Svalbard, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 251.1
+  last_ma: 250.8
+  early_interval: Induan
+  late_interval: ''
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Kashmirella albertii
+  authority: Budurov et al. 1988
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Kashmirella svalbardensis
+  authority: (Birkenmajer and Trammer 1975)
+  first_ma: 251.1
+  last_ma: 250.8
+  interval: Induan
+  reference: ''
+formations:
+- formation: Vardebukta
+  group: Sassendalen
+  members: [Siksaken, Wibebreen]
+  country: Svalbard
+  regions: []
+  interval: Dienerian
+  occurrences: 6
+  ma: [250.8, 251.1]
+  id: vardebukta-svalbard
+- formation: Vikinghogda
+  group: Sassendalen
+  members: [Deltadalen]
+  country: Svalbard
+  regions: []
+  interval: Dienerian
+  occurrences: 2
+  ma: [250.8, 251.1]
+  id: vikinghogda-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: literature
+  text: H. W. Kozur, H. Mostler, and K. Krainer. 1998. Sweetospathodus n. gen. and Triassospathodus n. gen., two
+    important Lower Triassic conodont genera. Geologia Croatica 51(1):1-5
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kashmirella (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kashmirella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

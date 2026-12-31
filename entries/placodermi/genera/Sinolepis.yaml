@@ -1,0 +1,93 @@
+name: Sinolepis
+rank: genus
+parent: sinolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Liu and Pan 1958
+type_species: ''
+type_species_note: ''
+summary: Sinolepid antiarch of the Late Devonian of China, with 3 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 372.15
+  last_ma: 358.86
+  early_interval: Famennian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Sinolepis macrocephala
+  authority: Liu and Pan 1958
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: ''
+- name: Sinolepis szei
+  authority: Pan et al. 1987
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: ''
+- name: Sinolepis wutungensis
+  authority: Liu and P'am 1958
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: ''
+formations:
+- formation: Zhongning
+  group: ''
+  members: []
+  country: China
+  regions: [Ningxia]
+  interval: Famennian
+  occurrences: 2
+  ma: [358.86, 372.15]
+  id: zhongning-china
+- formation: Leikutai
+  group: Wutong
+  members: []
+  country: China
+  regions: [Jiangsu]
+  interval: Famennian
+  occurrences: 2
+  ma: [358.86, 372.15]
+  id: leikutai-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Sinolepis macrocephala.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/31/Sinolepis_macrocephala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Sinolepis_macrocephala.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-08-03'
+  caption: Sinolepis macrocephala
+  width: 514
+  height: 600
+  review: unreviewed
+  local: img/gallery/Sinolepis_001.webp
+sources:
+- kind: original
+  text: T. Liu and K. Pan. 1958. Devonian fishes from Wutung Series near Nanking, China. Palaeontologica Sinica
+    141:1-41
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sinolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sinolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

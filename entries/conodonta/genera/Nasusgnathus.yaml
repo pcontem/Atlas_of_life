@@ -1,0 +1,93 @@
+name: Nasusgnathus
+rank: genus
+parent: euconodonta
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group.
+authority: Ni 1983
+type_species: ''
+type_species_note: ''
+summary: Conodont of uncertain order of the Early Ordovician to Middle Ordovician of China, with 2 species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 468
+  early_interval: Floian
+  late_interval: Middle Ordovician
+  pbdb_occurrences: 21
+  note: ''
+species:
+- name: Nasusgnathus dolonus
+  authority: (An 1981)
+  first_ma: 477.1
+  last_ma: 469.4
+  interval: Floian–Dapingian
+  reference: ''
+- name: Nasusgnathus giganteus
+  authority: Ni and Li 1987
+  first_ma: 477.1
+  last_ma: 469.4
+  interval: Floian–Dapingian
+  reference: ''
+formations:
+- formation: Dawan
+  group: ''
+  members: [Lower, Middle, Upper]
+  country: China
+  regions: [Anhui, Hubei]
+  interval: Arenig
+  occurrences: 9
+  ma: [468.0, 477.1]
+  id: dawan-china
+- formation: Zitai
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Floian–Dapingian
+  occurrences: 6
+  ma: [469.4, 477.1]
+  id: zitai-china
+- formation: Honghuayuan
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui, Sichuan]
+  interval: Floian
+  occurrences: 6
+  ma: [471.3, 477.1]
+  id: honghuayuan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodonta
+  genus_level: false
+sources:
+- kind: literature
+  text: 'R. Wu, I. G. Percival, and R. B. Zhan. 2010. Biodiversification of Early to Middle Ordovician conodonts:
+    a case study from the Zitai Formation of Anhui Province, eastern China. Alcheringa 34(1):75-86'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nasusgnathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nasusgnathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

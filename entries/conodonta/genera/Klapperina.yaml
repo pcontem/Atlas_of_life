@@ -1,0 +1,136 @@
+name: Klapperina
+rank: genus
+parent: polygnathidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Klapperina disparilis
+type_species_note: The only valid species.
+summary: Conodont related to Polygnathus of the Middle Devonian of Spain, Morocco, Germany and other countries,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 372.15
+  early_interval: Givetian
+  late_interval: Frasnian
+  pbdb_occurrences: 50
+  note: ''
+species:
+- name: Klapperina disparilis
+  authority: (Ziegler and Klapper 1976)
+  first_ma: 387.95
+  last_ma: 372.15
+  interval: Givetian–Frasnian
+  reference: original description
+formations:
+- formation: Comabella
+  group: ''
+  members: []
+  country: Spain
+  regions: []
+  interval: Givetian–Frasnian
+  occurrences: 16
+  ma: [372.15, 387.95]
+  id: comabella-spain
+- formation: Unnamed unit
+  group: Bou Tchrafine
+  members: []
+  country: Morocco
+  regions: []
+  interval: Givetian
+  occurrences: 10
+  ma: [382.31, 387.95]
+  id:
+  - bou-tchrafine-group-morocco
+  - unnamed-ait-ou-amar-36-4-morocco
+  - unnamed-hassi-nebch-32-morocco
+  - unnamed-jbel-amelane-1-top-morocco
+- formation: Bouia
+  group: Achguig
+  members: []
+  country: Morocco
+  regions: []
+  interval: Givetian
+  occurrences: 9
+  ma: [382.31, 387.95]
+  id: bouia-morocco
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Arnsberg, Hessen]
+  interval: Givetian
+  occurrences: 9
+  ma: [382.31, 387.95]
+  id: [unnamed-burgberg-5-germany, unnamed-syring-11b-germany]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Givetian
+  occurrences: 2
+  ma: [382.31, 387.95]
+  id: [unnamed-col-de-tribes-s-43-france, unnamed-pic-de-vissou-26e-france]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: []
+  interval: Frasnian
+  occurrences: 2
+  ma: [372.15, 382.31]
+  id: unnamed-falcona-alta-coral-stromatoporoid-boundstone-micofacies-spain
+- formation: Solonchatskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburgskaya Oblast]
+  interval: Early Frasnian
+  occurrences: 1
+  ma: [379.0, 382.31]
+  id: solonchatskaya-russia
+- formation: Red Hill Beds
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: red-hill-beds-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Klapperina (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Klapperina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

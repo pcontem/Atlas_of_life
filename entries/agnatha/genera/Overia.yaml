@@ -1,0 +1,70 @@
+name: Overia
+rank: genus
+parent: thelodontiformes
+incertae_sedis: false
+placement_note: ''
+authority: Soehn et al. 2001
+type_species: Overia adraini
+type_species_note: The only valid species.
+summary: Thelodont, a scale-covered jawless fish of the Silurian (Wenlock) of Canada, with one species listed by
+  PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 432.9
+  last_ma: 426.7
+  early_interval: Wenlock
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Overia adraini
+  authority: Soehn et al. 2001
+  first_ma: 432.9
+  last_ma: 426.7
+  interval: Wenlock
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Delorme
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Sheinwoodian–Homerian
+  occurrences: 4
+  ma: [426.7, 432.9]
+  id: delorme-group-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/68a14c4d-30ae-45be-b7a3-1b1c837fc7c6/vector.svg
+  png: https://images.phylopic.org/images/68a14c4d-30ae-45be-b7a3-1b1c837fc7c6/raster/512x177.png
+  page: https://www.phylopic.org/images/68a14c4d-30ae-45be-b7a3-1b1c837fc7c6
+  attribution: Verisimilus
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Shielia taiti
+  matched: Phlebolepidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: K. L. Soehn, T. Märss, M. W. Caldwell, and M. V. H. Wilson. 2001. New and biostratigraphically useful thelodonts
+    from the Silurian of the Mackenzie Mountains, Northwest Territories, Canada. Journal of Vertebrate Paleontology
+    21(4):651-659
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Overia (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Overia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

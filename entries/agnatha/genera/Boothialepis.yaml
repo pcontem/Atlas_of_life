@@ -1,0 +1,59 @@
+name: Boothialepis
+rank: genus
+parent: thelodonti
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Boothialepididae.
+authority: Marss 1999
+type_species: Boothialepis thorsteinssoni
+type_species_note: The only valid species.
+summary: Thelodont, a scale-covered jawless fish of the Early Devonian of Canada, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Boothialepis thorsteinssoni
+  authority: Marss 1999
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Somerset Island
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: somerset-island-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: T. Marss. 1999. A new Late Silurian or Early Devonian thelodont from the Boothia Peninsula, Arcitc Canada.
+    Palaeontology 42:1079-1099
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Boothialepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Boothialepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,81 @@
+name: Kalanaspis
+rank: genus
+parent: osteostraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Kalanaspididae.
+authority: Tinn and Märss 2018
+type_species: Kalanaspis delectabilis
+type_species_note: The only valid species.
+summary: Osteostracan jawless fish of the early Silurian of Estonia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 440.8
+  last_ma: 438.8
+  early_interval: Llandovery
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kalanaspis delectabilis
+  authority: Tinn and Märss 2018
+  first_ma: 440.8
+  last_ma: 438.8
+  interval: Llandovery
+  reference: original description
+formations:
+- formation: Nurmekund
+  group: ''
+  members: [Jõgeva Beds]
+  country: Estonia
+  regions: [Jõgeva]
+  interval: Raikkula
+  occurrences: 1
+  ma: [438.8, 440.8]
+  id: nurmekund-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Kalanaspis delectabilis.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/36/Kalanaspis_delectabilis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Kalanaspis_delectabilis.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2019-07-13'
+  caption: Kalanaspis delectabilis
+  width: 616
+  height: 800
+  review: unreviewed
+  local: img/gallery/Kalanaspis_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/vector.svg
+  png: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/raster/512x153.png
+  page: https://www.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416
+  attribution: Ghedoghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hemicyclaspis
+  matched: Cephalaspidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: O. Tinn and T. Märss. 2018. The earliest osteostracan Kalanaspis delectabilis gen. et sp. nov. from the
+    mid-Aeronian (mid-Llandovery, lower Silurian) of Estonia. Journal of Vertebrate Paleontology 38(1):e1425212
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kalanaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kalanaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

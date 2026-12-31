@@ -1,0 +1,68 @@
+name: Overtonaspis
+rank: genus
+parent: pachyosteomorphi
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Arthrodira.
+authority: White 1961
+type_species: Overtonaspis billballi
+type_species_note: The only valid species.
+summary: Arthrodire of the Early Devonian of the United Kingdom, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Overtonaspis billballi
+  authority: White 1961
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: unnamed-brown-clee-hill-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Overtonaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Overtonaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

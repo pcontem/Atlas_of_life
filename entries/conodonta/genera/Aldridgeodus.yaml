@@ -1,0 +1,104 @@
+name: Aldridgeodus
+rank: genus
+parent: euconodonta
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group.
+authority: Calner et al. 2008
+type_species: Aldridgeodus minimus
+type_species_note: The only valid species.
+summary: Conodont of uncertain order of the late Silurian of Sweden, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 430.6
+  last_ma: 422.7
+  early_interval: Homerian
+  late_interval: Ludfordian
+  pbdb_occurrences: 20
+  note: ''
+species:
+- name: Aldridgeodus minimus
+  authority: Calner et al. 2008
+  first_ma: 430.6
+  last_ma: 422.7
+  interval: Homerian–Ludfordian
+  reference: original description
+formations:
+- formation: Petes
+  group: Hemse
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Gorstian
+  occurrences: 10
+  ma: [425.0, 426.7]
+  id: petes-sweden
+- formation: Unnamed unit
+  group: Hemse
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Homerian–Ludfordian
+  occurrences: 4
+  ma: [422.7, 430.6]
+  id: hemse-group-sweden
+- formation: Etelhem
+  group: Hemse
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Ludfordian
+  occurrences: 3
+  ma: [422.7, 425.0]
+  id: etelhem-sweden
+- formation: När
+  group: Hemse
+  members: [Millklint]
+  country: Sweden
+  regions: [Gotland]
+  interval: Ludfordian
+  occurrences: 2
+  ma: [422.7, 425.0]
+  id: nar-sweden
+- formation: Burgsvik
+  group: sudret
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Ludfordian
+  occurrences: 1
+  ma: [422.7, 425.0]
+  id: burgsvik-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodonta
+  genus_level: false
+sources:
+- kind: original
+  text: M. Calner, M. E. Eriksson, E. N. K. Clarkson, and L. Jeppsson. 2008. An atypical intra-platform environment
+    and biota from the Silurian of Gotland, Sweden. Gff 130(2):79-86
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aldridgeodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aldridgeodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

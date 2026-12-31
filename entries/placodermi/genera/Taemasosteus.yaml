@@ -1,0 +1,109 @@
+name: Taemasosteus
+rank: genus
+parent: brachythoraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Arthrodira.
+authority: White 1952
+type_species: Taemasosteus novaustrocambricus
+type_species_note: Wikipedia taxobox, revision 1378417016.
+summary: Arthrodire of the Early Devonian of the Murrumbidgee area of New South Wales, Australia.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Taemasosteus maclartiensis
+  authority: Long 1984
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Taemasosteus novaustrocambricus
+  authority: White 1952
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Murrindal
+  group: Buchan
+  members: [McLarty, Rocky Camp]
+  country: Australia
+  regions: [Victoria]
+  interval: Emsian
+  occurrences: 2
+  ma: [393.47, 410.62]
+  id: murrindal-australia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-limestone-australia
+- formation: Taemas
+  group: Murrumbidgee
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Taemasosteus novaustrocambricus.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/50/Taemasosteus_novaustrocambricus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Taemasosteus_novaustrocambricus.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-17'
+  caption: Taemasosteus novaustrocambricus
+  width: 559
+  height: 750
+  review: unreviewed
+  local: img/gallery/Taemasosteus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Taemasosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Taemasosteus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Taemasosteus”. English Wikipedia, revision 1378417016.
+  url: https://en.wikipedia.org/w/index.php?title=Taemasosteus&oldid=1378417016
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

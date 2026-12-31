@@ -1,0 +1,69 @@
+name: Niurolepis
+rank: genus
+parent: thelodontiformes
+incertae_sedis: false
+placement_note: ''
+authority: Hairapetian and Blom 2010
+type_species: Niurolepis susanae
+type_species_note: The only valid species.
+summary: Thelodont, a scale-covered jawless fish of the Silurian (Wenlock) to late Silurian of Iran, with one species
+  listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 432.9
+  last_ma: 422.7
+  early_interval: Wenlock-Ludlow
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Niurolepis susanae
+  authority: Hairapetian and Blom 2010
+  first_ma: 432.9
+  last_ma: 422.7
+  interval: Wenlock-Ludlow
+  reference: original description
+formations:
+- formation: Niur
+  group: ''
+  members: []
+  country: Iran
+  regions: []
+  interval: Wenlock–Ludlow
+  occurrences: 1
+  ma: [422.7, 432.9]
+  id: niur-iran
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/68a14c4d-30ae-45be-b7a3-1b1c837fc7c6/vector.svg
+  png: https://images.phylopic.org/images/68a14c4d-30ae-45be-b7a3-1b1c837fc7c6/raster/512x177.png
+  page: https://www.phylopic.org/images/68a14c4d-30ae-45be-b7a3-1b1c837fc7c6
+  attribution: Verisimilus
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Shielia taiti
+  matched: Phlebolepidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: V. Hairapetian and H. Blom. 2010. Silurian Thelodonts from the Niur Formation, Central Iran. Acta Palaeontologica
+    Polonica 53:85-95
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Niurolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Niurolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

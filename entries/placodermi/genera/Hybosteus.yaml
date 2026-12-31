@@ -1,0 +1,85 @@
+name: Hybosteus
+rank: genus
+parent: gnathostomata
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group.
+authority: Gross 1933
+type_species: Hybosteus mirabilis
+type_species_note: The only valid species.
+summary: Placoderm of the Middle Devonian of Estonia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 393.47
+  last_ma: 382.31
+  early_interval: Eifelian
+  late_interval: Givetian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Hybosteus mirabilis
+  authority: Gross 1930
+  first_ma: 383.4
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Burtnieki
+  group: ''
+  members: [Abava]
+  country: Estonia
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: burtnieki-estonia
+- formation: Pärnu
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: parnu-estonia
+- formation: Aruküla
+  group: ''
+  members: [Kureküla]
+  country: Estonia
+  regions: []
+  interval: Early Givetian
+  occurrences: 1
+  ma: [385.9, 387.95]
+  id: arukula-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Placodermi
+  genus_level: false
+sources:
+- kind: literature
+  text: R. Denison. 1978. Placodermi.  In H.-P. Schultze (ed.), Handbook of Palaeoichthyology 2:1-128
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hybosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hybosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

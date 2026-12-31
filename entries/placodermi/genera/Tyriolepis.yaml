@@ -1,0 +1,80 @@
+name: Tyriolepis
+rank: genus
+parent: arthrodira
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Arthrodira.
+authority: Karatajute-Talimaa 1968
+type_species: ''
+type_species_note: ''
+summary: Arthrodire of the Early Devonian of Ukraine.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species: []
+formations:
+- formation: Ivanie
+  group: Tyver
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
+- formation: Tyver
+  group: ''
+  members: [Ivanie]
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
+- formation: Chortkiv
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: chortkiv-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: literature
+  text: V. Voichyshyn. 2011. The Early Devonian armoured agnathans of Podolia, Ukraine. Palaeontologia Polonica
+    66:1-211
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tyriolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tyriolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

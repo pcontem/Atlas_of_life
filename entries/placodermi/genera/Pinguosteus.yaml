@@ -1,0 +1,85 @@
+name: Pinguosteus
+rank: genus
+parent: brachythoraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Arthrodira.
+authority: Long 1990
+type_species: Pinguosteus thulborni
+type_species_note: The only valid species.
+summary: Stout arthrodire of the Late Devonian Gogo reef of Australia, difficult to classify.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 379
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pinguosteus thulborni
+  authority: Long 1990
+  first_ma: 382.31
+  last_ma: 379
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Gogo
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Early Frasnian
+  occurrences: 1
+  ma: [379.0, 382.31]
+  id: gogo-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Pinguosteus thulborni.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Pinguosteus_thulborni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Pinguosteus_thulborni.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-09-19'
+  caption: Pinguosteus thulborni
+  width: 600
+  height: 392
+  review: unreviewed
+  local: img/gallery/Pinguosteus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: original
+  text: J. Long. 1990. Two new arthrodires (placoderm fishes) from the Upper Devonian Gogo Formation, Western Australia.
+    Memoirs of the Queensland Museum 28:51-64
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pinguosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pinguosteus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pinguosteus”. English Wikipedia, revision 1366324279.
+  url: https://en.wikipedia.org/w/index.php?title=Pinguosteus&oldid=1366324279
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

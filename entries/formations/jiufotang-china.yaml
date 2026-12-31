@@ -3,11 +3,11 @@ name: Jiufotang
 rank: formation
 group: Jehol
 country: China
-regions: [Liaoning, Nei Monggol]
+regions: [Hebei, Liaoning, Nei Monggol]
 location:
-  lat: 41.4
+  lat: 41.412
   lng: 120.033
-  basis: median of 45 PBDB collections that yielded the atlas genera
+  basis: median of 46 PBDB collections that yielded the atlas genera
 age:
   first_ma: 143.1
   last_ma: 100.5
@@ -16,9 +16,10 @@ environment:
 - lacustrine indet.
 - terrestrial indet.
 - lacustrine - large
-- '"floodplain"'
+- delta plain
 - marine indet.
-lithology: [not reported, sandstone, mudstone, '"shale"']
+- '"floodplain"'
+lithology: [not reported, sandstone, '"shale"', mudstone]
 pbdb_collections:
 - '36970'
 - '52458'
@@ -64,6 +65,7 @@ pbdb_collections:
 - '207051'
 - '220430'
 - '233550'
+- '237239'
 - '237509'
 includes: []
 summary: ''

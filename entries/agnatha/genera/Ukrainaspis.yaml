@@ -1,0 +1,87 @@
+name: Ukrainaspis
+rank: genus
+parent: scolenaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Sansom 2009
+type_species: Ukrainaspis kozlowskii
+type_species_note: The only valid species.
+summary: Osteostracan related to Scolenaspis of the Early Devonian to Middle Devonian of Ukraine, with one species
+  listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Early Devonian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Ukrainaspis kozlowskii
+  authority: (Zych 1937)
+  first_ma: 419.62
+  last_ma: 410.62
+  interval: Lochkovian–Early Devonian
+  reference: original description
+formations:
+- formation: Tyver
+  group: ''
+  members: [Ivanie]
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 3
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
+- formation: Dniester
+  group: ''
+  members: [Khmeleva, Ustechko]
+  country: Ukraine
+  regions: [Ternopil]
+  interval: Lochkovian–Eifelian
+  occurrences: 2
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
+- formation: Ivane Suite
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian–Pragian
+  occurrences: 1
+  ma: [410.62, 419.62]
+  id: ivane-suite-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/vector.svg
+  png: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/raster/512x153.png
+  page: https://www.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416
+  attribution: Ghedoghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hemicyclaspis
+  matched: Cephalaspidiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: V. Voichyshyn. 2011. The Early Devonian armoured agnathans of Podolia, Ukraine. Palaeontologia Polonica
+    66:1-211
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ukrainaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ukrainaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

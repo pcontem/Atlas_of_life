@@ -5,6 +5,75 @@
 
 
 
+# Invertebrates — plan (2026-12-30)
+
+Bizarre and extinct groups first (owner). Order proposed to the owner, sizes from censuses of 2026-12-30 (`"stop": "census"`, branches `data/<name>`; nothing collected yet):
+
+| Order | Volume | Valid genera | Census branch |
+|--:|---|--:|---|
+| 1 | Ediacaran animals and Cambrian oddities (lobopodians, radiodonts, opabiniids, vetulicolians, halkieriids…) | 59 Ediacaran; Cambrian to be read | `data/ediacaran`, `data/cambrian1` |
+| 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | 223 | `data/eurypterida` |
+| 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, blastoids…) | about 385 | `data/echinodermata1` |
+| 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | about 290 of 3,489 | `data/trilobita` |
+| 5 | Graptolites | 343 | `data/graptolithina` |
+| 6 | Archaeocyaths | 326 | `data/archaeocyatha` |
+
+Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous insects. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
+
+Open:
+- The Ediacaran census misses genera outside the clades asked for (*Kimberella*, *Cloudina*…): name them with `extra`.
+- The echinoderm census counts four living corals (*Stylophora*, *Madracis*, *Pocillopora*, *Seriatopora*) because the echinoderm class Stylophora shares its name with a coral: leave them out.
+- **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Conodonta — conodonts and paraconodonts (2026-12-30)
+
+Done: atlas.yml runs 105 (census), 120 and 123, 40 clade entries, 436 genus drafts, 38 excluded names. One-line summaries of 141 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB
+record; every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. With it all large groups of vertebrates have their genus volumes.
+
+Open:
+- **Form genera**: many old names stand for one kind of element and belong to the apparatus of another genus (Hindeodina, Lonchodina, Trichonodella, Zygognathus...). PBDB keeps them as valid; about 40 entries carry a note. For the owner: keep them, or move them to the excluded names group by group with a revision in hand?
+- **PBDB ranges that are too long**: old, wide use of the names stretches many ranges (a note in each entry); the composed summaries use the central 80 % of the occurrences.
+- **Budurovignathus, Misikella and Polygnathodella** are synonyms in PBDB and valid in Wikipedia; the first two are in wide use, the third probably goes to the excluded names.
+- **Spathognathodus** is mostly included in Ozarkodina today.
+- **Paraconodonts** (Furnishina, Westergaardodina...) stand directly in Conodonta, *incertae sedis*; protoconodonts (Protohertzina, Phakelodus, Gapparodus, Mongolodus) are left out as relatives of arrow worms. Hertzina may be one of them.
+- **Position of the group**: hangs from Vertebrata because analyses disagree (stem cyclostomes, stem jawed vertebrates, or outside).
+- **Families** follow PBDB; Gondolellidae, Ellisoniidae and Bactrognathidae are placed in Prioniodinida by some authors. Pterospathodus stands in Pterospathodontidae against PBDB.
+- Few images: about 25 genera have one. Look for figures in open-access papers.
+- *Clarkina* and *Dvorakia* share their names with a sea cucumber and a plant genus; the plant does not matter for the zoological code.
+
+# Jawless vertebrates — ostracoderms, lampreys, hagfishes and the first vertebrates (2026-12-30)
+
+Done: atlas.yml runs 104 and 121 (census) and 122, 56 clade entries, 456 genus drafts, 82 excluded names (most of them old names of living lampreys and hagfishes). One-line summaries of 158 genera written by hand from the harvested text and
+general knowledge of the group, the others composed from the PBDB record; every entry carries a note to check them. Present-day distribution of the living genera from GBIF. Placement in docs/TREE_REVIEW.md. Volume folder: `agnatha`.
+
+Open:
+- **Tullimonstrum** stands in Vertebrata, *incertae sedis*, as in PBDB; recent studies disagree on whether it is a vertebrate. For the owner: keep it here or move it to Bilateria?
+- **Euphanerops and Endeiolepis** are probably one animal; both have entries because PBDB keeps them.
+- **Hyperaspis** (galeaspid) has the same name as a living ladybird: look for a published replacement name before the beetles are written.
+- **Palaeaspis** (PBDB: a heterostracan) has a turtle entry in Testudinata: another homonym.
+- **Anatolepis** (Cambrian and Ordovician plates, "Anatolepsis" in PBDB) is left out: read the 2025 study that calls it an arthropod.
+- **Muzaffarabadmachli** rests on one publication of 2019: check its validity (M1).
+- **Names of loose scales and plates without age or authority** (Archodus, Dipnoides, Gyropeltus, Clydonaspis, Ennosviaspis, Gunaspis, Dyreaspis, Poriferaspis, Tylodus...): many are probably nomina dubia.
+- **Cyathaspididae** is taken in the wide sense; the tree of Randle and colleagues (2025) divides it.
+- Cambrian chordates outside the vertebrates (Cathaymyrus, Zhongxiniscus, Shankouclava...) wait for a volume of the other chordates.
+- Images were looked at on contact sheets (ladybirds, a mountain and paintings named Thyestes, a trilobite, eggs, comparison charts, pre-1950 restorations taken out); drawings of living lampreys and hagfishes are filed as `life`.
+
+# Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes (2026-12-30)
+
+Done: atlas.yml runs 98 (census) and 103, 45 clade entries, 379 genus drafts, 16 excluded names. One-line summaries of 183 genera written by hand from the harvested text and general knowledge of the group, the others composed from the
+PBDB record (group, age, countries); every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. The orders hang from Gnathostomata; Placodermi has no clade entry, because it is probably a series of branches.
+
+Open:
+- **Homonyms (for the owner)**: *Euryaspis* (an Early Devonian arthrodire; the name has a turtle entry) and *Palaeomylus* (a ptyctodontid; the name has a mammal entry in Glires I) have no entry until a published replacement name is found or the owner chooses how to tell homonyms apart (see also *Leiodon*, *Thrinacodus*, *Aulacocephalus*).
+- **Acmoniodus** has an entry in Chondrichthyes I, but PBDB files it in Ptyctodontidae: check which is right.
+- **PBDB spellings**: Homostius (Homosteus in many works), Heterosteus (Heterostius), Rhachiosteus (Rachiosteus), Groenlandaspis (Gronlandaspis). *Gronlandaspis* carries occurrences in PBDB that are not in the entry of Groenlandaspis: join them.
+- **Kimberleyichthys**: PBDB keeps the preoccupied name Kimberia. **Melanomontanosteus** replaces Melanosteus.
+- **Minjinia, Janusiscus, Ramirosuarezia** are not in PBDB or in an article of their own: type species, age and place come from general knowledge and the title of the naming article. Read the papers.
+- **Phlyctaeniidae, Actinolepididae and Holonematidae** follow PBDB and are probably mixtures of early branches.
+- **Names without an age** (Changyonophyton, Coelosteichthys, Cratoselache, Oestophorus, Tollichthys, Yunnanacanthus...): old names with an authority and little else; Cratoselache may be a shark.
+- **Bothriolepis** lists 86 species from PBDB; about a hundred have been named.
+- Images were looked at on contact sheets (beetles and plants with the same genus names, churches of the village of Radotina, coats of arms, comparison charts, pre-1950 restorations taken out); many life restorations are by one artist and need the check of rule I4.
+
 # Chondrichthyes III — rays, skates and sawfishes (2026-12-29)
 
 Done: atlas.yml run 101, 35 clade entries, 279 genus drafts, 66 excluded names. One-line summaries written by hand from the harvested text and general knowledge of the group (nine composed from the PBDB record); ages and countries compared with the data by script;

@@ -7,18 +7,19 @@ regions: [Balochistan, Baluchistan, Gujarat]
 location:
   lat: 30.083
   lng: 70.333
-  basis: median of 32 PBDB collections that yielded the atlas genera
+  basis: median of 35 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
+- marine indet.
 - fluvial indet.
 - '"floodplain"'
 - marginal marine indet.
 - '"channel"'
-lithology: [not reported, sandstone, claystone, conglomerate]
+lithology: [not reported, sandstone, '"shale"', claystone]
 pbdb_collections:
 - '77785'
 - '78362'
@@ -26,6 +27,8 @@ pbdb_collections:
 - '78424'
 - '78520'
 - '79009'
+- '150337'
+- '151056'
 - '179812'
 - '179933'
 - '179934'
@@ -52,6 +55,7 @@ pbdb_collections:
 - '180608'
 - '180609'
 - '220175'
+- '279512'
 includes: []
 summary: ''
 paleoenvironment: ''

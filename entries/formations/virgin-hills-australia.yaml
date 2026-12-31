@@ -5,16 +5,21 @@ group: ''
 country: Australia
 regions: [Western Australia]
 location:
-  lat: -18.073
-  lng: 125.991
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: -18.725
+  lng: 126.075
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 382.31
-  last_ma: 372.15
+  last_ma: 358.86
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal shelf, shallow subtidal indet.]
-lithology: ['"mixed carbonate-siliciclastic"']
-pbdb_collections: ['232511', '232517']
+environment:
+- perireef or subreef
+- reef, buildup or bioherm
+- shallow subtidal indet.
+- marine indet.
+- deep subtidal shelf
+lithology: ['"limestone"', '"mixed carbonate-siliciclastic"']
+pbdb_collections: ['223137', '223168', '223180', '223209', '232511', '232517', '239061']
 includes: []
 summary: ''
 paleoenvironment: ''

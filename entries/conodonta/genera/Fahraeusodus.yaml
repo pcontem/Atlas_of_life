@@ -1,0 +1,141 @@
+name: Fahraeusodus
+rank: genus
+parent: prioniodontida
+incertae_sedis: false
+placement_note: ''
+authority: Stouge and Bagnoli 1988
+type_species: Fahraeusodus marathonensis
+type_species_note: The only valid species.
+summary: Conodont with several kinds of elements of the Early Ordovician to Middle Ordovician of Argentina, Canada,
+  the United States and other countries.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 458.2
+  early_interval: Early Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 37
+  note: ''
+species:
+- name: Fahraeusodus marathonensis
+  authority: (Bradshaw 1969)
+  first_ma: 486.85
+  last_ma: 458.2
+  interval: Early Ordovician–Darriwilian
+  reference: original description
+formations:
+- formation: Las Aguaditas
+  group: ''
+  members: [Lower]
+  country: Argentina
+  regions: []
+  interval: Darriwilian
+  occurrences: 11
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Darriwilian
+  occurrences: 10
+  ma: [458.2, 469.4]
+  id: san-juan-argentina
+- formation: Shallow Bay
+  group: Cow Head
+  members: [Factory Cove]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Darriwilian
+  occurrences: 5
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
+- formation: Skoki
+  group: ''
+  members: [Sikanni Chief]
+  country: Canada
+  regions: [British Columbia]
+  interval: Early Ordovician–Blackhillsian
+  occurrences: 4
+  ma: [471.3, 486.85]
+  id: skoki-canada
+- formation: Green Point
+  group: Cow Head
+  members: [St. Pauls]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Dapingian–Darriwilian
+  occurrences: 3
+  ma: [458.2, 471.3]
+  id: green-point-canada
+- formation: Fort Cassin
+  group: Beekmantown
+  members: [Sciota]
+  country: United States
+  regions: [New York]
+  interval: Cassinian
+  occurrences: 1
+  ma: [471.3, 483.4]
+  id: fort-cassin-united-states
+- formation: Kechika
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Early Ordovician
+  occurrences: 1
+  ma: [471.3, 486.85]
+  id: kechika-canada
+- formation: Ponon Trehue
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Blackhillsian
+  occurrences: 1
+  ma: [471.3, 475.3]
+  id: ponon-trehue-argentina
+- formation: Willara
+  group: ''
+  members: [Upper]
+  country: Australia
+  regions: [Western Australia]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: willara-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: D. Lehnert, M. Keller, and D. Bordonaro. 1998. Early Ordovician conodonts from the southern Cuyania terrane
+    (Mendoza Province, Argentina). Palaeontologia Polonica 58:47-65
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Fahraeusodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fahraeusodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

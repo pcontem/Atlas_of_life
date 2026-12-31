@@ -1,0 +1,87 @@
+name: Walterilepis
+rank: genus
+parent: antiarchi
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Antiarchi.
+authority: Moloshnikov 2001
+type_species: Walterilepis speciosa
+type_species_note: The only valid species.
+summary: Antiarch of the Late Devonian to Early Carboniferous of Belarus and Latvia, with one species listed by
+  PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 346.7
+  early_interval: Frasnian
+  late_interval: Tournaisian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Walterilepis speciosa
+  authority: Moloshnikov 2001
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Rubchan
+  group: ''
+  members: []
+  country: Belarus
+  regions: [Homel]
+  interval: Famennian
+  occurrences: 1
+  ma: [358.86, 372.15]
+  id: rubchan-belarus
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belarus
+  regions: [Homel]
+  interval: Tournaisian
+  occurrences: 1
+  ma: [346.7, 358.86]
+  id: unnamed-boreholes-around-turov-and-petrikov-malykovka-regional-stage-belarus
+- formation: Ogre
+  group: ''
+  members: [Rembate]
+  country: Latvia
+  regions: []
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: ogre-latvia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Antiarchi
+  genus_level: false
+sources:
+- kind: original
+  text: S. Moloshnikov. 2001. A new replacement name for the antiarch Taeniolepis Gross, 1932 (Pisces, Placodermi).
+    Zoosystematica Rossica 10:214
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Walterilepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Walterilepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

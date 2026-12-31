@@ -1,0 +1,59 @@
+name: Lepadolepis
+rank: genus
+parent: brachythoraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Lepadolepididae.
+authority: White and Moy-Thomas 1940
+type_species: Lepadolepis stensioei
+type_species_note: The only valid species.
+summary: Brachythoracid arthrodire of the Late Devonian of Germany, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 372.15
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Lepadolepis stensioei
+  authority: Gross 1933
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: original description
+formations:
+- formation: Kellwasserkalk
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: kellwasserkalk-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E. I. White and J. A. Moy-Thomas. 1940. Notes on the nomenclature of fossil fishes - Part I. Homonyms A-C.
+    The Annals and Magazine of Natural History, Eleventh Series 5:502-507
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lepadolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepadolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

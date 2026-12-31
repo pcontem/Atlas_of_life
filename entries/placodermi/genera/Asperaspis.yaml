@@ -1,0 +1,68 @@
+name: Asperaspis
+rank: genus
+parent: asterolepidoidei
+incertae_sedis: false
+placement_note: ''
+authority: Malinovskaya 1973
+type_species: Asperaspis carinata
+type_species_note: The only valid species.
+summary: Antiarch related to Asterolepis of the Middle Devonian of Kazakhstan, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Asperaspis carinata
+  authority: Malinovskaya 1973
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Taldysai
+  group: ''
+  members: [Middle]
+  country: Kazakhstan
+  regions: []
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: taldysai-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Antiarchi
+  genus_level: false
+sources:
+- kind: original
+  text: S. Malinovskaya. 1973. New Middle Devonian Genus Stegolepis (Antiarchi, Placodermi) from Central Kazakhstan.
+    Palaeontological Journal 2:71-82
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Asperaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Asperaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

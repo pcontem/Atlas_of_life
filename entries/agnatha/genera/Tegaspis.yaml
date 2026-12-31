@@ -1,0 +1,116 @@
+name: Tegaspis
+rank: genus
+parent: zenaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Wängsjö 1952
+type_species: ''
+type_species_note: ''
+summary: Osteostracan related to Zenaspis of the Early Devonian of Norway and Ukraine, with 2 species listed by
+  PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Tegaspis kolleri
+  authority: Wängsjö 1952
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Tegaspis waengsjoei
+  authority: Belles-Isles and Janvier 1984
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Ben Nevis
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
+- formation: Old Red
+  group: Dniester
+  members: [Babin Sandstone]
+  country: Ukraine
+  regions: []
+  interval: Gedinnine
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: old-red-ukraine
+- formation: Tyver
+  group: ''
+  members: [Ivanie]
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
+- formation: Dniester
+  group: ''
+  members: [Ustechko]
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: dniester-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Tegaspis kolleri.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/06/Tegaspis_kolleri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Tegaspis_kolleri.jpg
+  artist: Ghedoghedo
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-08-19'
+  caption: Tegaspis kolleri
+  width: 1020
+  height: 930
+  review: unreviewed
+  local: img/gallery/Tegaspis_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/vector.svg
+  png: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/raster/512x153.png
+  page: https://www.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416
+  attribution: Ghedoghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hemicyclaspis
+  matched: Cephalaspidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Wängsjö. 1952. Morphologic and systematic studies of the Spitsbergen cephalaspids. The Downtonian and
+    Devonian vertebrates of Spitsbergen: results of Th. Vogt''s expedition 1928 and the English-Norwegian-Swedish
+    expedition 1939 10'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tegaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tegaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

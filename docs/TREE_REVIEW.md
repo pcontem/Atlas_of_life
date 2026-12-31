@@ -1738,3 +1738,27 @@ Sources: the Wikipedia revisions cited in the clade entries and PBDB.
 - **Sclerorhynchoidei** hangs from Rajiformes. **Ganopristidae** (the older name of Sclerorhynchidae) keeps *Sclerorhynchus*, *Libanopristis* and *Micropristis*; the other genera of PBDB's Sclerorhynchidae stand in the suborder.
 - **Potamotrygonidae** includes the marine *Styracura*; *Paratrygon* moves there from Dasyatidae (PBDB). Dasyatidae has its four living subfamilies.
 - *Zanobatus*, *Hexatrygon*, *Plesiobatis* and *Aetobatus* stand directly in Myliobatiformes (families with one living genus). *Heliobatis* and *Asterotrygon* are early stingrays, *incertae sedis*, not Dasyatidae.
+
+## 2026-12-30 — Placodermi
+Sources: the Wikipedia revisions cited in the clade entries (with the cladograms of Zhu and colleagues 2016, Dupret and colleagues 2009 and Boyle and Ryan 2017) and PBDB.
+- The node **Placodermi** leaves the backbone without a clade entry: most analyses find the placoderms to be a series of branches below the living jawed vertebrates. **Antiarchi, Petalichthyida, Ptyctodontida, Rhenanida, Arthrodira** and Pseudopetalichthyida hang from Gnathostomata.
+- **Acanthothoraci** has no clade for the same reason; its families Palaeacanthaspididae and Weejasperaspididae hang from Gnathostomata. *Radotina*, *Kolymaspis*, *Hagiangella*, *Breizosteus* and *Brindabellaspis* stand there *incertae sedis*, with the maxillate placoderms *Entelognathus*, *Qilinyu* and *Bianchengichthys*.
+- **Phyllolepida** is nested in Arthrodira (Dupret and colleagues 2009). PBDB's order Phlyctaeniiformes is not used.
+- **Brachythoraci** > Homostiidae, Buchanosteidae, **Eubrachythoraci** > Coccosteomorphi (Coccosteidae, Panxiosteidae, Incisoscutoidea) and Pachyosteomorphi (Dunkleosteoidea, Aspinothoracidi), after Zhu and colleagues 2016.
+- Against PBDB: *Eastmanosteus*, *Westralichthys* and *Kiangyousteus* in Dunkleosteidae; *Compagopiscis* in Incisoscutoidea; *Protitanichthys* in Coccosteidae; *Goodradigbeeon* in Buchanosteidae; *Brachyosteus* in Selenosteidae; *Tapinosteus* in Aspinothoracidi; *Tiaraspis* in Groenlandaspididae.
+
+## 2026-12-30 — Jawless vertebrates
+Sources: the Wikipedia revisions cited in the clade entries (with the trees of Miyashita and colleagues 2019, Reeves and colleagues 2023, Randle and colleagues 2025, Sansom 2009, Wilson and Märss 2009 and Zhang and colleagues 2026) and PBDB.
+- The node **Ostracoderms** leaves the backbone without a clade entry (a series of branches); its groups hang from Vertebrata: Pteraspidomorphi, Thelodonti, Anaspida, Galeaspida, Pituriaspida, Osteostraci, and Euphaneropidae and Myllokunmingiidae.
+- **Cyclostomi** replaces the node Cyclostomata, a name also used for an order of moss animals. It holds Petromyzontiformes and Myxinidae; Geotria and Mordacia, single genera of their families, stand in Petromyzontiformes.
+- PBDB places Anaspida in Cyclostomata; analyses disagree, so it hangs from Vertebrata, like *Jamoytius* and *Lasanius*.
+- **Heterostraci**: Amphiaspidida beside Cyathaspidiformes (Randle and colleagues 2025). Protopteraspididae is paraphyletic and has no clade. Psammosteids are united in Psammosteidae in the wide sense.
+- **Thelodontiformes** in the wide sense of Wilson and Märss 2009; the orders Loganelliiformes, Phlebolepidiformes and Shieliiformes of PBDB are inside.
+- **Osteostraci**: *Ateleaspis*, *Hirella*, *Hemicyclaspis*, *Cephalaspis* and other genera outside Zenaspidida, Benneviaspidida and Thyestiida stand directly in the group. *Zychaspis* moves out of Scolenaspididae.
+
+## 2026-12-30 — Conodonta
+Sources: the Wikipedia revisions cited in the clade entries (with Sweet and Donoghue 2001 and Donoghue and colleagues 2008) and PBDB.
+- **Conodonta** hangs from Vertebrata. It is taken in the wide sense; the true conodonts form **Euconodonta** and the paraconodonts stand directly in Conodonta, *incertae sedis*, because Paraconodontida is probably the ancestral stock and not a natural group.
+- **Prioniodinida** and **Ozarkodinida** are nested in Prioniodontida, the "complex conodonts" (Donoghue and colleagues 2008); PBDB has Ozarkodinida beside it.
+- Families with one or few genera and no clear features (Ansellidae, Dapsilodontidae, Cornuodontidae, Serratognathidae, Vjalovognathidae, Mestognathidae...) have no clade (M6): their genera stand in the order.
+- Coleodontidae and Strachanognathidae have no agreed order: their genera stand in Euconodonta, *incertae sedis*.

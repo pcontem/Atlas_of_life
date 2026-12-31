@@ -1,0 +1,74 @@
+name: Citharaspis
+rank: genus
+parent: benneviaspidida
+incertae_sedis: false
+placement_note: ''
+authority: Afanassieva 1991
+type_species: ''
+type_species_note: ''
+summary: Flat-shielded osteostracan of the Early Devonian of Ukraine, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Citharaspis junia
+  authority: (Belles-Isles and Janvier 1984)
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+- name: Citharaspis polonica
+  authority: (Belles-Isles and Janvier 1984)
+  first_ma: 419.62
+  last_ma: 410.62
+  interval: Lochkovian–Pragian
+  reference: ''
+formations:
+- formation: Dniester
+  group: ''
+  members: [Strypa]
+  country: Ukraine
+  regions: []
+  interval: Pragian
+  occurrences: 3
+  ma: [410.62, 413.02]
+  id: dniester-ukraine
+- formation: Old Red
+  group: Dniester
+  members: [Babin Sandstone]
+  country: Ukraine
+  regions: []
+  interval: Gedinnine
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: old-red-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: E. Mark-Kurik and P. Janvier. 1995. Early Devonian Osteostracans from Severnaya Zemlya, Russia. Journal
+    of Vertebrate Paleontology 15(3):449-462
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Citharaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Citharaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

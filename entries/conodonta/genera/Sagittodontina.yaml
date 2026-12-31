@@ -1,0 +1,132 @@
+name: Sagittodontina
+rank: genus
+parent: balognathidae
+incertae_sedis: false
+placement_note: ''
+authority: Knüpfer 1967
+type_species: Sagittodontina robusta
+type_species_note: The only valid species.
+summary: Conodont of the family Balognathidae of the Middle Ordovician to Late Ordovician of the Czech Republic,
+  Spain, Italy and other countries, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 469.1
+  last_ma: 443.1
+  early_interval: Darriwilian
+  late_interval: Hirnantian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Sagittodontina robusta
+  authority: Knüpfer 1967
+  first_ma: 450.1
+  last_ma: 443.1
+  interval: Katian–Hirnantian
+  reference: original description
+formations:
+- formation: Kraluv Dvur
+  group: ''
+  members: [Pernik Beds]
+  country: Czech Republic
+  regions: [Praha]
+  interval: Kralodvorian
+  occurrences: 2
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
+- formation: Pelmatozoan limestone
+  group: ''
+  members: []
+  country: Spain
+  regions: [Sevilla]
+  interval: Kralodvorian–Rawtheyan
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: pelmatozoan-limestone-spain
+- formation: Cystoid Limestone
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: cystoid-limestone-spain
+- formation: Domusnovas
+  group: ''
+  members: [Punta S'Argiola]
+  country: Italy
+  regions: [Sardinia]
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: domusnovas-italy
+- formation: Schmiedefeld
+  group: ''
+  members: [Kalkbank]
+  country: Germany
+  regions: []
+  interval: Hirnantian
+  occurrences: 1
+  ma: [443.1, 445.2]
+  id: schmiedefeld-germany
+- formation: Plöcken
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Ashgill
+  occurrences: 1
+  ma: [443.1, 449.5]
+  id: plocken-austria
+- formation: Vexin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Kostroma oblast]
+  interval: Kunda–Aseri
+  occurrences: 1
+  ma: [461.4, 469.1]
+  id: vexin-russia
+- formation: Lunskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Aseri–Uhaku
+  occurrences: 1
+  ma: [458.0, 464.3]
+  id: lunskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sagittodontina (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sagittodontina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

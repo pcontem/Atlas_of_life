@@ -77,19 +77,40 @@ def parse_sitelinks(resp):
     return out
 
 
-def main():
-    import yaml
-    titles = {}
-    for p in sorted(ROOT.glob("entries/*/genera/*.yaml")):
-        e = yaml.safe_load(p.read_text())
-        titles[e["name"]] = article_of(e)
-    print(f"{len(titles)} genera")
+def query_all(params):
+    """action=query with its continuations merged: the API gives the page views of a long list of titles a few at a time."""
+    out, cont = None, {}
+    for _ in range(60):
+        r = fetch_json(WP, dict(params, **cont))
+        if not r:
+            break
+        if out is None:
+            out = r
+        else:
+            pages = {p["title"]: p for p in (out.get("query") or {}).get("pages") or []}
+            for p in (r.get("query") or {}).get("pages") or []:
+                have = pages.get(p["title"])
+                for k in ("pageviews", "pageprops"):
+                    if have is not None and p.get(k):
+                        have.setdefault(k, {}).update(p[k])
+        cont = r.get("continue")
+        if not cont:
+            break
+    return out
+
+
+BASIS = ("English Wikipedia page views of the last 60 days (MediaWiki API prop=pageviews) of the article each entry "
+         "cites, redirects followed; number of Wikipedia language editions of its Wikidata item (sitelinks).")
+
+
+def fame_of(titles):
+    """{genus: article title} -> {genus: {title, views60, qid, sitelinks}} for the articles that exist."""
     res, names = {}, list(titles)
     for i in range(0, len(names), 50):
         chunk = names[i:i + 50]
         asked = sorted({titles[n] for n in chunk})
-        r = fetch_json(WP, dict(action="query", format="json", formatversion=2, prop="pageviews|pageprops",
-                                ppprop="wikibase_item", pvipdays=60, redirects=1, titles="|".join(asked)))
+        r = query_all(dict(action="query", format="json", formatversion=2, prop="pageviews|pageprops",
+                           ppprop="wikibase_item", pvipdays=60, redirects=1, titles="|".join(asked)))
         got = parse_query(r, asked)
         qids = sorted({v[2] for v in got.values() if v[2]})
         sl = parse_sitelinks(fetch_json(WD, dict(action="wbgetentities", format="json", props="sitelinks",
@@ -101,11 +122,21 @@ def main():
         if i // 50 % 20 == 0:
             print(f"  {i + len(chunk)} done")
         time.sleep(0.2)
+    return res
+
+
+def main():
+    import yaml
+    titles = {}
+    for p in sorted(ROOT.glob("entries/*/genera/*.yaml")):
+        e = yaml.safe_load(p.read_text())
+        titles[e["name"]] = article_of(e)
+    print(f"{len(titles)} genera")
+    res = fame_of(titles)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(dict(
         downloaded=date.today().isoformat(),
-        basis="English Wikipedia page views of the last 60 days (MediaWiki API prop=pageviews) of the article each entry "
-              "cites, redirects followed; number of Wikipedia language editions of its Wikidata item (sitelinks).",
+        basis=BASIS,
         genera=dict(sorted(res.items()))), ensure_ascii=False, indent=0))
     print(f"wrote {OUT.relative_to(ROOT)}: {len(res)} of {len(titles)} genera found")
 

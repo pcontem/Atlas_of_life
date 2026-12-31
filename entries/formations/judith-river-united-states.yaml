@@ -5,28 +5,30 @@ group: Montana
 country: United States
 regions: [Montana]
 location:
-  lat: 47.943
-  lng: -109.605
-  basis: median of 78 PBDB collections that yielded the atlas genera
+  lat: 48.003
+  lng: -109.505
+  basis: median of 90 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
+- deltaic indet.
 - '"channel"'
+- lacustrine indet.
 - channel lag
+- coastal indet.
 - crevasse splay
 - fluvial indet.
 - delta plain
-- fine channel fill
-- lacustrine indet.
-- mire/swamp
-- deltaic indet.
+- estuary/bay
 - fluvial-deltaic indet.
+- marginal marine indet.
+- fine channel fill
+- mire/swamp
 - levee
-- coastal indet.
-lithology: [not reported, sandstone, mudstone, claystone]
+lithology: [not reported, sandstone, mudstone, '"siliciclastic"']
 pbdb_collections:
 - '14432'
 - '14434'
@@ -76,10 +78,19 @@ pbdb_collections:
 - '60518'
 - '61452'
 - '64643'
+- '69150'
 - '69152'
+- '69153'
 - '69161'
+- '69177'
+- '69178'
 - '69213'
+- '69250'
+- '69251'
+- '69252'
+- '69253'
 - '69281'
+- '69450'
 - '69624'
 - '73891'
 - '75030'
@@ -92,9 +103,12 @@ pbdb_collections:
 - '177026'
 - '177027'
 - '177030'
+- '177498'
 - '190394'
 - '194654'
 - '206062'
+- '215798'
+- '215799'
 - '216964'
 - '222122'
 - '227264'

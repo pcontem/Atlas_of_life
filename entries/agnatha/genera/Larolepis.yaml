@@ -1,0 +1,59 @@
+name: Larolepis
+rank: genus
+parent: coelolepidae
+incertae_sedis: false
+placement_note: ''
+authority: Sansom and Elliott 2002
+type_species: Larolepis darbyi
+type_species_note: The only valid species.
+summary: Thelodont related to Thelodus of the Late Ordovician of Canada, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 457.3
+  last_ma: 449.6
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Larolepis darbyi
+  authority: Sansom and Elliott 2002
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Gull River
+  group: ''
+  members: []
+  country: Canada
+  regions: [Ontario]
+  interval: Franklinian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: gull-river-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: I. J. Sansom and D. K. Elliott. 2002. A thelodont from the Ordovician of Canada. Journal of Vertebrate Paleontology
+    22(4):867-870
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Larolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Larolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

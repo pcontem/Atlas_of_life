@@ -1,0 +1,68 @@
+name: Lundodus
+rank: genus
+parent: euconodonta
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group.
+authority: Bagnoli and Stouge 1997
+type_species: Lundodus gladiatus
+type_species_note: The only valid species.
+summary: Conodont of uncertain order of the Early Ordovician of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 471.3
+  early_interval: Floian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lundodus gladiatus
+  authority: (Lindström 1955)
+  first_ma: 477.1
+  last_ma: 471.3
+  interval: Floian
+  reference: original description
+formations:
+- formation: Zitai
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Floian
+  occurrences: 2
+  ma: [471.3, 477.1]
+  id: zitai-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/vector.svg
+  png: https://images.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda/raster/512x385.png
+  page: https://www.phylopic.org/images/1946f963-7bc4-40ec-a7a3-22e91c595fda
+  attribution: Jaime Headden
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Euconodonta
+  matched: Conodonta
+  genus_level: false
+sources:
+- kind: literature
+  text: J. A. Rasmussen. 2001. Conodont biostratigraphy and taxonomy of the Ordovician shelf margin deposits in
+    the Scandinavian Caledonides. Fossils and Strata 48:1-179
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lundodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lundodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

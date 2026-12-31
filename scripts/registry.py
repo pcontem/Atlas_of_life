@@ -16,7 +16,8 @@ Content level of a genus entry (it says how much of the entry is written, not wh
 Review status (draft / checked) is separate and comes from curation.status (CLAUDE.md §4.6).
 
 Names listed in data/census/not_written.yaml (misspellings, ichnotaxa, other volumes, no source) are left out of NEXT
-and shown under "Left out on purpose".
+and shown under "Left out on purpose". Genera that a selective volume leaves for later (scripts/deferred.py) are
+counted per family under "Deferred genera", not in NEXT.
 
 A harvested genus is *pending* when a harvest of a volume lists it as a valid body-fossil genus (PBDB accepted
 name without the ichno/form flags I/F), a Wikipedia-only genus or a Catalogue of Life living genus, and it has
@@ -30,6 +31,7 @@ import collections, json, pathlib, re
 
 import yaml
 
+import deferred as DF
 import entries_io
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -150,9 +152,13 @@ def main(quiet=False):
     vol_cids = collections.defaultdict(set)
     for c in clades:
         vol_cids[c["volume"]].add(c["id"])
+    later = {}
+    for v in DF.selective():
+        later[v] = DF.deferred(v, entry_names | excluded | nw_names)
+    later_names = {n for d in later.values() for n in d}
     pending = []
     for n, v in sorted(owner.items()):
-        if n in entry_names or n in excluded or n in bb_names or n in nw_names:
+        if n in entry_names or n in excluded or n in bb_names or n in nw_names or n in later_names:
             continue
         r = recs.get(n, {})
         tag = src[(v, n)]
@@ -230,6 +236,9 @@ def main(quiet=False):
                            thin="all missing or marked Thin draft"),
                summary=summ, next=nxt, pending=pending, waiting=waiting, not_written=not_written,
                genera=genera, clades=clades)
+    if later:
+        cnt = collections.Counter((v, x.get("order") or "", DF.family(x)) for v, d in later.items() for x in d.values())
+        reg["deferred"] = [dict(volume=v, order=o, family=f, genera=n) for (v, o, f), n in sorted(cnt.items())]
     (ROOT / "data/registry.json").write_text(dump(reg))
     write_md(reg, vols, vol_order, clade_name)
     if not quiet:
@@ -314,6 +323,15 @@ def write_md(reg, vols, vol_order, clade_name):
         w("|---|---|---|---|")
         for x in sorted(reg["not_written"], key=lambda x: (x["volume"], x["reason"], x["name"])):
             w(f"| {x['name']} | `{x['volume']}` | {x['reason']} | {' '.join(str(x['note']).split())} |")
+        w("")
+    if reg.get("deferred"):
+        w("## Deferred genera\n")
+        w("Valid genera left for later by volumes that write only a selection (CLAUDE.md §4.11). Names: "
+          "`python3 scripts/deferred.py <volume> list`; to write them: `python3 scripts/deferred.py <volume> complete`.\n")
+        w("| Volume | Order | Family | Deferred |")
+        w("|---|---|---|--:|")
+        for x in reg["deferred"]:
+            w(f"| `{x['volume']}` | {x['order']} | {x['family']} | {x['genera']} |")
         w("")
     w("## All entries by volume\n")
     w("Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.\n")

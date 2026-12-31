@@ -1,0 +1,84 @@
+name: Radotina
+rank: genus
+parent: gnathostomata
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Radotinidae.
+authority: Gross 1950
+type_species: ''
+type_species_note: ''
+summary: Early Devonian placoderm of the Prague Basin with a skull covered by small plates and scales.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Radotina kosorensis
+  authority: Gross 1950
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Radotina prima
+  authority: Barrande 1872
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Radotina tesselata
+  authority: Gross 1958
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+formations:
+- formation: Radotin Limestone
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: radotin-limestone-czech-republic
+- formation: Unnamed unit
+  group: ''
+  members: [Koneprusy Limestone]
+  country: Czech Republic
+  regions: [Prague]
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: unnamed-dvorce-prokop-limestone-of-the-pragian-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Radotina (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Radotina
+- kind: encyclopedia
+  text: Wikipedia contributors. “Radotina”. English Wikipedia, revision 1386054209.
+  url: https://en.wikipedia.org/w/index.php?title=Radotina&oldid=1386054209
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
