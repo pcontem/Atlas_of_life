@@ -1,0 +1,281 @@
+# Which invertebrate groups are written whole and which as a selection (owner, 2026-12-31; CLAUDE.md §4.11).
+# all = every valid genus (the general rule); selected = only genera distinct in appearance, distinct in ecology or famous, plus one
+# per family; the rest is deferred (scripts/deferred.py). `complete` = parts of the group written whole all the same.
+# A group that is not here follows the general rule: every valid genus. So do the wholly extinct groups chosen for the first
+# volumes: Ediacaran animals, Cambrian oddities, eurypterids and relatives, extinct echinoderms, graptolites, archaeocyaths.
+# A volume copies its scope from here into data/census/selected/<volume>.yaml.
+# living_genera and extinct_genera: accepted genera of the Catalogue of Life (ChecklistBank dataset 3LR, 2026-12-30), the whole
+# group with its `complete` parts. It covers fossils poorly, so the extinct numbers are minimums; orders and classes in
+# data/raw/census/invertebrate_sizes.json.
+groups:
+- name: Insects
+  taxa:
+  - Insecta
+  living: selected
+  living_genera: 85890
+  extinct: selected
+  extinct_genera: 4859
+  complete:
+  - Mantodea
+  - Phasmida
+  - Megaloptera
+  - Raphidioptera
+  - Mecoptera
+  - Notoptera
+  - Strepsiptera
+  - Zoraptera
+  - orders without living members
+  note: Extinct orders are written whole (Palaeodictyoptera, Meganisoptera and the like). Dragonflies and butterflies are
+    selective with a generous choice.
+- name: Arachnids
+  taxa:
+  - Arachnida
+  living: selected
+  living_genera: 9716
+  extinct: all
+  extinct_genera: 65
+  complete:
+  - Scorpiones
+  - Solifugae
+  - Schizomida
+  - Amblypygi
+  - Thelyphonida
+  - Ricinulei
+  - Palpigradi
+  note: 'Selective: spiders, harvestmen, mites, pseudoscorpions. Every other order is written whole.'
+- name: Sea spiders
+  taxa:
+  - Pycnogonida
+  living: all
+  living_genera: 81
+  extinct: all
+  extinct_genera: 11
+- name: Decapods
+  taxa:
+  - Decapoda
+  living: selected
+  living_genera: 2595
+  extinct: all
+  extinct_genera: 660
+  note: 'Generous choice: crabs, lobsters, shrimps and hermit crabs are often distinct.'
+- name: Small crustaceans
+  taxa:
+  - Amphipoda
+  - Isopoda
+  - Tanaidacea
+  - Cumacea
+  - Mysida
+  - Copepoda
+  living: selected
+  living_genera: 6320
+  extinct: all
+  extinct_genera: 92
+  note: With the other small malacostracan orders.
+- name: Ostracods
+  taxa:
+  - Ostracoda
+  living: selected
+  living_genera: 941
+  extinct: selected
+  extinct_genera: 2559
+- name: Barnacles, branchiopods, mantis shrimps
+  taxa:
+  - Thecostraca
+  - Branchiopoda
+  - Stomatopoda
+  living: all
+  living_genera: 521
+  extinct: all
+  extinct_genera: 72
+- name: Millipedes and centipedes
+  taxa:
+  - Diplopoda
+  - Chilopoda
+  living: selected
+  living_genera: 2659
+  extinct: all
+  extinct_genera: 18
+- name: Springtails
+  taxa:
+  - Collembola
+  living: selected
+  living_genera: 691
+  extinct: all
+  extinct_genera: 0
+- name: Trilobites
+  taxa:
+  - Trilobita
+  living: all
+  living_genera: 0
+  extinct: selected
+  extinct_genera: 1507
+  complete:
+  - Lichida
+  - Odontopleurida
+  - Harpetida
+  - Trinucleida
+  note: 'The Catalogue of Life lists few fossils: the census of 2026-12-30 gives 3,489 valid genera.'
+- name: Gastropods
+  taxa:
+  - Gastropoda
+  living: selected
+  living_genera: 7157
+  extinct: selected
+  extinct_genera: 3276
+  complete:
+  - Nudibranchia
+  - Pteropoda
+- name: Bivalves
+  taxa:
+  - Bivalvia
+  living: selected
+  living_genera: 1519
+  extinct: selected
+  extinct_genera: 2191
+  complete:
+  - Hippuritida
+  note: Hippuritida are the rudists.
+- name: Cephalopods without ammonoids
+  taxa:
+  - Cephalopoda
+  living: all
+  living_genera: 200
+  extinct: all
+  extinct_genera: 981
+- name: Ammonoids
+  taxa:
+  - Ammonoidea
+  living: all
+  living_genera: 0
+  extinct: selected
+  extinct_genera: 2207
+  complete:
+  - families of heteromorphs
+  note: 'The heteromorphs (Ancyloceratina and other uncoiled forms) are written whole: name their families in `complete`.'
+- name: Chitons, monoplacophorans, tusk shells, solenogasters
+  taxa:
+  - Polyplacophora
+  - Monoplacophora
+  - Scaphopoda
+  - Solenogastres
+  living: all
+  living_genera: 244
+  extinct: all
+  extinct_genera: 153
+- name: Brachiopods
+  taxa:
+  - Brachiopoda
+  living: all
+  living_genera: 127
+  extinct: selected
+  extinct_genera: 2519
+- name: Bryozoans
+  taxa:
+  - Bryozoa
+  living: selected
+  living_genera: 882
+  extinct: selected
+  extinct_genera: 1307
+- name: Annelids
+  taxa:
+  - Annelida
+  living: selected
+  living_genera: 2015
+  extinct: all
+  extinct_genera: 272
+- name: Flatworms
+  taxa:
+  - Platyhelminthes
+  living: selected
+  living_genera: 4234
+  extinct: all
+  extinct_genera: 3
+  complete:
+  - Polycladida
+- name: Nematodes
+  taxa:
+  - Nematoda
+  living: selected
+  living_genera: 2056
+  extinct: all
+  extinct_genera: 12
+- name: Ribbon worms and thorny-headed worms
+  taxa:
+  - Nemertea
+  - Acanthocephala
+  living: selected
+  living_genera: 461
+  extinct: all
+  extinct_genera: 2
+- name: Hydrozoans and myxozoans
+  taxa:
+  - Hydrozoa
+  - Myxozoa
+  living: selected
+  living_genera: 638
+  extinct: all
+  extinct_genera: 30
+  note: Siphonophores and other striking forms are chosen one by one.
+- name: Other cnidarians
+  taxa:
+  - Cnidaria
+  living: all
+  living_genera: 1239
+  extinct: all
+  extinct_genera: 737
+  note: Corals, anemones, octocorals, true jellyfish and box jellyfish. The size of the Palaeozoic corals was not measured.
+- name: Sponges
+  taxa:
+  - Calcarea
+  - Demospongiae
+  - Hexactinellida
+  - Homoscleromorpha
+  living: selected
+  living_genera: 775
+  extinct: all
+  extinct_genera: 10
+  complete:
+  - orders of Hexactinellida
+  note: Archaeocyaths are an extinct group of their own, written whole.
+- name: Echinoderms
+  taxa:
+  - Echinodermata
+  living: all
+  living_genera: 1335
+  extinct: all
+  extinct_genera: 884
+- name: Small phyla
+  taxa:
+  - Chaetognatha
+  - Ctenophora
+  - Cycliophora
+  - Dicyemida
+  - Entoprocta
+  - Gastrotricha
+  - Gnathostomulida
+  - Hemichordata
+  - Kinorhyncha
+  - Loricifera
+  - Micrognathozoa
+  - Nematomorpha
+  - Onychophora
+  - Orthonectida
+  - Phoronida
+  - Placozoa
+  - Priapulida
+  - Rotifera
+  - Sipuncula
+  - Tardigrada
+  - Xenacoelomorpha
+  living: all
+  living_genera: 780
+  extinct: all
+  extinct_genera: 18
+- name: Tunicates
+  taxa:
+  - Ascidiacea
+  living: all
+  living_genera: 170
+  extinct: all
+  extinct_genera: 0
+  note: 'Not discussed with the owner: the general rule applies.'

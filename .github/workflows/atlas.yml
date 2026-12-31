@@ -8,6 +8,7 @@ name: atlas
 # Optional keys: "pbdb" (PBDB base when it differs from clade minus exclude), "living" (Catalogue of Life taxa, when
 # they differ from the clades), "extra" (names to add after checking: doubtful names, literature leads), "genera"
 # (collect only these), "sheets" (default true), "oa" (open-access figures, default true), "since" (census leads),
+# "fame" (true: Wikipedia page views and language editions of every valid genus, for the review of a selective volume),
 # "stop" ("census" to stop after the census and triage, e.g. to size a volume before deciding its scope), "merge" (true:
 # add the genera to a volume already harvested, keeping its raw files; the coverage report proposes these requests).
 on:
@@ -44,10 +45,10 @@ jobs:
           for k, e in (("volume", "VOL"), ("clade", "CLADE"), ("exclude", "EXCL"), ("extra", "EXTRA"), ("stop", "STOP"), ("pbdb", "PBDB"),
                        ("living", "LIVING"), ("genera", "GENERA"), ("since", "SINCE"), ("run", "RUN")):
               print(f"{e}={g(k)}")
-          print(f"SHEETS={g('sheets', True)}\nOA={g('oa', True)}\nMERGE={g('merge', False)}")
+          print(f"SHEETS={g('sheets', True)}\nOA={g('oa', True)}\nMERGE={g('merge', False)}\nFAME={g('fame', False)}")
           PY
           else
-            { echo "VOL=$VOL"; echo "CLADE=$CLADE"; echo "EXCL=$EXCL"; echo "EXTRA=$EXTRA"; echo "STOP=$STOP"; echo "SHEETS=true"; echo "OA=true"; echo "MERGE=false"; } >> "$GITHUB_ENV"
+            { echo "VOL=$VOL"; echo "CLADE=$CLADE"; echo "EXCL=$EXCL"; echo "EXTRA=$EXTRA"; echo "STOP=$STOP"; echo "SHEETS=true"; echo "OA=true"; echo "MERGE=false"; echo "FAME=false"; } >> "$GITHUB_ENV"
           fi
       - name: Census, triage, collection, volume file
         run: |
@@ -62,6 +63,7 @@ jobs:
           [ "$SHEETS" = "true" ] && args+=(--sheets /tmp/sheets)
           [ "$OA" = "true" ] || args+=(--no-oa)
           [ "$MERGE" = "true" ] && args+=(--merge)
+          [ "$FAME" = "true" ] && args+=(--fame)
           python3 -u scripts/fetch/atlas.py "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()

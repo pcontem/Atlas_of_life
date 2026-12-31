@@ -10,6 +10,7 @@ whole atlas (entries of every volume, excluded.yaml, not_written.yaml, backbone 
     complete    every valid genus has an entry (or is excluded on purpose)
     partial     some genera have entries, others do not (new discoveries, genera a harvest missed)
     missing     no genus of the lineage has an entry: a missing lineage
+    selected    only genera deferred on purpose are left (scripts/deferred.py; owner, 2026-12-31): not a gap
 The report proposes, for each gap, the request that fills it with .github/workflows/atlas.yml:
     missing lineages   a new volume: the order when the whole order is missing, else its missing families, cut into
                        volumes of at most --cap genera
@@ -43,36 +44,41 @@ def coverage(c, atlas, cap=400):
     c = dict(c, _pb={r["taxon_name"]: r for r in c["pbdb_genera"]})
     t = A.triage(c, atlas, vol="\0coverage")  # no volume is "this" volume: every genus with an entry is `other_volume`
     covered = t["other_volume"]                 # genus -> volume
-    missing = t["valid"]                         # valid genera without an entry anywhere
+    later = {n: x for n, x in t["valid"].items() if n in atlas.get("deferred", {})}  # left for later by a selective volume
+    missing = {n: x for n, x in t["valid"].items() if n not in later}  # valid genera without an entry anywhere
     backbone = atlas.get("backbone", set())
-    rows = collections.defaultdict(lambda: dict(covered={}, missing={}, excluded=[]))
+    rows = collections.defaultdict(lambda: dict(covered={}, missing={}, excluded=[], deferred=[]))
     for n, vol in covered.items():
         rows[lineage(n, c)]["covered"][n] = vol
     for n, x in missing.items():
         rows[lineage(n, c)]["missing"][n] = dict(extant=x["extant"], sources=x["sources"], in_backbone=n in backbone)
+    for n in later:
+        rows[lineage(n, c)]["deferred"].append(n)
     for n, why in t["rejected"].items():
         if why.startswith("excluded.yaml") or why.startswith("not_written.yaml"):
             rows[lineage(n, c)]["excluded"].append(n)
     lineages = []
     for (order, fam), r in sorted(rows.items()):
-        nc, nm = len(r["covered"]), len(r["missing"])
-        if not nc and not nm:
+        nc, nm, nd = len(r["covered"]), len(r["missing"]), len(r["deferred"])
+        if not nc and not nm and not nd:
             continue
-        status = "complete" if not nm else "missing" if not nc else "partial"
+        status = ("selected" if nd else "complete") if not nm else "missing" if not nc else "partial"
         vols = collections.Counter(r["covered"].values())
-        lineages.append(dict(order=order, family=fam, status=status, valid=nc + nm, covered=nc, missing=nm,
+        lineages.append(dict(order=order, family=fam, status=status, valid=nc + nm + nd, covered=nc, missing=nm,
+                             deferred=nd,
                              living_missing=sum(x["extant"] for x in r["missing"].values()),
                              volumes=dict(vols.most_common()), missing_genera=sorted(r["missing"]),
                              excluded=sorted(r["excluded"])))
     orders = collections.OrderedDict()
     for L in lineages:
-        o = orders.setdefault(L["order"], dict(order=L["order"], valid=0, covered=0, missing=0, families=0, missing_families=0))
+        o = orders.setdefault(L["order"], dict(order=L["order"], valid=0, covered=0, missing=0, deferred=0, families=0, missing_families=0))
         o["valid"] += L["valid"]; o["covered"] += L["covered"]; o["missing"] += L["missing"]; o["families"] += 1
         o["missing_families"] += L["status"] == "missing"
+        o["deferred"] += L["deferred"]
     for o in orders.values():
-        o["status"] = "complete" if not o["missing"] else "missing" if not o["covered"] else "partial"
+        o["status"] = ("selected" if o["deferred"] else "complete") if not o["missing"] else "missing" if not o["covered"] else "partial"
     return dict(lineages=lineages, orders=list(orders.values()), requests=requests(lineages, orders, cap),
-                totals=dict(valid=len(covered) + len(missing), covered=len(covered), missing=len(missing),
+                totals=dict(valid=len(covered) + len(missing) + len(later), covered=len(covered), missing=len(missing), deferred=len(later),
                             lineages=len(lineages), missing_lineages=sum(L["status"] == "missing" for L in lineages),
                             partial_lineages=sum(L["status"] == "partial" for L in lineages)),
                 doubtful=t["doubtful"], rejected=len(t["rejected"]))
@@ -134,11 +140,12 @@ def report(tag, clades, exclude, cv, census_date):
     L = [f"## Coverage: {', '.join(clades)}" + (f" minus {', '.join(exclude)}" if exclude else "") + f" ({census_date})", "",
          f"**{T['covered']} of {T['valid']} valid genera have an entry ({pct:.1f} %).** {T['lineages']} lineages: "
          f"**{T['missing_lineages']} missing**, {T['partial_lineages']} partial, "
-         f"{T['lineages'] - T['missing_lineages'] - T['partial_lineages']} complete. "
+         f"{T['lineages'] - T['missing_lineages'] - T['partial_lineages']} complete"
+         + (f" or selected ({T['deferred']} genera deferred on purpose, scripts/deferred.py). " if T["deferred"] else ". ") +
          f"{len(cv['doubtful'])} doubtful names (GBIF only) are not counted.", "",
          "### By order", "", "| Order | Status | Valid | In the atlas | Missing | Families missing entirely |", "|---|---|---|---|---|---|"]
     L += [f"| {o['order']} | {o['status']} | {o['valid']} | {o['covered']} | {o['missing']} | {o['missing_families']} of {o['families']} |"
-          for o in sorted(cv["orders"], key=lambda o: (o["status"] == "complete", -o["missing"]))]
+          for o in sorted(cv["orders"], key=lambda o: (o["status"] in ("complete", "selected"), -o["missing"]))]
     miss = [x for x in cv["lineages"] if x["status"] == "missing"]
     if miss:
         L += ["", "### Missing lineages (no genus in the atlas)", "", "| Order | Family | Genera | Living | Examples |", "|---|---|---|---|---|"]

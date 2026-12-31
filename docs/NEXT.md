@@ -5,6 +5,26 @@
 
 
 
+# Invertebrates — plan (2026-12-30)
+
+Bizarre and extinct groups first (owner). Order proposed to the owner, sizes from censuses of 2026-12-30 (`"stop": "census"`, branches `data/<name>`; nothing collected yet):
+
+| Order | Volume | Valid genera | Census branch |
+|--:|---|--:|---|
+| 1 | Ediacaran animals and Cambrian oddities (lobopodians, radiodonts, opabiniids, vetulicolians, halkieriids…) | 59 Ediacaran; Cambrian to be read | `data/ediacaran`, `data/cambrian1` |
+| 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | 223 | `data/eurypterida` |
+| 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, blastoids…) | about 385 | `data/echinodermata1` |
+| 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | about 290 of 3,489 | `data/trilobita` |
+| 5 | Graptolites | 343 | `data/graptolithina` |
+| 6 | Archaeocyaths | 326 | `data/archaeocyatha` |
+
+Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous insects. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
+
+Open:
+- The Ediacaran census misses genera outside the clades asked for (*Kimberella*, *Cloudina*…): name them with `extra`.
+- The echinoderm census counts four living corals (*Stylophora*, *Madracis*, *Pocillopora*, *Seriatopora*) because the echinoderm class Stylophora shares its name with a coral: leave them out.
+- **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
 # Conodonta — conodonts and paraconodonts (2026-12-30)
 
 Done: atlas.yml runs 105 (census), 120 and 123, 40 clade entries, 436 genus drafts, 38 excluded names. One-line summaries of 141 genera written by hand from the harvested text and general knowledge of the group, the others composed from the PBDB

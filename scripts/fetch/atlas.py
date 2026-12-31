@@ -2,7 +2,7 @@
 
     python3 scripts/fetch/atlas.py <volume> --clade A[,B…] [--exclude X[,Y…]] [--pbdb BASE] [--living COL taxa]
                                    [--extra A,B] [--genera A,B] [--sheets DIR] [--since YEAR] [--no-oa]
-                                   [--stop census|collect] [--merge]
+                                   [--stop census|collect] [--merge] [--fame]
     python3 scripts/fetch/atlas.py <volume> --volume-only     # rebuild volume.json from data already collected (offline)
 
 Runs in GitHub Actions (.github/workflows/atlas.yml, triggered by data/raw/atlas_request.json): the maintainers'
@@ -43,6 +43,7 @@ sys.path.insert(0, str(ROOT / "scripts/fetch"))
 sys.path.insert(0, str(ROOT / "scripts"))
 import census as C  # noqa: E402
 import harvest as H  # noqa: E402
+import deferred as DF  # noqa: E402
 
 TODAY = datetime.date.today().isoformat()
 GBIF = "https://api.gbif.org/v1"
@@ -119,6 +120,7 @@ def load_atlas():
     a = C.load_atlas()
     nw = yaml.safe_load((ROOT / "data/census/not_written.yaml").read_text()) or [] if (ROOT / "data/census/not_written.yaml").exists() else []
     a["not_written"] = {x["name"]: x for x in nw}
+    a["deferred"] = DF.all_deferred(ROOT)  # genera a selective volume leaves for later (2026-12-31): still valid
     return a
 
 
@@ -640,6 +642,11 @@ def main():
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
             f.write(md + "\n")
     print(md.split("\n\n")[1], flush=True)
+    if "--fame" in a:  # so that scripts/deferred.py review can name the well-known genera a selection leaves out
+        import fame as FM
+        print("Wikipedia fame…", flush=True)
+        got = FM.fame_of({n: x.get("wikipedia") or n for n, x in t["valid"].items()})
+        writer(raw, merging)("fame.json", dict(downloaded=TODAY, basis=FM.BASIS, genera=got))
     if arg(a, "--stop") == "census":
         return
     collect(vol, c, t, sheet_dir, only, oa="--no-oa" not in a, merging=merging)
