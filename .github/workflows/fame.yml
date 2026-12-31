@@ -10,7 +10,7 @@ permissions: { contents: write, pull-requests: write }
 jobs:
   fame:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 240   # every part of the page views is read (2026-12-31)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

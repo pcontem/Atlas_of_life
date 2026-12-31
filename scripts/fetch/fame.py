@@ -99,29 +99,61 @@ def query_all(params):
     return out
 
 
+TAXON_CLASSES = {"Q16521", "Q23038290", "Q502895", "Q55983715"}  # taxon, fossil taxon, common name, organisms with a common name
+SUFFIXES = ("genus", "animal", "bird", "fish", "mammal", "reptile", "frog", "lizard", "snake", "dinosaur", "insect")
+
+
+def parse_taxa(resp):
+    """wbgetentities answer → the Q-ids that are living things: a taxon name (P225), or an instance of a taxon class."""
+    out = set()
+    for qid, ent in ((resp or {}).get("entities") or {}).items():
+        c = ent.get("claims") or {}
+        kinds = {(((x.get("mainsnak") or {}).get("datavalue") or {}).get("value") or {}).get("id") for x in c.get("P31") or []}
+        if c.get("P225") or kinds & TAXON_CLASSES:
+            out.add(qid)
+    return out
+
+
 BASIS = ("English Wikipedia page views of the last 60 days (MediaWiki API prop=pageviews) of the article each entry "
-         "cites, redirects followed; number of Wikipedia language editions of its Wikidata item (sitelinks).")
+         "cites, redirects followed; number of Wikipedia language editions of its Wikidata item (sitelinks). Articles whose "
+         "Wikidata item is not a taxon (Athena for the owl Athene) are not counted.")
+
+
+def ask(titles):
+    """Titles (at most 50) -> ({title: (final title, views, Q-id, editions)} of the taxa, titles of articles about something else)."""
+    r = query_all(dict(action="query", format="json", formatversion=2, prop="pageviews|pageprops",
+                       ppprop="wikibase_item", pvipdays=60, redirects=1, titles="|".join(titles)))
+    got = parse_query(r, titles)
+    qids = sorted({v[2] for v in got.values() if v[2]})
+    e = fetch_json(WD, dict(action="wbgetentities", format="json", props="sitelinks|claims", ids="|".join(qids))) if qids else {}
+    sl, taxa = parse_sitelinks(e), parse_taxa(e)
+    if qids and not e:  # Wikidata did not answer: nothing can be judged, keep the views
+        taxa = set(qids)
+    return ({t: (*v, sl.get(v[2], 0)) for t, v in got.items() if v[2] in taxa}, {t for t, v in got.items() if v[2] not in taxa})
 
 
 def fame_of(titles):
-    """{genus: article title} -> {genus: {title, views60, qid, sitelinks}} for the articles that exist."""
-    res, names = {}, list(titles)
+    """{genus: article title} -> {genus: {title, views60, qid, sitelinks}} for the articles that exist and are about a taxon."""
+    res, names, other = {}, list(titles), []
+    rec = lambda v: dict(title=v[0], views60=v[1], qid=v[2], sitelinks=v[3])
     for i in range(0, len(names), 50):
         chunk = names[i:i + 50]
-        asked = sorted({titles[n] for n in chunk})
-        r = query_all(dict(action="query", format="json", formatversion=2, prop="pageviews|pageprops",
-                           ppprop="wikibase_item", pvipdays=60, redirects=1, titles="|".join(asked)))
-        got = parse_query(r, asked)
-        qids = sorted({v[2] for v in got.values() if v[2]})
-        sl = parse_sitelinks(fetch_json(WD, dict(action="wbgetentities", format="json", props="sitelinks",
-                                                 ids="|".join(qids)))) if qids else {}
-        for n in chunk:
-            if titles[n] in got:
-                f, views, qid = got[titles[n]]
-                res[n] = dict(title=f, views60=views, qid=qid, sitelinks=sl.get(qid, 0) if qid else 0)
+        good, bad = ask(sorted({titles[n] for n in chunk}))
+        res.update({n: rec(good[titles[n]]) for n in chunk if titles[n] in good})
+        other += [n for n in chunk if titles[n] in bad]
         if i // 50 % 20 == 0:
             print(f"  {i + len(chunk)} done")
         time.sleep(0.2)
+    for i in range(0, len(other), 4):  # the name belongs to something else: try "Name (genus)", "Name (bird)"...
+        chunk = other[i:i + 4]
+        good, _ = ask([f"{n} ({s})" for n in chunk for s in SUFFIXES])
+        for n in chunk:
+            hit = next((good[f"{n} ({s})"] for s in SUFFIXES if f"{n} ({s})" in good), None)
+            if hit:
+                res[n] = rec(hit)
+        time.sleep(0.2)
+    lost = [f"{n} → {titles[n]}" for n in other if n not in res]
+    print(f"{len(other)} titles lead to articles that are not about a taxon; no other article for {len(lost)}: {', '.join(lost)}")
     return res
 
 
