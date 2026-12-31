@@ -1738,3 +1738,11 @@ Sources: the Wikipedia revisions cited in the clade entries and PBDB.
 - **Sclerorhynchoidei** hangs from Rajiformes. **Ganopristidae** (the older name of Sclerorhynchidae) keeps *Sclerorhynchus*, *Libanopristis* and *Micropristis*; the other genera of PBDB's Sclerorhynchidae stand in the suborder.
 - **Potamotrygonidae** includes the marine *Styracura*; *Paratrygon* moves there from Dasyatidae (PBDB). Dasyatidae has its four living subfamilies.
 - *Zanobatus*, *Hexatrygon*, *Plesiobatis* and *Aetobatus* stand directly in Myliobatiformes (families with one living genus). *Heliobatis* and *Asterotrygon* are early stingrays, *incertae sedis*, not Dasyatidae.
+
+## 2026-12-30 — Placodermi
+Sources: the Wikipedia revisions cited in the clade entries (with the cladograms of Zhu and colleagues 2016, Dupret and colleagues 2009 and Boyle and Ryan 2017) and PBDB.
+- The node **Placodermi** leaves the backbone without a clade entry: most analyses find the placoderms to be a series of branches below the living jawed vertebrates. **Antiarchi, Petalichthyida, Ptyctodontida, Rhenanida, Arthrodira** and Pseudopetalichthyida hang from Gnathostomata.
+- **Acanthothoraci** has no clade for the same reason; its families Palaeacanthaspididae and Weejasperaspididae hang from Gnathostomata. *Radotina*, *Kolymaspis*, *Hagiangella*, *Breizosteus* and *Brindabellaspis* stand there *incertae sedis*, with the maxillate placoderms *Entelognathus*, *Qilinyu* and *Bianchengichthys*.
+- **Phyllolepida** is nested in Arthrodira (Dupret and colleagues 2009). PBDB's order Phlyctaeniiformes is not used.
+- **Brachythoraci** > Homostiidae, Buchanosteidae, **Eubrachythoraci** > Coccosteomorphi (Coccosteidae, Panxiosteidae, Incisoscutoidea) and Pachyosteomorphi (Dunkleosteoidea, Aspinothoracidi), after Zhu and colleagues 2016.
+- Against PBDB: *Eastmanosteus*, *Westralichthys* and *Kiangyousteus* in Dunkleosteidae; *Compagopiscis* in Incisoscutoidea; *Protitanichthys* in Coccosteidae; *Goodradigbeeon* in Buchanosteidae; *Brachyosteus* in Selenosteidae; *Tapinosteus* in Aspinothoracidi; *Tiaraspis* in Groenlandaspididae.

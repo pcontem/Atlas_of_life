@@ -1,0 +1,72 @@
+name: Eskimaspis
+rank: genus
+parent: arthrodira
+incertae_sedis: false
+placement_note: ''
+authority: Dineley and Yuhai 1984
+type_species: Eskimaspis heintzi
+type_species_note: The only valid species.
+summary: Early Devonian arthrodire of Prince of Wales Island in Arctic Canada.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Eskimaspis heintzi
+  authority: Dineley and Yuhai 1984
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Peel Sound
+  group: ''
+  members: [Upper]
+  country: Canada
+  regions: [Nunavut]
+  interval: Lochkovian
+  occurrences: 3
+  ma: [413.02, 419.62]
+  id: peel-sound-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: original
+  text: D. L. Dineley and L. Yuhai. 1984. A new actinolepid arthrodire from the Lower Devonian of Arctic Canada.
+    Palaeontology 27(4):875-888
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eskimaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eskimaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eskimaspis”. English Wikipedia, revision 1350817594.
+  url: https://en.wikipedia.org/w/index.php?title=Eskimaspis&oldid=1350817594
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

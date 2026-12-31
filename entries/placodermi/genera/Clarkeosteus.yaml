@@ -1,0 +1,68 @@
+name: Clarkeosteus
+rank: genus
+parent: coccosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Obruchev 1964
+type_species: Clarkeosteus halmodeus
+type_species_note: The only valid species.
+summary: Arthrodire related to Coccosteus of the Middle Devonian to Late Devonian of Greenland, with one species
+  listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 372.15
+  early_interval: Middle Devonian-Late Devonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Clarkeosteus halmodeus
+  authority: (Clarke 1894)
+  first_ma: 387.95
+  last_ma: 372.15
+  interval: Middle Devonian-Late Devonian
+  reference: original description
+formations:
+- formation: Rødebjerg and Sofia Sund
+  group: Kap Kolthoff
+  members: []
+  country: Greenland
+  regions: []
+  interval: Givetian–Frasnian
+  occurrences: 1
+  ma: [372.15, 387.95]
+  id: rdebjerg-and-sofia-sund-greenland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/vector.svg
+  png: https://images.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434/raster/512x486.png
+  page: https://www.phylopic.org/images/5ac3e6ad-bb40-4917-8cfd-810e4e3ba434
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bothriolepis canadensis
+  matched: Placodermi
+  genus_level: false
+sources:
+- kind: literature
+  text: R. Denison. 1978. Placodermi.  In H.-P. Schultze (ed.), Handbook of Palaeoichthyology 2:1-128
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Clarkeosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Clarkeosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

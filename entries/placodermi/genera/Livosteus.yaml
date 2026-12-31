@@ -1,0 +1,68 @@
+name: Livosteus
+rank: genus
+parent: coccosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Obrucheva 1962
+type_species: Livosteus grandis
+type_species_note: The only valid species.
+summary: Very large relative of Coccosteus from the Devonian of the Baltic area.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 383.4
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Livosteus grandis
+  authority: Gross 1933
+  first_ma: 383.4
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Burtnieki
+  group: ''
+  members: [Abava]
+  country: Estonia
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: burtnieki-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/vector.svg
+  png: https://images.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09/raster/512x117.png
+  page: https://www.phylopic.org/images/6db18089-9914-45ff-8c55-2025217aae09
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Coccosteus decipiens
+  matched: Coccosteidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. Denison. 1978. Placodermi.  In H.-P. Schultze (ed.), Handbook of Palaeoichthyology 2:1-128
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Livosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Livosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

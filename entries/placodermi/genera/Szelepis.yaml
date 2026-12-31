@@ -1,0 +1,77 @@
+name: Szelepis
+rank: genus
+parent: actinolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Liu 1979
+type_species: Szelepis yunnanensis
+type_species_note: The only valid species.
+summary: Flat-shielded early arthrodire of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Szelepis yunnanensis
+  authority: Liu 1979
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Xitun
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: xitun-china
+- formation: Xujiachong
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: xujiachong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450/vector.svg
+  png: https://images.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450/raster/687x1024.png
+  page: https://www.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Actinolepididae
+  matched: Actinolepididae
+  genus_level: false
+sources:
+- kind: literature
+  text: D. P. Plax and M. J. Newman. 2020. New Early Devonian (late Emsian) placoderms from Belarus. Journal of
+    Paleontology 94(4):773-787
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Szelepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Szelepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

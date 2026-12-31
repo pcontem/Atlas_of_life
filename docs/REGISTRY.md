@@ -93,8 +93,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Teleostei XIV — perches, groupers, scorpionfishes, sculpins and Antarctic icefishes (`teleostei14`) | 2026-12-29 | 603 | 0 | 0 | 603 | 0 | 76 | 220 | 634 | 0 |
 | Teleostei XV — wrasses, sunfishes, grunters, sweepers and stargazers (`teleostei15`) | 2026-12-29 | 322 | 0 | 0 | 322 | 0 | 43 | 118 | 152 | 0 |
 | Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes (`teleostei16`) | 2026-12-29 | 591 | 0 | 0 | 591 | 0 | 73 | 187 | 420 | 0 |
+| Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes (`placodermi`) | 2026-12-30 | 379 | 0 | 0 | 379 | 0 | 45 | 224 | 231 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
-| **Total** | | **27352** | **1499** | **889** | **24964** | **0** | **2667** | **13067** | **10187** | **18** |
+| **Total** | | **27731** | **1499** | **889** | **25343** | **0** | **2712** | **13291** | **10418** | **18** |
 
 ## NEXT
 
@@ -103,10 +104,10 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 11 | 18 |
-| Thin drafts to rewrite | 977 | 24964 |
+| Thin drafts to rewrite | 992 | 25343 |
 | Partial entries to complete | 52 | 889 |
-| Images | 85 | 13067 |
-| Scope checks | 31 | 685 |
+| Images | 86 | 13291 |
+| Scope checks | 31 | 682 |
 
 ### 1. Genera to write
 
@@ -2093,6 +2094,36 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Amblyrhynchotes, Archaeotetraodon, Arothron, Auriglobus, Canthigaster, Carinotetraodon, Chelonodon, Chonerhinos, Colomesus, Contusus, Dichotomyctere, Eotetraodon, Ephippion, Feroxodon, Guentheridia, Javichthys, Lagocephalus, Leithaodon, Marilyna, Omegophora, Pao, Pelagocephalus, Polyspina, Reicheltia, Sphoeroides, Takifugu, Tetractenos, Tetraodon, Torquigener, Tylerius
 - [ ] **`thin-teleostei16-22`** — Rewrite thin drafts — Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes: Triacanthidae, Hollardiinae, Triacanthodinae (20)
   Acanthopleurus, Cryptobalistes, Protacanthodes, Pseudotriacanthus, Triacanthus, Tripodichthys, Trixiphichthys, Hollardia, Parahollardia, Prohollardia, Atrophacanthus, Bathyphylax, Carpathospinosus, Halimochirurgus, Johnsonina, Macrorhamphosodes, Mephisto, Paratriacanthodes, Triacanthodes, Tydemania
+- [ ] **`thin-placodermi-01`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Antiarchi, Euantiarcha, Asterolepidoidei, Asterolepididae (29)
+  Chuchinolepis, Liujiangolepis, Minicrania, Parayunnanolepis, Shimenolepis, Vanchienolepis, Walterilepis, Yangfanyu, Zhanjilepis, Dianolepis, Hyrcanaspis, Jiangxilepis, Luquanolepis, Nawagiaspis, Ningxialepis, Tenizolepis, Tongdulepis, Tubalepis, Asperaspis, Colombialepis, Hunanolepis, Kirgisolepis, Merimbulaspis, Pambulaspis, Remigolepis, Venezuelepis, Asterolepis, Chelonichthys, Stegolepis
+- [ ] **`thin-placodermi-02`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Pterichthyodidae, Bothriolepididae, Microbrachiidae, Sinolepididae, Yunnanolepididae (29)
+  Byssacanthus, Cornaspis, Gerdalepis, Grossaspis, Pterichthyodes, Sherbonaspis, Wurungulepis, Bothriolepis, Briagalepis, Chahuaqingolepis, Grossilepis, Hillsaspis, Houershanaspis, Livnolepis, Monarolepis, Vietnamaspis, Wufengshania, Hohsienolepis, Microbrachius, Wudinolepis, Dayaoshania, Grenfellaspis, Sinolepis, Xichonolepis, Heteroyunnanolepis, Mizia, Phymolepis, Vukhuclepis, Yunnanolepis
+- [ ] **`thin-placodermi-03`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Petalichthyida, Macropetalichthyidae, Quasipetalichthyidae (19)
+  Diandongpetalichthys, Eurycaraspis, Litilpetalichthyes, Neopetalichthys, Shearsbyaspis, Xinanpetalichthys, Acanthaspis, Ellopetalichthys, Epipetalichthys, Guangxipetalichthys, Heintzaspis, Lunaspis, Macropetalichthys, Notopetalichthys, Pampetalichthys, Sinopetalichthys, Wijdeaspis, Pauropetalichthys, Quasipetalichthys
+- [ ] **`thin-placodermi-04`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Ptyctodontida, Rhenanida, Arthrodira (30)
+  Aulacosteus, Austroptyctodus, Campbellodus, Chelyophorus, Ctenurella, Denisonodus, Desmoporella, Eczematolepis, Goniosteus, Kimbryanodus, Materpiscis, Ptyctodopsis, Ptyctodus, Ramphodus, Rhamphodopsis, Rhynchodus, Rinodus, Tollodus, Asterosteus, Bolivosteus, Dolganosteus, Gemuendina, Jagorina, Nefudina, Ohioaspis, Aethaspis, Antarctolepis, Arctonema, Aspidichthys, Bulbocanthus
+- [ ] **`thin-placodermi-05`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Arthrodira (28)
+  Callognathus, Copanognathus, Cravenaspis, Denisonosteus, Erikaspis, Eskimaspis, Eukaia, Glyptaspis, Grazosteus, Hollardosteus, Huaningichthys, Kujdanowiaspis, Kunmingolepis, Laurentaspis, Lurapullaspis, Machaerognathus, Mediaspis, Murmur, Operchallosteus, Platyaspis, Prescottaspis, Qataraspis, Squamatognathus, Svalbardaspis, Taunaspis, Timanosteus, Tyriolepis, Wheathillaspis
+- [ ] **`thin-placodermi-06`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Actinolepididae, Antarctaspididae, Phlyctaenioidei, Arctolepididae (25)
+  Actinolepis, Ailuracantha, Aleosteus, Anarthraspis, Baringaspis, Bollandaspis, Bryantolepis, Heightingtonaspis, Lataspis, Lehmanosteus, Proaethaspis, Sigaspis, Simblaspis, Stuertzaspis, Szelepis, Antarctaspis, Panjiangosteus, Potangaspis, Yujiangolepis, Elvaspis, Heintzosteus, Parawilliamsaspis, Williamsaspis, Arctolepis, Plataspis
+- [ ] **`thin-placodermi-07`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Brachythoraci, Buchanosteidae, Eubrachythoraci (26)
+  Beyrichosteus, Braunosteus, Carolowilhelmina, Ceratolepichthys, Dhanguura, Doseyosteus, Edgellaspis, Gemuendenaspis, Kimberleyichthys, Lepadolepis, Maideria, Pinguosteus, Taemasosteus, Toombsosteus, Xiangshuiosteus, Arenipiscis, Buchanosteus, Burrinjucosteus, Errolosteus, Exutaspis, Goodradigbeeon, Parabuchanosteus, Richardosteus, Toombalepis, Malerosteus, Pholidosteus
+- [ ] **`thin-placodermi-08`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Coccosteidae, Incisoscutoidea (25)
+  Agassichthys, Anomalichthys, Aspidophorus, Asteroplax, Belgiosteus, Brachydirus, Clarkeosteus, Coccosteus, Dickosteus, Eldenosteus, Jiuchengia, Lispognathus, Livosteus, Millerosteus, Physichthys, Ponerichthys, Protitanichthys, Siphonodus, Watsonosteus, Woodwardosteus, Compagopiscis, Gogopiscis, Harrytoombsia, Mcnamaraspis, Torosteus
+- [ ] **`thin-placodermi-09`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Camuropiscidae, Panxiosteidae, Pachyosteomorphi (19)
+  Camuropiscis, Fallacosteus, Incisoscutum, Latocamurus, Rolfosteus, Simosteus, Tubonasus, Janiosteus, Panxiosteus, Plourdosteus, Brachygnathus, Brontichthys, Diplognathus, Erromenosteus, Holdenius, Overtonaspis, Perissognathus, Rhachiosteus, Stenognathus
+- [ ] **`thin-placodermi-10`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Aspinothoracidi, Brachydeiridae, Mylostomatidae (20)
+  Bruntonichthys, Bullerichthys, Bungartius, Dinichthys, Gorgonichthys, Hadrosteus, Heintzichthys, Holopetalichthys, Kendrickichthys, Leptosteus, Tapinosteus, Titanichthys, Trachosteus, Auchenosteus, Brachydeirus, Oxyosteus, Synauchenia, Dinomylostoma, Mylostoma, Tafilalichthys
+- [ ] **`thin-placodermi-11`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Selenosteidae, Trematosteidae, Dunkleosteidae (29)
+  Alienacanthus, Amazichthys, Brachyosteus, Bulongosteus, Draconichthys, Driscollaspis, Enseosteus, Gymnotrachelus, Melanomontanosteus, Microsteus, Pachyosteus, Paramylostoma, Rhinosteus, Selenosteus, Stenosteus, Walterosteus, Belosteus, Cyrtosteus, Omalosteus, Parabelosteus, Trematosteus, Dunkleosteus, Eastmanosteus, Elmosteus, Golshanichthys, Hussakofia, Ichthyosauroides, Kiangyousteus, Westralichthys
+- [ ] **`thin-placodermi-12`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Heterosteidae, Homostiidae, Groenlandaspididae (22)
+  Herasmius, Heterosteus, Yinostius, Angarichthys, Antineosteus, Atlantidosteus, Cathlesichthys, Cavanosteus, Euleptaspis, Homostius, Johannaspis, Lophostracon, Luetkeichthys, Tityosteus, Africanaspis, Boomeraspis, Cosmacanthus, Groenlandaspis, Mithakaspis, Mulgaspis, Tiaraspis, Turrisaspis
+- [ ] **`thin-placodermi-13`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Holonematidae, Phlyctaeniidae (29)
+  Belemnacanthus, Bimbianga, Deirosteus, Deveonema, Gyroplacosteus, Holonema, Megaloplax, Rhenonema, Tropidosteus, Aggeraspis, Arctaspis, Barwickosteus, Cartieraspis, Diadsomaspis, Dicksonosteus, Gaspeaspis, Grifftaylor, Heterogaspis, Huginaspis, Jaekelaspis, Kolpaspis, Kueichowlepis, Lyhoalepis, Neophlyctaenius, Pageauaspis, Phlyctaenius, Prosphymaspis, Stipatosteus, Yangaspis
+- [ ] **`thin-placodermi-14`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Phyllolepida, Wuttagoonaspididae, Palaeacanthaspididae, Weejasperaspididae, Pseudopetalichthyida (23)
+  Austrophyllolepis, Cobandrahlepis, Cowralepis, Gavinaspis, Pentagonolepis, Phyllolepis, Placolepis, Yurammia, Wuttagoonaspis, Yiminaspis, Arabosteus, Dobrowlania, Kimaspis, Kosoraspis, Palaeacanthaspis, Romundina, Sudaspis, Tlamaspis, Murrindalaspis, Weejasperaspis, Weejeraspis, Paraplesiobatis, Pseudopetalichthys
+- [ ] **`thin-placodermi-15`** — Rewrite thin drafts — Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: Gnathostomata (26)
+  Asiacanthus, Bianchengichthys, Breizosteus, Brindabellaspis, Changyonophyton, Coelosteichthys, Cratoselache, Deinodus, Entelognathus, Hagiangella, Hybosteus, Janusiscus, Kolymaspis, Minjinia, Nessariostoma, Oestophorus, Qilinyu, Radotina, Ramirosuarezia, Sedowichthys, Silurolepis, Stensioella, Tollichthys, Wangolepis, Xiushanosteus, Yunnanacanthus
 
 ### 3. Partial entries to complete
 
@@ -2375,6 +2406,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Acantholabrus, Allocoris, Ammodytoides, Ammolabrus, Apodocreedia, Avitolabrax, Awamoa, Bassanichthys, Bathysphyraenops, Bellwoodilabrus, Blotichthys, Boreocentrarchus, Bradyurus, Brephostoma, Caesioscorpis, Callipteryx, Caraibops, Chaenobryttus, Chalixodytes, Concholabrus, Crassilabrus, Creedia, Crystallodytes, Cymatognathus, Dactylopsaron, Dapaloides, Dinolestes, Enigmapercis, Eochampsodon, Eocoris, Eoserranus, Florenciella, Frigoichthys, Frippia, Frontilabrus, Graus, Hannia, Helotes, Hendrixella, Inabaperca, Isocirrhitus, Itycirrhitus, Jimtylerius, Kaperangus, Krebsiella, Labrobolcus, Labrodon, Latellopsis, Lepidammodytes, Lesueurina, Malacopygaeus, Matsubaraea, Minilabrus, Montepostalia, Moronopsis, Myopsaron, Neobathyclupea, Neopercis, Nummopalatus, Odonteobolca, Oliganodon, Oligoplarchus, Oligoserranoides, Olisthops, Ostracoberyx, Pacuarescarus, Parajulis, Paralabrus, Parapelates, Paraplatax, Parapygaeus, Pararhenanoperca, Pavarottia, Pharyngodopilus, Phosphichthys, Phyllopharyngodon, Plagioholocentrus, Platylaemus, Platylates, Plesiopercichthys, Pleuroscopus, Plioplarchus, Portentosoceros, Priacanthopsis, Propygidium, Protammodytes, Protautoga, Pseudohowella, Pseudosphaerodon, Quasicichla, Quasinectes, Rhenanoperca, Robertannia, Ryukyupercis, Santosius, Schizochirus, Schuettea, Selenoscopus, Semlikiichthys, Simipercis, Smerdis, Sorbinia, Squamibolcoides, Squamicreedia, Synagropoides, Taurinichthys, Tetrapterus, Tretoperca, Trigonodon, Tungtingichthys, Variichthys, Veronabrax, Voltamulloides, Wainwrightilabrus, Waitahana, Waitakia, Zanclistius, Zorzinilabrus
 - [ ] **`images-teleostei16-01`** — Images of Teleostei XVI — snappers, sea breams, surgeonfishes, anglerfishes and pufferfishes: 187 genera without image, 420 life restorations not yet accepted (I4) (187)
   Abantennarius, Acanthocaetodon, Acanthoderma, Acanthopygaeus, Acanthuroides, Advenasciaena, Amamiichthys, Angiolinia, Apostasella, Arambourgthurus, Archaeotetraodon, Arotrolepis, Aspericorvina, Aspesiganus, Aspesiperca, Atinga, Atrophacanthus, Auriglobus, Austronibea, Avitoplectus, Bahaba, Balkaria, Bathyphylax, Beaumontoperca, Bertella, Boesemania, Bolcabalistes, Boridia, Brachiopsilus, Bruneisciaena, Burtinia, Callaus, Caprosimilis, Caprovesposus, Carnevalella, Carpathospinosus, Caruso, Caucasiganus, Caucasisciaena, Chaoia, Chirophryne, Colurodontis, Croatosciaena, Crommyodus, Cryptobalistes, Ctenochirichthys, Ctenoplectus, Ctenosciaena, Deckertichthys, Deveximentum, Diagramma, Diaphyodus, Dibrachichthys, Dolopichthys, Ekokenia, Ellaserrata, Emmachaere, Enigmacanthus, Eodiodon, Eoleiognathus, Eomorone, Eonaso, Eophryne, Eoplectus, Eosiganus, Eosladenia, Equetulus, Etelinus, Euleiognathus, Fisherichthys, Frigosorbinia, Frizzellithus, Gazolaichthys, Glarithurus, Gornylistes, Goujetia, Heptadiodon, Holocentroides, Hypsocephalus, Ioscion, Iraniplectus, Javichthys, Jefitchia, Johnsonina, Kyrtogymnodon, Lagosiganus, Lalmohania, Landinisciaena, Laparon, Lehmanichthys, Leiognathoides, Leithaodon, Leptosciaena, Lessinia, Lipocheilus, Lobodus, Lompochites, Lophichthys, Lophodolos, Megalonibea, Mephisto, Metacanthurus, Metaspisurus, Microlophichthys, Miichthys, Miracorvina, Moclaybalistes, Naslavcea, Navodon, Neilpeartia, Oligodiodon, Orrichthys, Ottaviania, Padovathurus, Pao, Paracalamus, Paracanthostracion, Parakuhlia, Paramorone, Paranebris, Parapristigenys, Parapristipomoides, Parargyrops, Pebasciaena, Pentheroscion, Pesciarichthys, Pezichthys, Pharisatichthys, Pisdurodon, Platacodon, Plectocretacicus, Plectrites, Podocephalus, Polyplacapros, Pontosciaena, Porophryne, Proacanthurus, Proantigonia, Prodiodon, Progymnodon, Prohollardia, Protacanthodes, Protolarimus, Protosciaena, Protosiganus, Protozebrasoma, Protriacanthus, Pseudoeleginus, Pseudolarimichthys, Pseudosparnodus, Pseudoumbrina, Pshekhadiodon, Pshekharus, Pterotolithus, Puck, Rhencus, Rhinoprenes, Rhynchactis, Rhythmias, Robaloscion, Robia, Sciaenurus, Sharfia, Siganopygaeus, Sillaginopodys, Sillaginops, Slovenitriacanthus, Sonorolux, Sorbinicapros, Sorbiniperca, Sorbinithurus, Spiniphryne, Taosciaena, Tarkus, Tauichthys, Trewasciaena, Trixiphichthys, Tydemania, Tylerius, Ulaema, Veranichthys, Wattsia, Xenobalistes, Xenotolithus, Zabidius, Zignodon, Zorzinichthys
+- [ ] **`images-placodermi-01`** — Images of Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes: 224 genera without image, 231 life restorations not yet accepted (I4) (224)
+  Acanthaspis, Aethaspis, Agassichthys, Anarthraspis, Anomalichthys, Antarctolepis, Antineosteus, Arctaspis, Arctonema, Asiacanthus, Asperaspis, Aspidophorus, Asteroplax, Atlantidosteus, Auchenosteus, Aulacosteus, Austroptyctodus, Baringaspis, Barwickosteus, Belgiosteus, Belosteus, Beyrichosteus, Bimbianga, Bollandaspis, Boomeraspis, Brachydirus, Brachygnathus, Brachyosteus, Breizosteus, Briagalepis, Brontichthys, Bulbocanthus, Bullerichthys, Callognathus, Cathlesichthys, Cavanosteus, Ceratolepichthys, Chahuaqingolepis, Changyonophyton, Chelonichthys, Chelyophorus, Clarkeosteus, Cobandrahlepis, Coelosteichthys, Colombialepis, Copanognathus, Cornaspis, Cratoselache, Cravenaspis, Cyrtosteus, Dayaoshania, Deinodus, Deirosteus, Denisonodus, Denisonosteus, Desmoporella, Deveonema, Dhanguura, Diadsomaspis, Dianolepis, Dickosteus, Dinomylostoma, Dobrowlania, Dolganosteus, Doseyosteus, Driscollaspis, Edgellaspis, Eldenosteus, Ellopetalichthys, Elmosteus, Elvaspis, Epipetalichthys, Erikaspis, Erromenosteus, Eskimaspis, Eukaia, Euleptaspis, Eurycaraspis, Exutaspis, Gaspeaspis, Gavinaspis, Gemuendenaspis, Gerdalepis, Glyptaspis, Gogopiscis, Golshanichthys, Goniosteus, Grazosteus, Grenfellaspis, Grifftaylor, Guangxipetalichthys, Gyroplacosteus, Hagiangella, Heightingtonaspis, Heintzaspis, Heintzosteus, Heterogaspis, Heterosteus, Heteroyunnanolepis, Hillsaspis, Hohsienolepis, Holopetalichthys, Houershanaspis, Huaningichthys, Huginaspis, Hussakofia, Hybosteus, Hyrcanaspis, Ichthyosauroides, Jaekelaspis, Janiosteus, Janusiscus, Jiangxilepis, Johannaspis, Kendrickichthys, Kimaspis, Kimberleyichthys, Kolpaspis, Kolymaspis, Kosoraspis, Kueichowlepis, Kujdanowiaspis, Kunmingolepis, Lataspis, Laurentaspis, Lehmanosteus, Lepadolepis, Lispognathus, Litilpetalichthyes, Liujiangolepis, Livnolepis, Livosteus, Lophostracon, Luetkeichthys, Luquanolepis, Lurapullaspis, Lyhoalepis, Machaerognathus, Malerosteus, Mediaspis, Megaloplax, Melanomontanosteus, Merimbulaspis, Minjinia, Mithakaspis, Monarolepis, Mulgaspis, Murmur, Mylostoma, Nawagiaspis, Ningxialepis, Notopetalichthys, Oestophorus, Ohioaspis, Omalosteus, Operchallosteus, Overtonaspis, Pambulaspis, Pampetalichthys, Panjiangosteus, Panxiosteus, Parabelosteus, Parawilliamsaspis, Pauropetalichthys, Pentagonolepis, Perissognathus, Physichthys, Plataspis, Platyaspis, Ponerichthys, Prescottaspis, Proaethaspis, Prosphymaspis, Ptyctodopsis, Radotina, Ramirosuarezia, Ramphodus, Richardosteus, Rinodus, Sedowichthys, Shearsbyaspis, Sherbonaspis, Sigaspis, Simblaspis, Sinopetalichthys, Siphonodus, Squamatognathus, Stegolepis, Stenognathus, Stipatosteus, Stuertzaspis, Sudaspis, Svalbardaspis, Szelepis, Tafilalichthys, Tapinosteus, Taunaspis, Tenizolepis, Timanosteus, Tlamaspis, Tollichthys, Tollodus, Tongdulepis, Toombalepis, Toombsosteus, Torosteus, Trachosteus, Tubalepis, Tyriolepis, Venezuelepis, Walterilepis, Wangolepis, Weejeraspis, Wheathillaspis, Wijdeaspis, Williamsaspis, Woodwardosteus, Wudinolepis, Xinanpetalichthys, Yangaspis, Yangfanyu, Yinostius, Yujiangolepis, Yunnanacanthus
 
 ### 5. Scope checks
 
@@ -2432,8 +2465,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Bichir, Cylindracanthus, Eotrigonodon, Plesiolithus, Prevolitans, Pseudogadus
 - [ ] **`scope-actinopterygii2-01`** — Check scope: harvested with Actinopterygii II — gars, bowfins, pycnodonts and the early teleost line, family outside its clades (7)
   Afrocascudo, Caucasichthys, Hagionella, Plagioholocentrum, Plesioheros, Pygaeus, Stromerichthys
-- [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (36)
-  Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Bianchengichthys, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Minicrania, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Qilinyu, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
+- [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (33)
+  Agecephalichthys, Amazinyomakhulu, Anapterus, Archimylacris, Avamia, Brachypareion, Cancrinos, Chirothrix, Coelacanth, Cyclotomodon, Discoscapa, Eoplectreurys, Guntherichthys, Kelliaichthys, Lepidoleprus, Mamulichthys, Melittosphex, Opsigonus, Otolithopsis, Pachylebias, Percidarum, Phthipodochiton, Preophiodon, Promissum, Protaulopsis, Protoaulacoceras, Rhynchorhinus, Rhyniella, Rhyniognatha, Saurophthirus, Schizolepis, Schizospondylus, Triassosculda
 - [ ] **`scope-teleostei1-01`** — Check scope: harvested with Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives, family outside its clades (9)
   Acregoliath, Bonefishes, Broweria, Coryphaenopsis, Echidnocephalus, Monopteros, Opistopteryx, Polinices, Tilurus
 - [ ] **`scope-chondrichthyes3-01`** — Check scope: harvested with Chondrichthyes III — rays, skates and sawfishes, family outside its clades (1)
@@ -2846,6 +2879,14 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Dolichohippus | `perissodactyla` | not a genus | The Wikipedia page redirects to Grévy's zebra (Equus grevyi), a species listed in the Equus entry. |
 | Tapir | `perissodactyla` | not a genus | The vernacular page for tapirs (genus Tapirus, which has an entry). |
 | Gyrostigma | `perissodactyla` | other volume | A botfly genus whose larvae parasitise rhinoceroses, found through a rhinoceros category; not a mammal. |
+| Gronlandaspis | `placodermi` | misspelling | PBDB spelling of Groenlandaspis, which has the entry. |
+| Heterostius | `placodermi` | misspelling | PBDB spelling of Heterosteus, which has the entry. |
+| Homosteus | `placodermi` | misspelling | Spelling used by Wikipedia for Homostius, which has the entry. |
+| Phyllolepida | `placodermi` | misspelling | An order, not a genus; it came from a Wikipedia category. |
+| Pterichthyodid | `placodermi` | misspelling | Vernacular name entered in PBDB as a genus. |
+| Rachiosteus | `placodermi` | misspelling | PBDB spelling of Rhachiosteus, which has the entry. |
+| Kimberia | `placodermi` | other name | PBDB name of Kimberleyichthys, which has the entry. |
+| Acmoniodus | `placodermi` | other volume | PBDB files it in Ptyctodontidae; it has an entry in Chondrichthyes I (Copodontidae). Check where it belongs. |
 | Mehliella | `pseudosuchia` | ichnotaxon | Named for the first crocodylian trace reported from the Cretaceous Dakota Group of Colorado (Lockley 2010, PBDB reference); PBDB does not flag it as an ichnogenus. |
 | Capellineosuchus | `pseudosuchia` | misspelling | Romer's misspelling of Capelliniosuchus, a mosasaur first thought to be a metriorhynchid; not a pseudosuchian. |
 | Crocodileimus | `pseudosuchia` | no source | Genus node of the tree outline (Atoposauridae) from the first prototype; the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
@@ -6088,6 +6129,55 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Triacanthodidae**
 - **Hollardiinae**: ○Hollardia, ○Parahollardia, ○Prohollardia ⌀
 - **Triacanthodinae**: ○Atrophacanthus ⌀, ○Bathyphylax ⌀, ○Carpathospinosus ⌀, ○Halimochirurgus, ○Johnsonina ⌀, ○Macrorhamphosodes, ○Mephisto ⌀, ○Paratriacanthodes, ○Triacanthodes, ○Tydemania ⌀
+
+### Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes (`placodermi`) — 379 genera, 45 clades
+
+- **Antiarchi**: ○Chuchinolepis, ○Liujiangolepis ⌀, ○Minicrania, ○Parayunnanolepis, ○Shimenolepis, ○Vanchienolepis, ○Walterilepis ⌀, ○Yangfanyu ⌀, ○Zhanjilepis
+- **Euantiarcha**: ○Dianolepis ⌀, ○Hyrcanaspis ⌀, ○Jiangxilepis ⌀, ○Luquanolepis ⌀, ○Nawagiaspis ⌀, ○Ningxialepis ⌀, ○Tenizolepis ⌀, ○Tongdulepis ⌀, ○Tubalepis ⌀
+- **Asterolepidoidei**: ○Asperaspis ⌀, ○Colombialepis ⌀, ○Hunanolepis, ○Kirgisolepis, ○Merimbulaspis ⌀, ○Pambulaspis ⌀, ○Remigolepis, ○Venezuelepis ⌀
+- **Asterolepididae**: ○Asterolepis, ○Chelonichthys ⌀, ○Stegolepis ⌀
+- **Pterichthyodidae**: ○Byssacanthus, ○Cornaspis ⌀, ○Gerdalepis ⌀, ○Grossaspis, ○Pterichthyodes, ○Sherbonaspis ⌀, ○Wurungulepis
+- **Bothriolepididae**: ○Bothriolepis, ○Briagalepis ⌀, ○Chahuaqingolepis ⌀, ○Grossilepis, ○Hillsaspis ⌀, ○Houershanaspis ⌀, ○Livnolepis ⌀, ○Monarolepis ⌀, ○Vietnamaspis, ○Wufengshania
+- **Microbrachiidae**: ○Hohsienolepis ⌀, ○Microbrachius, ○Wudinolepis ⌀
+- **Sinolepididae**: ○Dayaoshania ⌀, ○Grenfellaspis ⌀, ○Sinolepis, ○Xichonolepis
+- **Yunnanolepididae**: ○Heteroyunnanolepis ⌀, ○Mizia, ○Phymolepis, ○Vukhuclepis, ○Yunnanolepis
+- **Petalichthyida**: ○Diandongpetalichthys, ○Eurycaraspis ⌀, ○Litilpetalichthyes ⌀, ○Neopetalichthys, ○Shearsbyaspis ⌀, ○Xinanpetalichthys ⌀
+- **Macropetalichthyidae**: ○Acanthaspis ⌀, ○Ellopetalichthys ⌀, ○Epipetalichthys ⌀, ○Guangxipetalichthys ⌀, ○Heintzaspis ⌀, ○Lunaspis, ○Macropetalichthys, ○Notopetalichthys ⌀, ○Pampetalichthys ⌀, ○Sinopetalichthys ⌀, ○Wijdeaspis ⌀
+- **Quasipetalichthyidae**: ○Pauropetalichthys ⌀, ○Quasipetalichthys
+- **Ptyctodontida**: ○Aulacosteus ⌀, ○Austroptyctodus ⌀, ○Campbellodus, ○Chelyophorus ⌀, ○Ctenurella, ○Denisonodus ⌀, ○Desmoporella ⌀, ○Eczematolepis, ○Goniosteus ⌀, ○Kimbryanodus, ○Materpiscis, ○Ptyctodopsis ⌀, ○Ptyctodus, ○Ramphodus ⌀, ○Rhamphodopsis, ○Rhynchodus, ○Rinodus ⌀, ○Tollodus ⌀
+- **Rhenanida**: ○Asterosteus, ○Bolivosteus, ○Dolganosteus ⌀, ○Gemuendina, ○Jagorina, ○Nefudina, ○Ohioaspis ⌀
+- **Arthrodira**: ○Aethaspis ⌀, ○Antarctolepis ⌀, ○Arctonema ⌀, ○Aspidichthys, ○Bulbocanthus ⌀, ○Callognathus ⌀, ○Copanognathus ⌀, ○Cravenaspis ⌀, ○Denisonosteus ⌀, ○Erikaspis ⌀, ○Eskimaspis ⌀, ○Eukaia ⌀, ○Glyptaspis ⌀, ○Grazosteus ⌀, ○Hollardosteus, ○Huaningichthys ⌀, ○Kujdanowiaspis ⌀, ○Kunmingolepis ⌀, ○Laurentaspis ⌀, ○Lurapullaspis ⌀, ○Machaerognathus ⌀, ○Mediaspis ⌀, ○Murmur ⌀, ○Operchallosteus ⌀, ○Platyaspis ⌀, ○Prescottaspis ⌀, ○Qataraspis, ○Squamatognathus ⌀, ○Svalbardaspis ⌀, ○Taunaspis ⌀, ○Timanosteus ⌀, ○Tyriolepis ⌀, ○Wheathillaspis ⌀
+- **Actinolepididae**: ○Actinolepis, ○Ailuracantha, ○Aleosteus, ○Anarthraspis ⌀, ○Baringaspis ⌀, ○Bollandaspis ⌀, ○Bryantolepis, ○Heightingtonaspis ⌀, ○Lataspis ⌀, ○Lehmanosteus ⌀, ○Proaethaspis ⌀, ○Sigaspis ⌀, ○Simblaspis ⌀, ○Stuertzaspis ⌀, ○Szelepis ⌀
+- **Antarctaspididae**: ○Antarctaspis, ○Panjiangosteus ⌀, ○Potangaspis, ○Yujiangolepis ⌀
+- **Phlyctaenioidei**: ○Elvaspis ⌀, ○Heintzosteus ⌀, ○Parawilliamsaspis ⌀, ○Williamsaspis ⌀
+- **Arctolepididae**: ○Arctolepis, ○Plataspis ⌀
+- **Brachythoraci**: ○Beyrichosteus ⌀, ○Braunosteus, ○Carolowilhelmina, ○Ceratolepichthys ⌀, ○Dhanguura ⌀, ○Doseyosteus ⌀, ○Edgellaspis ⌀, ○Gemuendenaspis ⌀, ○Kimberleyichthys ⌀, ○Lepadolepis ⌀, ○Maideria, ○Pinguosteus, ○Taemasosteus, ○Toombsosteus ⌀, ○Xiangshuiosteus
+- **Buchanosteidae**: ○Arenipiscis, ○Buchanosteus, ○Burrinjucosteus, ○Errolosteus, ○Exutaspis ⌀, ○Goodradigbeeon, ○Parabuchanosteus, ○Richardosteus ⌀, ○Toombalepis ⌀
+- **Eubrachythoraci**: ○Malerosteus ⌀, ○Pholidosteus
+- **Coccosteomorphi**
+- **Coccosteidae**: ○Agassichthys ⌀, ○Anomalichthys ⌀, ○Aspidophorus ⌀, ○Asteroplax ⌀, ○Belgiosteus ⌀, ○Brachydirus ⌀, ○Clarkeosteus ⌀, ○Coccosteus, ○Dickosteus ⌀, ○Eldenosteus ⌀, ○Jiuchengia, ○Lispognathus ⌀, ○Livosteus ⌀, ○Millerosteus, ○Physichthys ⌀, ○Ponerichthys ⌀, ○Protitanichthys, ○Siphonodus ⌀, ○Watsonosteus, ○Woodwardosteus ⌀
+- **Incisoscutoidea**: ○Compagopiscis, ○Gogopiscis ⌀, ○Harrytoombsia, ○Mcnamaraspis, ○Torosteus ⌀
+- **Camuropiscidae**: ○Camuropiscis, ○Fallacosteus, ○Incisoscutum, ○Latocamurus, ○Rolfosteus, ○Simosteus, ○Tubonasus
+- **Panxiosteidae**: ○Janiosteus ⌀, ○Panxiosteus ⌀, ○Plourdosteus
+- **Pachyosteomorphi**: ○Brachygnathus ⌀, ○Brontichthys ⌀, ○Diplognathus, ○Erromenosteus ⌀, ○Holdenius, ○Overtonaspis ⌀, ○Perissognathus ⌀, ○Rhachiosteus, ○Stenognathus ⌀
+- **Aspinothoracidi**: ○Bruntonichthys, ○Bullerichthys ⌀, ○Bungartius, ○Dinichthys, ○Gorgonichthys, ○Hadrosteus, ○Heintzichthys, ○Holopetalichthys ⌀, ○Kendrickichthys ⌀, ○Leptosteus, ○Tapinosteus ⌀, ○Titanichthys, ○Trachosteus ⌀
+- **Brachydeiridae**: ○Auchenosteus ⌀, ○Brachydeirus, ○Oxyosteus, ○Synauchenia
+- **Mylostomatidae**: ○Dinomylostoma ⌀, ○Mylostoma ⌀, ○Tafilalichthys ⌀
+- **Selenosteidae**: ○Alienacanthus, ○Amazichthys, ○Brachyosteus ⌀, ○Bulongosteus, ○Draconichthys, ○Driscollaspis ⌀, ○Enseosteus, ○Gymnotrachelus, ○Melanomontanosteus ⌀, ○Microsteus, ○Pachyosteus, ○Paramylostoma, ○Rhinosteus, ○Selenosteus, ○Stenosteus, ○Walterosteus
+- **Trematosteidae**: ○Belosteus ⌀, ○Cyrtosteus ⌀, ○Omalosteus ⌀, ○Parabelosteus ⌀, ○Trematosteus
+- **Dunkleosteoidea**
+- **Dunkleosteidae**: ○Dunkleosteus, ○Eastmanosteus, ○Elmosteus ⌀, ○Golshanichthys ⌀, ○Hussakofia ⌀, ○Ichthyosauroides ⌀, ○Kiangyousteus, ○Westralichthys
+- **Heterosteidae**: ○Herasmius, ○Heterosteus ⌀, ○Yinostius ⌀
+- **Homostiidae**: ○Angarichthys, ○Antineosteus ⌀, ○Atlantidosteus ⌀, ○Cathlesichthys ⌀, ○Cavanosteus ⌀, ○Euleptaspis ⌀, ○Homostius, ○Johannaspis ⌀, ○Lophostracon ⌀, ○Luetkeichthys ⌀, ○Tityosteus
+- **Groenlandaspididae**: ○Africanaspis, ○Boomeraspis ⌀, ○Cosmacanthus, ○Groenlandaspis, ○Mithakaspis ⌀, ○Mulgaspis ⌀, ○Tiaraspis, ○Turrisaspis
+- **Holonematidae**: ○Belemnacanthus, ○Bimbianga ⌀, ○Deirosteus ⌀, ○Deveonema ⌀, ○Gyroplacosteus ⌀, ○Holonema, ○Megaloplax ⌀, ○Rhenonema, ○Tropidosteus
+- **Phlyctaeniidae**: ○Aggeraspis, ○Arctaspis ⌀, ○Barwickosteus ⌀, ○Cartieraspis, ○Diadsomaspis ⌀, ○Dicksonosteus, ○Gaspeaspis ⌀, ○Grifftaylor ⌀, ○Heterogaspis ⌀, ○Huginaspis ⌀, ○Jaekelaspis ⌀, ○Kolpaspis ⌀, ○Kueichowlepis ⌀, ○Lyhoalepis ⌀, ○Neophlyctaenius, ○Pageauaspis, ○Phlyctaenius, ○Prosphymaspis ⌀, ○Stipatosteus ⌀, ○Yangaspis ⌀
+- **Phyllolepida**: ○Austrophyllolepis, ○Cobandrahlepis ⌀, ○Cowralepis, ○Gavinaspis ⌀, ○Pentagonolepis ⌀, ○Phyllolepis, ○Placolepis, ○Yurammia
+- **Wuttagoonaspididae**: ○Wuttagoonaspis, ○Yiminaspis
+- **Palaeacanthaspididae**: ○Arabosteus, ○Dobrowlania ⌀, ○Kimaspis ⌀, ○Kosoraspis ⌀, ○Palaeacanthaspis, ○Romundina, ○Sudaspis ⌀, ○Tlamaspis ⌀
+- **Weejasperaspididae**: ○Murrindalaspis, ○Weejasperaspis, ○Weejeraspis ⌀
+- **Pseudopetalichthyida**: ○Paraplesiobatis, ○Pseudopetalichthys
+- **Gnathostomata**: ○Asiacanthus ⌀, ○Bianchengichthys, ○Breizosteus ⌀, ○Brindabellaspis, ○Changyonophyton ⌀, ○Coelosteichthys ⌀, ○Cratoselache ⌀, ○Deinodus ⌀, ○Entelognathus, ○Hagiangella ⌀, ○Hybosteus ⌀, ○Janusiscus ⌀, ○Kolymaspis ⌀, ○Minjinia ⌀, ○Nessariostoma, ○Oestophorus ⌀, ○Qilinyu, ○Radotina ⌀, ○Ramirosuarezia ⌀, ○Sedowichthys ⌀, ○Silurolepis, ○Stensioella, ○Tollichthys ⌀, ○Wangolepis ⌀, ○Xiushanosteus, ○Yunnanacanthus ⌀
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 33 clades
 

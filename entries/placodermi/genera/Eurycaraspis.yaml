@@ -1,0 +1,63 @@
+name: Eurycaraspis
+rank: genus
+parent: petalichthyida
+incertae_sedis: false
+placement_note: ''
+authority: Liu 1991
+type_species: Eurycaraspis incilis
+type_species_note: The only valid species.
+summary: Petalichthyid placoderm of the Middle Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eurycaraspis incilis
+  authority: Liu 1991
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Haikou
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: haikou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Y.-H. Liu. 1991. On a new petalichthyid, Eurycaraspis incilis gen. et sp. nov., from the middle Devonian
+    of Zhanyi, Yunnan.  In M.-M. Chang, Y.-H. Liu & G.-R. Zhang (eds.), Early Vertebrates and related Problems of
+    Evolutionary Biology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eurycaraspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eurycaraspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eurycaraspis”. English Wikipedia, revision 1309865737.
+  url: https://en.wikipedia.org/w/index.php?title=Eurycaraspis&oldid=1309865737
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

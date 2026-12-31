@@ -1,0 +1,98 @@
+name: Erikaspis
+rank: genus
+parent: arthrodira
+incertae_sedis: false
+placement_note: ''
+authority: Dupret et al. 2007
+type_species: Erikaspis zychi
+type_species_note: The only valid species.
+summary: Arthrodire of the Early Devonian to Middle Devonian of Ukraine, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Erikaspis zychi
+  authority: Dupret et al. 2007
+  first_ma: 419.62
+  last_ma: 410.62
+  interval: Lochkovian–Pragian
+  reference: original description
+formations:
+- formation: Dniester
+  group: ''
+  members: [Khmeleva, Ustechko]
+  country: Ukraine
+  regions: [Ternopil]
+  interval: Lochkovian–Eifelian
+  occurrences: 3
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: unnamed-erikaspis-region-ukraine
+- formation: Ivanie
+  group: Tyver
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
+- formation: Tyver
+  group: ''
+  members: [Ivanie]
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: original
+  text: 'V. Dupret, D. Goujet, and E. Mark-Kurik. 2007. A new genus of placoderm (Arthrodira: “Actinolepida”) from
+    the Lower Devonian of Podolia (Ukraine). Journal of Vertebrate Paleontology 27(2):266-284'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Erikaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Erikaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Erikaspis”. English Wikipedia, revision 1350817585.
+  url: https://en.wikipedia.org/w/index.php?title=Erikaspis&oldid=1350817585
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

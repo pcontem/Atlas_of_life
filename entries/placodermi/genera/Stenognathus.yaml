@@ -1,0 +1,63 @@
+name: Stenognathus
+rank: genus
+parent: pachyosteomorphi
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Dinichthyidae.
+authority: Newberry 1889
+type_species: Stenognathus corrugatus
+type_species_note: The only valid species.
+summary: Arthrodire, known here only from its name in the databases, without age or place.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: null
+  last_ma: null
+  early_interval: ''
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: 'Age not yet established: no harvested source (PBDB, Catalogue of Life, Wikipedia) gives one (pending).'
+species:
+- name: Stenognathus corrugatus
+  authority: (Newberry 1889)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/153dc697-1cca-4e3b-8684-90b96ff8bab2/vector.svg
+  png: https://images.phylopic.org/images/153dc697-1cca-4e3b-8684-90b96ff8bab2/raster/512x427.png
+  page: https://www.phylopic.org/images/153dc697-1cca-4e3b-8684-90b96ff8bab2
+  attribution: ДиБгд
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Dinichthys herzeri
+  matched: Dinichthyidae
+  genus_level: false
+sources:
+- kind: literature
+  text: D. S. Jordan. 1963. The Genera of Fishes and a Classification of Fishes. Stanford University Press
+- kind: literature
+  text: Ryan TM, Burney DA, Godfrey LR, Göhlich UB, Jungers WL, Vasey N, Ramilisonina, Walker A, Weber GW 2008.
+    A reconstruction of the Vienna skull of Hadropithecus stenognathus. Proceedings of the National Academy of Sciences
+    of the United States of America. doi:10.1073/pnas.0805195105
+  url: https://doi.org/10.1073/pnas.0805195105
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stenognathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stenognathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): age; geological formation; holotype; material; biology; completeness.'
+  reviews: []

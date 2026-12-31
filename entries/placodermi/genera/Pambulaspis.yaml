@@ -1,0 +1,65 @@
+name: Pambulaspis
+rank: genus
+parent: asterolepidoidei
+incertae_sedis: false
+placement_note: ''
+authority: Young 1983
+type_species: ''
+type_species_note: ''
+summary: Antiarch related to Asterolepis of the Middle Devonian of Australia, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 383.4
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pambulaspis antarctica
+  authority: Young 1988
+  first_ma: 387.95
+  last_ma: 379
+  interval: Givetian–Middle Devonian-Late Devonian
+  reference: ''
+- name: Pambulaspis cobandrahensis
+  authority: Young 1983
+  first_ma: 387.95
+  last_ma: 383.4
+  interval: Givetian
+  reference: ''
+formations:
+- formation: Boyd Volcanic Complex
+  group: ''
+  members: [Facies 3]
+  country: Australia
+  regions: [New South Wales]
+  interval: Early Givetian–Middle Givetian
+  occurrences: 1
+  ma: [383.4, 387.95]
+  id: boyd-volcanic-complex-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Young. 1983. A new antiarchan fish (Placodermi) form the Late Devonian of southeastern Australia. BMR
+    Journal of Australian Geology & Geophysics 8:71-81
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pambulaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pambulaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

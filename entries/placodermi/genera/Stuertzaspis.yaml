@@ -1,0 +1,68 @@
+name: Stuertzaspis
+rank: genus
+parent: actinolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Westoll and Miles 1963
+type_species: Stuertzaspis germanica
+type_species_note: The only valid species.
+summary: Flat-shielded early arthrodire of the Early Devonian of Germany, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 399.5
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Stuertzaspis germanica
+  authority: Traquair 1903
+  first_ma: 410.62
+  last_ma: 399.5
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Hunsrück Slate
+  group: ''
+  members: []
+  country: Germany
+  regions: [Gemuenden]
+  interval: Early Emsian
+  occurrences: 2
+  ma: [399.5, 410.62]
+  id: hunsruck-slate-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450/vector.svg
+  png: https://images.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450/raster/687x1024.png
+  page: https://www.phylopic.org/images/d2786a28-4610-4e4e-8036-090a0ea3a450
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Actinolepididae
+  matched: Actinolepididae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stuertzaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stuertzaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

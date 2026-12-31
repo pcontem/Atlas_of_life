@@ -1,0 +1,93 @@
+name: Pholidosteus
+rank: genus
+parent: eubrachythoraci
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Pholidosteidae.
+authority: Jaeckel 1907
+type_species: ''
+type_species_note: ''
+summary: Brachythoracid arthrodire of the Late Devonian of Germany, with 3 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 382.31
+  last_ma: 372.15
+  early_interval: Frasnian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Pholidosteus bidorsatus
+  authority: Koenen 1880
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: ''
+- name: Pholidosteus friedeli
+  authority: Jaekel 1907
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: ''
+- name: Pholidosteus laevior
+  authority: Gross 1932
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: ''
+formations:
+- formation: Kellwasserkalk
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Frasnian
+  occurrences: 4
+  ma: [372.15, 382.31]
+  id: kellwasserkalk-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Pholidosteus friedeli.png
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Pholidosteus_friedeli.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Pholidosteus_friedeli.png
+  artist: SeismicShrimp
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2024-11-25'
+  caption: Pholidosteus friedeli
+  width: 966
+  height: 416
+  review: unreviewed
+  local: img/gallery/Pholidosteus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/vector.svg
+  png: https://images.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804/raster/512x257.png
+  page: https://www.phylopic.org/images/7f4a27ce-06d8-4765-9bf4-b31d0e55a804
+  attribution: Apokryltaros (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aleosteus eganensis
+  matched: Arthrodira
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pholidosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pholidosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
