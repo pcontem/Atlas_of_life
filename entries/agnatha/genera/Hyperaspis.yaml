@@ -1,0 +1,60 @@
+name: Hyperaspis
+rank: genus
+parent: galeaspida
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Hyperaspididae.
+authority: Pan 1992
+type_species: Hyperaspis acclivis
+type_species_note: The only valid species.
+summary: Galeaspid jawless fish of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hyperaspis acclivis
+  authority: Pan 1992
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Xitun
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: xitun-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in
+    China 2(2):151-169
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hyperaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hyperaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - The name is also used for a living ladybird beetle; look for a published replacement name.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

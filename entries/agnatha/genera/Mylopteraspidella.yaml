@@ -1,0 +1,92 @@
+name: Mylopteraspidella
+rank: genus
+parent: pteraspidiformes
+incertae_sedis: false
+placement_note: ''
+authority: Blieck 1984
+type_species: ''
+type_species_note: ''
+summary: Pteraspid jawless fish of the Early Devonian to Middle Devonian of Ukraine, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Mylopteraspidella gracilis
+  authority: Blieck 1984
+  first_ma: 419.62
+  last_ma: 410.62
+  interval: Lochkovian–Pragian
+  reference: ''
+- name: Mylopteraspidella robusta
+  authority: Blieck 1984
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Dniester
+  group: ''
+  members: [Khmeleva, Ustechko]
+  country: Ukraine
+  regions: [Ternopil]
+  interval: Lochkovian–Eifelian
+  occurrences: 3
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
+- formation: Tyver
+  group: ''
+  members: [Ivanie]
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
+- formation: Chortkiv
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: chortkiv-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/vector.svg
+  png: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/raster/512x112.png
+  page: https://www.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pteraspis stensioei
+  matched: Pteraspidoidei
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. Blieck. 1984. Les Hétérostracés Ptéraspidiformes, Agnathes du Silurien-Dévonien du Continent nord-atlantique
+    et des blocs avoisinants: révision systématique, phylogénie, biostratigraphie, biogéographie. Cahiers de Paleontologie'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mylopteraspidella (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mylopteraspidella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

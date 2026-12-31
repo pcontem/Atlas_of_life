@@ -1,0 +1,90 @@
+name: Asiaspis
+rank: genus
+parent: huananaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Pan 1975
+type_species: ''
+type_species_note: ''
+summary: Galeaspid with a long snout and side wings of the Early Devonian of China, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 393.47
+  early_interval: Lochkovian
+  late_interval: Early Devonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Asiaspis expansa
+  authority: Pan 1975
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Asiaspis liangi
+  authority: Zhang et al. 2023
+  first_ma: 419.62
+  last_ma: 393.47
+  interval: Early Devonian
+  reference: ''
+formations:
+- formation: Lianhuashan
+  group: ''
+  members: [Liukankou]
+  country: China
+  regions: [Guangxi]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: lianhuashan-china
+- formation: Nagaoling
+  group: ''
+  members: [Gaoling]
+  country: China
+  regions: [Guangxi]
+  interval: Early Devonian
+  occurrences: 1
+  ma: [393.47, 419.62]
+  id: nagaoling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Galeaspida 1.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Galeaspida_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Galeaspida_1.JPG
+  artist: Apokryltaros at English Wikipedia
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  date: 21 March 2
+  caption: Galeaspida 1
+  width: 450
+  height: 518
+  review: unreviewed
+  local: img/gallery/Asiaspis_001.webp
+sources:
+- kind: literature
+  text: M. Zhu and Z.-K. Gai. 2007. Phylogenetic relationships of Galeaspids (Agnatha). Frontiers of Biology in
+    China 2(2):151-169
+- kind: literature
+  text: Shitao Wang, Cags Beijing 1998. EARLY DEVONIAN FISHES FROM CENTRAL AND SOUTHERN GUANGXI AND CORRELATION
+    OF THE VERTEBRATE BIOSTRATIGRAPHY IN SOUTH CHINA. 古脊椎动物学报.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Asiaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Asiaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

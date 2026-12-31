@@ -1,0 +1,106 @@
+name: Dzikodus
+rank: genus
+parent: fryxellodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhang 1998
+type_species: Dzikodus tablepointensis
+type_species_note: The only valid species.
+summary: Early conodont with broad hollow elements of the Middle Ordovician of Sweden, Canada, Argentina and other
+  countries, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 469.4
+  last_ma: 458.2
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 18
+  note: ''
+species:
+- name: Dzikodus tablepointensis
+  authority: (Stouge 1984)
+  first_ma: 469.4
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Öland C
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Aluoja–Aseri
+  occurrences: 8
+  ma: [461.4, 465.9]
+  id: oland-c-sweden
+- formation: Shallow Bay
+  group: Cow Head
+  members: [Factory Cove]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Darriwilian
+  occurrences: 4
+  ma: [458.2, 469.4]
+  id: shallow-bay-canada
+- formation: Komstad
+  group: ''
+  members: [Upper]
+  country: Sweden
+  regions: []
+  interval: Kunda
+  occurrences: 2
+  ma: [464.3, 469.1]
+  id: komstad-sweden
+- formation: Las Aguaditas
+  group: ''
+  members: [Lower]
+  country: Argentina
+  regions: []
+  interval: Darriwilian
+  occurrences: 2
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
+- formation: Naiman
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: naiman-kazakhstan
+- formation: Hulo
+  group: ''
+  members: []
+  country: China
+  regions: [Zhejiang]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: hulo-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: N. A. Feltes, G. L. Albanesi, and S. M. Bergström. 2016. Conodont biostratigraphy and global correlation
+    of the middle Darriwilian-lower Sandbian (Ordovician) Las Aguaditas Formation, Precordillera of San Juan, Argentina.
+    Andean Geology 43(1):60-85
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dzikodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dzikodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

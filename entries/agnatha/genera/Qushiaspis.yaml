@@ -1,0 +1,59 @@
+name: Qushiaspis
+rank: genus
+parent: gantarostrataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Jiang et al. 2021
+type_species: Qushiaspis elaia
+type_species_note: The only valid species.
+summary: Streamlined long-snouted galeaspid of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 410.62
+  early_interval: Pragian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Qushiaspis elaia
+  authority: Jiang et al. 2021
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: original description
+formations:
+- formation: Xujiachong
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: xujiachong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: W. Jiang, M. Zhu, X. Shi, Q. Li, and Z. Gai. 2021. Qushiaspis , a new genus of gantarostrataspid fish (galeaspida,
+    stem-gnathostomata) from the Lower Devonian of Yunnan, China. Historical Biology 33(12):3714-3722
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Qushiaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Qushiaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

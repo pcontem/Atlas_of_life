@@ -1,0 +1,140 @@
+name: Grossilepis
+rank: genus
+parent: bothriolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Stensiö 1948
+type_species: ''
+type_species_note: ''
+summary: Antiarch related to Bothriolepis of the Middle Devonian to Late Devonian of Latvia, Belgium, Russia and
+  other countries, with 4 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 383.4
+  last_ma: 358.86
+  early_interval: Givetian
+  late_interval: Famennian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Grossilepis brandi
+  authority: Miles 1968
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: ''
+- name: Grossilepis rikiki
+  authority: Olive 2015
+  first_ma: 365.2
+  last_ma: 358.86
+  interval: Famennian
+  reference: ''
+- name: Grossilepis spinosa
+  authority: Gross 1942
+  first_ma: 383.4
+  last_ma: 372.15
+  interval: Givetian–Frasnian
+  reference: ''
+- name: Grossilepis tuberculata
+  authority: Gross 1941
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: ''
+formations:
+- formation: Ogre
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Frasnian
+  occurrences: 2
+  ma: [372.15, 382.31]
+  id: ogre-latvia
+- formation: Gauja
+  group: ''
+  members: [' Lode']
+  country: Latvia
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: gauja-latvia
+- formation: Evieux
+  group: ''
+  members: [Crupet]
+  country: Belgium
+  regions: []
+  interval: Late Famennian
+  occurrences: 1
+  ma: [358.86, 365.2]
+  id: evieux-belgium
+- formation: Pļaviņas
+  group: ''
+  members: [Koknese]
+  country: Latvia
+  regions: []
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: plavinas-latvia
+- formation: Yam-Tesovo
+  group: ''
+  members: [Podsnetnaya Gora]
+  country: Russia
+  regions: []
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: yam-tesovo-russia
+- formation: Greenheugh Sandstone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: greenheugh-sandstone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: skeletal
+  file: Reconstructed dermal skeleton of the antiarch placoderm genera.png
+  url: https://upload.wikimedia.org/wikipedia/commons/8/89/Reconstructed_dermal_skeleton_of_the_antiarch_placoderm_genera.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Reconstructed_dermal_skeleton_of_the_antiarch_placoderm_genera.png
+  artist: Sébastien Olive
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2013-12-26'
+  caption: Reconstructed dermal skeleton of the antiarch placoderm genera
+  width: 737
+  height: 945
+  review: unreviewed
+  local: img/gallery/Grossilepis_001.webp
+sources:
+- kind: literature
+  text: E. Lukševičs. 2001. Bothriolepid antiarchs (Vertebrata, Placodermi) from the Devonian of the north-western
+    part of the East European platform. Geodiversitas 23(4):489-609
+- kind: literature
+  text: Olive S, Clément G, Daeschler EB, Dupret V 2016. Placoderm Assemblage from the Tetrapod-Bearing Locality
+    of Strud (Belgium, Upper Famennian) Provides Evidence for a Fish Nursery. PloS one. doi:10.1371/journal.pone.0161540
+  url: https://doi.org/10.1371/journal.pone.0161540
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Grossilepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Grossilepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

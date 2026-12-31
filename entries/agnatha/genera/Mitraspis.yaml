@@ -1,0 +1,73 @@
+name: Mitraspis
+rank: genus
+parent: pteraspididae
+incertae_sedis: false
+placement_note: ''
+authority: Elliott et al. 2015
+type_species: Mitraspis cracens
+type_species_note: The only valid species.
+summary: Early Devonian pteraspid jawless fish of Prince of Wales Island in Arctic Canada.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Mitraspis cracens
+  authority: Elliott et al. 2015
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Drake Bay
+  group: ''
+  members: [Upper]
+  country: Canada
+  regions: [Nunavut]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: drake-bay-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/vector.svg
+  png: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/raster/512x112.png
+  page: https://www.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pteraspis stensioei
+  matched: Pteraspididae
+  genus_level: false
+sources:
+- kind: original
+  text: D. K. Elliott, H. Schultze, and A. Blieck. 2015. A new pteraspid (Agnatha, Heterostraci) from the Lower
+    Devonian Drake Bay Formation, Prince of Wales Island, Nunavut, Arctic Canada, and comments on environmental
+    preferences of pteraspids. Journal of Vertebrate Paleontology 35(6):e1005098
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mitraspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mitraspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mitraspis”. English Wikipedia, revision 1371818243.
+  url: https://en.wikipedia.org/w/index.php?title=Mitraspis&oldid=1371818243
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,60 @@
+name: Loxodentatus
+rank: genus
+parent: panderodontida
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Panderodontida.
+authority: Ji and Barnes 1994
+type_species: Loxodentatus bipinnatus
+type_species_note: The only valid species.
+summary: Conodont with grooved cone-like elements of the late Cambrian to Early Ordovician of the United States,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 488.9
+  last_ma: 483.4
+  early_interval: Furongian-Early Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Loxodentatus bipinnatus
+  authority: Ji and Barnes 1994
+  first_ma: 488.9
+  last_ma: 483.4
+  interval: Furongian-Early Ordovician
+  reference: original description
+formations:
+- formation: Cutting Dolomite
+  group: ''
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Skullrockian
+  occurrences: 1
+  ma: [483.4, 488.9]
+  id: cutting-dolomite-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Z. Ji and C. R. Barnes. 1994. Lower Ordovician conodonts of the St. George Group of Port au Port Peninsula,
+    western Newfoundland, Canada. Palaeontographica Canadiana 11:1-149
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Loxodentatus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Loxodentatus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

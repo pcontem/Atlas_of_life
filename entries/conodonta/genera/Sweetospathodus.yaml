@@ -1,0 +1,105 @@
+name: Sweetospathodus
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Kozur et al. 1998
+type_species: Sweetospathodus kummeli
+type_species_note: The only valid species.
+summary: Gondolellid conodont of the Early Triassic of the United States, New Zealand, Oman and other countries,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 250.8
+  early_interval: Induan
+  late_interval: ''
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Sweetospathodus kummeli
+  authority: (Sweet 1970)
+  first_ma: 251.902
+  last_ma: 250.8
+  interval: Induan
+  reference: original description
+formations:
+- formation: Dinwoody
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Dienerian
+  occurrences: 3
+  ma: [250.8, 251.1]
+  id: dinwoody-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Induan
+  occurrences: 2
+  ma: [250.8, 251.902]
+  id: unnamed-horizon-r10-f177-2-4-whk1-section-waiheke-island-new-zealand
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Oman
+  regions: []
+  interval: Griesbachian
+  occurrences: 1
+  ma: [251.1, 251.902]
+  id: unnamed-98-47-coquina-limestone-wadi-wasit-oman
+- formation: Khunamuh
+  group: ''
+  members: [E3]
+  country: India
+  regions: [Kashmir]
+  interval: Griesbachian
+  occurrences: 1
+  ma: [251.1, 251.902]
+  id: khunamuh-india
+- formation: Daye
+  group: ''
+  members: [Middle]
+  country: China
+  regions: [Hunan]
+  interval: Dienerian
+  occurrences: 1
+  ma: [250.8, 251.1]
+  id: daye-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: original
+  text: H. W. Kozur, H. Mostler, and K. Krainer. 1998. Sweetospathodus n. gen. and Triassospathodus n. gen., two
+    important Lower Triassic conodont genera. Geologia Croatica 51(1):1-5
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sweetospathodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sweetospathodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

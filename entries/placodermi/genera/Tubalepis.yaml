@@ -1,0 +1,59 @@
+name: Tubalepis
+rank: genus
+parent: euantiarcha
+incertae_sedis: true
+placement_note: No recent analysis settles its place inside this group; PBDB files it in Tubalepididae.
+authority: Panteleyev and Moloshnikov 2003
+type_species: Tubalepis extensa
+type_species_note: The only valid species.
+summary: Antiarch of the Late Devonian of Russia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 372.15
+  last_ma: 358.86
+  early_interval: Famennian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tubalepis extensa
+  authority: (Sergienko 1961)
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: original description
+formations:
+- formation: Tuba
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Famennian
+  occurrences: 1
+  ma: [358.86, 372.15]
+  id: tuba-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: N. Panteleyev and S. Moloshnikov. 2003. Tubalepis gen. nov. (Placodermi, Antiarchi) from the Upper Devonian
+    of the Minusa Depression. Palaeontological Journal 4:76-79
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tubalepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tubalepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

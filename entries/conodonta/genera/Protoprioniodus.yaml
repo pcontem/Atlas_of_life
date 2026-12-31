@@ -1,0 +1,126 @@
+name: Protoprioniodus
+rank: genus
+parent: prioniodontida
+incertae_sedis: false
+placement_note: ''
+authority: McTavish 1973
+type_species: Protoprioniodus simplicissimus
+type_species_note: The only valid species.
+summary: Early to Middle Ordovician conodont with thin, sharp-edged elements.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 486.4
+  last_ma: 458.2
+  early_interval: Tremadocian
+  late_interval: Darriwilian
+  pbdb_occurrences: 36
+  note: ''
+species:
+- name: Protoprioniodus simplicissimus
+  authority: McTavish 1973
+  first_ma: 477.1
+  last_ma: 458.2
+  interval: Floian–Darriwilian
+  reference: original description
+formations:
+- formation: Green Point
+  group: Cow Head
+  members: [St. Pauls]
+  country: Canada
+  regions: [Newfoundland]
+  interval: Dapingian–Darriwilian
+  occurrences: 16
+  ma: [458.2, 471.3]
+  id: green-point-canada
+- formation: Honghuayuan
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei, Sichuan]
+  interval: Arenig
+  occurrences: 10
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Arenig–Darriwilian
+  occurrences: 4
+  ma: [458.2, 477.1]
+  id: san-juan-argentina
+- formation: Zitai
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Floian
+  occurrences: 3
+  ma: [471.3, 477.1]
+  id: zitai-china
+- formation: Fengxiang
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Hubei]
+  interval: Tremadoc
+  occurrences: 1
+  ma: [477.1, 486.4]
+  id: fengxiang-china
+- formation: Ospika
+  group: Road River
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: ospika-canada
+- formation: Las Aguaditas
+  group: ''
+  members: [Lower]
+  country: Argentina
+  regions: []
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protoprioniodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protoprioniodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Protoprioniodus”. English Wikipedia, revision 1351127499.
+  url: https://en.wikipedia.org/w/index.php?title=Protoprioniodus&oldid=1351127499
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

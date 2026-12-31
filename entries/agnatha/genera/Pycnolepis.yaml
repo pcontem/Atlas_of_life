@@ -1,0 +1,69 @@
+name: Pycnolepis
+rank: genus
+parent: psammosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Halstead Tarlo 1964
+type_species: Pycnolepis splendens
+type_species_note: The only valid species.
+summary: Flat broad-bodied psammosteid jawless fish of the Middle Devonian of Estonia, with one species listed by
+  PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 393.47
+  last_ma: 387.95
+  early_interval: Eifelian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pycnolepis splendens
+  authority: Halstead Tarlo 1964
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: original description
+formations:
+- formation: Narva
+  group: ''
+  members: [Leivu]
+  country: Estonia
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: narva-estonia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: unnamed-gorodenka-rapids-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Halstead Tarlo. 1964. Psammosteiformes (Agnatha). A review with descriptions of new material from the
+    Lower Devonian of Poland.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pycnolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pycnolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

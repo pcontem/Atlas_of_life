@@ -1,0 +1,69 @@
+name: Naimanodus
+rank: genus
+parent: panderodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Tolmacheva 2013
+type_species: Naimanodus degtyarevi
+type_species_note: The only valid species.
+summary: Conodont with grooved cone-like elements of the Early Ordovician to Middle Ordovician of Russia and Kazakhstan,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 458.2
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Naimanodus degtyarevi
+  authority: Tolmacheva 2013
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Voskresenka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Floian–Darriwilian
+  occurrences: 1
+  ma: [458.2, 477.1]
+  id: voskresenka-russia
+- formation: Naiman
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: naiman-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: T. Yu. Tolmacheva. 2013. A New Middle Ordovician Conodont from Central Kazakhstan, Nothern Kyrgyzstan, and
+    Altai. Paleontological Journal 47(2):185-189
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Naimanodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Naimanodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

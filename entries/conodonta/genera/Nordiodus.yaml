@@ -1,0 +1,78 @@
+name: Nordiodus
+rank: genus
+parent: drepanoistodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Serpagli 1967
+type_species: Nordiodus italicus
+type_species_note: The only valid species.
+summary: Conodont with sickle-shaped elements of the Late Ordovician to early Silurian of Sweden, the Czech Republic
+  and Austria, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 450.1
+  last_ma: 432.9
+  early_interval: Katian
+  late_interval: Llandovery
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Nordiodus italicus
+  authority: Serpagli 1967
+  first_ma: 450.1
+  last_ma: 443.1
+  interval: Katian–Late Ordovician
+  reference: original description
+formations:
+- formation: Motala
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Llandovery
+  occurrences: 1
+  ma: [432.9, 443.1]
+  id: motala-sweden
+- formation: Kraluv Dvur
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
+- formation: Plöcken
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Ashgill
+  occurrences: 1
+  ma: [443.1, 449.5]
+  id: plocken-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nordiodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nordiodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

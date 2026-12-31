@@ -1,0 +1,68 @@
+name: Xylaspis
+rank: genus
+parent: pteraspidiformes
+incertae_sedis: false
+placement_note: ''
+authority: Pernègre 2003
+type_species: Xylaspis prima
+type_species_note: The only valid species.
+summary: Pteraspid jawless fish of the Early Devonian of Svalbard, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 414.6
+  last_ma: 410.62
+  early_interval: Early Devonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Xylaspis prima
+  authority: (Pernègre 2003)
+  first_ma: 414.6
+  last_ma: 410.62
+  interval: Early Devonian
+  reference: original description
+formations:
+- formation: Wood Bay
+  group: ''
+  members: [Sigurdfjellet]
+  country: Svalbard
+  regions: []
+  interval: Late Lochkovian–Pragian
+  occurrences: 1
+  ma: [410.62, 414.6]
+  id: wood-bay-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/vector.svg
+  png: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/raster/512x112.png
+  page: https://www.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pteraspis stensioei
+  matched: Pteraspidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: V. N. Pernègre. 2003. Un nouveau genre de Ptéraspidiformes (Vertebrata, Heterostraci) de la Formation de
+    Wood Bay (Dévonien inférieur, Spitsberg). Geodiversitas 25:261-272
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Xylaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xylaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

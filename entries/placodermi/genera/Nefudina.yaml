@@ -1,0 +1,75 @@
+name: Nefudina
+rank: genus
+parent: rhenanida
+incertae_sedis: false
+placement_note: ''
+authority: Lelièvre et al. 1995
+type_species: Nefudina qalibahensis
+type_species_note: The only valid species.
+summary: Ray-like rhenanid placoderm of the Early Devonian of Saudi Arabia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 393.47
+  early_interval: Early Devonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Nefudina qalibahensis
+  authority: Lelièvre et al. 1995
+  first_ma: 413.02
+  last_ma: 393.47
+  interval: Early Devonian
+  reference: original description
+formations:
+- formation: Jauf
+  group: ''
+  members: [Hammamiyat]
+  country: Saudi Arabia
+  regions: [Tabuk Province]
+  interval: Pragian–Emsian
+  occurrences: 1
+  ma: [393.47, 413.02]
+  id: jauf-saudi-arabia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Nefudina qalibahensis.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/52/Nefudina_qalibahensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Nefudina_qalibahensis.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-05-19'
+  caption: Nefudina qalibahensis
+  width: 400
+  height: 488
+  review: unreviewed
+  local: img/gallery/Nefudina_001.webp
+sources:
+- kind: original
+  text: H. Lelièvre, P. Janvier, D. Janjou, and M. Halawani. 1995. Nefudina qalibahensis nov. gen., nov. sp.un rhenanide
+    (Vertebrata, Placodermi) du Dévonien inférieur de la Formation Jauf (Emsien) d'Arabie Saoudite. Geobios 28(2):109-115
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nefudina (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nefudina
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nefudina”. English Wikipedia, revision 1389331458.
+  url: https://en.wikipedia.org/w/index.php?title=Nefudina&oldid=1389331458
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

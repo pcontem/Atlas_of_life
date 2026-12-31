@@ -1,0 +1,59 @@
+name: Dolganosteus
+rank: genus
+parent: rhenanida
+incertae_sedis: false
+placement_note: ''
+authority: Mark-Kurik 2010
+type_species: Dolganosteus remotus
+type_species_note: The only valid species.
+summary: Ray-like rhenanid placoderm of the Early Devonian of Russia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 410.62
+  early_interval: Pragian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dolganosteus remotus
+  authority: Mark-Kurik 2010
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: original description
+formations:
+- formation: Razvedochnyj
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarsk]
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: razvedochnyj-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: E. Mark-Kurik. 2013. A new Lower Devonian arthrodire (Placodermi) from the NW Siberian Platform; pp. 131–138.
+    Estonian Journal of Earth Sciences 62(3):131-138
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dolganosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dolganosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

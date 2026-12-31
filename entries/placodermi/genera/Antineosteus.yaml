@@ -1,0 +1,87 @@
+name: Antineosteus
+rank: genus
+parent: homostiidae
+incertae_sedis: false
+placement_note: ''
+authority: Lelievre 1984
+type_species: ''
+type_species_note: ''
+summary: Large flat-headed arthrodire of the Early Devonian of Morocco and the Czech Republic.
+size:
+  length_m: [3, 3]
+  note: A. rufus estimated at more than 3 m.
+age:
+  first_ma: 413.02
+  last_ma: 393.47
+  early_interval: Pragian
+  late_interval: Emsian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Antineosteus lehmani
+  authority: Ruecklin et al. 2018
+  first_ma: 399.5
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Antineosteus rufus
+  authority: Vaškaninová and Kraft 2014
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: kess-kess-morocco
+- formation: Praha
+  group: ''
+  members: [Lodênice Limestone]
+  country: Czech Republic
+  regions: [Praha]
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: praha-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Rücklin, Martin; Lelièvre, Hervé; Klug, Christian 2018. Placodermi from the Early Devonian Kess-Kess mounds
+    of Hamar Laghdad, Southern Morocco. Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen: 301–306. doi:10.1127/njgpa/2018/0780'
+- kind: literature
+  text: 'Vaškaninová, V.; Kraft, P. 2014. The largest Lower Devonian placoderm - Antineosteus rufus sp. nov. from
+    the Barrandian area (Czech Republic). Bulletin of Geosciences: 635–644. doi:10.3140/bull.geosci.1450'
+- kind: literature
+  text: 'Mark-Kurik, Elga; Carls, Peter 2021. Tityosteus, a marine fish (Arthrodira, Homostiidae) from the Emsian
+    of Aragón, Spain, and its distribution. Spanish Journal of Palaeontology 19(2): 139–144. doi:10.7203/sjp.19.2.20528'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Antineosteus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Antineosteus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Antineosteus”. English Wikipedia, revision 1350817521.
+  url: https://en.wikipedia.org/w/index.php?title=Antineosteus&oldid=1350817521
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

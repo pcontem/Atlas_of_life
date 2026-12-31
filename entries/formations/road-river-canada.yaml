@@ -3,18 +3,23 @@ name: Road River
 rank: formation
 group: ''
 country: Canada
-regions: [Northwest Territories]
+regions: [Northwest Territories, Yukon, Yukon Territory]
 location:
-  lat: 63.327
-  lng: -126.808
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 65.0
+  lng: -136.0
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 419.62
+  first_ma: 443.1
   last_ma: 413.02
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal indet.]
-lithology: [lime mudstone]
-pbdb_collections: ['237813']
+environment:
+- deep subtidal indet.
+- basinal (carbonate)
+- offshore
+- marine indet.
+- deep subtidal shelf
+lithology: [lime mudstone, '"shale"', mudstone, '"carbonate"']
+pbdb_collections: ['5715', '23078', '23099', '114977', '237812', '237813']
 includes: []
 summary: ''
 paleoenvironment: ''

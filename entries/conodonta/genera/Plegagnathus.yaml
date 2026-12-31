@@ -1,0 +1,168 @@
+name: Plegagnathus
+rank: genus
+parent: panderodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Ethington and Furnish 1959
+type_species: Plegagnathus dartoni
+type_species_note: The only valid species.
+summary: Conodont with grooved cone-like elements of the Late Ordovician to Silurian (Wenlock) of Canada and Greenland,
+  with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 458.2
+  last_ma: 426.7
+  early_interval: Late Ordovician
+  late_interval: Late Ordovician-Wenlock
+  pbdb_occurrences: 37
+  note: ''
+species:
+- name: Plegagnathus dartoni
+  authority: Stone and Furnish 1959
+  first_ma: 458.2
+  last_ma: 426.7
+  interval: Late Ordovician–Late Ordovician-Wenlock
+  reference: original description
+formations:
+- formation: Allen Bay
+  group: ''
+  members: [Lower]
+  country: Canada
+  regions: [Nunavut]
+  interval: Ashgill–Wenlock
+  occurrences: 8
+  ma: [426.7, 449.5]
+  id: allen-bay-canada
+- formation: Caution Creek
+  group: Churchill River
+  members: []
+  country: Canada
+  regions: [Manitoba]
+  interval: Richmondian
+  occurrences: 4
+  ma: [445.5, 449.6]
+  id: caution-creek-canada
+- formation: Whittaker
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Late Ordovician
+  occurrences: 4
+  ma: [443.1, 458.2]
+  id: whittaker-canada
+- formation: Turesø
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Richmondian
+  occurrences: 4
+  ma: [445.5, 449.6]
+  id: tures-greenland
+- formation: Ellis Bay
+  group: Jolliet
+  members: ['2', '3']
+  country: Canada
+  regions: [Québec]
+  interval: Ashgill
+  occurrences: 3
+  ma: [443.1, 449.5]
+  id: ellis-bay-canada
+- formation: Aberdeen Lake
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Richmondian
+  occurrences: 3
+  ma: [445.5, 449.6]
+  id: aberdeen-lake-canada
+- formation: Vaureal
+  group: Jolliet
+  members: [Grindstone]
+  country: Canada
+  regions: [Québec]
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: vaureal-canada
+- formation: Red Head Rapids
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: red-head-rapids-canada
+- formation: Tureso
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: tureso-greenland
+- formation: Aleqatsiaq Fjord
+  group: ''
+  members: [Kap Ammen]
+  country: Greenland
+  regions: []
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: aleqatsiaq-fjord-greenland
+- formation: Boas River
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: boas-river-canada
+- formation: Chasm Creek
+  group: Churchill River
+  members: []
+  country: Canada
+  regions: [Manitoba]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: chasm-creek-canada
+- formation: Irene Bay
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: irene-bay-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plegagnathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plegagnathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

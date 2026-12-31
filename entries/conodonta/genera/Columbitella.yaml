@@ -1,0 +1,63 @@
+name: Columbitella
+rank: genus
+parent: gondolellidae
+incertae_sedis: false
+placement_note: ''
+authority: Orchard 2005
+type_species: ''
+type_species_note: ''
+summary: Gondolellid conodont of the Early Triassic of Svalbard.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 248.6
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species: []
+formations:
+- formation: Vikinghøgda
+  group: ''
+  members: [Vendomdalen]
+  country: Svalbard
+  regions: [Spitsbergen]
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: vikinghgda-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: literature
+  text: M. Golding. 2021. Abundant conodont faunas from the Olenekian (Early Triassic) of subsurface British Columbia,
+    Canada and diversification of the Neogondolellinae around the Smithian–Spathian boundary. Global and Planetary
+    Change 205:103613
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Columbitella (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Columbitella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

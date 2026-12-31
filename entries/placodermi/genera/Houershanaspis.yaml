@@ -1,0 +1,59 @@
+name: Houershanaspis
+rank: genus
+parent: bothriolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Lu et al. 2017
+type_species: Houershanaspis zhangi
+type_species_note: The only valid species.
+summary: Antiarch related to Bothriolepis of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 410.62
+  early_interval: Pragian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Houershanaspis zhangi
+  authority: Lu et al. 2017
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: original description
+formations:
+- formation: Danlin
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: danlin-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Lu, K. Tan, and X. Wang. 2017. A New Antiarchi (Placoderm Fishes) from Devonian Strata of Dushan, Guizhou
+    Province. Acta Geoscientica Sinica 2:144-148
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Houershanaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Houershanaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,109 @@
+name: Elictognathus
+rank: genus
+parent: elictognathidae
+incertae_sedis: false
+placement_note: ''
+authority: Cooper 1939
+type_species: ''
+type_species_note: ''
+summary: Conodont with narrow blade-like elements of the Early Carboniferous of China, the United States, Austria
+  and other countries.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 365.2
+  last_ma: 323.4
+  early_interval: Famennian
+  late_interval: Mississippian
+  pbdb_occurrences: 17
+  note: ''
+species: []
+formations:
+- formation: Wangyou
+  group: ''
+  members: [Lasha]
+  country: China
+  regions: [Guangxi, Guizhou]
+  interval: Hastarian
+  occurrences: 11
+  ma: [353.7, 358.86]
+  id: wangyou-china
+- formation: Carey
+  group: ''
+  members: [Sand Branch]
+  country: United States
+  regions: [Oklahoma]
+  interval: Chesterian
+  occurrences: 2
+  ma: [323.4, 335.4]
+  id: carey-united-states
+- formation: Tongchejiang
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Carboniferous–Visean
+  occurrences: 1
+  ma: [330.3, 358.86]
+  id: tongchejiang-china
+- formation: Pal Grande
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Hastarian
+  occurrences: 1
+  ma: [353.7, 358.86]
+  id: pal-grande-austria
+- formation: Tin Mountain
+  group: ''
+  members: [t2]
+  country: United States
+  regions: [California]
+  interval: Osagean
+  occurrences: 1
+  ma: [342.9, 351.9]
+  id: tin-mountain-united-states
+- formation: Wocklum Limestone
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Late Famennian
+  occurrences: 1
+  ma: [358.86, 365.2]
+  id: wocklum-limestone-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Ozarkodinida
+  genus_level: false
+sources:
+- kind: literature
+  text: D.L. Clark, W.C. Sweet, S. M. Bergström, G. Klapper, R. L. Austin, F. H. T. Rhodes, K. J. Müller, W. Ziegler,
+    M. Lindström, J. F. Miller, and A. G. Harris. 1981. Miscellanea, Supplement 2, Conodonta.  In R. C. Moore (ed.),
+    Treatise on Invertebrate Paleontology W(2):1-202
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Elictognathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elictognathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

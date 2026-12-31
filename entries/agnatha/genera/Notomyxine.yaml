@@ -1,0 +1,83 @@
+name: Notomyxine
+rank: genus
+parent: myxinidae
+incertae_sedis: false
+placement_note: ''
+authority: Nani and Gneri 1951
+type_species: Notomyxine tridentiger
+type_species_note: The only valid species.
+summary: Hagfish of the cold coasts of southern South America, with a single species.
+extant: true
+size:
+  length_m: [0.57, 0.57]
+  note: Greatest length, from the cited Wikipedia revision.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Notomyxine tridentiger
+  authority: (Garman 1899)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2498699
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-30: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5a5d9328-7438-40f8-b538-13edeedc0f0c/vector.svg
+  png: https://images.phylopic.org/images/5a5d9328-7438-40f8-b538-13edeedc0f0c/raster/512x207.png
+  page: https://www.phylopic.org/images/5a5d9328-7438-40f8-b538-13edeedc0f0c
+  attribution: A. H. Baldwin (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Myxine australis
+  matched: Myxinidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. S. Nelson, T. C. Grande, and M. V. H. Wilson. 2016. Fishes of the World
+- kind: literature
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Notomyxine (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notomyxine
+- kind: database
+  text: Catalogue of Life, latest release — Notomyxine Nani & Gneri, 1951 and its accepted living species (downloaded
+    2026-12-30).
+  url: https://www.catalogueoflife.org/data/taxon/KVM8W
+- kind: encyclopedia
+  text: Wikipedia contributors. “Notomyxine”. English Wikipedia, revision 1364002285.
+  url: https://en.wikipedia.org/w/index.php?title=Notomyxine&oldid=1364002285
+- kind: database
+  text: GBIF.org — occurrence records of Notomyxine per country (GBIF occurrence search, downloaded 2026-12-30).
+  url: https://www.gbif.org/species/2498699
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

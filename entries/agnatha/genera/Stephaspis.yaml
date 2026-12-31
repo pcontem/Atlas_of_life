@@ -1,0 +1,59 @@
+name: Stephaspis
+rank: genus
+parent: huananaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Gai and Zhu 2007
+type_species: Stephaspis dipteriga
+type_species_note: The only valid species.
+summary: Galeaspid with a long snout and side wings of the Early Devonian of China, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Stephaspis dipteriga
+  authority: Gai and Zhu 2007
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Xishancun
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Yunnan]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: xishancun-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Z. Gai and M. Zhu. 2007. First discovery of Huananaspidae from the Xishancun Formation (Lochkovian, Devonian)
+    of Yunnan, China. Vertebrata PalAsiatica 2007:1-12
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stephaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stephaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

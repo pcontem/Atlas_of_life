@@ -1,0 +1,90 @@
+name: Oelandodus
+rank: genus
+parent: prioniodontida
+incertae_sedis: false
+placement_note: ''
+authority: van Wamel 1974
+type_species: ''
+type_species_note: ''
+summary: Conodont with several kinds of elements of the Early Ordovician of Russia, Estonia, Argentina and other
+  countries.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 468
+  early_interval: Early Ordovician
+  late_interval: Early Ordovician-Middle Ordovician
+  pbdb_occurrences: 31
+  note: ''
+species: []
+formations:
+- formation: Leetse
+  group: ''
+  members: [Lakity, Mäeküla]
+  country: Russia
+  regions: [St. Petersburg]
+  interval: Hunneberg–Billingen
+  occurrences: 26
+  ma: [471.3, 482.9]
+  id: leetse-russia
+- formation: Leetse
+  group: ''
+  members: [Joa, Maëkula]
+  country: Estonia
+  regions: [Harju]
+  interval: Hunneberg–Billingen
+  occurrences: 3
+  ma: [471.3, 482.9]
+  id: leetse-estonia
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
+- formation: Kechika
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Early Ordovician
+  occurrences: 1
+  ma: [471.3, 486.85]
+  id: kechika-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/vector.svg
+  png: https://images.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f/raster/800x1024.png
+  page: https://www.phylopic.org/images/5ebc3cb4-379b-40a1-bb8f-bf9dbcad805f
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cavusgnathidae
+  matched: Prioniodontida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oelandodus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oelandodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

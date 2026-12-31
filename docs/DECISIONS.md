@@ -1200,6 +1200,17 @@ sharks (about 480); **Chondrichthyes III** = Batomorphi, the rays (about 280). I
 - **Two PBDB records with one genus name**: the harvest keeps the last one. For *Oxynotus* and *Rhina* the drafts take the record of the cartilaginous fish that PBDB treats as valid.
 - **Old names of living genera** that PBDB lists as valid without species (*Notidanus*, *Scyllium*, *Uraptera*...) get no entry when GBIF names the senior genus: they are in `excluded.yaml`, the others in `data/census/not_written.yaml`.
 
+## 2026-12-30 — After the cartilaginous fishes: Placodermi, jawless vertebrates, Conodonta
+The owner approved a plan for the three volumes that complete the large groups of vertebrates: **Placodermi** (379 genera), the **jawless vertebrates** (folder `agnatha`, about 460: ostracoderms, lampreys, hagfishes, Cambrian vertebrates) and
+**Conodonta** (about 435). They hang from Gnathostomata and Vertebrata and do not depend on each other, but the branches are stacked in that order to avoid conflicts in the generated files.
+- **No clade entries for Placodermi and "Ostracoderms"** (owner, 2026-12-30): both are probably series of branches, as with Acanthodii. The names appear in the volume titles only.
+- **Homonyms**: a published replacement name is used when there is one; otherwise the genus waits without an entry (*Euryaspis*, *Palaeomylus*).
+- **Conodonts hang from Vertebrata** with a note on the other proposals (owner, 2026-12-30).
+- **Galeaspids in PBDB** are filed under names such as Eugaleaspidiformes and Polybranchiaspidiformes, not under Galeaspida: a census with the class name alone finds almost none of them.
+- **Census bases that bring other animals**: "Cephalaspida" is also an order of sea slugs in PBDB, and "Agnatha" includes the conodonts.
+- **Summaries of genera with stretched ranges** use the central 80 % of the PBDB occurrences, while the age field keeps the full PBDB range with a note.
+- *Taphrognathus* (excluded in Tetrapoda I as a preoccupied name) is given back to the conodont that owns it.
+
 ## 2026-12-30 — Invertebrates: bizarre and extinct groups first
 The owner wants the invertebrate volumes to stay diverse and to give priority to bizarre and extinct groups before the many modern ones. The proposed order, with the size of each group, is in docs/NEXT.md.
 

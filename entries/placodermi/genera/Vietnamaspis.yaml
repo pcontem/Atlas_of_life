@@ -1,0 +1,72 @@
+name: Vietnamaspis
+rank: genus
+parent: bothriolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Long et al. 1990
+type_species: Vietnamaspis trii
+type_species_note: The only valid species.
+summary: Antiarch related to Bothriolepis of the Middle Devonian of Vietnam, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Vietnamaspis trii
+  authority: Long et al. 1990
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Do Son
+  group: ''
+  members: [Upper]
+  country: Vietnam
+  regions: []
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: do-son-vietnam
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Vietnamaspis trii.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/48/Vietnamaspis_trii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Vietnamaspis_trii.jpg
+  artist: Apokryltaros
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-08-20'
+  caption: Vietnamaspis trii
+  width: 459
+  height: 600
+  review: unreviewed
+  local: img/gallery/Vietnamaspis_001.webp
+sources:
+- kind: original
+  text: J. Long, C. Burrett, P. Ngan, and P. Janvier. 1990. A new bothriolepid antiarch (Pisces, Placodermi) from
+    the Devonian of Do Son peninsula, Northern Vietnam. Alcheringa 14:181-194
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vietnamaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vietnamaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,69 @@
+name: Pristognathus
+rank: genus
+parent: prioniodinidae
+incertae_sedis: false
+placement_note: ''
+authority: Stone and Furnish 1959
+type_species: Pristognathus bighornensis
+type_species_note: The only valid species.
+summary: Conodont with comb-like elements of the Late Ordovician of Greenland and Canada, with one species listed
+  by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 451
+  last_ma: 445.5
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Pristognathus bighornensis
+  authority: Stone and furnish 1959
+  first_ma: 451
+  last_ma: 445.5
+  interval: Katian
+  reference: original description
+formations:
+- formation: Tureso
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: tureso-greenland
+- formation: Unnamed unit
+  group: Churchill River
+  members: []
+  country: Canada
+  regions: [Manitoba]
+  interval: Cincinnatian–Richmondian
+  occurrences: 1
+  ma: [445.5, 451.0]
+  id: churchill-river-group-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pristognathus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pristognathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

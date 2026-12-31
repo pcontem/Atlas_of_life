@@ -1,0 +1,186 @@
+name: Clavohamulus
+rank: genus
+parent: clavohamulidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Clavohamulus anciensis
+type_species_note: The only valid species.
+summary: Conodont with short knobbly elements of the late Cambrian to Middle Ordovician of Russia, China, Argentina
+  and other countries, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 491
+  last_ma: 468
+  early_interval: Stage 10
+  late_interval: Early Ordovician-Middle Ordovician
+  pbdb_occurrences: 23
+  note: ''
+species:
+- name: Clavohamulus anciensis
+  authority: (Zhang and Lin 1983)
+  first_ma: 491
+  last_ma: 486.85
+  interval: Stage 10
+  reference: original description
+formations:
+- formation: Ust’Kut
+  group: ''
+  members: [Middle]
+  country: Russia
+  regions: [Siberia]
+  interval: Tremadoc
+  occurrences: 3
+  ma: [477.1, 486.4]
+  id: ustkut-russia
+- formation: Fengshan
+  group: ''
+  members: []
+  country: China
+  regions: [Jilin, Jilin Provence]
+  interval: Niuchehean
+  occurrences: 3
+  ma: [486.85, 491.0]
+  id: fengshan-china
+- formation: Dawan
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Hubei]
+  interval: Arenig
+  occurrences: 2
+  ma: [468.0, 477.1]
+  id: dawan-china
+- formation: Fengxiang
+  group: ''
+  members: [Lower, Upper]
+  country: China
+  regions: [Hubei]
+  interval: Tremadoc
+  occurrences: 2
+  ma: [477.1, 486.4]
+  id: fengxiang-china
+- formation: La Silla
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Tremadocian
+  occurrences: 2
+  ma: [477.1, 486.85]
+  id: la-silla-argentina
+- formation: Stonehenge
+  group: ''
+  members: []
+  country: United States
+  regions: [Virginia]
+  interval: Tremadoc
+  occurrences: 2
+  ma: [477.1, 486.4]
+  id: stonehenge-united-states
+- formation: Nanjinguan
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Hubei]
+  interval: Tremadoc
+  occurrences: 1
+  ma: [477.1, 486.4]
+  id: nanjinguan-china
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: san-juan-argentina
+- formation: Ust'-Kut
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Tremadoc
+  occurrences: 1
+  ma: [477.1, 486.4]
+  id: ust-kut-russia
+- formation: Ust’kut
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Tremadoc
+  occurrences: 1
+  ma: [477.1, 486.4]
+  id: ustkut-russia
+- formation: Survey Peak
+  group: McKay
+  members: [Basal Silty]
+  country: Canada
+  regions: [Alberta]
+  interval: Trempealeauan
+  occurrences: 1
+  ma: [486.85, 490.2]
+  id: survey-peak-canada
+- formation: Cass Fjord
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunuvat]
+  interval: Trempealeauan
+  occurrences: 1
+  ma: [486.85, 490.2]
+  id: cass-fjord-canada
+- formation: Green Point
+  group: Cow Head
+  members: [Martin Point]
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Trempealeauan
+  occurrences: 1
+  ma: [486.85, 490.2]
+  id: green-point-canada
+- formation: Conococheague
+  group: ''
+  members: []
+  country: United States
+  regions: [Virginia]
+  interval: Trempealeauan
+  occurrences: 1
+  ma: [486.85, 490.2]
+  id: conococheague-united-states
+- formation: Bliss Sandstone
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Gasconadian
+  occurrences: 1
+  ma: [477.1, 486.85]
+  id: bliss-sandstone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Clavohamulus (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Clavohamulus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

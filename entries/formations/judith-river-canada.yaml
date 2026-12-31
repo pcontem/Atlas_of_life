@@ -5,24 +5,27 @@ group: Montana
 country: Canada
 regions: [Alberta, Saskatchewan]
 location:
-  lat: 48.553
-  lng: -109.65
-  basis: median of 38 PBDB collections that yielded the atlas genera
+  lat: 48.027
+  lng: -109.41
+  basis: median of 51 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- '"channel"'
-- channel lag
-- coastal indet.
-- fine channel fill
-- mire/swamp
-- crevasse splay
-- levee
 - deltaic indet.
-lithology: [not reported, sandstone, mudstone, claystone]
+- '"channel"'
+- lacustrine indet.
+- coastal indet.
+- estuary/bay
+- channel lag
+- mire/swamp
+- marginal marine indet.
+- levee
+- crevasse splay
+- fine channel fill
+lithology: [not reported, sandstone, '"siliciclastic"', mudstone]
 pbdb_collections:
 - '14434'
 - '14437'
@@ -57,10 +60,23 @@ pbdb_collections:
 - '60518'
 - '61452'
 - '64643'
+- '69150'
+- '69153'
 - '69161'
+- '69177'
+- '69178'
 - '69213'
+- '69250'
+- '69251'
+- '69252'
+- '69253'
+- '69450'
 - '75030'
+- '167800'
 - '177024'
+- '177498'
+- '215798'
+- '215799'
 - '222122'
 includes:
 - PBDB collection “Whiterock Coulee (Judith River Group)” has no formation but is a locality of the Judith River.

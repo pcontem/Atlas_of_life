@@ -1,0 +1,63 @@
+name: Kosoraspis
+rank: genus
+parent: palaeacanthaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Gross 1959
+type_species: Kosoraspis peckai
+type_species_note: The only valid species.
+summary: Spiny-chested placoderm of the Early Devonian of the Czech Republic, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kosoraspis peckai
+  authority: Gross 1959
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Radotin Limestone
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: radotin-limestone-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: Vaškaninová V, Chen D, Tafforeau P, Johanson Z, Ekrt B, Blom H, Ahlberg PE 2020. Marginal dentition and
+    multiple dermal jawbones as the ancestral condition of jawed vertebrates. Science (New York, N.Y.). doi:10.1126/science.aaz9431
+  url: https://doi.org/10.1126/science.aaz9431
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kosoraspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kosoraspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
