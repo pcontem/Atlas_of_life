@@ -59,10 +59,19 @@ assert cv["totals"]["valid"] == 3 and cv["totals"]["missing"] == 1 and cv["total
 assert all("Plain" not in json.dumps(x) for x in cv["requests"])
 assert "1 genera deferred on purpose" in CV.report("t", ["Mantodea"], [], cv, "2026-12-30")
 
-# fame of a list of names (fake network)
-FM.fetch_json = lambda url, p, tries=4: (dict(query=dict(pages=[dict(title="Star", pageviews={"d": 5, "e": None}, pageprops=dict(wikibase_item="Q1")), dict(title="No", missing=True)]))
-                                         if "wikipedia" in url else dict(entities=dict(Q1=dict(sitelinks=dict(enwiki={}, ptwiki={}, commonswiki={})))))
-assert FM.fame_of(dict(Star="Star", No="No")) == dict(Star=dict(title="Star", views60=5, qid="Q1", sitelinks=2))
+# fame of a list of names (fake network): an article about something else is dropped and "Name (bird)" tried instead
+PG = {"Star": ("Q1", 5), "Athene": ("Q2", 900), "Athene (bird)": ("Q3", 7), "Thanos": ("Q4", 800), "Owl": ("Q5", 3)}
+P31 = lambda q: dict(P31=[dict(mainsnak=dict(datavalue=dict(value=dict(id=q))))])
+CL = dict(Q1=dict(P225=[{}]), Q2=P31("Q22989102"), Q3=dict(P225=[{}]), Q4={}, Q5=P31("Q55983715"))
+def fake(url, p, tries=4):
+    if "wikipedia" in url:
+        return dict(query=dict(pages=[dict(title=x, pageviews={"d": PG[x][1], "e": None}, pageprops=dict(wikibase_item=PG[x][0])) if x in PG
+                                      else dict(title=x, missing=True) for x in p["titles"].split("|")]))
+    return dict(entities={q: dict(claims=CL[q], sitelinks=dict(enwiki={}, ptwiki={}, commonswiki={})) for q in p["ids"].split("|")})
+FM.fetch_json = fake
+got = FM.fame_of({x: x for x in ("Star", "No", "Athene", "Thanos", "Owl")})
+assert got["Star"] == dict(title="Star", views60=5, qid="Q1", sitelinks=2) and got["Athene"]["title"] == "Athene (bird)"
+assert set(got) == {"Star", "Athene", "Owl"}, got
 
 # page views arrive in parts: every part counts
 parts = {None: {"continue": {"pvipcontinue": "B"}, "query": {"pages": [dict(title="A", pageviews={"d": 1}), dict(title="B")]}},
