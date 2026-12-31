@@ -3,18 +3,18 @@ name: Gaspé Sandstone Group (beds not assigned to a formation)
 rank: formation
 group: Gaspé Sandstone
 country: Canada
-regions: [Quebec]
+regions: [New Brunswick, Quebec]
 location:
-  lat: 48.833
-  lng: -64.483
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 48.055
+  lng: -66.574
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 410.62
   last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shoreface]
+environment: [shoreface, marine indet.]
 lithology: [sandstone]
-pbdb_collections: ['608']
+pbdb_collections: ['608', '161373', '161376']
 includes:
 - PBDB places these beds in the Gaspé Sandstone Group without naming the formation.
 summary: ''

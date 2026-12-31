@@ -1,0 +1,69 @@
+name: Dentapelta
+rank: genus
+parent: superciliaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Scott and Wilson 2015
+type_species: Dentapelta loefflerae
+type_species_note: The only valid species.
+summary: Osteostracan related to Superciliaspis of the Early Devonian of Canada, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dentapelta loefflerae
+  authority: Scott and Wilson 2015
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Road River
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: road-river-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/vector.svg
+  png: https://images.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416/raster/512x153.png
+  page: https://www.phylopic.org/images/279a1d82-1283-4d0a-9d83-4139de8cc416
+  attribution: Ghedoghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hemicyclaspis
+  matched: Cephalaspidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: B. Scott and M. Wilson. 2015. The Superciliaspididae, a new family of Early Devonian Osteostraci (jawless
+    vertebrates) from northern Canada, with two new genera and three new species. Journal of Systematic Palaeontology
+    13:167-187
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dentapelta (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dentapelta
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

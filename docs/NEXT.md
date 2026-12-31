@@ -5,6 +5,23 @@
 
 
 
+# Jawless vertebrates — ostracoderms, lampreys, hagfishes and the first vertebrates (2026-12-30)
+
+Done: atlas.yml runs 104 and 121 (census) and 122, 56 clade entries, 456 genus drafts, 82 excluded names (most of them old names of living lampreys and hagfishes). One-line summaries of 158 genera written by hand from the harvested text and
+general knowledge of the group, the others composed from the PBDB record; every entry carries a note to check them. Present-day distribution of the living genera from GBIF. Placement in docs/TREE_REVIEW.md. Volume folder: `agnatha`.
+
+Open:
+- **Tullimonstrum** stands in Vertebrata, *incertae sedis*, as in PBDB; recent studies disagree on whether it is a vertebrate. For the owner: keep it here or move it to Bilateria?
+- **Euphanerops and Endeiolepis** are probably one animal; both have entries because PBDB keeps them.
+- **Hyperaspis** (galeaspid) has the same name as a living ladybird: look for a published replacement name before the beetles are written.
+- **Palaeaspis** (PBDB: a heterostracan) has a turtle entry in Testudinata: another homonym.
+- **Anatolepis** (Cambrian and Ordovician plates, "Anatolepsis" in PBDB) is left out: read the 2025 study that calls it an arthropod.
+- **Muzaffarabadmachli** rests on one publication of 2019: check its validity (M1).
+- **Names of loose scales and plates without age or authority** (Archodus, Dipnoides, Gyropeltus, Clydonaspis, Ennosviaspis, Gunaspis, Dyreaspis, Poriferaspis, Tylodus...): many are probably nomina dubia.
+- **Cyathaspididae** is taken in the wide sense; the tree of Randle and colleagues (2025) divides it.
+- Cambrian chordates outside the vertebrates (Cathaymyrus, Zhongxiniscus, Shankouclava...) wait for a volume of the other chordates.
+- Images were looked at on contact sheets (ladybirds, a mountain and paintings named Thyestes, a trilobite, eggs, comparison charts, pre-1950 restorations taken out); drawings of living lampreys and hagfishes are filed as `life`.
+
 # Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes (2026-12-30)
 
 Done: atlas.yml runs 98 (census) and 103, 45 clade entries, 379 genus drafts, 16 excluded names. One-line summaries of 183 genera written by hand from the harvested text and general knowledge of the group, the others composed from the

@@ -1,0 +1,77 @@
+name: Ilemoraspis
+rank: genus
+parent: thyestiida
+incertae_sedis: false
+placement_note: ''
+authority: Obruchev 1961
+type_species: Ilemoraspis kirkinskayae
+type_species_note: The only valid species.
+summary: Thyestiid osteostracan of the Early Devonian to Middle Devonian of Russia, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 382.31
+  early_interval: Emsian
+  late_interval: Givetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ilemoraspis kirkinskayae
+  authority: Obruchev 1961
+  first_ma: 410.62
+  last_ma: 382.31
+  interval: Emsian–Givetian
+  reference: original description
+formations:
+- formation: Ilemorovskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: ilemorovskaya-russia
+- formation: Pridorozhnaya
+  group: ''
+  members: [Lower]
+  country: Russia
+  regions: []
+  interval: Early Emsian
+  occurrences: 1
+  ma: [399.5, 410.62]
+  id: pridorozhnaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89/vector.svg
+  png: https://images.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89/raster/679x1024.png
+  page: https://www.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89
+  attribution: Tree of Life App
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Acrotomaspis
+  matched: Thyestiida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ilemoraspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ilemoraspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

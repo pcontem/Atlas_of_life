@@ -1,0 +1,64 @@
+name: Macrothyraspis
+rank: genus
+parent: huananaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Pan 1992
+type_species: ''
+type_species_note: ''
+summary: Galeaspid with a long snout and side wings of the Early Devonian of China, with 2 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 393.47
+  early_interval: Pragian
+  late_interval: Emsian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Macrothyraspis longicornis
+  authority: Pan 1992
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Macrothyraspis longilanceus
+  authority: Wang et al. 2005
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+formations:
+- formation: Posongchong
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Pragian–Emsian
+  occurrences: 2
+  ma: [393.47, 413.02]
+  id: posongchong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Pan. 1992. New galeaspids (Agnatha) from the Silurian and Devonian of China.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Macrothyraspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Macrothyraspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

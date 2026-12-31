@@ -1,0 +1,143 @@
+name: Apalolepis
+rank: genus
+parent: furcacaudiformes
+incertae_sedis: false
+placement_note: ''
+authority: Karatajute-Talimaa 1968
+type_species: ''
+type_species_note: ''
+summary: Furcacaudiform thelodont of the Early Devonian of Ukraine, Norway and the United Kingdom, with 4 species
+  listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Early Devonian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Apalolepis angelica
+  authority: Blom and Goujet 2002
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Apalolepis brotzeni
+  authority: Karatajute-Talimaa 1978
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Apalolepis obruchevi
+  authority: Karatajute-Talimaa 1968
+  first_ma: 419.62
+  last_ma: 410.62
+  interval: Lochkovian–Early Devonian
+  reference: ''
+- name: Apalolepis toombsi
+  authority: Turner 1973
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Ivanie
+  group: Tyver
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 4
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
+- formation: Dniester
+  group: ''
+  members: [Khmeleva, Ustechko]
+  country: Ukraine
+  regions: [Ternopil]
+  interval: Lochkovian–Eifelian
+  occurrences: 3
+  ma: [387.95, 419.62]
+  id: dniester-ukraine
+- formation: Ben Nevis
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
+- formation: Tyver
+  group: ''
+  members: [Ivanie]
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: tyver-ukraine
+- formation: Psammosteus Limestone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Early Lochkovian
+  occurrences: 1
+  ma: [416.8, 419.62]
+  id: psammosteus-limestone-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: unnamed-besom-farm-quarry-shropshire-lower-cornstone-united-kingdom
+- formation: Chortkiv
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: chortkiv-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c95df590-a750-479e-bf79-8f42d9fdfe0b/vector.svg
+  png: https://images.phylopic.org/images/c95df590-a750-479e-bf79-8f42d9fdfe0b/raster/512x208.png
+  page: https://www.phylopic.org/images/c95df590-a750-479e-bf79-8f42d9fdfe0b
+  attribution: Mark V. H. Wilson and Michael W. Caldwell (vectorized by Russell Engelman)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Furcacauda fredholmae
+  matched: Furcacaudiformes
+  genus_level: false
+  w: 512
+  h: 208
+sources:
+- kind: original
+  text: V. V. Karatajute-Talimaa. 1968. New Thelodonti, Heterostraci and Arthrodires from the Chortkov horizon of
+    Podolia. Essays on phylogeny and systematics of ancient Æsh and agnathans
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Apalolepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Apalolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

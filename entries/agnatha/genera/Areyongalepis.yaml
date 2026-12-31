@@ -1,0 +1,75 @@
+name: Areyongalepis
+rank: genus
+parent: vertebrata
+incertae_sedis: true
+placement_note: Known only from scales; PBDB files it in Chondrichthyes.
+authority: Young 2000
+type_species: Areyongalepis oervigi
+type_species_note: The only valid species.
+summary: Middle Ordovician jawless fish of central Australia, known only from tiny scales.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 469.4
+  last_ma: 458.2
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Areyongalepis oervigi
+  authority: (Young 1997)
+  first_ma: 469.4
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Stokes Siltstone
+  group: ''
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: stokes-siltstone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/vector.svg
+  png: https://images.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa/raster/512x125.png
+  page: https://www.phylopic.org/images/cdd1cf97-ba89-4e83-8797-ac6d79156ffa
+  attribution: Lankester Edwin Ray (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cladoselache fyleri
+  matched: Chondrichthyes
+  genus_level: false
+sources:
+- kind: original
+  text: G. C. Young. 2000. Areyongalepis, a replacement name for Areyonga Young 1997 (preoccupied name). Journal
+    of Vertebrate Paleontology 20(3):611-611
+- kind: literature
+  text: 'Young, Gavin C. 1997. Ordovician microvertebrate remains from the Amadeus Basin, central Australia. Journal
+    of Vertebrate Paleontology 17(1): 1–25. doi:10.1080/02724634.1997.10010948'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Areyongalepis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Areyongalepis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Areyongalepis”. English Wikipedia, revision 1341654798.
+  url: https://en.wikipedia.org/w/index.php?title=Areyongalepis&oldid=1341654798
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

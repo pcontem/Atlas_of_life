@@ -1,0 +1,36 @@
+id: delorme-canada
+name: Delorme
+rank: formation
+group: ''
+country: Canada
+regions: [Northwest Territories]
+location:
+  lat: 63.226
+  lng: -128.004
+  basis: median of 8 PBDB collections that yielded the atlas genera
+age:
+  first_ma: 426.7
+  last_ma: 399.5
+  note: Span of the PBDB ages of the beds that yielded the atlas genera.
+environment:
+- lagoonal/restricted shallow subtidal
+- open shallow subtidal
+- marine indet.
+- peritidal
+- shallow subtidal indet.
+lithology: [dolomite, lime mudstone]
+pbdb_collections: ['237827', '237829', '237843', '237844', '237845', '237846', '237847', '237849']
+includes: []
+summary: ''
+paleoenvironment: ''
+sources:
+- kind: database
+  text: Paleobiology Database — collections of the Delorme (coordinates, environment, lithology; downloaded 2026-11-16).
+  url: https://paleobiodb.org/classic/displayCollResults?formation=Delorme
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []

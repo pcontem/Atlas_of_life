@@ -1,0 +1,68 @@
+name: Yvonaspis
+rank: genus
+parent: osteostraci
+incertae_sedis: false
+placement_note: ''
+authority: Belles-Isles 1989
+type_species: Yvonaspis campbelltonensis
+type_species_note: The only valid species.
+summary: Osteostracan jawless fish of the Early Devonian of Canada, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Yvonaspis campbelltonensis
+  authority: Belles-Isles 1989
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Gaspé Sandstone
+  members: []
+  country: Canada
+  regions: [New Brunswick]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: gaspe-sandstone-group-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6765e199-ff4e-46b2-92a4-57bfeaa82b2a/vector.svg
+  png: https://images.phylopic.org/images/6765e199-ff4e-46b2-92a4-57bfeaa82b2a/raster/512x195.png
+  page: https://www.phylopic.org/images/6765e199-ff4e-46b2-92a4-57bfeaa82b2a
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Ateleaspis tessellata
+  matched: Osteostraci
+  genus_level: false
+sources:
+- kind: literature
+  text: R. S. Sansom. 2009. Phylogeny, classification and character polarity of the Osteostraci (Vertebrata). Journal
+    of Systematic Palaeontology 7(1):95-115
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Yvonaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yvonaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

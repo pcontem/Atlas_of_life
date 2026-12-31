@@ -1,0 +1,173 @@
+name: Corvaspis
+rank: genus
+parent: heterostraci
+incertae_sedis: false
+placement_note: ''
+authority: Woodward 1934
+type_species: ''
+type_species_note: ''
+summary: Heterostracan jawless fish of the late Silurian to Early Devonian of Norway, Canada, Ukraine and other
+  countries, with 5 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 426.7
+  last_ma: 399.5
+  early_interval: Ludlow-Pridoli
+  late_interval: Early Devonian
+  pbdb_occurrences: 23
+  note: ''
+species:
+- name: Corvaspis arctica
+  authority: Loeffler and Dineley 1976
+  first_ma: 422.7
+  last_ma: 413.02
+  interval: Pridoli–Lochkovian
+  reference: ''
+- name: Corvaspis ellesmerensis
+  authority: Thorsteinsson and Elliott 2022
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Corvaspis kingi
+  authority: Woodward 1934
+  first_ma: 426.7
+  last_ma: 413.02
+  interval: Ludlow-Pridoli–Lochkovian
+  reference: ''
+- name: Corvaspis porphyretica
+  authority: Thorsteinsson and Elliott 2022
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Corvaspis woodwardi
+  authority: Thorsteinsson and Elliott 2022
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Fraenkelryggen
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Lochkovian
+  occurrences: 6
+  ma: [413.02, 419.62]
+  id: fraenkelryggen-norway
+- formation: Peel Sound
+  group: ''
+  members: [1/2, Lower]
+  country: Canada
+  regions: [Nunavut]
+  interval: Ludlow–Lochkovian
+  occurrences: 4
+  ma: [413.02, 426.7]
+  id: peel-sound-canada
+- formation: Ben Nevis
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Lochkovian
+  occurrences: 4
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
+- formation: Somerset Island
+  group: ''
+  members: [Upper]
+  country: Canada
+  regions: [Nunavut]
+  interval: Ludlow–Lochkovian
+  occurrences: 3
+  ma: [413.02, 426.7]
+  id: somerset-island-canada
+- formation: Chortkov
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: chortkov-ukraine
+- formation: Delorme
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Lochkovian–Early Emsian
+  occurrences: 1
+  ma: [399.5, 419.62]
+  id: delorme-canada
+- formation: Devon Island
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: devon-island-canada
+- formation: Psammosteus Limestone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Early Lochkovian
+  occurrences: 1
+  ma: [416.8, 419.62]
+  id: psammosteus-limestone-united-kingdom
+- formation: Raglan Marl
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: raglan-marl-united-kingdom
+- formation: Ivanie
+  group: Tyver
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: ivanie-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Woodward. 1934. Note on a new cyathaspidian fish from the Upper Downtonian of Corvedale. Quarterly Journal
+    of the Geological Society of London 90:566-567
+- kind: literature
+  text: D. L. Dineley 1954. XII.—Notes on the Genus Corvaspis. Proceedings of the Royal Society of Edinburgh Section
+    B Biology. doi:10.1017/s0080455x00012091
+  url: https://doi.org/10.1017/s0080455x00012091
+- kind: literature
+  text: Leonard Johnston Wills 1935. XVIII.—Rare and New Ostracoderm Fishes from the Downtonian of Shropshire. Transactions
+    of the Royal Society of Edinburgh. doi:10.1017/s0080456800019013
+  url: https://doi.org/10.1017/s0080456800019013
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Corvaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Corvaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

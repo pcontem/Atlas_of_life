@@ -1,0 +1,78 @@
+name: Kiaeraspis
+rank: genus
+parent: kiaeraspididae
+incertae_sedis: false
+placement_note: ''
+authority: Stensio 1927
+type_species: Kiaeraspis auchenaspidoides
+type_species_note: The only valid species.
+summary: Small Early Devonian osteostracan of Spitsbergen, a classic of the study of fossil brains and nerves.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Kiaeraspis auchenaspidoides
+  authority: Stensio 1927
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Ben Nevis
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: unnamed-besom-farm-quarry-shropshire-lower-cornstone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89/vector.svg
+  png: https://images.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89/raster/679x1024.png
+  page: https://www.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89
+  attribution: Tree of Life App
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Acrotomaspis
+  matched: Kiaeraspididae
+  genus_level: false
+sources:
+- kind: original
+  text: E. Stensio. 1927. The Downtonian and Devonian vertebrates of Spitsbergen. I, Family Cephalaspidae. The Downtonian
+    and Devonian vertebrates of Spitsbergen 1:1-409
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kiaeraspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kiaeraspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary written from the harvested text and general knowledge of the group; check it against the cited
+    sources.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

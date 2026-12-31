@@ -1,0 +1,68 @@
+name: Tyriaspis
+rank: genus
+parent: tremataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Heintz 1967
+type_species: Tyriaspis whitei
+type_species_note: The only valid species.
+summary: Osteostracan with a long smooth shield of the late Silurian of Norway, with one species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 422.7
+  last_ma: 419.62
+  early_interval: Pridoli
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tyriaspis whitei
+  authority: Heintz 1967
+  first_ma: 422.7
+  last_ma: 419.62
+  interval: Pridoli
+  reference: original description
+formations:
+- formation: Sundvollen
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: sundvollen-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89/vector.svg
+  png: https://images.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89/raster/679x1024.png
+  page: https://www.phylopic.org/images/9ecdeb4c-b615-4464-a5c7-121aeef1fb89
+  attribution: Tree of Life App
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Acrotomaspis
+  matched: Thyestiida
+  genus_level: false
+sources:
+- kind: original
+  text: A. Heintz. 1967. A new tremataspidid from Ringerike, South Norway. Journal of the Linnean Society of London,
+    Zoology 47(311):55-68
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tyriaspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tyriaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,110 @@
+name: Canadapteraspis
+rank: genus
+parent: pteraspidiformes
+incertae_sedis: false
+placement_note: ''
+authority: Dineley and Loeffler 1976
+type_species: ''
+type_species_note: ''
+summary: Pteraspid jawless fish of the Early Devonian of Canada and Norway, with 5 species listed by PBDB.
+size:
+  length_m: null
+  note: No length given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Canadapteraspis alocostomata
+  authority: Dineley and Loeffler 1976
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Canadapteraspis formosa
+  authority: Thorsteinsson and Elliott 2022
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Canadapteraspis helostomata
+  authority: Dineley and Loeffler 1976
+  first_ma: 419.62
+  last_ma: 416.8
+  interval: Lochkovian
+  reference: ''
+- name: Canadapteraspis thymostomata
+  authority: Dineley and Loeffler 1976
+  first_ma: 419.62
+  last_ma: 416.8
+  interval: Lochkovian
+  reference: ''
+- name: Canadapteraspis uniformis
+  authority: Thorsteinsson and Elliott 2022
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Delorme
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Lochkovian–Early Lochkovian
+  occurrences: 2
+  ma: [416.8, 419.62]
+  id: delorme-canada
+- formation: Road River
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: road-river-canada
+- formation: Ben Nevis
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: ben-nevis-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/vector.svg
+  png: https://images.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590/raster/512x112.png
+  page: https://www.phylopic.org/images/d820e1c5-7326-4297-a5da-571882686590
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pteraspis stensioei
+  matched: Pteraspidiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Canadapteraspis (downloaded 2026-12-30).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Canadapteraspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - One-line summary composed from the PBDB record (group, age, countries); rewrite it from the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
