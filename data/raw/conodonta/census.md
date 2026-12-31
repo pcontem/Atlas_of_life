@@ -1,9 +1,9 @@
-## Atlas census: conodonta — Conodonta (2026-12-31)
+## Atlas census: conodonta — Conodonta (2026-12-30)
 
-**436 valid genera** (436 extinct, 0 living; 436 already have an entry), 0 doubtful, 51 rejected, 2 left to other volumes.
+**443 valid genera** (443 extinct, 0 living; 0 already have an entry), 0 doubtful, 44 rejected, 2 left to other volumes.
 
 - Sources: PBDB 476 valid + 1 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 117 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 322, Wikipedia 12, COL 0.
+- Valid through one source only: PBDB 326, Wikipedia 15, COL 0.
 - PBDB base: `Conodonta,Conodontophorida,Paraconodontida`; COL bases: Acanthodontidae, Acodontidae, Anchignathodontidae, Ansellidae, Bactrognathidae, Balognathidae, Belodellidae, Cavusgnathidae, Chirognathidae, Clavohamulidae, Coleodontidae, Cordylodontidae, Cornuodontidae, Cryptotaxidae, Cyrtoniodontidae, Dapsilodontidae, Distacodidae, Distomodontidae, Drepanoistodontidae, Elictognathidae, Ellisoniidae, Fryxellodontidae, Furnishinidae, Gladigondolellidae, Gondolellidae, Icriodontidae, Idiognathodontidae, Kockelellidae, Mestognathidae, Multioistodontidae, Oistodontidae, Oneotodontidae, Palmatolepidae, Palmatolepididae, Panderodontidae, Paracordylodontidae, Phragmodontidae, Plectodinidae, Polygnathidae, Polyplacognathidae, Prioniodinidae, Proconodontidae, Protopanderodontidae, Pterospathodontidae, Pygodontidae, Rhipidognathidae, Serratognathidae, Spathognathodontidae, Spathognathodontodae, Strachanognathidae, Sweetognathidae, Vjalovognathidae, Westergaardodinidae.
 - **GBIF has no backbone taxon named** Conodonta (give its families or orders as clades).
 - Wikipedia categories not found: Category:Conodont orders.
@@ -18,56 +18,49 @@
 
 | Genus | Why |
 |---|---|
-| *Acantholepis* | excluded.yaml: junior synonym |
-| *Acontiodus* | excluded.yaml: junior synonym |
-| *Anchignathodus* | excluded.yaml: junior synonym |
-| *Archaeognathus* | not_written.yaml: misspelling |
-| *Aspeluindia* | excluded.yaml: junior synonym |
-| *Aurilobodus* | excluded.yaml: junior synonym |
-| *Balognathus* | excluded.yaml: junior synonym |
-| *Belodus* | excluded.yaml: junior synonym |
-| *Cardiodella* | excluded.yaml: junior synonym |
-| *Carinella* | excluded.yaml: junior synonym |
-| *Cyrtoniodus* | excluded.yaml: junior synonym |
-| *Delotaxis* | excluded.yaml: junior synonym |
-| *Drepanodistacodus* | excluded.yaml: junior synonym |
-| *Fengzuella* | excluded.yaml: junior synonym |
-| *Gapparodus* | not_written.yaml: other volume |
-| *Glyptoconus* | excluded.yaml: junior synonym |
-| *Haddingodus* | excluded.yaml: junior synonym |
-| *Hadrognathus* | excluded.yaml: junior synonym |
-| *Hamulosodina* | excluded.yaml: junior synonym |
-| *Hindeodella* | excluded.yaml: junior synonym |
-| *Kamagnathus* | excluded.yaml: junior synonym |
-| *Kockelellamecdup* | not_written.yaml: misspelling |
-| *Lambdagnathus* | excluded.yaml: junior synonym |
-| *Latericriodus* | excluded.yaml: junior synonym |
-| *Ligonodina* | excluded.yaml: junior synonym |
-| *Loxognathus* | excluded.yaml: junior synonym |
-| *Magnilaterella* | excluded.yaml: junior synonym |
-| *Microcoelodus* | excluded.yaml: junior synonym |
-| *Mongolodus* | not_written.yaml: other volume |
-| *Neoprioniodus* | excluded.yaml: junior synonym |
-| *Neospathognathodus* | excluded.yaml: junior synonym |
+| *Acantholepis* | PBDB: replaced by Gobduntaulepis |
+| *Acontiodus* | PBDB: subjective synonym of Acodus |
+| *Anchignathodus* | PBDB: subjective synonym of Hindeodus |
+| *Aspeluindia* | PBDB: subjective synonym of Pseudolonchodina |
+| *Aurilobodus* | PBDB: subjective synonym of Juanognathus |
+| *Balognathus* | PBDB: subjective synonym of Amorphognathus |
+| *Belodus* | PBDB: replaced by Belodina |
+| *Cardiodella* | PBDB: subjective synonym of Curtognathus |
+| *Carinella* | PBDB: subjective synonym of Epigondolella |
+| *Cyrtoniodus* | PBDB: subjective synonym of Phragmodus |
+| *Delotaxis* | PBDB: subjective synonym of Oulodus |
+| *Drepanodistacodus* | PBDB: replaced by Acanthodistacodus |
+| *Fengzuella* | PBDB: subjective synonym of Tarimspira |
+| *Glyptoconus* | PBDB: replaced by Colaptoconus |
+| *Haddingodus* | PBDB: subjective synonym of Pygodus |
+| *Hadrognathus* | PBDB: subjective synonym of Distomodus |
+| *Hamulosodina* | PBDB: subjective synonym of Oulodus |
+| *Hindeodella* | PBDB: objective synonym of Ozarkodina |
+| *Kamagnathus* | PBDB: subjective synonym of Stepanovites |
+| *Lambdagnathus* | PBDB: subjective synonym of Kladognathus |
+| *Latericriodus* | PBDB: subjective synonym of Icriodus |
+| *Ligonodina* | PBDB: subjective synonym of Oulodus |
+| *Loxognathus* | PBDB: subjective synonym of Periodon |
+| *Magnilaterella* | PBDB: subjective synonym of Kladognathus |
+| *Microcoelodus* | PBDB: subjective synonym of Erismodus |
+| *Neoprioniodus* | PBDB: subjective synonym of Idioprioniodus |
+| *Neospathognathodus* | PBDB: subjective synonym of Aulacognathus |
 | *Nothognathella* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Ozarcodina* | not_written.yaml: misspelling |
-| *Paragnathodus* | excluded.yaml: junior synonym |
-| *Phakelodus* | not_written.yaml: other volume |
-| *Plectospathodus* | excluded.yaml: junior synonym |
+| *Paragnathodus* | PBDB: subjective synonym of Lochriea |
+| *Plectospathodus* | PBDB: objective synonym of Ozarkodina |
 | *Polygnathellus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Prioniodella* | excluded.yaml: junior synonym |
-| *Protohertzina* | not_written.yaml: other volume |
-| *Pseudogondolella* | excluded.yaml: junior synonym |
-| *Pteroconus* | excluded.yaml: junior synonym |
-| *Ptiloconus* | excluded.yaml: junior synonym |
+| *Prioniodella* | PBDB: subjective synonym of Prioniodina |
+| *Pseudogondolella* | PBDB: replaced by Chengyuania |
+| *Pteroconus* | PBDB: subjective synonym of Erismodus |
+| *Ptiloconus* | PBDB: subjective synonym of Erismodus |
 | *Roundya* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Solenodella* | excluded.yaml: junior synonym |
-| *Stenodontus* | excluded.yaml: junior synonym |
+| *Solenodella* | PBDB: subjective synonym of Elictognathus |
+| *Stenodontus* | PBDB: replaced by Diaphanodus |
 | *Stultodontus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Sweetina* | excluded.yaml: junior synonym |
-| *Vanwamelodus* | excluded.yaml: junior synonym |
+| *Sweetina* | PBDB: subjective synonym of Stepanovites |
+| *Vanwamelodus* | PBDB: replaced by Diaphanodus |
 | *Ventricodus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Youngquistina* | excluded.yaml: junior synonym |
+| *Youngquistina* | PBDB: subjective synonym of Archeognathus |
 | *Youngquistognathus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 
 ### Left to the volume that already has them
