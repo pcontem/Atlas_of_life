@@ -1,0 +1,316 @@
+name: Anomalocaris
+rank: genus
+parent: anomalocarididae
+incertae_sedis: false
+placement_note: ''
+authority: Whiteaves 1892
+type_species: Anomalocaris canadensis
+type_species_note: Filled from general knowledge, not yet checked against the original description.
+summary: The “abnormal shrimp”, a big-eyed Cambrian hunter whose limbs, mouth and body were once described as three
+  animals.
+size:
+  length_m: [0.34, 0.38]
+  note: A. canadensis about 34 to 38 cm without limbs and tail fan.
+spotlight:
+  oddity: 3
+  oddity_why: Spiny grasping limbs, ring mouth and swimming flaps.
+  size_rank: 2
+  size_rank_why: One of the largest hunters of the Cambrian.
+  override: ''
+age:
+  first_ma: 521
+  last_ma: 497
+  early_interval: Stage 3
+  late_interval: Miaolingian
+  pbdb_occurrences: 34
+  note: ''
+species:
+- name: Anomalocaris briggsi
+  authority: Nedin 1995
+  first_ma: 516
+  last_ma: 512.1
+  interval: Series 2
+  reference: ''
+- name: Anomalocaris canadensis
+  authority: Whiteaves 1892
+  first_ma: 509.7
+  last_ma: 497
+  interval: Series 2-Miaolingian–Miaolingian
+  reference: ''
+- name: Anomalocaris emmonsi
+  authority: Resser and Howell 1938
+  first_ma: 515.3
+  last_ma: 509.7
+  interval: Series 2
+  reference: ''
+- name: Anomalocaris lineata
+  authority: Resser and Howell 1938
+  first_ma: 515.3
+  last_ma: 509.7
+  interval: Series 2
+  reference: ''
+- name: Anomalocaris nathorsti
+  authority: Walcott 1911
+  first_ma: 509.7
+  last_ma: 497
+  interval: Series 2-Miaolingian–Miaolingian
+  reference: ''
+- name: Anomalocaris pennsylvanica
+  authority: Resser 1929
+  first_ma: 515.3
+  last_ma: 509.7
+  interval: Series 2
+  reference: ''
+formations:
+- formation: Kinzers
+  group: ''
+  members: [Lower]
+  country: United States
+  regions: [Pennsylvania]
+  interval: Dyeran
+  occurrences: 7
+  ma: [509.7, 515.3]
+  id: kinzers-united-states
+- formation: Burgess Shale
+  group: ''
+  members:
+  - Campsite Cliff Shale
+  - Emerald Lake Oncolite
+  - Raymond Quarry Shale
+  - Walcott Quarry Shale
+  country: Canada
+  regions: [Brithish Columbia, British Columbia]
+  interval: Delamaran–Middle Cambrian
+  occurrences: 6
+  ma: [497.0, 509.7]
+  id: burgess-shale-canada
+- formation: Pioche Shale
+  group: ''
+  members: [C-Shale, C-shale]
+  country: United States
+  regions: [Nevada]
+  interval: Dyeran–Delamaran
+  occurrences: 3
+  ma: [505.3, 515.3]
+  id: pioche-shale-united-states
+- formation: Yuanshan
+  group: ''
+  members: [Maotianshan Shale]
+  country: China
+  regions: [Yunnan]
+  interval: Atdabanian
+  occurrences: 3
+  ma: [516.0, 521.0]
+  id: yuanshan-china
+- formation: Parker Slate
+  group: ''
+  members: [Lower]
+  country: United States
+  regions: [Vermont]
+  interval: Dyeran
+  occurrences: 2
+  ma: [509.7, 515.3]
+  id: parker-slate-united-states
+- formation: Pioche
+  group: ''
+  members: [C-Shale, Comet Shale]
+  country: United States
+  regions: [Nevada]
+  interval: Dyeran–Delamaran
+  occurrences: 2
+  ma: [505.3, 515.3]
+  id: pioche-united-states
+- formation: Marsden Sandstone
+  group: ''
+  members: [Rouge Mudstone]
+  country: Australia
+  regions: [South Australia]
+  interval: Botomian
+  occurrences: 2
+  ma: [512.1, 516.0]
+  id: marsden-sandstone-australia
+- formation: Weeks
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Marjumian
+  occurrences: 2
+  ma: [497.0, 504.5]
+  id: weeks-united-states
+- formation: Stephen
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: St Davids
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: stephen-canada
+- formation: Marjum
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Marjumian
+  occurrences: 1
+  ma: [497.0, 504.5]
+  id: marjum-united-states
+- formation: Lower Wheeler Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Delamaran
+  occurrences: 1
+  ma: [505.3, 509.7]
+  id: lower-wheeler-shale-united-states
+- formation: Lead Bell Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Delamaran
+  occurrences: 1
+  ma: [505.3, 509.7]
+  id: lead-bell-shale-united-states
+- formation: Langston
+  group: ''
+  members: [Spence Shale]
+  country: United States
+  regions: [Utah]
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: langston-united-states
+- formation: Mount Cap
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Waucoban
+  occurrences: 1
+  ma: [506.5, 538.8]
+  id: mount-cap-canada
+- formation: Balang
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Duyunian
+  occurrences: 1
+  ma: [506.5, 514.5]
+  id: balang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: multiple
+  exceptional: ''
+biology: Its eyes had some 16,000 lenses. It probably chased soft prey in open water rather than crushing trilobites.
+images:
+- kind: life
+  file: 20191203 Anomalocaris canadensis.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20191203_Anomalocaris_canadensis.png/960px-20191203_Anomalocaris_canadensis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:20191203_Anomalocaris_canadensis.png
+  artist: Junnn11
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2019-12-04'
+  caption: Life restoration of Anomalocaris canadensis
+  width: 1800
+  height: 1000
+  review: unreviewed
+  local: img/gallery/Anomalocaris_001.webp
+- kind: life
+  file: Anomalocaris ecological.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Anomalocaris_ecological.png/960px-Anomalocaris_ecological.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Anomalocaris_ecological.png
+  artist: Qohelet12
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2023-07-18'
+  caption: Life restoration of Anomalocaris ecological
+  width: 4000
+  height: 2240
+  review: unreviewed
+  local: img/gallery/Anomalocaris_002.webp
+- kind: fossil
+  file: Anomalocaris canadensis (TMP 2023.003.0003), Royal Tyrrell Museum, Drumheller, Alberta, 2025-07-13.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Anomalocaris_canadensis_%28TMP_2023.003.0003%29%2C_Royal_Tyrrell_Museum%2C_Drumheller%2C_Alberta%2C_2025-07-13.jpg/960px-Anomalocaris_canadensis_%28TMP_2023.003.0003%29%2C_Royal_Tyrrell_Museum%2C_Drumheller%2C_Alberta%2C_2025-07-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_(TMP_2023.003.0003),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg
+  artist: Chris Woodrich
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2025-07-13'
+  caption: Fossil material or figure of Anomalocaris canadensis (Anomalocaris canadensis (TMP 2023.003.0003), Royal
+    Tyrrell Museum, Drumheller, Alberta, 2025-07-13)
+  width: 2820
+  height: 4010
+  review: unreviewed
+  local: img/gallery/Anomalocaris_003.webp
+- kind: fossil
+  file: 20190908 Radiodonta Anomalocaris Anterior.png
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a9/20190908_Radiodonta_Anomalocaris_Anterior.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:20190908_Radiodonta_Anomalocaris_Anterior.png
+  artist: Junnn11
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2019-09-08'
+  caption: Fossil material or figure of Anomalocaris (Radiodonta Anomalocaris Anterior)
+  width: 1500
+  height: 750
+  review: unreviewed
+  local: img/gallery/Anomalocaris_004.webp
+- kind: fossil
+  file: 20210516 Radiodonta head sclerites Anomalocaris canadensis.png
+  url: https://upload.wikimedia.org/wikipedia/commons/2/23/20210516_Radiodonta_head_sclerites_Anomalocaris_canadensis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:20210516_Radiodonta_head_sclerites_Anomalocaris_canadensis.png
+  artist: Junnn11
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2021-05-17'
+  caption: Fossil material or figure of Anomalocaris canadensis (Radiodonta head sclerites Anomalocaris canadensis)
+  width: 700
+  height: 500
+  review: unreviewed
+  local: img/gallery/Anomalocaris_005.webp
+silhouette:
+  src: https://images.phylopic.org/images/6c686748-bce6-4a1c-9704-aa181bb948cd/vector.svg
+  png: https://images.phylopic.org/images/6c686748-bce6-4a1c-9704-aa181bb948cd/raster/512x325.png
+  page: https://www.phylopic.org/images/6c686748-bce6-4a1c-9704-aa181bb948cd
+  attribution: Caleb M. Brown
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Anomalocaris canadensis
+  matched: Anomalocaris
+  genus_level: true
+  w: 512
+  h: 325
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Briggs D.E. 1979. ''''Anomalocaris'''', the largest known Cambrian arthropod. Palaeontology 22(3): 631–664.'
+- kind: literature
+  text: Liu, Cong; Pates, Stephen; Zhang, Mingjing; Wu, Yu; Ma, Jiaxin; Fu, Dongjing; Zhang, Xingliang 2026. 3D
+    morphology of the Cambrian bivalved arthropod Sunella informs about head segmentation, arthrodization, and arthropodization.
+    Communications Biology. doi:10.1038/s42003-026-09909-z
+- kind: literature
+  text: 'McCall, Christian 2023. A large pelagic lobopodian from the Cambrian Pioche Shale of Nevada. Journal of
+    Paleontology 97(5): 1009–1024. doi:10.1017/jpa.2023.63'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anomalocaris (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anomalocaris
+- kind: encyclopedia
+  text: Wikipedia contributors. “Anomalocaris”. English Wikipedia, revision 1393792992.
+  url: https://en.wikipedia.org/w/index.php?title=Anomalocaris&oldid=1393792992
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): authority; holotype; material.'
+  - Authority filled from general knowledge; check it against the original description.
+  - 'SIZE: the length is filled from general knowledge, not from the cited sources; check it.'
+  reviews: []

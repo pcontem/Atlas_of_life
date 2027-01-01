@@ -1770,3 +1770,13 @@ Sources: the Wikipedia revisions cited in the clade entries (with the classifica
 - Families with a single genus (Erieopteridae, Eurypteridae, Alkenopteridae, Hughmilleriidae, Ciurcopteridae and others) have no clade (M6): their genera stand in the next group. Xiphosurida holds Belinuridae and Limulina.
 - *Willwerathia* and *Maldybulakia* stand in Euarthropoda, *incertae sedis*; *Microdecemplex* in Myriapoda (a chilognathan millipede in a study of 2024, an arthropleuridean before).
 - Against PBDB: *Leiopterella* is a synonym of *Pagea* (Lamsdell 2025); *Marsupipterus* is a phyllocarid; *Elleria* a trilobite. The orders and families of Thylacocephala are not used.
+
+## 2027-01-01 — Ediacaran and Cambrian animals
+Sources: the Wikipedia revisions cited in the clade entries, with the studies they cite, and PBDB.
+- The volume hangs from several nodes (`attach_to`), because its groups are not one branch. In Metazoa: Rangeomorpha, Erniettomorpha, Arboreomorpha, Proarticulata, Trilobozoa, Cloudinidae, Chancelloriidae. **Petalonamae** is not used, because its unity is disputed.
+- The node **Cambrian lobopodians** leaves the backbone: it is a series of branches. Luolishaniidae and Hallucigeniidae hang from Panarthropoda; the other genera stand there, *incertae sedis*. *Kerygmachela*, *Pambdelurion*, *Megadictyon* and *Jianshanopodia*, nearer to the arthropods, stand in Arthropoda in the wide sense. **Dinocaridida** is not used for the same reason.
+- **Radiodonta**, **Opabiniidae**, Isoxyida and Fuxianhuiida hang from Arthropoda in the wide sense; Megacheira and Marrellomorpha from Euarthropoda; Hymenocarina from Mandibulata.
+- *Chuandianella* leaves Hymenocarina (study of 2022). *Mollisonia*, *Sanctacaris*, *Habelia*, *Utahcaris* and *Wisangocaris* stand in Chelicerata.
+- **Vetulicolia** and **Cambroernida** hang from Deuterostomia. Most studies put the first on the stem of the chordates and the second near echinoderms and hemichordates. *Yunnanozoon* stands beside them.
+- *Dinomischus*, *Daihua*, *Xianguangia* and *Siphusauctum* stand in Ctenophora, *incertae sedis*. *Nectocaris*, *Nektognathus* and *Nectocotis* stand in Bilateria: the 2025 study points to the arrow worms, a group the tree does not have yet.
+- **Halwaxiida** is not used (most analyses do not recover it): Halkieriidae, *Wiwaxia* and *Orthrozanclus* stand in Spiralia.

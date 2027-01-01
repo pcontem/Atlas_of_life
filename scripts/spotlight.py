@@ -106,7 +106,8 @@ def scores(genera, tree, cfg=None, fame=None):
         O = (sp.get("oddity") or 0) / 3
         U = (ws["distinct"] * D[n] + ws["size"] * R + ws["oddity"] * O) / sum(ws.values())
         I = 1.0 if sp.get("override") == "boost" else 1 - (1 - F) * (1 - U)
-        w = (cfg["floor"] + I * I) * gsize[grp[n]] ** -cfg["damping"]
+        star = 1 + cfg.get("star", 0) * F ** cfg.get("star_power", 30)  # only the best-known few per cent
+        w = (cfg["floor"] + I * I) * star * max(gsize[grp[n]], cfg.get("min_group", 1)) ** -cfg["damping"]
         raw[n] = dict(w=w, F=round(F, 3), U=round(U, 3), I=round(I, 3), D=round(D[n], 3), R=round(R, 3), O=round(O, 3))
     top = max((r["w"] for r in raw.values()), default=1)
     for n, r in raw.items():

@@ -45,4 +45,8 @@ assert rec["Famous"]["sp"] > rec["Plain"]["sp"] and rec["Odd"]["sp"] > rec["Plai
 assert rec["P0"]["sp"] < rec["Plain"]["sp"], (rec["P0"], rec["Plain"])   # crowded group and crowded clade
 assert max(r["sp"] for r in rec.values()) == 1000 and min(r["sp"] for r in rec.values()) >= 1
 assert set(groups) == {"big", "small"}
+# a tiny group gets no more than a group of min_group genera, and the star factor lifts only the best known
+r2, _ = spotlight.scores(gen, tree, dict(cfg, min_group=30, star=6, star_power=30), fame={"Famous": {"views60": 10 ** 6, "sitelinks": 100}})
+ratio = lambda r: r["Famous"]["sp"] / r["Odd"]["sp"]
+assert r2["P0"]["sp"] / r2["Plain"]["sp"] > rec["P0"]["sp"] / rec["Plain"]["sp"] and ratio(r2) > 3 * ratio(rec)
 print("test_fame: ok")

@@ -1,0 +1,109 @@
+name: Funisia
+rank: genus
+parent: metazoa
+incertae_sedis: true
+placement_note: The organism has not been placed in any living or extinct group on which recent studies agree.
+authority: Droser and Gehling 2008
+type_species: Funisia dorothea
+type_species_note: The only valid species.
+summary: A rope-like Ediacaran organism that grew in dense stands, perhaps the oldest evidence of sexual reproduction.
+size:
+  length_m: [0.1, 0.3]
+  note: Up to about 30 cm.
+spotlight:
+  oddity: 1
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 635
+  last_ma: 538.8
+  early_interval: Ediacaran
+  late_interval: ''
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Funisia dorothea
+  authority: Droser and Gehling 2008
+  first_ma: 635
+  last_ma: 538.8
+  interval: Ediacaran
+  reference: original description
+formations:
+- formation: Rawnsley Quartzite
+  group: Wilpena
+  members: [Ediacara]
+  country: Australia
+  regions: [South Australia]
+  interval: Ediacaran
+  occurrences: 10
+  ma: [538.8, 635.0]
+  id: rawnsley-quartzite-australia
+- formation: Blueflower
+  group: ''
+  members: [Lower]
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Ediacaran
+  occurrences: 1
+  ma: [538.8, 635.0]
+  id: blueflower-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Stands of equal-sized individuals suggest spatfalls, as in animals that release their young together.
+images:
+- kind: life
+  file: Funisia Reconstruction.png
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Funisia_Reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Funisia_Reconstruction.png
+  artist: DevonHalDraedle
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2025-06-15'
+  caption: Life restoration of Funisia
+  width: 501
+  height: 1075
+  review: unreviewed
+  local: img/gallery/Funisia_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/13ae2ca8-9355-4e17-99ee-8c958eb3f778/vector.svg
+  png: https://images.phylopic.org/images/13ae2ca8-9355-4e17-99ee-8c958eb3f778/raster/533x1536.png
+  page: https://www.phylopic.org/images/13ae2ca8-9355-4e17-99ee-8c958eb3f778
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Funisia dorothea
+  matched: Funisia
+  genus_level: true
+  w: 208
+  h: 600
+sources:
+- kind: original
+  text: 'Mary L. Droser 2008. Synchronous Aggregate Growth in an Abundant New Ediacaran Tubular Organism. Science
+    319(5870): 1660–1662. doi:10.1126/science.1152595'
+- kind: literature
+  text: 'Surprenant, Rachel L.; Droser, Mary L. 2025. A growth model for the highly abundant Ediacaran tubular organism
+    Funisia dorothea. Journal of Paleontology: 1–13. doi:10.1017/jpa.2025.10095'
+- kind: literature
+  text: Evans, Scott D.; Sperling, Erik A.; Lau, Kimberly V.; Strauss, Justin V. 2026. Discovery of White Sea assemblage
+    fossils from Laurentia. Science Advances 12(21). doi:10.1126/sciadv.aed9916
+- kind: literature
+  text: 'Luzhnaya, E. A. 2025. New Vendian Metazoa with Colonial Organization. Paleontological Journal 59(2): 113–118.
+    doi:10.1134/S0031030125600027'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Funisia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Funisia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Funisia”. English Wikipedia, revision 1385823505.
+  url: https://en.wikipedia.org/w/index.php?title=Funisia&oldid=1385823505
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

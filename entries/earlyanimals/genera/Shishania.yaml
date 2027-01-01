@@ -1,0 +1,79 @@
+name: Shishania
+rank: genus
+parent: metazoa
+incertae_sedis: true
+placement_note: Described in 2024 as a stem mollusc; a study of 2025 reinterprets the fossils as chancelloriids.
+authority: Zhang et al. 2024
+type_species: Shishania aculeata
+type_species_note: The only valid species.
+summary: An early Cambrian spiny fossil of China, described as an early mollusc and then reread as a chancelloriid.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 514.5
+  last_ma: 506.5
+  early_interval: Stage 4
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Shishania aculeata
+  authority: Zhang et al. 2024
+  first_ma: 514.5
+  last_ma: 506.5
+  interval: Stage 4
+  reference: original description
+formations:
+- formation: Wulongqing
+  group: ''
+  members: [lower]
+  country: China
+  regions: [Yunnan]
+  interval: Stage 4
+  occurrences: 1
+  ma: [506.5, 514.5]
+  id: wulongqing-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a57ae911-a8c9-4c75-b5b1-1e4b3be6409b/vector.svg
+  png: https://images.phylopic.org/images/a57ae911-a8c9-4c75-b5b1-1e4b3be6409b/raster/619x1024.png
+  page: https://www.phylopic.org/images/a57ae911-a8c9-4c75-b5b1-1e4b3be6409b
+  attribution: Domenic Pennetta
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Allonnia
+  matched: Chancelloriida
+  genus_level: false
+sources:
+- kind: original
+  text: 'Zhang, Guangxu; Parry, Luke A.; Vinther, Jakob; Ma, Xiaoya 2024. A Cambrian spiny stem mollusk and the
+    deep homology of lophotrochozoan scleritomes. Science 385(6708): 528–532. doi:10.1126/science.ado0059'
+- kind: literature
+  text: 'Yang, Jie; Li, Wei; Chen, Ai-lin; Du, Kun-sheng; Peng, Xiao; Wang, Yu; Zhang, Xi-guang; Smith, Martin R.
+    2025. Shishania is a chancelloriid and not a Cambrian mollusk. Science 388(6747): 662–664. doi:10.1126/science.adv4635'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Shishania (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Shishania
+- kind: encyclopedia
+  text: Wikipedia contributors. “Shishania”. English Wikipedia, revision 1368648360.
+  url: https://en.wikipedia.org/w/index.php?title=Shishania&oldid=1368648360
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

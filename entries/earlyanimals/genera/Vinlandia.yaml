@@ -1,0 +1,100 @@
+name: Vinlandia
+rank: genus
+parent: charniidae
+incertae_sedis: false
+placement_note: ''
+authority: Brasier et al. 2012
+type_species: Vinlandia antecedens
+type_species_note: The only valid species.
+summary: An Ediacaran frond of Newfoundland formerly placed in Charnia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 635
+  last_ma: 538.8
+  early_interval: Ediacaran
+  late_interval: ''
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Vinlandia antecedens
+  authority: (Laflamme et al. 2007)
+  first_ma: 635
+  last_ma: 538.8
+  interval: Ediacaran
+  reference: original description
+formations:
+- formation: Fermeuse
+  group: St John's
+  members: []
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Ediacaran
+  occurrences: 7
+  ma: [538.8, 635.0]
+  id: fermeuse-canada
+- formation: Mistaken Point
+  group: Conception
+  members: [Goodland Point, Murphy's Cove]
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Ediacaran
+  occurrences: 6
+  ma: [538.8, 635.0]
+  id: mistaken-point-canada
+- formation: Drook
+  group: Conception
+  members: []
+  country: Canada
+  regions: [Newfoundland and Labrador, Nova Scotia]
+  interval: Ediacaran
+  occurrences: 2
+  ma: [538.8, 635.0]
+  id: drook-canada
+- formation: Trepassey
+  group: St John's
+  members: [Catalina]
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Ediacaran
+  occurrences: 1
+  ma: [538.8, 635.0]
+  id: trepassey-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/33af6519-d0d8-4e57-9f99-ad3132307c67/vector.svg
+  png: https://images.phylopic.org/images/33af6519-d0d8-4e57-9f99-ad3132307c67/raster/963x1024.png
+  page: https://www.phylopic.org/images/33af6519-d0d8-4e57-9f99-ad3132307c67
+  attribution: Oleg Kuznetsov (original painting)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Fractofusus misrai
+  matched: Rangeomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: M. D. Brasier, A. D. Antcliffe, and A. G. Liu. 2012. The architecture of Ediacaran fronds. Palaeontology
+    55(5):1105-1124
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vinlandia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vinlandia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
