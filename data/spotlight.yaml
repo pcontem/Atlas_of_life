@@ -1,5 +1,5 @@
 # Genus spotlight of the Index: how often each genus is drawn (owner, 2026-12-09; scripts/spotlight.py, CLAUDE.md §6).
-# interest I = 1 - (1 - fame) * (1 - singularity); weight = (floor + I^2) * (genera of its group in the pool)^-damping
+# interest I = 1 - (1 - fame) * (1 - singularity); weight = (floor + I^2) * star factor * max(genera of its group in the pool, min_group)^-damping
 # fame        = views * percentile(log Wikipedia page views, 60 days) + sitelinks * percentile(language editions)
 #               (data/raw/fame/fame.json, .github/workflows/fame.yml)
 # singularity = distinct * percentile(phylogenetic distinctiveness in the atlas tree)
@@ -7,7 +7,11 @@
 fame: {views: 0.6, sitelinks: 0.4}
 singularity: {distinct: 0.35, size: 0.15, oddity: 0.5}
 floor: 0.05
+# the best-known genera: weight * (1 + star * fame^star_power); with 30 only about the top 3 % of the pool gains (owner, 2027-01-01)
+star: 6
+star_power: 30
 damping: 0.5
+min_group: 150        # a smaller group is damped as if it had this many genera (two conodonts are not the stars of the atlas)
 ed_levels: 8          # ancestor clades counted for distinctiveness
 caps: {clade: 2, group: 5}   # at most this many cards per parent clade / spotlight group (site/js/index-search.js)
 # volume -> spotlight group (a volume not listed is a group of its own)
@@ -41,3 +45,64 @@ groups:
   ichthyosauromorpha: Marine reptiles
   sauropsida: Early reptiles
   synapsida: Synapsids
+  teleostei1: Ray-finned fishes
+  teleostei2: Ray-finned fishes
+  teleostei3: Ray-finned fishes
+  teleostei4: Ray-finned fishes
+  teleostei5: Ray-finned fishes
+  teleostei6: Ray-finned fishes
+  teleostei7: Ray-finned fishes
+  teleostei8: Ray-finned fishes
+  teleostei9: Ray-finned fishes
+  teleostei10: Ray-finned fishes
+  teleostei11: Ray-finned fishes
+  teleostei12: Ray-finned fishes
+  teleostei13: Ray-finned fishes
+  teleostei14: Ray-finned fishes
+  teleostei15: Ray-finned fishes
+  teleostei16: Ray-finned fishes
+  actinopterygii1: Ray-finned fishes
+  actinopterygii2: Ray-finned fishes
+  chondrichthyes1: Sharks and relatives
+  chondrichthyes2: Sharks and relatives
+  chondrichthyes3: Sharks and relatives
+  lepidosauria1: Lizards and snakes
+  lepidosauria2: Lizards and snakes
+  lepidosauria3: Lizards and snakes
+  lepidosauria4: Lizards and snakes
+  lepidosauria5: Lizards and snakes
+  lepidosauria6: Lizards and snakes
+  lepidosauria7: Lizards and snakes
+  agnatha: Jawless vertebrates
+  conodonta: Jawless vertebrates
+  placodermi: Placoderms
+  sarcopterygii: Early tetrapods and lobe-finned fishes
+  tetrapoda1: Early tetrapods and lobe-finned fishes
+  lissamphibia1: Amphibians
+  neobatrachia1: Amphibians
+  neobatrachia2: Amphibians
+  synapsida2: Synapsids
+  mammalia1: Early mammals
+  eutheria1: Early mammals
+  metatheria1: Marsupials and relatives
+  metatheria2: Marsupials and relatives
+  rodentia1: Rodents and rabbits
+  rodentia2: Rodents and rabbits
+  rodentia3: Rodents and rabbits
+  rodentia4: Rodents and rabbits
+  rodentia5: Rodents and rabbits
+  glires1: Rodents and rabbits
+  artiodactyla: Hoofed mammals
+  perissodactyla: Hoofed mammals
+  sanu: Hoofed mammals
+  placentalia1: Hoofed mammals
+  cetacea: Whales
+  carnivora: Carnivorans and relatives
+  ferae2: Carnivorans and relatives
+  euarchonta: Primates and relatives
+  chiroptera: Bats
+  eulipotyphla: 'Shrews, moles and hedgehogs'
+  afrotheria: Afrotherians
+  xenarthra: 'Sloths, armadillos and anteaters'
+  earlyanimals: Ediacaran and Cambrian animals
+  eurypterida: Sea scorpions and relatives

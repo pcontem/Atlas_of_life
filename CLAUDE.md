@@ -608,7 +608,8 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   **Weighted draw** (owner, 2026-12-09): famous and unusual genera come up more often, and no group fills the column because
   it is large (passerines). `scripts/spotlight.py` (run by `build.py`, settings in `data/spotlight.yaml`) gives every genus
   that can be shown a weight `sp` (1–1000) and a spotlight group `sg`: interest = 1 − (1 − fame)(1 − singularity), weight =
-  (0.05 + interest²) × (genera of its group)^−0.5. Fame = percentiles of English Wikipedia page views and language editions
+  (0.05 + interest²) × (1 + 6 × fame³⁰) × max(genera of its group, 150)^−0.5 (owner, 2027-01-01: the best-known genera come first, and a
+  group with a handful of pictures no longer tops the draw; the volumes of one group of animals share a spotlight group). Fame = percentiles of English Wikipedia page views and language editions
   (`data/raw/fame/fame.json`, `fame.yml`); singularity = phylogenetic distinctiveness in the atlas tree + `size_rank` +
   `oddity` of the entry's `spotlight` block. The site draws by weighted sampling with at most 2 cards per parent clade and 5
   per group (relaxed when the filters leave too few). `python3 scripts/spotlight.py` shows the share of each group.
