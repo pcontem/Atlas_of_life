@@ -4,8 +4,8 @@ parent: metazoa
 incertae_sedis: true
 placement_note: The organism has not been placed in any living or extinct group on which recent studies agree.
 authority: Droser et al. 2020
-type_species: ''
-type_species_note: ''
+type_species: Attenborites janeae
+type_species_note: The only species named in the cited Wikipedia revision.
 summary: A wrinkled oval Ediacaran animal of Australia, named after David Attenborough.
 size:
   length_m: [0.0045, 0.024]
@@ -23,7 +23,13 @@ age:
   late_interval: ''
   pbdb_occurrences: 0
   note: Age from Wikipedia taxobox fossil range "late [[Ediacaran]] ~{{fossil range|555|551}}", revision 1391476340.
-species: []
+species:
+- name: Attenborites janeae
+  authority: Droser et al. 2020
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
 formations: []
 fossil_material:
   holotype: ''
@@ -66,6 +72,5 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; species list; geological formation; holotype; material;
-    completeness.'
+  - 'PENDING (not given by the harvested sources): geological formation; holotype; material; completeness.'
   reviews: []

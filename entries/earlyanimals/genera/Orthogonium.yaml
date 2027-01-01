@@ -4,8 +4,8 @@ parent: metazoa
 incertae_sedis: true
 placement_note: The organism has not been placed in any living or extinct group on which recent studies agree.
 authority: Gürich 1930
-type_species: ''
-type_species_note: ''
+type_species: Orthogonium parallelum
+type_species_note: The only species named in the cited Wikipedia revision.
 summary: An Ediacaran fossil of Namibia of disputed nature, described in 1930.
 size:
   length_m: null
@@ -23,7 +23,13 @@ age:
   late_interval: ''
   pbdb_occurrences: 1
   note: ''
-species: []
+species:
+- name: Orthogonium parallelum
+  authority: Gürich 1930
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
 formations:
 - formation: Dabis
   group: ''
@@ -74,5 +80,5 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []
