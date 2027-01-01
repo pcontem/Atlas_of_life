@@ -1766,7 +1766,7 @@ Sources: the Wikipedia revisions cited in the clade entries (with Sweet and Dono
 ## 2027-01-01 — Eurypterida and relatives
 Sources: the Wikipedia revisions cited in the clade entries (with the classification of Lamsdell 2025 for eurypterids and Lamsdell 2020 for horseshoe crabs) and PBDB.
 - The nodes **Eurypterida**, **Xiphosura** and **Arthropleuridea** are now clades of the volume. Chasmataspidida, Bunodidae and Pseudoniscidae join them in Chelicerata; **Euthycarcinoidea** hangs from Mandibulata (stem of Myriapoda in Edgecombe and colleagues 2020, stem of Mandibulata in others) and **Thylacocephala** from Pancrustacea.
-- **Synziphosurina** is a grade: *Weinbergina*, *Venustulus*, *Camanchia*, *Legrandella*, *Anderella*, *Bembicosoma*, *Pasternakevia*, *Smotrychaspis* and *Bunaia* stand directly in Chelicerata, *incertae sedis*.
+- **Synziphosurina** is a grade: *Weinbergina*, *Venustulus*, *Camanchia*, *Legrandella*, *Anderella*, *Bembicosoma*, *Pasternakevia*, *Smotrychaspis*, *Bunaia*, *Offacolus*, *Dibasterium* and *Setapedites* stand directly in Chelicerata, *incertae sedis*.
 - Families with a single genus (Erieopteridae, Eurypteridae, Alkenopteridae, Hughmilleriidae, Ciurcopteridae and others) have no clade (M6): their genera stand in the next group. Xiphosurida holds Belinuridae and Limulina.
 - *Willwerathia* and *Maldybulakia* stand in Euarthropoda, *incertae sedis*; *Microdecemplex* in Myriapoda (a chilognathan millipede in a study of 2024, an arthropleuridean before).
 - Against PBDB: *Leiopterella* is a synonym of *Pagea* (Lamsdell 2025); *Marsupipterus* is a phyllocarid; *Elleria* a trilobite. The orders and families of Thylacocephala are not used.

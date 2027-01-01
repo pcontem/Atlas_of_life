@@ -12,7 +12,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | Order | Volume | Valid genera | Census branch |
 |--:|---|--:|---|
 | 1 | Ediacaran animals and Cambrian oddities (lobopodians, radiodonts, opabiniids, vetulicolians, halkieriids…) | 59 Ediacaran; Cambrian to be read | `data/ediacaran`, `data/cambrian1` |
-| 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | written 2027-01-01 (230) | `data/eurypterida` |
+| 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | written 2027-01-01 (233) | `data/eurypterida` |
 | 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, blastoids…) | about 385 | `data/echinodermata1` |
 | 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | about 290 of 3,489 | `data/trilobita` |
 | 5 | Graptolites | 343 | `data/graptolithina` |
@@ -27,7 +27,7 @@ Open:
 
 # Eurypterida and relatives (2027-01-01)
 
-Done: atlas.yml run 151, 41 clade entries, 230 genus drafts, 34 excluded names. Summaries of about 150 genera written by hand from the harvested Wikipedia text, PBDB and general knowledge of the group; the others are composed from the PBDB record. Placement in docs/TREE_REVIEW.md.
+Done: atlas.yml runs 151 and 153, 41 clade entries, 233 genus drafts, 34 excluded names. Summaries of about 150 genera written by hand from the harvested Wikipedia text, PBDB and general knowledge of the group; the others are composed from the PBDB record. Placement in docs/TREE_REVIEW.md.
 
 Open:
 - **Dolichopterus** is the sea scorpion Hall 1859; the Oligocene bird of the same name (Milne-Edwards 1867, a junior homonym without a replacement name in our sources) lost its entry in Aves I. For the owner: agree?
