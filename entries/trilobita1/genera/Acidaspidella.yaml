@@ -1,0 +1,65 @@
+name: Acidaspidella
+rank: genus
+parent: lichakephalidae
+incertae_sedis: false
+placement_note: ''
+authority: Pokrovskaya 1963
+type_species: Acidaspidella limata
+type_species_note: The only valid species.
+summary: An early lichid relative of the late Cambrian, found in the Kulyumbe Formation of Russia, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 497
+  last_ma: 486.85
+  early_interval: Paibian
+  late_interval: Furongian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Acidaspidella limata
+  authority: Rozova 1963
+  first_ma: 497
+  last_ma: 486.85
+  interval: Paibian–Furongian
+  reference: original description
+formations:
+- formation: Kulyumbe
+  group: ''
+  members: [Nganasany, Tavgi]
+  country: Russia
+  regions: [Krasnoyar]
+  interval: Nganasanian–Tavgian
+  occurrences: 4
+  ma: [486.85, 497.0]
+  id: kulyumbe-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Acidaspidella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acidaspidella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

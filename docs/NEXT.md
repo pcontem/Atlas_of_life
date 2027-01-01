@@ -25,7 +25,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 1 | Ediacaran animals and Cambrian oddities (lobopodians, radiodonts, opabiniids, vetulicolians, halkieriids…) | written 2027-01-01 (350) | `data/ediacaran`, `data/cambrian1` |
 | 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | written 2027-01-01 (233) | `data/eurypterida` |
 | 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, blastoids…) | about 385 | `data/echinodermata1` |
-| 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | about 290 of 3,489 | `data/trilobita` |
+| 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | written 2027-01-01 (293) | `data/trilobita` |
 | 5 | Graptolites | 343 | `data/graptolithina` |
 | 6 | Archaeocyaths | 326 | `data/archaeocyatha` |
 
@@ -34,6 +34,19 @@ Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous ins
 Open:
 - The echinoderm census counts four living corals (*Stylophora*, *Madracis*, *Pocillopora*, *Seriatopora*) because the echinoderm class Stylophora shares its name with a coral: leave them out.
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Trilobites I — Lichida, Odontopleurida, Harpetida, Trinucleida (2027-01-01)
+
+Done: atlas.yml runs 155 and 157, 23 clade entries, 293 genus drafts, 72 excluded names. One-line summaries of about 100 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
+Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `trilobita1`. The other orders of trilobites follow as a selection (CLAUDE.md §4.11).
+
+Open:
+- **Genera known only as names**: about 40 genera have no age and no locality in PBDB (*Clustinia*, *Colossaspis*, *Gaspelichas*, *Craspedarges*...): look for the publications.
+- **Globoharpes** is a synonym of *Eskoharpes* in PBDB and kept with doubt by Wikipedia; it has an entry. *Dipyrogotes* is left out as a misspelling of *Dipyrgotes*.
+- **Orphanaspis** was named from Bohemian material, but its PBDB occurrences are Canadian.
+- **Uralichas** needs a published length; it is often called one of the largest trilobites.
+- **Hibbertia** and **Ceratocephala** share their names with living plants; the plant articles and pictures were taken out.
+- **Images**: 196 pictures were looked at on contact sheets (statues of Hercules and Lichas, Greek jugs called oinochoe, plants, a fake *Acanthopyge* from Morocco and pre-1950 restorations taken out). Many life restorations are by one artist and need the check of rule I4.
 
 # Eurypterida and relatives (2027-01-01)
 

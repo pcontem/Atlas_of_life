@@ -7,14 +7,29 @@ regions: [Praha]
 location:
   lat: 50.017
   lng: 14.317
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
-  last_ma: 410.62
+  last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [slope, shallow subtidal indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['157332', '189753', '189754', '189755', '189756', '189757', '189764']
+environment: [slope, shallow subtidal indet., marine indet., carbonate indet.]
+lithology: ['"limestone"', wackestone]
+pbdb_collections:
+- '78276'
+- '78280'
+- '78281'
+- '78283'
+- '102195'
+- '157332'
+- '165729'
+- '189753'
+- '189754'
+- '189755'
+- '189756'
+- '189757'
+- '189764'
+- '229099'
+- '235199'
 includes: []
 summary: ''
 paleoenvironment: ''

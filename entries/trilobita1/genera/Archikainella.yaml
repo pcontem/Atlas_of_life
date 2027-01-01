@@ -1,0 +1,65 @@
+name: Archikainella
+rank: genus
+parent: lichakephalidae
+incertae_sedis: false
+placement_note: ''
+authority: Liu 1982
+type_species: Archikainella vomerinus
+type_species_note: The only valid species.
+summary: An early lichid relative of the late Cambrian, found in the Sandu Formation of China, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 495.2
+  last_ma: 486.85
+  early_interval: Furongian
+  late_interval: Stage 10
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Archikainella vomerinus
+  authority: Liu 1982
+  first_ma: 494.2
+  last_ma: 491
+  interval: Jiangshanian
+  reference: original description
+formations:
+- formation: Sandu
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Jiangshanian
+  occurrences: 1
+  ma: [491.0, 494.2]
+  id: sandu-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: X.-J. Zhu, S.-C. Peng, T. V. Pegel, and J.-X. Zuo. 2021. Revision of the late Cambrian trilobite genus Archikainella.
+    Alcheringa 45(1):56-60
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Archikainella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archikainella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

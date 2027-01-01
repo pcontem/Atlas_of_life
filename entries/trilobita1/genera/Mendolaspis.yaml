@@ -1,0 +1,126 @@
+name: Mendolaspis
+rank: genus
+parent: raphiophorinae
+incertae_sedis: false
+placement_note: ''
+authority: Rusconi 1951
+type_species: Mendolaspis salagastensis
+type_species_note: Wikipedia taxobox, revision 1020420585.
+summary: A blind raphiophorid trilobite of the Early and Middle Ordovician, found in Argentina, China and Norway,
+  with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 458.2
+  early_interval: Floian
+  late_interval: Darriwilian
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Mendolaspis doidyx
+  authority: Fortey 1975
+  first_ma: 475.6
+  last_ma: 471.3
+  interval: Floian
+  reference: ''
+- name: Mendolaspis paradoidyx
+  authority: Zhang 1981
+  first_ma: 468
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: ''
+- name: Mendolaspis salagastensis
+  authority: Rusconi 1951
+  first_ma: 471.3
+  last_ma: 458.2
+  interval: Middle Ordovician–Darriwilian
+  reference: original description
+formations:
+- formation: Saergan
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Llanvirn
+  occurrences: 6
+  ma: [458.2, 468.0]
+  id: saergan-china
+- formation: San Juan
+  group: ''
+  members: []
+  country: Argentina
+  regions: [San Juan]
+  interval: Arenig–Darriwilian
+  occurrences: 3
+  ma: [458.2, 477.1]
+  id: san-juan-argentina
+- formation: Los Azules
+  group: ''
+  members: [Lower]
+  country: Argentina
+  regions: [Mendoza, San Juan]
+  interval: Middle Ordovician–Darriwilian
+  occurrences: 3
+  ma: [458.2, 471.3]
+  id: los-azules-argentina
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [San Juan]
+  interval: Early Llanvirn–Llanvirn
+  occurrences: 2
+  ma: [458.2, 468.0]
+  id: unnamed-sj-15-agua-de-la-paloma-argentina
+- formation: Valhallfonna
+  group: ''
+  members: [Olenidsletta]
+  country: Norway
+  regions: [Spitsbergen]
+  interval: Billingen
+  occurrences: 1
+  ma: [471.3, 475.6]
+  id: valhallfonna-norway
+- formation: Las Aguaditas
+  group: ''
+  members: [Punta Algarrobo]
+  country: Argentina
+  regions: []
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: las-aguaditas-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mendolaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mendolaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mendolaspis”. English Wikipedia, revision 1020420585.
+  url: https://en.wikipedia.org/w/index.php?title=Mendolaspis&oldid=1020420585
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,65 @@
+name: Eotrinucleus
+rank: genus
+parent: harpetidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhou and Zhang 1978
+type_species: Eotrinucleus antiquus
+type_species_note: The only valid species.
+summary: A harpetid trilobite of the late Cambrian, found in the Shenjiawan Formation of China, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 491
+  last_ma: 486.85
+  early_interval: Stage 10
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eotrinucleus antiquus
+  authority: Peng 1992
+  first_ma: 491
+  last_ma: 486.85
+  interval: Stage 10
+  reference: original description
+formations:
+- formation: Shenjiawan
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Niuchehean
+  occurrences: 1
+  ma: [486.85, 491.0]
+  id: shenjiawan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eotrinucleus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eotrinucleus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

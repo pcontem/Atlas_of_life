@@ -3,19 +3,20 @@ name: Varbola
 rank: formation
 group: ''
 country: Estonia
-regions: []
+regions: [Rapla]
 location:
   lat: 58.661
   lng: 25.975
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 440.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['203598', '203599']
-includes: []
+environment: [carbonate indet., marine indet.]
+lithology: ['"limestone"', not reported]
+pbdb_collections: ['175516', '203598', '203599']
+includes:
+- PBDB collection “Varbola well” has no formation but is a locality of the Varbola.
 summary: ''
 paleoenvironment: ''
 sources:

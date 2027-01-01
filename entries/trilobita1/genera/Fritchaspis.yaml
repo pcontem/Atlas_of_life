@@ -1,0 +1,116 @@
+name: Fritchaspis
+rank: genus
+parent: harpetidae
+incertae_sedis: false
+placement_note: ''
+authority: Vanek 1963
+type_species: ''
+type_species_note: ''
+summary: A harpetid trilobite of the Early and Middle Devonian, found in the Czech Republic, Australia and Germany,
+  with 4 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 419.62
+  last_ma: 387.95
+  early_interval: Early Devonian
+  late_interval: Eifelian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Fritchaspis edgecombei
+  authority: Johnson 2024
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Fritchaspis montagnei
+  authority: (Hawle and Corda 1847)
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+- name: Fritchaspis perneri
+  authority: (Prantl and Pribyl 1954)
+  first_ma: 419.62
+  last_ma: 387.95
+  interval: Early Devonian–Eifelian
+  reference: ''
+- name: Fritchaspis wendti
+  authority: (Feist and Belka 2018)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: [Acanthopyge Limestone, Suchomasty Limestone, Trebotov Limestone]
+  country: Czech Republic
+  regions: [Barrandia]
+  interval: Devonian–Eifelian
+  occurrences: 4
+  ma: [387.95, 419.62]
+  id:
+  - unnamed-acanthopyge-phaetonellus-assemblage-of-the-eifelian-assem-16-czech-republic
+  - unnamed-dalejan-czech-republic
+- formation: Jesse Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Zlichovian–Daleje
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: jesse-limestone-australia
+- formation: Chotec
+  group: ''
+  members: [Acanthopyge Limestone]
+  country: Czech Republic
+  regions: [Barrandia]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: chotec-czech-republic
+- formation: Bicken-Ense
+  group: ''
+  members: [Greifenstein]
+  country: Germany
+  regions: [Hessen]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: bicken-ense-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Fritchaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fritchaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lioharpes”. English Wikipedia, revision 1392255449.
+  url: https://en.wikipedia.org/w/index.php?title=Lioharpes&oldid=1392255449
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

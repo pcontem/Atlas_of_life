@@ -1,0 +1,66 @@
+name: Anisonotella
+rank: genus
+parent: endymioniinae
+incertae_sedis: false
+placement_note: ''
+authority: Whittington 1965
+type_species: Anisonotella glacialis
+type_species_note: The only valid species.
+summary: A blind raphiophorid trilobite of the Middle Ordovician, found in the Table Cove Formation of Canada, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 475.6
+  last_ma: 452.5
+  early_interval: Floian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Anisonotella glacialis
+  authority: (Billings 1865)
+  first_ma: 471.3
+  last_ma: 457.3
+  interval: Middle Ordovician-Late Ordovician
+  reference: original description
+formations:
+- formation: Table Cove
+  group: Table Head
+  members: []
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Whiterockian
+  occurrences: 2
+  ma: [457.3, 471.3]
+  id: table-cove-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anisonotella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anisonotella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
