@@ -7,15 +7,17 @@ regions: []
 location:
   lat: 50.045
   lng: 14.395
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 399.5
+  first_ma: 410.62
   last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [deep subtidal indet.]
 lithology: [mudstone]
-pbdb_collections: ['12144']
-includes: []
+pbdb_collections: ['12144', '12147']
+includes:
+- PBDB collection “The Daleje Shale of Zlichovian age, Barrandian (CZE)” has no formation but is a locality of the
+  Daleje Shale.
 summary: ''
 paleoenvironment: ''
 sources:

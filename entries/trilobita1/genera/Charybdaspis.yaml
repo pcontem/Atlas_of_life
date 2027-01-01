@@ -1,0 +1,86 @@
+name: Charybdaspis
+rank: genus
+parent: odontopleurinae
+incertae_sedis: false
+placement_note: ''
+authority: Basse 1998
+type_species: ''
+type_species_note: ''
+summary: A spiny odontopleurid trilobite of the Middle Devonian, found in Germany and Morocco.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 393.47
+  last_ma: 382.31
+  early_interval: Eifelian
+  late_interval: Givetian
+  pbdb_occurrences: 5
+  note: ''
+species: []
+formations:
+- formation: Ohle
+  group: ''
+  members: []
+  country: Germany
+  regions: [North Rhine-Westphalia, Sauerland]
+  interval: Eifelian
+  occurrences: 2
+  ma: [387.95, 393.47]
+  id: ohle-germany
+- formation: Ahrdorf
+  group: ''
+  members: [Flesten]
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: ahrdorf-germany
+- formation: Bou Tchrafine
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: bou-tchrafine-morocco
+- formation: Wiedenest
+  group: ''
+  members: []
+  country: Germany
+  regions: [Nordrhein-Westfalen]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: wiedenest-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: R. Feist and B. Orth. 2000. Trilobites de la limite Eifélien/Givétien de la région stratotypique (Tafilalet,
+    Maider, Maroc). Proceedings of the Subcommission on Devonian Stratigraphy (SDS)–IGCP 421 Morocco Meeting 20:78-91
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Charybdaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Charybdaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

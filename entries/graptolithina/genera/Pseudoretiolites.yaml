@@ -1,0 +1,102 @@
+name: Pseudoretiolites
+rank: genus
+parent: retiolitinae
+incertae_sedis: false
+placement_note: ''
+authority: Bouček and Münch 1944
+type_species: Pseudoretiolites perlatus
+type_species_note: The only valid species.
+summary: A net-like planktonic graptolite of the early and middle Silurian, found in China, Saudi Arabia and Canada,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 443.1
+  last_ma: 426.7
+  early_interval: Llandovery
+  late_interval: Wenlock
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Pseudoretiolites perlatus
+  authority: (Nicholson 1868)
+  first_ma: 443.1
+  last_ma: 432.9
+  interval: Llandovery
+  reference: original description
+formations:
+- formation: Nanjiang
+  group: ''
+  members: []
+  country: China
+  regions: [Sichuan]
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: nanjiang-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: zhouqu-china
+- formation: Zhouqu
+  group: ''
+  members: []
+  country: China
+  regions: [Gansu]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: zhouqu-china
+- formation: Tabuk
+  group: ''
+  members: [Lower Qusayba Shales]
+  country: Saudi Arabia
+  regions: [Al-Qasim]
+  interval: Llandovery
+  occurrences: 1
+  ma: [432.9, 443.1]
+  id: tabuk-saudi-arabia
+- formation: Cape Phillips
+  group: ''
+  members: []
+  country: Canada
+  regions: [Cape Manning]
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: cape-phillips-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: M. J. Melchin, A. C. Lenz, and A. Kozłowska. 2017. Retiolitine graptolites from the Aeronian and lower Telychian
+    (Llandovery, Silurian) of Arctic Canada. Journal of Paleontology 91(1):116-145
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudoretiolites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudoretiolites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

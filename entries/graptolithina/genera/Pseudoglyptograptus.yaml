@@ -1,0 +1,90 @@
+name: Pseudoglyptograptus
+rank: genus
+parent: normalograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Bulman and Rickards 1968
+type_species: ''
+type_species_note: ''
+summary: A double-rowed planktonic graptolite of the Late Ordovician and early Silurian, found in the United Kingdom
+  and Canada, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 452.8
+  last_ma: 438.6
+  early_interval: Katian
+  late_interval: Aeronian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Pseudoglyptograptus barriei
+  authority: Zalasiewicz and Tunnicliff 1994
+  first_ma: 452.8
+  last_ma: 438.6
+  interval: Katian–Aeronian
+  reference: ''
+- name: Pseudoglyptograptus vas
+  authority: (Bulman and Rickards 1968)
+  first_ma: 440.5
+  last_ma: 438.6
+  interval: Aeronian
+  reference: ''
+formations:
+- formation: Derwenlas
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Aeronian
+  occurrences: 2
+  ma: [438.6, 440.5]
+  id: derwenlas-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Aeronian
+  occurrences: 2
+  ma: [438.6, 440.5]
+  id: unnamed-wye-valley-near-rhayader-parakidograptus-acuminatus-zone-united-kingdom
+- formation: Cape Phillips
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: cape-phillips-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: O. M. B. Bulman and R. B. Rickards. 1968. Some new diplograptids from the Llandovery of Britain and Scandinavia.
+    Palaeontology 11(1):1-15
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudoglyptograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudoglyptograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

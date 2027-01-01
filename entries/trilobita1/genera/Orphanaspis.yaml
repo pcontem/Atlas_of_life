@@ -1,0 +1,70 @@
+name: Orphanaspis
+rank: genus
+parent: odontopleuridae
+incertae_sedis: false
+placement_note: ''
+authority: Prantl and Pribyl 1949
+type_species: Orphanaspis erbeni
+type_species_note: The only valid species.
+summary: A poorly known odontopleurid trilobite based on poor fossils from Bohemia, perhaps a species of Dicranurus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 449.5
+  last_ma: 443.1
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Orphanaspis erbeni
+  authority: Pillet 1973
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Grande Coupe
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Ashgill
+  occurrences: 1
+  ma: [443.1, 449.5]
+  id: grande-coupe-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Orphanaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Orphanaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Orphanaspis”. English Wikipedia, revision 1391700491.
+  url: https://en.wikipedia.org/w/index.php?title=Orphanaspis&oldid=1391700491
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PBDB occurrences are in Canada, while the type material comes from Bohemia (Wikipedia): check.'
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

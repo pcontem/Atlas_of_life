@@ -1,0 +1,110 @@
+name: Radiolichas
+rank: genus
+parent: trochurinae
+incertae_sedis: false
+placement_note: ''
+authority: Reed 1924
+type_species: ''
+type_species_note: ''
+summary: A lichid trilobite of the Silurian and Devonian, found in Canada, Germany and Sweden, with 4 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 432.9
+  last_ma: 383.4
+  early_interval: Sheinwoodian
+  late_interval: Givetian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Radiolichas aranea
+  authority: (Holzapfel 1895)
+  first_ma: 385.9
+  last_ma: 383.4
+  interval: Givetian
+  reference: ''
+- name: Radiolichas davedaviesi
+  authority: Adrain and Ramskold 1996
+  first_ma: 432.9
+  last_ma: 430.6
+  interval: Sheinwoodian
+  reference: ''
+- name: Radiolichas guttatus
+  authority: Campbell and Chatterton 2006
+  first_ma: 430.6
+  last_ma: 429.6
+  interval: Homerian
+  reference: ''
+- name: Radiolichas raydaviesi
+  authority: Adrain and Ramskold 1996
+  first_ma: 432.9
+  last_ma: 430.6
+  interval: Sheinwoodian
+  reference: ''
+formations:
+- formation: Cape Phillips
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories, Nunavut]
+  interval: Sheinwoodian
+  occurrences: 4
+  ma: [430.6, 432.9]
+  id: cape-phillips-canada
+- formation: Delorme
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Whitwellian
+  occurrences: 3
+  ma: [429.6, 430.6]
+  id: delorme-canada
+- formation: Massenkalk
+  group: ''
+  members: []
+  country: Germany
+  regions: [Sauerland]
+  interval: Middle Givetian
+  occurrences: 1
+  ma: [383.4, 385.9]
+  id: massenkalk-germany
+- formation: Slite
+  group: ''
+  members: [Lerberget Marl]
+  country: Sweden
+  regions: [Gotland]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: slite-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Radiolichas (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Radiolichas
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

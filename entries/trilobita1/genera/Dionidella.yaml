@@ -1,0 +1,114 @@
+name: Dionidella
+rank: genus
+parent: dionididae
+incertae_sedis: false
+placement_note: ''
+authority: Prantl and Pribyl 1950
+type_species: ''
+type_species_note: ''
+summary: A dionidid trilobite of the Ordovician, found in China, the United Kingdom and the Czech Republic, with
+  3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 445.2
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Katian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Dionidella (Huangnigangia) subquadrata
+  authority: Han and Ju 1983
+  first_ma: 461
+  last_ma: 445.2
+  interval: Darriwilian–Katian
+  reference: ''
+- name: Dionidella incisa
+  authority: Prantl and Přibyl 1949
+  first_ma: 461
+  last_ma: 445.2
+  interval: Darriwilian–Katian
+  reference: ''
+- name: Dionidella venusta
+  authority: Zhou et al. 2014
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+formations:
+- formation: Qilang
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Katian
+  occurrences: 2
+  ma: [445.2, 452.8]
+  id: qilang-china
+- formation: Pontyfenni
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: pontyfenni-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: unnamed-indeterminate-whitland-taxa-south-wales-uk-united-kingdom
+- formation: Dobrotiva
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: dobrotiva-czech-republic
+- formation: Tangtou
+  group: ''
+  members: []
+  country: China
+  regions: [JiangSu]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: tangtou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dionidella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dionidella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

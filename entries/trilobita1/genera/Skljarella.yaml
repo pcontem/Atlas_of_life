@@ -1,0 +1,110 @@
+name: Skljarella
+rank: genus
+parent: alsataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Petrunina 1973
+type_species: ''
+type_species_note: ''
+summary: An alsataspidid trilobite of the late Cambrian, found in Russia, China and 2 other countries, with 4 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 495.2
+  last_ma: 477.1
+  early_interval: Furongian
+  late_interval: Tremadocian
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Skljarella cracens
+  authority: Fortey and Owens 1991
+  first_ma: 481.1
+  last_ma: 477.1
+  interval: Tremadocian
+  reference: ''
+- name: Skljarella expansa
+  authority: Bao and Jago 2000
+  first_ma: 491
+  last_ma: 486.85
+  interval: Stage 10
+  reference: ''
+- name: Skljarella hunanensis
+  authority: (Peng 1984)
+  first_ma: 495.2
+  last_ma: 486.85
+  interval: Furongian–Stage 10
+  reference: ''
+- name: Skljarella sulcifera
+  authority: Peng 1992
+  first_ma: 491
+  last_ma: 486.85
+  interval: Stage 10
+  reference: ''
+formations:
+- formation: Ogon'or
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sakha]
+  interval: Taoyuanian
+  occurrences: 9
+  ma: [486.85, 495.2]
+  id: ogon-or-russia
+- formation: Shenjiawan
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Taoyuanian
+  occurrences: 4
+  ma: [486.85, 495.2]
+  id: shenjiawan-china
+- formation: Modder River Siltstone
+  group: Owen
+  members: []
+  country: Australia
+  regions: [Tasmania]
+  interval: Payntonian–Datsonian
+  occurrences: 2
+  ma: [486.85, 491.0]
+  id: modder-river-siltstone-australia
+- formation: Shineton Shales
+  group: ''
+  members: [Arenaceous Beds]
+  country: United Kingdom
+  regions: [Shropshire]
+  interval: Migneintian
+  occurrences: 1
+  ma: [477.1, 481.1]
+  id: shineton-shales-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J.-S. Bao and J.B. Jago. 2000. Late Late Cambrian trilobites from near Birch Inlet, south-western Tasmania.
+    Palaeontology 43(5):881-917
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Skljarella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Skljarella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

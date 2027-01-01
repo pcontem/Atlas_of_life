@@ -1,20 +1,24 @@
 id: gun-river-canada
 name: Gun River
 rank: formation
-group: ''
+group: Anticosti
 country: Canada
-regions: [Quebec]
+regions: [Quebec, Québec]
 location:
   lat: 49.567
   lng: -63.517
-  basis: median of 61 PBDB collections that yielded the atlas genera
+  basis: median of 67 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
-  last_ma: 438.6
+  last_ma: 432.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [open shallow subtidal, deep subtidal ramp, carbonate indet.]
-lithology: ['"limestone"']
+lithology: ['"limestone"', lime mudstone, '"shale"']
 pbdb_collections:
+- '24581'
+- '24769'
+- '24770'
+- '24771'
 - '142758'
 - '142759'
 - '142760'
@@ -75,6 +79,8 @@ pbdb_collections:
 - '142826'
 - '143193'
 - '143194'
+- '186092'
+- '187770'
 - '233159'
 includes: []
 summary: ''

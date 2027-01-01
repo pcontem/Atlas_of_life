@@ -1,0 +1,119 @@
+name: Torifera
+rank: genus
+parent: alsataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Wolfart 1974
+type_species: ''
+type_species_note: ''
+summary: An alsataspidid trilobite of the middle Cambrian, found in China and India, with 5 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 506.5
+  last_ma: 497
+  early_interval: Miaolingian
+  late_interval: Guzhangian
+  pbdb_occurrences: 23
+  note: ''
+species:
+- name: Torifera abrupta
+  authority: Peng et al. 2004
+  first_ma: 500.5
+  last_ma: 497
+  interval: Guzhangian
+  reference: ''
+- name: Torifera jelli
+  authority: Peng et al. 2009
+  first_ma: 506.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: ''
+- name: Torifera paraconvexa
+  authority: (Yang 1978)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Torifera taoyuanensis
+  authority: (Peng 1987)
+  first_ma: 500.5
+  last_ma: 497
+  interval: Guzhangian
+  reference: ''
+- name: Torifera tuma
+  authority: (Yang 1977)
+  first_ma: 500.5
+  last_ma: 497
+  interval: Guzhangian
+  reference: ''
+formations:
+- formation: Huaqiao
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Guzhangian
+  occurrences: 19
+  ma: [497.0, 500.5]
+  id: huaqiao-china
+- formation: Karsha
+  group: ''
+  members: [Teta]
+  country: India
+  regions: []
+  interval: Middle Cambrian
+  occurrences: 2
+  ma: [497.0, 506.5]
+  id: karsha-india
+- formation: Kurgiakh
+  group: ''
+  members: [Surichun]
+  country: India
+  regions: []
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: kurgiakh-india
+- formation: Longha
+  group: ''
+  members: [Middle (2)]
+  country: China
+  regions: [Yunnan]
+  interval: Guzhangian
+  occurrences: 1
+  ma: [497.0, 500.5]
+  id: longha-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Torifera (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Torifera
+- kind: encyclopedia
+  text: Wikipedia contributors. “Torifera”. English Wikipedia, revision 1322691000.
+  url: https://en.wikipedia.org/w/index.php?title=Torifera&oldid=1322691000
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

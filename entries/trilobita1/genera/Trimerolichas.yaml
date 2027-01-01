@@ -1,0 +1,83 @@
+name: Trimerolichas
+rank: genus
+parent: lichinae
+incertae_sedis: false
+placement_note: ''
+authority: Phleger 1936
+type_species: Trimerolichas marginatus
+type_species_note: The only valid species.
+summary: A lichid trilobite of the early Silurian, found in the United Kingdom, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 440.5
+  last_ma: 438.6
+  early_interval: Aeronian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Trimerolichas marginatus
+  authority: (Lindström 1885)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Hughley Shales
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Shropshire]
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: hughley-shales-united-kingdom
+- formation: Rhydings
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: rhydings-united-kingdom
+- formation: Trefawr
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: trefawr-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trimerolichas (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trimerolichas
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

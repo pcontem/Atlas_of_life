@@ -3,18 +3,39 @@ name: Kraluv Dvur
 rank: formation
 group: ''
 country: Czech Republic
-regions: [Praha]
+regions: [Bohemia, Prague, Praha]
 location:
-  lat: 49.929
+  lat: 50.0
   lng: 14.0
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 21 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 450.1
-  last_ma: 445.2
+  first_ma: 459.7
+  last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore shelf, offshore]
-lithology: ['"carbonate"', claystone]
-pbdb_collections: ['173725', '173726', '173763']
+environment: [offshore shelf, offshore, marine indet., carbonate indet.]
+lithology: ['"shale"', claystone, '"carbonate"', '"limestone"']
+pbdb_collections:
+- '3875'
+- '3878'
+- '3879'
+- '3880'
+- '76478'
+- '76479'
+- '105701'
+- '151985'
+- '151986'
+- '151988'
+- '154463'
+- '155413'
+- '165097'
+- '165098'
+- '173725'
+- '173726'
+- '173763'
+- '202253'
+- '202254'
+- '202255'
+- '238013'
 includes: []
 summary: ''
 paleoenvironment: ''

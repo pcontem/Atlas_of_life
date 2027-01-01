@@ -3,19 +3,20 @@ name: Empozada
 rank: formation
 group: ''
 country: Argentina
-regions: []
+regions: [Mendoza]
 location:
   lat: -33.0
   lng: -69.0
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 477.1
   last_ma: 449.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [slope]
+environment: [slope, marine indet., offshore shelf]
 lithology: ['"shale"', '"limestone"']
-pbdb_collections: ['9034', '9037']
-includes: []
+pbdb_collections: ['9034', '9035', '9036', '9037', '279517']
+includes:
+- PBDB collection “Quebrada Empozada” has no formation but is a locality of the Empozada.
 summary: ''
 paleoenvironment: ''
 sources:

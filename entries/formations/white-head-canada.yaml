@@ -1,25 +1,53 @@
 id: white-head-canada
 name: White Head
 rank: formation
-group: ''
+group: Matapédia
 country: Canada
-regions: [Québec]
+regions: [Quebec, Québec]
 location:
-  lat: 48.667
-  lng: -65.833
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  lat: 48.508
+  lng: -64.25
+  basis: median of 50 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 449.5
-  last_ma: 422.7
+  first_ma: 458.2
+  last_ma: 419.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal indet., carbonate indet.]
-lithology: ['"limestone"', '"shale"', lime mudstone, sandstone]
+environment:
+- carbonate indet.
+- deep subtidal indet.
+- offshore indet.
+- offshore
+- marine indet.
+- coastal indet.
+- offshore ramp
+lithology: ['"limestone"', mudstone, sandstone, '"shale"']
 pbdb_collections:
+- '11353'
+- '11391'
+- '11407'
+- '11418'
+- '11422'
+- '11424'
+- '12582'
+- '12583'
+- '13129'
+- '13130'
+- '13132'
+- '13133'
+- '13134'
 - '24453'
 - '24454'
+- '24456'
+- '24457'
+- '24501'
 - '24504'
 - '24505'
 - '24508'
+- '24518'
+- '24519'
+- '24520'
+- '24528'
+- '24532'
 - '24858'
 - '24861'
 - '24863'
@@ -31,6 +59,19 @@ pbdb_collections:
 - '25035'
 - '25037'
 - '25047'
+- '25107'
+- '25111'
+- '25113'
+- '25115'
+- '25116'
+- '25117'
+- '37791'
+- '37792'
+- '37793'
+- '37796'
+- '37799'
+- '37801'
+- '81280'
 includes: []
 summary: ''
 paleoenvironment: ''

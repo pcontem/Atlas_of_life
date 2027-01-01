@@ -1,0 +1,74 @@
+name: Marekolithus
+rank: genus
+parent: trinucleidae
+incertae_sedis: false
+placement_note: ''
+authority: Shaw 1995
+type_species: Marekolithus kosoviensis
+type_species_note: The only valid species.
+summary: A trinucleid trilobite of the Late Ordovician, found in the Czech Republic, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 450.1
+  last_ma: 445.2
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Marekolithus kosoviensis
+  authority: (Marek 1952)
+  first_ma: 450.1
+  last_ma: 445.2
+  interval: Katian
+  reference: original description
+formations:
+- formation: Kraluv Dvur
+  group: ''
+  members: [Pernik, Upper]
+  country: Czech Republic
+  regions: [Prague, Praha]
+  interval: Kralodvorian–Rawtheyan
+  occurrences: 4
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
+- formation: Králuv Dvur
+  group: ''
+  members: [Level B]
+  country: Czech Republic
+  regions: [Praha]
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Marekolithus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Marekolithus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

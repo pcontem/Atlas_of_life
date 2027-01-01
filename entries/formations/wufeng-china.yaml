@@ -3,18 +3,90 @@ name: Wufeng
 rank: formation
 group: ''
 country: China
-regions: [Guizhou]
+regions:
+- AnHui
+- Guizhou
+- Hubei
+- Hunan
+- Hunan and Hubei
+- JiangSu
+- JiangXi
+- Jiangsu
+- ShanXi
+- Sichuan
+- Yunnan
 location:
   lat: 29.0
   lng: 109.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 52 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 449.4
+  first_ma: 452.8
   last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore]
-lithology: ['"shale"']
-pbdb_collections: ['4739']
+environment:
+- marine indet.
+- offshore
+- submarine fan
+- transition zone/lower shoreface
+- offshore shelf
+- slope
+- basinal (carbonate)
+- shallow subtidal indet.
+- lagoonal
+lithology: ['"shale"', mudstone, '"limestone"', chert]
+pbdb_collections:
+- '4686'
+- '4687'
+- '4688'
+- '4739'
+- '4747'
+- '4748'
+- '4749'
+- '5133'
+- '5134'
+- '5135'
+- '5136'
+- '5337'
+- '7251'
+- '7252'
+- '7253'
+- '7258'
+- '7259'
+- '7260'
+- '7380'
+- '7381'
+- '7388'
+- '7636'
+- '7641'
+- '7643'
+- '7653'
+- '7654'
+- '7666'
+- '7674'
+- '7687'
+- '7696'
+- '7704'
+- '7705'
+- '7706'
+- '7713'
+- '7721'
+- '7747'
+- '7748'
+- '7833'
+- '7834'
+- '7847'
+- '7857'
+- '7871'
+- '7881'
+- '7944'
+- '23606'
+- '75548'
+- '153325'
+- '153326'
+- '153327'
+- '278665'
+- '278666'
+- '278667'
 includes: []
 summary: ''
 paleoenvironment: ''

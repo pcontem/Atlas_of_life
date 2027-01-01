@@ -1,0 +1,86 @@
+name: Huginarges
+rank: genus
+parent: lichidae
+incertae_sedis: false
+placement_note: ''
+authority: Basse in Basse and Müller 2004
+type_species: ''
+type_species_note: ''
+summary: A lichid trilobite of the Early Devonian, found in Germany, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Huginarges beryllifer
+  authority: (Richter 1909)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Huginarges frankei
+  authority: Basse and Müller 2004
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Huginarges mathesiorum
+  authority: Basse and Müller 2004
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+formations:
+- formation: Heisdorf
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: heisdorf-germany
+- formation: Wiltz
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: wiltz-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. Basse and P. Müller. 2004. Eifel-Trilobiten III. Corynexochida, Proetida (2), Harpetida, Phacopida (2),
+    Lichida.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Huginarges (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Huginarges
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,89 @@
+name: Calyxdendrum
+rank: genus
+parent: dendrograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Kozłowski 1960
+type_species: Calyxdendrum amicabilis
+type_species_note: The only valid species.
+summary: A tree-like sea-floor graptolite of the Ordovician, found in Poland and Morocco, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 486.85
+  last_ma: 458.2
+  early_interval: Tremadocian
+  late_interval: Middle Ordovician
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Calyxdendrum amicabilis
+  authority: Gutiérrez-Marco and Maletz 2024
+  first_ma: 486.85
+  last_ma: 477.1
+  interval: Tremadocian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: [Greater Poland, Masovia, Masovian]
+  interval: Ordovician
+  occurrences: 4
+  ma: [443.1, 486.85]
+  id:
+  - unnamed-czerwonak-poznan-zpal-o31-poland
+  - unnamed-mochty-smok-poland
+  - unnamed-stara-warka-warsaw-zpal-o28-poland
+  - unnamed-wyszogrod-warsaw-zpal-o137-poland
+- formation: Fezouata
+  group: ''
+  members: [lower]
+  country: Morocco
+  regions: [Zagora]
+  interval: Tremadocian
+  occurrences: 1
+  ma: [477.1, 486.85]
+  id: fezouata-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0a387f2c-c926-4cfb-9825-101a4b92c8e6/vector.svg
+  png: https://images.phylopic.org/images/0a387f2c-c926-4cfb-9825-101a4b92c8e6/raster/512x439.png
+  page: https://www.phylopic.org/images/0a387f2c-c926-4cfb-9825-101a4b92c8e6
+  attribution: Martin Smith, crudely adapted from Jörg Maletz (2020; Fig. 3.1)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Calyxdendrum ghodsiae
+  matched: Calyxdendrum
+  genus_level: true
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Calyxdendrum (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Calyxdendrum
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Authority from the genus list of the English Wikipedia article on Dendrograptidae (revision 1362786187), which
+    follows the Treatise on Invertebrate Paleontology.
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

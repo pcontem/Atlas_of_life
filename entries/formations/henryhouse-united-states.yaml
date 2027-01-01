@@ -7,14 +7,15 @@ regions: [Oklahoma]
 location:
   lat: 34.411
   lng: -97.084
-  basis: median of 28 PBDB collections that yielded the atlas genera
+  basis: median of 32 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 426.7
-  last_ma: 422.7
+  first_ma: 443.1
+  last_ma: 419.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore ramp]
-lithology: [lime mudstone, '"shale"']
+environment: [offshore ramp, offshore indet., offshore shelf]
+lithology: [lime mudstone, '"shale"', marl]
 pbdb_collections:
+- '528'
 - '180248'
 - '180249'
 - '180250'
@@ -43,6 +44,9 @@ pbdb_collections:
 - '180273'
 - '180274'
 - '180275'
+- '275960'
+- '275961'
+- '275962'
 includes: []
 summary: ''
 paleoenvironment: ''

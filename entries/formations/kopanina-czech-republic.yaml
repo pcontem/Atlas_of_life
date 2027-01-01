@@ -3,25 +3,50 @@ name: Kopanina
 rank: formation
 group: ''
 country: Czech Republic
-regions: []
+regions: [Prague, Praha]
 location:
   lat: 50.037
   lng: 14.329
-  basis: median of 39 PBDB collections that yielded the atlas genera
+  basis: median of 62 PBDB collections that yielded the atlas genera
 age:
   first_ma: 426.7
   last_ma: 422.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
+- marine indet.
 - shallow subtidal indet.
 - open shallow subtidal
-- marine indet.
+- reef, buildup or bioherm
 - basinal (carbonate)
-lithology: [lime mudstone, grainstone, mudstone, '"limestone"']
+- deep subtidal indet.
+- carbonate indet.
+- offshore shelf
+lithology: [lime mudstone, '"limestone"', grainstone, mudstone]
 pbdb_collections:
+- '14031'
+- '14032'
+- '14034'
 - '14037'
+- '14049'
+- '14057'
+- '14063'
+- '14066'
+- '14067'
+- '14068'
 - '14071'
 - '14074'
+- '14104'
+- '14106'
+- '14108'
+- '14109'
+- '14110'
+- '14111'
+- '14125'
+- '14126'
+- '14127'
+- '14129'
+- '14156'
+- '76480'
 - '177463'
 - '177464'
 - '177465'
@@ -58,6 +83,8 @@ pbdb_collections:
 - '179167'
 - '179168'
 - '180318'
+- '229093'
+- '229097'
 includes: []
 summary: ''
 paleoenvironment: ''

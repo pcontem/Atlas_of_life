@@ -1,0 +1,128 @@
+name: Ampyxinella
+rank: genus
+parent: raphiophorinae
+incertae_sedis: false
+placement_note: ''
+authority: Korleva 1959
+type_species: ''
+type_species_note: ''
+summary: A blind raphiophorid trilobite of the Late Ordovician, found in China and Kazakhstan, with 4 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 454
+  last_ma: 443.1
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 17
+  note: ''
+species:
+- name: Ampyxinella circulare
+  authority: Zhang 1981
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+- name: Ampyxinella costata
+  authority: Lu 1975
+  first_ma: 449.5
+  last_ma: 443.1
+  interval: Late Ordovician
+  reference: ''
+- name: Ampyxinella ovata
+  authority: Zhang 1979
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+- name: Ampyxinella rotundata
+  authority: Zhang 1979
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+formations:
+- formation: Yingan
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Katian
+  occurrences: 10
+  ma: [445.2, 452.8]
+  id: yingan-china
+- formation: Yinpingshan
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjian]
+  interval: Katian
+  occurrences: 3
+  ma: [445.2, 452.8]
+  id: yinpingshan-china
+- formation: Huangnigang
+  group: ''
+  members: []
+  country: China
+  regions: [ZheJiang]
+  interval: Actonian–Onnian
+  occurrences: 1
+  ma: [449.5, 454.0]
+  id: huangnigang-china
+- formation: Tangtou
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [JiangSu]
+  interval: Actonian–Onnian
+  occurrences: 1
+  ma: [449.5, 454.0]
+  id: tangtou-china
+- formation: Huangnekang
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Ashgill
+  occurrences: 1
+  ma: [443.1, 449.5]
+  id: huangnekang-china
+- formation: Akdombak
+  group: ''
+  members: [Upper Carbonate]
+  country: Kazakhstan
+  regions: [Abai]
+  interval: Katian–Hirnantian
+  occurrences: 1
+  ma: [443.1, 452.8]
+  id: akdombak-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ampyxinella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ampyxinella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -7,14 +7,15 @@ regions: [Nevada]
 location:
   lat: 39.219
   lng: -116.439
-  basis: median of 32 PBDB collections that yielded the atlas genera
+  basis: median of 35 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
-  last_ma: 413.02
+  last_ma: 410.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [basinal (carbonate)]
-lithology: [lime mudstone]
+environment: [basinal (carbonate), carbonate indet., deep subtidal indet.]
+lithology: [lime mudstone, '"limestone"']
 pbdb_collections:
+- '145558'
 - '179539'
 - '179540'
 - '179541'
@@ -47,6 +48,8 @@ pbdb_collections:
 - '179569'
 - '179570'
 - '179571'
+- '241379'
+- '241382'
 includes: []
 summary: ''
 paleoenvironment: ''

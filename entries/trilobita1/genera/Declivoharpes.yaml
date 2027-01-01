@@ -1,0 +1,66 @@
+name: Declivoharpes
+rank: genus
+parent: harpetidae
+incertae_sedis: false
+placement_note: ''
+authority: Pribyl and Vanek 1981
+type_species: Declivoharpes novaki
+type_species_note: The only valid species.
+summary: A harpetid trilobite of the Early and Middle Devonian, found in the Czech Republic, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Declivoharpes novaki
+  authority: (Prantl and Přibyl 1954)
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: [Dvorce-Prokop Limestone, Dvorce-Prokop and Reporyje Limestones]
+  country: Czech Republic
+  regions: []
+  interval: Pragian–Middle Devonian
+  occurrences: 2
+  ma: [382.31, 413.02]
+  id:
+  - unnamed-dvorce-prokop-limestone-of-the-pragian-czech-republic
+  - unnamed-reedops-odontochile-assemblage-of-the-pragian-assemblage-7-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: R. G. Johnson. 2024. Devonian Harpetidae from the central and eastern Anti–Atlas, Morocco. Zootaxa 5450(1):1-185
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Declivoharpes (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Declivoharpes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

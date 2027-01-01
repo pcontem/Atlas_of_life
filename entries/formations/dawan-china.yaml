@@ -3,11 +3,11 @@ name: Dawan
 rank: formation
 group: ''
 country: China
-regions: [Anhui, Hubei, JiangSu]
+regions: [AnHui, Anhui, Guizhou, Hubei, Hunan and Hubei, JiangSu, Sichuan, YunNan]
 location:
-  lat: 32.2
+  lat: 30.903
   lng: 111.0
-  basis: median of 27 PBDB collections that yielded the atlas genera
+  basis: median of 52 PBDB collections that yielded the atlas genera
 age:
   first_ma: 478.8
   last_ma: 466.6
@@ -15,10 +15,12 @@ age:
 environment:
 - carbonate indet.
 - deep subtidal shelf
-- offshore shelf
 - shallow subtidal indet.
+- offshore shelf
 - marine indet.
-lithology: ['"limestone"', '"shale"', '"carbonate"', lime mudstone]
+- offshore
+- transition zone/lower shoreface
+lithology: ['"shale"', '"limestone"', '"carbonate"', lime mudstone]
 pbdb_collections:
 - '4709'
 - '4714'
@@ -31,12 +33,29 @@ pbdb_collections:
 - '4721'
 - '4722'
 - '4723'
+- '7385'
+- '7648'
+- '7649'
+- '7659'
+- '7661'
+- '7717'
+- '7727'
+- '7745'
+- '7746'
+- '7829'
+- '7862'
+- '7863'
 - '7923'
 - '7926'
 - '7927'
 - '7933'
 - '7934'
 - '7940'
+- '116199'
+- '116200'
+- '116201'
+- '116202'
+- '116203'
 - '203694'
 - '203695'
 - '203696'
@@ -44,6 +63,14 @@ pbdb_collections:
 - '203698'
 - '203700'
 - '203701'
+- '221197'
+- '221198'
+- '221199'
+- '221219'
+- '221220'
+- '221221'
+- '221223'
+- '221225'
 - '282110'
 - '282111'
 - '282112'

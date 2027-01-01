@@ -7,14 +7,26 @@ regions: []
 location:
   lat: 55.4
   lng: 22.883
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 430.6
   last_ma: 426.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal ramp]
-lithology: [marl]
-pbdb_collections: ['163630', '163631', '163632', '163633', '163634', '163636', '163637', '163638', '163639']
+environment: [deep subtidal ramp, marine indet.]
+lithology: [marl, '"shale"']
+pbdb_collections:
+- '163630'
+- '163631'
+- '163632'
+- '163633'
+- '163634'
+- '163636'
+- '163637'
+- '163638'
+- '163639'
+- '207376'
+- '207379'
+- '207381'
 includes: []
 summary: ''
 paleoenvironment: ''

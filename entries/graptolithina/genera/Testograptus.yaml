@@ -1,0 +1,128 @@
+name: Testograptus
+rank: genus
+parent: monograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Přibyl 1967
+type_species: Testograptus testis
+type_species_note: The only valid species.
+summary: A Silurian graptolite rolled into a tight coil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: Tightly rolled colony.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 443.1
+  last_ma: 419.62
+  early_interval: Llandovery-Wenlock
+  late_interval: Wenlock-Pridoli
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Testograptus testis
+  authority: (Barrande 1859)
+  first_ma: 443.1
+  last_ma: 419.62
+  interval: Llandovery-Wenlock–Wenlock-Pridoli
+  reference: original description
+formations:
+- formation: Motol
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Homerian
+  occurrences: 2
+  ma: [426.7, 430.6]
+  id: motol-czech-republic
+- formation: Xistos com Nodulos
+  group: ''
+  members: []
+  country: Portugal
+  regions: []
+  interval: Silurian
+  occurrences: 1
+  ma: [419.62, 443.1]
+  id: xistos-com-nodulos-portugal
+- formation: Kurrajong Park
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: kurrajong-park-australia
+- formation: Read Bay
+  group: ''
+  members: [A]
+  country: Canada
+  regions: [Nunavut]
+  interval: Wenlock–Ludlow
+  occurrences: 1
+  ma: [422.7, 432.9]
+  id: read-bay-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: zhouqu-china
+- formation: Ulah
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: ulah-australia
+- formation: Riga
+  group: ''
+  members: []
+  country: Lithuania
+  regions: []
+  interval: Homerian
+  occurrences: 1
+  ma: [426.7, 430.6]
+  id: riga-lithuania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/vector.svg
+  png: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/raster/516x3005.png
+  page: https://www.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e
+  attribution: DW Bapst (Modified from photograph taken by Charles Mitchell)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Monograptus priodon
+  matched: Monograptidae
+  genus_level: false
+sources:
+- kind: literature
+  text: A. C. Lenz. 1990. The Graptolite Monograptus testis (Barrande) from the Cape Phillips Formation, Canadian
+    Arctic Islands. Irish Journal of Earth Sciences 10(2):175-180
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Testograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Testograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

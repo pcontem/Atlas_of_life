@@ -1,0 +1,104 @@
+name: Dalaspis
+rank: genus
+parent: odontopleurinae
+incertae_sedis: false
+placement_note: ''
+authority: Chatterton and Perry 1983
+type_species: ''
+type_species_note: ''
+summary: A spiny odontopleurid trilobite of the early Silurian, found in Canada and the United States, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 443.1
+  last_ma: 426.7
+  early_interval: Rhuddanian
+  late_interval: Wenlock
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Dalaspis boltoni
+  authority: Chatterton and Ludvigsen 2004
+  first_ma: 440.5
+  last_ma: 432.9
+  interval: Aeronian–Telychian
+  reference: ''
+- name: Dalaspis obsoleta
+  authority: (Van Ingen 1901)
+  first_ma: 432.9
+  last_ma: 426.7
+  interval: Wenlock
+  reference: ''
+- name: Dalaspis pustulosa
+  authority: Chatterton and Ludvigsen 2004
+  first_ma: 440.5
+  last_ma: 432.9
+  interval: Aeronian–Telychian
+  reference: ''
+formations:
+- formation: Jupiter
+  group: ''
+  members: [Cybele or Ferrum, Cybele or Richardson, Goeland, Goéland, Pavillon]
+  country: Canada
+  regions: [Quebec]
+  interval: Aeronian–Telychian
+  occurrences: 9
+  ma: [432.9, 440.5]
+  id: jupiter-canada
+- formation: Whittaker
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Llandovery–Telychian
+  occurrences: 3
+  ma: [432.9, 443.1]
+  id: whittaker-canada
+- formation: Becscie
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Rhuddanian
+  occurrences: 1
+  ma: [440.5, 443.1]
+  id: becscie-canada
+- formation: St. Clair Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Arkansas]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: st-clair-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: B. D. E. Chatterton and D. G. Perry. 1983. Silicified Silurian odontopleurid trilobites from the Mackenzie
+    Mountains. Palaeontographica Canadiana 1:1-55
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dalaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dalaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

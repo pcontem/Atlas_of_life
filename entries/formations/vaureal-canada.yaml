@@ -3,18 +3,37 @@ name: Vaureal
 rank: formation
 group: Jolliet
 country: Canada
-regions: [Québec]
+regions: [Quebec, Québec]
 location:
-  lat: 49.5
+  lat: 49.667
   lng: -63.0
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 449.6
-  last_ma: 445.5
+  last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet.]
-lithology: ['"limestone"', '"shale"']
-pbdb_collections: ['24566', '24569']
+environment: [carbonate indet., basinal (carbonate), marine indet.]
+lithology: ['"limestone"', '"shale"', lime mudstone]
+pbdb_collections:
+- '24566'
+- '24569'
+- '24605'
+- '24606'
+- '24607'
+- '24609'
+- '24614'
+- '24718'
+- '24719'
+- '24720'
+- '24721'
+- '24722'
+- '24723'
+- '24750'
+- '24756'
+- '24759'
+- '56000'
+- '63675'
+- '173875'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,18 +3,23 @@ name: Suri
 rank: formation
 group: ''
 country: Argentina
-regions: []
+regions: [La Rioja]
 location:
-  lat: -28.0
-  lng: -68.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -28.665
+  lng: -67.9
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 477.1
   last_ma: 468.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shoreface]
-lithology: [sandstone]
-pbdb_collections: ['8875']
+environment:
+- coastal indet.
+- offshore
+- marine indet.
+- shoreface
+- transition zone/lower shoreface
+lithology: [sandstone, '"shale"']
+pbdb_collections: ['8783', '8875', '8876', '116141', '116142', '116143', '116144', '207951']
 includes: []
 summary: ''
 paleoenvironment: ''

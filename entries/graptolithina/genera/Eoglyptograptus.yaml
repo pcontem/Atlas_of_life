@@ -1,0 +1,107 @@
+name: Eoglyptograptus
+rank: genus
+parent: diplograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Mitchell 1987
+type_species: ''
+type_species_note: ''
+summary: A double-rowed planktonic graptolite of the Early and Middle Ordovician, found in Turkey, Russia and Portugal,
+  with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 458.2
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Eoglyptograptus cernuus
+  authority: (Jaanusson 1960)
+  first_ma: 461
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: ''
+- name: Eoglyptograptus jaroslovi
+  authority: (Bouček 1980)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Karadere
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Black Sea Region]
+  interval: Arenig–Llanvirn
+  occurrences: 4
+  ma: [458.2, 477.1]
+  id: karadere-turkey
+- formation: Fonte da Horta
+  group: Cacemes
+  members: []
+  country: Portugal
+  regions: [Marao]
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: fonte-da-horta-portugal
+- formation: Karasa
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: karasa-russia
+- formation: Bugryshikha
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: bugryshikha-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/vector.svg
+  png: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/raster/516x3005.png
+  page: https://www.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e
+  attribution: DW Bapst (Modified from photograph taken by Charles Mitchell)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Monograptus priodon
+  matched: Monograptidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. E. Mitchell. 1987. Evolution and phylogenetic classification of the Diplograptacea. Palaeontology 30(2):353-405
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eoglyptograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eoglyptograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,104 @@
+name: Famatinolithus
+rank: genus
+parent: trinucleidae
+incertae_sedis: false
+placement_note: ''
+authority: Harrington and Leanza 1957
+type_species: Famatinolithus noticus
+type_species_note: The only valid species.
+summary: A trinucleid trilobite of the Early and Middle Ordovician, found in Argentina and Bolivia, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 461.1
+  early_interval: Floian
+  late_interval: Darriwilian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Famatinolithus noticus
+  authority: Harrington and Leanza 1957
+  first_ma: 477.1
+  last_ma: 471.3
+  interval: Floian
+  reference: original description
+formations:
+- formation: Suri
+  group: ''
+  members: [C]
+  country: Argentina
+  regions: [La Rioja]
+  interval: Arenig
+  occurrences: 5
+  ma: [468.0, 477.1]
+  id: suri-argentina
+- formation: Acoite
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Arenig
+  occurrences: 2
+  ma: [468.0, 477.1]
+  id: acoite-argentina
+- formation: Sepulturas
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Jujuy]
+  interval: Early Llanvirn
+  occurrences: 2
+  ma: [461.1, 468.0]
+  id: sepulturas-argentina
+- formation: Pircancha
+  group: ''
+  members: []
+  country: Bolivia
+  regions: []
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: pircancha-bolivia
+- formation: Sella
+  group: ''
+  members: []
+  country: Bolivia
+  regions: [Avilés]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: sella-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Famatinolithus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Famatinolithus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Famatinolithus”. English Wikipedia, revision 1392258574.
+  url: https://en.wikipedia.org/w/index.php?title=Famatinolithus&oldid=1392258574
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

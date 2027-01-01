@@ -1,0 +1,84 @@
+name: Chlustinia
+rank: genus
+parent: odontopleurinae
+incertae_sedis: false
+placement_note: ''
+authority: Pribyl and Vanek 1965
+type_species: Chlustinia keyserlingi
+type_species_note: The only valid species.
+summary: A spiny odontopleurid trilobite of the Late Ordovician, found in the Czech Republic, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 459.7
+  last_ma: 443.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Chlustinia keyserlingi
+  authority: (Barrande 1846)
+  first_ma: 459.3
+  last_ma: 443.1
+  interval: Middle Ordovician-Late Ordovician–Late Ordovician
+  reference: original description
+formations:
+- formation: Zahorany
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Prague]
+  interval: Berounian–Late Ordovician
+  occurrences: 3
+  ma: [443.1, 459.7]
+  id: zahorany-czech-republic
+- formation: Králuv Dvur
+  group: ''
+  members: [Level B]
+  country: Czech Republic
+  regions: [Praha]
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
+- formation: Bohdalec
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Bohdalec
+  occurrences: 1
+  ma: [445.2, 459.3]
+  id: bohdalec-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: P. A. Jell and J. M. Adrain. 2002. Available generic names for trilobites. Memoirs of the Queensland Museum
+    48(2):331-553
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chlustinia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chlustinia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

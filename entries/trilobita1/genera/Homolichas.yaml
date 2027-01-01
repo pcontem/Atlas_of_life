@@ -1,0 +1,72 @@
+name: Homolichas
+rank: genus
+parent: lichidae
+incertae_sedis: false
+placement_note: ''
+authority: Schmidt 1885
+type_species: ''
+type_species_note: ''
+summary: A lichid trilobite of the Middle Ordovician, found in the Mednikovo Formation of Russia, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 459.7
+  last_ma: 458
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Homolichas depressus
+  authority: (Angelin 1854)
+  first_ma: 459.7
+  last_ma: 458
+  interval: Middle Ordovician-Late Ordovician
+  reference: ''
+- name: Homolichas oelandicus
+  authority: (Angelin 1854)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Mednikovo
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Uhaku
+  occurrences: 1
+  ma: [458.0, 459.7]
+  id: mednikovo-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. Schmidt. 1885. Revision der Ostbaltischen Silurischen Trilobiten. Abtheilung II. Acidaspiden und Lichiden.
+    Mémoires de 'Académie Impériale des Sciences de St. Pétersbourg, VII Série 33(1):1-127
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Homolichas (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homolichas
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,66 @@
+name: Proceratocephala
+rank: genus
+parent: miraspidinae
+incertae_sedis: false
+placement_note: ''
+authority: Prantl and Pribyl 1949
+type_species: Proceratocephala terribilis
+type_species_note: The only valid species.
+summary: A Late Ordovician odontopleurid trilobite with long, slender horns on the head.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: Long, slender horns on the head.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 450.1
+  last_ma: 445.2
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Proceratocephala terribilis
+  authority: (Reed 1914)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Králuv Dvur
+  group: ''
+  members: [Level B]
+  country: Czech Republic
+  regions: [Praha]
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proceratocephala (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proceratocephala
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

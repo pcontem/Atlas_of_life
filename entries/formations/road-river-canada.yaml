@@ -1,26 +1,139 @@
 id: road-river-canada
 name: Road River
 rank: formation
-group: ''
+group: Cow Head
 country: Canada
-regions: [Northwest Territories, Yukon, Yukon Territory]
+regions:
+- New Brunswick
+- Newfoundland and Labrador
+- Northwest Territories
+- Northwest Territories and Yukon
+- Nunavut
+- Quebec
+- Québec
+- Yukon
+- Yukon Territory
 location:
-  lat: 65.0
-  lng: -136.0
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 65.05
+  lng: -136.683
+  basis: median of 99 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 443.1
-  last_ma: 413.02
+  first_ma: 497.0
+  last_ma: 410.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - deep subtidal indet.
-- basinal (carbonate)
 - offshore
+- carbonate indet.
 - marine indet.
+- slope
+- basinal (siliciclastic)
+- offshore indet.
 - deep subtidal shelf
-lithology: [lime mudstone, '"shale"', mudstone, '"carbonate"']
-pbdb_collections: ['5715', '23078', '23099', '114977', '237812', '237813']
-includes: []
+- basinal (carbonate)
+lithology: ['"shale"', '"limestone"', lime mudstone, not reported]
+pbdb_collections:
+- '302'
+- '316'
+- '341'
+- '402'
+- '403'
+- '514'
+- '515'
+- '540'
+- '592'
+- '5715'
+- '23078'
+- '23099'
+- '25166'
+- '25167'
+- '25168'
+- '25268'
+- '25269'
+- '25270'
+- '25271'
+- '25272'
+- '25273'
+- '25331'
+- '25333'
+- '25338'
+- '25341'
+- '25343'
+- '25344'
+- '25345'
+- '25484'
+- '25490'
+- '25491'
+- '25492'
+- '25496'
+- '25497'
+- '25504'
+- '25505'
+- '25512'
+- '25513'
+- '25515'
+- '25516'
+- '25529'
+- '25530'
+- '25531'
+- '25532'
+- '25533'
+- '25554'
+- '25555'
+- '25585'
+- '25589'
+- '25594'
+- '25606'
+- '25629'
+- '25630'
+- '25631'
+- '25633'
+- '25636'
+- '25637'
+- '25643'
+- '25644'
+- '25743'
+- '25745'
+- '25746'
+- '25755'
+- '114843'
+- '114844'
+- '114845'
+- '114846'
+- '114847'
+- '114848'
+- '114849'
+- '114850'
+- '114851'
+- '114852'
+- '114853'
+- '114854'
+- '114855'
+- '114856'
+- '114860'
+- '114942'
+- '114944'
+- '114945'
+- '114946'
+- '114948'
+- '114950'
+- '114952'
+- '114955'
+- '114957'
+- '114959'
+- '114962'
+- '114963'
+- '114965'
+- '114974'
+- '114976'
+- '114977'
+- '114980'
+- '114983'
+- '235805'
+- '237812'
+- '237813'
+includes:
+- PBDB collection “Ampyx-Triarthrus biofacies, Road River Fm.” has no formation but is a locality of the Road River.
 summary: ''
 paleoenvironment: ''
 sources:

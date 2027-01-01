@@ -5,16 +5,28 @@ group: Batun
 country: Russia
 regions: [Gorny Altai, Siberia]
 location:
-  lat: 51.436
-  lng: 82.618
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 51.607
+  lng: 82.938
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 477.1
   last_ma: 458.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal, carbonate indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['194972', '205664', '206166']
+environment: [open shallow subtidal, marine indet., carbonate indet.]
+lithology: [siltstone, '"limestone"', '"shale"', mudstone]
+pbdb_collections:
+- '194972'
+- '194973'
+- '194974'
+- '205664'
+- '206141'
+- '206142'
+- '206143'
+- '206145'
+- '206146'
+- '206147'
+- '206165'
+- '206166'
 includes: []
 summary: ''
 paleoenvironment: ''

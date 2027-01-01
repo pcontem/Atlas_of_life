@@ -1,0 +1,85 @@
+name: Airograptus
+rank: genus
+parent: dendrograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Ruedemann 1916
+type_species: ''
+type_species_note: ''
+summary: A tree-like sea-floor graptolite of the Early and Middle Ordovician, found in China and Algeria.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 486.4
+  last_ma: 458.2
+  early_interval: Tremadocian
+  late_interval: Darriwilian
+  pbdb_occurrences: 4
+  note: ''
+species: []
+formations:
+- formation: YeLi
+  group: ''
+  members: []
+  country: China
+  regions: [JiLin]
+  interval: Tremadoc
+  occurrences: 2
+  ma: [477.1, 486.4]
+  id: yeli-china
+- formation: YehLi
+  group: ''
+  members: []
+  country: China
+  regions: [LiaoNing]
+  interval: Tremadoc
+  occurrences: 1
+  ma: [477.1, 486.4]
+  id: yehli-china
+- formation: Zaouïa Schists
+  group: ''
+  members: []
+  country: Algeria
+  regions: []
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: zaouia-schists-algeria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d7ad2400-3a4c-44ab-b385-477d8bcae1e7/vector.svg
+  png: https://images.phylopic.org/images/d7ad2400-3a4c-44ab-b385-477d8bcae1e7/raster/688x1536.png
+  page: https://www.phylopic.org/images/d7ad2400-3a4c-44ab-b385-477d8bcae1e7
+  attribution: Martin Smith, adapted from Jörg Maletz (2020, Fig. 5.2b)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Airograptus furciferus
+  matched: Airograptus
+  genus_level: true
+sources:
+- kind: literature
+  text: W. Kiessling. 2003. Personal data.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Airograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Airograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

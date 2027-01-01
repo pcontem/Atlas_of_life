@@ -7,16 +7,18 @@ regions: [Northwest Territories, Nunavut]
 location:
   lat: 77.517
   lng: -83.967
-  basis: median of 66 PBDB collections that yielded the atlas genera
+  basis: median of 69 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 449.5
+  first_ma: 449.6
   last_ma: 425.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet.]
-lithology: ['"limestone"', dolomite, '"shale"']
+environment: [carbonate indet., marine indet., shallow subtidal indet.]
+lithology: ['"limestone"', dolomite, '"shale"', mudstone]
 pbdb_collections:
+- '26881'
 - '145424'
 - '145433'
+- '184436'
 - '188106'
 - '188107'
 - '188108'
@@ -80,6 +82,7 @@ pbdb_collections:
 - '188194'
 - '188195'
 - '188199'
+- '188783'
 - '188784'
 includes: []
 summary: ''

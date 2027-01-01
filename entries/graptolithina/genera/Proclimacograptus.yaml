@@ -1,0 +1,84 @@
+name: Proclimacograptus
+rank: genus
+parent: climacograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Maletz 1997
+type_species: Proclimacograptus angustatus
+type_species_note: The only valid species.
+summary: A double-rowed planktonic graptolite of the Middle and Late Ordovician, found in China, Latvia and Turkey,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 468
+  last_ma: 443.1
+  early_interval: Darriwilian
+  late_interval: Hirnantian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Proclimacograptus angustatus
+  authority: (Ekström 1937)
+  first_ma: 468
+  last_ma: 443.1
+  interval: Darriwilian–Hirnantian
+  reference: original description
+formations:
+- formation: Nanzheng
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Hirnantian
+  occurrences: 1
+  ma: [443.1, 445.2]
+  id: nanzheng-china
+- formation: Stirnas
+  group: ''
+  members: []
+  country: Latvia
+  regions: []
+  interval: Lasnamagi
+  occurrences: 1
+  ma: [459.7, 461.4]
+  id: stirnas-latvia
+- formation: Karadere
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Black Sea Region]
+  interval: Llanvirn
+  occurrences: 1
+  ma: [458.2, 468.0]
+  id: karadere-turkey
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: D. Goldman, J. Nõlvak, and J. Maletz. 2015. Middle to Late Ordovician graptolite and chitinozoan biostratigraphy
+    of the Kandava-25 drill core in western Latvia. G F F 137(3):197-211
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proclimacograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proclimacograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,74 @@
+name: Brutonia
+rank: genus
+parent: lichakephalidae
+incertae_sedis: false
+placement_note: ''
+authority: Thomas and Holloway 1988
+type_species: Brutonia borealis
+type_species_note: The only valid species.
+summary: An early lichid relative of the middle and late Cambrian, found in Russia, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 499.5
+  last_ma: 486.85
+  early_interval: Guzhangian
+  late_interval: Furongian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Brutonia borealis
+  authority: (Tchernysheva 1960)
+  first_ma: 499.5
+  last_ma: 486.85
+  interval: Guzhangian–Furongian
+  reference: original description
+formations:
+- formation: Kulyumbe
+  group: ''
+  members: [Tavgi]
+  country: Russia
+  regions: [Krasnoyar]
+  interval: Tavgian
+  occurrences: 1
+  ma: [486.85, 497.0]
+  id: kulyumbe-russia
+- formation: Chukukska
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakut]
+  interval: Ayusokkanian
+  occurrences: 1
+  ma: [497.0, 499.5]
+  id: chukukska-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brutonia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brutonia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

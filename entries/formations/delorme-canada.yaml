@@ -6,20 +6,28 @@ country: Canada
 regions: [Northwest Territories]
 location:
   lat: 62.481
-  lng: -124.783
-  basis: median of 22 PBDB collections that yielded the atlas genera
+  lng: -125.25
+  basis: median of 37 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 426.7
-  last_ma: 399.5
+  first_ma: 432.9
+  last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - marine indet.
+- slope
 - lagoonal/restricted shallow subtidal
+- offshore shelf
 - open shallow subtidal
-- peritidal
 - shallow subtidal indet.
-lithology: ['"carbonate"', dolomite, lime mudstone]
+- peritidal
+lithology: ['"carbonate"', '"limestone"', dolomite, lime mudstone]
 pbdb_collections:
+- '3916'
+- '3923'
+- '3924'
+- '3928'
+- '3930'
+- '3931'
 - '5719'
 - '5742'
 - '5743'
@@ -34,6 +42,15 @@ pbdb_collections:
 - '5764'
 - '5765'
 - '5766'
+- '26035'
+- '26042'
+- '26048'
+- '26049'
+- '26050'
+- '26051'
+- '26059'
+- '26063'
+- '26064'
 - '237827'
 - '237829'
 - '237843'

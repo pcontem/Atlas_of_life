@@ -5,9 +5,9 @@ group: ''
 country: Sweden
 regions: [Gotland]
 location:
-  lat: 57.367
-  lng: 18.225
-  basis: median of 20 PBDB collections that yielded the atlas genera
+  lat: 57.35
+  lng: 18.2
+  basis: median of 22 PBDB collections that yielded the atlas genera
 age:
   first_ma: 430.6
   last_ma: 426.7
@@ -16,8 +16,10 @@ environment:
 - deep subtidal ramp
 - lagoonal/restricted shallow subtidal
 - open shallow subtidal
+- carbonate indet.
 - sand shoal
-lithology: [wackestone, grainstone, lime mudstone, rudstone]
+- marine indet.
+lithology: [wackestone, grainstone, rudstone, '"limestone"']
 pbdb_collections:
 - '163529'
 - '163530'
@@ -39,6 +41,8 @@ pbdb_collections:
 - '179988'
 - '179989'
 - '179990'
+- '193022'
+- '228990'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,78 @@
+name: Neodiversograptus
+rank: genus
+parent: monograptidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: A single-rowed planktonic graptolite of the late Silurian, found in Lithuania, the Czech Republic and Poland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 426.7
+  last_ma: 422.7
+  early_interval: Gorstian
+  late_interval: Ludlow
+  pbdb_occurrences: 5
+  note: ''
+species: []
+formations:
+- formation: Rusne
+  group: Varmia
+  members: [Lasai, Mamiai]
+  country: Lithuania
+  regions: []
+  interval: Ludlow
+  occurrences: 3
+  ma: [422.7, 426.7]
+  id: rusne-lithuania
+- formation: Kopanina
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Gorstian
+  occurrences: 1
+  ma: [425.0, 426.7]
+  id: kopanina-czech-republic
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Ludlow
+  occurrences: 1
+  ma: [422.7, 426.7]
+  id: unnamed-borehole-bialopole-upper-mielnikian-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neodiversograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neodiversograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
+  reviews: []

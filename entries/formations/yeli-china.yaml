@@ -3,18 +3,19 @@ name: Yeli
 rank: formation
 group: ''
 country: China
-regions: [HeBei, ShanXi]
+regions: [HeBei, JiLin, ShanXi]
 location:
-  lat: 39.0
+  lat: 40.0
   lng: 115.0
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 486.4
   last_ma: 477.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., deep subtidal shelf]
-lithology: ['"limestone"']
-pbdb_collections: ['7958', '7964', '7976', '7977', '8530']
+environment: [shallow subtidal indet., marine indet., deep subtidal shelf, peritidal]
+lithology: ['"limestone"', lime mudstone, '"shale"', dolomite]
+pbdb_collections: ['7958', '7964', '7976', '7977', '7983', '7985', '7997', '8000', '8003', '8530', '21143', '21144',
+  '21145']
 includes: []
 summary: ''
 paleoenvironment: ''
