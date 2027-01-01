@@ -7,26 +7,20 @@ regions: [Mendoza, San Juan]
 location:
   lat: -30.583
   lng: -68.85
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 471.3
   last_ma: 449.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- deep-water indet.
 - carbonate indet.
-- basinal (siliciclastic)
+- deep-water indet.
 - submarine fan
+- basinal (siliciclastic)
 - slope
-- offshore shelf
-- marine indet.
-lithology: ['"shale"', '"limestone"', mudstone, grainstone]
-pbdb_collections: ['8870', '8871', '8886', '8887', '116102', '120528', '195043', '195044', '200114']
-includes:
-- PBDB collection “Deep shelf section, Transition zone between San Juan and Gualcamayo (Los Azules)” has no formation
-  but is a locality of the Los Azules.
-- PBDB collection “Deep water section, Transition zone between San Juan and Gualcamayo (Los Azules)” has no formation
-  but is a locality of the Los Azules.
+lithology: ['"shale"', grainstone, '"limestone"', mudstone]
+pbdb_collections: ['8886', '8887', '116102', '120528', '195043', '195044', '200114']
+includes: []
 summary: ''
 paleoenvironment: ''
 sources:
