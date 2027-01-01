@@ -1,0 +1,156 @@
+name: Kielania
+rank: genus
+parent: harpetidae
+incertae_sedis: false
+placement_note: ''
+authority: Vanek 1963
+type_species: ''
+type_species_note: ''
+summary: A harpetid trilobite of the Early and Middle Devonian, found in the Czech Republic, Canada and Russia,
+  with 5 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 419.62
+  last_ma: 387.95
+  early_interval: Lochkovian
+  late_interval: Early Devonian-Middle Devonian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Kielania (Kielania) obuti
+  authority: Pribyl and Vanek 1986
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Kielania stenolimbata
+  authority: Maksimova 1977
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Kielania triabsidata
+  authority: Ormiston 1971
+  first_ma: 399.5
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Kielania tumula
+  authority: Johnson 2024
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Kielania waageni
+  authority: (Prantl and Pribyl 1954)
+  first_ma: 413.02
+  last_ma: 393.47
+  interval: Pragian–Emsian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members:
+  - Dvorce-Prokop Limestone
+  - Dvorce-Prokop and Reporyje Limestones
+  - Suchomasty Limestone
+  country: Czech Republic
+  regions: [Barrandia]
+  interval: Early Devonian–Middle Devonian
+  occurrences: 4
+  ma: [382.31, 419.62]
+  id: unnamed-dalejan-czech-republic
+- formation: Lochkov
+  group: ''
+  members: [Radotin Limestone]
+  country: Czech Republic
+  regions: [Prague]
+  interval: Lochkovian–Middle Devonian
+  occurrences: 3
+  ma: [382.31, 419.62]
+  id: lochkov-czech-republic
+- formation: Daleje-Trebotov
+  group: ''
+  members: [Suchomasty Limestone]
+  country: Czech Republic
+  regions: []
+  interval: Daleje–Eifelian
+  occurrences: 1
+  ma: [387.95, 410.62]
+  id: daleje-trebotov-czech-republic
+- formation: Lochkow
+  group: ''
+  members: [Radotini]
+  country: Czech Republic
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: lochkow-czech-republic
+- formation: Disappointment Bay
+  group: ''
+  members: [Middle]
+  country: Canada
+  regions: [Nunavut]
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: disappointment-bay-canada
+- formation: Vizhay
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sverdlovskaya Oblast]
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: vizhay-russia
+- formation: Praha
+  group: ''
+  members: [Dvorce-Prokop Limestone]
+  country: Czech Republic
+  regions: []
+  interval: Zlichovian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: praha-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Johnson, Robert. G. 2024. Devonian Harpetidae from the central and eastern Anti–Atlas, Morocco. Zootaxa
+    5450(1): 1–185. doi:10.11646/zootaxa.5450.1.1'
+- kind: literature
+  text: 'McNamara, Kenneth; Feist, Raimund; Ebach, Malte 2009. Patterns of Evolution and Extinction in the Last
+    Harpetid Trilobites During the Late Devonian (Frasnian). Palaeontology 52(1): 11–33. doi:10.1111/j.1475-4983.2008.00832.x'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kielania (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kielania
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kielania”. English Wikipedia, revision 1392257160.
+  url: https://en.wikipedia.org/w/index.php?title=Kielania&oldid=1392257160
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

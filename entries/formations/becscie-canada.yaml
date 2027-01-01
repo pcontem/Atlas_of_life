@@ -1,20 +1,28 @@
 id: becscie-canada
 name: Becscie
 rank: formation
-group: ''
+group: Anticosti
 country: Canada
-regions: [Quebec]
+regions: [Quebec, Québec]
 location:
-  lat: 49.65
-  lng: -63.383
-  basis: median of 100 PBDB collections that yielded the atlas genera
+  lat: 49.683
+  lng: -63.65
+  basis: median of 123 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 443.1
-  last_ma: 438.6
+  first_ma: 445.2
+  last_ma: 438.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal indet., offshore indet., carbonate indet.]
-lithology: [mudstone, '"limestone"']
+environment:
+- deep subtidal indet.
+- open shallow subtidal
+- carbonate indet.
+- offshore indet.
+lithology: [mudstone, '"limestone"', grainstone]
 pbdb_collections:
+- '24349'
+- '24372'
+- '24387'
+- '24447'
 - '142516'
 - '142517'
 - '142518'
@@ -112,6 +120,25 @@ pbdb_collections:
 - '145435'
 - '145440'
 - '145441'
+- '184369'
+- '184371'
+- '184376'
+- '184378'
+- '184379'
+- '184380'
+- '184381'
+- '184388'
+- '184397'
+- '184400'
+- '184401'
+- '184403'
+- '184404'
+- '184411'
+- '184412'
+- '184413'
+- '184997'
+- '185536'
+- '185539'
 - '186438'
 - '186440'
 - '186441'

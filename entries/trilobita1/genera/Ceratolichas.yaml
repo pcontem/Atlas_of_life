@@ -1,0 +1,81 @@
+name: Ceratolichas
+rank: genus
+parent: lichinae
+incertae_sedis: false
+placement_note: ''
+authority: Hall and Clarke 1888
+type_species: ''
+type_species_note: ''
+summary: A lichid trilobite of the Early and Middle Devonian, found in the United States and Canada, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 410.62
+  last_ma: 387.95
+  early_interval: Emsian
+  late_interval: Eifelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ceratolichas dracon
+  authority: (Hall and Clarke 1888)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Ceratolichas gryps
+  authority: (Hall and Clarke 1888)
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+formations:
+- formation: Jeffersonville
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Southwoodian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: jeffersonville-united-states
+- formation: Michelle
+  group: ''
+  members: []
+  country: Canada
+  regions: [Yukon]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: michelle-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Hall and J. M. Clarke. 1888. Descriptions of the trilobites and other Crustacea of the Oriskany, Upper
+    Helderberg, Hamilton, Portage, Chemung and Catskill Groups. New York State Geological Survey, Palaeontology
+    of New York 7:1-236
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ceratolichas (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ceratolichas
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,81 @@
+name: Apatolichas
+rank: genus
+parent: lichinae
+incertae_sedis: false
+placement_note: ''
+authority: Whittington 1963
+type_species: Apatolichas jukesi
+type_species_note: The only valid species.
+summary: A lichid trilobite of the Early and Middle Ordovician, found in Canada and the United States, with one
+  species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 486.85
+  last_ma: 457.3
+  early_interval: Early Ordovician
+  late_interval: Middle Ordovician-Late Ordovician
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Apatolichas jukesi
+  authority: (Billings 1865)
+  first_ma: 486.85
+  last_ma: 457.3
+  interval: Early Ordovician–Middle Ordovician-Late Ordovician
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Cow Head
+  members: []
+  country: Canada
+  regions: [Newfoundland, Newfoundland and Labrador]
+  interval: Early Ordovician–Whiterockian
+  occurrences: 3
+  ma: [457.3, 486.85]
+  id:
+  - cow-head-group-canada
+  - humber-arm-group-canada
+  - unnamed-alpha-boulder-table-head-canada
+- formation: Antelope Valley
+  group: Pogonip
+  members: []
+  country: United States
+  regions: [California, Nevada]
+  interval: Whiterockian
+  occurrences: 3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: H. B. Whittington. 1963. Middle Ordovician trilobites from Lower Head, western Newfoundland. Bulletin of
+    the Museum of Comparative Zoology 129(1):1-118
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Apatolichas (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Apatolichas
+- kind: encyclopedia
+  text: Wikipedia contributors. “Apatolichas”. English Wikipedia, revision 1392255383.
+  url: https://en.wikipedia.org/w/index.php?title=Apatolichas&oldid=1392255383
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

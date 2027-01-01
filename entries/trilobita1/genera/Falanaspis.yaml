@@ -1,0 +1,141 @@
+name: Falanaspis
+rank: genus
+parent: alsataspididae
+incertae_sedis: false
+placement_note: ''
+authority: Tjernvik 1956
+type_species: ''
+type_species_note: ''
+summary: An alsataspidid trilobite of the Early and Middle Ordovician, found in Norway and Sweden, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 486.85
+  last_ma: 457.3
+  early_interval: Tremadocian
+  late_interval: Middle Ordovician-Late Ordovician
+  pbdb_occurrences: 20
+  note: ''
+species:
+- name: Falanaspis aliena
+  authority: Tjernvik 1956
+  first_ma: 486.85
+  last_ma: 471.3
+  interval: Tremadocian–Floian
+  reference: ''
+- name: Falanaspis extensa
+  authority: Fortey 1975
+  first_ma: 475.6
+  last_ma: 457.3
+  interval: Floian–Middle Ordovician-Late Ordovician
+  reference: ''
+formations:
+- formation: Tøyen
+  group: ''
+  members: [Hagastrand]
+  country: Norway
+  regions: [Eiker-Sandsvær, Ringerike]
+  interval: Tremadocian–Floian
+  occurrences: 6
+  ma: [471.3, 486.85]
+  id: tyen-norway
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Tremadocian–Arenig
+  occurrences: 4
+  ma: [468.0, 486.85]
+  id:
+  - unnamed-finngrundet-drill-core-62-25-m-sweden
+  - unnamed-hunneberg-group-dark-limestone-shale-biota-vastergotland-sweden
+  - unnamed-lower-arenig-autochthonous-limestones-in-jamtland-region-sweden-sweden
+  - unnamed-lower-arenig-limestone-composite-oland-sweden-sweden
+- formation: Valhallfonna
+  group: ''
+  members: [Olenidsletta]
+  country: Norway
+  regions: [Spitsbergen]
+  interval: Billingen–Whiterockian
+  occurrences: 4
+  ma: [457.3, 475.6]
+  id: valhallfonna-norway
+- formation: Bjørkåsholmen
+  group: ''
+  members: []
+  country: Norway
+  regions: [Ringerike]
+  interval: Lancefieldian
+  occurrences: 2
+  ma: [474.9, 484.3]
+  id: bjrkasholmen-norway
+- formation: Bjorkasholmen
+  group: ''
+  members: []
+  country: Norway
+  regions: [Oslo]
+  interval: Varangu
+  occurrences: 1
+  ma: [482.9, 483.8]
+  id: bjorkasholmen-norway
+- formation: Latorp
+  group: ''
+  members: [Lower Planilimbata Limestone]
+  country: Sweden
+  regions: []
+  interval: Hunneberg
+  occurrences: 1
+  ma: [475.6, 482.9]
+  id: latorp-sweden
+- formation: Bjørkåsholmen
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Varangu
+  occurrences: 1
+  ma: [482.9, 483.8]
+  id: bjrkasholmen-sweden
+- formation: Tøyen
+  group: ''
+  members: [Hagastrand]
+  country: Sweden
+  regions: [Västergötland]
+  interval: Lancefieldian
+  occurrences: 1
+  ma: [474.9, 484.3]
+  id: tyen-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Falanaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Falanaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Falanaspis”. English Wikipedia, revision 1321997187.
+  url: https://en.wikipedia.org/w/index.php?title=Falanaspis&oldid=1321997187
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

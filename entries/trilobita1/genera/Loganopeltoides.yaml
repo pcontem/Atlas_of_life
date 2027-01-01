@@ -1,0 +1,134 @@
+name: Loganopeltoides
+rank: genus
+parent: harpididae
+incertae_sedis: false
+placement_note: ''
+authority: Rasetti 1945
+type_species: ''
+type_species_note: ''
+summary: A harpidid trilobite of the late Cambrian and Early Ordovician, found in Canada, Kazakhstan and China,
+  with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 497
+  last_ma: 475.3
+  early_interval: Paibian
+  late_interval: Early Ordovician
+  pbdb_occurrences: 22
+  note: ''
+species:
+- name: Loganopeltoides minuta
+  authority: (Rasetti 1944)
+  first_ma: 493.5
+  last_ma: 486.85
+  interval: Furongian–Stage 10
+  reference: ''
+- name: Loganopeltoides proprius
+  authority: Ergaliev 1980
+  first_ma: 491.5
+  last_ma: 486.85
+  interval: Furongian
+  reference: ''
+- name: Loganopeltoides zenkeri
+  authority: (Billings 1860)
+  first_ma: 493.5
+  last_ma: 475.3
+  interval: Furongian–Early Ordovician
+  reference: ''
+formations:
+- formation: Shallow Bay
+  group: Cow Head
+  members: [Downes Point, Tuckers Cove]
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Sunwaptan–Tremadocian
+  occurrences: 7
+  ma: [477.1, 493.5]
+  id: shallow-bay-canada
+- formation: Bestogai
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Batyrbaian
+  occurrences: 5
+  ma: [486.85, 491.5]
+  id: bestogai-kazakhstan
+- formation: Levis Conglomerate
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Trempealeauan
+  occurrences: 4
+  ma: [486.85, 490.2]
+  id: levis-conglomerate-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Newfoundland, Quebec]
+  interval: Trempealeauan–Tremadocian
+  occurrences: 3
+  ma: [477.1, 490.2]
+  id:
+  - levis-canada
+  - unnamed-0-5-miles-south-of-the-mouth-of-serpentine-river-canada
+- formation: Rabbitkettle
+  group: ''
+  members: []
+  country: Canada
+  regions: [Yukon]
+  interval: Franconian
+  occurrences: 1
+  ma: [486.85, 497.0]
+  id: rabbitkettle-canada
+- formation: Huayansi
+  group: ''
+  members: []
+  country: China
+  regions: [Zhejiang]
+  interval: Paibian
+  occurrences: 1
+  ma: [494.2, 497.0]
+  id: huayansi-china
+- formation: Levis
+  group: ''
+  members: [Conglomerate 4]
+  country: Canada
+  regions: [Quebec]
+  interval: Stairsian–Tulean
+  occurrences: 1
+  ma: [475.3, 483.4]
+  id: levis-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Loganopeltoides (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Loganopeltoides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,19 +3,34 @@ name: Las Aguaditas
 rank: formation
 group: ''
 country: Argentina
-regions: []
+regions: [San Juan]
 location:
   lat: -30.358
   lng: -68.8
-  basis: median of 20 PBDB collections that yielded the atlas genera
+  basis: median of 32 PBDB collections that yielded the atlas genera
 age:
   first_ma: 469.4
   last_ma: 449.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal indet., deep subtidal shelf, open shallow subtidal]
-lithology: [packstone, '"limestone"', wackestone]
+environment:
+- deep subtidal indet.
+- deep subtidal shelf
+- open shallow subtidal
+- marine indet.
+lithology: [packstone, marl, '"limestone"', wackestone]
 pbdb_collections:
 - '8776'
+- '70621'
+- '70622'
+- '70623'
+- '70624'
+- '70625'
+- '70626'
+- '70627'
+- '70628'
+- '73369'
+- '73370'
+- '73378'
 - '210420'
 - '210423'
 - '210425'
@@ -35,6 +50,7 @@ pbdb_collections:
 - '210459'
 - '210460'
 - '210668'
+- '281643'
 includes: []
 summary: ''
 paleoenvironment: ''

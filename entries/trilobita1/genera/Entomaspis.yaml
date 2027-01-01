@@ -1,0 +1,117 @@
+name: Entomaspis
+rank: genus
+parent: entomaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Ulrich 1931
+type_species: Entomaspis radiatus
+type_species_note: The only valid species listed by PBDB.
+summary: A harpetid trilobite of the end of the Cambrian with a vaulted, bonnet-shaped head and long curved cheek
+  spines.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: A bonnet-shaped head longer and wider than the body behind it.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 490.2
+  last_ma: 481.7
+  early_interval: Stage 10
+  late_interval: Tremadocian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Entomaspis radiatus
+  authority: Ulrich et al. 1930
+  first_ma: 490.2
+  last_ma: 486.85
+  interval: Stage 10
+  reference: original description
+formations:
+- formation: Eminence
+  group: ''
+  members: [Upper Beds]
+  country: United States
+  regions: [Missouri]
+  interval: Trempealeauan
+  occurrences: 4
+  ma: [486.85, 490.2]
+  id: eminence-united-states
+- formation: Garden City
+  group: ''
+  members: []
+  country: United States
+  regions: [Idaho]
+  interval: Stairsian
+  occurrences: 2
+  ma: [481.7, 483.4]
+  id: garden-city-united-states
+- formation: Trempealeau
+  group: ''
+  members: [Lodi]
+  country: United States
+  regions: [Wisconsin]
+  interval: Trempealeauan
+  occurrences: 1
+  ma: [486.85, 490.2]
+  id: trempealeau-united-states
+- formation: Conococheague
+  group: ''
+  members: []
+  country: United States
+  regions: [Pennsylvania]
+  interval: Trempealeauan
+  occurrences: 1
+  ma: [486.85, 490.2]
+  id: conococheague-united-states
+- formation: St. Lawrence
+  group: ''
+  members: [Lodi]
+  country: United States
+  regions: [Wisconsin]
+  interval: Trempealeauan
+  occurrences: 1
+  ma: [486.85, 490.2]
+  id: st-lawrence-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Entomaspis radiata.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/5/55/Entomaspis_radiata.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Entomaspis_radiata.JPG
+  artist: Apokryltaros
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-11-24'
+  caption: Life restoration of Entomaspis radiata
+  width: 378
+  height: 500
+  review: unreviewed
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Entomaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Entomaspis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Entomaspis”. English Wikipedia, revision 1392247473.
+  url: https://en.wikipedia.org/w/index.php?title=Entomaspis&oldid=1392247473
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

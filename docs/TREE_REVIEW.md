@@ -1780,3 +1780,11 @@ Sources: the Wikipedia revisions cited in the clade entries, with the studies th
 - **Vetulicolia** and **Cambroernida** hang from Deuterostomia. Most studies put the first on the stem of the chordates and the second near echinoderms and hemichordates. *Yunnanozoon* stands beside them.
 - *Dinomischus*, *Daihua*, *Xianguangia* and *Siphusauctum* stand in Ctenophora, *incertae sedis*. *Nectocaris*, *Nektognathus* and *Nectocotis* stand in Bilateria: the 2025 study points to the arrow worms, a group the tree does not have yet.
 - **Halwaxiida** is not used (most analyses do not recover it): Halkieriidae, *Wiwaxia* and *Orthrozanclus* stand in Spiralia.
+
+## 2027-01-01 — Trilobites I
+Sources: the Wikipedia revisions cited in the clade entries (with Pollitt and colleagues 2005 for the lichids and Bignon and colleagues 2020 for the trinucleids) and PBDB.
+- **Lichida**, **Odontopleurida**, **Harpetida** and **Trinucleida** hang from Trilobita. Trinucleida is an order of its own (Bignon and colleagues 2020), no longer a superfamily of Asaphida.
+- **Damesellidae** stands in Lichida, as in PBDB; English Wikipedia has it in Odontopleurida. Some authors unite the two orders.
+- **Lichidae**: only Lichinae (with the tribes Lichini, Platylichini, Tetralichini, Echinolichini and Dicranopeltini) and Trochurinae are used; *Homolichas* and *Leiolichas* (Homolichinae) and the genera without a subfamily stand in the family. Dorypygellidae, with two genera, has no clade.
+- **Odontopleuridae**: Odontopleurinae, Miraspidinae (with Ceratocephalinae) and Apianurinae; the genera of Acidaspidinae and Koneprusiinae, and those without a subfamily, stand in the family.
+- **Liostracinidae** is left for the other trilobites, as in PBDB.

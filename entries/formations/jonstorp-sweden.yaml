@@ -3,18 +3,30 @@ name: Jonstorp
 rank: formation
 group: ''
 country: Sweden
-regions: [Dalarne]
+regions: [Dalarne, Öland]
 location:
   lat: 60.937
   lng: 15.076
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 449.5
+  first_ma: 449.9
   last_ma: 445.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [carbonate indet., marine indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['159344', '173712', '173713', '173714', '173715', '173716', '173717', '173718', '173723', '173724']
+lithology: ['"limestone"', mudstone, '"shale"']
+pbdb_collections:
+- '159344'
+- '163432'
+- '164577'
+- '173712'
+- '173713'
+- '173714'
+- '173715'
+- '173716'
+- '173717'
+- '173718'
+- '173723'
+- '173724'
 includes: []
 summary: ''
 paleoenvironment: ''

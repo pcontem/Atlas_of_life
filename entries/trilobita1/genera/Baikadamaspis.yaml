@@ -1,0 +1,90 @@
+name: Baikadamaspis
+rank: genus
+parent: entomaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Ergaliev 1980
+type_species: ''
+type_species_note: ''
+summary: An entomaspidid trilobite of the middle and late Cambrian, found in Kazakhstan, China and South Korea,
+  with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 500.5
+  last_ma: 486.85
+  early_interval: Guzhangian
+  late_interval: Furongian
+  pbdb_occurrences: 43
+  note: ''
+species:
+- name: Baikadamaspis jikdongensis
+  authority: Park and Choi 2011
+  first_ma: 497
+  last_ma: 486.85
+  interval: Furongian
+  reference: ''
+- name: Baikadamaspis proprius
+  authority: Ergaliev 1980
+  first_ma: 497
+  last_ma: 492.8
+  interval: Furongian
+  reference: ''
+formations:
+- formation: Zhumabai
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Sakian
+  occurrences: 17
+  ma: [492.8, 497.0]
+  id: zhumabai-kazakhstan
+- formation: Huaqiao
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Guzhangian–Paibian
+  occurrences: 16
+  ma: [494.2, 500.5]
+  id: huaqiao-china
+- formation: Sesong
+  group: ''
+  members: []
+  country: South Korea
+  regions: []
+  interval: Furongian
+  occurrences: 10
+  ma: [486.85, 497.0]
+  id: sesong-south-korea
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. K. Ergaliev. 1980. Trilobity srednego i verkhnego Kembriya Malogo Karatau [Middle and Upper Cambrian
+    trilobites from Malyy Karatau]
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Baikadamaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Baikadamaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

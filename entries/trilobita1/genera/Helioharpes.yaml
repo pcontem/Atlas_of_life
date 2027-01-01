@@ -1,0 +1,155 @@
+name: Helioharpes
+rank: genus
+parent: harpetidae
+incertae_sedis: false
+placement_note: ''
+authority: Pribyl and Vanek 1981
+type_species: ''
+type_species_note: ''
+summary: A harpetid trilobite of the Early and Middle Devonian, found in the Czech Republic, Morocco and Germany,
+  with 8 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 413.02
+  last_ma: 382.31
+  early_interval: Pragian
+  late_interval: Givetian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Helioharpes aougili
+  authority: Johnson 2024
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Helioharpes dorbignyanus
+  authority: (Barrande 1842)
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+- name: Helioharpes dvorcensis
+  authority: (Prantl and Pribyl 1954)
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+- name: Helioharpes gracilis
+  authority: (Münster 1840)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Helioharpes kayseri
+  authority: (Novák 1890)
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+- name: Helioharpes perradiatus
+  authority: (Richter and Richter 1943)
+  first_ma: 410.62
+  last_ma: 387.95
+  interval: Emsian–Eifelian
+  reference: ''
+- name: Helioharpes radians
+  authority: (Richter 1863)
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Helioharpes transiens
+  authority: (Barrande 1872)
+  first_ma: 393.47
+  last_ma: 382.31
+  interval: Middle Devonian–Givetian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: [Dvorce-Prokop Limestone, Dvorce-Prokop and Reporyje Limestones]
+  country: Czech Republic
+  regions: []
+  interval: Pragian–Middle Devonian
+  occurrences: 3
+  ma: [382.31, 413.02]
+  id:
+  - unnamed-dvorce-prokop-limestone-of-the-pragian-czech-republic
+  - unnamed-reedops-odontochile-assemblage-of-the-pragian-assemblage-7-czech-republic
+- formation: Srbsko
+  group: ''
+  members: [Kacak, Kacak and Roblin, Roblin]
+  country: Czech Republic
+  regions: [Barrandia]
+  interval: Eifelian–Givetian
+  occurrences: 3
+  ma: [382.31, 393.47]
+  id: srbsko-czech-republic
+- formation: Chotec
+  group: ''
+  members: [Acanthopyge Limestone]
+  country: Czech Republic
+  regions: [Koneprusy]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: chotec-czech-republic
+- formation: Unnamed unit
+  group: Bou Tchrafine
+  members: []
+  country: Morocco
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: tafilalt-limestone-morocco
+- formation: Akrech
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: akrech-morocco
+- formation: Tentakulitenschiefer
+  group: ''
+  members: []
+  country: Germany
+  regions: [Thuringia]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: tentakulitenschiefer-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Helioharpes (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Helioharpes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

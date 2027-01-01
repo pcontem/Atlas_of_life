@@ -1,0 +1,95 @@
+name: Adelogonus
+rank: genus
+parent: damesellidae
+incertae_sedis: false
+placement_note: ''
+authority: Opik 1967
+type_species: ''
+type_species_note: ''
+summary: A late Cambrian damesellid trilobite found in northern Australia and in Hunan, China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 500.5
+  last_ma: 497
+  early_interval: Guzhangian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Adelogonus hunanensis
+  authority: Peng et al. 2004
+  first_ma: 500.5
+  last_ma: 497
+  interval: Guzhangian
+  reference: ''
+- name: Adelogonus prichardi
+  authority: Smith et al. 2018
+  first_ma: 499
+  last_ma: 497
+  interval: Guzhangian
+  reference: ''
+formations:
+- formation: Huaqiao
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Guzhangian
+  occurrences: 4
+  ma: [497.0, 500.5]
+  id: huaqiao-china
+- formation: Goyder
+  group: Pertaoorrta
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Mindyallan
+  occurrences: 1
+  ma: [497.0, 499.0]
+  id: goyder-australia
+- formation: O'Hara Shale
+  group: ''
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Mindyallan
+  occurrences: 1
+  ma: [497.0, 499.0]
+  id: o-hara-shale-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Smith, Patrick M.; Paterson, John R.; Brock, Glenn A. 2018. Trilobites and agnostids from the Goyder Formation
+    (Cambrian Series 3, Guzhangian; Mindyallan), Amadeus Basin, central Australia. Zootaxa 4396(1): 1–67. doi:10.11646/zootaxa.4396.1.1'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Adelogonus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Adelogonus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Adelogonus”. English Wikipedia, revision 1391842702.
+  url: https://en.wikipedia.org/w/index.php?title=Adelogonus&oldid=1391842702
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

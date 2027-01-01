@@ -1,0 +1,75 @@
+name: Conococheaguea
+rank: genus
+parent: heterocaryonidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Conococheaguea ovata
+type_species_note: The only valid species.
+summary: A heterocaryonid trilobite of the late Cambrian, found in the United States and Canada, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 493.5
+  last_ma: 486.85
+  early_interval: Furongian
+  late_interval: Stage 10
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Conococheaguea ovata
+  authority: Rasetti 1959
+  first_ma: 490.2
+  last_ma: 486.85
+  interval: Stage 10
+  reference: original description
+formations:
+- formation: Conococheague
+  group: ''
+  members: []
+  country: United States
+  regions: [Maryland, Pennsylvania]
+  interval: Trempealeauan
+  occurrences: 3
+  ma: [486.85, 490.2]
+  id: conococheague-united-states
+- formation: Mistaya
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Sunwaptan
+  occurrences: 2
+  ma: [488.9, 493.5]
+  id: mistaya-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. Rasetti. 1959. Trempealeauian Trilobites from the Conococheague, Frederick, and Grove Limestones of the
+    Central Appalachians. Journal of Paleontology 33(3):375-398
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Conococheaguea (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Conococheaguea
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

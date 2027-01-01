@@ -1,26 +1,52 @@
 id: road-river-canada
 name: Road River
 rank: formation
-group: ''
+group: Cow Head
 country: Canada
-regions: [Northwest Territories, Yukon, Yukon Territory]
+regions:
+- Newfoundland and Labrador
+- Northwest Territories
+- Quebec
+- Yukon
+- Yukon Territory
 location:
-  lat: 65.0
-  lng: -136.0
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 63.914
+  lng: -130.0
+  basis: median of 18 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 443.1
+  first_ma: 471.3
   last_ma: 413.02
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - deep subtidal indet.
+- slope
+- marine indet.
+- carbonate indet.
 - basinal (carbonate)
 - offshore
-- marine indet.
 - deep subtidal shelf
-lithology: [lime mudstone, '"shale"', mudstone, '"carbonate"']
-pbdb_collections: ['5715', '23078', '23099', '114977', '237812', '237813']
-includes: []
+lithology: ['"limestone"', lime mudstone, '"shale"', mudstone]
+pbdb_collections:
+- '302'
+- '316'
+- '341'
+- '402'
+- '5715'
+- '23078'
+- '23099'
+- '25166'
+- '25331'
+- '25333'
+- '25341'
+- '25344'
+- '25345'
+- '25505'
+- '25513'
+- '114977'
+- '237812'
+- '237813'
+includes:
+- PBDB collection “Ampyx-Triarthrus biofacies, Road River Fm.” has no formation but is a locality of the Road River.
 summary: ''
 paleoenvironment: ''
 sources:

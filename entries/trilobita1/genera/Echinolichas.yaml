@@ -1,0 +1,125 @@
+name: Echinolichas
+rank: genus
+parent: lichinae
+incertae_sedis: false
+placement_note: ''
+authority: Gürich 1901
+type_species: ''
+type_species_note: ''
+summary: A lichid trilobite of the Middle Devonian, found in the United States and Canada, with 5 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 393.47
+  last_ma: 382.31
+  early_interval: Eifelian
+  late_interval: Givetian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Echinolichas bellamicus
+  authority: (Clarke 1907)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Echinolichas eriopis
+  authority: (Hall 1863)
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+- name: Echinolichas hispidus
+  authority: (Hall and Clarke 1888)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Echinolichas lucasensis
+  authority: Stumm 1967
+  first_ma: 393.47
+  last_ma: 382.31
+  interval: Middle Devonian–Givetian
+  reference: ''
+- name: Echinolichas parallelobatus
+  authority: Fagerstrom 1961
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+formations:
+- formation: Silica
+  group: ''
+  members: []
+  country: United States
+  regions: [Ohio]
+  interval: Cazenovian–Givetian
+  occurrences: 2
+  ma: [382.31, 393.47]
+  id: silica-united-states
+- formation: Onondaga
+  group: ''
+  members: [Moorehouse]
+  country: United States
+  regions: [New York]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: onondaga-united-states
+- formation: Jeffersonville
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Southwoodian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: jeffersonville-united-states
+- formation: Amherstburg
+  group: ''
+  members: [Formosa Reef Limestone]
+  country: Canada
+  regions: [Ontario]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: amherstburg-canada
+- formation: Selinsgrove
+  group: ''
+  members: [Hazard]
+  country: United States
+  regions: [Pennsylvania]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: selinsgrove-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Gürich. 1901. Ueber eine neue Lichas-Art aus dem Devon von Neu-Sud-Wales und über de Gattung Lichas überhaupt.
+    Neues Jahrbuch für Mineralogie, Geologie und Paläontologie 14:519-539
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Echinolichas (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Echinolichas
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

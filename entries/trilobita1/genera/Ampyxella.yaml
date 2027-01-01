@@ -1,0 +1,120 @@
+name: Ampyxella
+rank: genus
+parent: raphiophorinae
+incertae_sedis: false
+placement_note: ''
+authority: Dean 1960
+type_species: Ampyxella aculeata
+type_species_note: The only valid species.
+summary: A blind raphiophorid trilobite of the Late Ordovician, found in Norway, the United Kingdom and China, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 458.2
+  last_ma: 449.5
+  early_interval: Sandbian
+  late_interval: Katian
+  pbdb_occurrences: 20
+  note: ''
+species:
+- name: Ampyxella aculeata
+  authority: Angelin 1854
+  first_ma: 452.8
+  last_ma: 449.9
+  interval: Katian
+  reference: original description
+formations:
+- formation: Solvang
+  group: ''
+  members: [Upper]
+  country: Norway
+  regions: [Baerum, Oslo, Oslo-Asker]
+  interval: Soudleyan–Nabala
+  occurrences: 8
+  ma: [449.9, 458.2]
+  id: solvang-norway
+- formation: Nakkholmen
+  group: ''
+  members: []
+  country: Norway
+  regions: [Oslo-Asker]
+  interval: Oandu
+  occurrences: 4
+  ma: [451.8, 452.8]
+  id: nakkholmen-norway
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Actonian–Onnian
+  occurrences: 3
+  ma: [449.5, 454.0]
+  id: unnamed-onniella-reuschi-chonetoidea-radiatula-association-south-salop-england-uk-united-kingdom
+- formation: YinGan
+  group: ''
+  members: []
+  country: China
+  regions: [XinJiang]
+  interval: Caradoc
+  occurrences: 2
+  ma: [449.5, 458.2]
+  id: yingan-china
+- formation: Onny Shale
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: onny-shale-united-kingdom
+- formation: Jianchaogou
+  group: ''
+  members: []
+  country: China
+  regions: [ShanXi]
+  interval: Actonian–Onnian
+  occurrences: 1
+  ma: [449.5, 454.0]
+  id: jianchaogou-china
+- formation: Acton Scott
+  group: ''
+  members: [Wistanstow]
+  country: United Kingdom
+  regions: [Wales]
+  interval: Actonian
+  occurrences: 1
+  ma: [453.0, 454.0]
+  id: acton-scott-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ampyxella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ampyxella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,83 @@
+name: Hispaniaspis
+rank: genus
+parent: odontopleuridae
+incertae_sedis: false
+placement_note: ''
+authority: Hammann 1992
+type_species: Hispaniaspis morenaica
+type_species_note: The only valid species.
+summary: An Ordovician odontopleurid trilobite from the Sierra Morena of Spain, with a record from Thailand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 459.7
+  last_ma: 445.2
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Katian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Hispaniaspis morenaica
+  authority: (Hammann 1976)
+  first_ma: 459.7
+  last_ma: 450.1
+  interval: Middle Ordovician-Late Ordovician
+  reference: original description
+formations:
+- formation: Bancos Mixtos
+  group: ''
+  members: [Bancs mixtes]
+  country: Spain
+  regions: [Caceres and Cuidad Real, Cuidad Real]
+  interval: Berounian
+  occurrences: 3
+  ma: [450.1, 459.7]
+  id: bancos-mixtos-spain
+- formation: Cystoid Limestone
+  group: ''
+  members: [Rebollarejo, Rebosilla]
+  country: Spain
+  regions: [Aragon]
+  interval: Katian
+  occurrences: 2
+  ma: [445.2, 452.8]
+  id: cystoid-limestone-spain
+- formation: Pa Kae
+  group: Thung Song
+  members: []
+  country: Thailand
+  regions: [Satun]
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: pa-kae-thailand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hispaniaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hispaniaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
