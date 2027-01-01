@@ -1,0 +1,155 @@
+name: Tylograptus
+rank: genus
+parent: sinograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Mu 1957
+type_species: ''
+type_species_note: ''
+summary: A planktonic graptolite of the Early and Middle Ordovician, found in China and Canada, with 4 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 478.8
+  last_ma: 449.5
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Tylograptus globiformis
+  authority: Mu 1957
+  first_ma: 469.4
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: ''
+- name: Tylograptus grandis
+  authority: (Hsu and Chao 1976)
+  first_ma: 469.4
+  last_ma: 449.5
+  interval: Darriwilian–Late Ordovician
+  reference: ''
+- name: Tylograptus intermedius
+  authority: Mu 1957
+  first_ma: 469.4
+  last_ma: 449.5
+  interval: Darriwilian–Late Ordovician
+  reference: ''
+- name: Tylograptus multidentatus
+  authority: (Hsu and Chao 1976)
+  first_ma: 469.4
+  last_ma: 449.5
+  interval: Darriwilian–Late Ordovician
+  reference: ''
+formations:
+- formation: Ningguo
+  group: ''
+  members: []
+  country: China
+  regions: [JiangXi, ZheJiang]
+  interval: Ningkuo
+  occurrences: 6
+  ma: [466.6, 478.8]
+  id: ningguo-china
+- formation: Ningkuo
+  group: ''
+  members: []
+  country: China
+  regions: [Zhejiang]
+  interval: Darriwilian
+  occurrences: 2
+  ma: [458.2, 469.4]
+  id: ningkuo-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [GuangDong]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: unnamed-arenig-assemblage-at-yangmeidong-guangdong-province-china-china
+- formation: Yahua
+  group: ''
+  members: []
+  country: China
+  regions: [Hainan]
+  interval: Llanvirn
+  occurrences: 1
+  ma: [458.2, 468.0]
+  id: yahua-china
+- formation: Jiuxi
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: jiuxi-china
+- formation: Dawan
+  group: ''
+  members: []
+  country: China
+  regions: [AnHui]
+  interval: Dawan
+  occurrences: 1
+  ma: [466.6, 478.8]
+  id: dawan-china
+- formation: Upper Road River
+  group: Road River
+  members: []
+  country: Canada
+  regions: [Yukon]
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: upper-road-river-canada
+- formation: ShiHuiGou
+  group: ''
+  members: []
+  country: China
+  regions: [QingHai]
+  interval: Early Llanvirn
+  occurrences: 1
+  ma: [461.1, 468.0]
+  id: shihuigou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c5287b91-ee9c-452c-b3c4-511f492ebf6e/vector.svg
+  png: https://images.phylopic.org/images/c5287b91-ee9c-452c-b3c4-511f492ebf6e/raster/512x416.png
+  page: https://www.phylopic.org/images/c5287b91-ee9c-452c-b3c4-511f492ebf6e
+  attribution: DW Bapst (modified from Bulman, 1970)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Sinograptus typicalis
+  matched: Sinograptidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tylograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tylograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

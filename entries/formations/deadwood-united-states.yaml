@@ -7,14 +7,31 @@ regions: [Montana, North Dakota, Wyoming]
 location:
   lat: 47.417
   lng: -105.592
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 490.2
+  first_ma: 493.5
   last_ma: 468.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal, transition zone/lower shoreface, carbonate indet.]
-lithology: ['"limestone"', not reported]
-pbdb_collections: ['275', '286', '287', '413', '414', '9775', '69026', '174363', '174452', '210719']
+environment: [lagoonal, carbonate indet., transition zone/lower shoreface]
+lithology: ['"limestone"', not reported, '"shale"']
+pbdb_collections:
+- '258'
+- '270'
+- '275'
+- '284'
+- '286'
+- '287'
+- '413'
+- '414'
+- '9775'
+- '69026'
+- '69027'
+- '174363'
+- '174452'
+- '210717'
+- '210718'
+- '210719'
+- '232902'
 includes: []
 summary: ''
 paleoenvironment: ''

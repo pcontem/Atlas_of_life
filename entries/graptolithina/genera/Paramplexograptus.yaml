@@ -1,0 +1,87 @@
+name: Paramplexograptus
+rank: genus
+parent: retiolitidae
+incertae_sedis: false
+placement_note: ''
+authority: Melchin et al. 2011
+type_species: ''
+type_species_note: ''
+summary: A double-rowed planktonic graptolite of the early Silurian, found in China, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 443.1
+  last_ma: 440.5
+  early_interval: Rhuddanian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Paramplexograptus kiliani
+  authority: (Legrande 1976)
+  first_ma: 443.1
+  last_ma: 440.5
+  interval: Rhuddanian
+  reference: ''
+- name: Paramplexograptus madernii
+  authority: (Koren' and Mikhaylova 1980)
+  first_ma: 443.1
+  last_ma: 440.5
+  interval: Rhuddanian
+  reference: ''
+- name: Paramplexograptus paucispinus
+  authority: (Li 1982)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Kalpintag
+  group: ''
+  members: [Middle]
+  country: China
+  regions: [Xinjiang]
+  interval: Rhuddanian
+  occurrences: 2
+  ma: [440.5, 443.1]
+  id: kalpintag-china
+- formation: Lungmachi
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Rhuddanian
+  occurrences: 1
+  ma: [440.5, 443.1]
+  id: lungmachi-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. J. Melchin, C. E. Mitchell, A. Naczk-Cameron, J. X. Fan, and J. Loxton. 2011. Phylogeny and adaptive
+    radiation of the Neograptina (Graptoloida) during the Hirnantian Mass Extinction and Silurian recovery. Proceedings
+    of the Yorkshire Geological Society 58(4):281-309
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paramplexograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paramplexograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

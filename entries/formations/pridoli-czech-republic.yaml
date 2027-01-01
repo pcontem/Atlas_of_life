@@ -3,19 +3,20 @@ name: Pridoli
 rank: formation
 group: ''
 country: Czech Republic
-regions: [Praha]
+regions: [Bohemia, Praha]
 location:
-  lat: 50.008
-  lng: 14.317
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: 49.987
+  lng: 14.246
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 422.7
+  first_ma: 443.1
   last_ma: 419.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: ['"limestone"', lime mudstone]
-pbdb_collections: ['229092', '229094', '229095', '229096', '232620']
-includes: []
+environment: [carbonate indet., marine indet.]
+lithology: ['"limestone"', lime mudstone, claystone]
+pbdb_collections: ['20759', '229092', '229094', '229095', '229096', '232620']
+includes:
+- PBDB collection “Budnany Stage, Pridoli-Schichten, Czech Republic” has no formation but is a locality of the Pridoli.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -1,0 +1,120 @@
+name: Pernerograptus
+rank: genus
+parent: monograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Přibyl 1941
+type_species: Pernerograptus argenteus
+type_species_note: The only valid species.
+summary: A single-rowed planktonic graptolite of the early Silurian, found in the United Kingdom, China and 2 other
+  countries, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 443.1
+  last_ma: 432.9
+  early_interval: Rhuddanian
+  late_interval: Telychian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Pernerograptus argenteus
+  authority: (Nicholson 1869)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Cwmere
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Rhuddanian
+  occurrences: 4
+  ma: [440.5, 443.1]
+  id: cwmere-united-kingdom
+- formation: Unnamed unit
+  group: Chowchiachi
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Llandovery
+  occurrences: 1
+  ma: [432.9, 443.1]
+  id: chowchiachi-group-china
+- formation: Nanjiang
+  group: ''
+  members: []
+  country: China
+  regions: [Sichuan]
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: nanjiang-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Serbia
+  regions: []
+  interval: Rhuddanian
+  occurrences: 1
+  ma: [440.5, 443.1]
+  id: unnamed-cross-section-in-the-river-bogovinska-reka-serbia
+- formation: Vtorye Utyosy
+  group: ''
+  members: ['3']
+  country: Russia
+  regions: [Siberia]
+  interval: Rhuddanian
+  occurrences: 1
+  ma: [440.5, 443.1]
+  id: vtorye-utyosy-russia
+- formation: Derwenlas
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: derwenlas-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/vector.svg
+  png: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/raster/516x3005.png
+  page: https://www.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e
+  attribution: DW Bapst (Modified from photograph taken by Charles Mitchell)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Monograptus priodon
+  matched: Monograptidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. Maletz. 2014. The classification of the Pterobranchia (Cephalodiscida and Graptolithina). Bulletin of
+    Geosciences 89(3):477-540
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pernerograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pernerograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

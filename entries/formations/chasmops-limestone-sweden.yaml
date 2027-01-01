@@ -3,19 +3,21 @@ name: Chasmops Limestone
 rank: formation
 group: ''
 country: Sweden
-regions: [Dalarna, Jamtland, Sodermanland]
+regions: [Dalarna, Jamtland, Scania, Sodermanland]
 location:
-  lat: 63.0
-  lng: 15.017
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: 61.95
+  lng: 14.908
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 458.0
-  last_ma: 450.5
+  last_ma: 445.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
-lithology: ['"limestone"', breccia, '"shale"']
-pbdb_collections: ['278847', '278853', '278866', '278871', '278873']
-includes: []
+lithology: [breccia, '"shale"', '"limestone"']
+pbdb_collections: ['278847', '278853', '278866', '278871', '278873', '278955']
+includes:
+- PBDB collection “Tommarp - Drainage ditch from Limestone Quarry - "Chasmops layer"” has no formation but is a
+  locality of the Chasmops Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

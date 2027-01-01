@@ -1,0 +1,89 @@
+name: Pseudorthograptus
+rank: genus
+parent: retiolitidae
+incertae_sedis: false
+placement_note: ''
+authority: Legrand 1987
+type_species: ''
+type_species_note: ''
+summary: A double-rowed planktonic graptolite of the Late Ordovician and early Silurian, found in Canada, the Czech
+  Republic and 2 other countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 452.8
+  last_ma: 432.9
+  early_interval: Katian
+  late_interval: Llandovery
+  pbdb_occurrences: 5
+  note: ''
+species: []
+formations:
+- formation: Cape Phillips
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Katian–Llandovery
+  occurrences: 2
+  ma: [432.9, 452.8]
+  id: cape-phillips-canada
+- formation: Zelkovice
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: zelkovice-czech-republic
+- formation: Cwmere
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Rhuddanian
+  occurrences: 1
+  ma: [440.5, 443.1]
+  id: cwmere-united-kingdom
+- formation: Vtorye Utyosy
+  group: ''
+  members: ['3']
+  country: Russia
+  regions: [Siberia]
+  interval: Rhuddanian
+  occurrences: 1
+  ma: [440.5, 443.1]
+  id: vtorye-utyosy-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudorthograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudorthograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Authority from the genus list of the English Wikipedia article on Retiolitidae (revision 1356730547), which
+    follows the Treatise on Invertebrate Paleontology.
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

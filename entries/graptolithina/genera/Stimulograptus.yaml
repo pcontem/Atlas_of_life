@@ -1,0 +1,83 @@
+name: Stimulograptus
+rank: genus
+parent: monograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Přibyl and Štorch 1983
+type_species: Stimulograptus sedgwickii
+type_species_note: The only valid species.
+summary: An early Silurian graptolite with hooked, spine-bearing tubes; S. sedgwickii dates the late Aeronian.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 443.1
+  last_ma: 419.62
+  early_interval: Llandovery
+  late_interval: Llandovery-Pridoli
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Stimulograptus sedgwickii
+  authority: (Portlock 1843)
+  first_ma: 443.1
+  last_ma: 419.62
+  interval: Llandovery-Pridoli
+  reference: original description
+formations:
+- formation: Sredninskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Severnaya Zemlya]
+  interval: Telychian
+  occurrences: 2
+  ma: [432.9, 438.6]
+  id: sredninskaya-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Jujuy]
+  interval: Silurian
+  occurrences: 1
+  ma: [419.62, 443.1]
+  id: unnamed-biohorizon-in-the-stimulograptus-sedgwickii-biozone-chamarra-creek-section-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/vector.svg
+  png: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/raster/516x3005.png
+  page: https://www.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e
+  attribution: DW Bapst (Modified from photograph taken by Charles Mitchell)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Monograptus priodon
+  matched: Monograptidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. Maletz. 2014. The classification of the Pterobranchia (Cephalodiscida and Graptolithina). Bulletin of
+    Geosciences 89(3):477-540
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stimulograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stimulograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

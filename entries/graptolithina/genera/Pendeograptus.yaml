@@ -1,0 +1,111 @@
+name: Pendeograptus
+rank: genus
+parent: phyllograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Bouček and Příbyl 1952
+type_species: Pendeograptus pendens
+type_species_note: The only valid species.
+summary: A four-branched planktonic graptolite of the Early and Middle Ordovician, found in Canada, Russia and 3
+  other countries, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 486.85
+  last_ma: 458.2
+  early_interval: Early Ordovician
+  late_interval: Middle Ordovician
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Pendeograptus pendens
+  authority: (Elles 1898)
+  first_ma: 486.85
+  last_ma: 458.2
+  interval: Early Ordovician–Middle Ordovician
+  reference: original description
+formations:
+- formation: Lower Road River
+  group: Road River
+  members: []
+  country: Canada
+  regions: [Yukon]
+  interval: Arenig
+  occurrences: 6
+  ma: [468.0, 477.1]
+  id: lower-road-river-canada
+- formation: Rollston Range
+  group: ''
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Arenig
+  occurrences: 2
+  ma: [468.0, 477.1]
+  id: rollston-range-australia
+- formation: Tuloi
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Floian
+  occurrences: 2
+  ma: [471.3, 477.1]
+  id: tuloi-russia
+- formation: Voskresenka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Dapingian
+  occurrences: 1
+  ma: [469.4, 471.3]
+  id: voskresenka-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Jujuy]
+  interval: Early Ordovician
+  occurrences: 1
+  ma: [471.3, 486.85]
+  id: unnamed-cerro-tafna-argentina
+- formation: Deepkill Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Floian–Middle Ordovician
+  occurrences: 1
+  ma: [458.2, 477.1]
+  id: deepkill-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pendeograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pendeograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

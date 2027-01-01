@@ -26,7 +26,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | written 2027-01-01 (233) | `data/eurypterida` |
 | 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, blastoids…) | about 385 | `data/echinodermata1` |
 | 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | written 2027-01-01 (293) | `data/trilobita` |
-| 5 | Graptolites | 343 | `data/graptolithina` |
+| 5 | Graptolites and other pterobranchs | written 2027-01-01 (343) | `data/graptolithina` |
 | 6 | Archaeocyaths | 326 | `data/archaeocyatha` |
 
 Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous insects. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
@@ -35,13 +35,29 @@ Open:
 - The echinoderm census counts four living corals (*Stylophora*, *Madracis*, *Pocillopora*, *Seriatopora*) because the echinoderm class Stylophora shares its name with a coral: leave them out.
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
 
+# Graptolites and other pterobranchs (2027-01-01)
+
+Done: atlas.yml run 156, 39 clade entries, 343 genus drafts (among them the living *Rhabdopleura* and *Cephalodiscus*), 36 excluded names. One-line summaries of 116 genera written by hand from general knowledge of the group and the harvested text, which is short; the others
+composed from the PBDB record. Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `graptolithina`.
+
+Open:
+- **Genera without data**: 79 genera have neither age nor locality in PBDB (many retiolitids and Chinese genera). Their summaries say so; the Treatise (Maletz and others 2023) would fill them.
+- **Genera of the Treatise missing from PBDB** (*Jiangshanites*, *Eiseligraptus*, *Kirkigraptus*, *Doliograptus*, *Papiliograptus*, *Sokolovograptus*, *Sphenoecium*...), named in the family lists of English Wikipedia, have no entry: they have no article and no PBDB record. For the owner: add them from the Treatise?
+- **Authorities**: many PBDB records lack the author or the year; they were taken from the genus lists of English Wikipedia (a note in each entry).
+- **PBDB ranges that are too long**: old, wide use of names such as *Monograptus*, *Diplograptus*, *Climacograptus* and *Glyptograptus*.
+- **Misspellings in PBDB** (*Parapetalolithis*, *Pseudoisograptus*, *Rhapdopleura*) carry occurrences that belong to the correct names: join them.
+- **Names shared with other organisms**: *Dictyonema* (lichens), *Cylindrotheca* (diatoms; probably needs a replacement name).
+- **Problematic fossils**: *Graptoblastus*, *Graptoblastoides*, *Acanthastus*, *Leveillites*, *Palmatophycus*, *Crinocaulis* may not be graptolites.
+- **Acorn worms** (*Balanoglossus*, *Harrimania*, *Cambrobranchus*) wait for the small phyla.
+- Few life restorations exist on Commons: the group is shown mostly by its fossils.
+
 # Trilobites I — Lichida, Odontopleurida, Harpetida, Trinucleida (2027-01-01)
 
 Done: atlas.yml runs 155 and 157, 23 clade entries, 293 genus drafts, 72 excluded names. One-line summaries of about 100 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
 Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `trilobita1`. The other orders of trilobites follow as a selection (CLAUDE.md §4.11).
 
 Open:
-- **Genera known only as names**: about 40 genera have no age and no locality in PBDB (*Clustinia*, *Colossaspis*, *Gaspelichas*, *Craspedarges*...): look for the publications.
+- **Genera known only as names**: 35 genera have no age and no locality in PBDB (*Clustinia*, *Colossaspis*, *Gaspelichas*, *Craspedarges*...): look for the publications.
 - **Globoharpes** is a synonym of *Eskoharpes* in PBDB and kept with doubt by Wikipedia; it has an entry. *Dipyrogotes* is left out as a misspelling of *Dipyrgotes*.
 - **Orphanaspis** was named from Bohemian material, but its PBDB occurrences are Canadian.
 - **Uralichas** needs a published length; it is often called one of the largest trilobites.

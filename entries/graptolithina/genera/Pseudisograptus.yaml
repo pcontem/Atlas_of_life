@@ -1,0 +1,132 @@
+name: Pseudisograptus
+rank: genus
+parent: isograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Beavis 1972
+type_species: Pseudisograptus hastatus
+type_species_note: The only valid species.
+summary: A planktonic graptolite with two raised branches of the Middle Ordovician, found in New Zealand, Russia
+  and 3 other countries, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 458.2
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 30
+  note: ''
+species:
+- name: Pseudisograptus hastatus
+  authority: (Harris 1933)
+  first_ma: 471.3
+  last_ma: 469.4
+  interval: Dapingian
+  reference: original description
+formations:
+- formation: Aorangi Mine
+  group: ''
+  members: [Anthill Black Shale, Battery, Jimmy Creek Quartzite]
+  country: New Zealand
+  regions: []
+  interval: Castlemainian–Yapeenian
+  occurrences: 21
+  ma: [469.4, 471.3]
+  id: aorangi-mine-new-zealand
+- formation: Phi Kappa
+  group: ''
+  members: []
+  country: United States
+  regions: [Idaho]
+  interval: Castlemainian–Yapeenian
+  occurrences: 2
+  ma: [469.4, 471.3]
+  id: phi-kappa-united-states
+- formation: Voskresenka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Darriwilian
+  occurrences: 2
+  ma: [458.2, 469.4]
+  id: voskresenka-russia
+- formation: Huangyi
+  group: ''
+  members: []
+  country: China
+  regions: [GuangXi]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: huangyi-china
+- formation: Ningkuo
+  group: ''
+  members: []
+  country: China
+  regions: [Zhejiang]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: ningkuo-china
+- formation: Karasa
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: karasa-russia
+- formation: Tuloi
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Dapingian
+  occurrences: 1
+  ma: [469.4, 471.3]
+  id: tuloi-russia
+- formation: Karadere
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Black Sea Region]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: karadere-turkey
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudisograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudisograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PBDB also lists the spelling Pseudoisograptus, with Ordovician occurrences in Russia: join them.'
+  - Authority from the genus list of the English Wikipedia article on Isograptidae (revision 1340321970), which
+    follows the Treatise on Invertebrate Paleontology.
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

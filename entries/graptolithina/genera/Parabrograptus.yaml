@@ -1,0 +1,75 @@
+name: Parabrograptus
+rank: genus
+parent: abrograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Mu and Qiao 1962
+type_species: Parabrograptus tribrachiatus
+type_species_note: The only valid species.
+summary: A thread-like planktonic graptolite of the Middle and Late Ordovician, found in Canada and China, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 461.1
+  last_ma: 449.5
+  early_interval: Darriwilian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Parabrograptus tribrachiatus
+  authority: Mu and Qiao 1962
+  first_ma: 458.2
+  last_ma: 449.5
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Glenogle
+  group: ''
+  members: [Upper]
+  country: Canada
+  regions: [British Columbia]
+  interval: Caradoc
+  occurrences: 3
+  ma: [449.5, 458.2]
+  id: glenogle-canada
+- formation: Hule
+  group: ''
+  members: []
+  country: China
+  regions: [ZheJiang]
+  interval: Llandeilo
+  occurrences: 1
+  ma: [458.2, 461.1]
+  id: hule-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: D. E. Jackson. 1966. On the occurrence of Parabrograptus and Sinograptus from the Middle Ordovician of western
+    Canada. Geological Magazine 103(30022):263-268
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parabrograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parabrograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

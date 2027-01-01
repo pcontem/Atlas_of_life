@@ -1,0 +1,68 @@
+name: Cymatograptus
+rank: genus
+parent: didymograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Jaanusson 1965
+type_species: Cymatograptus bidextro
+type_species_note: The only valid species.
+summary: A two-branched planktonic graptolite of the Early Ordovician, found in the Acoite Formation of Argentina,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 471.3
+  early_interval: Floian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cymatograptus bidextro
+  authority: Toro and Maletz 2008
+  first_ma: 477.1
+  last_ma: 471.3
+  interval: Floian
+  reference: original description
+formations:
+- formation: Acoite
+  group: 'Santa Victoria '
+  members: []
+  country: Argentina
+  regions: [Jujuy]
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: acoite-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cymatograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cymatograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Authority from the genus list of the English Wikipedia article on Didymograptidae (revision 1380062856), which
+    follows the Treatise on Invertebrate Paleontology.
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

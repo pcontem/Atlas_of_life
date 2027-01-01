@@ -1,0 +1,73 @@
+name: Rhabdopleurites
+rank: genus
+parent: rhabdopleuridae
+incertae_sedis: false
+placement_note: ''
+authority: Kozłowski 1967
+type_species: Rhabdopleurites primaevus
+type_species_note: The only valid species.
+summary: An encrusting graptolite related to Rhabdopleura of the Late Ordovician, found in Poland, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 451.8
+  last_ma: 450.5
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Rhabdopleurites primaevus
+  authority: Kozłowski 1967
+  first_ma: 451.8
+  last_ma: 450.5
+  interval: Katian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: [Masovian]
+  interval: Rakvere
+  occurrences: 1
+  ma: [450.5, 451.8]
+  id: unnamed-mochty-smok-zpal-o400-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/023c767f-0348-4f52-855e-872b2893009b/vector.svg
+  png: https://images.phylopic.org/images/023c767f-0348-4f52-855e-872b2893009b/raster/512x259.png
+  page: https://www.phylopic.org/images/023c767f-0348-4f52-855e-872b2893009b
+  attribution: DW Bapst (modified from Bulman, 1970)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Rhabdopleura normani
+  matched: Rhabdopleuridae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Kozłowski. 1967. Sur certains fossiles Ordoviciens à test organique. Acta Palaeontologica Polonica 12(2):99-132
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhabdopleurites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhabdopleurites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

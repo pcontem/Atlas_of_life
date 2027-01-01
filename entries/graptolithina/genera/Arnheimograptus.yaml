@@ -1,0 +1,131 @@
+name: Arnheimograptus
+rank: genus
+parent: diplograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Mitchell 1987
+type_species: ''
+type_species_note: ''
+summary: A double-rowed planktonic graptolite of the Late Ordovician, found in Canada, Russia and the United States,
+  with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 471.3
+  last_ma: 443.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Arnheimograptus anacanthus
+  authority: (Mitchell and Bergström 1977)
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: ''
+- name: Arnheimograptus hudsoni
+  authority: (Jackson 1971)
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: ''
+- name: Arnheimograptus lorrainensis
+  authority: (Ruedemann 1977)
+  first_ma: 471.3
+  last_ma: 443.1
+  interval: Middle Ordovician-Late Ordovician–Late Ordovician
+  reference: ''
+formations:
+- formation: Vaureal
+  group: Jolliet
+  members: ['2', '3']
+  country: Canada
+  regions: [Québec]
+  interval: Richmondian–Ashgill
+  occurrences: 5
+  ma: [443.1, 449.6]
+  id: vaureal-canada
+- formation: Irene Bay
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Ashgill
+  occurrences: 3
+  ma: [443.1, 449.5]
+  id: irene-bay-canada
+- formation: Unnamed unit
+  group: Honorat
+  members: []
+  country: Canada
+  regions: [Nunavut, Québec]
+  interval: Middle Ordovician–Late Ordovician
+  occurrences: 2
+  ma: [443.1, 471.3]
+  id: [honorat-group-canada, unnamed-near-east-bay-southampton-island-canada]
+- formation: White Head
+  group: Matapédia
+  members: ['2', '3']
+  country: Canada
+  regions: [Québec]
+  interval: Late Ordovician
+  occurrences: 2
+  ma: [443.1, 458.2]
+  id: white-head-canada
+- formation: Dawson Point
+  group: ''
+  members: [Lower]
+  country: Canada
+  regions: [Ontario]
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: dawson-point-canada
+- formation: Tekhten
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Katian–Hirnantian
+  occurrences: 1
+  ma: [443.1, 452.8]
+  id: tekhten-russia
+- formation: Arnheim
+  group: ''
+  members: []
+  country: United States
+  regions: [Ohio]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: arnheim-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: C. E. Mitchell. 1987. Evolution and phylogenetic classification of the Diplograptacea. Palaeontology 30(2):353-405
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Arnheimograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Arnheimograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

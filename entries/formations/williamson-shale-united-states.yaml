@@ -1,20 +1,40 @@
 id: williamson-shale-united-states
 name: Williamson Shale
 rank: formation
-group: ''
+group: Clinton
 country: United States
 regions: [New York]
 location:
-  lat: 43.16
-  lng: -78.866
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 43.18
+  lng: -77.186
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 432.9
+  first_ma: 443.1
   last_ma: 426.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"shale"']
-pbdb_collections: ['741', '779']
+environment:
+- marine indet.
+- deep subtidal shelf
+- offshore
+- open shallow subtidal
+- offshore shelf
+lithology: ['"shale"', grainstone, claystone]
+pbdb_collections:
+- '741'
+- '779'
+- '12929'
+- '76268'
+- '77051'
+- '77052'
+- '77053'
+- '77054'
+- '77081'
+- '81820'
+- '81825'
+- '81878'
+- '81909'
+- '82554'
+- '82558'
 includes: []
 summary: ''
 paleoenvironment: ''

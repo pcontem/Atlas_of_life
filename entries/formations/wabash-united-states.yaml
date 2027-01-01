@@ -5,16 +5,19 @@ group: ''
 country: United States
 regions: [Indiana]
 location:
-  lat: 40.478
-  lng: -86.18
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 40.883
+  lng: -85.517
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 425.0
+  first_ma: 426.7
   last_ma: 422.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal]
-lithology: [lime mudstone]
-pbdb_collections: ['14207']
+environment:
+- lagoonal/restricted shallow subtidal
+- open shallow subtidal
+- carbonate indet.
+lithology: [lime mudstone, dolomite, siltstone]
+pbdb_collections: ['14207', '26688', '282575']
 includes: []
 summary: ''
 paleoenvironment: ''

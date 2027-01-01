@@ -5,23 +5,36 @@ group: ''
 country: United States
 regions: [Utah]
 location:
-  lat: 39.341
-  lng: -113.283
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 39.328
+  lng: -113.279
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 506.5
   last_ma: 497.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- deep-water indet.
 - deep subtidal ramp
+- deep-water indet.
 - offshore
-- offshore shelf
 - marine indet.
+- offshore shelf
 - basinal (siliciclastic)
-lithology: ['"shale"', mudstone]
-pbdb_collections: ['216', '56144', '80125', '80127', '80129', '121233', '226184', '228653', '228654', '228655',
-  '230682', '281750']
+lithology: ['"shale"', mudstone, '"limestone"']
+pbdb_collections:
+- '216'
+- '56144'
+- '80125'
+- '80127'
+- '80129'
+- '121233'
+- '204499'
+- '204524'
+- '226184'
+- '228653'
+- '228654'
+- '228655'
+- '230682'
+- '281750'
 includes: []
 summary: ''
 paleoenvironment: ''
