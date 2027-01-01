@@ -1,0 +1,80 @@
+name: Jakutocarinus
+rank: genus
+parent: jakutocarinidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhuravleva 1960
+type_species: Jakutocarinus jakutensis
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Jakutocarinus jakutensis
+  authority: (Zhuravleva 1960)
+  first_ma: 521
+  last_ma: 512.1
+  interval: Stage 3–Series 2
+  reference: original description
+formations:
+- formation: Pestrotsvet
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutia, Yakutiya]
+  interval: Atdabanian
+  occurrences: 10
+  ma: [516.0, 521.0]
+  id: pestrotsvet-russia
+- formation: Oi-Muran Reef Massif
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutia]
+  interval: Botomian
+  occurrences: 2
+  ma: [512.1, 516.0]
+  id: oi-muran-reef-massif-russia
+- formation: Il'chir
+  group: ''
+  members: []
+  country: Russia
+  regions: [Tuva]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: il-chir-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'A. I. Varlamov, A. Y. Rozanov, V. V. Khomentovsky, Yu.Ya. Shabanov, G.P. Abaimova, Yu.E. Demidenko, G.
+    A. Karlova, I. V. Korovnikov, V. A. Luchinina, Ya. E. Malakhovskaya, P. Yu. Parkhaev, T. V. Pegel, N. A. Skorlotova,
+    V. M. Sundukov, S. S. Sukhov, A. B. Fedorov, and L. D. Kipriyanova. 2008. The Cambrian System of the Siberian
+    Platform. Part 1: The Aldan-Lena region'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jakutocarinus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jakutocarinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

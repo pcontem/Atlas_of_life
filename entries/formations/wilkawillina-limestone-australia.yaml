@@ -1,20 +1,22 @@
 id: wilkawillina-limestone-australia
 name: Wilkawillina Limestone
 rank: formation
-group: ''
+group: Hawker
 country: Australia
 regions: [South Australia]
 location:
   lat: -30.717
   lng: 139.2
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  basis: median of 18 PBDB collections that yielded the atlas genera
 age:
   first_ma: 525.5
   last_ma: 516.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal]
-lithology: ['"limestone"']
+environment: [lagoonal/restricted shallow subtidal, 'reef, buildup or bioherm']
+lithology: ['"limestone"', '"reef rocks"']
 pbdb_collections:
+- '81170'
+- '81171'
 - '155237'
 - '155238'
 - '155239'

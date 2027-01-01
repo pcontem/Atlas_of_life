@@ -1,0 +1,68 @@
+name: Davidicyathus
+rank: genus
+parent: ajacicyathidae
+incertae_sedis: false
+placement_note: ''
+authority: Debrenne et al. 1990
+type_species: Davidicyathus racemiferus
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 516
+  early_interval: Stage 3
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Davidicyathus racemiferus
+  authority: (Gravestock 1984)
+  first_ma: 521
+  last_ma: 516
+  interval: Stage 3
+  reference: original description
+formations:
+- formation: Ajax Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [South Australia]
+  interval: Atdabanian
+  occurrences: 2
+  ma: [516.0, 521.0]
+  id: ajax-limestone-australia
+- formation: Wilkawillina Limestone
+  group: Hawker
+  members: []
+  country: Australia
+  regions: [South Australia]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: wilkawillina-limestone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. Debrenne, A. Yu. Rozanov, and A. Zhuravlev. 1990. Regular Archaeocyaths. Cahiers de Paléontologie 218:1-68
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Davidicyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Davidicyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

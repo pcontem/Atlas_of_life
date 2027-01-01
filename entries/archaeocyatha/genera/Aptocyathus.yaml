@@ -1,0 +1,88 @@
+name: Aptocyathus
+rank: genus
+parent: putapacyathida
+incertae_sedis: false
+placement_note: ''
+authority: Vologdin 1937
+type_species: Aptocyathus prima
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with plates between the walls, found in Russia and Kyrgyzstan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 508.2
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 29
+  note: ''
+species:
+- name: Aptocyathus prima
+  authority: (Zhuravleva et al. 1964)
+  first_ma: 516
+  last_ma: 512.1
+  interval: Series 2
+  reference: original description
+formations:
+- formation: Upper Monok
+  group: ''
+  members: []
+  country: Russia
+  regions: [Khakasiya]
+  interval: Botomian
+  occurrences: 22
+  ma: [512.1, 516.0]
+  id: upper-monok-russia
+- formation: Usa
+  group: ''
+  members: [Unit XII]
+  country: Russia
+  regions: [Kemorovo, Khakasiya]
+  interval: Atdabanian–Botomian
+  occurrences: 5
+  ma: [512.1, 521.0]
+  id: usa-russia
+- formation: Dedebulak
+  group: ''
+  members: []
+  country: Kyrgyzstan
+  regions: []
+  interval: Lenian
+  occurrences: 1
+  ma: [508.2, 516.0]
+  id: dedebulak-kyrgyzstan
+- formation: Torgashino
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarskiy Kray]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: torgashino-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aptocyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aptocyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Family Alphacyathidae in PBDB; the family has fewer than four genera and no clade entry.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

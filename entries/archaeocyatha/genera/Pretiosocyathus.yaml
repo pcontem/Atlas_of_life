@@ -1,0 +1,106 @@
+name: Pretiosocyathus
+rank: genus
+parent: ajacicyathina
+incertae_sedis: false
+placement_note: ''
+authority: Rozanov 1966
+type_species: Pretiosocyathus toltschiensis
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Russia and Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Pretiosocyathus toltschiensis
+  authority: (Osadchaya et al. 1979)
+  first_ma: 521
+  last_ma: 516
+  interval: Stage 3
+  reference: original description
+formations:
+- formation: Usa
+  group: ''
+  members: [Unit IX, Unit VI, Unit VII, Unit VIII, Unit X]
+  country: Russia
+  regions: [Kemorovo, Khakasiya]
+  interval: Atdabanian
+  occurrences: 8
+  ma: [516.0, 521.0]
+  id: usa-russia
+- formation: Salaany Gol
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Atdabanian–Botomian
+  occurrences: 2
+  ma: [512.1, 521.0]
+  id: salaany-gol-mongolia
+- formation: Il'chir
+  group: ''
+  members: []
+  country: Russia
+  regions: [Tuva]
+  interval: Atdabanian
+  occurrences: 2
+  ma: [516.0, 521.0]
+  id: il-chir-russia
+- formation: Taryn
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutiya]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: taryn-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutiya]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: unnamed-lena-river-oy-muran-bioherm-complex-unit-15-interbiohermal-facies-russia
+- formation: Upper Monok
+  group: ''
+  members: []
+  country: Russia
+  regions: [Khakasiya]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: upper-monok-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: D. V. Kotel'nikov. 1995. New archaeocyathids from the Lower Cambrian Vadi-Bala organogenic complex (Central
+    Tuva). Paleontological Journal 29(2):22-33
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pretiosocyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pretiosocyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Family Pretiosocyathidae in PBDB; the family has fewer than four genera and no clade entry.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

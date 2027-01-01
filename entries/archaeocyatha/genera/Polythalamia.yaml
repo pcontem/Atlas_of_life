@@ -1,0 +1,71 @@
+name: Polythalamia
+rank: genus
+parent: cryptoporocyathidae
+incertae_sedis: false
+placement_note: ''
+authority: Debrenne and Wood 1990
+type_species: Polythalamia americana
+type_species_note: The only valid species.
+summary: A small, chambered early Cambrian sponge, found in the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 516
+  last_ma: 508.2
+  early_interval: Series 2
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Polythalamia americana
+  authority: Debrenne and Wood 1990
+  first_ma: 516
+  last_ma: 508.2
+  interval: Series 2
+  reference: original description
+formations:
+- formation: Scott Canyon
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Botomian–Toyonian
+  occurrences: 1
+  ma: [508.2, 516.0]
+  id: scott-canyon-united-states
+- formation: Adams Argillite
+  group: ''
+  members: []
+  country: United States
+  regions: [Alaska]
+  interval: Botomian–Toyonian
+  occurrences: 1
+  ma: [508.2, 516.0]
+  id: adams-argillite-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. Debrenne, A. Gandin, and R. A. Gangloff. 1990. Analyse sedimentologique et paleontologie de calcaires
+    organogenes du Cambrien inferieur de Battle Mountain (Nevada, USA) [Sedimentology and paleontology of the Lower
+    Cambrian organogenic limestones from Battle Mountain (Nevada, USA)]. Annales de Paleontologie 76(2):73-119
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Polythalamia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polythalamia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'The name is also used for living foraminifera: silhouette left out.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,96 @@
+name: Vologdinocyathus
+rank: genus
+parent: vologdinocyathidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Vologdinocyathus infinitus
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Russia and Antarctica.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 516
+  last_ma: 508.2
+  early_interval: Series 2
+  late_interval: Stage 4
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Vologdinocyathus infinitus
+  authority: (Osadchaya et al. 1979)
+  first_ma: 512.1
+  last_ma: 508.2
+  interval: Stage 4
+  reference: original description
+formations:
+- formation: Uyar
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarskiy Kray]
+  interval: Toyonian
+  occurrences: 3
+  ma: [508.2, 512.1]
+  id: uyar-russia
+- formation: Syys
+  group: ''
+  members: []
+  country: Russia
+  regions: [Khakasiya]
+  interval: Toyonian
+  occurrences: 2
+  ma: [508.2, 512.1]
+  id: syys-russia
+- formation: Usa
+  group: ''
+  members: [Unit XIII]
+  country: Russia
+  regions: [Kemorovo]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: usa-russia
+- formation: Shackleton
+  group: ''
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Botomian–Toyonian
+  occurrences: 1
+  ma: [508.2, 516.0]
+  id: shackleton-antarctica
+- formation: Chekhan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Khakasiya]
+  interval: Toyonian
+  occurrences: 1
+  ma: [508.2, 512.1]
+  id: chekhan-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vologdinocyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vologdinocyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []
