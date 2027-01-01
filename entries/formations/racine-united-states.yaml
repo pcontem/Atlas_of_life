@@ -7,7 +7,7 @@ regions: [Illinois, Wisconsin]
 location:
   lat: 43.104
   lng: -87.919
-  basis: median of 33 PBDB collections that yielded the atlas genera
+  basis: median of 35 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 422.7
@@ -16,9 +16,11 @@ environment:
 - lagoonal/restricted shallow subtidal
 - reef, buildup or bioherm
 - deep subtidal ramp
+- open shallow subtidal
+- offshore shelf
 - deep subtidal indet.
 - peritidal
-lithology: [dolomite, wackestone, lime mudstone, packstone]
+lithology: [dolomite, lime mudstone, wackestone, packstone]
 pbdb_collections:
 - '13069'
 - '13075'
@@ -33,6 +35,8 @@ pbdb_collections:
 - '24944'
 - '26705'
 - '26770'
+- '26861'
+- '76450'
 - '180152'
 - '180153'
 - '180154'

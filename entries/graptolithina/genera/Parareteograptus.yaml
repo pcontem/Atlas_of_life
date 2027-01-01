@@ -1,0 +1,108 @@
+name: Parareteograptus
+rank: genus
+parent: diplograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Mu 1974
+type_species: ''
+type_species_note: ''
+summary: A double-rowed planktonic graptolite of the Late Ordovician, found in the United States and China, with
+  2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 452.8
+  last_ma: 443.1
+  early_interval: Katian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 26
+  note: ''
+species:
+- name: Parareteograptus denticulatus
+  authority: (Wang et al. 1978)
+  first_ma: 452.8
+  last_ma: 443.1
+  interval: Katian–Late Ordovician
+  reference: ''
+- name: Parareteograptus sinensis
+  authority: (Mu 1974)
+  first_ma: 452.8
+  last_ma: 443.1
+  interval: Katian–Late Ordovician
+  reference: ''
+formations:
+- formation: Vinini
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Ashgill
+  occurrences: 16
+  ma: [443.1, 449.5]
+  id: vinini-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Katian
+  occurrences: 5
+  ma: [445.2, 452.8]
+  id: unnamed-martin-ridge-section-90-95m-united-states
+- formation: Wufeng
+  group: ''
+  members: [Graptolite Shale]
+  country: China
+  regions: [Hubei]
+  interval: Katian–Rawtheyan
+  occurrences: 2
+  ma: [445.2, 452.8]
+  id: wufeng-china
+- formation: Maravillas
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: maravillas-united-states
+- formation: Nanzheng
+  group: ''
+  members: [Unit 3]
+  country: China
+  regions: [Shaanxi]
+  interval: Wufeng
+  occurrences: 1
+  ma: [443.1, 449.4]
+  id: nanzheng-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: P. Storch, C. E. Mitchell, S. C. Finney, and M. J. Melchin. 2011. Uppermost Ordovician (upper Katian-Hirnantian)
+    graptolites of north-central Nevada, USA. Bulletin of Geosciences 86(2):301-386
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parareteograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parareteograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

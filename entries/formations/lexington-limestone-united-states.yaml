@@ -5,16 +5,20 @@ group: ''
 country: United States
 regions: [Kentucky]
 location:
-  lat: 38.207
+  lat: 38.104
   lng: -84.885
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 453.8
   last_ma: 451.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore ramp, lagoonal/restricted shallow subtidal, carbonate indet.]
-lithology: [lime mudstone, '"limestone"']
-pbdb_collections: ['48730', '48789', '48794', '48803', '99334', '100288']
+environment:
+- offshore ramp
+- carbonate indet.
+- open shallow subtidal
+- lagoonal/restricted shallow subtidal
+lithology: [lime mudstone, '"limestone"', packstone]
+pbdb_collections: ['10723', '34558', '48730', '48789', '48794', '48803', '99334', '100288']
 includes: []
 summary: ''
 paleoenvironment: ''

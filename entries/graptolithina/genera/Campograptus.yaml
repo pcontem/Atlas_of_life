@@ -1,0 +1,153 @@
+name: Campograptus
+rank: genus
+parent: monograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Obut 1949
+type_species: ''
+type_species_note: ''
+summary: A single-rowed planktonic graptolite of the early Silurian, found in China, Algeria and 4 other countries,
+  with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 443.1
+  last_ma: 432.9
+  early_interval: Llandovery
+  late_interval: ''
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Campograptus harpago
+  authority: (Törnquist 1899)
+  first_ma: 440.5
+  last_ma: 438.6
+  interval: Aeronian
+  reference: ''
+- name: Campograptus lobiferus
+  authority: (M'Coy 1850)
+  first_ma: 443.1
+  last_ma: 432.9
+  interval: Llandovery
+  reference: ''
+formations:
+- formation: Oued Ali
+  group: ''
+  members: []
+  country: Algeria
+  regions: []
+  interval: Llandovery
+  occurrences: 3
+  ma: [432.9, 443.1]
+  id: oued-ali-algeria
+- formation: Derwenlas
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Aeronian
+  occurrences: 2
+  ma: [438.6, 440.5]
+  id: derwenlas-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Denmark
+  regions: [Bornholm]
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: unnamed-graptolites-of-the-akidograptus-acuminatus-zone-on-bornholm-denmark
+- formation: Jupiter
+  group: Anticosti
+  members: ['1']
+  country: Canada
+  regions: [Québec]
+  interval: Alexandrian
+  occurrences: 1
+  ma: [438.1, 443.1]
+  id: jupiter-canada
+- formation: Bulong
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Llandovery
+  occurrences: 1
+  ma: [432.9, 443.1]
+  id: bulong-china
+- formation: Lower Jenhochiao
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Rhuddanian–Telychian
+  occurrences: 1
+  ma: [432.9, 443.1]
+  id: lower-jenhochiao-china
+- formation: Lower Shiqipo
+  group: Shiqipo
+  members: []
+  country: China
+  regions: [Xizang]
+  interval: Llandovery
+  occurrences: 1
+  ma: [432.9, 443.1]
+  id: lower-shiqipo-china
+- formation: Phi Kappa
+  group: ''
+  members: []
+  country: United States
+  regions: [Idaho]
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: phi-kappa-united-states
+- formation: Jenhochiao
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Llandovery
+  occurrences: 1
+  ma: [432.9, 443.1]
+  id: jenhochiao-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/vector.svg
+  png: https://images.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e/raster/516x3005.png
+  page: https://www.phylopic.org/images/33a37133-0373-4aab-9fa1-a1bf57e7544e
+  attribution: DW Bapst (Modified from photograph taken by Charles Mitchell)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Monograptus priodon
+  matched: Monograptidae
+  genus_level: false
+sources:
+- kind: literature
+  text: D. K. Loydell and J. Maletz. 2009. Isolated graptolites from the Lituigraptus convolutus biozone (Silurian,
+    Llandovery) of Dalarna, Sweden. Palaeontology 52(2):273-296
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Campograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Campograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

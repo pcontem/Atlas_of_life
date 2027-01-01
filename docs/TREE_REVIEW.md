@@ -1788,3 +1788,11 @@ Sources: the Wikipedia revisions cited in the clade entries (with Pollitt and co
 - **Lichidae**: only Lichinae (with the tribes Lichini, Platylichini, Tetralichini, Echinolichini and Dicranopeltini) and Trochurinae are used; *Homolichas* and *Leiolichas* (Homolichinae) and the genera without a subfamily stand in the family. Dorypygellidae, with two genera, has no clade.
 - **Odontopleuridae**: Odontopleurinae, Miraspidinae (with Ceratocephalinae) and Apianurinae; the genera of Acidaspidinae and Koneprusiinae, and those without a subfamily, stand in the family.
 - **Liostracinidae** is left for the other trilobites, as in PBDB.
+
+## 2027-01-01 — Graptolites and other pterobranchs
+Sources: the Wikipedia revisions cited in the clade entries, which follow the revised Treatise on Invertebrate Paleontology (Maletz 2014, 2023) and the trees of Mitchell and colleagues 2007 and 2013 and Melchin and colleagues 2011, and PBDB.
+- **Pterobranchia** hangs from Hemichordata and holds **Graptolithina**, with the living *Rhabdopleura* inside (Mitchell and colleagues 2013). *Cephalodiscus* and *Rotaciurca* (Cephalodiscida) stand directly in Pterobranchia.
+- **Dendroidea** is not used: the planktonic Graptoloidea arose inside it. Its families, Mastigograptidae, Callograptidae (with Acanthograptidae) and Dendrograptidae, hang from Graptolithina. The old orders Camaroidea, Crustoidea and Tuboidea are the families Cysticamaridae, Wimanicrustidae and Cyclograptidae.
+- **Graptoloidea**: Anisograptidae, Sinograptina, Dichograptina, Glossograptina and Axonophora. Anisograptidae, Normalograptidae, Neodiplograptidae and Dimorphograptidae are probably ancestral series; they are kept because the Treatise uses them, with a note in each entry.
+- **Axonophora** > Diplograptina and **Neograptina** (Normalograptidae, Retiolitoidea, Monograptoidea). Petalolithinae, an ancestral series, has no clade: its genera stand in Retiolitidae.
+- Against PBDB: *Didymograptus* in Didymograptidae; *Kinnegraptus* and *Paradelograptus* in Sigmagraptidae; Linograptinae (*Linograptus*, *Abiesgraptus*...) and Cyrtograptidae in Monograptidae; *Clinoclimacograptus* in Normalograptidae; *Paraclimacograptus* in Neodiplograptidae; *Corynoides* and *Corynites* in Glossograptidae; *Agetograptus*, *Rivagraptus* and *Pseudorthograptus* in Retiolitidae.

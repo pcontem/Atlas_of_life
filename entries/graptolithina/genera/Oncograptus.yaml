@@ -1,0 +1,76 @@
+name: Oncograptus
+rank: genus
+parent: isograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Hall 1914
+type_species: Oncograptus upsilon
+type_species_note: The only valid species.
+summary: A Middle Ordovician graptolite, two-branched at the tip and joined lower down.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 471.3
+  last_ma: 457.3
+  early_interval: Dapingian
+  late_interval: Middle Ordovician-Late Ordovician
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Oncograptus upsilon
+  authority: Hall 1914
+  first_ma: 471.3
+  last_ma: 457.3
+  interval: Middle Ordovician-Late Ordovician
+  reference: original description
+formations:
+- formation: Aorangi Mine
+  group: ''
+  members: [Jimmy Creek Quartzite]
+  country: New Zealand
+  regions: []
+  interval: Yapeenian
+  occurrences: 3
+  ma: [469.4, 470.3]
+  id: aorangi-mine-new-zealand
+- formation: Fort Peña
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Whiterockian
+  occurrences: 2
+  ma: [457.3, 471.3]
+  id: fort-pena-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oncograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oncograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Authority from the genus list of the English Wikipedia article on Isograptidae (revision 1340321970), which
+    follows the Treatise on Invertebrate Paleontology.
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

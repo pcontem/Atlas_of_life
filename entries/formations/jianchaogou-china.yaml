@@ -3,23 +3,23 @@ name: Jianchaogou
 rank: formation
 group: ''
 country: China
-regions: [Guizhou, ShanXi, Sichuan]
+regions: [Guizhou, ShanXi, Sichuan, Yunnan]
 location:
   lat: 29.0
-  lng: 107.5
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  lng: 107.0
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 457.2
   last_ma: 449.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- offshore
 - offshore shelf
-- shallow subtidal indet.
+- offshore
 - deep subtidal shelf
+- shallow subtidal indet.
 - marine indet.
 lithology: ['"shale"', '"limestone"', claystone]
-pbdb_collections: ['4750', '7255', '7382', '7637', '7655', '7667', '7882', '7917']
+pbdb_collections: ['4750', '7255', '7261', '7382', '7637', '7655', '7667', '7882', '7917']
 includes:
 - PBDB collection “Lixiang/Jianchaogou Fm., HongDu, Pengshui County, Sichuan Prov., China” has no formation but
   is a locality of the Jianchaogou.

@@ -1,0 +1,94 @@
+name: Avitograptus
+rank: genus
+parent: dimorphograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Melchin et al. 2011
+type_species: Avitograptus avitus
+type_species_note: The only valid species.
+summary: A planktonic graptolite of the Late Ordovician and early Silurian, found in Malaysia, China and the United
+  Kingdom, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 445.2
+  last_ma: 440.5
+  early_interval: Hirnantian
+  late_interval: Rhuddanian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Avitograptus avitus
+  authority: (Davies 1929)
+  first_ma: 445.2
+  last_ma: 440.5
+  interval: Hirnantian–Rhuddanian
+  reference: original description
+formations:
+- formation: Tanjung Dendang
+  group: ''
+  members: []
+  country: Malaysia
+  regions: []
+  interval: Hirnantian–Rhuddanian
+  occurrences: 3
+  ma: [440.5, 445.2]
+  id: tanjung-dendang-malaysia
+- formation: Cerig Gwynion Grits
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Hirnantian
+  occurrences: 1
+  ma: [443.1, 445.2]
+  id: cerig-gwynion-grits-united-kingdom
+- formation: Kalpintag
+  group: ''
+  members: [Middle]
+  country: China
+  regions: [Xinjiang]
+  interval: Rhuddanian
+  occurrences: 1
+  ma: [440.5, 443.1]
+  id: kalpintag-china
+- formation: Kuanyinchiao
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Hirnantian
+  occurrences: 1
+  ma: [443.1, 445.2]
+  id: kuanyinchiao-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. J. Melchin, C. E. Mitchell, A. Naczk-Cameron, J. X. Fan, and J. Loxton. 2011. Phylogeny and adaptive
+    radiation of the Neograptina (Graptoloida) during the Hirnantian Mass Extinction and Silurian recovery. Proceedings
+    of the Yorkshire Geological Society 58(4):281-309
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Avitograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Avitograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,102 @@
+name: Paraplegmatograptus
+rank: genus
+parent: lasiograptidae
+incertae_sedis: false
+placement_note: ''
+authority: Mu and Lin 1984
+type_species: Paraplegmatograptus uniformis
+type_species_note: The only valid species.
+summary: A double-rowed planktonic graptolite of the Late Ordovician, found in the United States and China, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 452.8
+  last_ma: 443.1
+  early_interval: Katian
+  late_interval: Hirnantian
+  pbdb_occurrences: 24
+  note: ''
+species:
+- name: Paraplegmatograptus uniformis
+  authority: Mu 1978
+  first_ma: 452.8
+  last_ma: 443.1
+  interval: Katian–Hirnantian
+  reference: original description
+formations:
+- formation: Vinini
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Ashgill
+  occurrences: 15
+  ma: [443.1, 449.5]
+  id: vinini-united-states
+- formation: Wufeng
+  group: ''
+  members: [Graptolite Shale, Lower]
+  country: China
+  regions: [AnHui, Guizhou, Hubei, Sichuan]
+  interval: Wufeng
+  occurrences: 7
+  ma: [443.1, 449.4]
+  id: wufeng-china
+- formation: Xiehao
+  group: ''
+  members: []
+  country: China
+  regions: [GanSu]
+  interval: Cautleyan–Hirnantian
+  occurrences: 1
+  ma: [443.1, 449.2]
+  id: xiehao-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: unnamed-martin-ridge-section-90-95m-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d1014b2b-d967-4b73-b31f-4b781bdaa0c7/vector.svg
+  png: https://images.phylopic.org/images/d1014b2b-d967-4b73-b31f-4b781bdaa0c7/raster/682x1536.png
+  page: https://www.phylopic.org/images/d1014b2b-d967-4b73-b31f-4b781bdaa0c7
+  attribution: DW Bapst (modified from Bulman, 1970)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Nymphograptus velatus
+  matched: Lasiograptidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paraplegmatograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paraplegmatograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -3,17 +3,25 @@ name: Cape Phillips
 rank: formation
 group: ''
 country: Canada
-regions: [Cornwallis Island, Northwest Territories, Nunavut]
+regions: [Cape Manning, Cornwallis Island, Northwest Territories, Nunavut]
 location:
   lat: 75.617
   lng: -94.5
-  basis: median of 117 PBDB collections that yielded the atlas genera
+  basis: median of 134 PBDB collections that yielded the atlas genera
 age:
   first_ma: 452.8
   last_ma: 413.02
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [slope, carbonate indet., slope/ramp reef, marine indet.]
-lithology: ['"shale"', lime mudstone, '"carbonate"', mudstone]
+environment:
+- slope
+- carbonate indet.
+- slope/ramp reef
+- marine indet.
+- deep subtidal indet.
+- submarine fan
+- offshore
+- basinal (siliciclastic)
+lithology: ['"shale"', lime mudstone, '"carbonate"', '"limestone"']
 pbdb_collections:
 - '497'
 - '678'
@@ -36,6 +44,9 @@ pbdb_collections:
 - '696'
 - '697'
 - '698'
+- '901'
+- '14022'
+- '14024'
 - '25996'
 - '25997'
 - '26000'
@@ -46,6 +57,9 @@ pbdb_collections:
 - '26006'
 - '26008'
 - '135991'
+- '145571'
+- '145574'
+- '145575'
 - '188137'
 - '188149'
 - '188150'
@@ -129,9 +143,20 @@ pbdb_collections:
 - '211126'
 - '211127'
 - '211129'
+- '235526'
+- '235555'
+- '235556'
+- '235557'
+- '235558'
+- '235800'
+- '235801'
+- '235802'
+- '235803'
+- '235804'
 - '237791'
 - '237792'
 - '239390'
+- '282140'
 includes: []
 summary: ''
 paleoenvironment: ''

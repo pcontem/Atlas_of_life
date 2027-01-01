@@ -1,0 +1,80 @@
+name: Trichograptus
+rank: genus
+parent: sigmagraptidae
+incertae_sedis: false
+placement_note: ''
+authority: Nicholson 1876
+type_species: ''
+type_species_note: ''
+summary: A planktonic graptolite of the Early Ordovician, found in the Acoite Formation of Argentina, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 471.3
+  early_interval: Floian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Trichograptus dilaceratus
+  authority: (Herrmann 1885)
+  first_ma: 477.1
+  last_ma: 471.3
+  interval: Floian
+  reference: ''
+- name: Trichograptus fergusoni
+  authority: Hall 1912
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Acoite
+  group: Santa Victoria
+  members: []
+  country: Argentina
+  regions: [Jujuy]
+  interval: Floian
+  occurrences: 2
+  ma: [471.3, 477.1]
+  id: acoite-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c5287b91-ee9c-452c-b3c4-511f492ebf6e/vector.svg
+  png: https://images.phylopic.org/images/c5287b91-ee9c-452c-b3c4-511f492ebf6e/raster/512x416.png
+  page: https://www.phylopic.org/images/c5287b91-ee9c-452c-b3c4-511f492ebf6e
+  attribution: DW Bapst (modified from Bulman, 1970)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Sinograptus typicalis
+  matched: Sinograptidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trichograptus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trichograptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
