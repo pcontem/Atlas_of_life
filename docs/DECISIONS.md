@@ -1222,3 +1222,8 @@ family when they are distinct in appearance or ecology (2026-12-30), then approv
 - **Selective, extinct**: insects (extinct orders whole), trilobites (Lichida, Odontopleurida, Harpetida and Trinucleida whole), gastropods, ostracods, brachiopods, ammonoids (heteromorphs whole), bivalves (rudists whole), bryozoans.
 - **No bizarre, famous or ecologically interesting genus may be left out** (owner): no maximum per family, in doubt the genus goes in, and `scripts/deferred.py review` names the well-known genera and the families still without an entry.
 - Everything left out is recorded as deferred, derived from the census, so the complete version can be made later with `deferred.py complete`.
+
+## 2027-01-01 — Spotlight: famous genera first, no bonus for tiny groups (owner)
+With the fame data in place the two conodonts with a picture and the rabbits had the largest weights, because the damping by group size rewards groups with few pictures, while Tyrannosaurus shared
+its weight with hundreds of theropods. Now a group counts as at least 150 genera, the volumes of one kind of animal are one spotlight group (also the group filter of Explore), and the best-known
+genera (about the top 3 %) get up to seven times the weight. The dodo entry gets a life restoration (Julian P. Hume, CC BY 4.0), without which it could not be shown.
