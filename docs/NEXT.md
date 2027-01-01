@@ -5,6 +5,17 @@
 
 
 
+# Wikipedia articles about something else (2027-01-01)
+
+Done: 130 entries cited an article that is not about the animal (Diwali for *Dipavali*, a footballer for *Restes*, butterflies, plants and towns of the same name). 50 now cite the right article, 80 lost the source; each has a
+curation note. 32 pictures of other things went with them (a star for the dolphin *Albireo*, a prison for the tayra, moths for a bat). `draft_genera.py` no longer cites such articles (`wiki_fits`, tests/test_wiki_fits.py).
+
+Open:
+- **Extend the 50 entries** from their correct articles, which were never harvested (*Danuvius guggenmosi*, *Joermungandr bolti*, *Yaksha perettii*, Cypriot pygmy hippopotamus…).
+- **Probable synonyms**: for about 30 entries Wikipedia redirects to another genus that PBDB keeps apart: Bathyglyptus (Dimetrodon), Pachypleurosaurus (Neusticosaurus), Simonsius (Parapithecus), Euryboas (Chasmaporthetes), Morrillia (Stegomastodon),
+  Miodugong (Metaxytherium), Selenolophodon (Platybelodon), Synconolophus (Choerolophodon), Hydaspitherium (Bramatherium), Citellus (Spermophilus), Epigaulus (Ceratogaulus), Anthracobunodon (Amphirhagatherium)… Check each against a revision.
+- **Doubtful living genera** seen on the way: Galera (the tayra is Eira), Tarandus (Rangifer), Kachuga (mostly Batagur today), Lupus (Canis).
+
 # Invertebrates — plan (2026-12-30)
 
 Bizarre and extinct groups first (owner). Order proposed to the owner, sizes from censuses of 2026-12-30 (`"stop": "census"`, branches `data/<name>`; nothing collected yet):
