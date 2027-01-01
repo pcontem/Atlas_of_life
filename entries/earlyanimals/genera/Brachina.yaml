@@ -1,0 +1,82 @@
+name: Brachina
+rank: genus
+parent: metazoa
+incertae_sedis: true
+placement_note: The organism has not been placed in any living or extinct group on which recent studies agree.
+authority: Wade 1972
+type_species: Brachina delicata
+type_species_note: The only valid species.
+summary: A disc-shaped Ediacaran fossil of Australia and the White Sea.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 635
+  last_ma: 538.8
+  early_interval: Ediacaran
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Brachina delicata
+  authority: Wade 1972
+  first_ma: 635
+  last_ma: 538.8
+  interval: Ediacaran
+  reference: original description
+formations:
+- formation: Rawnsley Quartzite
+  group: ''
+  members: [Ediacara]
+  country: Australia
+  regions: [South Australia]
+  interval: Ediacaran
+  occurrences: 2
+  ma: [538.8, 635.0]
+  id: rawnsley-quartzite-australia
+- formation: Zimnie Gory
+  group: Ust-Pinega
+  members: [C]
+  country: Russia
+  regions: []
+  interval: Ediacaran
+  occurrences: 1
+  ma: [538.8, 635.0]
+  id: zimnie-gory-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/720181d1-b3f0-441a-b410-124d6d5bc7d9/vector.svg
+  png: https://images.phylopic.org/images/720181d1-b3f0-441a-b410-124d6d5bc7d9/raster/577x1024.png
+  page: https://www.phylopic.org/images/720181d1-b3f0-441a-b410-124d6d5bc7d9
+  attribution: Aleksey Nagovitsyn (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parvancorina sagitta
+  matched: Bilateralomorpha
+  genus_level: false
+sources:
+- kind: literature
+  text: 'M. A. Fedonkin, J. G. Gehling, K. Grey, G. M. Narbonne, and P. Vickers-Rich. 2007. The rise of animals:
+    Evolution and diversification of the Kingdom Animalia. The Johns Hopkins University Press, Baltimore, MD'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brachina (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brachina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

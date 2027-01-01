@@ -1,0 +1,74 @@
+name: Solza
+rank: genus
+parent: bilateria
+incertae_sedis: true
+placement_note: It shows two-sided symmetry, but its place among the bilaterians is not settled.
+authority: Ivantsov et al. 2004
+type_species: Solza margarita
+type_species_note: The only valid species.
+summary: A small hooded Ediacaran animal of the White Sea, compared with Kimberella.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 635
+  last_ma: 538.8
+  early_interval: Ediacaran
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Solza margarita
+  authority: Ivantsov et al. 2004
+  first_ma: 635
+  last_ma: 538.8
+  interval: Ediacaran
+  reference: original description
+formations:
+- formation: Verkhovka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkhangelsk]
+  interval: Ediacaran
+  occurrences: 3
+  ma: [538.8, 635.0]
+  id: verkhovka-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ec172f9a-4058-40a8-9461-c73d9b6ec7ac/vector.svg
+  png: https://images.phylopic.org/images/ec172f9a-4058-40a8-9461-c73d9b6ec7ac/raster/512x192.png
+  page: https://www.phylopic.org/images/ec172f9a-4058-40a8-9461-c73d9b6ec7ac
+  attribution: T. Michael Keesey (after A. Y. Ivantsov)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Kimberella quadrata
+  matched: Kimberellomorpha
+  genus_level: false
+sources:
+- kind: literature
+  text: 'M. A. Fedonkin, J. G. Gehling, K. Grey, G. M. Narbonne, and P. Vickers-Rich. 2007. The rise of animals:
+    Evolution and diversification of the Kingdom Animalia. The Johns Hopkins University Press, Baltimore, MD'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Solza (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Solza
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Wikipedia has no article on this genus that the harvest could find (“Solza” is about something else).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

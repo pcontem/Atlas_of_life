@@ -1,0 +1,85 @@
+name: Palaeoplatoda
+rank: genus
+parent: metazoa
+incertae_sedis: true
+placement_note: The organism has not been placed in any living or extinct group on which recent studies agree.
+authority: Keller and Fedonkin 1977
+type_species: Palaeoplatoda segmentata
+type_species_note: The only valid species.
+summary: A leaf-shaped Ediacaran fossil of the White Sea, first read as a flatworm.
+size:
+  length_m: [0.07, 0.07]
+  note: Up to 70 mm.
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 635
+  last_ma: 538.8
+  early_interval: Ediacaran
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Palaeoplatoda segmentata
+  authority: Keller and Fedonkin 1977
+  first_ma: 635
+  last_ma: 538.8
+  interval: Ediacaran
+  reference: original description
+formations:
+- formation: Verkhovka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkhangelsk]
+  interval: Ediacaran
+  occurrences: 2
+  ma: [538.8, 635.0]
+  id: verkhovka-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/631bb611-a16f-4617-bb74-b1d24b690ae2/vector.svg
+  png: https://images.phylopic.org/images/631bb611-a16f-4617-bb74-b1d24b690ae2/raster/512x323.png
+  page: https://www.phylopic.org/images/631bb611-a16f-4617-bb74-b1d24b690ae2
+  attribution: Smith609
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Bradgatia linfordensis
+  matched: Erniettomorpha
+  genus_level: false
+sources:
+- kind: literature
+  text: 'M. A. Fedonkin, J. G. Gehling, K. Grey, G. M. Narbonne, and P. Vickers-Rich. 2007. The rise of animals:
+    Evolution and diversification of the Kingdom Animalia. The Johns Hopkins University Press, Baltimore, MD'
+- kind: literature
+  text: 'Vaziri, Seyed Hamid; Majidifard, Mahmoud Reza; Darroch, Simon A.F.; Laflamme, Marc 2021. Ediacaran diversity
+    and paleoecology from central Iran. Journal of Paleontology 95(2): 236–251. doi:10.1017/jpa.2020.88'
+- kind: literature
+  text: Vaziri, Seyed Hamid; Majidifard, Mahmoud Reza; Laflamme, Marc 2018. Diverse Assemblage of Ediacaran fossils
+    from Central Iran. Scientific Reports 8(1). doi:10.1038/s41598-018-23442-y
+- kind: literature
+  text: 'Dunn, Frances S.; Liu, Alexander G.; Donoghue, Philip C. J. 2018. Ediacaran developmental biology. Biological
+    Reviews 93(2): 914–932. doi:10.1111/brv.12379'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeoplatoda (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoplatoda
+- kind: encyclopedia
+  text: Wikipedia contributors. “Palaeoplatoda”. English Wikipedia, revision 1377605059.
+  url: https://en.wikipedia.org/w/index.php?title=Palaeoplatoda&oldid=1377605059
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

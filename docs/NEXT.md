@@ -11,7 +11,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 
 | Order | Volume | Valid genera | Census branch |
 |--:|---|--:|---|
-| 1 | Ediacaran animals and Cambrian oddities (lobopodians, radiodonts, opabiniids, vetulicolians, halkieriids…) | 59 Ediacaran; Cambrian to be read | `data/ediacaran`, `data/cambrian1` |
+| 1 | Ediacaran animals and Cambrian oddities (lobopodians, radiodonts, opabiniids, vetulicolians, halkieriids…) | written 2027-01-01 (350) | `data/ediacaran`, `data/cambrian1` |
 | 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | 223 | `data/eurypterida` |
 | 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, blastoids…) | about 385 | `data/echinodermata1` |
 | 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | about 290 of 3,489 | `data/trilobita` |
@@ -21,9 +21,21 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous insects. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
 
 Open:
-- The Ediacaran census misses genera outside the clades asked for (*Kimberella*, *Cloudina*…): name them with `extra`.
 - The echinoderm census counts four living corals (*Stylophora*, *Madracis*, *Pocillopora*, *Seriatopora*) because the echinoderm class Stylophora shares its name with a coral: leave them out.
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Ediacaran and Cambrian animals (2027-01-01)
+
+Done: atlas.yml runs 150 and 152, 36 clade entries, 350 genus drafts. Summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check it. Volume folder: `earlyanimals`. Placement in docs/TREE_REVIEW.md.
+
+Open:
+- **Left for other volumes**: trilobites and the other artiopods (*Sidneyia*, *Naraoia*...), bradoriids, priapulans and other worms, tommotiids and most small shelly fossils, sponges, hyoliths, Cambrian annelids (*Canadia*...) and echinoderms.
+- **Ediacaran discs** (*Medusinites*, *Tirasiana*, *Kaisalia*, *Irridinitus*, *Protodipleurosoma*...) are probably holdfasts; PBDB keeps them as valid. For the owner: keep them, or move them to the excluded names?
+- **Rotadiscus** shares its name with living land snails (the harvest brought 270 snails of the family Charopidae with it; they are in `data/census/not_written.yaml` and wait for the gastropods). Look for a replacement name.
+- **Emmonsaspis** and **Tullimonstrum** stay in the jawless vertebrates volume, as in PBDB.
+- **Yohoia**: PBDB lists only *Y. sinensis*; the entry has the type species *Y. tenuis* from Wikipedia.
+- *Cambrotentacus*, *Evandavia*, *Protoconites* and *Ctenocaris* had no source in the harvest.
+- Several sizes come from general knowledge (*Charnia*, *Hurdia*, *Cambroraster*, *Aegirocassis*...): check them against the literature.
 
 # Conodonta — conodonts and paraconodonts (2026-12-30)
 

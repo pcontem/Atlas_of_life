@@ -1,0 +1,89 @@
+name: Galeactena
+rank: genus
+parent: ctenophora
+incertae_sedis: false
+placement_note: ''
+authority: Ou et al. 2015
+type_species: Galeactena hemispherica
+type_species_note: The only valid species.
+summary: An early Cambrian comb jelly of China with a skeleton of rigid spokes.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: A comb jelly with a hard skeleton.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 514.5
+  last_ma: 506.5
+  early_interval: Stage 4
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Galeactena hemispherica
+  authority: Ou et al. 2015
+  first_ma: 538.8
+  last_ma: 506.5
+  interval: Terreneuvian-Series 2
+  reference: original description
+formations:
+- formation: Heilinpu
+  group: ''
+  members: [Yu'anshan]
+  country: China
+  regions: [Yunnan]
+  interval: Early Cambrian
+  occurrences: 2
+  ma: [506.5, 538.8]
+  id: heilinpu-china
+- formation: Balang
+  group: ''
+  members: ['3']
+  country: China
+  regions: [Hunan]
+  interval: Stage 4
+  occurrences: 1
+  ma: [506.5, 514.5]
+  id: balang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/16fd9131-26d9-4138-8a4f-48ad54ee8f73/vector.svg
+  png: https://images.phylopic.org/images/16fd9131-26d9-4138-8a4f-48ad54ee8f73/raster/857x1024.png
+  page: https://www.phylopic.org/images/16fd9131-26d9-4138-8a4f-48ad54ee8f73
+  attribution: Apokryltaros
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Maotianoascus octanarius
+  matched: Scleroctenophora
+  genus_level: false
+sources:
+- kind: original
+  text: Ou, Qiang; Xiao, Shuhai; Han, Jian; Sun, Ge; Zhang, Fang; Zhang, Zhifei; Shu, Degan 2015. A vanished history
+    of skeletonization in Cambrian comb jellies. Science Advances 1(6). doi:10.1126/sciadv.1500092
+- kind: literature
+  text: 'Zhao, Yang; Vinther, Jakob; Parry, Luke A.; Wei, Fan; Green, Emily; Pisani, Davide; Hou, Xianguang; Edgecombe,
+    Gregory D.; Cong, Peiyun 2019. Cambrian Sessile, Suspension Feeding Stem-Group Ctenophores and Evolution of
+    the Comb Jelly Body Plan. Current Biology 29(7): 1112–1125.e2. doi:10.1016/j.cub.2019.02.036'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Galeactena (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Galeactena
+- kind: encyclopedia
+  text: Wikipedia contributors. “Galeactena”. English Wikipedia, revision 1385823575.
+  url: https://en.wikipedia.org/w/index.php?title=Galeactena&oldid=1385823575
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
