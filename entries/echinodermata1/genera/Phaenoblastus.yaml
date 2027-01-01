@@ -1,0 +1,86 @@
+name: Phaenoblastus
+rank: genus
+parent: phaenoschismatidae
+incertae_sedis: false
+placement_note: ''
+authority: Fay 1961
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the Mississippian, found in Belgium and the United States, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 353.7
+  last_ma: 342.9
+  early_interval: Tournaisian
+  late_interval: Mississippian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Phaenoblastus caryophyllatus
+  authority: (de Koninck and Le Hon 1854)
+  first_ma: 353.7
+  last_ma: 346.7
+  interval: Tournaisian
+  reference: ''
+- name: Phaenoblastus caryophyllus
+  authority: de Konnick and Le Hon 1854
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Phaenoblastus pecki
+  authority: Breimer and Macurda 1972
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Calcaire de Premier
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Ivorian
+  occurrences: 1
+  ma: [346.7, 353.7]
+  id: calcaire-de-premier-belgium
+- formation: Lake Valley
+  group: ''
+  members: [Nunn]
+  country: United States
+  regions: [New Mexico]
+  interval: Osagean
+  occurrences: 1
+  ma: [342.9, 351.9]
+  id: lake-valley-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phaenoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phaenoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

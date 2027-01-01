@@ -3,18 +3,31 @@ name: Sarka
 rank: formation
 group: ''
 country: Czech Republic
-regions: [' Barrandia', Barrandia, Plzeň, Plzeňský, Prague]
+regions: [' Barrandia', Barrandia, Plzeň, Plzeňský, Prague, Praha]
 location:
   lat: 50.0
   lng: 14.0
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 469.4
   last_ma: 458.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore, offshore shelf]
+environment: [offshore, marine indet., offshore shelf]
 lithology: ['"shale"']
-pbdb_collections: ['3857', '76458', '95016', '236018', '278743', '281646', '281647', '282189', '282190']
+pbdb_collections:
+- '3857'
+- '76458'
+- '95016'
+- '95017'
+- '149355'
+- '174032'
+- '174033'
+- '236018'
+- '278743'
+- '281646'
+- '281647'
+- '282189'
+- '282190'
 includes: []
 summary: ''
 paleoenvironment: ''

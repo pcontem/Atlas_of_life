@@ -3,23 +3,24 @@ name: Burlington
 rank: formation
 group: ''
 country: United States
-regions: [Iowa]
+regions: [Illinois, Iowa, Missouri]
 location:
-  lat: 33.863
-  lng: -6.317
-  basis: median of 23 PBDB collections that yielded the atlas genera
+  lat: 37.683
+  lng: -91.067
+  basis: median of 34 PBDB collections that yielded the atlas genera
 age:
   first_ma: 358.86
   last_ma: 323.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - carbonate indet.
+- deep subtidal indet.
 - shallow subtidal indet.
-- deep subtidal shelf
 - marine indet.
-- open shallow subtidal
 - offshore indet.
-lithology: ['"limestone"', dolomite, '"shale"']
+- deep subtidal shelf
+- open shallow subtidal
+lithology: ['"limestone"', '"shale"', dolomite]
 pbdb_collections:
 - '9313'
 - '11219'
@@ -28,6 +29,7 @@ pbdb_collections:
 - '11855'
 - '11905'
 - '11906'
+- '65693'
 - '133270'
 - '145430'
 - '145431'
@@ -44,6 +46,16 @@ pbdb_collections:
 - '186441'
 - '186442'
 - '211320'
+- '230497'
+- '230504'
+- '230511'
+- '230520'
+- '230521'
+- '230522'
+- '230534'
+- '230535'
+- '230536'
+- '281765'
 includes: []
 summary: ''
 paleoenvironment: ''

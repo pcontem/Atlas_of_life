@@ -1,0 +1,65 @@
+name: Monocycloides
+rank: genus
+parent: cyclocystoidea
+incertae_sedis: false
+placement_note: ''
+authority: Berg-Madsen 1987
+type_species: Monocycloides oelandicus
+type_species_note: The only valid species.
+summary: A ring-shaped cyclocystoid echinoderm of the Middle Ordovician, found in the Langevoja limestone Formation
+  of Sweden, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 471.3
+  last_ma: 469.1
+  early_interval: Middle Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Monocycloides oelandicus
+  authority: Berg-Madsen 1987
+  first_ma: 471.3
+  last_ma: 469.1
+  interval: Middle Ordovician
+  reference: original description
+formations:
+- formation: Langevoja limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Kalmar]
+  interval: Volkhov
+  occurrences: 1
+  ma: [469.1, 471.3]
+  id: langevoja-limestone-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: V. Berg-Madsen. 1987. A new cyclocystoid from the Lower Ordovician of Öland, Sweden. Palaeontology 30(1):105-116
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Monocycloides (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Monocycloides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,79 @@
+name: Destombesia
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'A diploporite: the group is not natural (Sheffield and Sumrall 2019) and its families have no clade
+  here unless supported.'
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: A round echinoderm with paired pores (diploporite) of the Late Ordovician, found in Morocco and Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 459.7
+  last_ma: 443.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Hirnantian
+  pbdb_occurrences: 5
+  note: ''
+species: []
+formations:
+- formation: Upper Ktaoua
+  group: Ktaoua
+  members: []
+  country: Morocco
+  regions: [Maïder, Zagora]
+  interval: Rawtheyan–Kosovian
+  occurrences: 2
+  ma: [443.1, 448.8]
+  id: upper-ktaoua-morocco
+- formation: Lower Ktaoua
+  group: Ktaoua
+  members: [Middle Tiouririne]
+  country: Morocco
+  regions: []
+  interval: Berounian
+  occurrences: 2
+  ma: [450.1, 459.7]
+  id: lower-ktaoua-morocco
+- formation: Bancos Mixtos
+  group: ''
+  members: [Bancs mixtes]
+  country: Spain
+  regions: [Caceres and Cuidad Real]
+  interval: Berounian
+  occurrences: 1
+  ma: [450.1, 459.7]
+  id: bancos-mixtos-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Destombesia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Destombesia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
+  reviews: []

@@ -1,0 +1,92 @@
+name: Eleutherocrinus
+rank: genus
+parent: hyperoblastidae
+incertae_sedis: false
+placement_note: ''
+authority: Shumard and Yandell 1856
+type_species: Eleutherocrinus cassedayi
+type_species_note: The only valid species.
+summary: A stemless, lopsided Devonian blastoid that lay free on the sea floor.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: A sea bud that lay on its side without a stem.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 393.47
+  last_ma: 382.31
+  early_interval: Middle Devonian
+  late_interval: Givetian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Eleutherocrinus cassedayi
+  authority: Shumard and Yandell 1856
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Ludlowville
+  group: Hamilton
+  members: ['Centerfield ', Centerfield Limestone]
+  country: United States
+  regions: [New York]
+  interval: Middle Devonian
+  occurrences: 2
+  ma: [382.31, 393.47]
+  id: ludlowville-united-states
+- formation: Jaycox
+  group: Hamilton
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Middle Devonian
+  occurrences: 1
+  ma: [382.31, 393.47]
+  id: jaycox-united-states
+- formation: Hungry Hollow
+  group: Hamilton
+  members: []
+  country: Canada
+  regions: [Ontario]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: hungry-hollow-canada
+- formation: Beechwood
+  group: Sellersburg
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: beechwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eleutherocrinus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eleutherocrinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

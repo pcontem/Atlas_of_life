@@ -1,0 +1,95 @@
+name: Rotasaccus
+rank: genus
+parent: ophiocistioidea
+incertae_sedis: false
+placement_note: ''
+authority: Haude and Langenstrassen 1976
+type_species: ''
+type_species_note: ''
+summary: An ophiocistioid echinoderm of the Devonian and Carboniferous, found in Germany and Austria, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 393.47
+  last_ma: 323.4
+  early_interval: Eifelian
+  late_interval: Serpukhovian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Rotasaccus dentifer
+  authority: Haude and Langenstrassen 1976
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+- name: Rotasaccus haudei
+  authority: Boczarowski 2001
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Rotasaccus praedentifer
+  authority: Boczarowski 2001
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Nötsch
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Serpukhovian
+  occurrences: 1
+  ma: [323.4, 330.3]
+  id: notsch-austria
+- formation: Buechel
+  group: ''
+  members: []
+  country: Germany
+  regions: [Nordrhein-Westfalen]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: buechel-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: unnamed-germinghausen-drolshagen-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. Haude and F. Langenstrassen. 1976. Rotasaccus dentifer n. g. n. sp. ein devonischer Ophiocistoide (Echinodermata)
+    mit holothuroiden Wandskleriten und echinoidem Kauapparat. Palaeontologische Zeitschrift 50:130-150
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rotasaccus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rotasaccus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

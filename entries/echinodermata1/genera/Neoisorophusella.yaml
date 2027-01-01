@@ -1,0 +1,81 @@
+name: Neoisorophusella
+rank: genus
+parent: agelacrinitidae
+incertae_sedis: false
+placement_note: ''
+authority: Kammer and et al 1987
+type_species: ''
+type_species_note: ''
+summary: An edrioasteroid echinoderm of the Pennsylvanian and Early Permian, found in the United States and Russia,
+  with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 323.4
+  last_ma: 274.4
+  early_interval: Bashkirian
+  late_interval: Kungurian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Neoisorophusella maslennikovi
+  authority: Sumrall 2009
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Neoisorophusella whitesidei
+  authority: Sumrall et al. 2006
+  first_ma: 323.4
+  last_ma: 318.6
+  interval: Bashkirian
+  reference: ''
+formations:
+- formation: Golf Course
+  group: Dornick Hills
+  members: [Unit 1]
+  country: United States
+  regions: [Oklahoma]
+  interval: Morrowan
+  occurrences: 1
+  ma: [318.6, 323.4]
+  id: golf-course-united-states
+- formation: Takamkyt
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: takamkyt-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neoisorophusella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neoisorophusella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

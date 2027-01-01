@@ -24,7 +24,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 |--:|---|--:|---|
 | 1 | Ediacaran animals and Cambrian oddities (lobopodians, radiodonts, opabiniids, vetulicolians, halkieriids…) | written 2027-01-01 (350) | `data/ediacaran`, `data/cambrian1` |
 | 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | written 2027-01-01 (233) | `data/eurypterida` |
-| 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, blastoids…) | about 385 | `data/echinodermata1` |
+| 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, cystoids, blastoids…) | written 2027-01-01 (603) | `data/echinodermata1` |
 | 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | written 2027-01-01 (293) | `data/trilobita` |
 | 5 | Graptolites and other pterobranchs | written 2027-01-01 (343) | `data/graptolithina` |
 | 6 | Archaeocyaths | 326 | `data/archaeocyatha` |
@@ -32,8 +32,23 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous insects. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
 
 Open:
-- The echinoderm census counts four living corals (*Stylophora*, *Madracis*, *Pocillopora*, *Seriatopora*) because the echinoderm class Stylophora shares its name with a coral: leave them out.
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Extinct echinoderms (2027-01-01)
+
+Done: atlas.yml runs 154 and 158, 50 clade entries, 603 genus drafts, 36 excluded names. The census of December had counted 389 genera: PBDB files the cinctans, solutans, mitrates, cornutes and several diploporite and rhombiferan groups outside the classes that carry their names, and cyclocystoids and ophiocistioids were added.
+One-line summaries of 124 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record. Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `echinodermata1`.
+
+Open:
+- **Larger than planned**: 603 genera in one volume. For the owner: keep it whole, or split off the blastoids?
+- **Genera without data**: 125 genera have no age and no locality in PBDB, and 118 lack the author or the year.
+- **Homonyms**: *Blastocystis* (a gut parasite, older for most readers), *Monoblastus* (an ichneumon wasp, probably the older name), *Ceratocystis* (fungi), *Trigonocarpus* (fossil seeds), *Tetracystis* (green algae), *Krama* (a scarf). Articles and pictures of the namesakes were taken out. *Blastocystis* and *Monoblastus* may need replacement names.
+- **Trigonocarpus**: its PBDB occurrences are Carboniferous plant seeds and were left out.
+- **Holocene records** in PBDB for *Codiacystis*, *Deutocystites*, *Fungocystites* and *Rhombifera* are wrong or reworked and were left out. *Protocaudina* reaches the Cretaceous in PBDB: check.
+- **Ophiocistioids known only from loose plates** (*Anguloserra*, *Klukovicella*, *Pararotasaccus*, *Branzoviella*) are form taxa in PBDB and left out; *Rotasaccus*, *Protocaudina* and others are kept and may be sea cucumber plates.
+- **Blastoid orders** follow PBDB, which uses a classification of 2026 (Macurda and Sprinkle): read the publication.
+- **Other echinoderms** brought by the Wikipedia category (crinoids, starfish, brittle stars, sea urchins) are in `data/census/not_written.yaml` and wait for their volumes.
+- Early stalked echinoderms near the crinoids (*Echmatocrinus*, *Arkarua*, *Yanjiahella*) were not in the harvest.
 
 # Graptolites and other pterobranchs (2027-01-01)
 

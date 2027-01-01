@@ -1,0 +1,93 @@
+name: Anartiocystis
+rank: genus
+parent: callocystitidae
+incertae_sedis: false
+placement_note: ''
+authority: Ausich and Schumacher 1984
+type_species: Anartiocystis foerstei
+type_species_note: The only valid species.
+summary: A stalked echinoderm of the glyptocystitid group of the Late Ordovician and early Silurian, found in the
+  United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 449.6
+  last_ma: 432.9
+  early_interval: Katian
+  late_interval: Llandovery
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Anartiocystis foerstei
+  authority: Ausich and Schumacher 1984
+  first_ma: 440.5
+  last_ma: 438.6
+  interval: Aeronian
+  reference: original description
+formations:
+- formation: Brassfield
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana, Ohio]
+  interval: Llandovery
+  occurrences: 2
+  ma: [432.9, 443.1]
+  id: brassfield-united-states
+- formation: Brainard
+  group: Maquoketa
+  members: []
+  country: United States
+  regions: [Iowa]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: brainard-united-states
+- formation: Brainard Shale
+  group: Maquoketa
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa']
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: brainard-shale-united-states
+- formation: Neda
+  group: Maquoketa
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa']
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: neda-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: W. I. Ausich and G. A. Schumacher. 1984. New Lower Silurian Rhombiferan Cystoid (Echinodermata, Callocystitidae)
+    from Southwestern Ohio. Journal of Paleontology 58(1):9-15
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anartiocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anartiocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,84 @@
+name: Apiocystites
+rank: genus
+parent: callocystitidae
+incertae_sedis: false
+placement_note: ''
+authority: Forbes 1848
+type_species: Apiocystites gebhardi
+type_species_note: The only valid species.
+summary: A stalked echinoderm of the glyptocystitid group of the Silurian and Devonian, found in the United States
+  and the United Kingdom, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 432.9
+  last_ma: 413.02
+  early_interval: Wenlock
+  late_interval: Lochkovian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Apiocystites gebhardi
+  authority: (Conrad 1840)
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Rochester Shale
+  group: Clinton
+  members: [Lewiston]
+  country: United States
+  regions: [New York]
+  interval: Wenlock
+  occurrences: 2
+  ma: [426.7, 432.9]
+  id: rochester-shale-united-states
+- formation: Coeymans
+  group: Helderberg
+  members: [Ravena]
+  country: United States
+  regions: [New York]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: coeymans-united-states
+- formation: Much Wenlock Limestone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Homerian
+  occurrences: 1
+  ma: [426.7, 430.6]
+  id: much-wenlock-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Apiocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Apiocystites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

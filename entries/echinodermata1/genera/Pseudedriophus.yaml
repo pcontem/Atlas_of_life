@@ -1,0 +1,66 @@
+name: Pseudedriophus
+rank: genus
+parent: edrioasterida
+incertae_sedis: false
+placement_note: ''
+authority: Sprinkle and Sumrall 2015
+type_species: Pseudedriophus guensburgi
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Early Ordovician, found in the Ninemile Formation of the United States,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 475.3
+  last_ma: 471.3
+  early_interval: Floian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pseudedriophus guensburgi
+  authority: Sprinkle and Sumrall 2015
+  first_ma: 475.3
+  last_ma: 471.3
+  interval: Floian
+  reference: original description
+formations:
+- formation: Ninemile
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Blackhillsian
+  occurrences: 2
+  ma: [471.3, 475.3]
+  id: ninemile-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. Sprinkle and C. D. Sumrall. 2015. New edrioasterine and astrocystitid (Echinodermata: Edrioasteroidea)
+    from the Ninemile Shale (Lower Ordovician), central Nevada. Journal of Paleontology 89(2):346-352'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudedriophus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudedriophus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

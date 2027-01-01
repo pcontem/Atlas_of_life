@@ -1,0 +1,78 @@
+name: Phlyctocystis
+rank: genus
+parent: aristocystitidae
+incertae_sedis: false
+placement_note: ''
+authority: Chauvel 1966
+type_species: ''
+type_species_note: ''
+summary: A pear-shaped aristocystitid echinoderm of the Middle and Late Ordovician, found in Morocco and Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 469.4
+  last_ma: 450.1
+  early_interval: Darriwilian
+  late_interval: Middle Ordovician-Late Ordovician
+  pbdb_occurrences: 3
+  note: ''
+species: []
+formations:
+- formation: Bou Zeroual
+  group: First Bani
+  members: []
+  country: Morocco
+  regions: []
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: bou-zeroual-morocco
+- formation: Navas de Estena
+  group: ''
+  members: []
+  country: Spain
+  regions: [Ciudad Real]
+  interval: Oretanian
+  occurrences: 1
+  ma: [461.0, 468.0]
+  id: navas-de-estena-spain
+- formation: Lower Ktaoua
+  group: ''
+  members: [Middle Tiouririne]
+  country: Morocco
+  regions: []
+  interval: Berounian
+  occurrences: 1
+  ma: [450.1, 459.7]
+  id: lower-ktaoua-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. Chauvel. 1966. Echinodermes de L''Ordovicien du Maroc: Cahiers de paleontologies. Editions du Centre
+    Natcional de la Recherche Scientifique'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phlyctocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phlyctocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

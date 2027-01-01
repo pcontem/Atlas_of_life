@@ -1,0 +1,83 @@
+name: Cyathocystis
+rank: genus
+parent: edrioasteroidea
+incertae_sedis: false
+placement_note: ''
+authority: Schmidt 1879
+type_species: Cyathocystis plautinae
+type_species_note: The only valid species.
+summary: An Ordovician edrioasteroid of the Baltic whose body is a solid cup with a five-rayed lid.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: A solid cup with a five-rayed lid.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 471.3
+  last_ma: 449.6
+  early_interval: Middle Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Cyathocystis plautinae
+  authority: Schmidt 1879
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Bromide
+  group: Simpson
+  members: [Mountain Lake, Pooleville]
+  country: United States
+  regions: [Oklahoma]
+  interval: Middle Ordovician–Blackriveran
+  occurrences: 6
+  ma: [449.6, 471.3]
+  id: bromide-united-states
+- formation: Dunleith
+  group: ''
+  members: [Moredock]
+  country: United States
+  regions: [Missouri]
+  interval: Trentonian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: dunleith-united-states
+- formation: Vasalemma
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Harju]
+  interval: Keila
+  occurrences: 1
+  ma: [452.8, 453.9]
+  id: vasalemma-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cyathocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyathocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

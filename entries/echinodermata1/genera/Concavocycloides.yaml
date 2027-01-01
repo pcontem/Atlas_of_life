@@ -1,0 +1,95 @@
+name: Concavocycloides
+rank: genus
+parent: cyclocystoidea
+incertae_sedis: false
+placement_note: ''
+authority: Boczarowski 2001
+type_species: ''
+type_species_note: ''
+summary: A ring-shaped cyclocystoid echinoderm of the Devonian, found in Poland, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 410.62
+  last_ma: 375.2
+  early_interval: Emsian
+  late_interval: Frasnian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Concavocycloides eifeliensis
+  authority: Boczarowski 2001
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+- name: Concavocycloides frasniensis
+  authority: Boczarowski 2001
+  first_ma: 379
+  last_ma: 375.2
+  interval: Frasnian
+  reference: ''
+- name: Concavocycloides givetiensis
+  authority: Boczarowski 2001
+  first_ma: 410.62
+  last_ma: 382.31
+  interval: Emsian–Givetian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: [Kielecki]
+  interval: Emsian–Middle Frasnian
+  occurrences: 3
+  ma: [375.2, 410.62]
+  id: unnamed-sample-i-marzysz-poland
+- formation: Kowala
+  group: ''
+  members: [Jazwica]
+  country: Poland
+  regions: []
+  interval: Late Givetian
+  occurrences: 2
+  ma: [382.31, 383.4]
+  id: kowala-poland
+- formation: Grzegorzowice
+  group: ''
+  members: []
+  country: Poland
+  regions: [Swietokrzyskie]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: grzegorzowice-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Boczarowski. 2001. Isolated sclerites of Devonian non−pelmatozoan echinoderms. Palaeontologia Polonica
+    59:3-220
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Concavocycloides (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Concavocycloides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

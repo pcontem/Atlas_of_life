@@ -1,0 +1,67 @@
+name: Proteocystites
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'A diploporite: the group is not natural (Sheffield and Sumrall 2019) and its families have no clade
+  here unless supported.'
+authority: ''
+type_species: Proteocystites hispanica
+type_species_note: The only valid species listed in PBDB.
+summary: A round echinoderm with paired pores (diploporite) of the Late Ordovician, found in the Cystoid Limestone
+  of Spain, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 469.4
+  last_ma: 387.95
+  early_interval: Darriwilian
+  late_interval: Eifelian
+  pbdb_occurrences: 22
+  note: ''
+species:
+- name: Proteocystites hispanica
+  authority: (Meléndez 1944)
+  first_ma: 452.8
+  last_ma: 443.1
+  interval: Katian–Late Ordovician
+  reference: original description
+formations:
+- formation: Cystoid Limestone
+  group: ''
+  members: [La Peña, Rebosilla]
+  country: Spain
+  regions: [Aragon, Zaragoza]
+  interval: Katian–Ashgill
+  occurrences: 2
+  ma: [443.1, 452.8]
+  id: cystoid-limestone-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Chauvel and J. Le Menn. 1979. Sur quelques echinodermes (Cystoides et crinoides) de l' Ashgil d'Aragon
+    (Espagne). Geobios 12(4):549-587
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proteocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proteocystites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

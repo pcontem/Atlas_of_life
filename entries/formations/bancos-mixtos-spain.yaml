@@ -3,18 +3,22 @@ name: Bancos Mixtos
 rank: formation
 group: ''
 country: Spain
-regions: [Caceres and Cuidad Real, Castile-La Mancha, Cuidad Real]
+regions:
+- Caceres and Cuidad Real
+- Castile-La Mancha
+- Cuidad Real
+- Sierra Morena Oriental
 location:
-  lat: 38.775
-  lng: -4.617
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: 38.771
+  lng: -4.558
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 459.7
-  last_ma: 450.1
+  last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shoreface]
-lithology: [sandstone]
-pbdb_collections: ['21047', '21100', '279152', '279157', '279158']
+environment: [shoreface, marine indet.]
+lithology: [sandstone, '"limestone"']
+pbdb_collections: ['20836', '21047', '21100', '279152', '279157', '279158']
 includes: []
 summary: ''
 paleoenvironment: ''

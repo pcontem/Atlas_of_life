@@ -1,0 +1,102 @@
+name: Savagella
+rank: genus
+parent: agelacrinitidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: An edrioasteroid echinoderm of the Devonian and Carboniferous, found in the United States and Canada, with
+  2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 449.6
+  last_ma: 335.4
+  early_interval: Katian
+  late_interval: Visean
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Savagella illinoisensis
+  authority: (Miller and Gurley 1895)
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: ''
+- name: Savagella ornatus
+  authority: (Savage 1913)
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: ''
+formations:
+- formation: Orchard Creek Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Illinois]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: orchard-creek-shale-united-states
+- formation: Scales
+  group: Maquoketa
+  members: [Orchard Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: scales-united-states
+- formation: Mount Head
+  group: Rundle
+  members: ['3']
+  country: Canada
+  regions: [Alberta]
+  interval: Meramecian
+  occurrences: 1
+  ma: [335.4, 342.9]
+  id: mount-head-canada
+- formation: Warsaw Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Illinois]
+  interval: Osagean
+  occurrences: 1
+  ma: [342.9, 351.9]
+  id: warsaw-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Savagella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Savagella
+- kind: encyclopedia
+  text: Wikipedia contributors. “Segmented filamentous bacteria”. English Wikipedia, revision 1382928659.
+  url: https://en.wikipedia.org/w/index.php?title=Segmented_filamentous_bacteria&oldid=1382928659
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  reviews: []

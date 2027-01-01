@@ -1,0 +1,92 @@
+name: Pentremitella
+rank: genus
+parent: fissiculata
+incertae_sedis: false
+placement_note: ''
+authority: Lehmann 1949
+type_species: Pentremitella osoleae
+type_species_note: The only valid species.
+summary: A blastoid of the Early and Middle Devonian, found in Germany, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 410.62
+  last_ma: 390.5
+  early_interval: Emsian
+  late_interval: Eifelian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Pentremitella osoleae
+  authority: (Lehmann 1949)
+  first_ma: 410.62
+  last_ma: 399.5
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Hunsrück Slate
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Early Emsian
+  occurrences: 1
+  ma: [399.5, 410.62]
+  id: hunsruck-slate-germany
+- formation: Hohenhof
+  group: ''
+  members: [Tonstein]
+  country: Germany
+  regions: [North Rhine-Westphalia]
+  interval: Early Eifelian
+  occurrences: 1
+  ma: [390.5, 393.47]
+  id: hohenhof-germany
+- formation: Hunsruck Slate
+  group: ''
+  members: [Eschenbach]
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: Early Emsian
+  occurrences: 1
+  ma: [399.5, 410.62]
+  id: hunsruck-slate-germany
+- formation: middle Kaub
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Early Emsian
+  occurrences: 1
+  ma: [399.5, 410.62]
+  id: middle-kaub-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'C. Bartels, D.E.G. Briggs, and G. Brassel. 1998. The fossils of the Hunsrück Slate: Marine life in the
+    Devonian. Cambridge Paleobiology Series 3:1-309'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pentremitella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pentremitella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

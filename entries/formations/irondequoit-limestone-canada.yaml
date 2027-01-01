@@ -7,16 +7,18 @@ regions: [Ontario]
 location:
   lat: 43.134
   lng: -79.044
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 432.9
+  first_ma: 443.1
   last_ma: 426.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
 lithology: [dolomite, '"limestone"']
-pbdb_collections: ['742', '743', '744', '745', '746', '747', '748', '749', '750', '766', '767', '768', '780', '781',
-  '782']
-includes: []
+pbdb_collections: ['461', '742', '743', '744', '745', '746', '747', '748', '749', '750', '766', '767', '768', '780',
+  '781', '782']
+includes:
+- PBDB collection “Pentamerus community, Fossil Hill and Irondequoit Fms.” has no formation but is a locality of
+  the Irondequoit Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

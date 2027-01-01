@@ -5,17 +5,31 @@ group: ''
 country: United States
 regions: [Iowa]
 location:
-  lat: 41.85
-  lng: -91.817
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lat: 42.167
+  lng: -91.5
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 432.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., deep subtidal ramp, 'reef, buildup or bioherm']
-lithology: [dolomite, wackestone]
-pbdb_collections: ['24945', '24946', '25015', '25038', '26763', '186501', '186502', '186503', '186504', '186505',
-  '186511']
+environment: [deep subtidal ramp, carbonate indet., 'reef, buildup or bioherm']
+lithology: [dolomite, wackestone, packstone, grainstone]
+pbdb_collections:
+- '24945'
+- '24946'
+- '25015'
+- '25038'
+- '26711'
+- '26712'
+- '26713'
+- '26714'
+- '26763'
+- '186501'
+- '186502'
+- '186503'
+- '186504'
+- '186505'
+- '186511'
 includes: []
 summary: ''
 paleoenvironment: ''

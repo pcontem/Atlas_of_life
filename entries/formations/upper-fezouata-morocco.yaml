@@ -5,17 +5,41 @@ group: ''
 country: Morocco
 regions: [Anti Atlas, Tarfaya, Zagora]
 location:
-  lat: 30.447
-  lng: -5.808
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 30.477
+  lng: -5.817
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 477.1
   last_ma: 468.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., offshore, basinal (siliceous), basinal (siliciclastic)]
-lithology: ['"shale"', siltstone, mudstone]
-pbdb_collections: ['20979', '56574', '56583', '56592', '56600', '56612', '166726', '166730', '166731', '182906',
-  '235491', '235492']
+environment:
+- carbonate indet.
+- offshore
+- basinal (siliceous)
+- basinal (siliciclastic)
+- coastal indet.
+- transition zone/lower shoreface
+lithology: [siltstone, '"shale"', mudstone]
+pbdb_collections:
+- '20979'
+- '20980'
+- '56574'
+- '56583'
+- '56592'
+- '56600'
+- '56612'
+- '166726'
+- '166730'
+- '166731'
+- '182906'
+- '194009'
+- '197253'
+- '197254'
+- '197255'
+- '235490'
+- '235491'
+- '235492'
+- '235493'
 includes: []
 summary: ''
 paleoenvironment: ''

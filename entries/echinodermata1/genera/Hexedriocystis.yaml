@@ -1,0 +1,89 @@
+name: Hexedriocystis
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Sumrall and Zamora 2011
+type_species: ''
+type_species_note: ''
+summary: An eocrinoid echinoderm of the Middle and Late Ordovician, found in Morocco, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 461
+  last_ma: 443.1
+  early_interval: Darriwilian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Hexedriocystis inexpectans
+  authority: Sumrall and Zamora 2011
+  first_ma: 461
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: ''
+- name: Hexedriocystis mimus
+  authority: Sumrall and Zamora 2011
+  first_ma: 449.5
+  last_ma: 443.1
+  interval: Late Ordovician
+  reference: ''
+formations:
+- formation: Upper Tiouririne
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Ashgill
+  occurrences: 1
+  ma: [443.1, 449.5]
+  id: upper-tiouririne-morocco
+- formation: Izegguirene
+  group: ''
+  members: [Upper]
+  country: Morocco
+  regions: [Anti Atlas]
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: izegguirene-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/vector.svg
+  png: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/raster/520x705.png
+  page: https://www.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8
+  attribution: Kai Zhou
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gogia
+  matched: Eocrinoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. D. Sumrall and S. Zamora. 2011. Ordovician edrioasteroids from Morocco: faunal exchanges across the
+    Rheic Ocean. Journal of Systematic Palaeontology 9(3):425-454'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hexedriocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hexedriocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,18 +3,21 @@ name: Loogh
 rank: formation
 group: ''
 country: Germany
-regions: [Rhineland-Palatinate]
+regions: [Eifel, Rhineland-Palatinate]
 location:
-  lat: 50.29
-  lng: 7.122
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 50.239
+  lng: 6.705
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 393.47
-  last_ma: 385.9
+  last_ma: 382.31
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, shallow subtidal indet.]
-lithology: [wackestone, '"limestone"']
-pbdb_collections: ['23180', '279145']
+environment:
+- reef, buildup or bioherm
+- shallow subtidal indet.
+- lagoonal/restricted shallow subtidal
+lithology: ['"limestone"', marl, wackestone]
+pbdb_collections: ['23180', '144264', '238325', '279145']
 includes: []
 summary: ''
 paleoenvironment: ''

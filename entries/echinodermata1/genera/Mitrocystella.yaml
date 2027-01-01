@@ -1,0 +1,123 @@
+name: Mitrocystella
+rank: genus
+parent: mitrata
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Mitrocystella incipiens
+type_species_note: The only valid species.
+summary: An Ordovician mitrate with a smooth, almost two-sided armour and a short, jointed arm.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: An echinoderm shaped like an armoured tadpole.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 458.2
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Mitrocystella incipiens
+  authority: (Barrande 1887)
+  first_ma: 461
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Pontyfenni
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: pontyfenni-united-kingdom
+- formation: Dobrotiva
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: dobrotiva-czech-republic
+- formation: Navas de Estena
+  group: ''
+  members: [Los Rasos]
+  country: Spain
+  regions: [Toledo and Cuidad Real]
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: navas-de-estena-spain
+- formation: Sarka
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Prague]
+  interval: Llanvirn
+  occurrences: 1
+  ma: [458.2, 468.0]
+  id: sarka-czech-republic
+- formation: Postolonnec
+  group: ''
+  members: [Upper]
+  country: France
+  regions: [Brittany]
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: postolonnec-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: skeletal
+  file: Mitrocystella barrandei.png
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Mitrocystella_barrandei.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Mitrocystella_barrandei.png
+  artist: Jaekel, O.
+  license: Public domain
+  license_url: ''
+  date: '1918'
+  caption: Reconstruction of Mitrocystella barrandei
+  width: 611
+  height: 460
+  review: unreviewed
+  local: img/gallery/Mitrocystella_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Mitrocystella
+  genus_level: true
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mitrocystella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mitrocystella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

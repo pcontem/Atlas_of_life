@@ -1,0 +1,74 @@
+name: Euryeschatia
+rank: genus
+parent: isorophida
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall and Zamora 2011
+type_species: Euryeschatia reboulorum
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Late Ordovician, found in Morocco, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 449.5
+  last_ma: 443.1
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Euryeschatia reboulorum
+  authority: Sumrall and Zamora 2011
+  first_ma: 449.5
+  last_ma: 443.1
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Upper Tiouririne
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Ashgill
+  occurrences: 1
+  ma: [443.1, 449.5]
+  id: upper-tiouririne-morocco
+- formation: Izegguirene
+  group: ''
+  members: [Upper]
+  country: Morocco
+  regions: [Anti Atlas]
+  interval: Ashgill
+  occurrences: 1
+  ma: [443.1, 449.5]
+  id: izegguirene-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'C. D. Sumrall and S. Zamora. 2011. Ordovician edrioasteroids from Morocco: faunal exchanges across the
+    Rheic Ocean. Journal of Systematic Palaeontology 9(3):425-454'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Euryeschatia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Euryeschatia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

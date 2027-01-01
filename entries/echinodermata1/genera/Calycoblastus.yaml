@@ -1,0 +1,80 @@
+name: Calycoblastus
+rank: genus
+parent: hyperoblastidae
+incertae_sedis: false
+placement_note: ''
+authority: Wanner 1924
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the Early Permian, found in Australia and Indonesia, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 290.1
+  last_ma: 283.3
+  early_interval: Artinskian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Calycoblastus tricavatus
+  authority: Wanner 1924
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Calycoblastus tricavatus
+  authority: Wanner 1924
+  first_ma: 290.1
+  last_ma: 287.7
+  interval: Artinskian
+  reference: ''
+formations:
+- formation: Yessabah
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: yessabah-australia
+- formation: Maubisse
+  group: ''
+  members: [Somohole Beds]
+  country: Indonesia
+  regions: [East Nusa Tenggara]
+  interval: Burtsevian
+  occurrences: 1
+  ma: [287.7, 290.1]
+  id: maubisse-indonesia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Calycoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Calycoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

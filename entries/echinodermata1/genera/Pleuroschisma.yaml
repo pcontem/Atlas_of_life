@@ -1,0 +1,110 @@
+name: Pleuroschisma
+rank: genus
+parent: phaenoschismatidae
+incertae_sedis: false
+placement_note: ''
+authority: Reimann 1945
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the Early and Middle Devonian, found in Canada, the United States and Spain, with 4 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 399.5
+  last_ma: 382.31
+  early_interval: Emsian
+  late_interval: Givetian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Pleuroschisma hibbardi
+  authority: Reimann 1945
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Pleuroschisma lycorias
+  authority: (Hall 1862)
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Pleuroschisma ontario
+  authority: Reimann 1945
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Pleuroschisma verneuili
+  authority: Etheridge and Carpenter 1882
+  first_ma: 399.5
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+formations:
+- formation: Hungry Hollow
+  group: Hamilton
+  members: []
+  country: Canada
+  regions: [Ontario]
+  interval: Early Givetian–Givetian
+  occurrences: 2
+  ma: [382.31, 387.95]
+  id: hungry-hollow-canada
+- formation: Aguión
+  group: Rañeces
+  members: []
+  country: Spain
+  regions: []
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: aguion-spain
+- formation: Moscow
+  group: Hamilton
+  members: [Kashong Shale]
+  country: United States
+  regions: [New York]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: moscow-united-states
+- formation: Ludlowville
+  group: ''
+  members: [Centerfield Limestone]
+  country: United States
+  regions: [New York]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: ludlowville-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pleuroschisma (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pleuroschisma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

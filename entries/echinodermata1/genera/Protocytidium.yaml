@@ -1,0 +1,75 @@
+name: Protocytidium
+rank: genus
+parent: mitrata
+incertae_sedis: false
+placement_note: ''
+authority: Ruta and Jell 1999
+type_species: Protocytidium elliottae
+type_species_note: The only valid species.
+summary: A mitrate, a flat one-armed echinoderm of the Late Ordovician, found in the Darraweit Guim Mudstone of
+  Australia, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 449
+  last_ma: 443.1
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Protocytidium elliottae
+  authority: Ruta and Jell 1999
+  first_ma: 449
+  last_ma: 443.1
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Darraweit Guim Mudstone
+  group: ''
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Bolindian
+  occurrences: 1
+  ma: [443.1, 449.0]
+  id: darraweit-guim-mudstone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Mitrata
+  genus_level: false
+sources:
+- kind: original
+  text: M. Ruta and P.A. Jell. 1999. Protocytidium Gen. Nov., a new anomalocystitid mitrate from the Victorian latest
+    Ordovician and evolution of the Allanicytidiidae. Memoirs of the Queensland Museum 43(1):353-376
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protocytidium (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protocytidium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

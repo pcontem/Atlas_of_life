@@ -1,0 +1,123 @@
+name: Elliptocinctus
+rank: genus
+parent: cincta
+incertae_sedis: false
+placement_note: ''
+authority: Termier and Termier 1973
+type_species: ''
+type_species_note: ''
+summary: A racquet-shaped echinoderm (cinctan) of the middle and late Cambrian, found in Spain, France and the United
+  Kingdom, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 506.5
+  last_ma: 494.2
+  early_interval: Miaolingian
+  late_interval: Paibian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Elliptocinctus barrandei
+  authority: (Munier-Chalmas et al. 1889)
+  first_ma: 506.5
+  last_ma: 494.2
+  interval: Miaolingian–Paibian
+  reference: ''
+- name: Elliptocinctus labiatus
+  authority: (Termier and Termier 1973)
+  first_ma: 506.5
+  last_ma: 494.2
+  interval: Miaolingian–Paibian
+  reference: ''
+- name: Elliptocinctus vizcainoi
+  authority: Friedrich 1995
+  first_ma: 504.5
+  last_ma: 499.5
+  interval: Miaolingian
+  reference: ''
+formations:
+- formation: Borobia
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: Middle Cambrian
+  occurrences: 3
+  ma: [497.0, 506.5]
+  id: borobia-spain
+- formation: Nivel E
+  group: ''
+  members: [Schistes de Ferrals-les-Montagnes]
+  country: France
+  regions: [Languedoc-Roussillon]
+  interval: Middle Cambrian
+  occurrences: 2
+  ma: [497.0, 506.5]
+  id: nivel-e-france
+- formation: Ferrals
+  group: ''
+  members: []
+  country: France
+  regions: [Languedoc-Roussillon]
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: ferrals-france
+- formation: Menevia
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Menevian
+  occurrences: 1
+  ma: [499.5, 504.5]
+  id: menevia-united-kingdom
+- formation: Maentwrog
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Paibian
+  occurrences: 1
+  ma: [494.2, 497.0]
+  id: maentwrog-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18/vector.svg
+  png: https://images.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18/raster/664x1536.png
+  page: https://www.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18
+  attribution: Emilien Decaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Protocinctus mansillaensis
+  matched: Sucocystidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. Termier and G. Termier. 1973. Les Echinodermes Cincta du Cambriende la Montagne Noire (France). Geobios
+    6(4):243-265
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Elliptocinctus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elliptocinctus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

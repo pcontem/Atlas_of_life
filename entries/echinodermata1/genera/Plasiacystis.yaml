@@ -1,0 +1,112 @@
+name: Plasiacystis
+rank: genus
+parent: soluta
+incertae_sedis: false
+placement_note: ''
+authority: Prokop and Petr 2004
+type_species: Plasiacystis mobilis
+type_species_note: The only valid species.
+summary: A solutan echinoderm of the Early and Middle Ordovician, found in Morocco, the Czech Republic and Spain,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 486.85
+  last_ma: 458.2
+  early_interval: Tremadocian
+  late_interval: Darriwilian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Plasiacystis mobilis
+  authority: Prokop and Petr 2004
+  first_ma: 486.85
+  last_ma: 458.2
+  interval: Tremadocian–Darriwilian
+  reference: original description
+formations:
+- formation: Sarka
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Plzeňský, Praha]
+  interval: Sarka
+  occurrences: 4
+  ma: [463.3, 469.4]
+  id: sarka-czech-republic
+- formation: Upper Fezouata
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Floian
+  occurrences: 3
+  ma: [471.3, 477.1]
+  id: upper-fezouata-morocco
+- formation: Fezouata
+  group: ''
+  members: [Upper]
+  country: Morocco
+  regions: [Anti Atlas]
+  interval: Tremadocian–Floian
+  occurrences: 2
+  ma: [471.3, 486.85]
+  id: fezouata-morocco
+- formation: Lower Fezouata
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Anti-Atlas]
+  interval: Tremadocian
+  occurrences: 1
+  ma: [477.1, 486.85]
+  id: lower-fezouata-morocco
+- formation: Dobrotivá
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Praha]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: dobrotiva-czech-republic
+- formation: Valle Syncline Green and Nodular Shales
+  group: ''
+  members: []
+  country: Spain
+  regions: [Sevilla]
+  interval: Oretanian
+  occurrences: 1
+  ma: [461.0, 468.0]
+  id: valle-syncline-green-and-nodular-shales-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'R. J. Prokop and V. Petr. 2004. Plasiacystis mobilis, gen. et sp. n., a strange “carpoid” (Echinodermata,
+    ?Homoiostelea: Soluta) in the Bohemian Ordovician (Czech Republic). Acta Musei Nationalis Pragae, Series B,
+    Natural History 59(3–4):151-162'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plasiacystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plasiacystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

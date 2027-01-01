@@ -1,0 +1,186 @@
+name: Hyperoblastus
+rank: genus
+parent: hyperoblastidae
+incertae_sedis: false
+placement_note: ''
+authority: Fay 1961
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the Early and Middle Devonian, found in the United States, Germany and 3 other countries,
+  with 9 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 410.62
+  last_ma: 372.15
+  early_interval: Emsian
+  late_interval: Frasnian
+  pbdb_occurrences: 19
+  note: ''
+species:
+- name: Hyperoblastus acutangulus
+  authority: (Schultze 1866)
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Hyperoblastus angulatus
+  authority: (Etheridge and Carpenter 1882)
+  first_ma: 399.5
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Hyperoblastus clavatus
+  authority: (Schultze 1866)
+  first_ma: 390.5
+  last_ma: 385.9
+  interval: Eifelian–Givetian
+  reference: ''
+- name: Hyperoblastus emuhaensis
+  authority: Waters et al. 2003
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Hyperoblastus filosa
+  authority: (Whiteaves 1889)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Hyperoblastus gilbertsoni
+  authority: (Etheridge and Carpenter 1886)
+  first_ma: 410.62
+  last_ma: 382.31
+  interval: Early Devonian-Middle Devonian–Givetian
+  reference: ''
+- name: Hyperoblastus goldringae
+  authority: (Reimann 1935)
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Hyperoblastus ludwigi
+  authority: Bohatý et al. 2024
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Hyperoblastus wachsmuthi
+  authority: (Etheridge and Carpenter 1886)
+  first_ma: 399.5
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+formations:
+- formation: Ludlowville
+  group: ''
+  members: [Wanakah]
+  country: United States
+  regions: [New York]
+  interval: Givetian
+  occurrences: 4
+  ma: [382.31, 387.95]
+  id: ludlowville-united-states
+- formation: Silica
+  group: ''
+  members: []
+  country: United States
+  regions: [Michigan, Ohio]
+  interval: Givetian
+  occurrences: 4
+  ma: [382.31, 387.95]
+  id: silica-united-states
+- formation: Loogh
+  group: ''
+  members: [Baarley, 'Baarley ']
+  country: Germany
+  regions: [Eifel]
+  interval: Givetian
+  occurrences: 4
+  ma: [382.31, 387.95]
+  id: loogh-germany
+- formation: Santa Lucia
+  group: La Vid
+  members: []
+  country: Spain
+  regions: []
+  interval: Late Emsian
+  occurrences: 2
+  ma: [393.47, 399.5]
+  id: santa-lucia-spain
+- formation: Virgin Hills
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Late Frasnian
+  occurrences: 1
+  ma: [372.15, 375.2]
+  id: virgin-hills-australia
+- formation: Junkerberg
+  group: ''
+  members: [Nims]
+  country: Germany
+  regions: [Rheinland-Pfalz]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: junkerberg-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Emsian–Givetian
+  occurrences: 1
+  ma: [382.31, 410.62]
+  id: tafilalt-limestone-morocco
+- formation: Cürten
+  group: ''
+  members: [Scheid]
+  country: Germany
+  regions: [Nordrhein-Westfalen]
+  interval: Early Givetian
+  occurrences: 1
+  ma: [385.9, 387.95]
+  id: curten-germany
+- formation: Freilingen
+  group: ''
+  members: [Bohnert]
+  country: Germany
+  regions: [Eifel]
+  interval: Late Eifelian
+  occurrences: 1
+  ma: [387.95, 390.5]
+  id: freilingen-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hyperoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hyperoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

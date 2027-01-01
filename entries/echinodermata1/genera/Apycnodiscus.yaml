@@ -1,0 +1,96 @@
+name: Apycnodiscus
+rank: genus
+parent: cyclocystoidea
+incertae_sedis: false
+placement_note: ''
+authority: Smith and Paul 1982
+type_species: ''
+type_species_note: ''
+summary: A ring-shaped cyclocystoid echinoderm of the Late Ordovician and early Silurian, found in the United States
+  and Sweden, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 451
+  last_ma: 430.6
+  early_interval: Katian
+  late_interval: Sheinwoodian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Apycnodiscus decussatum
+  authority: (Begg 1934)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Apycnodiscus insularis
+  authority: (Regnell 1945)
+  first_ma: 432.9
+  last_ma: 430.6
+  interval: Sheinwoodian
+  reference: ''
+- name: Apycnodiscus salteri
+  authority: (Hall 1866)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Maquoketa
+  group: ''
+  members: [Clermont, Elgin]
+  country: United States
+  regions: [Iowa, Minnesota]
+  interval: Edenian–Maysvillian
+  occurrences: 3
+  ma: [449.6, 451.0]
+  id: maquoketa-united-states
+- formation: Scales Shale
+  group: Maquoketa
+  members: [Clermont, Elgin]
+  country: United States
+  regions: ['Illinois, Iowa']
+  interval: Edenian–Maysvillian
+  occurrences: 2
+  ma: [449.6, 451.0]
+  id: scales-shale-united-states
+- formation: Högklint
+  group: ''
+  members: [Unit A]
+  country: Sweden
+  regions: []
+  interval: Sheinwoodian
+  occurrences: 1
+  ma: [430.6, 432.9]
+  id: hogklint-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. B. Smith and C.R.C. Paul. 1982. Revision of the Class Cyclocystoidea (Echinodermata). Philosophical Transactions
+    of the Royal Society of London, Series B 296:577-679
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Apycnodiscus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Apycnodiscus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

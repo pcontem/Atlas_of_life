@@ -1,0 +1,87 @@
+name: Trochocystoides
+rank: genus
+parent: cincta
+incertae_sedis: false
+placement_note: ''
+authority: Jaekel 1918
+type_species: Trochocystoides parvus
+type_species_note: The only valid species.
+summary: A racquet-shaped echinoderm (cinctan) of the middle Cambrian, found in the Buchava Formation of the Czech
+  Republic, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 506.5
+  last_ma: 497
+  early_interval: Miaolingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Trochocystoides parvus
+  authority: Jaekel 1918
+  first_ma: 506.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: original description
+formations:
+- formation: Buchava
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: buchava-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: skeletal
+  file: Trochocystoides parvus.png
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fc/Trochocystoides_parvus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Trochocystoides_parvus.png
+  artist: Jaekel, O.
+  license: Public domain
+  license_url: ''
+  date: '1918'
+  caption: Reconstruction of Trochocystoides parvus
+  width: 123
+  height: 402
+  review: unreviewed
+  local: img/gallery/Trochocystoides_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18/vector.svg
+  png: https://images.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18/raster/664x1536.png
+  page: https://www.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18
+  attribution: Emilien Decaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Protocinctus mansillaensis
+  matched: Sucocystidae
+  genus_level: false
+sources:
+- kind: original
+  text: O. Jaekel. 1918. Phylogenie und System der Pelmatozoen. Paläeontologische Zeitschrift 3(1):1-128
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trochocystoides (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trochocystoides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

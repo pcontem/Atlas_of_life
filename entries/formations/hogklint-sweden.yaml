@@ -5,9 +5,9 @@ group: Hogklint Beds, Högklint
 country: Sweden
 regions: [Gotland, Scania]
 location:
-  lat: 57.533
+  lat: 57.55
   lng: 18.433
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 432.9
   last_ma: 430.6
@@ -15,10 +15,10 @@ age:
 environment:
 - carbonate indet.
 - marine indet.
-- shallow subtidal indet.
 - reef, buildup or bioherm
-lithology: [grainstone, '"limestone"', '"shale"']
-pbdb_collections: ['13592', '13594', '26919', '162435', '233124']
+- shallow subtidal indet.
+lithology: ['"limestone"', grainstone, '"shale"']
+pbdb_collections: ['13592', '13594', '26919', '162435', '162441', '233124']
 includes:
 - 'PBDB collection “Hogklint Beds: Fossils of Hoburgen-type reef limestone (Manten 1971, Table IX)” has no formation
   but is a locality of the Hogklint.'

@@ -1,0 +1,134 @@
+name: Rhombifera
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: PBDB files it in Rhombifera, which is probably not a natural group, outside its larger families.
+authority: Barrande 1867
+type_species: ''
+type_species_note: ''
+summary: A rhombiferan echinoderm of the Middle and Late Ordovician, found in the Czech Republic and Spain, with
+  2 species.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 463.3
+  last_ma: 443.1
+  early_interval: Darriwilian
+  late_interval: Ashgill
+  pbdb_occurrences: 10
+  note: One PBDB occurrence dated to the Holocene (a wrong or reworked record) is left out.
+species:
+- name: Rhombifera bohemica
+  authority: Barrande 1867
+  first_ma: 463.3
+  last_ma: 443.1
+  interval: Darriwilian–Late Ordovician
+  reference: ''
+- name: Rhombifera caerulea
+  authority: Pérès 1956
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Liben
+  group: ''
+  members: [Revnice Quartzite]
+  country: Czech Republic
+  regions: [Plzeň Region]
+  interval: Liben–Berounian
+  occurrences: 4
+  ma: [450.1, 463.3]
+  id: liben-czech-republic
+- formation: Fombuena
+  group: ''
+  members: [Pena del Tormo]
+  country: Spain
+  regions: [Zaragoza]
+  interval: Berounian
+  occurrences: 2
+  ma: [450.1, 459.7]
+  id: fombuena-spain
+- formation: Letna
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Letna–Harnagian
+  occurrences: 1
+  ma: [457.2, 463.3]
+  id: letna-czech-republic
+- formation: Vinice
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: vinice-czech-republic
+- formation: Zahorany
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: zahorany-czech-republic
+- formation: Pizarras Cantera
+  group: ''
+  members: []
+  country: Spain
+  regions: [Cuidad Real]
+  interval: Ashgill
+  occurrences: 1
+  ma: [443.1, 449.5]
+  id: pizarras-cantera-spain
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2330212
+  basis: 'GBIF occurrence records per country, downloaded 2027-01-01: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. C. Gutiérrez-Marco, J. Chauvel, and B. Meléndez. 1996. Nuevos equinodermos (cistideos y blastozoos) del
+    Ordovícico de la Cordi llera Ibérica (NE España). Revista Española de Paleontología 11(1):100-119
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhombifera (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhombifera
+- kind: database
+  text: Catalogue of Life, latest release — Rhombifera Pérès, 1956 and its accepted living species (downloaded 2027-01-01).
+  url: https://www.catalogueoflife.org/data/taxon/7PXQ9
+- kind: database
+  text: GBIF.org — occurrence records of Rhombifera per country (GBIF occurrence search, downloaded 2027-01-01).
+  url: https://www.gbif.org/species/2330212
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

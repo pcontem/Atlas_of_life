@@ -1,0 +1,81 @@
+name: Gillocystis
+rank: genus
+parent: ophiocistioidea
+incertae_sedis: false
+placement_note: ''
+authority: Jell 1983
+type_species: ''
+type_species_note: ''
+summary: An ophiocistioid echinoderm of the Devonian and Carboniferous, found in Australia and Afghanistan, with
+  2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 419.62
+  last_ma: 330.3
+  early_interval: Lochkovian
+  late_interval: Visean
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Gillocystis polypoda
+  authority: Jell 1983
+  first_ma: 419.62
+  last_ma: 393.47
+  interval: Early Devonian
+  reference: ''
+- name: Gillocystis runcinata
+  authority: Jell 1983
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Humevale
+  group: ''
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Lochkovian–Early Devonian
+  occurrences: 2
+  ma: [393.47, 419.62]
+  id: humevale-australia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Afghanistan
+  regions: [Hindukusch]
+  interval: Visean
+  occurrences: 1
+  ma: [330.3, 346.7]
+  id: unnamed-dasht-i-nawar-afghanistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: P. A. Jell. 1983. Early Devonian echinoderms from Victoria (Rhombifera, Blastoidea and Ophiocistoidea).
+    Memoirs of the Association of Australasian Palaeontologists 1:209-235
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gillocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gillocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

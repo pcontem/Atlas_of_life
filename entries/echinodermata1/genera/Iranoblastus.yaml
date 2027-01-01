@@ -1,0 +1,65 @@
+name: Iranoblastus
+rank: genus
+parent: cribroblastida
+incertae_sedis: false
+placement_note: ''
+authority: Flugel 1966
+type_species: Iranoblastus nodosus
+type_species_note: The only valid species.
+summary: A blastoid of the Pennsylvanian, found in the Sardar Formation of Iran, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 320
+  last_ma: 318.7
+  early_interval: Bashkirian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Iranoblastus nodosus
+  authority: Flugel 1966
+  first_ma: 320
+  last_ma: 318.7
+  interval: Bashkirian
+  reference: original description
+formations:
+- formation: Sardar
+  group: ''
+  members: []
+  country: Iran
+  regions: []
+  interval: Yeadonian
+  occurrences: 2
+  ma: [318.7, 320.0]
+  id: sardar-iran
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: H. W. Flugel. 1966. Iranoblastus, a new Mississippian blastoid from Iran. Geological Survey of Iran, Report
+    6:55-57
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Iranoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Iranoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

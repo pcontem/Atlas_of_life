@@ -1,0 +1,103 @@
+name: Lepadocystis
+rank: genus
+parent: callocystitidae
+incertae_sedis: false
+placement_note: ''
+authority: Carpenter 1891
+type_species: Lepadocystis moorei
+type_species_note: The only valid species.
+summary: A stalked echinoderm of the glyptocystitid group of the Late Ordovician, found in the United States, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 457.3
+  last_ma: 443.1
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Lepadocystis moorei
+  authority: (Meek 1871)
+  first_ma: 457.3
+  last_ma: 443.1
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Whitewater
+  group: ''
+  members: [Lower]
+  country: United States
+  regions: [Indiana, Ohio]
+  interval: Richmondian–Ashgill
+  occurrences: 2
+  ma: [443.1, 449.6]
+  id: whitewater-united-states
+- formation: Orchard Creek Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Illinois]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: orchard-creek-shale-united-states
+- formation: Elkhorn
+  group: ''
+  members: []
+  country: United States
+  regions: [Ohio]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: elkhorn-united-states
+- formation: Bromide
+  group: ''
+  members: [Mountain Lake]
+  country: United States
+  regions: [Oklahoma]
+  interval: Blackriveran
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: bromide-united-states
+- formation: Scales
+  group: Maquoketa
+  members: [Orchard Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: scales-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lepadocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepadocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - Wikipedia has no article on this genus that the harvest could find (“Lepocrinites” is about something else).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

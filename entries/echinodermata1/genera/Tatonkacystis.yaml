@@ -1,0 +1,66 @@
+name: Tatonkacystis
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Sumrall et al. 1997
+type_species: Tatonkacystis codyensis
+type_species_note: The only valid species.
+summary: An eocrinoid echinoderm of the late Cambrian, found in the Snowy Range Formation of the United States,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 497
+  last_ma: 486.85
+  early_interval: Furongian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tatonkacystis codyensis
+  authority: Sumrall et al. 1997
+  first_ma: 497
+  last_ma: 486.85
+  interval: Furongian
+  reference: original description
+formations:
+- formation: Snowy Range
+  group: ''
+  members: [Sage]
+  country: United States
+  regions: [Wyoming]
+  interval: Franconian
+  occurrences: 1
+  ma: [486.85, 497.0]
+  id: snowy-range-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: C. D. Sumrall, J. Sprinkle, and T. E. Guensburg. 1997. Systematics and paleoecology of Late Cambrian echinoderms
+    from the western United States. Journal of Paleontology 71(6):1091-1109
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tatonkacystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tatonkacystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -5,16 +5,20 @@ group: ''
 country: Spain
 regions: [Aragon, Zaragoza]
 location:
-  lat: 41.158
+  lat: 41.15
   lng: -1.15
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 452.8
   last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore ramp, transition zone/lower shoreface, slope/ramp reef]
-lithology: ['"limestone"', packstone, bafflestone]
-pbdb_collections: ['21057', '80725', '80768', '163399']
+environment:
+- offshore ramp
+- slope/ramp reef
+- transition zone/lower shoreface
+- carbonate indet.
+lithology: ['"limestone"', bafflestone, packstone]
+pbdb_collections: ['21057', '80725', '80768', '163399', '196922']
 includes: []
 summary: ''
 paleoenvironment: ''

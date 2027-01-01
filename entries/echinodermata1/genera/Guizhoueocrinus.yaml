@@ -1,0 +1,74 @@
+name: Guizhoueocrinus
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Zhao et al. 2007
+type_species: Guizhoueocrinus yui
+type_species_note: The only valid species.
+summary: An eocrinoid echinoderm of the early Cambrian, found in the Balang Formation of China, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 514.5
+  last_ma: 506.5
+  early_interval: Stage 4
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Guizhoueocrinus yui
+  authority: Zhao et al. 2007
+  first_ma: 514.5
+  last_ma: 506.5
+  interval: Stage 4
+  reference: original description
+formations:
+- formation: Balang
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Duyunian
+  occurrences: 5
+  ma: [506.5, 514.5]
+  id: balang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/vector.svg
+  png: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/raster/520x705.png
+  page: https://www.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8
+  attribution: Kai Zhou
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gogia
+  matched: Eocrinidae
+  genus_level: false
+sources:
+- kind: original
+  text: Y.-L. Zhao, R. L. Parsley, and J. Peng. 2007. Early Cambrian eocrinoids from Guizhou Province, South China.
+    Palaeogeography, Palaeoclimatology, Palaeoecology 254:317-327
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Guizhoueocrinus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Guizhoueocrinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

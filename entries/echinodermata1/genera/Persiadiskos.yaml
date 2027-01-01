@@ -1,0 +1,65 @@
+name: Persiadiskos
+rank: genus
+parent: agelacrinitidae
+incertae_sedis: false
+placement_note: ''
+authority: Guensburg and Rozhnov 2014
+type_species: Persiadiskos zhuravlevi
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the middle Cambrian, found in the Mila Formation of Iran, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 504.5
+  last_ma: 499.5
+  early_interval: Miaolingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Persiadiskos zhuravlevi
+  authority: Guensburg and Rozhnov 2014
+  first_ma: 504.5
+  last_ma: 499.5
+  interval: Miaolingian
+  reference: original description
+formations:
+- formation: Mila
+  group: ''
+  members: ['2']
+  country: Iran
+  regions: [Semnan]
+  interval: Mayan
+  occurrences: 1
+  ma: [499.5, 504.5]
+  id: mila-iran
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: T. E. Guensburg and S. V. Rozhnov. 2014. A unique edrioasteroid from the upper Middle Cambrian of Iran,
+    its phylogenetic implications and paleoecology. Paleontological Journal 48(4):401-406
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Persiadiskos (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Persiadiskos
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

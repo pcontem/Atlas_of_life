@@ -3,18 +3,20 @@ name: Brassfield
 rank: formation
 group: ''
 country: United States
-regions: [Indiana]
+regions: [Indiana, Ohio]
 location:
   lat: 38.601
   lng: -85.455
-  basis: median of 33 PBDB collections that yielded the atlas genera
+  basis: median of 35 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 432.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: [dolomite, '"limestone"']
+environment: [carbonate indet., deep subtidal indet., 'reef, buildup or bioherm']
+lithology: [dolomite, '"limestone"', '"shale"', framestone]
 pbdb_collections:
+- '13291'
+- '22964'
 - '145435'
 - '145440'
 - '145441'

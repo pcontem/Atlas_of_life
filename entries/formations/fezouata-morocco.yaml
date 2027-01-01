@@ -3,23 +3,41 @@ name: Fezouata
 rank: formation
 group: Outer Feijas
 country: Morocco
-regions: [Zagora]
+regions: [Anti Atlas, Zagora]
 location:
-  lat: 30.5
+  lat: 30.508
   lng: -5.872
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 486.85
   last_ma: 471.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
+- marginal marine indet.
 - marine indet.
 - offshore
-- deep subtidal shelf
-- transition zone/lower shoreface
 - basinal (siliciclastic)
-lithology: [mudstone, siltstone, '"shale"', '"limestone"']
-pbdb_collections: ['96112', '96113', '188932', '203101', '235486', '235487', '235489', '235614']
+- deep subtidal shelf
+- deep subtidal indet.
+- transition zone/lower shoreface
+lithology: [siltstone, mudstone, '"shale"', '"limestone"']
+pbdb_collections:
+- '96112'
+- '96113'
+- '166734'
+- '182848'
+- '182869'
+- '182907'
+- '188932'
+- '196729'
+- '197256'
+- '197257'
+- '203101'
+- '235486'
+- '235487'
+- '235488'
+- '235489'
+- '235614'
 includes: []
 summary: ''
 paleoenvironment: ''

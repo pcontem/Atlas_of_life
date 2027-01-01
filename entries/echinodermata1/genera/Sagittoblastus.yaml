@@ -1,0 +1,66 @@
+name: Sagittoblastus
+rank: genus
+parent: codasteridae
+incertae_sedis: false
+placement_note: ''
+authority: Yakovlev 1937
+type_species: Sagittoblastus wanneri
+type_species_note: The only valid species.
+summary: A blastoid of the Early Permian, found in the Divjinskian Formation of Russia, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 290.1
+  last_ma: 283.3
+  early_interval: Artinskian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Sagittoblastus wanneri
+  authority: (Yakovlev 1926)
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: original description
+formations:
+- formation: Divjinskian
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: divjinskian-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: N. N. Yakovlev. 1937. Fauna iglokozhikh permokarbona iz Krasnoufimska na Urale. IV [Echinoderm fauna from
+    the Permocarboniferous of the Urals at Krasnoufimsk. 4]. Ezhegodnik Russkogo Paleontologicheskogo Obshchestva
+    11:7-10
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sagittoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sagittoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

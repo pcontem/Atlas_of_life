@@ -1,0 +1,74 @@
+name: Hystrichopsydrax
+rank: genus
+parent: agelacrinitidae
+incertae_sedis: false
+placement_note: ''
+authority: Guensburg 1988
+type_species: Hystrichopsydrax sandersi
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Late Ordovician, found in the United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 449.6
+  last_ma: 445.5
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Hystrichopsydrax sandersi
+  authority: Guensburg 1988
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: original description
+formations:
+- formation: Orchard Creek Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Illinois]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: orchard-creek-shale-united-states
+- formation: Scales
+  group: Maquoketa
+  members: [Orchard Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: scales-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: T. E. Guensburg. 1988. Functional morphology, and life modes of Late Ordovician edrioasteroids, Orchard
+    Creek Shale, Southern Illinois. Journal of Paleontology 62(1):110-126
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hystrichopsydrax (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hystrichopsydrax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -3,19 +3,27 @@ name: Holen
 rank: formation
 group: ''
 country: Sweden
-regions: [Dalarna]
+regions: [Dalarna, Vastergotland, Öland]
 location:
-  lat: 57.13
-  lng: 16.904
-  basis: median of 24 PBDB collections that yielded the atlas genera
+  lat: 57.172
+  lng: 16.871
+  basis: median of 33 PBDB collections that yielded the atlas genera
 age:
   first_ma: 469.1
   last_ma: 464.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
-lithology: ['"limestone"', marl]
+lithology: ['"limestone"', marl, not reported]
 pbdb_collections:
+- '160497'
+- '162375'
+- '162420'
 - '163433'
+- '165256'
+- '165257'
+- '165258'
+- '165259'
+- '165719'
 - '188213'
 - '188214'
 - '188215'
@@ -39,6 +47,7 @@ pbdb_collections:
 - '188298'
 - '188299'
 - '188301'
+- '211559'
 includes: []
 summary: ''
 paleoenvironment: ''

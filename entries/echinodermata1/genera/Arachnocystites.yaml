@@ -1,0 +1,75 @@
+name: Arachnocystites
+rank: genus
+parent: echinosphaeritidae
+incertae_sedis: false
+placement_note: ''
+authority: Neumayr 1889
+type_species: Arachnocystites infaustus
+type_species_note: The only valid species.
+summary: A round caryocystitid echinoderm of the Middle and Late Ordovician, found in Morocco and Norway, with one
+  species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 459.7
+  last_ma: 450.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Arachnocystites infaustus
+  authority: Barrande 1887
+  first_ma: 459.7
+  last_ma: 450.1
+  interval: Middle Ordovician-Late Ordovician–Late Ordovician
+  reference: original description
+formations:
+- formation: Lower Ktaoua
+  group: Ktaoua
+  members: [Middle Tiouririne, d'Agadir-Tissint]
+  country: Morocco
+  regions: []
+  interval: Berounian
+  occurrences: 2
+  ma: [450.1, 459.7]
+  id: lower-ktaoua-morocco
+- formation: Vollen
+  group: ''
+  members: []
+  country: Norway
+  regions: [Oslo]
+  interval: Kukruse
+  occurrences: 1
+  ma: [456.8, 458.0]
+  id: vollen-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Arachnocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Arachnocystites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

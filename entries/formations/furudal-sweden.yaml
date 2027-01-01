@@ -7,15 +7,17 @@ regions: [Dalarne, Siljan]
 location:
   lat: 60.925
   lng: 15.09
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 461.4
   last_ma: 458.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet., offshore shelf]
-lithology: ['"limestone"', wackestone, lime mudstone]
-pbdb_collections: ['2946', '166338', '166432', '169285']
-includes: []
+environment: [offshore shelf, carbonate indet., marine indet.]
+lithology: [lime mudstone, '"limestone"', wackestone]
+pbdb_collections: ['2932', '2946', '166338', '166432', '169285']
+includes:
+- PBDB collection “Furudal and Kalla Limestone Assemblage, Oland, Sweden” has no formation but is a locality of
+  the Furudal.
 summary: ''
 paleoenvironment: ''
 sources:

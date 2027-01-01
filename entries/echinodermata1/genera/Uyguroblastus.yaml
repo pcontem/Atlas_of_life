@@ -1,0 +1,65 @@
+name: Uyguroblastus
+rank: genus
+parent: blastoidea
+incertae_sedis: true
+placement_note: Its family is not stated in the sources.
+authority: Lane et al. 1997
+type_species: Uyguroblastus conicus
+type_species_note: The only valid species.
+summary: A blastoid of the Late Devonian, found in the Hongguleleng Formation of China, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 372.15
+  last_ma: 358.86
+  early_interval: Famennian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Uyguroblastus conicus
+  authority: Lane et al. 1997
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: original description
+formations:
+- formation: Hongguleleng
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Xinjiang]
+  interval: Famennian
+  occurrences: 2
+  ma: [358.86, 372.15]
+  id: hongguleleng-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Uyguroblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Uyguroblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

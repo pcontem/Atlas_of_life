@@ -1,0 +1,65 @@
+name: Agmoblastus
+rank: genus
+parent: codasteridae
+incertae_sedis: false
+placement_note: ''
+authority: Fay 1961
+type_species: Agmoblastus caddense
+type_species_note: The only valid species.
+summary: A blastoid of the Pennsylvanian, found in the Graham Formation of the United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 303.7
+  last_ma: 298.9
+  early_interval: Gzhelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Agmoblastus caddense
+  authority: Strimple and Mapes 1977
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: original description
+formations:
+- formation: Graham
+  group: ''
+  members: [Finis Shale]
+  country: United States
+  regions: [Texas]
+  interval: Virgilian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: graham-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Agmoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Agmoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

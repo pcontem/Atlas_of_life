@@ -1,0 +1,92 @@
+name: Barrandeocarpus
+rank: genus
+parent: mitrata
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Barrandeocarpus jaekeli
+type_species_note: The only valid species.
+summary: An Ordovician mitrate of Spain and Britain, thought to keep the original, untwisted plan of the group.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 458.2
+  last_ma: 443.1
+  early_interval: Sandbian
+  late_interval: Hirnantian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Barrandeocarpus jaekeli
+  authority: Ubaghs 1979
+  first_ma: 458.2
+  last_ma: 457.2
+  interval: Sandbian
+  reference: original description
+formations:
+- formation: Harnage Shale
+  group: ''
+  members: [Smeathen Wood]
+  country: United Kingdom
+  regions: [England]
+  interval: Harnagian
+  occurrences: 1
+  ma: [457.2, 458.2]
+  id: harnage-shale-united-kingdom
+- formation: Gualija
+  group: ''
+  members: [Las Majuelas Quartzite]
+  country: Spain
+  regions: [Caceras]
+  interval: Hirnantian
+  occurrences: 1
+  ma: [443.1, 445.2]
+  id: gualija-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Mitrocystitida
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Ubaghs, Georges 1979. Trois mitrata (Echinodermata: Stylophora) nouveaux de ľordovicien de tchécoslovaquie.
+    Paläontologische Zeitschrift 53(1–2): 98–119. doi:10.1007/BF02987791'
+- kind: literature
+  text: 'Parsley, Ronald L. 2000. Morphological and Paleoecological Analysis of the Ordovician Ankyroid ''''Lagynocystis''''
+    (Stylophora: Echinodermata). Journal of Paleontology 74: 254–262. doi:10.1666/0022-3360(2000)074<0254:MAPAOT>2.0.CO;2'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Barrandeocarpus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Barrandeocarpus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Barrandeocarpus”. English Wikipedia, revision 1292866495.
+  url: https://en.wikipedia.org/w/index.php?title=Barrandeocarpus&oldid=1292866495
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

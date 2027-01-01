@@ -1,0 +1,66 @@
+name: Pentahedronoblastus
+rank: genus
+parent: hyperoblastidae
+incertae_sedis: false
+placement_note: ''
+authority: Bohatý et al. 2024
+type_species: Pentahedronoblastus giesdorfensis
+type_species_note: The only valid species.
+summary: A blastoid of the Middle Devonian, found in the Junkerberg Formation of Germany, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 393.47
+  last_ma: 387.95
+  early_interval: Eifelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pentahedronoblastus giesdorfensis
+  authority: Bohatý et al. 2024
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: original description
+formations:
+- formation: Junkerberg
+  group: ''
+  members: [NimsGiesdorf]
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: junkerberg-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. Bohatý, D. B. Macurda Jr, and J. A. Waters. 2024. A critical interval in blastoid evolution: the respiratory
+    transition and palaeogeographic dispersion of the spiraculate blastoids in the Devonian. Papers in Palaeontology
+    10(4):1-68'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pentahedronoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pentahedronoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

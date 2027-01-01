@@ -3,19 +3,21 @@ name: Fairview
 rank: formation
 group: ''
 country: United States
-regions: [Kentucky, Ohio]
+regions: [Indiana, Kentucky, Ohio]
 location:
   lat: 39.0
   lng: -84.0
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 450.2
   last_ma: 449.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal ramp]
-lithology: [packstone]
-pbdb_collections: ['387', '388', '72788', '73076']
-includes: []
+environment: [deep subtidal ramp, sand shoal]
+lithology: [packstone, '"limestone"']
+pbdb_collections: ['350', '387', '388', '72788', '73076']
+includes:
+- PBDB collection “Rafinesquina-Zygospira community, Fairview/Calloway Cr./Dillsboro Fms.” has no formation but
+  is a locality of the Fairview.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -1,0 +1,90 @@
+name: Archaeocothurnus
+rank: genus
+parent: cothurnocystidae
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall et al. 1997
+type_species: ''
+type_species_note: ''
+summary: A cornute, a flat one-armed echinoderm of the middle and late Cambrian, found in the United States, with
+  2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 504.5
+  last_ma: 486.85
+  early_interval: Miaolingian
+  late_interval: Furongian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Archaeocothurnus bifida
+  authority: (Ubaghs and Robison 1988)
+  first_ma: 504.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: ''
+- name: Archaeocothurnus goshutensis
+  authority: Sumrall et al. 1997
+  first_ma: 497
+  last_ma: 486.85
+  interval: Furongian
+  reference: ''
+formations:
+- formation: Wheeler Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Marjumian
+  occurrences: 2
+  ma: [497.0, 504.5]
+  id: wheeler-shale-united-states
+- formation: Lincoln Peak
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Dresbachian
+  occurrences: 1
+  ma: [486.85, 497.0]
+  id: lincoln-peak-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Cothurnocystidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. D. Sumrall, J. Sprinkle, and T. E. Guensburg. 1997. Systematics and paleoecology of Late Cambrian echinoderms
+    from the western United States. Journal of Paleontology 71(6):1091-1109
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Archaeocothurnus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archaeocothurnus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

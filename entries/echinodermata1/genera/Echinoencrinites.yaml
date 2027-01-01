@@ -1,0 +1,111 @@
+name: Echinoencrinites
+rank: genus
+parent: echinoencrinitidae
+incertae_sedis: false
+placement_note: ''
+authority: von Meyer 1826
+type_species: ''
+type_species_note: ''
+summary: A stalked echinoderm of the glyptocystitid group of the Early and Middle Ordovician, found in Sweden, China
+  and Russia, with 4 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 478.8
+  last_ma: 464.3
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Echinoencrinites laevigatus
+  authority: Jaekel 1899
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Echinoencrinites reticulatus
+  authority: Jaekel 1899
+  first_ma: 469.1
+  last_ma: 464.3
+  interval: Darriwilian
+  reference: ''
+- name: Echinoencrinites senckenbergii
+  authority: von Meyer 1826
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Echinoencrinites striatus
+  authority: Jaekel 1899
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Holen Limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Kunda
+  occurrences: 2
+  ma: [464.3, 469.1]
+  id: holen-limestone-sweden
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Kunda
+  occurrences: 2
+  ma: [464.3, 469.1]
+  id: [asaphus-limestone-sweden, unnamed-vadstena-sweden]
+- formation: Dawan
+  group: ''
+  members: []
+  country: China
+  regions: [YunNan]
+  interval: Dawan
+  occurrences: 1
+  ma: [466.6, 478.8]
+  id: dawan-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Volkhov
+  occurrences: 1
+  ma: [469.1, 471.3]
+  id: volkhov-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Echinoencrinites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Echinoencrinites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

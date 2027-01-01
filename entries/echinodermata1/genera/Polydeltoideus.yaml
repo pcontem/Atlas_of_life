@@ -1,0 +1,99 @@
+name: Polydeltoideus
+rank: genus
+parent: phaenoschismatidae
+incertae_sedis: false
+placement_note: ''
+authority: Reimann and Fay 1961
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the late Silurian and Early Devonian, found in the United States and the Czech Republic,
+  with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 425
+  last_ma: 413.02
+  early_interval: Ludlow-Pridoli
+  late_interval: Lochkovian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Polydeltoideus enodatus
+  authority: Riemann and Fay 1961
+  first_ma: 425
+  last_ma: 419.62
+  interval: Ludlow-Pridoli–Pridoli
+  reference: ''
+- name: Polydeltoideus plasovae
+  authority: Prokop 1962
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Henryhouse
+  group: ''
+  members: [Upper, Upper Coral Beds]
+  country: United States
+  regions: [Oklahoma]
+  interval: Ludfordian–Pridoli
+  occurrences: 2
+  ma: [419.62, 425.0]
+  id: henryhouse-united-states
+- formation: Decatur Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Tennessee]
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: decatur-limestone-united-states
+- formation: Lochkov
+  group: ''
+  members: [Kotys Limestone]
+  country: Czech Republic
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: lochkov-czech-republic
+- formation: Decatur
+  group: ''
+  members: []
+  country: United States
+  regions: [Tennessee]
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: decatur-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Polydeltoideus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polydeltoideus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

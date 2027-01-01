@@ -3,18 +3,38 @@ name: Verulam
 rank: formation
 group: Simcoe
 country: Canada
-regions: [Ontario]
+regions: [Ontario, Quebec]
 location:
-  lat: 44.525
+  lat: 44.533
   lng: -78.767
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 20 PBDB collections that yielded the atlas genera
 age:
   first_ma: 458.2
-  last_ma: 449.5
+  last_ma: 445.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal indet., shallow subtidal indet.]
-lithology: ['"limestone"', lime mudstone]
-pbdb_collections: ['336', '26267', '26269', '26270', '26273', '26290']
+environment: [deep subtidal indet., carbonate indet., shallow subtidal indet.]
+lithology: ['"limestone"', packstone, grainstone, lime mudstone]
+pbdb_collections:
+- '336'
+- '26267'
+- '26269'
+- '26270'
+- '26272'
+- '26273'
+- '26276'
+- '26277'
+- '26290'
+- '64563'
+- '64568'
+- '185477'
+- '195616'
+- '197142'
+- '197145'
+- '197147'
+- '197156'
+- '197159'
+- '282615'
+- '282616'
 includes: []
 summary: ''
 paleoenvironment: ''

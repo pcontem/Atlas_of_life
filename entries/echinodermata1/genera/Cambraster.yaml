@@ -1,0 +1,99 @@
+name: Cambraster
+rank: genus
+parent: edrioasteroidea
+incertae_sedis: false
+placement_note: ''
+authority: Cabibel et al. 1958
+type_species: ''
+type_species_note: ''
+summary: A Cambrian edrioasteroid of France, Spain and Australia with a strong frame of plates around the disc.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: A framed disc with five rays.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 511.2
+  last_ma: 497
+  early_interval: Stage 4
+  late_interval: Miaolingian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Cambraster cannati
+  authority: (Miquel 1894)
+  first_ma: 506.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: ''
+- name: Cambraster tastudorum
+  authority: Jell et al. 1985
+  first_ma: 506.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: ''
+formations:
+- formation: Isandula Road
+  group: Cateena
+  members: []
+  country: Australia
+  regions: [Tasmania]
+  interval: Floran–Undillan
+  occurrences: 2
+  ma: [500.5, 504.5]
+  id: isandula-road-australia
+- formation: Ferrals
+  group: ''
+  members: []
+  country: France
+  regions: [Languedoc-Roussillon]
+  interval: Middle Cambrian
+  occurrences: 2
+  ma: [497.0, 506.5]
+  id: ferrals-france
+- formation: Murero
+  group: Mesones
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: St Davids
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: murero-spain
+- formation: Coonigan
+  group: ''
+  members: [First Discovery]
+  country: Australia
+  regions: [New South Wales]
+  interval: Ordian
+  occurrences: 1
+  ma: [508.0, 511.2]
+  id: coonigan-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cambraster (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cambraster
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - Wikipedia has no article on this genus that the harvest could find (“Cambraster” is about something else).
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
