@@ -84,6 +84,16 @@ formations:
   occurrences: 2
   ma: [499.5, 504.5]
   id: zelenotsvetnaya-russia
+distribution:
+  summary: ''
+  countries: [GB]
+  introduced: []
+  records: 11
+  gbif_key: 9633207
+  basis: 'GBIF occurrence records per country, downloaded 2027-01-01: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -104,6 +114,7 @@ images:
   width: 543
   height: 752
   review: unreviewed
+  local: img/gallery/Rhabdopleura_001.webp
 - kind: photo
   file: Rhabdopleura compacta (cropped).jpg
   url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Rhabdopleura_compacta_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -116,6 +127,7 @@ images:
   width: 508
   height: 680
   review: unreviewed
+  local: img/gallery/Rhabdopleura_002.webp
 - kind: life
   file: Rhabdopleura normani Sedgwick cropped.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Rhabdopleura_normani_Sedgwick_cropped.png/960px-Rhabdopleura_normani_Sedgwick_cropped.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -128,6 +140,7 @@ images:
   width: 1681
   height: 1681
   review: unreviewed
+  local: img/gallery/Rhabdopleura_003.webp
 silhouette:
   src: https://images.phylopic.org/images/023c767f-0348-4f52-855e-872b2893009b/vector.svg
   png: https://images.phylopic.org/images/023c767f-0348-4f52-855e-872b2893009b/raster/512x259.png
@@ -162,6 +175,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Rhabdopleura”. English Wikipedia, revision 1387243551.
   url: https://en.wikipedia.org/w/index.php?title=Rhabdopleura&oldid=1387243551
+- kind: database
+  text: GBIF.org — occurrence records of Rhabdopleura per country (GBIF occurrence search, downloaded 2027-01-01).
+  url: https://www.gbif.org/species/9633207
 curation:
   status: draft
   origin: ai-draft
