@@ -141,6 +141,13 @@ def pbdb_name(e):
     return e.get("pbdb_name") or e["name"]
 
 
+def occ_fields(row):
+    """Fields of a pipe-separated PBDB occurrence row; a "|" inside the state (rows written before 2027-01-01) is undone."""
+    p = row.split("|")
+    extra = next((i for i, x in enumerate(p) if i >= 12 and x.startswith("col:")), 12) - 12
+    return p if not extra else p[:7] + [" ".join(x for x in p[7:8 + extra] if x)] + p[8 + extra:]
+
+
 def main():
     FORM.mkdir(parents=True, exist_ok=True)
     forms = {}
@@ -156,7 +163,7 @@ def main():
                 cols.setdefault(k, v)
             seen = collections.defaultdict(list)
             for r in json.loads((rd.parent / "pbdb_occs.json").read_text()):
-                p = r.split("|")
+                p = occ_fields(r)
                 seen[p[0]].append(dict(form=p[3].strip(), cc=p[6], state=p[7], col=p[12].split(":")[1]))
             for g, lst in seen.items():
                 occ.setdefault(g, lst) if g not in occ else None

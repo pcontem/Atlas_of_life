@@ -37,7 +37,7 @@ def occ_row(r):
     if r.get("accepted_rank") not in ("genus", "subgenus", "species", "subspecies"):
         return None
     genus = r["accepted_name"].split()[0]
-    f = lambda k: str(r.get(k, "") or "")
+    f = lambda k: str(r.get(k, "") or "").replace("|", " ").strip()  # "|" separates the fields (a state is "||Kharas" in PBDB)
     return "|".join([genus, f("accepted_name"), f("identified_name"), f("formation"), f("member"), f("geological_group"),
                      f("cc"), f("state"), f("early_interval"), f("late_interval"), f("max_ma"), f("min_ma"),
                      "col:" + f("collection_no"), "ref:" + f("reference_no"), f("lng"), f("lat"), f("geogcomments")])

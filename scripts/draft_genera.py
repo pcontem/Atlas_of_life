@@ -33,7 +33,7 @@ import yaml
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from blocklist import blocked  # noqa: E402
-from make_formations import COUNTRY  # noqa: E402
+from make_formations import COUNTRY, occ_fields  # noqa: E402
 
 TODAY_RAW = None
 
@@ -44,7 +44,7 @@ def raw(vol):
     gen = {r["taxon_name"]: r for r in j("pbdb_genera.json")["records"]}
     occ = collections.defaultdict(list)
     for row in j("pbdb_occs.json"):
-        p = row.split("|")
+        p = occ_fields(row)
         occ[p[0]].append(p)
     return dict(gen=gen, sp=j("pbdb_species.json")["species"], occ=occ, cols=j("pbdb_colls.json")["cols"],
                 wiki=j("wiki.json")["pages"], wiki_date=j("wiki.json")["downloaded"],
