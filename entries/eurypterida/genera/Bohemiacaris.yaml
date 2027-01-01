@@ -1,0 +1,73 @@
+name: Bohemiacaris
+rank: genus
+parent: thylacocephala
+incertae_sedis: false
+placement_note: ''
+authority: Van Roy et al. 2021
+type_species: Bohemiacaris libori
+type_species_note: The only valid species.
+summary: A thylacocephalan from the Middle Ordovician of the Czech Republic (Letna).
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 459.7
+  last_ma: 457.2
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bohemiacaris libori
+  authority: Van Roy et al. 2021
+  first_ma: 459.7
+  last_ma: 457.2
+  interval: Middle Ordovician-Late Ordovician
+  reference: original description
+formations:
+- formation: Letna
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Beroun]
+  interval: Berounian–Harnagian
+  occurrences: 1
+  ma: [457.2, 459.7]
+  id: letna-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/vector.svg
+  png: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/raster/512x474.png
+  page: https://www.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dollocaris michelorum
+  matched: Thylacocephala
+  genus_level: false
+sources:
+- kind: original
+  text: P. Van Roy, S. Rak, P. Budil, and O. Fatka. 2021. Upper Ordovician Thylacocephala (Euarthropoda, Eucrustacea)
+    from Bohemia indicate early ecological differentiation. Papers in Palaeontology 7(3):1727-1751
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bohemiacaris (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bohemiacaris
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

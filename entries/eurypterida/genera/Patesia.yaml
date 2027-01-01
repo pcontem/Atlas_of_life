@@ -1,0 +1,95 @@
+name: Patesia
+rank: genus
+parent: xiphosura
+incertae_sedis: true
+placement_note: PBDB places it in Xiphosura without a family; its closer relationships are unknown.
+authority: Bicknell and Smith 2021
+type_species: Patesia randalli
+type_species_note: The only valid species.
+summary: A Late Devonian stem-group horseshoe crab of Pennsylvania and New York.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 368.5
+  last_ma: 358.86
+  early_interval: Famennian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Patesia randalli
+  authority: (Beecher 1902)
+  first_ma: 368.5
+  last_ma: 358.86
+  interval: Famennian
+  reference: original description
+formations:
+- formation: Chadakoin
+  group: Conneaut
+  members: []
+  country: United States
+  regions: [New York, Pennsylvania]
+  interval: Middle Famennian
+  occurrences: 2
+  ma: [365.2, 368.5]
+  id: chadakoin-united-states
+- formation: Venango
+  group: ''
+  members: []
+  country: United States
+  regions: [Pennsylvania]
+  interval: Middle Famennian–Late Famennian
+  occurrences: 1
+  ma: [358.86, 368.5]
+  id: venango-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Lamsdell & Ocon 2025 f03.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lamsdell_%26_Ocon_2025_f03.png/960px-Lamsdell_%26_Ocon_2025_f03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Lamsdell_%26_Ocon_2025_f03.png
+  artist: James C. Lamsdell and Samantha B. Ocon
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2025-05-02'
+  caption: Figured fossils of Patesia and related horseshoe crabs (Lamsdell and Ocon 2025, fig. 3)
+  width: 2126
+  height: 2031
+  review: unreviewed
+  local: img/gallery/Patesia_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/7e8438d2-f821-4755-b11a-a6370ecef303/vector.svg
+  png: https://images.phylopic.org/images/7e8438d2-f821-4755-b11a-a6370ecef303/raster/512x149.png
+  page: https://www.phylopic.org/images/7e8438d2-f821-4755-b11a-a6370ecef303
+  attribution: Junnn11
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Willwerathia laticeps
+  matched: Xiphosura
+  genus_level: false
+sources:
+- kind: original
+  text: R. D. C. Bicknell and P. M. Smith. 2021. Patesia n. gen., a new Late Devonian stem xiphosurid genus. Palaeoworld
+    30:440-450
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Patesia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Patesia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

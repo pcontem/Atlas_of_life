@@ -23,7 +23,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | Order | Volume | Valid genera | Census branch |
 |--:|---|--:|---|
 | 1 | Ediacaran animals and Cambrian oddities (lobopodians, radiodonts, opabiniids, vetulicolians, halkieriids…) | written 2027-01-01 (350) | `data/ediacaran`, `data/cambrian1` |
-| 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | 223 | `data/eurypterida` |
+| 2 | Eurypterids, chasmataspidids, horseshoe crabs, arthropleurids, euthycarcinoids, thylacocephalans | written 2027-01-01 (233) | `data/eurypterida` |
 | 3 | Extinct echinoderms (stylophorans, helicoplacoids, edrioasteroids, blastoids…) | about 385 | `data/echinodermata1` |
 | 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | about 290 of 3,489 | `data/trilobita` |
 | 5 | Graptolites | 343 | `data/graptolithina` |
@@ -34,6 +34,19 @@ Not measured yet: ammonoids, rudists, Palaeozoic corals, giant Carboniferous ins
 Open:
 - The echinoderm census counts four living corals (*Stylophora*, *Madracis*, *Pocillopora*, *Seriatopora*) because the echinoderm class Stylophora shares its name with a coral: leave them out.
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Eurypterida and relatives (2027-01-01)
+
+Done: atlas.yml runs 151 and 153, 41 clade entries, 233 genus drafts, 34 excluded names. Summaries of about 150 genera written by hand from the harvested Wikipedia text, PBDB and general knowledge of the group; the others are composed from the PBDB record. Placement in docs/TREE_REVIEW.md.
+
+Open:
+- **Dolichopterus** is the sea scorpion Hall 1859; the Oligocene bird of the same name (Milne-Edwards 1867, a junior homonym without a replacement name in our sources) lost its entry in Aves I. For the owner: agree?
+- **Names without any source** (*Archicarcinosoma*, *Parasetopterus*, *Selenopterus*, *Arthrogyrinus*...) are in `data/census/not_written.yaml`; *Arthrogyrinus* is probably a real euthycarcinoid of Montceau-les-Mines or Mazon Creek: look for its publication.
+- **Arthropleurid names of Goldenberg** (*Branchiopus*, *Branchipusites*, *Leptozoa*, *Arthropleurion*) are valid in PBDB but probably synonyms of *Arthropleura*.
+- *Eolimulus* and *Archeolimulus* are doubtful horseshoe crabs; *Gdowia*, *Sinaglaspis* and *Borchgrevingkium* have no age or species in PBDB.
+- *Dolichophonus* (scorpion), *Marsupipterus* (phyllocarid) and *Elleria* (trilobite) wait for their own volumes.
+- Type species marked "filled from general knowledge" and the size ranges need a check against the literature (Lamsdell and Braddy 2009 for eurypterid lengths).
+- The entry of *Limulus* lists only *L. polyphemus* and *L. coffini*; PBDB still files a dozen old names under the genus.
 
 # Ediacaran and Cambrian animals (2027-01-01)
 

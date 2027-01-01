@@ -5,16 +5,20 @@ group: Pennine Coal Measures
 country: United Kingdom
 regions: [England, Scotland]
 location:
-  lat: 55.815
-  lng: -3.936
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: 55.105
+  lng: -1.843
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 323.4
-  last_ma: 307.4
+  last_ma: 307.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial-deltaic indet.]
-lithology: [coal, not reported]
-pbdb_collections: ['176252', '177139', '178804', '179053', '230418']
+environment:
+- terrestrial indet.
+- delta plain
+- fluvial-deltaic indet.
+- lacustrine deltaic indet.
+lithology: [coal, not reported, claystone]
+pbdb_collections: ['127218', '176252', '177139', '178804', '179053', '225531', '230418']
 includes: []
 summary: ''
 paleoenvironment: ''

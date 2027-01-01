@@ -1227,6 +1227,8 @@ family when they are distinct in appearance or ecology (2026-12-30), then approv
 The first invertebrate volumes gather groups of different branches (Ediacaran fronds, radiodonts, vetulicolians; sea scorpions, arthropleurids, thylacocephalans). Hanging them all from one node would be wrong
 and a shared parent would be a false clade. `attach_to` may now be a map: a node per root clade, a `default`, and the nodes that hold genera directly (`scripts/attach.py`; build and validate).
 
+
+
 ## 2027-01-01 — Spotlight: famous genera first, no bonus for tiny groups (owner)
 With the fame data in place the two conodonts with a picture and the rabbits had the largest weights, because the damping by group size rewards groups with few pictures, while Tyrannosaurus shared
 its weight with hundreds of theropods. Now a group counts as at least 150 genera, the volumes of one kind of animal are one spotlight group (also the group filter of Explore), and the best-known

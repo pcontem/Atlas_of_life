@@ -1,0 +1,100 @@
+name: Microcaris
+rank: genus
+parent: thylacocephala
+incertae_sedis: false
+placement_note: ''
+authority: Pinna 1974
+type_species: Microcaris minuta
+type_species_note: The only valid species.
+summary: A thylacocephalan from the Olenekian of Italy, Slovenia and China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 248.6
+  last_ma: 211.18
+  early_interval: Olenekian
+  late_interval: Norian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Microcaris minuta
+  authority: Pinna 1974
+  first_ma: 244.4
+  last_ma: 211.18
+  interval: Anisian–Norian
+  reference: original description
+formations:
+- formation: Dolomia di Forni
+  group: ''
+  members: [lower]
+  country: Italy
+  regions: [Friuli-Venezia Giulia]
+  interval: Alaunian
+  occurrences: 1
+  ma: [211.18, 215.38]
+  id: dolomia-di-forni-italy
+- formation: Strelovec
+  group: ''
+  members: []
+  country: Slovenia
+  regions: []
+  interval: Pelsonian
+  occurrences: 1
+  ma: [243.43, 244.4]
+  id: strelovec-slovenia
+- formation: Zorzino Limestone
+  group: ''
+  members: []
+  country: Italy
+  regions: [Lombardia]
+  interval: Alaunian
+  occurrences: 1
+  ma: [211.18, 215.38]
+  id: zorzino-limestone-italy
+- formation: Nanlinghu
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: nanlinghu-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/vector.svg
+  png: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/raster/512x474.png
+  page: https://www.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dollocaris michelorum
+  matched: Concavicarida
+  genus_level: false
+sources:
+- kind: original
+  text: G. Pinna. 1974. I crostacei della fauna Triassica di Cene in Val Seriana (Bergamo). Memorie della Società
+    Italiana di Scienze Naturali e del Museo Civico di Storia Naturale di Milano 21:7-33
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microcaris (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microcaris
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

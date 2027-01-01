@@ -3,16 +3,16 @@ name: Xiushan
 rank: formation
 group: ''
 country: China
-regions: [Chongqing, Hunan]
+regions: [Chongqing, 'Chongqing ', Hunan]
 location:
   lat: 28.473
   lng: 108.917
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 430.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet.]
+environment: [carbonate indet., marine indet., coastal indet.]
 lithology: [mudstone, not reported, siltstone]
 pbdb_collections:
 - '182541'
@@ -26,6 +26,7 @@ pbdb_collections:
 - '187789'
 - '187790'
 - '187791'
+- '225096'
 - '236489'
 - '281553'
 includes: []

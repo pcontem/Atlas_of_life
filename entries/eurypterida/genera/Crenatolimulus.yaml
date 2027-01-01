@@ -1,0 +1,101 @@
+name: Crenatolimulus
+rank: genus
+parent: limulidae
+incertae_sedis: false
+placement_note: ''
+authority: Feldmann et al. 2011
+type_species: Crenatolimulus paluxyensis
+type_species_note: Filled from general knowledge, not yet checked against the original description.
+summary: A horseshoe crab of the Late Jurassic and Early Cretaceous with a toothed edge to its rear shield.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 149.2
+  last_ma: 110.1
+  early_interval: Tithonian
+  late_interval: Albian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Crenatolimulus darwini
+  authority: (Kin and Błażejowski 2014)
+  first_ma: 149.2
+  last_ma: 145.06
+  interval: Tithonian
+  reference: ''
+- name: Crenatolimulus paluxyensis
+  authority: Feldmann et al. 2011
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: original description
+formations:
+- formation: Kcynia
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Early Tithonian
+  occurrences: 1
+  ma: [145.06, 149.2]
+  id: kcynia-poland
+- formation: Glen Rose Limestone
+  group: Trinity
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: glen-rose-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Feart-08-00098-g033.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/b/bb/Feart-08-00098-g033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Feart-08-00098-g033.jpg
+  artist: Russell D. C. Bicknell and Stephen Pates
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2020-07-04'
+  caption: Figured fossils of Crenatolimulus and related forms (Bicknell and Pates 2020, fig. 33)
+  width: 1085
+  height: 1293
+  review: unreviewed
+  local: img/gallery/Crenatolimulus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/38c82deb-b187-4e85-a9f8-dba2794b42d0/vector.svg
+  png: https://images.phylopic.org/images/38c82deb-b187-4e85-a9f8-dba2794b42d0/raster/512x255.png
+  page: https://www.phylopic.org/images/38c82deb-b187-4e85-a9f8-dba2794b42d0
+  attribution: Noah Schlottman
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Limulus polyphemus
+  matched: Limulidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. M. Feldmann, C. E. Schweitzer, B. Datillo, and J. O. Farlow. 2011. Remarkable preservation of a new genus
+    and species of limuline horseshoe crab from the Cretaceous of Texas, USA. Palaeontology 54:1337-1346
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Crenatolimulus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crenatolimulus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

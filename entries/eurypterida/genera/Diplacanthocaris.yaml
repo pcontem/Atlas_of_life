@@ -1,0 +1,83 @@
+name: Diplacanthocaris
+rank: genus
+parent: thylacocephala
+incertae_sedis: false
+placement_note: ''
+authority: Ji et al. 2021
+type_species: Diplacanthocaris chaohuensis
+type_species_note: The only valid species.
+summary: A thylacocephalan from the Olenekian of Italy and China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 248.6
+  last_ma: 239.48
+  early_interval: Olenekian
+  late_interval: Ladinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Diplacanthocaris chaohuensis
+  authority: Ji et al. 2021
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Buchenstein
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Fassanian
+  occurrences: 1
+  ma: [239.48, 241.464]
+  id: buchenstein-italy
+- formation: Nanlinghu
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: nanlinghu-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/vector.svg
+  png: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/raster/512x474.png
+  page: https://www.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dollocaris michelorum
+  matched: Thylacocephala
+  genus_level: false
+sources:
+- kind: original
+  text: C. Ji, A. Tintori, D. Jiang, R. Motani, and F. Confortini. 2021. New Thylacocephala (Crustacea) assemblage
+    from the Spathian (Lower Triassic) of Majiashan (Chaohu, Anhui Province, South China). Journal of Paleontology
+    95:305-319
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Diplacanthocaris (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diplacanthocaris
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

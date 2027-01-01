@@ -5,17 +5,28 @@ group: ''
 country: Estonia
 regions: [Saare, Saaremaa]
 location:
-  lat: 58.433
-  lng: 23.317
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lat: 58.4
+  lng: 22.925
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 426.7
   last_ma: 422.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [peritidal, carbonate indet., marine indet.]
+environment: [peritidal, marine indet., carbonate indet.]
 lithology: [dolomite, not reported, mudstone, '"limestone"']
-pbdb_collections: ['163551', '163552', '163553', '163554', '163555', '163556', '163559', '163560', '191665', '207255',
-  '239042']
+pbdb_collections:
+- '26925'
+- '163551'
+- '163552'
+- '163553'
+- '163554'
+- '163555'
+- '163556'
+- '163559'
+- '163560'
+- '191665'
+- '207255'
+- '239042'
 includes: []
 summary: ''
 paleoenvironment: ''

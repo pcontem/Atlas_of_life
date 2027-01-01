@@ -1,0 +1,88 @@
+name: Heteroaspis
+rank: genus
+parent: diploaspididae
+incertae_sedis: false
+placement_note: ''
+authority: Størmer 1972
+type_species: ''
+type_species_note: ''
+summary: A small chasmataspidid from the Lochkovian of Russia and Germany (Zub).
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 419.62
+  last_ma: 399.5
+  early_interval: Lochkovian
+  late_interval: Emsian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Heteroaspis novojilovi
+  authority: (Størmer 1972)
+  first_ma: 419.62
+  last_ma: 399.5
+  interval: Lochkovian–Emsian
+  reference: ''
+- name: Heteroaspis stoermeri
+  authority: (Novojilov 1959)
+  first_ma: 419.62
+  last_ma: 399.5
+  interval: Lochkovian–Emsian
+  reference: ''
+formations:
+- formation: Zub
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: zub-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Alken]
+  interval: Early Emsian
+  occurrences: 1
+  ma: [399.5, 410.62]
+  id: unnamed-alken-3-nellen-koepfchen-beds-germany-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/46e10c12-6e8d-4d1d-b029-155475dc724e/vector.svg
+  png: https://images.phylopic.org/images/46e10c12-6e8d-4d1d-b029-155475dc724e/raster/987x1024.png
+  page: https://www.phylopic.org/images/46e10c12-6e8d-4d1d-b029-155475dc724e
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Diploaspis casteri
+  matched: Diploaspididae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heteroaspis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heteroaspis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
