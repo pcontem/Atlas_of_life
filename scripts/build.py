@@ -16,6 +16,7 @@ Never edit site/data.json or site/life.json by hand: they are overwritten here.
 """
 import json, os, pathlib, sys
 
+import attach
 import entries_io
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -187,11 +188,12 @@ def main():
         d = vol.parent
         cl = [load(p) for p in sorted((d / "clades").glob("*.yaml"))]
         gn = [load(p) for p in sorted((d / "genera").glob("*.yaml"))]
-        if v["attach_to"] not in known:
-            sys.exit(f"{vol}: attach_to '{v['attach_to']}' is not in the tree backbone")
+        for node in attach.nodes(v):
+            if node not in known:
+                sys.exit(f"{vol}: attach_to '{node}' is not in the tree backbone")
         for c in cl:
             clades.append(clade_to_site(c))
-            tree.append([c["id"], c["name"], c["parent"] or v["attach_to"], "", "", "c", 1])
+            tree.append([c["id"], c["name"], c["parent"] or attach.node_of(v, c["id"]), "", "", "c", 1])
         for g in gn:
             genera.append(genus_to_site(g))
             genera[-1]["vol"] = d.name

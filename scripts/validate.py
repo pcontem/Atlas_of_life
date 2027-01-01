@@ -10,6 +10,7 @@ STRICT = allowed while an entry is a draft; must be fixed before the volume is "
 """
 import json, pathlib, re, sys, collections
 
+import attach
 import deferred
 from blocklist import blocked
 from entries_io import load
@@ -78,7 +79,7 @@ _cf = pathlib.Path(__file__).resolve().parents[1] / "data/raw/gbif/countries.jso
 COUNTRIES = set(json.loads(_cf.read_text())["countries"]) if _cf.exists() else set()
 
 
-def check_genus(e, path, clade_ids, excluded_names, measure="wingspan", attach=None):
+def check_genus(e, path, clade_ids, excluded_names, measure="wingspan", attach_ids=()):
     n = e.get("name", "?")
     w = f"genus {n}"
     if path.stem != n:
@@ -89,7 +90,7 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan", attach=N
         err("G1", w, "rank must be 'genus'")
     # a genus whose place inside the volume's real clade is unknown sits directly in it (attach_to), never in a
     # working group (owner, 2026-12-04; T1)
-    if e.get("parent") not in clade_ids and e.get("parent") != attach:
+    if e.get("parent") not in clade_ids and e.get("parent") not in attach_ids:
         err("G2", w, f"parent '{e.get('parent')}' is not a clade of this volume nor its attach_to clade")
     if e.get("incertae_sedis") not in (True, False):
         err("G3", w, "incertae_sedis must be true or false")
@@ -409,22 +410,26 @@ def check_volume(vdir, backbone, all_names, clade_vols):
     for r in roots:
         if r not in clade_ids:
             err("V1", vdir.name, f"root '{r}' has no clade file")
-    in_other_volume = clade_vols.get(v["attach_to"], set()) - {vdir.name}
-    if v["attach_to"] not in backbone and not in_other_volume:  # a volume may attach to a clade of another volume
-        err("V1", vdir.name, f"attach_to '{v['attach_to']}' is not in data/tree/backbone.json")
+    at = attach.nodes(v)
+    for node in at:  # a volume may attach to a clade of another volume
+        if node not in backbone and not clade_vols.get(node, set()) - {vdir.name}:
+            err("V1", vdir.name, f"attach_to '{node}' is not in data/tree/backbone.json")
+    if isinstance(v["attach_to"], dict):
+        for k in set(v["attach_to"]) - {"default", "genera"} - set(roots):
+            err("V1", vdir.name, f"attach_to names '{k}', which is not a root clade of the volume")
     ex_names = set()
     for x in excluded:
         if x.get("status") not in EXCLUDED_STATUS:
             err("X1", f"excluded {x.get('name')}", f"status must be one of {sorted(EXCLUDED_STATUS)}")
         if not (x.get("ref") or x.get("source")):
             err("X1", f"excluded {x.get('name')}", "needs ref or source")
-        if x.get("parent") not in clade_ids | {v["attach_to"]} and x.get("parent") not in {g["name"] for g in genera.values()}:
+        if x.get("parent") not in clade_ids | set(at) and x.get("parent") not in {g["name"] for g in genera.values()}:
             err("X2", f"excluded {x.get('name')}", f"parent '{x.get('parent')}' must be a clade or genus of this volume")
         ex_names.add(x.get("name"))
     for p, c in clades.items():
         check_clade(c, p, clade_ids, roots)
     for p, g in genera.items():
-        check_genus(g, p, clade_ids, ex_names, v.get("size_measure", "wingspan"), v["attach_to"])
+        check_genus(g, p, clade_ids, ex_names, v.get("size_measure", "wingspan"), at)
         all_names[g["name"]].append(vdir.name)
     # every clade reaches the root and holds at least one genus
     parent = {c["id"]: c["parent"] for c in clades.values()}
