@@ -2681,7 +2681,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Anatolepsis | `agnatha` | other volume | Anatolepis (misspelled in PBDB): Cambrian and Ordovician plates now read as arthropod cuticle; check the 2025 study and place it with the arthropods. |
 | Cathaymyrus | `agnatha` | other volume | Cambrian chordate outside the vertebrates. |
 | Cheungkongella | `agnatha` | other volume | Cambrian fossil compared with tunicates. |
-| Deanaspis | `agnatha` | other volume | Name of an Ordovician trilobite; the galeaspid that carried it in 2025 is now Deanichthys, which has the entry. |
 | Finkoella | `agnatha` | other volume | Ediacaran sack-like fossil compared with tunicates, not a vertebrate. |
 | Shankouclava | `agnatha` | other volume | Cambrian tunicate. |
 | Zhongxiniscus | `agnatha` | other volume | Cambrian chordate outside the vertebrates. |
