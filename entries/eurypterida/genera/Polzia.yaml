@@ -1,0 +1,74 @@
+name: Polzia
+rank: genus
+parent: thylacocephala
+incertae_sedis: false
+placement_note: ''
+authority: Hegna et al. 2014
+type_species: Polzia eldoctorensis
+type_species_note: The only valid species.
+summary: A thylacocephalan from the Early Cretaceous of Mexico (El Doctor).
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 113.2
+  last_ma: 93.9
+  early_interval: Early Cretaceous-Late Cretaceous
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Polzia eldoctorensis
+  authority: Hegna et al. 2014
+  first_ma: 113.2
+  last_ma: 93.9
+  interval: Early Cretaceous-Late Cretaceous
+  reference: original description
+formations:
+- formation: El Doctor
+  group: ''
+  members: [La Negra]
+  country: Mexico
+  regions: [Hidalgo]
+  interval: Albian–Cenomanian
+  occurrences: 1
+  ma: [93.9, 113.2]
+  id: el-doctor-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/vector.svg
+  png: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/raster/512x474.png
+  page: https://www.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dollocaris michelorum
+  matched: Thylacocephala
+  genus_level: false
+sources:
+- kind: original
+  text: 'T. A. Hegna, F. J. Vega, and K. A. González-Rodríguez. 2014. First Mesozoic thylacocephalans (Arthropoda,
+    Crustacea; Cretaceous) in the western hemisphere: new discoveries from the Muhi Quarry Lagerstätte. Journal
+    of Paleontology 88(3):606-616'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Polzia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polzia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

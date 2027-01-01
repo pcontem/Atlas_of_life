@@ -3,11 +3,11 @@ name: Rootsiküla
 rank: formation
 group: ''
 country: Estonia
-regions: [Saare]
+regions: [Saare, Saaremaa]
 location:
   lat: 58.351
   lng: 22.08
-  basis: median of 21 PBDB collections that yielded the atlas genera
+  basis: median of 23 PBDB collections that yielded the atlas genera
 age:
   first_ma: 430.6
   last_ma: 426.7
@@ -15,6 +15,8 @@ age:
 environment: [peritidal, marine indet.]
 lithology: [dolomite, '"limestone"', not reported]
 pbdb_collections:
+- '26922'
+- '75497'
 - '163547'
 - '163548'
 - '163549'
@@ -36,7 +38,8 @@ pbdb_collections:
 - '164405'
 - '164406'
 - '206984'
-includes: []
+includes:
+- PBDB collection “Rootsikula” has no formation but is a locality of the Rootsikula.
 summary: ''
 paleoenvironment: ''
 sources:

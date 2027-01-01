@@ -3,23 +3,25 @@ name: Wellington
 rank: formation
 group: Sumner
 country: United States
-regions: [Oklahoma]
+regions: [Kansas, Oklahoma]
 location:
   lat: 36.35
-  lng: -97.418
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lng: -97.316
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 290.1
   last_ma: 274.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - lacustrine indet.
-- fluvial-deltaic indet.
+- pond
 - terrestrial indet.
+- fluvial-deltaic indet.
 - lacustrine - small
 - mire/swamp
-lithology: [sandstone, '"shale"', claystone, not reported]
-pbdb_collections: ['79402', '79408', '79815', '84941', '85567', '163064', '220872']
+lithology: [sandstone, lime mudstone, '"limestone"', '"shale"']
+pbdb_collections: ['79402', '79408', '79815', '84941', '85567', '104824', '111217', '111219', '163064', '216770',
+  '220872', '225320']
 includes: []
 summary: ''
 paleoenvironment: ''

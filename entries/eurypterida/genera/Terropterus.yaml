@@ -1,0 +1,105 @@
+name: Terropterus
+rank: genus
+parent: lanarkopteridae
+incertae_sedis: false
+placement_note: ''
+authority: Wang et al. 2021
+type_species: Terropterus xiushanensis
+type_species_note: The only valid species.
+summary: An Early Silurian sea scorpion of China with long spiny catching arms, a top predator of its time.
+size:
+  length_m: [0.4, 1.0]
+  note: T. xiushanensis about 40 cm; larger fragments suggest 1 m.
+spotlight:
+  oddity: 2
+  oddity_why: Spiny catching arms longer than its head.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 438.6
+  last_ma: 432.9
+  early_interval: Telychian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Terropterus xiushanensis
+  authority: Wang et al. 2021
+  first_ma: 438.6
+  last_ma: 432.9
+  interval: Telychian
+  reference: original description
+formations:
+- formation: Xiushan
+  group: ''
+  members: []
+  country: China
+  regions: ['Chongqing ']
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: xiushan-china
+- formation: Fentou
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Telychian
+  occurrences: 1
+  ma: [432.9, 438.6]
+  id: fentou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: partial
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Terropterus xiushanensis restoration.png
+  url: https://upload.wikimedia.org/wikipedia/commons/7/73/Terropterus_xiushanensis_restoration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Terropterus_xiushanensis_restoration.png
+  artist: Ichthyovenator
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2021-07-30'
+  caption: Life restoration of Terropterus xiushanensis.
+  width: 626
+  height: 1120
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/54620f15-d5b3-4d6a-b0a8-23047d9b480d/vector.svg
+  png: https://images.phylopic.org/images/54620f15-d5b3-4d6a-b0a8-23047d9b480d/raster/982x1024.png
+  page: https://www.phylopic.org/images/54620f15-d5b3-4d6a-b0a8-23047d9b480d
+  attribution: Ichthyovenator
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Brachyopterus
+  matched: Eurypterida
+  genus_level: false
+sources:
+- kind: original
+  text: 'Wang, Han; Dunlop, Jason; Gai, Zhikun; Lei, Xiaojie; Jarzembowski, Edmund A.; Wang, Bo 2021. First Mixopterid
+    Eurypterids (Arthropoda: Chelicerata) from the Lower Silurian of South China. Science Bulletin 66(22): 2277–2280.
+    doi:10.1016/j.scib.2021.07.019'
+- kind: literature
+  text: 'Lamsdell, James C. 2025. Codex Eurypterida: A Revised Taxonomy Based on Concordant Parsimony and Bayesian
+    Phylogenetic Analyses. Bulletin of the American Museum of Natural History 2025(473): 116. doi:10.1206/0003-0090.473.1.1'
+- kind: literature
+  text: 'Lamsdell, James C.; Briggs, Derek E. G.; Liu, Huaibao P.; Witzke, Brian J.; McKay, Robert M. 2015. The
+    oldest described eurypterid: a giant Middle Ordovician (Darriwilian) megalograptid from the Winneshiek Lagerstätte
+    of Iowa. BMC Evolutionary Biology 15(1). doi:10.1186/s12862-015-0443-9'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Terropterus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Terropterus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Terropterus”. English Wikipedia, revision 1387297463.
+  url: https://en.wikipedia.org/w/index.php?title=Terropterus&oldid=1387297463
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology.'
+  reviews: []

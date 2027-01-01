@@ -1,0 +1,162 @@
+name: Limulitella
+rank: genus
+parent: limulidae
+incertae_sedis: false
+placement_note: ''
+authority: Størmer 1952
+type_species: Limulitella bronnii
+type_species_note: Filled from general knowledge, not yet checked against the original description.
+summary: A Triassic horseshoe crab of Europe and North Africa, often found with its trackways.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 250.8
+  last_ma: 199.5
+  early_interval: Olenekian
+  late_interval: Hettangian
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Limulitella bronnii
+  authority: (Schimper 1853)
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+- name: Limulitella henkeli
+  authority: (Fritsch 1902)
+  first_ma: 245.19
+  last_ma: 244.4
+  interval: Anisian
+  reference: ''
+- name: Limulitella liasokeuperinus
+  authority: (Braun 1860)
+  first_ma: 201.4
+  last_ma: 199.5
+  interval: Hettangian
+  reference: ''
+- name: Limulitella tejraensis
+  authority: Błażejowski et al. 2017
+  first_ma: 243.43
+  last_ma: 241.464
+  interval: Anisian
+  reference: ''
+- name: Limulitella volgensis
+  authority: Ponomarenko 1985
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+formations:
+- formation: Grès à Voltzia
+  group: ''
+  members: [Grès à meules]
+  country: France
+  regions: [Bas-Rhin, Grand Est, Moselle]
+  interval: Aegean–Anisian
+  occurrences: 7
+  ma: [241.464, 247.0]
+  id: gres-a-voltzia-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Aegean–Hettangian
+  occurrences: 2
+  ma: [199.5, 247.0]
+  id:
+  - unnamed-bruckenau-germany
+  - unnamed-teufelsgrabens-near-meyernberg-germany
+- formation: Rybinsk
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yaroslavl]
+  interval: Olenekian
+  occurrences: 2
+  ma: [247.0, 250.8]
+  id: rybinsk-russia
+- formation: Ouled Chebbi
+  group: ''
+  members: []
+  country: Tunisia
+  regions: []
+  interval: Illyrian
+  occurrences: 1
+  ma: [241.464, 243.43]
+  id: ouled-chebbi-tunisia
+- formation: Kirchaou
+  group: ''
+  members: []
+  country: Tunisia
+  regions: []
+  interval: Fassanian
+  occurrences: 1
+  ma: [239.48, 241.464]
+  id: kirchaou-tunisia
+- formation: Jena
+  group: Muschelkalk
+  members: [Wellenkalk-1]
+  country: Germany
+  regions: [Sachsen-Anhalt]
+  interval: Bithynian
+  occurrences: 1
+  ma: [244.4, 245.19]
+  id: jena-germany
+- formation: Vossenveld
+  group: ''
+  members: []
+  country: Netherlands
+  regions: []
+  interval: Bithynian
+  occurrences: 1
+  ma: [244.4, 245.19]
+  id: vossenveld-netherlands
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/38c82deb-b187-4e85-a9f8-dba2794b42d0/vector.svg
+  png: https://images.phylopic.org/images/38c82deb-b187-4e85-a9f8-dba2794b42d0/raster/512x255.png
+  page: https://www.phylopic.org/images/38c82deb-b187-4e85-a9f8-dba2794b42d0
+  attribution: Noah Schlottman
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Limulus polyphemus
+  matched: Limulidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Størmer. 1952. Phylogeny and taxonomy of fossil horseshoe crabs. Journal of Paleontology 26:630-640
+- kind: literature
+  text: 'Lamsdell, James C.; Clapham, Matthew E. 2021. ''''Belinurus'''' Bronn, 1839 (Chelicerata, Xiphosura) has
+    priority over ''''Bellinurus'''' Pictet, 1846. Journal of Paleontology 95(6): 1352–1355. doi:10.1017/jpa.2021.53'
+- kind: literature
+  text: 'E. S., Shpinev; D. V., Vasilenko 2018. First Fossil Xiphosuran (Chelicerata, Xiphosura) Egg Clutch from
+    the Carboniferous of Khakassia. Paleontological Journal 52(4): 400–404. doi:10.1134/S0031030118040111'
+- kind: literature
+  text: 'Leif Størmer 1952. Phylogeny and Taxonomy of Fossil Horseshoe Crabs. Journal of Paleontology 26(4): 630–640.'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Limulitella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Limulitella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Wikipedia has no article on this genus that the harvest could find (“List of xiphosuran genera” is about something
+    else).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,112 @@
+name: Clarkeipterus
+rank: genus
+parent: dolichopteridae
+incertae_sedis: false
+placement_note: ''
+authority: Kjellesvig-Waering 1966
+type_species: Clarkeipterus testudineus
+type_species_note: Filled from general knowledge, not yet checked against the original description.
+summary: A poorly known sea scorpion of the latest Silurian of New York.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 422.7
+  last_ma: 419.62
+  early_interval: Pridoli
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Clarkeipterus otisius
+  authority: (Tetlie et al. 2007)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Clarkeipterus testudineus
+  authority: (Clarke and Ruedemann 1912)
+  first_ma: 422.7
+  last_ma: 419.62
+  interval: Pridoli
+  reference: original description
+formations:
+- formation: Fiddlers Green
+  group: Bertie
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: fiddlers-green-united-states
+- formation: Bertie
+  group: ''
+  members: [Fiddlers Green]
+  country: United States
+  regions: [New York]
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: bertie-united-states
+- formation: Bertie Limestone
+  group: ''
+  members: [Fiddler's Green]
+  country: United States
+  regions: [New York]
+  interval: Cayugan
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: bertie-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: The Eurypterida of New York plate 57.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e2/The_Eurypterida_of_New_York_plate_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:The_Eurypterida_of_New_York_plate_57.jpg
+  artist: John Mason Clarke (1857-1925) and Rudolf Ruedemann (1864-1956)
+  license: Public domain
+  license_url: ''
+  date: '1912'
+  caption: Fossil material or figure of Clarkeipterus (The Eurypterida of New York plate 57).
+  width: 878
+  height: 1223
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/a0445bdf-486e-46c9-b6f5-648732c94990/vector.svg
+  png: https://images.phylopic.org/images/a0445bdf-486e-46c9-b6f5-648732c94990/raster/893x1024.png
+  page: https://www.phylopic.org/images/a0445bdf-486e-46c9-b6f5-648732c94990
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Dolichopterus macrochirus
+  matched: Dolichopteridae
+  genus_level: false
+sources:
+- kind: original
+  text: "E.N. Kjellesvig-Waering. 1966. A revision of the families and genera of the Stylonuracea (Eurypterida)\r\
+    \n. Fieldiana: Geology 14:169-197"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Clarkeipterus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Clarkeipterus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Clarkeipterus”. English Wikipedia, revision 1378042876.
+  url: https://en.wikipedia.org/w/index.php?title=Clarkeipterus&oldid=1378042876
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

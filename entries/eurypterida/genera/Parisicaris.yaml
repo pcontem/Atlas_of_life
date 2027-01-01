@@ -1,0 +1,103 @@
+name: Parisicaris
+rank: genus
+parent: thylacocephala
+incertae_sedis: false
+placement_note: ''
+authority: Charbonnier 2019
+type_species: ''
+type_species_note: ''
+summary: A thylacocephalan from the Olenekian of the United States, China and Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 248.6
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Parisicaris naoyai
+  authority: Ehiro and Kano 2024
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+- name: Parisicaris rectilineatus
+  authority: (Ji et al. 2021)
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+- name: Parisicaris triassica
+  authority: (Charbonnier 2019)
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: Thaynes
+  members: [Lower Shale]
+  country: United States
+  regions: [Idaho]
+  interval: Spathian
+  occurrences: 3
+  ma: [247.0, 248.6]
+  id: thaynes-group-united-states
+- formation: Nanlinghu
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: nanlinghu-china
+- formation: Osawa
+  group: ''
+  members: []
+  country: Japan
+  regions: []
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: osawa-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/vector.svg
+  png: https://images.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6/raster/512x474.png
+  page: https://www.phylopic.org/images/068d2674-1dd6-4368-82b5-daf30a333ad6
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dollocaris michelorum
+  matched: Concavicarida
+  genus_level: false
+sources:
+- kind: original
+  text: S. Charbonnier. 2019. Taxonomic names, in New thylacocephalans from the Early Triassic Paris Biota (Bear
+    Lake County, Idaho, USA). Geobios 54:37-43
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parisicaris (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parisicaris
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
