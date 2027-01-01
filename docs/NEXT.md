@@ -48,7 +48,7 @@ Open:
 - **Cirroceras and Didymoceras** may be one genus; **Bostrychoceras** is an objective synonym in PBDB (senior name not given) and valid in Wikipedia; **Jeletzkytes** is often included in *Hoploscaphites*; **Pteroscaphites** may be the small adults of other scaphitids. For the owner: keep them apart?
 - **Misspellings kept by PBDB** (*Hypacanthohoplites*, *Paracanthoplites*, *Pseudohelicoceras*, *Protanclyoceras*) are in `data/census/not_written.yaml`; the first three carry occurrences that belong to the correct names.
 - **Names shared with other things**: *Leptoceras* (an orchid), *Pictetia* (shrubs), *Lechites* (Slavic peoples): their articles and pictures were left out.
-- **Pictures**: 420 candidates looked at; taken out: the giant *Parapuzosia* and the *Pleuroceras* and nautilus pictures that Wikipedia puts in many articles, the plesiosaur restorations of *Diplomoceras*, plates of Haeckel, maps and medieval pictures. Life restorations need the check of rule I4. 59 genera have a picture.
+- **Pictures**: 420 candidates looked at; taken out: the giant *Parapuzosia* and the *Pleuroceras* and nautilus pictures that Wikipedia puts in many articles, the plesiosaur restorations of *Diplomoceras*, plates of Haeckel, maps and medieval pictures. Life restorations need the check of rule I4. 53 genera have a picture.
 - The other ammonoids follow as a selection (CLAUDE.md §4.11).
 
 # Archaeocyaths (2027-01-01)
