@@ -7,7 +7,7 @@
   "Arthropleuridea"
  ],
  "exclude": [],
- "pbdb_base": "Eurypterida,Chasmataspidida,Xiphosura,Arthropleuridea,Euthycarcinoidea,Thylacocephala,Ankitokazocaris,Apankura,Archicarcinosoma,Arthrogyrinus,Bellicaris,Coreitocaris,Dolichophonus,Dolichopterus,Eowerneria,Euthycarcinus,Falcatacaris,Globulacaris,Hallipterus,Hamaticaris,Ikiliman,Jonessius,Kalbarria,Keelicaris,Kilianicaris,Kottixerxes,Limulitella,Microdecemplex,Mictomerus,Mosineia,Opiliocaris,Ottawicaris,Paraclausocaris,Paradollocaris,Parasetopterus,Pieckoxerxes,Schramixerxes,Selenopterus,Smithixerxes,Sottyxerxes,Synaustrus",
+ "pbdb_base": "Arthropleuridea,Offacolus,Dibasterium,Setapedites,Dolichopterus,Antarcticarcinus,Ericixerxes,Sloveniolimulus",
  "date": "2027-01-01",
  "since": 2024,
  "wikipedia_config": {
@@ -69,7 +69,8 @@
     "Strobilopteridae",
     "Stylonurellidae",
     "Stylonuridae",
-    "Waeringopteridae"
+    "Waeringopteridae",
+    "Offacolidae"
    ],
    "depth": 2
   },
@@ -134,7 +135,8 @@
   "Category:Strobilopteridae",
   "Category:Stylonurellidae",
   "Category:Stylonuridae",
-  "Category:Waeringopteridae"
+  "Category:Waeringopteridae",
+  "Category:Offacolidae"
  ],
  "gbif_missing": [
   "Eurypterida",
@@ -196,7 +198,8 @@
   "Stylonurellidae",
   "Stylonuridae",
   "Waeringopteridae",
-  "Xiphosura"
+  "Xiphosura",
+  "Offacolidae"
  ],
  "valid": {
   "Achanarraspis": {
@@ -2604,11 +2607,12 @@
   },
   "Sloveniolimulus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
-   "has_entry": false,
+   "has_entry": true,
    "family": "Limulidae",
    "order": "Xiphosurida",
    "wikipedia": null
@@ -3088,6 +3092,63 @@
    "family": "Limulidae",
    "order": "Xiphosurida",
    "wikipedia": null
+  },
+  "Antarcticarcinus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": true,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Dibasterium": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Ericixerxes": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": true,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Offacolus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Offacolidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Setapedites": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   }
  },
  "doubtful": {},
@@ -3096,7 +3157,7 @@
   "Artiodactylus": "form taxon (ichnogenus or oogenus; PBDB flags IF)",
   "Baltoeurypterus": "PBDB: subjective synonym of Eurypterus",
   "Bunodella": "PBDB: subjective synonym of Acutiramus",
-  "Carcinochelus": "PBDB: subjective synonym of Arthropleura",
+  "Carcinochelus": "excluded.yaml: junior synonym",
   "Clausia": "PBDB: replaced by Clausocaris",
   "Colpocaris": "PBDB: replaced by Concavicaris",
   "Crania": "PBDB: replaced by Heterocrania",
@@ -3106,7 +3167,7 @@
   "Eurysoma": "PBDB: subjective synonym of Carcinosoma",
   "Eusarcus": "PBDB: subjective synonym of Eusarcana",
   "Glaucodes": "PBDB: subjective synonym of Mycterops",
-  "Halonia": "PBDB: subjective synonym of Arthropleura",
+  "Halonia": "excluded.yaml: junior synonym",
   "Himantopterus": "PBDB: replaced by Erettopterus",
   "Koenigiella": "PBDB: subjective synonym of Belinurus",
   "Lepidoderma": "PBDB: subjective synonym of Adelophthalmus",
@@ -3130,10 +3191,11 @@
   "Syntomopterella": "PBDB: subjective synonym of Strobilopterus",
   "Syntomopterus": "PBDB: subjective synonym of Strobilopterus",
   "Tarsopterus": "PBDB: replaced by Tarsopterella",
-  "Tiphoscorpio": "PBDB: subjective synonym of Eoarthropleura",
-  "Troxites": "PBDB: nomen dubium Arthropleuridae",
+  "Tiphoscorpio": "excluded.yaml: junior synonym",
+  "Troxites": "excluded.yaml: nomen dubium",
   "Truncatiramus": "PBDB: subjective synonym of Erettopterus",
-  "Xiphosuroides": "form taxon (ichnogenus or oogenus; PBDB flags F)"
+  "Xiphosuroides": "form taxon (ichnogenus or oogenus; PBDB flags F)",
+  "Dolichopterus": "not_written.yaml: replaced name"
  },
  "other_volume": {
   "Dolichopterus": "aves1"

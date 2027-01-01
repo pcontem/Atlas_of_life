@@ -110,7 +110,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 1033 | 26381 |
 | Partial entries to complete | 56 | 972 |
 | Images | 89 | 14120 |
-| Scope checks | 32 | 685 |
+| Scope checks | 33 | 687 |
 
 ### 1. Genera to write
 
@@ -2576,6 +2576,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Acanthophoenix, Acoelorraphe, Acrocomia, Actinorhytis, Adonidia, Aiphanes, Allagoptera, Ammandra, Aphandra, Archontophoenix, Areca, Arenga, Asterogyne, Astrocaryum, Attalea, Bactris, Balaka, Barcella, Basselinia, Beccariophoenix, Bentinckia, Bismarckia, Borassodendron, Borassus, Brahea, Brassiophoenix, Burretiokentia, Butia, Calyptrocalyx, Calyptrogyne, Calyptronoma, Campecarpus, Carpentaria, Carpoxylon, Caryota, Ceroxylon, Chamaedorea, Chamaerops, Chambeyronia, Chelyocarpus, Chrysalidocarpus, Chuniophoenix, Clinosperma, Clinostigma, Coccothrinax, Cocos, Colpothrinax, Copernicia, Cryosophila, Cyphokentia, Cyphophoenix, Cyphosperma, Cyrtostachys, Deckenia, Desmoncus, Dictyocaryum, Dictyosperma, Dransfieldia, Drymophloeus, Dypsis, Elaeis, Eleiodoxa, Eremospatha, Eugeissona, Euterpe, Gaussia, Geonoma, Guihaia, Hedyscepe, Hemithrinax, Heterospathe, Howea, Hydriastele, Hyophorbe, Hyospathe, Hyphaene, Iguanura, Iriartea, Iriartella, Itaya, Jailoloa, Johannesteijsmannia, Juania, Jubaea, Jubaeopsis, Kerriodoxa, Korthalsia, Laccospadix, Laccosperma, Lanonia, Latania, Lemurophoenix, Leopoldinia, Lepidocaryum, Lepidorrhachis, Leucothrinax, Licuala, Linospadix, Livistona, Lodoicea, Loxococcus, Manicaria, Manjekia, Marojejya, Masoala, Mauritia, Mauritiella, Maxburretia, Medemia, Metroxylon, Myrialepis, Nannorrhops, Neonicholsonia, Neoveitchia, Nephrosperma, Normanbya, Nypa, Oenocarpus, Oncocalamus, Oncosperma, Orania, Oraniopsis, Parajubaea, Pelagodoxa, Phoenicophorium, Phoenix, Pholidocarpus, Pholidostachys, Physokentia, Phytelephas, Pigafetta, Pinanga, Plectocomia, Plectocomiopsis, Podococcus, Ponapea, Prestoea, Pritchardia, Pseudophoenix, Ptychococcus, Ptychosperma, Raphia, Ravenea, Reinhardtia, Rhapidophyllum, Rhapis, Rhopaloblaste, Rhopalostylis, Roscheria, Roystonea, Sabal, Sabinaria, Salacca, Saribus, Satakentia, Satranala, Schippia, Sclerosperma, Serenoa, Socratea, Sommieria, Syagrus, Synechanthus, Tahina, Tectiphiala, Trachycarpus, Trithrinax, Truongsonia, Veillonia, Veitchia, Verschaffeltia, Voanioala, Vonitra, Wallaceodoxa, Washingtonia, Welfia, Wendlandiella, Wettinia, Wodyetia, Zombia
 - [ ] **`scope-agnatha-01`** — Check scope: harvested with Jawless vertebrates — ostracoderms, lampreys, hagfishes and the first vertebrates, family outside its clades (4)
   Anaspida, Cephalaspidomorphi, Hagfish, Lamprey
+- [ ] **`scope-eurypterida-01`** — Check scope: harvested with Eurypterida and relatives — sea scorpions, horseshoe crabs and other early armoured arthropods, family outside its clades (2)
+  Dibasterium, Offacolus
 
 ## Left out on purpose
 

@@ -10,20 +10,20 @@
 "census_date": "2027-01-01",
 "built": "2027-01-01",
 "counts": {
-"valid": 252,
-"extinct": 248,
+"valid": 257,
+"extinct": 253,
 "living": 4,
-"with_entry": 0,
+"with_entry": 3,
 "gaps": {
-"authority": 33,
-"type_species": 90,
-"species": 63,
-"age": 45,
-"formations": 70,
-"wikipedia": 123,
+"authority": 34,
+"type_species": 93,
+"species": 66,
+"age": 46,
+"formations": 73,
+"wikipedia": 124,
 "literature": 83,
-"images": 132,
-"silhouette": 43,
+"images": 134,
+"silhouette": 46,
 "distribution": 1
 }
 },
@@ -2364,6 +2364,80 @@
 "gaps": [
 "type_species",
 "wikipedia"
+]
+},
+"Antarcticarcinus": {
+"name": "Antarcticarcinus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": true,
+"authority": {
+"value": "Colette Isbell & Miller 2017",
+"source": "Wikipedia taxobox, revision 1305575810"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 303.7,
+"last_ma": 293.52,
+"early": "Gzhelian",
+"late": "Asselian",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossil range|Gzhelian|Asselian}}\", revision 1305575810"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Antarcticarcinus",
+"revid": 1305575810,
+"lead": "Antarcticarcinus is an extinct genus of late Carboniferous (Gzhelian) to early Permian (Asselian) euthycarcinoids from the Pagoda Formation of Antarctica. The genus contains a single species, Antarcticarcinus pagoda. == Description == Antarcticarcinus was at least 4 cm long (the most complete fossil only preserves the head and postabdomen). The genus is remarkable for the unusual \"wings\" on its first preabdominal segment, which immediately distinguish it from any other euthycarcinoid. It is also one of the few euthycarcinoids which deviates from the typical body shape, alongside Arthrogyrinus which shows a particularly flattened tail.",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Collette",
+"year": "Sept",
+"title": "A unique winged euthycarcinoid from the Permian of Antarctica",
+"doi": "10.1017/jpa.2017.28"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "Joseph H. Collette, John L. Isbell, Molly F. Miller",
+"title": "A unique winged euthycarcinoid from the Permian of Antarctica",
+"doi": "10.1017/jpa.2017.28",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/eurypterida: Antarcticarcinus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Apankura": {
@@ -8565,6 +8639,113 @@
 "formations"
 ]
 },
+"Dibasterium": {
+"name": "Dibasterium",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Briggs et al. 2012",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Dibasterium durgae",
+"source": "Wikipedia taxobox, revision 1346618322"
+},
+"species": [
+{
+"name": "Dibasterium durgae",
+"authority": "Briggs et al. 2012",
+"first_ma": 432.9,
+"last_ma": 426.7
+}
+],
+"age": {
+"first_ma": 432.9,
+"last_ma": 426.7,
+"early": "Wenlock",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "United Kingdom",
+"interval": "Wenlock",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Euchelicerata",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. A. Dunlop, D. Penney, and D. Jekel. 2013. A summary list of fossil spiders and their relatives.  In N. Platnick (ed.), The World Spider Catalog, version 14.0. American Museum of Natural History",
+"wikipedia": {
+"title": "Dibasterium",
+"revid": 1346618322,
+"lead": "Dibasterium is an extinct genus of euchelicerate, a group of chelicerate arthropods. Fossils of the single and type species, D. durgae, have been discovered in the Coalbrookdale Formation of the Middle Silurian period (Homerian age) in Herefordshire, England (in the United Kingdom). The name of the genus is derived from the Latin words dibamos (\"on two legs\") and mysterium (\"mystery\"), meaning \"mystery on two legs\" and referring to its prosomal (of the head) limbs. The species name durgae comes from Durga, a Hindu goddess with many arms.",
+"facts": "",
+"original_guess": 2
+},
+"citations": [
+{
+"n": 1,
+"who": "Dunlop",
+"year": "2020",
+"title": "World Spider Catalog",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Briggs",
+"year": "2012",
+"title": "Silurian horseshoe crab illuminates the evolution of arthropod limbs",
+"doi": "10.1073/pnas.1205875109"
+}
+],
+"papers": [],
+"images": {
+"candidates": 7,
+"suggested": [
+[
+1,
+"life",
+"20200812 Dibasterium durgae.png"
+],
+[
+4,
+"fossil",
+"Feart-08-00098-g003.jpg"
+],
+[
+5,
+"fossil",
+"Lustri et al. 2025 f01.png"
+]
+],
+"unsure": [
+[
+2,
+"20201123 Dibasterium durgae ventral appendages..png"
+]
+],
+"oa_figures": 1,
+"sheet": "sheets/eurypterida: Dibasterium.jpg"
+},
+"silhouette": {
+"matched": "Dibasterium",
+"genus_level": true
+},
+"distribution": null,
+"gaps": []
+},
 "Diplacanthocaris": {
 "name": "Diplacanthocaris",
 "extant": false,
@@ -10989,6 +11170,50 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Ericixerxes": {
+"name": "Ericixerxes",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": true,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/eurypterida: Ericixerxes.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
 },
 "Erieopterus": {
 "name": "Erieopterus",
@@ -21102,6 +21327,179 @@
 "literature"
 ]
 },
+"Offacolus": {
+"name": "Offacolus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Orr et al. 2000",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Offacolus kingi",
+"source": "Wikipedia taxobox, revision 1368848021"
+},
+"species": [
+{
+"name": "Offacolus kingi",
+"authority": "Orr et al. 2000",
+"first_ma": 432.9,
+"last_ma": 426.7
+}
+],
+"age": {
+"first_ma": 432.9,
+"last_ma": 426.7,
+"early": "Wenlock",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "United Kingdom",
+"interval": "Wenlock",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Offacolidae",
+"family": "Offacolidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "P. J. Orr, D. J. Siveter, D. E. G. Briggs, D. J. Siveter, and M. D. Sutton. 2000. A new arthropod from the Silurian Konservat-Lagerstätte of Herefordshire, UK. Proceedings of the Royal Society of London B 267:1497-1504",
+"wikipedia": {
+"title": "Offacolus",
+"revid": 1368848021,
+"lead": "Offacolus is an extinct genus of euchelicerate, a group of chelicerate arthropods. Its only species, O. kingi, has been found in deposits from the Silurian period (Homerian epoch) in the Wenlock Series Lagerstätte of Herefordshire, England. The genus is named after Offa, a king from the ancient kingdom of Mercia, and colus, a person who dwelled among (this time referring to) the Offa's Dyke. The species name honors Robert Joseph King, a British mineralogist who found the fossils of Offacolus.",
+"facts": "This family currently includes along with O. A phylogenetic analysis (the results presented in a cladogram below) conducted by James Lamsdell in 2013 on the relationships within the Xiphosura and the relations to other closely related groups concluded that the Xiphosura, as presently understood, was paraphyletic (a group sharing a last common ancestor but not including all descendants of this ancestor) and thus not a valid phylogenetic group.",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Orr",
+"year": "2000",
+"title": "A new arthropod from the Silurian Konservat–Lagerstätte of Herefordshire, UK",
+"doi": "10.1098/rspb.2000.1170"
+},
+{
+"n": 2,
+"who": "Sutton",
+"year": "2002",
+"title": "The arthropod Offacolus kingi (Chelicerata) from the Silurian of Herefordshire, England: computer based morpho",
+"doi": "10.1098/rspb.2002.1986"
+},
+{
+"n": 3,
+"who": "Dunlop",
+"year": "2017",
+"title": "Segmentation and tagmosis in Chelicerata",
+"doi": "10.1016/j.asd.2016.05.002"
+},
+{
+"n": 4,
+"who": "Aria",
+"year": "2017",
+"title": "Mandibulate convergence in an armoured Cambrian stem chelicerate",
+"doi": "10.1186/s12862-017-1088-7"
+},
+{
+"n": 5,
+"who": "Lustri",
+"year": "7 Ma",
+"title": "Lower Ordovician synziphosurine reveals early euchelicerate diversity and evolution",
+"doi": "10.1038/s41467-024-48013-w"
+},
+{
+"n": 6,
+"who": "Lamsdell",
+"year": "2012",
+"title": "Revised systematics of Palaeozoic 'horseshoe crabs' and the myth of monophyletic Xiphosura",
+"doi": "10.1111/j.1096-3642.2012.00874.x"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2002,
+"authors": "Sutton MD, Briggs DE, Siveter DJ, Siveter DJ, Orr PJ.",
+"title": "The arthropod Offacolus kingi (Chelicerata) from the Silurian of Herefordshire, England: computer based morphological reconstructions and ph",
+"doi": "10.1098/rspb.2002.1986",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2012,
+"authors": "David A. Riley",
+"title": "Preservation and taphonomy of the fossils of the Herefordshire (Silurian) Konservat-Lagerstätte",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2000,
+"authors": "Orr PJ, Siveter DJ, Briggs DE, Siveter DJ, Sutton MD.",
+"title": "A new arthropod from the Silurian Konservat-Lagerstätte of Herefordshire, UK.",
+"doi": "10.1098/rspb.2000.1170",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+4,
+"life",
+"20200810 Offacolus kingi.png"
+],
+[
+12,
+"life",
+"Herefordshire1.png"
+],
+[
+13,
+"life",
+"Herefordshire2.png"
+],
+[
+14,
+"fossil",
+"Lustri et al. 2025 f01.png"
+],
+[
+15,
+"fossil",
+"Lustri et al. 2025 f02.png"
+]
+],
+"unsure": [
+[
+11,
+"20201122 Offacolus kingi ventral appendages.png"
+]
+],
+"oa_figures": 1,
+"sheet": "sheets/eurypterida: Offacolus.jpg"
+},
+"silhouette": {
+"matched": "Offacolidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Onychopterella": {
 "name": "Onychopterella",
 "extant": false,
@@ -26809,6 +27207,114 @@
 "images"
 ]
 },
+"Setapedites": {
+"name": "Setapedites",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Lustri Gueriau & Daley 2024",
+"source": "Wikipedia taxobox, revision 1368851700"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 486.85,
+"last_ma": 471.3,
+"early": "Tremadocian",
+"late": "Floian",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossil range|Tremadocian|Floian}}\", revision 1368851700"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Setapedites",
+"revid": 1368851700,
+"lead": "Setapedites is an extinct genus of Ordovician offacolid chelicerates from the Fezouata Formation of Morocco. The genus contains a single species, Setapedites abundantis. == Discovery and naming == Setapedites is very common: hundreds of specimens were discovered in the Fezouata Formation, Drâa-Tafilalet, Morocco. They date back to the late Tremadocian stage of the Ordovician. The generic translates to \"foot with setae\" and derives from the characteristic setae of the outer endopod segments.",
+"facts": "== Description == Setapedites is roughly 6 mm long excluding the telson, with eleven body segments and a prosoma with six appendage pairs. Each pre-abdomen segment has both a pair of appendages and on the tergites, leaf-shaped tergopleurae, although somite 14 and all of the abdominal somites lack appendages. Under the 11th tergite, a small, symmetrical round structure is preserved, which may be an anal pouch. The telson as the end of the abdomen is roughly as long as the pre-abdomen, with a triangular shape.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Lustri",
+"year": "7 Ma",
+"title": "Lower Ordovician synziphosurine reveals early euchelicerate diversity and evolution",
+"doi": "10.1038/s41467-024-48013-w"
+},
+{
+"n": 2,
+"who": "Lustri",
+"year": "2024",
+"title": "New specimens of Bunaia woodwardi Clarke, 1919 (Euchelicerata): a new member of Offacolidae providing insight ",
+"doi": "10.1098/rsos.240499"
+},
+{
+"n": 3,
+"who": "Lerosey-Aubril",
+"year": "2026",
+"title": "A chelicera-bearing arthropod reveals the Cambrian origin of chelicerates",
+"doi": "10.1038/s41586-026-10284-2"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Lustri L, Antcliffe JB, Gueriau P, Daley AC.",
+"title": "New specimens of <i>Bunaia woodwardi</i> Clarke, 1919 (Euchelicerata): a new member of Offacolidae providing insight supporting the Arachnom",
+"doi": "10.1098/rsos.240499",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+11,
+"life",
+"Life reconstruction of Setapedites abundantis (cropped).jpg"
+],
+[
+12,
+"life",
+"Life reconstruction of Setapedites abundantis.jpg"
+],
+[
+8,
+"fossil",
+"Dorsal anatomy of Setapedites abundantis.png"
+],
+[
+13,
+"fossil",
+"Lustri et al. 2025 f01.png"
+]
+],
+"unsure": [],
+"oa_figures": 7,
+"sheet": "sheets/eurypterida: Setapedites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"silhouette"
+]
+},
 "Shpineviolimulus": {
 "name": "Shpineviolimulus",
 "extant": false,
@@ -27280,10 +27786,11 @@
 "name": "Sloveniolimulus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"owner"
 ],
 "conflicts": [],
-"has_entry": false,
+"has_entry": true,
 "authority": {
 "value": "Bicknell et al. 2019",
 "source": "PBDB"
@@ -27325,7 +27832,37 @@
 "pbdb_reference": "R. D. C. Bicknell, J. Žalohar, P. Miklavc, B. Celarc, M. Križnar, and T. Hitij. 2019. A new limulid genus from the Strelovec Formation (Middle Triassic, Anisian) of northern Slovenia. Geological Magazine 156:2017-2030",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Russell D. C. Bicknell, Jure Žalohar, Primož Miklavc, Bogomi",
+"title": "Revisiting horseshoe crab fossils from the Middle Triassic (Anisian) Strelovec Formation Konservat-Lagerstätte of Slovenia",
+"doi": "10.15468/jnxbxh",
+"oa": true,
+"in_title": false,
+"abstract": "This dataset contains the digitized treatments in Plazi based on the original journal article Bicknell, Russell D. C., Žalohar, Jure, Miklavc, Primož, Celarc, Bogomir, Križnar, Matija, Hitij, Tomaž (2021): Revisiting horseshoe crab fossils from the Middle Triassic (Anisian) Strelovec Formation Konservat-Lagerstätte of Slovenia. Palaeontologia Electronica (a 36) 24 (3): 1-15, DOI: 10.26879/1168, URL: http://dx.doi.org/10.26879/1168 ABSTRACT Xiphosura are a group of marine euchelicerates with a fossil record spanning the majority of the Phanerozoic. Despite this longevity, horseshoe crab fossils are uncommon. This rarity is a result of their cuticular exoskeleton that limits the preservational"
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Russell D. C. Bicknell, Jure Žalohar, Primož Miklavc, Bogomi",
+"title": "Revisiting horseshoe crab fossils from the Middle Triassic (Anisian) Strelovec Formation Konservat-Lagerstätte of Slovenia",
+"doi": "10.26879/1168",
+"oa": true,
+"in_title": false,
+"abstract": "Xiphosura are a group of marine euchelicerates with a fossil record spanning the majority of the Phanerozoic. Despite this longevity, horseshoe crab fossils are uncommon. This rarity is a result of their cuticular exoskeleton that limits the preservational potential of xiphosurid specimens. Nonetheless, a xiphosurid evolutionary radiation is recorded in Triassic-aged deposits. This event likely reflects the occupation of vacant niches after the end-Permian extinction. Here, we revisit Sloveniolimulus rudkini Bicknell et al., 2019b—a Middle Triassic horseshoe crab from the Strelovec Formation that was previously known from one specimen—and include newly identified material to explore the vali"
+},
+{
+"n": 3,
+"year": 2019,
+"authors": "Russell D. C. Bicknell, Jure Žalohar, Primož Miklavc, Bogomi",
+"title": "A new limulid genus from the Strelovec Formation (Middle Triassic, Anisian) of northern Slovenia",
+"doi": "10.1017/s0016756819000323",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -27340,7 +27877,6 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
-"literature",
 "images"
 ]
 },
