@@ -1,0 +1,80 @@
+name: Tairongia
+rank: genus
+parent: lichidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhou et al. 2014
+type_species: ''
+type_species_note: ''
+summary: A lichid trilobite of the Middle Ordovician, found in China, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 469.4
+  last_ma: 458.2
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tairongia bachuensis
+  authority: Zhou et al. 2014
+  first_ma: 469.4
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: ''
+- name: Tairongia browni
+  authority: (Sun 1931)
+  first_ma: 461.1
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: ''
+formations:
+- formation: Shihtzupu
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Llandeilo
+  occurrences: 2
+  ma: [458.2, 461.1]
+  id: shihtzupu-china
+- formation: Yijianfang
+  group: ''
+  members: [Middle]
+  country: China
+  regions: [Xinjiang]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: yijianfang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Z. Zhou, G. Yin, and Z. Zhou. 2014. Ordovician (Darriwilian-early Katian) trilobite faunas of northwestern
+    Tarim, Xinjiang, China. Memoirs of the Association of Australasian Palaeontologists 46:1-142
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tairongia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tairongia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

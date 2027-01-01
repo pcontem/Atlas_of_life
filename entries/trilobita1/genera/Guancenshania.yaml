@@ -1,0 +1,74 @@
+name: Guancenshania
+rank: genus
+parent: damesellidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhang and Wang 1986
+type_species: Guancenshania lilia
+type_species_note: The only valid species.
+summary: A damesellid trilobite of the middle Cambrian, found in China, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 500.5
+  last_ma: 497
+  early_interval: Guzhangian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Guancenshania lilia
+  authority: Zhang and Wang 1986
+  first_ma: 500.5
+  last_ma: 497
+  interval: Guzhangian
+  reference: original description
+formations:
+- formation: Kushan
+  group: ''
+  members: []
+  country: China
+  regions: [Shanxi]
+  interval: Guzhangian
+  occurrences: 1
+  ma: [497.0, 500.5]
+  id: kushan-china
+- formation: Changhia
+  group: ''
+  members: []
+  country: China
+  regions: []
+  interval: Guzhangian
+  occurrences: 1
+  ma: [497.0, 500.5]
+  id: changhia-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. L. Zhang and S. X. Wang. 1986. Some Late Cambrian Kushanian trilobites from Pinglu, Shanxi. Acta Palaeontologica
+    Sinica 25(6):663-671
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Guancenshania (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Guancenshania
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

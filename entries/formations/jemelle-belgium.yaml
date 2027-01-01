@@ -3,18 +3,22 @@ name: Jemelle
 rank: formation
 group: ''
 country: Belgium
-regions: [Namur]
+regions: [Chimay, Namur, Wallonia]
 location:
   lat: 50.05
   lng: 4.48
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 393.47
   last_ma: 387.95
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., lagoonal/restricted shallow subtidal]
-lithology: [mudstone]
-pbdb_collections: ['70247', '70254', '70260', '70265']
+environment:
+- marine indet.
+- shallow subtidal indet.
+- lagoonal/restricted shallow subtidal
+- carbonate indet.
+lithology: [mudstone, '"limestone"', not reported, '"shale"']
+pbdb_collections: ['70247', '70254', '70260', '70265', '185591', '188453', '223279', '229199', '280749', '280750']
 includes: []
 summary: ''
 paleoenvironment: ''

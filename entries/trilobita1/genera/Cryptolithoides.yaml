@@ -1,0 +1,120 @@
+name: Cryptolithoides
+rank: genus
+parent: trinucleidae
+incertae_sedis: false
+placement_note: ''
+authority: Whittington 1941
+type_species: ''
+type_species_note: ''
+summary: A trinucleid trilobite of the Late Ordovician, found in the United States and Canada, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 458.2
+  last_ma: 443.1
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Cryptolithoides reticulatus
+  authority: Ross and Shaw 1972
+  first_ma: 457.3
+  last_ma: 451
+  interval: Late Ordovician
+  reference: ''
+- name: Cryptolithoides ulrichi
+  authority: Whittington 1941
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: ''
+formations:
+- formation: Copenhagen
+  group: ''
+  members: [C]
+  country: United States
+  regions: [Nevada]
+  interval: Mohawkian
+  occurrences: 4
+  ma: [451.0, 457.3]
+  id: copenhagen-united-states
+- formation: Road River
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories, Yukon]
+  interval: Caradoc–Gamachian
+  occurrences: 4
+  ma: [443.1, 458.2]
+  id: road-river-canada
+- formation: Hanson Creek
+  group: ''
+  members: [Middle]
+  country: United States
+  regions: [Nevada]
+  interval: Richmondian–Ashgill
+  occurrences: 3
+  ma: [443.1, 449.6]
+  id: hanson-creek-united-states
+- formation: Caesar Canyon Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Rocklandian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: caesar-canyon-limestone-united-states
+- formation: Viola Springs
+  group: ''
+  members: [Unit 1]
+  country: United States
+  regions: [Oklahoma]
+  interval: Chatfieldian
+  occurrences: 1
+  ma: [451.0, 453.8]
+  id: viola-springs-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Cryptolithoides ulrichi.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cryptolithoides_ulrichi.jpg/960px-Cryptolithoides_ulrichi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Cryptolithoides_ulrichi.jpg
+  artist: Dwergenpaartje
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-12-24'
+  caption: Fossil of Cryptolithoides ulrichi
+  width: 3200
+  height: 2488
+  review: unreviewed
+  local: img/gallery/Cryptolithoides_001.webp
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cryptolithoides (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cryptolithoides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,65 @@
+name: Metaleiolichas
+rank: genus
+parent: lichidae
+incertae_sedis: false
+placement_note: ''
+authority: Kobayashi and Hamada 1987
+type_species: Metaleiolichas tuberculatus
+type_species_note: The only valid species.
+summary: A lichid trilobite of the late Silurian, found in the Fukata Formation of Japan, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 426.7
+  last_ma: 422.7
+  early_interval: Ludlow
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Metaleiolichas tuberculatus
+  authority: Kobayashi and Hamada 1987
+  first_ma: 426.7
+  last_ma: 422.7
+  interval: Ludlow
+  reference: original description
+formations:
+- formation: Fukata
+  group: ''
+  members: []
+  country: Japan
+  regions: [Skikoku]
+  interval: Ludlow
+  occurrences: 1
+  ma: [422.7, 426.7]
+  id: fukata-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: T. Kobayashi and T. Hamada. 1987. The third addition to the Silurian trilobite fauan of Yokokura-Yama, Shikoku,
+    Japan. Transactions and Proceedings of the Paleontological Society of Japan, N.S. 147:109-113
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Metaleiolichas (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Metaleiolichas
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,84 @@
+name: Calipernurus
+rank: genus
+parent: apianurinae
+incertae_sedis: false
+placement_note: ''
+authority: Whittington 1956
+type_species: Calipernurus insolitus
+type_species_note: The only valid species.
+summary: A spiny odontopleurid trilobite of the Late Ordovician, found in Spain, the United States and Italy, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 457.3
+  last_ma: 445.2
+  early_interval: Sandbian
+  late_interval: Katian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Calipernurus insolitus
+  authority: Whittington 1956
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Sandbian–Late Ordovician
+  reference: original description
+formations:
+- formation: Cystoid Limestone
+  group: ''
+  members: [Rebollarejo, Rebosilla]
+  country: Spain
+  regions: [Aragon]
+  interval: Katian
+  occurrences: 2
+  ma: [445.2, 452.8]
+  id: cystoid-limestone-spain
+- formation: Edinburg
+  group: ''
+  members: [Botetourt, Botetourt limestone]
+  country: United States
+  regions: [Virginia]
+  interval: Ashbyan
+  occurrences: 2
+  ma: [449.6, 457.3]
+  id: edinburg-united-states
+- formation: Domusnovas
+  group: ''
+  members: [Punta S'Argiola]
+  country: Italy
+  regions: [Sardinia]
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: domusnovas-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'H. B. Whittington. 1956. Silicified Middle Ordovician trilobites: the Odontopleuridae. Bulletin of the
+    Museum of Comparative Zoology 114(6):155-288'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Calipernurus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Calipernurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

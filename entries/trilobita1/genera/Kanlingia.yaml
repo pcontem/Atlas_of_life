@@ -1,0 +1,66 @@
+name: Kanlingia
+rank: genus
+parent: raphiophoridae
+incertae_sedis: false
+placement_note: ''
+authority: Zhang 1981
+type_species: Kanlingia kalpinensis
+type_species_note: The only valid species.
+summary: A blind raphiophorid trilobite of the Late Ordovician, found in the Tumuxiuke Formation of China, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 458.2
+  last_ma: 452.8
+  early_interval: Sandbian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kanlingia kalpinensis
+  authority: Zhang 1981
+  first_ma: 458.2
+  last_ma: 452.8
+  interval: Sandbian
+  reference: original description
+formations:
+- formation: Tumuxiuke
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Sandbian
+  occurrences: 1
+  ma: [452.8, 458.2]
+  id: tumuxiuke-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: Z. Zhou, G. Yin, and Z. Zhou. 2014. Ordovician (Darriwilian-early Katian) trilobite faunas of northwestern
+    Tarim, Xinjiang, China. Memoirs of the Association of Australasian Palaeontologists 46:1-142
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kanlingia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kanlingia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

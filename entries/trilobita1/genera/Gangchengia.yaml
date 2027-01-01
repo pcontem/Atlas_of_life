@@ -1,0 +1,65 @@
+name: Gangchengia
+rank: genus
+parent: lichida
+incertae_sedis: false
+placement_note: ''
+authority: Ren et al. 2026
+type_species: Gangchengia subcylindrica
+type_species_note: The only valid species.
+summary: A lichid-like trilobite of the middle Cambrian, found in the Changhia Formation of China, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 504.5
+  last_ma: 500.5
+  early_interval: Drumian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Gangchengia subcylindrica
+  authority: Ren et al. 2026
+  first_ma: 504.5
+  last_ma: 500.5
+  interval: Drumian
+  reference: original description
+formations:
+- formation: Changhia
+  group: ''
+  members: []
+  country: China
+  regions: [Shandong]
+  interval: Drumian
+  occurrences: 1
+  ma: [500.5, 504.5]
+  id: changhia-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Ren, J. Yuan, Y. Wang, B. An, K. Chen, X. Cui, J. Gao, and N. Li. 2026. A new dameselloid trilobite from
+    the Changhia Formation (Cambrian, Drumian) in central Shandong, North China. Palaeoworld 35(2):201057
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gangchengia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gangchengia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

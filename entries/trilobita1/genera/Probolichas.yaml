@@ -1,0 +1,95 @@
+name: Probolichas
+rank: genus
+parent: lichinae
+incertae_sedis: false
+placement_note: ''
+authority: Phleger 1936
+type_species: ''
+type_species_note: ''
+summary: A lichid trilobite of the Late Ordovician, found in the United States, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 458.2
+  last_ma: 449.6
+  early_interval: Sandbian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Probolichas kristiae
+  authority: Carlucci et al. 2010
+  first_ma: 457.3
+  last_ma: 453.8
+  interval: Sandbian
+  reference: ''
+- name: Probolichas pandus
+  authority: (Evitt 1951)
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: ''
+- name: Probolichas robbinsi
+  authority: (Ulrich 1892)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Edinburg
+  group: ''
+  members: [Effna Limestone]
+  country: United States
+  regions: [Virginia]
+  interval: Sandbian
+  occurrences: 4
+  ma: [452.8, 458.2]
+  id: edinburg-united-states
+- formation: Bromide
+  group: Simpson
+  members: [Pooleville]
+  country: United States
+  regions: [Oklahoma]
+  interval: Blackriveran
+  occurrences: 3
+  ma: [449.6, 457.3]
+  id: bromide-united-states
+- formation: Lincolnshire Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Virginia]
+  interval: Blackriveran
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: lincolnshire-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Probolichas (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Probolichas
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

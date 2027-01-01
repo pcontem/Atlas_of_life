@@ -1,0 +1,74 @@
+name: Palaeoharpes
+rank: genus
+parent: harpetidae
+incertae_sedis: false
+placement_note: ''
+authority: Lu and Qian 1977
+type_species: Palaeoharpes primigenius
+type_species_note: The only valid species.
+summary: A harpetid trilobite of the late Cambrian, found in China, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 497
+  last_ma: 486.85
+  early_interval: Paibian
+  late_interval: Stage 10
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Palaeoharpes primigenius
+  authority: Lu and Qian 1974
+  first_ma: 491
+  last_ma: 486.85
+  interval: Stage 10
+  reference: original description
+formations:
+- formation: Tangcun
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Niuchehean
+  occurrences: 2
+  ma: [486.85, 491.0]
+  id: tangcun-china
+- formation: Langyashan
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Paibian
+  occurrences: 1
+  ma: [494.2, 497.0]
+  id: langyashan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: H. Qiu. 1984. Trilobites from the Upper Cambrian Tangcun Formation in Jingxian, southern Anhui. Acta Palaeontologica
+    Sinica 23(3):329-341
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeoharpes (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoharpes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
