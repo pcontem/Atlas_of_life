@@ -436,6 +436,19 @@ def addoa(vol, specs):
         print("added", g, n)
 
 
+def wiki_fits(w, attr="", epithets=()):
+    """May the harvested article be cited for the genus? Not a disambiguation page or an article about something else
+    (Diwali for Dipavali, a star for the dolphin Albireo), and not another genus of the same name (the butterfly
+    Lycaena for the hyaena): then authors and year both differ from PBDB's (`attr`) and the article names none of the
+    genus's species (`epithets`). Authors alone do not tell: the taxobox often gives those of the only species."""
+    if not w or w.get("missing") or w.get("disambiguation") or not (w.get("taxobox") or w.get("about_genus")):
+        return False
+    a, text = (w.get("taxobox") or {}).get("authority", ""), w.get("text") or ""
+    year, word = (lambda s: set(re.findall(r"\b1[789]\d\d\b|\b20\d\d\b", s))), (lambda s: {x.lower() for x in re.findall(r"[^\W\d_]{3,}", s)})
+    other = year(a) and year(attr) and not year(a) & year(attr) and not word(a) & word(attr)
+    return not (other and epithets and not any(re.search(rf"\b{re.escape(x)}\b", text) for x in epithets))
+
+
 def write(R, vol, batch, force=False, raw_vol=None):
     """raw_vol: the harvest the data come from when it differs from the volume written to (a gap harvest such as
     aves9 writes genera into the volumes that hold their clades, rule G2)."""
@@ -498,7 +511,10 @@ def write(R, vol, batch, force=False, raw_vol=None):
                 h.setdefault("first_ma", 0.0117); h.setdefault("last_ma", 0.0); h.setdefault("early_interval", "Holocene")
                 h.setdefault("age_note", "Living genus without fossil occurrences in PBDB; shown from the Holocene to the present.")
                 # no fossil record is normal for a living genus (owner, 2026-11-29): no curation note, no formation needed
-        if w and not w.get("missing") and h.get("use_wiki", True):
+        fits = wiki_fits(w, r.get("taxon_attr") or "", [x["name"].split()[-1] for x in species(R, g, None)] if r else ())
+        if w and not w.get("missing") and not fits and "use_wiki" not in h:
+            h.setdefault("notes", []).append(f"Wikipedia has no article on this genus that the harvest could find (“{w['title']}” is about something else).")
+        if w and not w.get("missing") and h.get("use_wiki", fits):
             sources.append(dict(kind="encyclopedia", text=f"Wikipedia contributors. “{w['title']}”. English Wikipedia, revision {w['revid']}.",
                                 url=f"https://en.wikipedia.org/w/index.php?title={w['title'].replace(' ', '_')}&oldid={w['revid']}"))
         keep = h.get("species")
