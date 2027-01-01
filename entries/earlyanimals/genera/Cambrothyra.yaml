@@ -1,0 +1,79 @@
+name: Cambrothyra
+rank: genus
+parent: metazoa
+incertae_sedis: true
+placement_note: The organism has not been placed in any living or extinct group on which recent studies agree.
+authority: Qian and Zhang 1983
+type_species: Cambrothyra ampulliformis
+type_species_note: The only valid species.
+summary: An early Cambrian shelly fossil of China made of tiny hollow vessels.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 538.8
+  last_ma: 516
+  early_interval: Terreneuvian
+  late_interval: Stage 3
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Cambrothyra ampulliformis
+  authority: Qian and Zhang 1983
+  first_ma: 538.8
+  last_ma: 506.5
+  interval: Terreneuvian-Series 2
+  reference: original description
+formations:
+- formation: Dengying
+  group: ''
+  members: [Mofangyan, Xihaoping]
+  country: China
+  regions: [Shaanxi, Sichuan]
+  interval: Early Cambrian
+  occurrences: 6
+  ma: [506.5, 538.8]
+  id: dengying-china
+- formation: Kuanchuanpu
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Nemakit-Daldynian
+  occurrences: 1
+  ma: [525.5, 538.8]
+  id: kuanchuanpu-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Y. Qian and S.-b. Zhang. 1983. Small shelly fossils from the Xihaoping Member of the Tongying Formation
+    in Fangxian County of Hubei Province and their stratigraphical significance. Acta Palaeontologica Sinica 22(1):82-94
+- kind: literature
+  text: 'Moore, J. L.; Porter, S. M.; Steiner, M.; Li, G. 2010. ''''Cambrothyra ampulliformis'''', an unusual Coeloscleritophoran
+    from the Lower Cambrian of Shaanxi Province, China. Journal of Paleontology 84(6): 1040–1060. doi:10.1666/09-091.1'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cambrothyra (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cambrothyra
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cambrothyra”. English Wikipedia, revision 1319443695.
+  url: https://en.wikipedia.org/w/index.php?title=Cambrothyra&oldid=1319443695
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1762,3 +1762,13 @@ Sources: the Wikipedia revisions cited in the clade entries (with Sweet and Dono
 - **Prioniodinida** and **Ozarkodinida** are nested in Prioniodontida, the "complex conodonts" (Donoghue and colleagues 2008); PBDB has Ozarkodinida beside it.
 - Families with one or few genera and no clear features (Ansellidae, Dapsilodontidae, Cornuodontidae, Serratognathidae, Vjalovognathidae, Mestognathidae...) have no clade (M6): their genera stand in the order.
 - Coleodontidae and Strachanognathidae have no agreed order: their genera stand in Euconodonta, *incertae sedis*.
+
+## 2027-01-01 — Ediacaran and Cambrian animals
+Sources: the Wikipedia revisions cited in the clade entries, with the studies they cite, and PBDB.
+- The volume hangs from several nodes (`attach_to`), because its groups are not one branch. In Metazoa: Rangeomorpha, Erniettomorpha, Arboreomorpha, Proarticulata, Trilobozoa, Cloudinidae, Chancelloriidae. **Petalonamae** is not used, because its unity is disputed.
+- The node **Cambrian lobopodians** leaves the backbone: it is a series of branches. Luolishaniidae and Hallucigeniidae hang from Panarthropoda; the other genera stand there, *incertae sedis*. *Kerygmachela*, *Pambdelurion*, *Megadictyon* and *Jianshanopodia*, nearer to the arthropods, stand in Arthropoda in the wide sense. **Dinocaridida** is not used for the same reason.
+- **Radiodonta**, **Opabiniidae**, Isoxyida and Fuxianhuiida hang from Arthropoda in the wide sense; Megacheira and Marrellomorpha from Euarthropoda; Hymenocarina from Mandibulata.
+- *Chuandianella* leaves Hymenocarina (study of 2022). *Mollisonia*, *Sanctacaris*, *Habelia*, *Utahcaris* and *Wisangocaris* stand in Chelicerata.
+- **Vetulicolia** and **Cambroernida** hang from Deuterostomia. Most studies put the first on the stem of the chordates and the second near echinoderms and hemichordates. *Yunnanozoon* stands beside them.
+- *Dinomischus*, *Daihua*, *Xianguangia* and *Siphusauctum* stand in Ctenophora, *incertae sedis*. *Nectocaris*, *Nektognathus* and *Nectocotis* stand in Bilateria: the 2025 study points to the arrow worms, a group the tree does not have yet.
+- **Halwaxiida** is not used (most analyses do not recover it): Halkieriidae, *Wiwaxia* and *Orthrozanclus* stand in Spiralia.

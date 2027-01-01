@@ -221,7 +221,8 @@ curation: {...}          # Q1
 - **T2 S (owner 2026-12-04)** A family-group clade (-idae, -inae, -oidea) holds its type genus whenever both are in the atlas:
   the name is founded on that genus (ICZN). `validate.py` warns when it finds a genus named like the stem outside the clade
   (look-alikes such as Picidae / *Pica* are warned too: ignore them). A volume may attach to a clade of another volume
-  (Testudinata hangs from Pantestudines of the Archosauromorpha volume).
+  (Testudinata hangs from Pantestudines of the Archosauromorpha volume). A volume whose groups belong to different branches gives
+  `attach_to` as a map: a node per root clade, a `default`, and the nodes in which `genera` sit directly (`scripts/attach.py`, 2027-01-01).
 
 ### 4.2b Clade entries for the tree backbone (`entries/tree/clades/<id>.yaml`)
 

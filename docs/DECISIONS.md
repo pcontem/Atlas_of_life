@@ -1223,6 +1223,10 @@ family when they are distinct in appearance or ecology (2026-12-30), then approv
 - **No bizarre, famous or ecologically interesting genus may be left out** (owner): no maximum per family, in doubt the genus goes in, and `scripts/deferred.py review` names the well-known genera and the families still without an entry.
 - Everything left out is recorded as deferred, derived from the census, so the complete version can be made later with `deferred.py complete`.
 
+## 2027-01-01 — A volume may hang from several nodes
+The first invertebrate volumes gather groups of different branches (Ediacaran fronds, radiodonts, vetulicolians; sea scorpions, arthropleurids, thylacocephalans). Hanging them all from one node would be wrong
+and a shared parent would be a false clade. `attach_to` may now be a map: a node per root clade, a `default`, and the nodes that hold genera directly (`scripts/attach.py`; build and validate).
+
 ## 2027-01-01 — Spotlight: famous genera first, no bonus for tiny groups (owner)
 With the fame data in place the two conodonts with a picture and the rabbits had the largest weights, because the damping by group size rewards groups with few pictures, while Tyrannosaurus shared
 its weight with hundreds of theropods. Now a group counts as at least 150 genera, the volumes of one kind of animal are one spotlight group (also the group filter of Explore), and the best-known
