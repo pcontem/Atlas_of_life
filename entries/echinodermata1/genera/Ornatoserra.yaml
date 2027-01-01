@@ -1,0 +1,65 @@
+name: Ornatoserra
+rank: genus
+parent: ophiocistioidea
+incertae_sedis: false
+placement_note: ''
+authority: Boczarowski 2001
+type_species: Ornatoserra ovalis
+type_species_note: The only valid species.
+summary: An ophiocistioid echinoderm of the Middle Devonian, found in the Kowala Formation of Poland, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 383.4
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ornatoserra ovalis
+  authority: Boczarowski 2001
+  first_ma: 383.4
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Kowala
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: kowala-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Boczarowski. 2001. Isolated sclerites of Devonian non−pelmatozoan echinoderms. Palaeontologia Polonica
+    59:3-220
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ornatoserra (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ornatoserra
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

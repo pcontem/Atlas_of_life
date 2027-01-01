@@ -1,0 +1,91 @@
+name: Vyscystis
+rank: genus
+parent: lepidocystidae
+incertae_sedis: false
+placement_note: ''
+authority: Fatka and Kordule 1990
+type_species: ''
+type_species_note: ''
+summary: A scale-covered early blastozoan of the early and middle Cambrian, found in the Czech Republic and China,
+  with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 521
+  last_ma: 497
+  early_interval: Series 2
+  late_interval: Miaolingian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Vyscystis spinosa
+  authority: Wang et al. 2024
+  first_ma: 521
+  last_ma: 506.5
+  interval: Series 2
+  reference: ''
+- name: Vyscystis ubaghsi
+  authority: Fatka and Kordule 1990
+  first_ma: 506.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: ''
+formations:
+- formation: Jince
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Litavka, Středočeský, Středočeský kraj]
+  interval: Middle Cambrian
+  occurrences: 5
+  ma: [497.0, 506.5]
+  id: jince-czech-republic
+- formation: Mantou
+  group: ''
+  members: []
+  country: China
+  regions: [Jiangsu]
+  interval: Series 2
+  occurrences: 2
+  ma: [506.5, 521.0]
+  id: mantou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4cbcb417-3970-4cf3-858d-fc36493a70f0/vector.svg
+  png: https://images.phylopic.org/images/4cbcb417-3970-4cf3-858d-fc36493a70f0/raster/572x1024.png
+  page: https://www.phylopic.org/images/4cbcb417-3970-4cf3-858d-fc36493a70f0
+  attribution: Martin R. Smith
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Kinzercystis durhami
+  matched: Lepidocystidae
+  genus_level: false
+sources:
+- kind: literature
+  text: E. Nardin, B. Lefebvre, O. Fatka, M. Nohejlová, L. Kašička, M. Sinágl, and M. Szabad. 2017. Evolutionary
+    implications of a new transitional blastozoan echinoderm from the middle Cambrian of the Czech Republic. Journal
+    of Paleontology 91(4):672-684
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vyscystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vyscystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

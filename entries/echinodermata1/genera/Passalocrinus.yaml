@@ -1,0 +1,155 @@
+name: Passalocrinus
+rank: genus
+parent: blastoidea
+incertae_sedis: true
+placement_note: Its family is not stated in the sources.
+authority: Peck 1936
+type_species: Passalocrinus uralicus
+type_species_note: The only valid species.
+summary: A blastoid of the Devonian and Carboniferous, found in the United States and Russia, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 432.9
+  last_ma: 330.3
+  early_interval: Wenlock
+  late_interval: Visean
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Passalocrinus uralicus
+  authority: Arendt 1981
+  first_ma: 346.7
+  last_ma: 330.3
+  interval: Visean
+  reference: original description
+formations:
+- formation: Borden
+  group: ''
+  members: [New Providence Shale]
+  country: United States
+  regions: [Tennessee]
+  interval: Chadian
+  occurrences: 2
+  ma: [339.9, 346.7]
+  id: borden-united-states
+- formation: Fern Glen
+  group: ''
+  members: []
+  country: United States
+  regions: [Missouri]
+  interval: Ivorian
+  occurrences: 2
+  ma: [346.7, 353.7]
+  id: fern-glen-united-states
+- formation: New Albany Shale
+  group: ''
+  members: [Clegg Creek]
+  country: United States
+  regions: [Indiana]
+  interval: Kinderhookian
+  occurrences: 1
+  ma: [351.9, 358.86]
+  id: new-albany-shale-united-states
+- formation: Rockford Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Kinderhookian
+  occurrences: 1
+  ma: [351.9, 358.86]
+  id: rockford-limestone-united-states
+- formation: Laurel
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: laurel-united-states
+- formation: Wayne
+  group: ''
+  members: [Waldron]
+  country: United States
+  regions: [Tennessee]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: wayne-united-states
+- formation: Bainbridge Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Missouri]
+  interval: Ludlow
+  occurrences: 1
+  ma: [422.7, 426.7]
+  id: bainbridge-limestone-united-states
+- formation: Henryhouse
+  group: ''
+  members: [Upper]
+  country: United States
+  regions: [Oklahoma]
+  interval: Ludfordian–Pridoli
+  occurrences: 1
+  ma: [419.62, 425.0]
+  id: henryhouse-united-states
+- formation: Waldron Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: waldron-shale-united-states
+- formation: Chouteau
+  group: ''
+  members: []
+  country: United States
+  regions: [Missouri]
+  interval: Kinderhookian
+  occurrences: 1
+  ma: [351.9, 358.86]
+  id: chouteau-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Chelyabinsk]
+  interval: Visean
+  occurrences: 1
+  ma: [330.3, 346.7]
+  id: unnamed-pit-844-northwest-of-murzino-lake-berezinovka-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Passalocrinus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Passalocrinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

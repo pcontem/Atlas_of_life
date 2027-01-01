@@ -1,0 +1,80 @@
+name: Bistomiacystis
+rank: genus
+parent: platycystitida
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: A paracrinoid echinoderm of the Late Ordovician, found in the United States, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 458.2
+  last_ma: 449.6
+  early_interval: Sandbian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Bistomiacystis globosa
+  authority: Sprinkle and Parsley 1982
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: ''
+- name: Bistomiacystis schrantzi
+  authority: Sumrall and Deline 2009
+  first_ma: 458.2
+  last_ma: 454
+  interval: Sandbian
+  reference: ''
+formations:
+- formation: Bromide
+  group: ''
+  members: [Mountain Lake]
+  country: United States
+  regions: [Oklahoma]
+  interval: Blackriveran
+  occurrences: 2
+  ma: [449.6, 457.3]
+  id: bromide-united-states
+- formation: Lexington Limestone
+  group: ''
+  members: [Curdsville]
+  country: United States
+  regions: [Kentucky]
+  interval: Soudleyan–Marshbrookian
+  occurrences: 1
+  ma: [454.0, 458.2]
+  id: lexington-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bistomiacystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bistomiacystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  reviews: []

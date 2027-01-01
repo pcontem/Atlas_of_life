@@ -5,16 +5,22 @@ group: ''
 country: Morocco
 regions: [Zagora]
 location:
-  lat: 30.493
-  lng: -5.799
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 30.56
+  lng: -5.824
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 486.85
-  last_ma: 477.1
+  last_ma: 471.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet.]
-lithology: [siltstone]
-pbdb_collections: ['235072']
+environment:
+- marginal marine indet.
+- basinal (siliciclastic)
+- offshore
+- coastal indet.
+- marine indet.
+- deep subtidal indet.
+lithology: [siltstone, mudstone, '"shale"']
+pbdb_collections: ['96113', '166734', '182848', '182869', '182907', '196729', '197256', '197257', '235072', '235487']
 includes: []
 summary: ''
 paleoenvironment: ''

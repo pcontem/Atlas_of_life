@@ -1,0 +1,122 @@
+name: Eocystites
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Billings 1868
+type_species: Eocystites primaevus
+type_species_note: The only valid species.
+summary: A poorly known Cambrian echinoderm, its type species based only on loose plates from New Brunswick.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 515.3
+  last_ma: 497
+  early_interval: Series 2
+  late_interval: Miaolingian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Eocystites primaevus
+  authority: Billings 1868
+  first_ma: 505.3
+  last_ma: 497
+  interval: Miaolingian
+  reference: original description
+formations:
+- formation: Parker Slate
+  group: ''
+  members: [upper]
+  country: United States
+  regions: [Vermont]
+  interval: Dyeran–Delamaran
+  occurrences: 2
+  ma: [505.3, 515.3]
+  id: parker-slate-united-states
+- formation: Murero
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: Middle Cambrian
+  occurrences: 2
+  ma: [497.0, 506.5]
+  id: murero-spain
+- formation: Chamberlain’s Brook
+  group: ''
+  members: [Fossil Brook]
+  country: Canada
+  regions: [New Brunswick]
+  interval: Topazan–Marjumian
+  occurrences: 2
+  ma: [497.0, 505.3]
+  id: chamberlains-brook-canada
+- formation: Ranken Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Ordian
+  occurrences: 1
+  ma: [508.0, 511.2]
+  id: ranken-limestone-australia
+- formation: Ferrals
+  group: ''
+  members: []
+  country: France
+  regions: [Languedoc-Roussillon]
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: ferrals-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Eocystites-primaevus-isolated-plates.png
+  url: https://upload.wikimedia.org/wikipedia/commons/3/30/Eocystites-primaevus-isolated-plates.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Eocystites-primaevus-isolated-plates.png
+  artist: Chapter "Eocrinoidea" authored by Georges Ubaghs; photography credit unknown.
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '1967'
+  caption: Fossil of Eocystites
+  width: 1064
+  height: 1128
+  review: unreviewed
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Zamora, Samuel; Gozalo, Rodolfo; Liñán, Elado 2009. Middle Cambrian gogiid echinoderms from Northeast Spain:
+    Taxonomy, palaeoecology, and palaeogeographic implications. Acta Palaeontologica Polonica 54: 253–265. doi:10.4202/app.2008.0010'
+- kind: literature
+  text: 'Zamora, Samuel; Smith, A. B. 2011. Cambrian stalked echinoderms show unexpected plasticity of arm construction.
+    Proceedings of the Royal Society B 279(1727): 293–298. doi:10.1098/rspb.2011.0777'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocystites
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eocystites”. English Wikipedia, revision 1345339383.
+  url: https://en.wikipedia.org/w/index.php?title=Eocystites&oldid=1345339383
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

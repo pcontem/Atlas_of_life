@@ -1,0 +1,64 @@
+name: Ambolostoma
+rank: genus
+parent: pentremitida
+incertae_sedis: false
+placement_note: ''
+authority: Peck 1930
+type_species: Ambolostoma baileyi
+type_species_note: The only valid species.
+summary: A blastoid of the Mississippian, found in the Brazer Formation of the United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 351.9
+  last_ma: 342.9
+  early_interval: Mississippian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ambolostoma baileyi
+  authority: Peck 1930
+  first_ma: 351.9
+  last_ma: 342.9
+  interval: Mississippian
+  reference: original description
+formations:
+- formation: Brazer
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Osagean
+  occurrences: 1
+  ma: [342.9, 351.9]
+  id: brazer-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. E. Peck. 1930. Blastoids from the Brazer limestones of Utah. Pan-American Geologist 54(2):104-108
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ambolostoma (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ambolostoma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

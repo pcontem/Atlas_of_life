@@ -1,0 +1,66 @@
+name: Parapostibulla
+rank: genus
+parent: agelacrinitidae
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall and et al 2000
+type_species: Parapostibulla graysoni
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Pennsylvanian, found in the Golf Course Formation of the United States,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 323.4
+  last_ma: 318.6
+  early_interval: Bashkirian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Parapostibulla graysoni
+  authority: Sumrall et al. 2006
+  first_ma: 323.4
+  last_ma: 318.6
+  interval: Bashkirian
+  reference: original description
+formations:
+- formation: Golf Course
+  group: Dornick Hills
+  members: [Unit 1]
+  country: United States
+  regions: [Oklahoma]
+  interval: Morrowan
+  occurrences: 1
+  ma: [318.6, 323.4]
+  id: golf-course-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: C. D. Sumrall, J. Sprinkle, and R. M. Bonem. 2006. An edrioasteroid-dominated echinoderm assemblage from
+    a lower Pennsylvanian marine conglomerate in Oklahoma. Journal of Paleontology 80(2):229-244
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parapostibulla (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parapostibulla
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

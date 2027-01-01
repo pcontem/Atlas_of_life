@@ -1,0 +1,74 @@
+name: Globoeocrinus
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Zhao et al. 2008
+type_species: Globoeocrinus globulus
+type_species_note: The only valid species.
+summary: An eocrinoid echinoderm of the middle Cambrian, found in the Kaili Formation of China, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 506.5
+  last_ma: 504.5
+  early_interval: Wuliuan
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Globoeocrinus globulus
+  authority: Zhao et al. 2008
+  first_ma: 506.5
+  last_ma: 504.5
+  interval: Wuliuan
+  reference: original description
+formations:
+- formation: Kaili
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Taijangian
+  occurrences: 2
+  ma: [504.5, 506.5]
+  id: kaili-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/vector.svg
+  png: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/raster/520x705.png
+  page: https://www.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8
+  attribution: Kai Zhou
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gogia
+  matched: Eocrinidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'Y. Zhao, R. L. Parsley, and J. Peng. 2008. Basal Middle Cambrian short-stalked eorinoids from the Kali
+    Biota: Guizhou Province, China. Journal of Paleontology 82(2):415-422'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Globoeocrinus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Globoeocrinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,119 @@
+name: Comarocystites
+rank: genus
+parent: comarocystitida
+incertae_sedis: false
+placement_note: ''
+authority: Billings 1854
+type_species: ''
+type_species_note: ''
+summary: An Ordovician paracrinoid of North America with concave plates that give its body the look of a strawberry.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: A body like a strawberry with two arms.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 458.2
+  last_ma: 449
+  early_interval: Sandbian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Comarocystites punctatus
+  authority: Billings 1854
+  first_ma: 457.3
+  last_ma: 451
+  interval: Sandbian–Late Ordovician
+  reference: ''
+- name: Comarocystites tribrachius
+  authority: Parsley and Mintz 1975
+  first_ma: 453.8
+  last_ma: 451
+  interval: Late Ordovician
+  reference: ''
+formations:
+- formation: Hull
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Turinian
+  occurrences: 4
+  ma: [453.8, 457.3]
+  id: hull-canada
+- formation: Verulam
+  group: ''
+  members: [Cystid Beds]
+  country: Canada
+  regions: [Ontario, Quebec]
+  interval: Chatfieldian
+  occurrences: 2
+  ma: [451.0, 453.8]
+  id: verulam-canada
+- formation: Benjamin Limestone
+  group: ''
+  members: [Lords Siltstone]
+  country: Australia
+  regions: [Tasmania]
+  interval: Gisbornian–Eastonian
+  occurrences: 1
+  ma: [449.0, 458.2]
+  id: benjamin-limestone-australia
+- formation: Lexington Limestone
+  group: ''
+  members: [Curdsville Limestone]
+  country: United States
+  regions: [Kentucky]
+  interval: Chatfieldian
+  occurrences: 1
+  ma: [451.0, 453.8]
+  id: lexington-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Paracrinoid smithsonian.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Paracrinoid_smithsonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Paracrinoid_smithsonian.jpg
+  artist: Jstuby at English Wikipedia
+  license: Public domain
+  license_url: ''
+  date: 19 April 2
+  caption: Fossil of Comarocystites punctatus
+  width: 620
+  height: 989
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/acf53106-5487-4c79-a443-0d378a0ac7f8/vector.svg
+  png: https://images.phylopic.org/images/acf53106-5487-4c79-a443-0d378a0ac7f8/raster/570x1024.png
+  page: https://www.phylopic.org/images/acf53106-5487-4c79-a443-0d378a0ac7f8
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Amygdalocystites radiatus
+  matched: Comarocystitida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Comarocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Comarocystites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

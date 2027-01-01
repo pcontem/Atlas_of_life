@@ -1,0 +1,84 @@
+name: Sagittacystis
+rank: genus
+parent: mitrata
+incertae_sedis: false
+placement_note: ''
+authority: Parsley et al. 2000
+type_species: Sagittacystis prima
+type_species_note: The only valid species.
+summary: A mitrate, a flat one-armed echinoderm of the Middle Ordovician, found in the Czech Republic, with one
+  species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 469.4
+  last_ma: 458.2
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Sagittacystis prima
+  authority: (Barrande 1872)
+  first_ma: 469.4
+  last_ma: 458.2
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Sarka
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Plzeňský, Prague]
+  interval: Sarka–Llanvirn
+  occurrences: 5
+  ma: [458.2, 469.4]
+  id: sarka-czech-republic
+- formation: Dobrotivá
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: dobrotiva-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Mitrata
+  genus_level: false
+sources:
+- kind: literature
+  text: S.-B. Lee, B. Lefebvre, and D. K. Choi. 2006. Tremadocian stylophoran echinoderms from the Taebaeksan Basin,
+    Korea. Journal of Paleontology 80(6):1072-1086
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sagittacystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sagittacystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,66 @@
+name: Bromidocystis
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Sprinkle 1982
+type_species: Bromidocystis bassleri
+type_species_note: The only valid species.
+summary: An eocrinoid echinoderm of the Late Ordovician, found in the Bromide Formation of the United States, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 457.3
+  last_ma: 449.6
+  early_interval: Sandbian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Bromidocystis bassleri
+  authority: Sprinkle 1982
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Sandbian–Late Ordovician
+  reference: original description
+formations:
+- formation: Bromide
+  group: Simpson
+  members: [Mountain Lake]
+  country: United States
+  regions: [Oklahoma]
+  interval: Blackriveran
+  occurrences: 5
+  ma: [449.6, 457.3]
+  id: bromide-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Sprinkle. 1982. Palaeocystitids.  In J. Sprinkle (ed.), Echinoderm faunas from the Bromide Formation
+    (Middle Ordovician) of Oklahoma 11:224-229
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bromidocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bromidocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

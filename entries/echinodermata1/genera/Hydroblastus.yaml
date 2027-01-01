@@ -1,0 +1,65 @@
+name: Hydroblastus
+rank: genus
+parent: schizoblastidae
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall et al. 2009
+type_species: Hydroblastus hendyi
+type_species_note: The only valid species.
+summary: A blastoid of the Middle Devonian, found in the Boyle Formation of the United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hydroblastus hendyi
+  authority: Sumrall et al. 2009
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Boyle
+  group: ''
+  members: [Beechwood]
+  country: United States
+  regions: [Kentucky]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: boyle-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: C. D. Sumrall, C. E. Brett, T. A. Dexter, and A. Bartholomew. 2009. An enigmatic bastozoan Echinoderm fauna
+    from central Kentucky. Journal of Paleontology 83(5):739-749
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hydroblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hydroblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

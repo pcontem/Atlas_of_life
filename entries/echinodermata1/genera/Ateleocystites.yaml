@@ -1,0 +1,162 @@
+name: Ateleocystites
+rank: genus
+parent: mitrata
+incertae_sedis: false
+placement_note: ''
+authority: Billings 1858
+type_species: ''
+type_species_note: ''
+summary: A mitrate, a flat one-armed echinoderm of the Late Ordovician, found in the United States, the United Kingdom
+  and Canada, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 457.3
+  last_ma: 443.1
+  early_interval: Sandbian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Ateleocystites huxleyi
+  authority: Billings 1858
+  first_ma: 457.3
+  last_ma: 450.2
+  interval: Sandbian–Katian
+  reference: ''
+- name: Ateleocystites lansae
+  authority: McDermott and Paul 2017
+  first_ma: 449.2
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+formations:
+- formation: Slade and Redhill Mudstone
+  group: ''
+  members: [Slade]
+  country: United Kingdom
+  regions: [Wales]
+  interval: Cautleyan–Rawtheyan
+  occurrences: 3
+  ma: [445.2, 449.2]
+  id: slade-and-redhill-mudstone-united-kingdom
+- formation: Corryville
+  group: ''
+  members: []
+  country: United States
+  regions: [Ohio]
+  interval: Maysvillian–Ashgill
+  occurrences: 1
+  ma: [443.1, 450.2]
+  id: corryville-united-states
+- formation: Decorah Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Minnesota]
+  interval: Rocklandian–Shermanian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: decorah-shale-united-states
+- formation: Spechts Ferry
+  group: ''
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa']
+  interval: Blackriveran–Rocklandian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: spechts-ferry-united-states
+- formation: Guttenberg
+  group: Galena
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa']
+  interval: Rocklandian–Kirkfieldian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: guttenberg-united-states
+- formation: Ion
+  group: Galena
+  members: [Buckhorn]
+  country: United States
+  regions: ['Illinois, Iowa']
+  interval: Kirkfieldian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: ion-united-states
+- formation: Martinsburg
+  group: ''
+  members: [Reedsville]
+  country: United States
+  regions: [Pennsylvania]
+  interval: Edenian
+  occurrences: 1
+  ma: [450.2, 451.0]
+  id: martinsburg-united-states
+- formation: Sholeshook
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Cautleyan
+  occurrences: 1
+  ma: [448.8, 449.2]
+  id: sholeshook-united-kingdom
+- formation: Verulam
+  group: ''
+  members: [Cystid Beds]
+  country: Canada
+  regions: [Ontario]
+  interval: Chatfieldian
+  occurrences: 1
+  ma: [451.0, 453.8]
+  id: verulam-canada
+- formation: Hull
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Turinian
+  occurrences: 1
+  ma: [453.8, 457.3]
+  id: hull-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Mitrocystitida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ateleocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ateleocystites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

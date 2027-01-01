@@ -1,0 +1,114 @@
+name: Sprinkleoglobus
+rank: genus
+parent: edrioasterida
+incertae_sedis: false
+placement_note: ''
+authority: Zhao et al. 2022
+type_species: ''
+type_species_note: ''
+summary: An edrioasteroid echinoderm of the early and middle Cambrian, found in the United States and China, with
+  3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 521
+  last_ma: 497
+  early_interval: Stage 3
+  late_interval: Miaolingian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Sprinkleoglobus extenuatus
+  authority: Zhao et al. 2022
+  first_ma: 521
+  last_ma: 514.5
+  interval: Stage 3
+  reference: ''
+- name: Sprinkleoglobus lloydi
+  authority: (Sprinkle 1985)
+  first_ma: 504.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: ''
+- name: Sprinkleoglobus spencensis
+  authority: (Wen et al. 2019)
+  first_ma: 509.7
+  last_ma: 504.5
+  interval: Series 2-Miaolingian–Wuliuan
+  reference: ''
+formations:
+- formation: Marjum Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Marjumian
+  occurrences: 1
+  ma: [497.0, 504.5]
+  id: marjum-limestone-united-states
+- formation: Spence Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Idaho]
+  interval: Delamaran
+  occurrences: 1
+  ma: [505.3, 509.7]
+  id: spence-shale-united-states
+- formation: Marjum
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Marjumian
+  occurrences: 1
+  ma: [497.0, 504.5]
+  id: marjum-united-states
+- formation: Yu'anshan
+  group: ''
+  members: [Maotianshan]
+  country: China
+  regions: [Yunnan]
+  interval: Stage 3
+  occurrences: 1
+  ma: [514.5, 521.0]
+  id: yu-anshan-china
+- formation: Langston
+  group: ''
+  members: [Spence Shale]
+  country: United States
+  regions: [Utah]
+  interval: Wuliuan
+  occurrences: 1
+  ma: [504.5, 506.5]
+  id: langston-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Zhao, I. A. Rahman, S. Zamora, A. Chen, and P. Cong. 2022. The first edrioasteroid echinoderm from the
+    lower Cambrian Chengjiang biota of Yunnan Province, China. Papers in Palaeontology 8(4)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sprinkleoglobus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sprinkleoglobus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

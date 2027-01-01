@@ -1,0 +1,71 @@
+name: Dibrachicystis
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: PBDB files its family in Rhombifera, which is probably not a natural group.
+authority: Zamora and Smith 2011
+type_species: Dibrachicystis purujoensis
+type_species_note: The only valid species.
+summary: A Cambrian echinoderm of Spain with two long feeding arms, each with many small branches.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: A stalked body with only two tall arms.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 504.5
+  last_ma: 499.5
+  early_interval: Miaolingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dibrachicystis purujoensis
+  authority: Zamora and Smith 2011
+  first_ma: 504.5
+  last_ma: 499.5
+  interval: Miaolingian
+  reference: original description
+formations:
+- formation: Murero
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: Menevian
+  occurrences: 1
+  ma: [499.5, 504.5]
+  id: murero-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. Zamora and A. B. Smith. 2011. Cambrian stalked echinoderms show unexpected plasticity of arm construction.
+    Proceedings of the Royal Society B 279:293-298
+- kind: literature
+  text: 'Samuel Zamora and A. B. Smith 2011. Cambrian stalked echinoderms show unexpected plasticity of arm construction.
+    Proceedings of the Royal Society B 279(1727): 293–298. doi:10.1098/rspb.2011.0777'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dibrachicystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dibrachicystis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dibrachicystis”. English Wikipedia, revision 1387080419.
+  url: https://en.wikipedia.org/w/index.php?title=Dibrachicystis&oldid=1387080419
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

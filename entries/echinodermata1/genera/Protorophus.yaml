@@ -1,0 +1,65 @@
+name: Protorophus
+rank: genus
+parent: isorophida
+incertae_sedis: false
+placement_note: ''
+authority: Zamora and Smith 2010
+type_species: Protorophus hispanicus
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the middle Cambrian, found in the Murero Formation of Spain, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 504.5
+  last_ma: 499.5
+  early_interval: Miaolingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Protorophus hispanicus
+  authority: Zamora and Smith 2010
+  first_ma: 504.5
+  last_ma: 499.5
+  interval: Miaolingian
+  reference: original description
+formations:
+- formation: Murero
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: Menevian
+  occurrences: 1
+  ma: [499.5, 504.5]
+  id: murero-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. Zamora and A. B. Smith. 2010. The oldest isorophid edrioasteroid (Echinodermata) and the evolution of
+    attachment strategies in Cambrian edrioasteroids. Acta Palaeontologica Polonica 55(3):487-494
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protorophus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protorophus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

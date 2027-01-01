@@ -3,17 +3,21 @@ name: Volkhov
 rank: formation
 group: ''
 country: Russia
-regions: [Leningrag oblast, Saint Petersburg]
+regions: [Leningrad, Leningrag oblast, Saint Petersburg]
 location:
   lat: 59.967
   lng: 32.567
-  basis: median of 61 PBDB collections that yielded the atlas genera
+  basis: median of 63 PBDB collections that yielded the atlas genera
 age:
   first_ma: 482.9
   last_ma: 469.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal, 'reef, buildup or bioherm', marine indet.]
-lithology: ['"limestone"', claystone]
+environment:
+- open shallow subtidal
+- reef, buildup or bioherm
+- marine indet.
+- lagoonal/restricted shallow subtidal
+lithology: ['"limestone"', claystone, lime mudstone]
 pbdb_collections:
 - '61779'
 - '61780'
@@ -37,6 +41,8 @@ pbdb_collections:
 - '61801'
 - '61802'
 - '61803'
+- '66935'
+- '91166'
 - '157085'
 - '157086'
 - '157102'
@@ -77,6 +83,7 @@ pbdb_collections:
 - '235818'
 - '279093'
 includes:
+- PBDB collection “Izvoz Quarry, Volkhov area” has no formation but is a locality of the Volkhov.
 - PBDB collection “Wolchow near Iswos (Izvoz along Volkhov River; Zone B2; planilimbata limestone)” has no formation
   but is a locality of the Volkhov.
 summary: ''

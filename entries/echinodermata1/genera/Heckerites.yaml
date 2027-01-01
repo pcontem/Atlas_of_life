@@ -1,0 +1,83 @@
+name: Heckerites
+rank: genus
+parent: paracrinoidea
+incertae_sedis: true
+placement_note: Placed with doubt in Comarocystitida.
+authority: Rozhnov 1987
+type_species: Heckerites multistellatus
+type_species_note: The only valid species.
+summary: A paracrinoid echinoderm of the Late Ordovician, found in Estonia, Russia and Norway, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 458
+  last_ma: 445.2
+  early_interval: Sandbian
+  late_interval: Katian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Heckerites multistellatus
+  authority: Rozhnov 2012
+  first_ma: 458
+  last_ma: 445.2
+  interval: Sandbian–Katian
+  reference: original description
+formations:
+- formation: Vasalemma
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Harju]
+  interval: Keila
+  occurrences: 1
+  ma: [452.8, 453.9]
+  id: vasalemma-estonia
+- formation: Gryazno
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Idavere
+  occurrences: 1
+  ma: [452.8, 458.0]
+  id: gryazno-russia
+- formation: Husbergøya
+  group: ''
+  members: []
+  country: Norway
+  regions: [Oslo Asker]
+  interval: Pirgu
+  occurrences: 1
+  ma: [445.2, 449.5]
+  id: husbergya-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. V. Rozhnov. 2012. Reinterpretation of Baltic Ordovician Heckerites multistellatus, Rozhnov, 1987 as a
+    possible paracrinoid based on new material. Zoosymposia 7:306-316
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heckerites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heckerites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

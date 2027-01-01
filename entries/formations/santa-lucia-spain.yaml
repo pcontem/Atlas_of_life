@@ -1,20 +1,23 @@
 id: santa-lucia-spain
 name: Santa Lucia
 rank: formation
-group: ''
+group: La Vid
 country: Spain
 regions: [Leon]
 location:
-  lat: 42.887
-  lng: 2.086
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 42.868
+  lng: -5.438
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 399.5
   last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal]
-lithology: [wackestone]
-pbdb_collections: ['26136']
+environment:
+- open shallow subtidal
+- intrashelf/intraplatform reef
+- shallow subtidal indet.
+lithology: ['"limestone"', wackestone]
+pbdb_collections: ['26136', '144738', '238331', '238337']
 includes: []
 summary: ''
 paleoenvironment: ''

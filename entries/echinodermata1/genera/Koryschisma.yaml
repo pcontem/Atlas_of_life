@@ -1,0 +1,104 @@
+name: Koryschisma
+rank: genus
+parent: phaenoschismatidae
+incertae_sedis: false
+placement_note: ''
+authority: Sprinkle and Gutschick 1990
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the Mississippian, found in the United States and Algeria, with 3 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 358.86
+  last_ma: 323.6
+  early_interval: Tournaisian
+  late_interval: Serpukhovian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Koryschisma elegans
+  authority: Sprinkle and Gutschick 1990
+  first_ma: 358.86
+  last_ma: 351.9
+  interval: Tournaisian
+  reference: ''
+- name: Koryschisma parvum
+  authority: (Macurda 1983)
+  first_ma: 351.9
+  last_ma: 342.9
+  interval: Mississippian
+  reference: ''
+- name: Koryschisma saharae
+  authority: (Briemer and Macurda 1972)
+  first_ma: 346.7
+  last_ma: 323.6
+  interval: Visean–Serpukhovian
+  reference: ''
+formations:
+- formation: Lake Valley
+  group: ''
+  members: [Nunn]
+  country: United States
+  regions: [New Mexico]
+  interval: Osagean
+  occurrences: 2
+  ma: [342.9, 351.9]
+  id: lake-valley-united-states
+- formation: Lodgepole
+  group: Madison
+  members: [Paine]
+  country: United States
+  regions: [Montana]
+  interval: Kinderhookian
+  occurrences: 1
+  ma: [351.9, 358.86]
+  id: lodgepole-united-states
+- formation: Akacha-Mazzer
+  group: ''
+  members: []
+  country: Algeria
+  regions: [Bechar]
+  interval: Visean
+  occurrences: 1
+  ma: [330.3, 346.7]
+  id: akacha-mazzer-algeria
+- formation: Djenien
+  group: ''
+  members: [Mouizeb el Atchane]
+  country: Algeria
+  regions: [Bechar]
+  interval: Arnsbergian
+  occurrences: 1
+  ma: [323.6, 326.9]
+  id: djenien-algeria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Koryschisma (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Koryschisma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

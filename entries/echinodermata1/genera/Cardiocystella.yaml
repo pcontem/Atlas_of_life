@@ -1,0 +1,78 @@
+name: Cardiocystella
+rank: genus
+parent: cothurnocystidae
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall et al. 2009
+type_species: Cardiocystella prolixora
+type_species_note: The only valid species.
+summary: A cornute, a flat one-armed echinoderm of the late Cambrian, found in the Whipple Cave Formation of the
+  United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 493.5
+  last_ma: 488.9
+  early_interval: Furongian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cardiocystella prolixora
+  authority: Sumrall et al. 2009
+  first_ma: 493.5
+  last_ma: 488.9
+  interval: Furongian
+  reference: original description
+formations:
+- formation: Whipple Cave
+  group: ''
+  members: [Upper]
+  country: United States
+  regions: [Nevada]
+  interval: Sunwaptan
+  occurrences: 1
+  ma: [488.9, 493.5]
+  id: whipple-cave-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Cothurnocystidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. D. Sumrall, J. Sprinkle, S. Pruss, and S. Finnegan. 2009. Cardiocystella, a new cornute stylophoran from
+    the Upper Cambrian Whipple Cave Formation, eastern Nevada, USA. Journal of Paleontology 83(2):307-312
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cardiocystella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cardiocystella
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cardiocystella”. English Wikipedia, revision 1220248788.
+  url: https://en.wikipedia.org/w/index.php?title=Cardiocystella&oldid=1220248788
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

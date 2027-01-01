@@ -1,0 +1,83 @@
+name: Ponticulocarpus
+rank: genus
+parent: cothurnocystidae
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall and Sprinkle 1999
+type_species: Ponticulocarpus robisoni
+type_species_note: The only valid species.
+summary: A Cambrian stylophoran from the Spence Shale, probably the oldest known cornute.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: Flat, lopsided body with one arm.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 509.7
+  last_ma: 497
+  early_interval: Series 2-Miaolingian
+  late_interval: Miaolingian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Ponticulocarpus robisoni
+  authority: Sumrall and Sprinkle 1999
+  first_ma: 509.7
+  last_ma: 497
+  interval: Series 2-Miaolingian–Miaolingian
+  reference: original description
+formations:
+- formation: Langston
+  group: ''
+  members: [Spence Shale]
+  country: United States
+  regions: [Utah]
+  interval: Delamaran–Middle Cambrian
+  occurrences: 2
+  ma: [497.0, 509.7]
+  id: langston-united-states
+- formation: Mayaktakh
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sakha]
+  interval: Amgan–Mayan
+  occurrences: 1
+  ma: [499.5, 508.2]
+  id: mayaktakh-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6b2ec271-20d0-4859-a045-33e44d8c4a74/vector.svg
+  png: https://images.phylopic.org/images/6b2ec271-20d0-4859-a045-33e44d8c4a74/raster/586x1536.png
+  page: https://www.phylopic.org/images/6b2ec271-20d0-4859-a045-33e44d8c4a74
+  attribution: Martin R. Smith
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Ponticulocarpus robisoni
+  matched: Ponticulocarpus
+  genus_level: true
+sources:
+- kind: original
+  text: C. D. Sumrall and J. Sprinkle. 1999. Ponticulocarpus, a new cornute-grade stylophoran from the Middle Cambrian
+    Spence Shale of Utah. Journal of Paleontology 73(5):886-891
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ponticulocarpus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ponticulocarpus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

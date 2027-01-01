@@ -1,0 +1,75 @@
+name: Llanocystis
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Zamora et al. 2015
+type_species: Llanocystis wilbernsensis
+type_species_note: The only valid species.
+summary: An eocrinoid echinoderm of the late Cambrian, found in the Wilberns Formation of the United States, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 493.5
+  last_ma: 488.9
+  early_interval: Furongian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Llanocystis wilbernsensis
+  authority: Zamora et al. 2015
+  first_ma: 493.5
+  last_ma: 488.9
+  interval: Furongian
+  reference: original description
+formations:
+- formation: Wilberns
+  group: ''
+  members: [Point Peak Shale]
+  country: United States
+  regions: [Texas]
+  interval: Sunwaptan
+  occurrences: 1
+  ma: [488.9, 493.5]
+  id: wilberns-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/vector.svg
+  png: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/raster/520x705.png
+  page: https://www.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8
+  attribution: Kai Zhou
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gogia
+  matched: Eocrinoidea
+  genus_level: false
+sources:
+- kind: original
+  text: "S. Zamora, C. D. Sumrall, and J. Sprinkle. 2015. New long-stemmed eocrinoid from the Furongian Point Peak\
+    \ Shale Member\r\nof the Wilberns Formation, central Texas. Journal of Paleontology 89(1):187-193"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Llanocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Llanocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

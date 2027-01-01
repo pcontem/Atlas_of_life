@@ -1,0 +1,80 @@
+name: Tanaoblastus
+rank: genus
+parent: granatocrinidae
+incertae_sedis: false
+placement_note: ''
+authority: Fay 1961
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the Mississippian, found in the United States, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 358.86
+  last_ma: 342.9
+  early_interval: Tournaisian
+  late_interval: Mississippian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Tanaoblastus haynesi
+  authority: (Clark 1917)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Tanaoblastus roemeri
+  authority: (Shumard 1855)
+  first_ma: 358.86
+  last_ma: 346.7
+  interval: Tournaisian
+  reference: ''
+formations:
+- formation: Chapin
+  group: ''
+  members: []
+  country: United States
+  regions: [Iowa]
+  interval: Tournaisian
+  occurrences: 1
+  ma: [346.7, 358.86]
+  id: chapin-united-states
+- formation: Lake Valley
+  group: ''
+  members: [Nunn]
+  country: United States
+  regions: [New Mexico]
+  interval: Osagean
+  occurrences: 1
+  ma: [342.9, 351.9]
+  id: lake-valley-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. O. Fay. 1961. Echinodermata. Article 3. Blastoid Studies. The University of Kansas Paleontological Contributions
+    3:1-147
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tanaoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tanaoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

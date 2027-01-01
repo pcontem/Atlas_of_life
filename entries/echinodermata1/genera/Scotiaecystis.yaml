@@ -1,0 +1,84 @@
+name: Scotiaecystis
+rank: genus
+parent: cothurnocystidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Scotiaecystis guilloui
+type_species_note: The only valid species.
+summary: A stylophoran best known from the Late Ordovician of Scotland, related to Cothurnocystis, with a long series
+  of slits on one side.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: A flat, one-armed body with a row of slits along one side.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 490.2
+  last_ma: 471.3
+  early_interval: Stage 10
+  late_interval: Floian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Scotiaecystis guilloui
+  authority: Lefebvre and Vizcaino 1999
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Whipple Cave
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Trempealeauan
+  occurrences: 1
+  ma: [486.85, 490.2]
+  id: whipple-cave-united-states
+- formation: Saint-Chinian
+  group: ''
+  members: [F]
+  country: France
+  regions: [Montagne Noire]
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: saint-chinian-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Cothurnocystidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Scotiaecystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scotiaecystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,80 @@
+name: Globulocystites
+rank: genus
+parent: platycystitida
+incertae_sedis: false
+placement_note: ''
+authority: Frest et al. 1979
+type_species: ''
+type_species_note: ''
+summary: A paracrinoid echinoderm of the Middle and Late Ordovician, found in the United States, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 471.3
+  last_ma: 449.6
+  early_interval: Middle Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Globulocystites infundus
+  authority: (Frest 1977)
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: ''
+- name: Globulocystites rotundatus
+  authority: Frest et al. 1979
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: ''
+formations:
+- formation: Benbolt
+  group: ''
+  members: []
+  country: United States
+  regions: [Kentucky, Virginia]
+  interval: Middle Ordovician–Ashbyan
+  occurrences: 3
+  ma: [449.6, 471.3]
+  id: benbolt-united-states
+- formation: Bromide
+  group: ''
+  members: [Mountain Lake]
+  country: United States
+  regions: [Oklahoma]
+  interval: Blackriveran
+  occurrences: 2
+  ma: [449.6, 457.3]
+  id: bromide-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: T. J. Frest, H. L. Strimple, and C. C. Coney. 1979. Paracrinoids (Platycystitidae) from the Benbolt Formation
+    (Blackriverian) of Virginia. Journal of Paleontology 53(2):380-398
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Globulocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Globulocystites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

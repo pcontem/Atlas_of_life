@@ -6,15 +6,21 @@ country: Canada
 regions: [Quebec]
 location:
   lat: 50.211
-  lng: -63.715
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lng: -63.674
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 471.3
   last_ma: 457.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., lagoonal/restricted shallow subtidal]
-lithology: [not reported, grainstone, wackestone]
+environment:
+- carbonate indet.
+- lagoonal/restricted shallow subtidal
+- marine indet.
+- reef, buildup or bioherm
+lithology: [not reported, grainstone, wackestone, '"reef rocks"']
 pbdb_collections:
+- '422'
+- '45281'
 - '111350'
 - '111361'
 - '111363'

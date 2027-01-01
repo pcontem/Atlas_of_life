@@ -1,0 +1,76 @@
+name: Bohemiacinctus
+rank: genus
+parent: cincta
+incertae_sedis: false
+placement_note: ''
+authority: Zamora et al. 2023
+type_species: Bohemiacinctus havliceki
+type_species_note: The only valid species.
+summary: A racquet-shaped echinoderm (cinctan) of the early and middle Cambrian, found in the Jince Formation of
+  the Czech Republic, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 508.2
+  last_ma: 500.5
+  early_interval: Series 2-Miaolingian
+  late_interval: Drumian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Bohemiacinctus havliceki
+  authority: (Fatka and Kordule 2001)
+  first_ma: 508.2
+  last_ma: 500.5
+  interval: Series 2-Miaolingian–Drumian
+  reference: original description
+formations:
+- formation: Jince
+  group: ''
+  members: [Skryje]
+  country: Czech Republic
+  regions: [Bohemia, Středočeský]
+  interval: Amgan–Drumian
+  occurrences: 4
+  ma: [500.5, 508.2]
+  id: jince-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18/vector.svg
+  png: https://images.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18/raster/664x1536.png
+  page: https://www.phylopic.org/images/a18a293b-a42e-4f6a-ac47-536c2d732a18
+  attribution: Emilien Decaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Protocinctus mansillaensis
+  matched: Sucocystidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'S. Zamora, D. F. Wright, and M. Nohejlová. 2023. Phylogenetic position of Bohemiacinctus gen. nov. (Echinodermata,
+    Cincta) from the Cambrian of Bohemia: implications for macroevolution and the role of taxon sampling in palaeobiological
+    systematics. Papers in Palaeontology 9(1):e1482'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bohemiacinctus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bohemiacinctus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

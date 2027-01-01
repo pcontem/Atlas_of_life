@@ -1,0 +1,92 @@
+name: Iowacystis
+rank: genus
+parent: soluta
+incertae_sedis: false
+placement_note: ''
+authority: Thomas and Ladd 1926
+type_species: Iowacystis sagittaria
+type_species_note: The only valid species.
+summary: A solutan echinoderm of the Late Ordovician, found in the United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 450.2
+  last_ma: 445.5
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Iowacystis sagittaria
+  authority: (Thomas and Ladd 1926)
+  first_ma: 450.2
+  last_ma: 445.5
+  interval: Katian
+  reference: original description
+formations:
+- formation: Fort Atkinson
+  group: Maquoketa
+  members: [Upper]
+  country: United States
+  regions: [Iowa]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: fort-atkinson-united-states
+- formation: Fort Atkinson Limestone
+  group: Maquoketa
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa']
+  interval: Maysvillian
+  occurrences: 1
+  ma: [449.6, 450.2]
+  id: fort-atkinson-limestone-united-states
+- formation: Brainard Shale
+  group: Maquoketa
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa']
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: brainard-shale-united-states
+- formation: Scales Shale
+  group: Maquoketa
+  members: [Elgin]
+  country: United States
+  regions: [Iowa]
+  interval: Maysvillian
+  occurrences: 1
+  ma: [449.6, 450.2]
+  id: scales-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Iowacystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Iowacystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,83 @@
+name: Cymbionites
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Whitehouse 1941
+type_species: Cymbionites craticula
+type_species_note: The only valid species.
+summary: A Cambrian fossil of Australia known only as thick, bowl-shaped bases built of a few heavy plates.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: Known only as solid stone bowls.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 511.2
+  last_ma: 504.5
+  early_interval: Stage 4
+  late_interval: Series 2-Miaolingian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cymbionites craticula
+  authority: Whitehouse 1941
+  first_ma: 508
+  last_ma: 504.5
+  interval: Series 2-Miaolingian
+  reference: original description
+formations:
+- formation: Ranken Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Ordian
+  occurrences: 1
+  ma: [508.0, 511.2]
+  id: ranken-limestone-australia
+- formation: Thorntonia Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Templetonian
+  occurrences: 1
+  ma: [504.5, 508.0]
+  id: thorntonia-limestone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/vector.svg
+  png: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/raster/520x705.png
+  page: https://www.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8
+  attribution: Kai Zhou
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gogia
+  matched: Eocrinoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'F. W. Whitehouse. 1941.  The Cambrian Faunas of north- eastern Australia. Part 4: Early Cambrian echinoderms
+    similar to the larval stages of recent forms. Memoirs of the Queensland Museum 12:1-28'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cymbionites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cymbionites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

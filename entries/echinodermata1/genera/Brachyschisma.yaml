@@ -1,0 +1,89 @@
+name: Brachyschisma
+rank: genus
+parent: fissiculata
+incertae_sedis: false
+placement_note: ''
+authority: Reimann 1945
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the Early and Middle Devonian, found in the United States and South Africa, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 410.62
+  last_ma: 387.95
+  early_interval: Emsian
+  late_interval: Eifelian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Brachyschisma corrugatum
+  authority: (Reimann 1935)
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+- name: Brachyschisma oostheizeni
+  authority: Breimer and Macurda 1972
+  first_ma: 410.62
+  last_ma: 387.95
+  interval: Emsian–Early Devonian-Middle Devonian
+  reference: ''
+formations:
+- formation: Onondaga
+  group: ''
+  members: [Edgecliff]
+  country: United States
+  regions: [New York]
+  interval: Eifelian
+  occurrences: 3
+  ma: [387.95, 393.47]
+  id: onondaga-united-states
+- formation: Gydo
+  group: Bokkeveld
+  members: []
+  country: South Africa
+  regions: []
+  interval: Emsian
+  occurrences: 2
+  ma: [393.47, 410.62]
+  id: gydo-south-africa
+- formation: Unnamed unit
+  group: Bokkeveld
+  members: []
+  country: South Africa
+  regions: []
+  interval: Emsian–Eifelian
+  occurrences: 1
+  ma: [387.95, 410.62]
+  id: bokkeveld-beds-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brachyschisma (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brachyschisma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

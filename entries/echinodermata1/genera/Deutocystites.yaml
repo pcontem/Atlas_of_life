@@ -1,0 +1,75 @@
+name: Deutocystites
+rank: genus
+parent: echinosphaeritidae
+incertae_sedis: false
+placement_note: ''
+authority: Barrande 1887
+type_species: Deutocystites modestus
+type_species_note: The only valid species.
+summary: A round caryocystitid echinoderm of the Middle and Late Ordovician, found in Morocco and the Czech Republic,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 459.7
+  last_ma: 450.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Berounian
+  pbdb_occurrences: 2
+  note: One PBDB occurrence dated to the Holocene (a wrong or reworked record) is left out.
+species:
+- name: Deutocystites modestus
+  authority: Barrande 1887
+  first_ma: 459.7
+  last_ma: 450.1
+  interval: Middle Ordovician-Late Ordovician
+  reference: original description
+formations:
+- formation: Lower Ktaoua
+  group: Ktaoua
+  members: [d'Agadir-Tissint]
+  country: Morocco
+  regions: []
+  interval: Berounian
+  occurrences: 1
+  ma: [450.1, 459.7]
+  id: lower-ktaoua-morocco
+- formation: Vinice
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Vinice
+  occurrences: 1
+  ma: [457.3, 459.3]
+  id: vinice-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. Chauvel. 1977. Note complémentaire sur les Cystoides Rhombiféres (Echinodermes) de l'Ordovicien marocain.
+    Notes du Service géologique du Maroc 38(268):115-139
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Deutocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Deutocystites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

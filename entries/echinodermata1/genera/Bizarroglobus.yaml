@@ -1,0 +1,66 @@
+name: Bizarroglobus
+rank: genus
+parent: isorophida
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall and Sprinkle 2015
+type_species: Bizarroglobus medusae
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Middle Ordovician, found in the Kanosh Shale of the United States, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 471.3
+  last_ma: 469.4
+  early_interval: Dapingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bizarroglobus medusae
+  authority: Sumrall and Sprinkle 2015
+  first_ma: 471.3
+  last_ma: 469.4
+  interval: Dapingian
+  reference: original description
+formations:
+- formation: Kanosh Shale
+  group: ''
+  members: [Zone J]
+  country: United States
+  regions: [Utah]
+  interval: Dapingian
+  occurrences: 1
+  ma: [469.4, 471.3]
+  id: kanosh-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: C. D. Sumrall and J. Sprinkle. 2015. Unusual ambulacral branching pattern in a new Ordovician giant edrioasteroid,
+    Bizarroglobus. Journal of Paleontology 89(2):353-359
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bizarroglobus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bizarroglobus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

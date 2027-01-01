@@ -3,18 +3,36 @@ name: Junkerberg
 rank: formation
 group: ''
 country: Germany
-regions: [Eifel, Rhineland-Palatinate]
+regions: [Eifel, Rheinland-Pfalz, Rhineland-Palatinate]
 location:
-  lat: 50.25
-  lng: 6.667
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 50.233
+  lng: 6.533
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 393.47
   last_ma: 387.95
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., marine indet.]
-lithology: ['"limestone"', marl]
-pbdb_collections: ['188768', '222843', '235185', '235186', '235187', '282199']
+environment:
+- shallow subtidal indet.
+- perireef or subreef
+- carbonate indet.
+- marine indet.
+- offshore indet.
+lithology: ['"limestone"', wackestone, marl]
+pbdb_collections:
+- '154336'
+- '154337'
+- '154338'
+- '188768'
+- '222843'
+- '235185'
+- '235186'
+- '235187'
+- '236308'
+- '238318'
+- '238319'
+- '238320'
+- '282199'
 includes: []
 summary: ''
 paleoenvironment: ''

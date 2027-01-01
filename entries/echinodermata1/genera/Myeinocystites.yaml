@@ -1,0 +1,116 @@
+name: Myeinocystites
+rank: genus
+parent: soluta
+incertae_sedis: false
+placement_note: ''
+authority: Strimple 1953
+type_species: ''
+type_species_note: ''
+summary: A solutan echinoderm of the Late Ordovician, found in the United States, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 471.3
+  last_ma: 449.6
+  early_interval: Middle Ordovician
+  late_interval: Katian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Myeinocystites crossmani
+  authority: Kolata et al. 1977
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician–Katian
+  reference: ''
+- name: Myeinocystites natus
+  authority: Strimple 1953
+  first_ma: 471.3
+  last_ma: 449.6
+  interval: Middle Ordovician–Late Ordovician
+  reference: ''
+formations:
+- formation: Dunleith
+  group: Galena
+  members: [Eagle Point, Fairplay, Wall, Wyota]
+  country: United States
+  regions: [Illinois, 'Illinois, Iowa']
+  interval: Shermanian
+  occurrences: 4
+  ma: [449.6, 457.3]
+  id: dunleith-united-states
+- formation: Bromide
+  group: Simpson
+  members: [Pooleville]
+  country: United States
+  regions: [Oklahoma]
+  interval: Middle Ordovician–Blackriveran
+  occurrences: 4
+  ma: [449.6, 471.3]
+  id: bromide-united-states
+- formation: Cummingsville
+  group: ''
+  members: []
+  country: United States
+  regions: [Minnesota]
+  interval: Shermanian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: cummingsville-united-states
+- formation: Prosser Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Minnesota]
+  interval: Shermanian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: prosser-limestone-united-states
+- formation: Stewartville
+  group: ''
+  members: []
+  country: United States
+  regions: [Minnesota]
+  interval: Edenian
+  occurrences: 1
+  ma: [450.2, 451.0]
+  id: stewartville-united-states
+- formation: Scales Shale
+  group: Maquoketa
+  members: [Elgin]
+  country: United States
+  regions: [Iowa]
+  interval: Maysvillian
+  occurrences: 1
+  ma: [449.6, 450.2]
+  id: scales-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Myeinocystites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Myeinocystites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

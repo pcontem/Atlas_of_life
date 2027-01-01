@@ -1,0 +1,100 @@
+name: Cheirocystella
+rank: genus
+parent: cheirocrinidae
+incertae_sedis: false
+placement_note: ''
+authority: Paul 1972
+type_species: ''
+type_species_note: ''
+summary: A stalked echinoderm of the glyptocystitid group of the Ordovician, found in Thailand, the United States
+  and 2 other countries, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 483.4
+  last_ma: 448.8
+  early_interval: Tremadocian
+  late_interval: Katian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Cheirocystella antiqua
+  authority: Paul 1972
+  first_ma: 483.4
+  last_ma: 481.7
+  interval: Tremadocian
+  reference: ''
+- name: Cheirocystella languedociunus
+  authority: (Thoral 1935)
+  first_ma: 477.1
+  last_ma: 471.3
+  interval: Floian
+  reference: ''
+formations:
+- formation: Bo Ngam
+  group: Song Tho
+  members: []
+  country: Thailand
+  regions: []
+  interval: Middle Ordovician
+  occurrences: 1
+  ma: [458.2, 471.3]
+  id: bo-ngam-thailand
+- formation: Fillmore
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Stairsian
+  occurrences: 1
+  ma: [481.7, 483.4]
+  id: fillmore-united-states
+- formation: Cape Calhoun
+  group: ''
+  members: []
+  country: Greenland
+  regions: [Washington Land]
+  interval: Cautleyan
+  occurrences: 1
+  ma: [448.8, 449.2]
+  id: cape-calhoun-greenland
+- formation: Couches de la Maurerie
+  group: ''
+  members: [Layer H]
+  country: France
+  regions: [Languedoc-Roussillon]
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: couches-de-la-maurerie-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'C. R. C. Paul. 1972. Cheirocystella antiqua gen. et. sp. nov. from the Lower Ordovician of western Utah
+    and its bearing on the evolution of the Cheirocrinidae (Rhombifera: Glyptocystitida). Brigham Young University
+    Geology Studies 19:15-63'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cheirocystella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cheirocystella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

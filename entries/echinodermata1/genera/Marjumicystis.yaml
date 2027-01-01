@@ -1,0 +1,83 @@
+name: Marjumicystis
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Ubaghs and Robison 1988
+type_species: Marjumicystis mettae
+type_species_note: The only valid species.
+summary: An eocrinoid echinoderm of the middle Cambrian, found in the United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 504.5
+  last_ma: 497
+  early_interval: Miaolingian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Marjumicystis mettae
+  authority: Ubaghs and Robison 1988
+  first_ma: 504.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: original description
+formations:
+- formation: Marjum Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Marjumian
+  occurrences: 1
+  ma: [497.0, 504.5]
+  id: marjum-limestone-united-states
+- formation: Marjum
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Marjumian
+  occurrences: 1
+  ma: [497.0, 504.5]
+  id: marjum-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/vector.svg
+  png: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/raster/520x705.png
+  page: https://www.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8
+  attribution: Kai Zhou
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gogia
+  matched: Eocrinoidea
+  genus_level: false
+sources:
+- kind: original
+  text: G. Ubaghs and R. A. Robison. 1988. Homalozoan echinoderms of the Wheeler Formation (Middle Cambrian) of
+    western Utah. University of Kansas Paleontological Contributions, Paper 120:1-17
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Marjumicystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Marjumicystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

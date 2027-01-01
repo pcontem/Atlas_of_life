@@ -1,0 +1,74 @@
+name: Nicholsodiscus
+rank: genus
+parent: cyclocystoidea
+incertae_sedis: false
+placement_note: ''
+authority: Glass et al. 2003
+type_species: Nicholsodiscus anticostiensis
+type_species_note: The only valid species.
+summary: A ring-shaped cyclocystoid echinoderm of the Late Ordovician, found in Canada, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 452.8
+  last_ma: 445.2
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Nicholsodiscus anticostiensis
+  authority: Glass et al. 2003
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: original description
+formations:
+- formation: Vaureal
+  group: ''
+  members: [Mill Bay]
+  country: Canada
+  regions: [Quebec]
+  interval: Rawtheyan
+  occurrences: 1
+  ma: [445.2, 448.8]
+  id: vaureal-canada
+- formation: Verulam
+  group: ''
+  members: []
+  country: Canada
+  regions: [Ontario]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: verulam-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Glass, W. I. Ausich, and P. Copper. 2003. New cyclocystoid (phylum echinodermata) from Anticosti Island,
+    Quebec, and its bearing on cyclocystoid life modes. Journal of Paleontology 77(5):949-957
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nicholsodiscus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nicholsodiscus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

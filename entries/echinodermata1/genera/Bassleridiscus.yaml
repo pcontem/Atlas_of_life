@@ -1,0 +1,66 @@
+name: Bassleridiscus
+rank: genus
+parent: hemicystitidae
+incertae_sedis: false
+placement_note: ''
+authority: Fisher 1951
+type_species: Bassleridiscus mohawkensis
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Late Ordovician, found in the Amsterdam Formation of the United States,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 457.3
+  last_ma: 449.6
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bassleridiscus mohawkensis
+  authority: Fisher 1951
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Amsterdam
+  group: Black River
+  members: [Larrabee]
+  country: United States
+  regions: [New York]
+  interval: Blackriveran
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: amsterdam-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: D. W. Fisher. 1951. A New Edrioasteroid from the Middle Ordovician of New York. Journal of Paleontology
+    25(5):691-693
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bassleridiscus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bassleridiscus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

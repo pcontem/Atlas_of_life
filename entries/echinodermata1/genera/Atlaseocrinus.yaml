@@ -1,0 +1,89 @@
+name: Atlaseocrinus
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Dupichaud et al. 2026
+type_species: ''
+type_species_note: ''
+summary: An eocrinoid echinoderm of the early Cambrian, found in Spain and Morocco, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 521
+  last_ma: 508.2
+  early_interval: Stage 3
+  late_interval: Stage 4
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Atlaseocrinus issafenensis
+  authority: Dupichaud et al. 2026
+  first_ma: 521
+  last_ma: 514.5
+  interval: Stage 3
+  reference: ''
+- name: Atlaseocrinus mesonesensis
+  authority: (Clausen 2004)
+  first_ma: 512.1
+  last_ma: 508.2
+  interval: Stage 4
+  reference: ''
+formations:
+- formation: Valdemiedes
+  group: ''
+  members: []
+  country: Spain
+  regions: []
+  interval: Toyonian
+  occurrences: 2
+  ma: [508.2, 512.1]
+  id: valdemiedes-spain
+- formation: Issafen
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Stage 3
+  occurrences: 2
+  ma: [514.5, 521.0]
+  id: issafen-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/vector.svg
+  png: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/raster/520x705.png
+  page: https://www.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8
+  attribution: Kai Zhou
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gogia
+  matched: Gogiida
+  genus_level: false
+sources:
+- kind: original
+  text: C. Dupichaud, E. Nardin, J. J. Álvaro, B. Lefebvre, M. Nohejlová, and S. Zamora. 2026. Paleobiogeographic
+    implications of the earliest echinoderms from western Gondwana. Journal of Paleontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Atlaseocrinus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Atlaseocrinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

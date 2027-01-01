@@ -1,0 +1,92 @@
+name: Neoschisma
+rank: genus
+parent: fissiculata
+incertae_sedis: false
+placement_note: ''
+authority: Wanner 1924
+type_species: ''
+type_species_note: ''
+summary: A blastoid of the Early Permian, found in Australia, with 4 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 293.52
+  last_ma: 274.4
+  early_interval: Sakmarian
+  late_interval: Kungurian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Neoschisma cornutum
+  authority: McKellar 1969
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Neoschisma extensum
+  authority: Webster and Jell 1992
+  first_ma: 293.52
+  last_ma: 290.1
+  interval: Sakmarian
+  reference: ''
+- name: Neoschisma timorense
+  authority: Wanner 1940
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Neoschisma verrucosum
+  authority: Wanner 1924
+  first_ma: 293.52
+  last_ma: 290.1
+  interval: Sakmarian
+  reference: ''
+formations:
+- formation: Callytharra
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Sakmarian
+  occurrences: 7
+  ma: [290.1, 293.52]
+  id: callytharra-australia
+- formation: Berserker
+  group: ''
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: berserker-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neoschisma (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neoschisma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

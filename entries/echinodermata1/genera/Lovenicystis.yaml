@@ -1,0 +1,75 @@
+name: Lovenicystis
+rank: genus
+parent: callocystitidae
+incertae_sedis: false
+placement_note: ''
+authority: Regnéll 1945
+type_species: Lovenicystis angelini
+type_species_note: The only valid species.
+summary: A stalked echinoderm of the glyptocystitid group of the late Silurian, found in Ukraine and Sweden, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 426.7
+  last_ma: 422.7
+  early_interval: Ludlow
+  late_interval: Ludfordian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lovenicystis angelini
+  authority: (Jaekel 1899)
+  first_ma: 426.7
+  last_ma: 422.7
+  interval: Ludlow–Ludfordian
+  reference: original description
+formations:
+- formation: Isakov Beds
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Ludfordian
+  occurrences: 1
+  ma: [422.7, 425.0]
+  id: isakov-beds-ukraine
+- formation: Eke
+  group: Eke
+  members: []
+  country: Sweden
+  regions: []
+  interval: Ludlow
+  occurrences: 1
+  ma: [422.7, 426.7]
+  id: eke-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Regnéll. 1945. Non-Crinoid Pelmatozoa from the Paleozoic of Sweden. Meddelanden från Lunds Geologisk-Mineralogiska
+    Institution 108:1-255
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lovenicystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lovenicystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1233,3 +1233,10 @@ and a shared parent would be a false clade. `attach_to` may now be a map: a node
 With the fame data in place the two conodonts with a picture and the rabbits had the largest weights, because the damping by group size rewards groups with few pictures, while Tyrannosaurus shared
 its weight with hundreds of theropods. Now a group counts as at least 150 genera, the volumes of one kind of animal are one spotlight group (also the group filter of Explore), and the best-known
 genera (about the top 3 %) get up to seven times the weight. The dodo entry gets a life restoration (Julian P. Hume, CC BY 4.0), without which it could not be shown.
+
+## 2027-01-01 — Extinct echinoderms, Trilobites I and graptolites
+The owner asked for the next three volumes; they are numbers 3 to 5 of the invertebrate plan (docs/NEXT.md). The branches are stacked in the order trilobita1, graptolithina, echinodermata1 to avoid conflicts in the generated files: merge in that order.
+- **Census of extinct classes**: PBDB files many groups outside the class that carries their name (Cincta beside Homostelea, Soluta beside Homoiostelea, Sphaeronitida beside Diploporita), so a census with the class names alone finds too few genera. Ask for the children of the parent node as well. The echinoderms grew from 389 to 603 genera.
+- **Names shared with plants, fungi and microbes** are valid for the animal; the articles, pictures and silhouettes of the namesakes are taken out by hand (`use_wiki: false`, `no_silhouette`).
+- **Paraphyletic families of graptolites** (Anisograptidae, Normalograptidae...) keep a clade because the Treatise uses them and no published names replace them; orders known to be ancestral series (Dendroidea, Eocrinoidea) get none.
+- *Deanaspis*, left out while it was also the name of a galeaspid fish, has its entry as a trilobite.

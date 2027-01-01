@@ -1,0 +1,89 @@
+name: Aspidocarpus
+rank: genus
+parent: mitrata
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: A mitrate, a flat one-armed echinoderm of the Middle Ordovician, found in Morocco, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 461
+  last_ma: 459.7
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Aspidocarpus discoidalis
+  authority: (Cripps 1990)
+  first_ma: 461
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: ''
+- name: Aspidocarpus riadanensis
+  authority: (Chauvel 1941)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Izegguirene
+  group: ''
+  members: [Upper]
+  country: Morocco
+  regions: [Anti Atlas]
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: izegguirene-morocco
+- formation: Ouine-Inirne
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Drâa-Tafilalet]
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: ouine-inirne-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Mitrocystitida
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aspidocarpus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aspidocarpus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  reviews: []

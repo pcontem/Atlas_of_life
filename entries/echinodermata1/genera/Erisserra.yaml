@@ -1,0 +1,74 @@
+name: Erisserra
+rank: genus
+parent: ophiocistioidea
+incertae_sedis: false
+placement_note: ''
+authority: Boczarowski 2001
+type_species: Erisserra romaneki
+type_species_note: The only valid species.
+summary: An ophiocistioid echinoderm of the Middle Devonian, found in Poland, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 393.47
+  last_ma: 387.95
+  early_interval: Eifelian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Erisserra romaneki
+  authority: Boczarowski 2001
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: original description
+formations:
+- formation: Grzegorzowice
+  group: ''
+  members: []
+  country: Poland
+  regions: [Swietokrzyskie]
+  interval: Eifelian
+  occurrences: 2
+  ma: [387.95, 393.47]
+  id: grzegorzowice-poland
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: unnamed-dombroviensis-zone-trench-at-zbrza-kielce-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Boczarowski. 2001. Isolated sclerites of Devonian non−pelmatozoan echinoderms. Palaeontologia Polonica
+    59:3-220
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Erisserra (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Erisserra
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1796,3 +1796,12 @@ Sources: the Wikipedia revisions cited in the clade entries, which follow the re
 - **Graptoloidea**: Anisograptidae, Sinograptina, Dichograptina, Glossograptina and Axonophora. Anisograptidae, Normalograptidae, Neodiplograptidae and Dimorphograptidae are probably ancestral series; they are kept because the Treatise uses them, with a note in each entry.
 - **Axonophora** > Diplograptina and **Neograptina** (Normalograptidae, Retiolitoidea, Monograptoidea). Petalolithinae, an ancestral series, has no clade: its genera stand in Retiolitidae.
 - Against PBDB: *Didymograptus* in Didymograptidae; *Kinnegraptus* and *Paradelograptus* in Sigmagraptidae; Linograptinae (*Linograptus*, *Abiesgraptus*...) and Cyrtograptidae in Monograptidae; *Clinoclimacograptus* in Normalograptidae; *Paraclimacograptus* in Neodiplograptidae; *Corynoides* and *Corynites* in Glossograptidae; *Agetograptus*, *Rivagraptus* and *Pseudorthograptus* in Retiolitidae.
+
+## 2027-01-01 — Extinct echinoderms
+Sources: the Wikipedia revisions cited in the clade entries (with Zamora and colleagues 2013, Smith 2005, Nardin and colleagues 2017, Sheffield and Sumrall 2019 and Sheffield and colleagues 2022) and PBDB.
+- **Stylophora, Soluta, Cincta, Ctenocystoidea, Helicoplacoidea, Edrioasteroidea, Blastozoa, Cyclocystoidea** and **Ophiocistioidea** hang from Echinodermata. PBDB has Stylophora and Soluta inside Blastozoa; analyses disagree, so they stand one level higher. **Homalozoa** (carpoids) is obsolete and not used.
+- *Ctenoimbricata* and *Helicocystis* stand in Echinodermata, as early branches outside the classes.
+- **Eocrinoidea** is an ancestral series, **Diploporita** and **Rhombifera** are not natural groups in recent studies: no clades. Their genera stand in Lepidocystidae, Rhipidocystidae, Glyptocystitida, Hemicosmitida, Caryocystitida, Sphaeronitida and Aristocystitidae, or directly in Blastozoa, *incertae sedis*.
+- **Coronata**, **Parablastoidea**, **Paracrinoidea** and **Blastoidea** hang from Blastozoa. Fissiculata is kept; the genera of **Spiraculata** without a family stand in Blastoidea, and its families there or in Pentremitida and Cribroblastida.
+- **Mitrata** holds Anomalocystitidae; PBDB's suborders of mitrates are not used. **Cornuta** is probably an ancestral series, kept until its members are placed in smaller natural groups.
+- *Springerocystis*, *Columbocystis* and *Foerstecystis* (eocrinoids in PBDB) stand in Paracrinoidea.

@@ -1,0 +1,83 @@
+name: Thaumatoblastus
+rank: genus
+parent: phaenoschismatidae
+incertae_sedis: false
+placement_note: ''
+authority: Wanner 1924
+type_species: Thaumatoblastus longiramus
+type_species_note: The only valid species.
+summary: A strange Permian blastoid of Timor and Australia with long projecting plates.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: A sea bud with long projecting horns.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 290.1
+  last_ma: 274.4
+  early_interval: Artinskian
+  late_interval: Kungurian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Thaumatoblastus longiramus
+  authority: Wanner 1924
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: original description
+formations:
+- formation: Madeline
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Artinskian
+  occurrences: 3
+  ma: [283.3, 290.1]
+  id: madeline-australia
+- formation: Noonkanbah
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: noonkanbah-australia
+- formation: Bulgadoo
+  group: ''
+  members: []
+  country: Australia
+  regions: [Western Australia]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: bulgadoo-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Thaumatoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thaumatoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

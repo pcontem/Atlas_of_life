@@ -1,0 +1,75 @@
+name: Prokopicystis
+rank: genus
+parent: cornuta
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Prokopicystis mergli
+type_species_note: The only valid species.
+summary: A cornute, a flat one-armed echinoderm of the Middle Ordovician, found in the Dobrotiva Formation of the
+  Czech Republic, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 461
+  last_ma: 459.7
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Prokopicystis mergli
+  authority: Cripps 1989
+  first_ma: 461
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Dobrotiva
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Plzeň]
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: dobrotiva-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Cornuta
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prokopicystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prokopicystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

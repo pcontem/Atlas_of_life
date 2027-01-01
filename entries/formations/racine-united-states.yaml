@@ -3,11 +3,11 @@ name: Racine
 rank: formation
 group: Salina
 country: United States
-regions: [Illinois, Wisconsin]
+regions: [Illinois, Iowa, Wisconsin]
 location:
-  lat: 43.104
+  lat: 43.052
   lng: -87.919
-  basis: median of 35 PBDB collections that yielded the atlas genera
+  basis: median of 41 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 422.7
@@ -17,15 +17,17 @@ environment:
 - reef, buildup or bioherm
 - deep subtidal ramp
 - open shallow subtidal
-- offshore shelf
 - deep subtidal indet.
+- sand shoal
+- offshore shelf
 - peritidal
-lithology: [dolomite, lime mudstone, wackestone, packstone]
+lithology: [dolomite, wackestone, lime mudstone, packstone]
 pbdb_collections:
 - '13069'
 - '13075'
 - '13104'
 - '13107'
+- '13353'
 - '24936'
 - '24937'
 - '24938'
@@ -33,7 +35,12 @@ pbdb_collections:
 - '24942'
 - '24943'
 - '24944'
+- '26701'
+- '26703'
+- '26704'
 - '26705'
+- '26707'
+- '26716'
 - '26770'
 - '26861'
 - '76450'
@@ -58,6 +65,8 @@ pbdb_collections:
 - '180170'
 - '180171'
 includes:
+- PBDB collection “Caryocrinites cf. ornatus Comm., Waukesha and Racine Fms., Upper Midwest” has no formation but
+  is a locality of the Racine.
 - PBDB collection “Eucalyptocrinites ornatus-Carbonate Mound Comm., Racine and Wabash Formations” has no formation
   but is a locality of the Racine.
 summary: ''

@@ -1,0 +1,65 @@
+name: Montanablastus
+rank: genus
+parent: pentremitida
+incertae_sedis: false
+placement_note: ''
+authority: Sprinkle and Gutschick 1990
+type_species: Montanablastus baldyensis
+type_species_note: The only valid species.
+summary: A blastoid of the Mississippian, found in the Lodgepole Formation of the United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 358.86
+  last_ma: 351.9
+  early_interval: Tournaisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Montanablastus baldyensis
+  authority: Sprinkle and Gutschick 1990
+  first_ma: 358.86
+  last_ma: 351.9
+  interval: Tournaisian
+  reference: original description
+formations:
+- formation: Lodgepole
+  group: Madison
+  members: [Paine]
+  country: United States
+  regions: [Montana]
+  interval: Kinderhookian
+  occurrences: 1
+  ma: [351.9, 358.86]
+  id: lodgepole-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Sprinkle and R. C. Gutschick. 1990. Early Mississippian blastoids from western Montana. Bulletin of the
+    Museum of Comparative Zoology, Harvard 152(3):89-166
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Montanablastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Montanablastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

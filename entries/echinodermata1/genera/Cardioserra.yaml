@@ -1,0 +1,83 @@
+name: Cardioserra
+rank: genus
+parent: ophiocistioidea
+incertae_sedis: false
+placement_note: ''
+authority: Romanek 1984
+type_species: Cardioserra minima
+type_species_note: The only valid species.
+summary: An ophiocistioid echinoderm of the Early and Middle Devonian, found in Poland, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 399.5
+  last_ma: 387.95
+  early_interval: Emsian
+  late_interval: Eifelian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Cardioserra minima
+  authority: (Romanek 1984)
+  first_ma: 399.5
+  last_ma: 387.95
+  interval: Emsian–Eifelian
+  reference: original description
+formations:
+- formation: Grzegorzowice
+  group: ''
+  members: []
+  country: Poland
+  regions: [Swietokrzyskie]
+  interval: Late Emsian–Eifelian
+  occurrences: 2
+  ma: [387.95, 399.5]
+  id: grzegorzowice-poland
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: unnamed-dombroviensis-zone-trench-at-zbrza-kielce-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/24e48b33-32f9-462a-a8a1-2af75aea9bfc/vector.svg
+  png: https://images.phylopic.org/images/24e48b33-32f9-462a-a8a1-2af75aea9bfc/raster/512x265.png
+  page: https://www.phylopic.org/images/24e48b33-32f9-462a-a8a1-2af75aea9bfc
+  attribution: Qohelet12 (original drawing)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Sollasina cthulhu
+  matched: Sollasinidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Romanek. 1984. Ophiocistioidea (Echinodermata) z dewonu środkowego Gór Świętokrzyskich. Kwartalnik Geologiczny
+    28:547-544
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cardioserra (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cardioserra
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

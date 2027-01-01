@@ -1,0 +1,81 @@
+name: Gonocrinites
+rank: genus
+parent: echinoencrinitidae
+incertae_sedis: false
+placement_note: ''
+authority: Eichwald 1840
+type_species: ''
+type_species_note: ''
+summary: A stalked echinoderm of the glyptocystitid group of the Middle and Late Ordovician, found in Russia and
+  Estonia, with 2 species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 471.3
+  last_ma: 451.8
+  early_interval: Middle Ordovician
+  late_interval: Katian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gonocrinites angulosus
+  authority: (Pander 1830)
+  first_ma: 471.3
+  last_ma: 451.8
+  interval: Middle Ordovician–Katian
+  reference: ''
+- name: Gonocrinites lahuseni
+  authority: Jaekel 1899
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Volkhov
+  group: ''
+  members: [Frizy]
+  country: Russia
+  regions: [Leningrad]
+  interval: Volkhov
+  occurrences: 1
+  ma: [469.1, 471.3]
+  id: volkhov-russia
+- formation: Vasalemma
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Tallinn]
+  interval: Oandu
+  occurrences: 1
+  ma: [451.8, 452.8]
+  id: vasalemma-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'C. R. C. Paul and S. V. Rozhnov. 2016. Revision of Scoliocystis (Rhombifera: Echinoencrinitidae) and related
+    cystoid genera. Paleontological Journal 50(3):255-275'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gonocrinites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gonocrinites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

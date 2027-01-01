@@ -1,0 +1,66 @@
+name: Pyrgopostibulla
+rank: genus
+parent: agelacrinitidae
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall 2006
+type_species: Pyrgopostibulla belli
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Early Devonian, found in the Manlius Formation of the United States,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pyrgopostibulla belli
+  authority: Sumrall 2006
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Manlius
+  group: Helderberg
+  members: [Thacher]
+  country: United States
+  regions: [New York]
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: manlius-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: C. D. Sumrall. 2006. The Systematics and Ontogeny of Pyrgopostibulla belli, a New Edrioasteroid (Echinodermata)
+    from the Lower Devonian of New York. Journal of Paleontology 80(1):187-192
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pyrgopostibulla (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pyrgopostibulla
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

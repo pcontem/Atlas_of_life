@@ -1,0 +1,87 @@
+name: Paranacystis
+rank: genus
+parent: mitrata
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: A mitrate, a flat one-armed echinoderm of the Devonian, found in Brazil and Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 410.62
+  last_ma: 382.31
+  early_interval: Emsian
+  late_interval: Middle Devonian
+  pbdb_occurrences: 11
+  note: ''
+species: []
+formations:
+- formation: Ponta Grossa
+  group: ''
+  members: [Sao Domingos]
+  country: Brazil
+  regions: [Parana]
+  interval: Emsian–Givetian
+  occurrences: 7
+  ma: [382.31, 410.62]
+  id: ponta-grossa-brazil
+- formation: Ponta Grossa Shale
+  group: ''
+  members: [Tibagi facies]
+  country: Brazil
+  regions: [Lambedor]
+  interval: Devonian
+  occurrences: 3
+  ma: [358.86, 419.62]
+  id: ponta-grossa-shale-brazil
+- formation: Santa Rosa
+  group: ''
+  members: []
+  country: Bolivia
+  regions: []
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: santa-rosa-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/vector.svg
+  png: https://images.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e/raster/512x263.png
+  page: https://www.phylopic.org/images/bc0e80d8-f58a-4bd4-95bb-f4b6ff0d247e
+  attribution: Martin R. Smith, after Jefferies & Jacobson 1998, Integr. Biol.
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mitrocystella incipiens
+  matched: Mitrata
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paranacystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paranacystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
+  reviews: []

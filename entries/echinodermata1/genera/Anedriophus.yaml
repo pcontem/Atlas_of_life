@@ -1,0 +1,66 @@
+name: Anedriophus
+rank: genus
+parent: isorophida
+incertae_sedis: false
+placement_note: ''
+authority: Sumrall and Zamora 2011
+type_species: Anedriophus moroccoensis
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Early Ordovician, found in the Upper Fezouata Formation of Morocco,
+  with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 477.1
+  last_ma: 471.3
+  early_interval: Floian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Anedriophus moroccoensis
+  authority: Sumrall and Zamora 2011
+  first_ma: 477.1
+  last_ma: 471.3
+  interval: Floian
+  reference: original description
+formations:
+- formation: Upper Fezouata
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Anti Atlas]
+  interval: Floian
+  occurrences: 2
+  ma: [471.3, 477.1]
+  id: upper-fezouata-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'C. D. Sumrall and S. Zamora. 2011. Ordovician edrioasteroids from Morocco: faunal exchanges across the
+    Rheic Ocean. Journal of Systematic Palaeontology 9(3):425-454'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anedriophus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anedriophus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

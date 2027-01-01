@@ -1,0 +1,96 @@
+name: Vizcainoia
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: PBDB files its family in Rhombifera, which is probably not a natural group.
+authority: Zamora and Smith 2011
+type_species: ''
+type_species_note: ''
+summary: A Cambrian echinoderm of France and Spain with two feeding arms, a relative of Dibrachicystis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 1
+  oddity_why: A stalked body with only two arms.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 506.5
+  last_ma: 497
+  early_interval: Miaolingian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Vizcainoia languedocianus
+  authority: (Ubaghs 1987)
+  first_ma: 504.5
+  last_ma: 499.5
+  interval: Miaolingian
+  reference: ''
+- name: Vizcainoia moncaiensis
+  authority: Zamora and Smith 2011
+  first_ma: 504.5
+  last_ma: 499.5
+  interval: Miaolingian
+  reference: ''
+formations:
+- formation: Jince
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Středočeský]
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: jince-czech-republic
+- formation: Murero
+  group: ''
+  members: []
+  country: Spain
+  regions: [Aragon]
+  interval: Menevian
+  occurrences: 1
+  ma: [499.5, 504.5]
+  id: murero-spain
+- formation: Nivel E
+  group: ''
+  members: [Schistes de Ferrals-les-Montagnes]
+  country: France
+  regions: [Languedoc-Roussillon]
+  interval: Menevian
+  occurrences: 1
+  ma: [499.5, 504.5]
+  id: nivel-e-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: E. Nardin, B. Lefebvre, O. Fatka, M. Nohejlová, L. Kašička, M. Sinágl, and M. Szabad. 2017. Evolutionary
+    implications of a new transitional blastozoan echinoderm from the middle Cambrian of the Czech Republic. Journal
+    of Paleontology 91(4):672-684
+- kind: literature
+  text: 'Samuel Zamora and A. B. Smith 2011. Cambrian stalked echinoderms show unexpected plasticity of arm construction.
+    Proceedings of the Royal Society B 279(1727): 293–298. doi:10.1098/rspb.2011.0777'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vizcainoia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vizcainoia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Vizcainoia”. English Wikipedia, revision 1387080437.
+  url: https://en.wikipedia.org/w/index.php?title=Vizcainoia&oldid=1387080437
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

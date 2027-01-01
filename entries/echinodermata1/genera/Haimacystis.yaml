@@ -1,0 +1,75 @@
+name: Haimacystis
+rank: genus
+parent: blastozoa
+incertae_sedis: true
+placement_note: 'An eocrinoid: the class is an ancestral series of branches and has no clade.'
+authority: Sumrall et al. 2011
+type_species: Haimacystis rozhnovi
+type_species_note: The only valid species.
+summary: An eocrinoid echinoderm of the Early Ordovician, found in the Wah Wah Formation of the United States, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 475.3
+  last_ma: 471.3
+  early_interval: Floian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Haimacystis rozhnovi
+  authority: Sumrall et al. 2011
+  first_ma: 475.3
+  last_ma: 471.3
+  interval: Floian
+  reference: original description
+formations:
+- formation: Wah Wah
+  group: ''
+  members: [Lower]
+  country: United States
+  regions: [Utah]
+  interval: Blackhillsian
+  occurrences: 1
+  ma: [471.3, 475.3]
+  id: wah-wah-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/vector.svg
+  png: https://images.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8/raster/520x705.png
+  page: https://www.phylopic.org/images/4a56d23f-0725-4a13-bda7-665e0d5cf9b8
+  attribution: Kai Zhou
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gogia
+  matched: Eocrinoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. D. Sumrall, J. Sprinkle, and T. E. Guensberg. 2011. Comparison of flattened blastozoan echinoderms:
+    Insights from the new Early Ordovician eocrinoid Haimacystis rozhnovi. Journal of Paleontology 75(5):985-992'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Haimacystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Haimacystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

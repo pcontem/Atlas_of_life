@@ -1,0 +1,76 @@
+name: Maghrebocystis
+rank: genus
+parent: aristocystitidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Maghrebocystis pachytheca
+type_species_note: The only valid species.
+summary: A pear-shaped aristocystitid echinoderm of the Late Ordovician, found in Morocco, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 459.7
+  last_ma: 443.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Hirnantian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Maghrebocystis pachytheca
+  authority: Chauvel 1966
+  first_ma: 459.7
+  last_ma: 443.1
+  interval: Middle Ordovician-Late Ordovician–Hirnantian
+  reference: original description
+formations:
+- formation: Upper Ktaoua
+  group: Ktaoua
+  members: []
+  country: Morocco
+  regions: [Maïder, Zagora]
+  interval: Kralodvorian–Kosovian
+  occurrences: 3
+  ma: [443.1, 450.1]
+  id: upper-ktaoua-morocco
+- formation: Lower Ktaoua
+  group: Ktaoua
+  members: [Middle Tiouririne]
+  country: Morocco
+  regions: []
+  interval: Berounian
+  occurrences: 2
+  ma: [450.1, 459.7]
+  id: lower-ktaoua-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. C. Gutiérrez-Marco, J. Destombes, I. Rábano, G. F. Aceñolaza, G. N. Sarmiento, and M. Á. San José. 2003.
+    El Ordovícico Medio del Anti-Atlas marroquí: paleobiodiversidad, actualización bioestratigráfica y correlación.
+    Geobios 36(2):151-177'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Maghrebocystis (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Maghrebocystis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Chauvel''); authority;
+    holotype; material; biology; completeness.'
+  reviews: []

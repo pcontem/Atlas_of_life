@@ -1,0 +1,92 @@
+name: Placoblastus
+rank: genus
+parent: blastoidea
+incertae_sedis: false
+placement_note: ''
+authority: Fay 1961
+type_species: Placoblastus obovatus
+type_species_note: The only valid species.
+summary: A blastoid of the Middle Devonian, found in the United States, with one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 393.47
+  last_ma: 382.31
+  early_interval: Middle Devonian
+  late_interval: Givetian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Placoblastus obovatus
+  authority: (Barris 1883)
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Ludlowville
+  group: ''
+  members: [Jaycox, Tichenor Limestone, Wanakah]
+  country: United States
+  regions: [New York]
+  interval: Givetian
+  occurrences: 4
+  ma: [382.31, 387.95]
+  id: ludlowville-united-states
+- formation: Jaycox
+  group: Hamilton
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Middle Devonian
+  occurrences: 2
+  ma: [382.31, 393.47]
+  id: jaycox-united-states
+- formation: Moscow
+  group: Hamilton
+  members: [Windom Shale]
+  country: United States
+  regions: [New York]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: moscow-united-states
+- formation: Thunder Bay Limestone
+  group: Traverse
+  members: []
+  country: United States
+  regions: [Michigan]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: thunder-bay-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Placoblastus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Placoblastus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

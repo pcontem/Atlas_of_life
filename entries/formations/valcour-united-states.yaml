@@ -5,20 +5,21 @@ group: Chazy
 country: United States
 regions: [New York]
 location:
-  lat: 44.612
+  lat: 44.617
   lng: -73.409
-  basis: median of 19 PBDB collections that yielded the atlas genera
+  basis: median of 23 PBDB collections that yielded the atlas genera
 age:
   first_ma: 471.3
-  last_ma: 453.8
+  last_ma: 452.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - marine indet.
 - carbonate indet.
 - reef, buildup or bioherm
 - open shallow subtidal
-lithology: ['"limestone"', '"reef rocks"', dolomite, not reported]
+lithology: ['"limestone"', dolomite, '"reef rocks"', lime mudstone]
 pbdb_collections:
+- '435'
 - '56215'
 - '103008'
 - '103009'
@@ -28,6 +29,7 @@ pbdb_collections:
 - '103302'
 - '103316'
 - '172171'
+- '172180'
 - '172237'
 - '172239'
 - '172240'
@@ -36,9 +38,12 @@ pbdb_collections:
 - '172318'
 - '172319'
 - '172320'
+- '172336'
 - '172337'
+- '179816'
 - '280018'
-includes: []
+includes:
+- PBDB collection “Valcour Island, Lake Champlain, Chazy Group” has no formation but is a locality of the Valcour.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -6,19 +6,23 @@ country: United States
 regions: [Tennessee]
 location:
   lat: 35.467
-  lng: -87.633
-  basis: median of 125 PBDB collections that yielded the atlas genera
+  lng: -87.617
+  basis: median of 128 PBDB collections that yielded the atlas genera
 age:
   first_ma: 432.9
   last_ma: 422.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - open shallow subtidal
-- sand shoal
 - deep subtidal ramp
+- sand shoal
 - shallow subtidal indet.
-lithology: [packstone, wackestone, '"limestone"']
+- offshore ramp
+lithology: [packstone, wackestone, '"shale"', '"limestone"']
 pbdb_collections:
+- '26788'
+- '26802'
+- '26817'
 - '164013'
 - '164014'
 - '164015'

@@ -1,0 +1,66 @@
+name: Belochthus
+rank: genus
+parent: pyrgocystidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Belochthus chauveli
+type_species_note: The only valid species.
+summary: An edrioasteroid echinoderm of the Middle Ordovician, found in the Izegguirene Formation of Morocco, with
+  one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 461
+  last_ma: 459.7
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Belochthus chauveli
+  authority: Sumrall and Zamora 2011
+  first_ma: 461
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Izegguirene
+  group: ''
+  members: [Upper]
+  country: Morocco
+  regions: [Anti Atlas]
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: izegguirene-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Belochthus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Belochthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary composed from the PBDB record (group, age, countries); check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []
