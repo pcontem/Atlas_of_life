@@ -7,14 +7,18 @@ regions: [Mississippi]
 location:
   lat: 34.445
   lng: -88.58
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., terrestrial indet., transition zone/lower shoreface]
-lithology: [not reported, claystone, sandstone]
-pbdb_collections: ['32142', '164558', '211847', '237075']
+environment:
+- coastal indet.
+- marine indet.
+- terrestrial indet.
+- transition zone/lower shoreface
+lithology: [sandstone, not reported, claystone]
+pbdb_collections: ['6656', '6660', '32142', '164558', '211847', '237075']
 includes: []
 summary: ''
 paleoenvironment: ''

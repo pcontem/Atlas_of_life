@@ -1,20 +1,34 @@
 id: ripley-united-states
 name: Ripley
 rank: formation
-group: ''
+group: Selma
 country: United States
 regions: [Alabama, Mississippi, Tennessee]
 location:
-  lat: 34.546
-  lng: -88.503
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: 34.475
+  lng: -88.512
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [sandstone, not reported, '"siliciclastic"']
-pbdb_collections: ['7515', '108936', '108937', '108938', '192763', '192764', '192766', '192767', '275614', '275615']
+environment: [marine indet., coastal indet., shallow subtidal indet.]
+lithology: [sandstone, not reported, '"siliciclastic"', claystone]
+pbdb_collections:
+- '7515'
+- '7599'
+- '83239'
+- '88357'
+- '108936'
+- '108937'
+- '108938'
+- '192763'
+- '192764'
+- '192766'
+- '192767'
+- '239484'
+- '275614'
+- '275615'
 includes: []
 summary: ''
 paleoenvironment: ''

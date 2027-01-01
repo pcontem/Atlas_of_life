@@ -5,22 +5,22 @@ group: ''
 country: United States
 regions: [Colorado, South Dakota, Wyoming]
 location:
-  lat: 43.402
-  lng: -103.356
-  basis: median of 27 PBDB collections that yielded the atlas genera
+  lat: 43.743
+  lng: -103.548
+  basis: median of 30 PBDB collections that yielded the atlas genera
 age:
   first_ma: 93.9
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- offshore
 - marine indet.
+- offshore
 - coastal indet.
 - carbonate indet.
 - offshore ramp
 - transition zone/lower shoreface
 - shoreface
-lithology: [sandstone, '"shale"', chalk, '"limestone"']
+lithology: [sandstone, '"shale"', chalk, '"siliciclastic"']
 pbdb_collections:
 - '35365'
 - '36710'
@@ -28,6 +28,9 @@ pbdb_collections:
 - '36742'
 - '102879'
 - '150369'
+- '175705'
+- '175706'
+- '175707'
 - '179209'
 - '208720'
 - '213291'

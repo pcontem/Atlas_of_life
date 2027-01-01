@@ -1,0 +1,98 @@
+name: Cirroceras
+rank: genus
+parent: nostoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Conrad 1866
+type_species: Cirroceras conradi
+type_species_note: The only valid species.
+summary: A Late Cretaceous ammonite with an open, hooked helix, hard to separate from Didymoceras.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 19
+  note: ''
+species:
+- name: Cirroceras conradi
+  authority: (Morton 1841)
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: original description
+formations:
+- formation: Pierre Shale
+  group: Montana
+  members: [Larimer Sandstone]
+  country: United States
+  regions: [Colorado]
+  interval: Late Campanian
+  occurrences: 11
+  ma: [72.2, 83.6]
+  id: pierre-shale-united-states
+- formation: Saratoga Chalk
+  group: Navarro
+  members: []
+  country: United States
+  regions: [Arkansas]
+  interval: Late Campanian
+  occurrences: 6
+  ma: [72.2, 83.6]
+  id: saratoga-chalk-united-states
+- formation: Navesink
+  group: ''
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: navesink-united-states
+- formation: Nkporo Shale
+  group: ''
+  members: []
+  country: Nigeria
+  regions: []
+  interval: Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: nkporo-shale-nigeria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/vector.svg
+  png: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/raster/512x415.png
+  page: https://www.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab
+  attribution: Neale Monks
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hamites
+  matched: Ammonitida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cirroceras (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cirroceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'Often treated as an older name of Didymoceras or as unrecognisable; PBDB keeps both: check a revision. The
+    pictures offered show Didymoceras and were left out.'
+  - Wikipedia has no article on this genus that the harvest could find (“Didymoceras” is about something else).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

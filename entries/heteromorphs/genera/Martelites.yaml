@@ -1,0 +1,83 @@
+name: Martelites
+rank: genus
+parent: heteroceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Conte 1989
+type_species: ''
+type_species_note: ''
+summary: An Early Cretaceous ammonite with a tiny screw at the start of its shell, found in Iran, Spain and 1 other
+  country.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 121.4
+  early_interval: Barremian
+  late_interval: ''
+  pbdb_occurrences: 62
+  note: ''
+species: []
+formations:
+- formation: Sarcheshmah
+  group: ''
+  members: []
+  country: Iran
+  regions: []
+  interval: Late Barremian
+  occurrences: 54
+  ma: [121.4, 125.77]
+  id: sarcheshmah-iran
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Granada, Murcia]
+  interval: Barremian
+  occurrences: 7
+  ma: [121.4, 125.77]
+  id: [unnamed-barranco-de-cavila-17-spain, unnamed-cerro-trompeta-6-spain]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Late Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: unnamed-bed-b43-podestatpouli-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/vector.svg
+  png: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/raster/512x415.png
+  page: https://www.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab
+  attribution: Neale Monks
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hamites
+  matched: Ammonitida
+  genus_level: false
+sources:
+- kind: literature
+  text: C. Frau, G. Delanoy, J. P. Masse, C. Lanteaume, and A. J. B. Tendil. 2016. New Heteroceratidae (Ammonoidea)
+    from the late Barremian deepening succession of Marseille (Bouches-du-Rhône, France). Acta Geologica Polonica
+    66:205-225
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Martelites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Martelites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

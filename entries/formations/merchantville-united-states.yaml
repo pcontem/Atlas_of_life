@@ -3,18 +3,39 @@ name: Merchantville
 rank: formation
 group: Matawan
 country: United States
-regions: [Delaware, New Jersey]
+regions: [Delaware, Maryland, New Jersey]
 location:
-  lat: 39.733
-  lng: -75.391
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  lat: 39.544
+  lng: -75.721
+  basis: median of 21 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 83.6
+  first_ma: 85.7
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet., coastal indet., marginal marine indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['46565', '46566', '88610', '125953', '126599', '126812', '213749', '213750']
+lithology: [sandstone, claystone, not reported]
+pbdb_collections:
+- '6122'
+- '6123'
+- '6127'
+- '6130'
+- '6133'
+- '6158'
+- '46565'
+- '46566'
+- '82386'
+- '82387'
+- '88606'
+- '88607'
+- '88609'
+- '88610'
+- '125953'
+- '126599'
+- '126812'
+- '183119'
+- '188337'
+- '213749'
+- '213750'
 includes: []
 summary: ''
 paleoenvironment: ''

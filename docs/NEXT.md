@@ -28,7 +28,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 4 | Trilobites I: Lichida, Odontopleurida, Harpetida, Trinucleida | written 2027-01-01 (293) | `data/trilobita` |
 | 5 | Graptolites and other pterobranchs | written 2027-01-01 (343) | `data/graptolithina` |
 | 6 | Archaeocyaths | written 2027-01-01 (320) | `data/archaeocyatha` |
-| 7 | Heteromorph ammonoids (Ancyloceratina, with the uncoiled ammonoids of the Triassic and Jurassic) | 287, in production | `data/heteromorphs` |
+| 7 | Heteromorph ammonoids (Ancyloceratina, with the uncoiled ammonoids of the Triassic and Jurassic) | written 2027-01-01 (287) | `data/heteromorphs` |
 | – | Palaeozoic winged insects (griffinflies, palaeodictyopterans and relatives) | 294 | `data/palaeoptera1` |
 | – | Rudists (Hippuritida) | 202 | `data/rudists` |
 
@@ -36,6 +36,20 @@ Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The i
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Heteromorph ammonoids (2027-01-01)
+
+Done: atlas.yml runs 217 and 165 (merge), 33 clade entries, 287 genus drafts, the excluded synonyms of PBDB. About 115 one-line summaries written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries). Every entry carries a note to check them.
+The suborder Ancyloceratina is written whole, with its families that coiled up again (deshayesitids, parahoplitids, acanthohoplitids, douvilleiceratids); with it stand the uncoiled ammonoids of the Triassic and the Jurassic. Placement in docs/TREE_REVIEW.md. Volume folder: `heteromorphs`.
+
+Open:
+- **Genera outside PBDB**: *Ancylotropaeum*, *Audouliceras*, *Epitropaeum*, *Heterocarinella*, *Hoheneggericeras*, *Kutatissites*, *Laqueoceras*, *Limusoceras*, *Madagascarites*, *Phylloptychoceras*, *Proaustraliceras* and *Yezoceras* come from the family articles of Wikipedia or recent papers; their exact ages, species and localities are to be filled.
+- **PBDB ranges that are too long**: *Ancyloceras*, *Baculites*, *Crioceratites*, *Scaphites* and *Nipponites* (old, wide use of the names); *Orbignyiceras* has only Callovian records, probably misplaced. A note in each entry.
+- **Cirroceras and Didymoceras** may be one genus; **Bostrychoceras** is an objective synonym in PBDB (senior name not given) and valid in Wikipedia; **Jeletzkytes** is often included in *Hoploscaphites*; **Pteroscaphites** may be the small adults of other scaphitids. For the owner: keep them apart?
+- **Misspellings kept by PBDB** (*Hypacanthohoplites*, *Paracanthoplites*, *Pseudohelicoceras*, *Protanclyoceras*) are in `data/census/not_written.yaml`; the first three carry occurrences that belong to the correct names.
+- **Names shared with other things**: *Leptoceras* (an orchid), *Pictetia* (shrubs), *Lechites* (Slavic peoples): their articles and pictures were left out.
+- **Pictures**: 420 candidates looked at; taken out: the giant *Parapuzosia* and the *Pleuroceras* and nautilus pictures that Wikipedia puts in many articles, the plesiosaur restorations of *Diplomoceras*, plates of Haeckel, maps and medieval pictures. Life restorations need the check of rule I4. 59 genera have a picture.
+- The other ammonoids follow as a selection (CLAUDE.md §4.11).
 
 # Archaeocyaths (2027-01-01)
 
