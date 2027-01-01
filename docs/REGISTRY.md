@@ -96,8 +96,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Jawless vertebrates — ostracoderms, lampreys, hagfishes and the first vertebrates (`agnatha`) | 2026-12-30 | 456 | 0 | 0 | 456 | 0 | 56 | 308 | 212 | 0 |
 | Conodonta — conodonts and paraconodonts (`conodonta`) | 2026-12-30 | 436 | 0 | 0 | 436 | 0 | 40 | 411 | 2 | 0 |
 | Placodermi — arthrodires, antiarchs, ptyctodontids and other armoured jawed fishes (`placodermi`) | 2026-12-30 | 379 | 0 | 0 | 379 | 0 | 45 | 224 | 231 | 0 |
+| Ediacaran and Cambrian animals — the first large organisms and the oddities of the Cambrian (`earlyanimals`) | 2027-01-01 | 0 | 0 | 0 | 0 | 0 | 36 | 0 | 0 | 126 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
-| **Total** | | **28623** | **1499** | **889** | **26235** | **0** | **2808** | **14010** | **10632** | **18** |
+| **Total** | | **28623** | **1499** | **889** | **26235** | **0** | **2844** | **14010** | **10632** | **144** |
 
 ## NEXT
 
@@ -105,11 +106,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 11 | 18 |
+| Genera to write | 16 | 144 |
 | Thin drafts to rewrite | 1028 | 26235 |
 | Partial entries to complete | 52 | 889 |
 | Images | 88 | 14010 |
-| Scope checks | 32 | 685 |
+| Scope checks | 33 | 1144 |
 
 ### 1. Genera to write
 
@@ -137,6 +138,16 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Oracanthus, Xystrodus
 - [ ] **`write-chondrichthyes3-01`** — Write missing genera of Chondrichthyes III — rays, skates and sawfishes (1)
   Brachyrhizodus
+- [ ] **`write-earlyanimals-01`** — Write missing genera of Ediacaran and Cambrian animals — the first large organisms and the oddities of the Cambrian (30)
+  Aegirocassis, Alalcomenaeus, Aldania, Aldanospina, Allonia, Allonnia, Amiella, Amplectobelua, Andiva, Aninoides, Archaeaspinus, Archiasterella, Aulozoon, Avalofractus, Banffia, Beothukis, Branchiocaris, Buccaspinea, Cambroraster, Canadaspis, Carbotubulus, Cardiodictyon, Caryosyntrips, Cassubia, Cephalonega, Cerabonusoides, Chancelloria, Chancelloriella, Charniodiscus, Chengjiangocaris
+- [ ] **`write-earlyanimals-02`** — Write missing genera of Ediacaran and Cambrian animals — the first large organisms and the oddities of the Cambrian (30)
+  Chuandianella, Cloudina, Conotubus, Cordaticaris, Cucumericus, Culmofrons, Cyanorus, Didazoon, Diffusasterella, Dyrnwynia, Eohalobia, Eremactis, Fortiforceps, Frondophyllas, Furca, Fuxianhuia, Guanshancaris, Halkieria, Hapsidophyllas, Herpetogaster, Houcaris, Hurdia, Isoxys, Ivovicia, Jianfengia, Jugatacaris, Kanoshoia, Kerygmachela, Khatyspytia, Kuibisia
+- [ ] **`write-earlyanimals-03`** — Write missing genera of Ediacaran and Cambrian animals — the first large organisms and the oddities of the Cambrian (30)
+  Laggania, Leanchoilia, Lomankus, Loricicaris, Lossinia, Lyrarapax, Marrella, Marywadea, Mialsemia, Miettia, Mimetaster, Myoscolex, Namalia, Nasepia, Nereocaris, Ocruranus, Oestokerkus, Ovatoscutum, Pahvantia, Palaeoplatoda, Paracharnia, Paranomalocaris, Parapeytoia, Paravendia, Pectinifrons, Perspicaris, Peytoia, Phyllozoon, Plenocaris, Plumeropriscum
+- [ ] **`write-earlyanimals-04`** — Write missing genera of Ediacaran and Cambrian animals — the first large organisms and the oddities of the Cambrian (30)
+  Podolimirus, Pomatrum, Praecambridium, Primocandelabrum, Protocaris, Pseudoarctolepis, Pteridinium, Ramskoeldia, Rangea, Saarina, Schinderhannes, Shaanxilithes, Sinosachites, Sinotubulites, Sklerolibyon, Spriggina, Stanleycaris, Surusicaris, Tamga, Tamisiocaris, Thanahita, Tokummia, Tomlinsonus, Trepassia, Ursulinacaris, Utaurora, Vachonisia, Valdainia, Vauzutsinia, Vendia
+- [ ] **`write-earlyanimals-05`** — Write missing genera of Ediacaran and Cambrian animals — the first large organisms and the oddities of the Cambrian (6)
+  Verrocaris, Vetulicola, Waptia, Yawunik, Yorgia, Zhenghecaris
 
 ### 2. Thin drafts to rewrite
 
@@ -2555,6 +2566,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Acanthophoenix, Acoelorraphe, Acrocomia, Actinorhytis, Adonidia, Aiphanes, Allagoptera, Ammandra, Aphandra, Archontophoenix, Areca, Arenga, Asterogyne, Astrocaryum, Attalea, Bactris, Balaka, Barcella, Basselinia, Beccariophoenix, Bentinckia, Bismarckia, Borassodendron, Borassus, Brahea, Brassiophoenix, Burretiokentia, Butia, Calyptrocalyx, Calyptrogyne, Calyptronoma, Campecarpus, Carpentaria, Carpoxylon, Caryota, Ceroxylon, Chamaedorea, Chamaerops, Chambeyronia, Chelyocarpus, Chrysalidocarpus, Chuniophoenix, Clinosperma, Clinostigma, Coccothrinax, Cocos, Colpothrinax, Copernicia, Cryosophila, Cyphokentia, Cyphophoenix, Cyphosperma, Cyrtostachys, Deckenia, Desmoncus, Dictyocaryum, Dictyosperma, Dransfieldia, Drymophloeus, Dypsis, Elaeis, Eleiodoxa, Eremospatha, Eugeissona, Euterpe, Gaussia, Geonoma, Guihaia, Hedyscepe, Hemithrinax, Heterospathe, Howea, Hydriastele, Hyophorbe, Hyospathe, Hyphaene, Iguanura, Iriartea, Iriartella, Itaya, Jailoloa, Johannesteijsmannia, Juania, Jubaea, Jubaeopsis, Kerriodoxa, Korthalsia, Laccospadix, Laccosperma, Lanonia, Latania, Lemurophoenix, Leopoldinia, Lepidocaryum, Lepidorrhachis, Leucothrinax, Licuala, Linospadix, Livistona, Lodoicea, Loxococcus, Manicaria, Manjekia, Marojejya, Masoala, Mauritia, Mauritiella, Maxburretia, Medemia, Metroxylon, Myrialepis, Nannorrhops, Neonicholsonia, Neoveitchia, Nephrosperma, Normanbya, Nypa, Oenocarpus, Oncocalamus, Oncosperma, Orania, Oraniopsis, Parajubaea, Pelagodoxa, Phoenicophorium, Phoenix, Pholidocarpus, Pholidostachys, Physokentia, Phytelephas, Pigafetta, Pinanga, Plectocomia, Plectocomiopsis, Podococcus, Ponapea, Prestoea, Pritchardia, Pseudophoenix, Ptychococcus, Ptychosperma, Raphia, Ravenea, Reinhardtia, Rhapidophyllum, Rhapis, Rhopaloblaste, Rhopalostylis, Roscheria, Roystonea, Sabal, Sabinaria, Salacca, Saribus, Satakentia, Satranala, Schippia, Sclerosperma, Serenoa, Socratea, Sommieria, Syagrus, Synechanthus, Tahina, Tectiphiala, Trachycarpus, Trithrinax, Truongsonia, Veillonia, Veitchia, Verschaffeltia, Voanioala, Vonitra, Wallaceodoxa, Washingtonia, Welfia, Wendlandiella, Wettinia, Wodyetia, Zombia
 - [ ] **`scope-agnatha-01`** — Check scope: harvested with Jawless vertebrates — ostracoderms, lampreys, hagfishes and the first vertebrates, family outside its clades (4)
   Anaspida, Cephalaspidomorphi, Hagfish, Lamprey
+- [ ] **`scope-earlyanimals-01`** — Check scope: harvested with Ediacaran and Cambrian animals — the first large organisms and the oddities of the Cambrian, family outside its clades (459)
+  Acanthopahvantia, Acanthoptyx, Acheronopa, Acinocricus, Aeschrodomus, Afrodonta, Akrophyllas, Albiropa, Albumares, Allodiscus, Alpiniropa, Alsolemia, Amatholedonta, Amfractaropa, Amiskwia, Ammoniropa, Amphidoxa, Andrefrancia, Anfesta, Antennacanthopodia, Araucocharopa, Arborea, Arcadiaropa, Archiropa, Armillifera, Aspidella, Auroralumina, Ausia, Austellorien, Australlodiscus, Austrodiscus, Austromarrella, Axiallodiscus, Aysheaia, Ba, Banjoropa, Barringtonica, Batofasciculus, Beltanelliformis, Bhucharopa, Bindiropa, Biomphalodonta, Biomphalopa, Bischoffena, Bomakellia, Bonhamaropa, Brachina, Brigaloropa, Broccoliforma, Bundenbachiellus, Burwellia, Burykhia, Calvapilosa, Calymna, Calyptrina, Cambrothyra, Canallodiscus, Cancellocochlea, Carnaropa, Caudicaella, Cavellia, Cavellioropa, Chalcocystis, Charopa, Charopatagonia, Charopella, Chaureopa, Chellius, Chilocystis, Chondroplon, Chordaropa, Cineropa, Climocella, Clypecaris, Coenocharopa, Collinsium, Collinsovermis, Combinivalvula, Comboynea, Comularopa, Conomedusites, Coricudgia, Corinomala, Coronacollina, Corumbella, Costallodiscus, Costulodonta, Cotyledion, Cralopa, Ctenorhabdotus, Cucumericrus, Cumberlandica, Cyclocystis, Daihua, Damonita, Danielleilona, Decoriropa, Dendropa, Dendrotrichia, Dentherona, Diania, Dicranocaris, Dictyoropa, Diemenoropa, Dinomischus, Diphyoropa, Dipnelix, Discocharopa, Discophyllum, Dividospiralia, Dupucharopa, Dytikosicula, Echmatocrinus, Eddiea, Ediacaria, Egestula, Egilodonta, Egilomen, Elasenia, Eldonia, Elsothera, Enalikter, Enosiaspis, Entothyreos, Eoandromeda, Epinicium, Ercaicunia, Ernietta, Esconites, Eungellaropa, Excaliburopa, Exquisitiropa, Facivermis, Falciscaris, Fametesta, Fasciculus, Fectola, Flammoconcha, Flammulina, Flammulops, Forfexicaris, Funisia, Fusuconcharium, Gadoropa, Galeactena, Gangtoucunia, Gaojiashania, Garania, Geminoropa, Gerontia, Gibbavasis, Glabrogyra, Gleniskos, Glyptaulax, Gouldiropa, Goweroconcha, Graeffedon, Granallodiscus, Groveiana, Gyrocochlea, Gyropena, Habelia, Hadranax, Haikoucaris, Hallidaya, Haootia, Hedleyoconcha, Hedleyropa, Helenoconcha, Helenodiscus, Helenodora, Helicolocellus, Heteromorphus, Himalocharopa, Himeroconcha, Hirasiella, Hirsutaropa, Hirsutodiscus, Huntiana, Huonodon, Hyaloropa, Hyalosinica, Hymenocaris, Ikaria, Insularopa, Insullaoma, Isolderopa, Iterodonta, Jianshanopodia, Jinningella, Jiucunella, Jokajdon, Kaisalia, Kannaropa, Kermodon, Kessneropa, Kiisortoqia, Kleptothule, Kondoconcha, Kootenichela, Koreelahropa, Kosciuszkoropa, Kubaryiellus, Kurehea, Lacuropa, Ladronellum, Lagivala, Laminacaris, Lauopa, Lenica, Lenisambulatrix, Lenisicaris, Letomola, Leurocochlea, Liantuoia, Lilloiconcha, Liparocystis, Lithocouperia, Lobodiscus, Loisthodon, Lorelleia, Lottaropa, Luinodiscus, Luolishania, Luturopa, Lyrocystis, Maafu, Macleayropa, Macphersonea, Macrophallikoropa, Maikhanella, Maoriconcha, Maotianoascus, Marilyniropa, Mautodontha, Megadictyon, Meredithena, Metaropa, Microcharopa, Microdictyon, Micromphalia, Mieridduryn, Minutiropa, Missioclivus, Mitodon, Mocella, Mollisonia, Monomphalus, Montaropa, Mulathena, Mystivagor, Namacalathus, Namapoikia, Nanoropa, Nautiliropa, Nectocaris, Nectocotis, Nektognathus, Neoparyphantopsis, Neophenacohelix, Nesonektris, Ngairea, Ninella, Nodularopa, Norfolcioconcha, Notodiscus, Nullarboropa, Occacaris, Odontogriphus, Oesia, Oikozetetes, Omnidens, Omphaloropa, Onychodictyon, Oreokera, Oreomava, Orstenotubulus, Orthogonium, Orthrozanclus, Otoconcha, Ovatiovermis, Palaeocampa, Palaeopascichnus, Palaeophragmodictya, Palikirus, Palline, Pambdelurion, Pambikalbae, Papulaoma, Paracharopa, Pararhytida, Pararotadiscus, Paratrochus, Paropsonema, Parvancorina, Parvibellus, Parvicharopa, Paryphantopsis, Paucipodia, Payenia, Pectocaris, Penescosta, Pereduropa, Pernagera, Persimedusites, Perucharopa, Phacussa, Phaulocystis, Phenacharopa, Phenacohelix, Phialodonta, Philalanka, Phlogites, Phortion, Pillomena, Pilula, Planilaoma, Planorbacochlea, Platyrhytida, Platyspinites, Platyumbiropa, Plesiopsis, Plexus, Pollingeria, Pomoria, Portalia, Primicaris, Propilula, Prositala, Protoconites, Protodipleurosoma, Protoflammulina, Protractiropa, Pseudallodiscus, Pseudegestula, Pseudoangustidontus, Pseudocharopa, Pseudohelenoconcha, Psichion, Ptychodon, Pulcharopa, Pulchridomus, Quadratapora, Quaestio, Radioconus, Radiodiscus, Radiodomus, Radiolaropa, Ranfurlya, Reticharopa, Reticularopa, Retidiscus, Retifacies, Rhophodon, Rhysoconcha, Rhytidopsis, Richardsoniana, Richmondaropa, Robinsoniana, Roblinella, Roimontis, Rotacharopa, Rotadiscus, Ruatara, Rugoconites, Russatus, Ruthvenia, Sabellidites, Saccorhytus, Sanctacaris, Scelidoropa, Semperdon, Seputus, Serpho, Setomedea, Setoturbinata, Shankouia, Sharniropa, Shearopa, Shenzianyuloma, Shishania, Siberion, Sinoascus, Sinployea, Siphogonuchites, Siphusauctum, Skania, Skeemella, Skinnera, Solza, Somatohelix, Spiraliropa, Stanisicaropa, Staurinidia, Stenacapha, Stephacharopa, Stephadiscus, Stephanoda, Stromatoveris, Sunella, Suteria, Tadaia, Tanglangia, Tasmanoropa, Tasmathera, Tateropa, Temnoxa, Teracharopa, Thalassohelix, Thalassostaphylos, Thaumaptilon, Thectardis, Therasia, Therasiella, Thermia, Thryasona, Thysanota, Timorebestia, Tinsitheca, Tirasiana, Titanokorys, Trachycystis, Tribrachidium, Triforillonia, Tristanoropa, Tritonychus, Trochogyra, Tropidotropis, Trukcharopa, Tuimalila, Tuzoia, Uncus, Utahcaris, Vatusila, Vaveliksia, Velancorina, Velumbrella, Ventogyrus, Whissonia, Whitcochlea, Whiteheadia, Wigwamiella, Windermeria, Wiwaxia, Worthenella, Xenoropa, Xenusion, Xerocystis, Xianguangia, Xidazoon, Xylokorys, Yelovichnus, Ygernaropa, Yohoia, Youti, Yunnanozoon, Zelandiscus, Zilchogyra, Zolotytsia
 
 ## Left out on purpose
 
@@ -6388,6 +6401,45 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Weejasperaspididae**: ○Murrindalaspis, ○Weejasperaspis, ○Weejeraspis ⌀
 - **Pseudopetalichthyida**: ○Paraplesiobatis, ○Pseudopetalichthys
 - **Gnathostomata**: ○Asiacanthus ⌀, ○Bianchengichthys, ○Breizosteus ⌀, ○Brindabellaspis, ○Changyonophyton ⌀, ○Coelosteichthys ⌀, ○Cratoselache ⌀, ○Deinodus ⌀, ○Entelognathus, ○Hagiangella ⌀, ○Hybosteus ⌀, ○Janusiscus ⌀, ○Kolymaspis ⌀, ○Minjinia ⌀, ○Nessariostoma, ○Oestophorus ⌀, ○Qilinyu, ○Radotina ⌀, ○Ramirosuarezia ⌀, ○Sedowichthys ⌀, ○Silurolepis, ○Stensioella, ○Tollichthys ⌀, ○Wangolepis ⌀, ○Xiushanosteus, ○Yunnanacanthus ⌀
+
+### Ediacaran and Cambrian animals — the first large organisms and the oddities of the Cambrian (`earlyanimals`) — 0 genera, 36 clades
+
+- **Rangeomorpha**
+- **Charniidae**
+- **Erniettomorpha**
+- **Arboreomorpha**
+- **Proarticulata**
+- **Cephalozoa**
+- **Yorgiidae**
+- **Dipleurozoa**
+- **Vendiamorpha**
+- **Trilobozoa**
+- **Cloudinidae**
+- **Chancelloriidae**
+- **Halkieriidae**
+- **Vetulicolia**
+- **Banffiidae**
+- **Didazoonidae**
+- **Vetulicolidae**
+- **Cambroernida**
+- **Eldonioidea**
+- **Luolishaniidae**
+- **Hallucigeniidae**
+- **Radiodonta**
+- **Amplectobeluidae**
+- **Anomalocarididae**
+- **Hurdiidae**
+- **Tamisiocarididae**
+- **Opabiniidae**
+- **Isoxyida**
+- **Fuxianhuiida**
+- **Megacheira**
+- **Jianfengiidae**
+- **Leanchoiliidae**
+- **Marrellomorpha**
+- **Acercostraca**
+- **Marrellida**
+- **Hymenocarina**
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 33 clades
 

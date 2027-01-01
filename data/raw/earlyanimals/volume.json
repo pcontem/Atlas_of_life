@@ -21,20 +21,20 @@
 "census_date": "2027-01-01",
 "built": "2027-01-01",
 "counts": {
-"valid": 607,
-"extinct": 353,
+"valid": 657,
+"extinct": 403,
 "living": 254,
 "with_entry": 0,
 "gaps": {
-"authority": 43,
-"type_species": 275,
-"species": 93,
-"age": 66,
-"formations": 103,
-"wikipedia": 346,
-"literature": 280,
-"images": 298,
-"silhouette": 361,
+"authority": 50,
+"type_species": 297,
+"species": 113,
+"age": 78,
+"formations": 119,
+"wikipedia": 367,
+"literature": 287,
+"images": 310,
+"silhouette": 382,
 "distribution": 9
 }
 },
@@ -1009,6 +1009,124 @@
 "gaps": [
 "species",
 "type_species",
+"formations",
+"silhouette"
+]
+},
+"Alacaris": {
+"name": "Alacaris",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Yang et al 2018",
+"source": "Wikipedia taxobox, revision 1343054421"
+},
+"type_species": {
+"value": "Alacaris mirabilis",
+"source": "Wikipedia taxobox, revision 1343054421"
+},
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Alacaris",
+"revid": 1343054421,
+"lead": "Alacaris is an extinct genus of fuxianhuiid arthropod known from the Cambrian period. It is only known from the type species Alacaris mirabilis (mistakenly named Alacaris multinoda in a figure in the describing paper) from the Cambrian Stage 3 aged Xiaoshiba Lagerstätte in Yunnan Province, China. It is morphologically similar to Chengjiangocaris, with which it forms a clade within Fuxianhuiida. Individuals reach a maximum of 12 centimetres in length, with a trunk consisting of 13 tergites. The basal region of the post-deutocerebral limbs were used in feeding, with the rhythmic movement of the legs guiding food towards the mouth along the food groove between the limbs, with gnathobases present near the mouth to macerate food.",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Yang",
+"year": "2018",
+"title": "Early Cambrian fuxianhuiids from China reveal origin of the gnathobasic protopodite in euarthropods",
+"doi": "10.1038/s41467-017-02754-z"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Jiao DG, Pates S, Lerosey-Aubril R, Ortega-Hernández J, Yang",
+"title": "New multipodomerous appendages of stem-group euarthropods from the Cambrian (Stage 4) Guanshan Konservat-Lagerstätte.",
+"doi": "10.1098/rsos.211134",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2019,
+"authors": "Yang J, Ortega-Hernández J, Drage HB, Du KS, Zhang XG.",
+"title": "Ecdysis in a stem-group euarthropod from the early Cambrian of China.",
+"doi": "10.1038/s41598-019-41911-w",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2018,
+"authors": "Yang J, Ortega-Hernández J, Legg DA, Lan T, Hou JB, Zhang XG",
+"title": "Early Cambrian fuxianhuiids from China reveal origin of the gnathobasic protopodite in euarthropods.",
+"doi": "10.1038/s41467-017-02754-z",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 8,
+"suggested": [
+[
+1,
+"life",
+"20211117 Alacaris mirabilis.png"
+],
+[
+3,
+"fossil",
+"Alacaris multinoda fossil (cropped).jpg"
+],
+[
+4,
+"fossil",
+"Alacaris multinoda fossil.jpg"
+],
+[
+5,
+"fossil",
+"Alacaris restoration.jpg"
+],
+[
+6,
+"fossil",
+"Aria 2021 Fossil arthropods.jpg"
+],
+[
+8,
+"fossil",
+"Izquierdo-López & Caron 2024 sf21.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Alacaris.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"age",
 "formations",
 "silhouette"
 ]
@@ -8178,6 +8296,192 @@
 "silhouette"
 ]
 },
+"Balhuticaris": {
+"name": "Balhuticaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Izquierdo-López and Caron 2022",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Balhuticaris voltae",
+"source": "Wikipedia taxobox, revision 1393853727"
+},
+"species": [
+{
+"name": "Balhuticaris voltae",
+"authority": "Izquierdo-López and Caron 2022",
+"first_ma": 506.5,
+"last_ma": 497
+}
+],
+"age": {
+"first_ma": 506.5,
+"last_ma": 497,
+"early": "Miaolingian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Stephen",
+"country": "Canada",
+"interval": "Middle Cambrian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Mandibulata",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "A. Izquierdo-López and J. Caron. 2022. Extreme multisegmentation in a giant bivalved arthropod from the Cambrian Burgess Shale. iScience 25(7)",
+"wikipedia": {
+"title": "Balhuticaris",
+"revid": 1393853727,
+"lead": "Balhuticaris is a genus of extinct bivalved (referring to the carapace) hymenocarine arthropod that lived in the Cambrian aged Burgess Shale in what is now British Columbia around 506 million years ago. This extremely multisegmented (with over 100 segments) arthropod is the largest member of the group, and it was even one of the largest animals of the Cambrian, with individuals reaching lengths of 245 mm (9 in). Fossils of this animal suggests that gigantism occurred in more groups of Arthropoda than had been previously thought. It also presents the possibility that bivalved arthropods were very diverse, and filled in a lot of ecological niches. The hymenocarines were an order of primitive mandibulates, the arthropod group that includes crustaceans, insects, myriapods and their relatives, that lived throughout the Cambrian period.",
+"facts": "Several dozen species are known from Cambrian deposits, and ranged in size from smaller species like Fibulacaris nereidis reaching a length of 2 cm (0.79 in) long, to larger ones like B. == Discovery and Etymology == This arthropod was described in 2022 based on 11 specimens found in the Burgess Shale between 2014 and 2018, more specifically in the Marble canyon locality. By 2020, scientists realized that these fossils represented a new species. The holotype specimen and several others are nearly or fully complete with possible neural and other soft tissues having been preserved. This animal's body was very long, and had extreme segmentation compared to other Cambrian arthropods, with over 100 distinct segments. In total this creature had about 110 pairs of biramous limbs, the most of any Cambrian-aged arthropod. Suspension and deposit feeding can also be readily ruled out due to lack of features needed for these lifestyles in B. Currently it is thought to have suctioned in prey in water currents through a ventral groove. The animal probably swam while it fed, similar to leptostracan and anostracan crustaceans. Well-preserved specimens of primitive chordate Metaspriggina are also known from there.",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Izquierdo-López",
+"year": "July",
+"title": "Extreme multisegmentation in a giant bivalved arthropod from the Cambrian Burgess Shale",
+"doi": "10.1016/j.isci.2022.104675"
+},
+{
+"n": 2,
+"who": "Izquierdo-López",
+"year": "2019",
+"title": "A possible case of inverted lifestyle in a new bivalved arthropod from the Burgess Shale",
+"doi": "10.1098/rsos.191350"
+},
+{
+"n": 3,
+"who": "O'Flynn",
+"year": "2022",
+"title": "A new euarthropod with large frontal appendages from the early Cambrian Chengjiang biota",
+"doi": "10.26879/1167"
+},
+{
+"n": 4,
+"who": "Izquierdo-López",
+"year": "Augu",
+"title": "The Cambrian Odaraia alata and the colonization of nektonic suspension-feeding niches by early mandibulates",
+"doi": "10.1098/rspb.2024.0622"
+},
+{
+"n": 5,
+"who": "Briones-Fourzán",
+"year": "1 Ju",
+"title": "Aspects of the biology of the giant isopod ''Bathynomus giganteus'' A. Milne Edwards, 1879 (Flabellifera: Ciro",
+"doi": "10.2307/1548464"
+},
+{
+"n": 6,
+"who": "",
+"year": "Octo",
+"title": "Leptostraca",
+"doi": ""
+},
+{
+"n": 7,
+"who": "",
+"year": "2007",
+"title": "The Light and Smith Manual: Intertidal Invertebrates from Central California to Oregon",
+"doi": ""
+},
+{
+"n": 8,
+"who": "McCormick",
+"year": "1998",
+"title": "Independent testing of a paleobiological hypothesis: the optical design of two Ordovician pelagic trilobites r",
+"doi": "10.1666/0094-8373(1998)024[0235:ITOAPH]2.3.CO;2"
+},
+{
+"n": 9,
+"who": "Butterfield",
+"year": "2003",
+"title": "Exceptional Fossil Preservation and the Cambrian Explosion",
+"doi": "10.1093/icb/43.1.166"
+},
+{
+"n": 10,
+"who": "Butterfield",
+"year": "2006",
+"title": "Hooking some stem-group\" worms\": fossil lophotrochozoans in the Burgess Shale",
+"doi": "10.1002/bies.20507"
+},
+{
+"n": 11,
+"who": "Conway Morris",
+"year": "1986",
+"title": "Community structure of the Middle Cambrian Phyllopod Bed (Burgess Shale)",
+"doi": ""
+},
+{
+"n": 12,
+"who": "",
+"year": "1985",
+"title": "The largest Cambrian animal, Anomalocaris, Burgess Shale, British Columbia",
+"doi": "10.1098/rstb.1985.0096"
+},
+{
+"n": 13,
+"who": "Aria",
+"year": "2017",
+"title": "Burgess Shale fossils illustrate the origin of the mandibulate body plan",
+"doi": "10.1038/nature22080"
+},
+{
+"n": 14,
+"who": "Izquierdo-López",
+"year": "2021",
+"title": "A Burgess Shale mandibulate arthropod with a pygidium: a case of convergent evolution",
+"doi": "10.1002/spp2.1366"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Izquierdo-López A, Caron JB.",
+"title": "Extreme multisegmentation in a giant bivalved arthropod from the Cambrian Burgess Shale.",
+"doi": "10.1016/j.isci.2022.104675",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+2,
+"life",
+"Balhuticaris.png"
+]
+],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/earlyanimals: Balhuticaris.jpg"
+},
+"silhouette": {
+"matched": "Mandibulata",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Banffia": {
 "name": "Banffia",
 "extant": false,
@@ -8539,6 +8843,114 @@
 "images",
 "silhouette"
 ]
+},
+"Batofasciculus": {
+"name": "Batofasciculus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Hou et al. 1999",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Batofasciculus ramificans",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Batofasciculus ramificans",
+"authority": "Hou et al. 1999",
+"first_ma": 521,
+"last_ma": 514.5
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 514.5,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 5
+},
+"formations": [
+{
+"formation": "Heilinpu",
+"country": "China",
+"interval": "Early Cambrian",
+"n": 3
+},
+{
+"formation": "Yuanshan",
+"country": "China",
+"interval": "Atdabanian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Scleroctenophora",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "Q. Ou, S. Xiao, J. Han, G. Sun, F. Zhang, Z. Zhang, and D. Shu. 2015. A vanished history of skeletonization in Cambrian comb jellies. Science Advances 1(6)",
+"wikipedia": {
+"title": "Batofasciculus",
+"revid": 1368075110,
+"lead": "Batofasciculus is an extinct genus of scleroctenophoran comb jellies (members of the phylum Ctenophora). It lived during the early Cambrian period as a member of the Chengjiang biota. This genus currently only contains one species, Batofasciculus ramificans, making it monotypic. == Taxonomy == When this genus was originally described by Hou et al. 1999, it was classified with an uncertain phylogenetic placement.",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Ou",
+"year": "3 Ju",
+"title": "A vanished history of skeletonization in Cambrian comb jellies",
+"doi": "10.1126/sciadv.1500092"
+},
+{
+"n": 2,
+"who": "",
+"year": "",
+"title": "WoRMS - World Register of Marine Species - Out of scope",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "Xianguang Hou, David J. Siveter, Derek J. Siveter, Richard J",
+"title": "Species Recorded from the Chengjiang Biota",
+"doi": "10.1002/9781118896372.ch28",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+2,
+"fossil",
+"20251216 Batofasciculus ramificans in the Chengjiang Fossil Site "
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Batofasciculus.jpg"
+},
+"silhouette": {
+"matched": "Scleroctenophora",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
 },
 "Beidazoon": {
 "name": "Beidazoon",
@@ -11585,6 +11997,50 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Cambrotentacus": {
+"name": "Cambrotentacus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Cambrotentacus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
 },
 "Cambrothyra": {
 "name": "Cambrothyra",
@@ -17442,6 +17898,171 @@
 "wikipedia"
 ]
 },
+"Clypecaris": {
+"name": "Clypecaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Hou 1997",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Clypecaris serrata",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Clypecaris serrata",
+"authority": "Yang et al. 2016",
+"first_ma": 521,
+"last_ma": 514.5
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 514.5,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Hongjingshao",
+"country": "China",
+"interval": "Stage 3",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Arthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. K. Bambach, A. M. Bush, and D. H. Erwin. 2007. Supplement to Autecology and the filling of ecospace: Key metazoan radiations. Palaeontology 50(1):1-22",
+"wikipedia": {
+"title": "Clypecaris",
+"revid": 1332560789,
+"lead": "Clypecaris is genus of bivalved Cambrian arthropod known from the Chengjiang biota of Yunnan, China. The genus was initially described for the type species C. pteroidea by Hou, 1999. A second species C. serrata was described by Yang et al.",
+"facts": "in 2016.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Yang",
+"year": "2016",
+"title": "A predatory bivalved euarthropod from the Cambrian (Stage 3) Xiaoshiba Lagerstätte, South China",
+"doi": "10.1038/srep27709"
+},
+{
+"n": 2,
+"who": "Izquierdo-López",
+"year": "Nove",
+"title": "A Burgess Shale mandibulate arthropod with a pygidium: a case of convergent evolution",
+"doi": "10.1002/spp2.1366"
+},
+{
+"n": 3,
+"who": "Izquierdo-López",
+"year": "2019",
+"title": "A possible case of inverted lifestyle in a new bivalved arthropod from the Burgess Shale",
+"doi": "10.1098/rsos.191350"
+},
+{
+"n": 4,
+"who": "Zhai",
+"year": "Janu",
+"title": "Three-Dimensionally Preserved Appendages in an Early Cambrian Stem-Group Pancrustacean",
+"doi": "10.1016/j.cub.2018.11.060"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Jun Zhao, Guobiao Li, Paul A. Selden",
+"title": "Waptia-like Euarthropods from Burgess - Shale - type Biotas in the Early Cambrian of Eastern Yunnan, China",
+"doi": "10.30564/jgr.v2i2.940",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Jie Yang, Javier Ortega‐Hernández, Tian Lan, Jin‐bo Hou, Xi-",
+"title": "A predatory bivalved euarthropod from the Cambrian (Stage 3) Xiaoshiba Lagerstätte, South China",
+"doi": "10.1038/srep27709",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 13,
+"suggested": [
+[
+2,
+"life",
+"Cambrian bivalved euarthropods.webp"
+],
+[
+11,
+"life",
+"Clypecaris serrata.jpg"
+],
+[
+12,
+"life",
+"Clypecaris serrata.png"
+],
+[
+5,
+"fossil",
+"Clypecaris pteroidea YKLP 13970.png"
+],
+[
+6,
+"fossil",
+"Clypecaris serrata Holotype.webp"
+],
+[
+7,
+"fossil",
+"Clypecaris serrata YKLP 12325a.png"
+],
+[
+8,
+"fossil",
+"Clypecaris serrata and C. pteroidea.webp"
+],
+[
+9,
+"fossil",
+"Clypecaris serrata paratypes.jpg"
+],
+[
+10,
+"fossil",
+"Clypecaris serrata paratypes.webp"
+]
+],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/earlyanimals: Clypecaris.jpg"
+},
+"silhouette": {
+"matched": "Arthropoda",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Coenocharopa": {
 "name": "Coenocharopa",
 "extant": true,
@@ -19227,6 +19848,199 @@
 "type_species",
 "silhouette"
 ]
+},
+"Ctenocaris": {
+"name": "Ctenocaris",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Ctenocaris.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
+"Ctenorhabdotus": {
+"name": "Ctenorhabdotus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Conway Morris and Collins 1996",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Ctenorhabdotus capulus",
+"source": "Wikipedia taxobox, revision 1378608891"
+},
+"species": [
+{
+"name": "Ctenorhabdotus campanelliformis",
+"authority": "Parry et al. 2021",
+"first_ma": 506.5,
+"last_ma": 497
+}
+],
+"age": {
+"first_ma": 509.7,
+"last_ma": 497,
+"early": "Series 2-Miaolingian",
+"late": "Miaolingian",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Burgess Shale",
+"country": "Canada",
+"interval": "Delamaran",
+"n": 3
+},
+{
+"formation": "Marjum",
+"country": "United States",
+"interval": "Middle Cambrian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Ctenophora",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. A. Parry, R. Lerosey-Aubril, J. C. Weaver, and J. Ortega-Hernández. 2021. Cambrian comb jellies from Utah illuminate the early evolution of nervous and sensory systems in ctenophores. iScience 24(9)",
+"wikipedia": {
+"title": "Ctenorhabdotus",
+"revid": 1378608891,
+"lead": "Ctenorhabdotus is a genus of early ctenophore (or comb jelly) known from two species: the type species Ctenorhabdotus capulus, known from several specimens recovered from the Burgess Shale of British Columbia, and Ctenorhabdotus campanelliformis, known only from the holotype UMNH.IP.6125 from the Marjum Formation of Utah. It represents an intermediate between the scleroctenophores and crown-group ctenophores, having primitive traits, like an oral skirt and remnants of the scleroctenophore skeleton, that are absent in modern ctenophores, but also being largely soft-bodied like crown-group ctenophores. == Etymology == The genus name Ctenorhabdotus originates from the Greek words ktenos \"comb\" and rhabdotos \"striped\", and refers to the pronounced stripe-like preservation of the comb rows in C. capulus. The specific name of C.",
+"facts": "== Description == Ctenorhabdotus is a pelagic ctenophore with a body length of 14.5 mm (for C. campanelliformis) or between 16-70 mm (for C. capulus is typically box-like, with flat oral and aboral ends and roughly parallel sides, but can also be spherical in more contracted specimens. Unlike modern ctenophores but like its fellow Burgess Shale ctenophore Xanioascus, Ctenorhabdotus had 24 comb rows grouped into eight sets of three comb rows each. campanelliformis, the longitudinal nerves merged with a circumoral nerve ring, which may have controlled the oral skirt during feeding. It and other Cambrian ctenophores  had large mouths and likely fed by engulfing large prey items, unlike modern ctenophores which primarily feed using paired tentacles. The mouth in Ctenorhabdotus was surrounded by a large oral skirt, which likely aided in swallowing their prey. Extant beroid ctenophores feed in a similar manner, and the circumoral nerve net found in beroids may be functionally analogous to the circumoral nerve ring in Ctenorhabdotus campanelliformis. Five specimens have been found within the Greater Phyllopod bed (Walcott Quarry), where Ctenorhabdotus makes up less than 0.1% of the population. Specimens usually show only little evidence of decay. The holotype and only known specimen of Ctenorhabdotus campanelliformis, UMNH.IP.6125, is most likely from the Marjum Formation (Drumian, lo",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Morris",
+"year": "1996",
+"title": "Middle Cambrian Ctenophores from the Stephen Formation, British Columbia, Canada",
+"doi": "10.1098/rstb.1996.0024"
+},
+{
+"n": 2,
+"who": "",
+"year": "2023",
+"title": "Ctenorhabdotus capulus",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Parry",
+"year": "2021",
+"title": "Cambrian comb jellies from Utah illuminate the early evolution of nervous and sensory systems in ctenophores",
+"doi": "10.1016/j.isci.2021.102943"
+},
+{
+"n": 4,
+"who": "Caron",
+"year": "Octo",
+"title": "Taphonomy of the Greater Phyllopod Bed community, Burgess Shale",
+"doi": "10.2110/palo.2003.P05-070R"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Anna Ferraioli, Paula Miramón-Puértolas, Paula Emilia Altenk",
+"title": "Ancient nervous system architecture in a living ctenophore",
+"doi": "10.64898/2026.05.20.726345",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Luke A. Parry, Rudy Lerosey‐Aubril, James Christopher Weaver",
+"title": "Cambrian comb jellies from Utah illuminate the early evolution of nervous and sensory systems in ctenophores",
+"doi": "10.1016/j.isci.2021.102943",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2021,
+"authors": "Javier Ortega‐Hernández, Luke A. Parry, Rudy Lerosey‐Aubril,",
+"title": "NEW CAMBRIAN FOSSILS FROM UTAH ILLUMINATE THE EARLY EVOLUTION OF NERVOUS AND SENSORY SYSTEMS IN CTENOPHORES",
+"doi": "10.1130/abs/2021am-369212",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1996,
+"authors": "Simon Conway Morris, Desmond H. Collins",
+"title": "Middle Cambrian ctenophores from the Stephen Formation, British Columbia, Canada",
+"doi": "10.1098/rstb.1996.0024",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [
+[
+1,
+"fossil",
+"Paratype MCZ.IP.101681 of Ctenorhabdotus capulus.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Ctenorhabdotus.jpg"
+},
+"silhouette": {
+"matched": "Ctenophora",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
 },
 "Cucumericrus": {
 "name": "Cucumericrus",
@@ -21028,6 +21842,183 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Dicranocaris": {
+"name": "Dicranocaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Briggs et al. 2008",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Dicranocaris guntherorum",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Dicranocaris guntherorum",
+"authority": "Briggs et al. 2008",
+"first_ma": 506.5,
+"last_ma": 497
+}
+],
+"age": {
+"first_ma": 506.5,
+"last_ma": 497,
+"early": "Miaolingian",
+"late": "",
+"source": "PBDB",
+"occurrences": 6
+},
+"formations": [
+{
+"formation": "Marjum",
+"country": "United States",
+"interval": "Middle Cambrian",
+"n": 3
+},
+{
+"formation": "Wheeler Shale",
+"country": "United States",
+"interval": "Marjumian",
+"n": 2
+},
+{
+"formation": "Wheeler",
+"country": "United States",
+"interval": "Middle Cambrian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Arachnomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. E. G. Briggs, B. S. Lieberman, J. R. Hendricks, S. L. Halgedahl, and R. D. Jarrard. 2008. Middle Cambrian arthropods from Utah. Journal of Paleontology 82(2):238-254",
+"wikipedia": {
+"title": "Dicranocaris",
+"revid": 1359419213,
+"lead": "Dicranocaris is an extinct genus of arthropod that lived in the Wheeler Shale formation of what is now modern day Utah during Drumian of the Cambrian period. The type and only species is Dicranocaris guntherorum. == Morphology == Dicranocaris measured up to 10 cm in body length. The dorsal exoskeleton (tergite) consists of a semicircular cephalic (head) shield followed by a 12-segmented trunk. At least the second to fifth trunk segments possess tergopleurae (lateral extension of trunk tergite) and the last 3 segments are tube-like.",
+"facts": "Cephalic and trunk appendages are evident in some fossil materials, especially the laterally-preserved specimens. However, details are obscured by their poor preservation, and the identification of those lateral specimens as D. A material once though to be Dicranocaris was later described as Dytikosicula in 2015, but this might be synonymous with Dicranocaris after all. In 2020, another putative Dicranocaris specimen was later identified as Messorocaris.",
+"original_guess": 2
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "Dicranocaris",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Briggs",
+"year": "2008",
+"title": "Middle Cambrian arthropods from Utah",
+"doi": "10.1666/06-086.1"
+},
+{
+"n": 3,
+"who": "Hendricks",
+"year": "May ",
+"title": "New phylogenetic insights into the Cambrian radiation of arachnomorph arthropods",
+"doi": "10.1666/07-017.1"
+},
+{
+"n": 4,
+"who": "Conway Morris",
+"year": "2015",
+"title": "New records of Burgess Shale-type taxa from the middle Cambrian of Utah",
+"doi": "10.1017/jpa.2015.26"
+},
+{
+"n": 5,
+"who": "Ortega‐Hernández",
+"year": "2013",
+"title": "The phylogeny of aglaspidid arthropods and the internal relationships within Artiopoda",
+"doi": "10.1111/j.1096-0031.2012.00413.x"
+},
+{
+"n": 6,
+"who": "Edgecombe",
+"year": "2017",
+"title": "A new aglaspidid-like euarthropod from the lower Cambrian Emu Bay Shale of South Australia",
+"doi": "10.1017/S0016756815001053"
+},
+{
+"n": 7,
+"who": "Lerosey-Aubril",
+"year": "Janu",
+"title": "Messorocaris , a new sanctacaridid-like arthropod from the middle Cambrian Wheeler Formation (Utah, USA)",
+"doi": "10.1017/S0016756817000504"
+},
+{
+"n": 8,
+"who": "Lerosey‐Aubril",
+"year": "2020",
+"title": "New exceptionally preserved panarthropods from the Drumian Wheeler Konservat‐Lagerstätte of the House Range of",
+"doi": "10.1002/spp2.1307"
+},
+{
+"n": 9,
+"who": "Lerosey-Aubril",
+"year": "2026",
+"title": "A chelicera-bearing arthropod reveals the Cambrian origin of chelicerates",
+"doi": "10.1038/s41586-026-10284-2"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Simon Conway Morris, Paul A. Selden, Glade Gunther, Paul G. ",
+"title": "New records of Burgess Shale-type taxa from the middle Cambrian of Utah",
+"doi": "10.1017/jpa.2015.26",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2008,
+"authors": "Jonathan R. Hendricks, Bruce S. Lieberman",
+"title": "New phylogenetic insights into the Cambrian radiation of arachnomorph arthropods",
+"doi": "10.1666/07-017.1",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2008,
+"authors": "Derek E. G. Briggs, Bruce S. Lieberman, Jonathan R. Hendrick",
+"title": "Middle Cambrian arthropods from Utah",
+"doi": "10.1666/06-086.1",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Dicranocaris.jpg"
+},
+"silhouette": {
+"matched": "Arachnomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
 },
 "Dictyoropa": {
 "name": "Dictyoropa",
@@ -24012,6 +25003,140 @@
 "images"
 ]
 },
+"Eoporpita": {
+"name": "Eoporpita",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"PBDB: subjective synonym of Aspidella"
+],
+"has_entry": false,
+"authority": {
+"value": "Wade 1972",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Eoporpita medusa",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Eoporpita medusa",
+"authority": "Wade 1972",
+"first_ma": 635,
+"last_ma": 538.8
+}
+],
+"age": {
+"first_ma": 720,
+"last_ma": 516,
+"early": "Cryogenian",
+"late": "Stage 3",
+"source": "PBDB",
+"occurrences": 139
+},
+"formations": [
+{
+"formation": "Chernyi Kamen",
+"country": "Russia",
+"interval": "Ediacaran",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Problematica",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Eoporpita",
+"revid": 1374126811,
+"lead": "Eoporpita is a disc or ellipse-shaped Ediacaran fossil with unsure taxonomy/classification. It is known from its type species, Eoporpita medusa, the only species within the genus Eoporpita. == Classification debate/interpretations == There are a few different interpretations of Eoporpita's taxonomy. The taxobox to the right describes Eoporpita as Mary Wade first did in 1972 as a Hydrozoa member and within the phylum Cnidaria. However, more recently, Eoporpita has been reinterpreted as either a benthic organism like a xenophyophore or the internal contents of Aspidella, together forming a holdfast for a frond-like organism.",
+"facts": "Its average radius is from 2 to over 8 cm. The outer series of 'tentacles,' interpreted as dactylozooids, are all about the same length. On the other hand, the inner series of 'tentacles,' interpreted as gonozooids, are shorter but of varying lengths. The outer series of 'lobes' are all of relatively the same length, while the inner 'lobes' are shorter but of varying lengths. When describing Eoporpita in 1972, Mary Wade noticed slight similarities in their affinities. == Occurrence == Specimens of Eoporpita have been found in: Flinders Ranges, Australia Mackenzie Mountains, Northwest Territories, Canada White Sea, Russia == See also == List of Ediacaran genera Aspidella == References ==",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "Hydrozoa and Scyphozoa and other medusoids from the Precambrian Ediacara fauna, South Australia {{!",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Fedonkin",
+"year": "2007",
+"title": "The Rise of Animals: Evolution and Diversification of the Kingdom Animalia",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Seilacher",
+"year": "2003",
+"title": "Ediacaran biota: The dawn of animal life in the shadow of giant protists",
+"doi": "10.2517/prpsj.7.43"
+},
+{
+"n": 4,
+"who": "Burzynski",
+"year": "2017",
+"title": "The ins and outs of Ediacaran discs",
+"doi": "10.1016/j.precamres.2017.08.012"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "Greg Burzynski, Guy M. Narbonne, Thomas Alexander Dececchi, ",
+"title": "The ins and outs of Ediacaran discs",
+"doi": "10.1016/j.precamres.2017.08.012",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2017,
+"authors": "Burzynski, Gregory",
+"title": "Ediacaran Discs: Elucidating the Form and Function of the Discoid Fossils at the Root of Metazoan Evolution",
+"doi": "10.83197/9757",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2014,
+"authors": "Guy M. Narbonne, Marc Laflamme, Peter William Trusler, Rober",
+"title": "Deep-Water Ediacaran Fossils from Northwestern Canada: Taphonomy, Ecology, and Evolution",
+"doi": "10.1666/13-053",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [
+[
+1,
+"fossil",
+"Eoporpita fossil.png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Eoporpita.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"silhouette"
+]
+},
 "Epibaion": {
 "name": "Epibaion",
 "extant": false,
@@ -24130,6 +25255,159 @@
 "wikipedia",
 "literature",
 "images",
+"silhouette"
+]
+},
+"Ercaicunia": {
+"name": "Ercaicunia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Luo et al. 1999",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Ercaicunia multinodosa",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Ercaicunia multinodosa",
+"authority": "Luo et al. 1999",
+"first_ma": 521,
+"last_ma": 514.5
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 514.5,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 8
+},
+"formations": [
+{
+"formation": "Yu'anshan",
+"country": "China",
+"interval": "Nangaoian",
+"n": 6
+},
+{
+"formation": "Yuanshan",
+"country": "China",
+"interval": "Atdabanian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Hymenostraca",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Hymenostraca",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "T. A. Hegna, J. Luque, and J. A. Wolfe. 2020. The fossil record of the Pancrustacea.  In M. Thiel, G. C. B. Poore (eds.), The Natural History of the Crustacea. Evolution and Biogeography of the Crustacea 8:21-52",
+"wikipedia": {
+"title": "Ercaicunia",
+"revid": 1353913306,
+"lead": "Ercaicunia is genus of bivalved Cambrian arthropod from the Chengjiang biota of Yunnan, China. It contains a single species, Ercaicunia multinodosa that was described by Luo et al. in 1999. The total length of the body ranges from 8 to 11 millimetres (0.31 to 0.43 in). The bivalved carapace covered about a third of the total body-length, and has up to six serrations on its forward edge.",
+"facts": "The trunk has 16 pairs of biramous appendages. Specimens were CT scanned in 2019, which suggested it to be a stem-group crustacean.",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Luo",
+"year": "1999",
+"title": "Early Cambrian Chengjiang Fauna From Kunming Region, China.",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Zhai",
+"year": "Janu",
+"title": "Three-Dimensionally Preserved Appendages in an Early Cambrian Stem-Group Pancrustacean",
+"doi": "10.1016/j.cub.2018.11.060"
+},
+{
+"n": 3,
+"who": "-López",
+"year": "July",
+"title": "Extreme multisegmentation in a giant bivalved arthropod from the Cambrian Burgess Shale",
+"doi": "10.1016/j.isci.2022.104675"
+},
+{
+"n": 4,
+"who": "Izquierdo-López",
+"year": "Nove",
+"title": "A Burgess Shale mandibulate arthropod with a pygidium: a case of convergent evolution",
+"doi": "10.1002/spp2.1366"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Li Y, Yang Z, Zhou Z.",
+"title": "Computational Fluid Dynamics to Investigate the Possible Behavior of &lt;i&gt;Ercaicunia multinodosa&lt;/i&gt; While Swimming Inverted on th",
+"doi": "10.3390/biology15151252",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Yu-Han Li, Zupeng Zhou, Dayou Zhai, Robert J. O’Flynn, Jun T",
+"title": "Hydrodynamics and sliding posture analysis of the Cambrian arthropod Ercaicunia multinodosa",
+"doi": "10.1016/j.palwor.2022.09.005",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2020,
+"authors": "Michel Schmidt, Yu Liu, Dayou Zhai, Xianguang Hou, Roland R.",
+"title": "Moving legs: A workflow on how to generate a flexible endopod of the 518 million‐year‐old Chengjiang arthropod Ercaicunia multinodosa using ",
+"doi": "10.1002/jemt.23628",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2018,
+"authors": "Dayou Zhai, Javier Ortega‐Hernández, Joanna M. Wolfe, Xiangu",
+"title": "Three-Dimensionally Preserved Appendages in an Early Cambrian Stem-Group Pancrustacean",
+"doi": "10.1016/j.cub.2018.11.060",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 4,
+"suggested": [
+[
+4,
+"fossil",
+"YKLP 16201 Ercaicunia multinodosa.jpg"
+]
+],
+"unsure": [
+[
+3,
+"Ercaicunia multinodosa pennetta.png"
+]
+],
+"oa_figures": 7,
+"sheet": "sheets/earlyanimals: Ercaicunia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
 "silhouette"
 ]
 },
@@ -24703,6 +25981,50 @@
 "silhouette"
 ]
 },
+"Evandavia": {
+"name": "Evandavia",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Evandavia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Evmiaksia": {
 "name": "Evmiaksia",
 "extant": false,
@@ -25242,6 +26564,179 @@
 "silhouette"
 ]
 },
+"Fasciculus": {
+"name": "Fasciculus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Simonetta & Delle Cave 1978",
+"source": "Wikipedia taxobox, revision 1382136970"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 505.0,
+"last_ma": 505.0,
+"early": "Wuliuan",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossil range|505|505|[[Wuliuan]]}}\", revision 1382136970"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Ctenophora",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Fasciculus",
+"revid": 1382136970,
+"lead": "Fasciculus is an extinct genus of stem-group ctenophores. It contains one species: the type species Fasciculus vesanus, known only from the holotype USNM 139215, found in the Phyllopod bed of the Burgess Shale. F. vesanus is unique among both crown-group and stem-group ctenophores for its large number of comb rows (80 comb rows in total) that were arranged in central and marginal zones rather than radially as in other ctenophores. == Etymology == The genus name Fasciculus originates from the Latin word fasciculus \"bundle,\" referring to the large number of comb rows in F.",
+"facts": "== Description == Fasciculus is a pelagic ctenophore known only from the holotype of F. vesanus, USNM 139215. The specimen is incomplete and lacks an oral region, but the preserved portion is semicircular, with a maximum body width of 103 mm and a body length of 58 mm. The central comb rows were elongate and approximately the same length, but were offset orally away from the midline. In contrast, each marginal zone was composed of 16 pairs of serially arranged comb rows. The marginal comb rows were much shorter than the central comb rows, but gradually lengthened away from the midline. In total, Fasciculus had 80 comb rows, comprising 16 central comb rows and 64 marginal comb rows. The comb rows in both the central and marginal zones were subparallel through most of their length, but tapered to a point at both ends. The only known specimen of Fasciculus also preserved four tetraradially arranged 'lobate organs' that expanded in width orally. Some of the comb rows of Fasciculus preserve a thin strand running along the midline. However, its mode of feeding cannot be determined, as the oral region is unknown. The holotype and only known specimen, USNM 139215, was found within the Greater Phyllopod bed (Walcott Quarry). Archived from the original on 2020-11-12. Retrieved 2023-01-21.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "1996",
+"title": "Middle Cambrian ctenophores from the Stephen Formation, British Columbia, Canada",
+"doi": "10.1098/rstb.1996.0024"
+},
+{
+"n": 2,
+"who": "",
+"year": "2023",
+"title": "Fasciculus vesanus",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Zhao",
+"year": "2019",
+"title": "Cambrian Sessile, Suspension Feeding Stem-Group Ctenophores and Evolution of the Comb Jelly Body Plan",
+"doi": "10.1016/j.cub.2019.02.036"
+},
+{
+"n": 4,
+"who": "Parry",
+"year": "2021",
+"title": "Cambrian comb jellies from Utah illuminate the early evolution of nervous and sensory systems in ctenophores",
+"doi": "10.1016/j.isci.2021.102943"
+},
+{
+"n": 5,
+"who": "",
+"year": "2011",
+"title": "''Fasciculus vesanus''",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Takemura H, Kaneko T, Sherwood CC, Johnson GA, Axer M, Hecht",
+"title": "A prominent vertical occipital white matter fasciculus unique to primate brains.",
+"doi": "10.1016/j.cub.2024.06.034",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2000,
+"authors": "Martina Bundschuh, Sinisa‐Josef Balog",
+"title": "Fasciculus Rogus Nov. Isp., an Endolithic Trace Fossil",
+"doi": "10.1080/10420940009380153",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 1886,
+"authors": "George Jennings Hinde",
+"title": "I.–Note on Eophyton? explanatum, Hicks, and on Hyalostelia (Pyritonema) fasciculus, M'Coy, sp.",
+"doi": "10.1017/s0016756800466999",
+"oa": false,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "Anna Ferraioli, Paula Miramón-Puértolas, Paula Emilia Altenk",
+"title": "Ancient nervous system architecture in a living ctenophore",
+"doi": "10.64898/2026.05.20.726345",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2025,
+"authors": "Eucharist Kun, Mashaal Sohail, Vagheesh M. Narasimhan",
+"title": "The trait-specific timing of accelerated genomic change in the human lineage",
+"doi": "10.1016/j.xgen.2024.100740",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2025,
+"authors": "Herting MM, Burnor E, Ahmadi H, Eckel SP, Gauderman W, Schwa",
+"title": "Air Pollution Exposure, Prefrontal Connectivity, and Emotional Behavior in Early Adolescence.",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2024,
+"authors": "van den Hoven E, Reisert M, Musso M, Glauche V, Rijntjes M, ",
+"title": "Time to bury the chisel: a continuous dorsal association tract system.",
+"doi": "10.1007/s00429-024-02829-w",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2024,
+"authors": "Boyle R.",
+"title": "Medial and lateral vestibulospinal projections to the cervical spinal cord of the squirrel monkey.",
+"doi": "10.3389/fneur.2024.1513132",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"life",
+"Fasciculus reconstruction.png"
+]
+],
+"unsure": [],
+"oa_figures": 8,
+"sheet": "sheets/earlyanimals: Fasciculus.jpg"
+},
+"silhouette": {
+"matched": "Ctenophora",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations"
+]
+},
 "Fectola": {
 "name": "Fectola",
 "extant": true,
@@ -25517,6 +27012,119 @@
 "silhouette": null,
 "distribution": null,
 "gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"silhouette"
+]
+},
+"Fibulacaris": {
+"name": "Fibulacaris",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Fibulacaris",
+"revid": 1390843776,
+"lead": "Fibulacaris is a monotypic genus of fossil arthropod known only by one species, Fibulacaris nereidis, discovered from the Cambrian Burgess Shale of Canada. It was characterized by a bivalved carapace with an inverted rostrum, sandwiching the slender body with stalked eyes and homonomous appendages. It was probably an actively swimming filter feeder and possibly swam upside-down like some branchiopod crustaceans and horseshoe crabs. Phylogenetic analysis suggest it was a relative or member of Hymenocarina, which contains other bivalved arthropods. == Description == The head is completely covered by the carapace and the anterior part of the body curves ventrally, directing the head and the mouth opening posteriorly.",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Izquierdo-López",
+"year": "2019",
+"title": "A possible case of inverted lifestyle in a new bivalved arthropod from the Burgess Shale",
+"doi": "10.1098/rsos.191350"
+},
+{
+"n": 2,
+"who": "Izquierdo-López",
+"year": "2021",
+"title": "A Burgess Shale mandibulate arthropod with a pygidium: a case of convergent evolution",
+"doi": "10.1002/spp2.1366"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Izquierdo-López A, Caron JB.",
+"title": "A possible case of inverted lifestyle in a new bivalved arthropod from the Burgess Shale.",
+"doi": "10.1098/rsos.191350",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 12,
+"suggested": [
+[
+4,
+"life",
+"FibulaCaris.png"
+],
+[
+10,
+"life",
+"Fibulacaris nereidis.jpg"
+],
+[
+5,
+"fossil",
+"Fibulacaris nereidae anatomy.jpg"
+],
+[
+6,
+"fossil",
+"Fibulacaris nereidae specimens.jpg"
+],
+[
+7,
+"fossil",
+"Fibulacaris nereidis Holotype drawing.jpg"
+],
+[
+8,
+"fossil",
+"Fibulacaris nereidis Holotype.jpg"
+],
+[
+9,
+"fossil",
+"Fibulacaris nereidis general anatomy.jpg"
+],
+[
+11,
+"fossil",
+"General anatomy and gut preservation of Fibulacaris nereidae.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 7,
+"sheet": "sheets/earlyanimals: Fibulacaris.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
 "species",
 "type_species",
 "age",
@@ -25957,6 +27565,82 @@
 "literature",
 "images",
 "silhouette"
+]
+},
+"Forfexicaris": {
+"name": "Forfexicaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Hou 1999",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 508.2,
+"last_ma": 499.5,
+"early": "Series 2-Miaolingian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Jince",
+"country": "Czech Republic",
+"interval": "Solvan–Menevian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Arthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. K. Bambach, A. M. Bush, and D. H. Erwin. 2007. Supplement to Autecology and the filling of ecospace: Key metazoan radiations. Palaeontology 50(1):1-22",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 5,
+"suggested": [
+[
+3,
+"life",
+"Forfexicaris valida.jpg"
+],
+[
+2,
+"fossil",
+"Forfexicaris valida Hou.png"
+]
+],
+"unsure": [
+[
+4,
+"Hous bivalved arthropods Forfexicaris Yunnanocaris Occacaris.png"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Forfexicaris.jpg"
+},
+"silhouette": {
+"matched": "Arthropoda",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"wikipedia",
+"literature"
 ]
 },
 "Fortiforceps": {
@@ -27265,6 +28949,138 @@
 "silhouette"
 ]
 },
+"Galeactena": {
+"name": "Galeactena",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Ou et al. 2015",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Galeactena hemispherica",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Galeactena hemispherica",
+"authority": "Ou et al. 2015",
+"first_ma": 538.8,
+"last_ma": 506.5
+}
+],
+"age": {
+"first_ma": 514.5,
+"last_ma": 506.5,
+"early": "Stage 4",
+"late": "",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Heilinpu",
+"country": "China",
+"interval": "Early Cambrian",
+"n": 2
+},
+{
+"formation": "Balang",
+"country": "China",
+"interval": "Stage 4",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Scleroctenophora",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "Q. Ou, S. Xiao, J. Han, G. Sun, F. Zhang, Z. Zhang, and D. Shu. 2015. A vanished history of skeletonization in Cambrian comb jellies. Science Advances 1(6)",
+"wikipedia": {
+"title": "Galeactena",
+"revid": 1385823575,
+"lead": "Galeactena is an extinct genus of scleroctenophoran comb jellies (members of the phylum Ctenophora) that lived during the early Cambrian period as a member of the Chengjiang biota. This genus only contains one species, Galeactena hemispherica, making it monotypic. It was a planktonic genus, drifting through the ocean and filter feeding. == Description == The anatomy of Galeactena is globose, bearing resemblance to an upside-down garlic bulb. All specimens of Galeactena have a consistent vaulted hemispherical shape with little evidence of its body being twisted or distorted.",
+"facts": "",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Ou",
+"year": "3 Ju",
+"title": "A vanished history of skeletonization in Cambrian comb jellies",
+"doi": "10.1126/sciadv.1500092"
+},
+{
+"n": 2,
+"who": "",
+"year": "",
+"title": "WoRMS - World Register of Marine Species - Out of scope",
+"doi": ""
+},
+{
+"n": 3,
+"who": "",
+"year": "",
+"title": "Galeactena",
+"doi": ""
+},
+{
+"n": 4,
+"who": "",
+"year": "2019",
+"title": "600-million-year-old fossils that reveal the world's first animals – Museum Crush",
+"doi": ""
+},
+{
+"n": 5,
+"who": "",
+"year": "",
+"title": "Galeactena hemispherica — Chris Otley",
+"doi": ""
+},
+{
+"n": 6,
+"who": "Zhao",
+"year": "2019",
+"title": "Cambrian Sessile, Suspension Feeding Stem-Group Ctenophores and Evolution of the Comb Jelly Body Plan",
+"doi": "10.1016/j.cub.2019.02.036"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "Xianguang Hou, David J. Siveter, Derek J. Siveter, Richard J",
+"title": "Species Recorded from the Chengjiang Biota",
+"doi": "10.1002/9781118896372.ch28",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Galeactena.jpg"
+},
+"silhouette": {
+"matched": "Scleroctenophora",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
+},
 "Gangtoucunia": {
 "name": "Gangtoucunia",
 "extant": false,
@@ -27737,6 +29553,83 @@
 "introduced": []
 },
 "gaps": [
+"silhouette"
+]
+},
+"Gibbavasis": {
+"name": "Gibbavasis",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Vaziri et al. 2018",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Gibbavasis kushkii",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Gibbavasis kushkii",
+"authority": "Vaziri et al. 2018",
+"first_ma": 635,
+"last_ma": 538.8
+}
+],
+"age": {
+"first_ma": 635,
+"last_ma": 538.8,
+"early": "Ediacaran",
+"late": "",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Kushk",
+"country": "Iran",
+"interval": "Ediacaran",
+"n": 3
+}
+],
+"placement": {
+"pbdb_parent": "",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "S. H. Vaziri, M. R. Majidifard, and M. Laflamme. 2018. Diverse assemblage of Ediacaran fossils from Central Iran. Scientific Reports 8(5060):1-7",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+1,
+"life",
+"Gibbavasis kushkii.jpg"
+],
+[
+3,
+"fossil",
+"Vaziri et al. 2018 f04.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 2,
+"sheet": "sheets/earlyanimals: Gibbavasis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
 "silhouette"
 ]
 },
@@ -28763,6 +30656,228 @@
 "formations",
 "images",
 "silhouette"
+]
+},
+"Habelia": {
+"name": "Habelia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Walcott 1912",
+"source": "Wikipedia taxobox, revision 1355131361"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 509.7,
+"last_ma": 497,
+"early": "Series 2-Miaolingian",
+"late": "Miaolingian",
+"source": "PBDB",
+"occurrences": 15
+},
+"formations": [
+{
+"formation": "Burgess Shale",
+"country": "Canada",
+"interval": "Delamaran–St Davids",
+"n": 13
+},
+{
+"formation": "Duchesnay",
+"country": "Canada",
+"interval": "Marjumian",
+"n": 1
+},
+{
+"formation": "Stephen",
+"country": "Canada",
+"interval": "Middle Cambrian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Arthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Habelia",
+"revid": 1355131361,
+"lead": "Habelia is a genus of extinct arthropods from the Middle Cambrian, thought to be one of the earliest known relatives of chelicerates. Its fossils have been found in the Burgess Shale in British Columbia, Canada. Fifty-four specimens of Habelia are known from the Greater Phyllopod bed, where they comprise 0.1% of the community. == Description == The body is divided into two main segments. The cephalon (\"head\")/prosoma with seven segments/8 somites, and the trunk with 12 segments, making for a total of 19 body segments.",
+"facts": "The body is around 8.5 to 34 millimetres (0.33 to 1.34 in) in length excluding the long telson that terminates the body. The head, which is 25% wider than it is long, makes up about 30% of the total body length, and has a bulging shape, with triangular genal spines projecting outward at its edges. The first pair of appendages was very short and probably flexible, this was followed by 5 pairs of appendages that bore large gnathobases (modified basipod/base of the appendages used to process food), increasing in size posteriorly which bore staggered rows of strongly sclerotized teeth on their inner edge. Some specimens bear three pairs of upward pointing dorsal spines along the first three trunk segments. The body ended with a long rod-shaped telson. == Ecology == Habelia is thought to have been a durophagous predator, using its gnathobases to feed on hard shelled organisms. It is thought to have used the upper exopod head appendages as sensory organs akin to the antennae of other arthropods, while using the spined head endopods to grasp prey. Archived from the original on 2020-11-12. Retrieved 2023-01-21. Archived from the original on 2020-11-12. Retrieved 2023-01-21.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Caron",
+"year": "Octo",
+"title": "Taphonomy of the Greater Phyllopod Bed community, Burgess Shale",
+"doi": "10.2110/palo.2003.P05-070R"
+},
+{
+"n": 2,
+"who": "Aria",
+"year": "Dece",
+"title": "Mandibulate convergence in an armoured Cambrian stem chelicerate",
+"doi": "10.1186/s12862-017-1088-7"
+},
+{
+"n": 3,
+"who": "Lerosey-Aubril",
+"year": "2026",
+"title": "A chelicera-bearing arthropod reveals the Cambrian origin of chelicerates",
+"doi": "10.1038/s41586-026-10284-2"
+},
+{
+"n": 4,
+"who": "",
+"year": "2011",
+"title": "''Habelia optata''",
+"doi": ""
+},
+{
+"n": 5,
+"who": "",
+"year": "2011",
+"title": "''Habelia? brevicauda''",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Lorenzo Lustri, Pierre Guériau, Allison C. Daley",
+"title": "Lower Ordovician synziphosurine reveals early euchelicerate diversity and evolution",
+"doi": "10.1038/s41467-024-48013-w",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2017,
+"authors": "CĂŠdric Aria",
+"title": "A Reappraisal of Early Body Plan Evolution in the Panarthropoda",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2017,
+"authors": "Aria C, Caron JB.",
+"title": "Mandibulate convergence in an armoured Cambrian stem chelicerate.",
+"doi": "10.1186/s12862-017-1088-7",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1987,
+"authors": "David Kenneth Elliott, Daryl L. Martin",
+"title": "A new trace fossil from the Cambrian Bright Angel Shale, Grand Canyon, Arizona",
+"doi": "10.1017/s0022336000028997",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1981,
+"authors": "Richard A. Fortey",
+"title": "The Burgess Shale: a unique Cambrian fauna",
+"doi": "10.1038/293189a0",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+1,
+"life",
+"12862 2017 1088 MOESM8 ESM.tif"
+],
+[
+2,
+"life",
+"20190927 Habelia optata.png"
+],
+[
+10,
+"life",
+"Habelia reconstruction from Aria & Caron 2017 modified.png"
+],
+[
+11,
+"life",
+"Habelia restoration.jpg"
+],
+[
+3,
+"fossil",
+"20191004 Habelia optata head.png"
+],
+[
+4,
+"fossil",
+"Comparision of head region of Habelia.png"
+],
+[
+6,
+"fossil",
+"Habelia fossils details.jpg"
+],
+[
+7,
+"fossil",
+"Habelia fossils.jpg"
+],
+[
+8,
+"fossil",
+"Habelia optata ROM.jpg"
+],
+[
+15,
+"fossil",
+"Walcott Cambrian Geology and Paleontology II plate 29.jpg"
+]
+],
+"unsure": [
+[
+9,
+"Habelia optata and Naraoia compacta, Walcott's Quarry, Burgess Sh"
+],
+[
+12,
+"Habelia.jpg"
+],
+[
+13,
+"NMNH-USNMPAL1392098bit.jpg"
+]
+],
+"oa_figures": 1,
+"sheet": "sheets/earlyanimals: Habelia.jpg"
+},
+"silhouette": {
+"matched": "Habelia",
+"genus_level": true
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species"
 ]
 },
 "Hadranax": {
@@ -30639,6 +32754,366 @@
 "silhouette"
 ]
 },
+"Helenodora": {
+"name": "Helenodora",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Thompson and Jones 1980",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Helenodora inopinata",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Helenodora inopinata",
+"authority": "Thompson and Jones 1980",
+"first_ma": 309.8,
+"last_ma": 307.4
+}
+],
+"age": {
+"first_ma": 309.8,
+"last_ma": 307.4,
+"early": "Moscovian",
+"late": "",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Carbondale",
+"country": "United States",
+"interval": "Westphalian D",
+"n": 3
+}
+],
+"placement": {
+"pbdb_parent": "Onychophora",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "I. Thompson and D. S. Jones. 1980. A possible onychophoran from the middle Pennsylvanian Mazon Creek beds of northern Illinois. Journal of Paleontology 54:588-596",
+"wikipedia": {
+"title": "Helenodora",
+"revid": 1392975230,
+"lead": "Helenodora is an extinct basal onychophoran or lobopodian genus known from the Carboniferous Carbondale Formation of Illinois. The only known species described is H. inopinata. The ecology of this animal is not well known, but it is thought that it may have lived on land and/or underwater. == Discovery and naming == At the moment, Helenodora is known from ten specimens found in the Middle Pennsylvanian, Francis Creek Shale of Illinois.",
+"facts": "The first specimens found (the holotype FMNH PE 29049 and paratype FMNH PE 29050) were described during the 80's and are composed of both a part and counterpart. Other specimens include FMNH PE 13966, 33380, 33822, 45049, and 49784 and FMNH ROM 47513, 45565, and 47978. Helenodora was suggested by some authors to be a junior synonym of Ilyodes Scudder 1890, a fossil genus that includes two species and was originally described as a myriapod. Helen Piecko of Chicago, Illinois for finding both the holotype and paratype. Later research confirmed this hypothesis, with multiple specimens possessing well-defined antennae on the more tapered region of their body. In newer specimens, the antenna are most notable in FMNH PE13966 (both the part and counterpart) but are also present in ROM 47978. In FMNH PE13966 where the antennae are complete, the appendages are 4–5 mm long and 1.2 mm wide at base. === Potential jaws === When first described, researchers noticed both the Helenodora holotype and paratype preserved a small dark patch at their front ends. The patch in the holotype was noted to have some lobe-like relief, while the one in the paratype was smaller and pyritized. In their reanalysis of the holotype, Murdock et al. found that despite what was originally claimed, the holotype patch was flat and showed no relief. However, like the holotype patch, it was indistinguishable from other",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Thompson",
+"year": "May ",
+"title": "A Possible Onychophoran from the Middle Pennsylvanian Mazon Creek Beds of Northern Illinois",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Murdock",
+"year": "2016",
+"title": "The impact of taphonomic data on phylogenetic resolution: ''Helenodora inopinata'' (Carboniferous, Mazon Creek",
+"doi": "10.1186/s12862-016-0582-7"
+},
+{
+"n": 3,
+"who": "Clements",
+"year": "2018",
+"title": "The Mazon Creek Lagerstätte: a diverse late Paleozoic ecosystem entombed within siderite concretions",
+"doi": "10.1144/jgs2018-088"
+},
+{
+"n": 4,
+"who": "Haug",
+"year": "2012",
+"title": "A Carboniferous Non-Onychophoran Lobopodian Reveals Long-Term Survival of a Cambrian Morphotype",
+"doi": "10.1016/j.cub.2012.06.066"
+},
+{
+"n": 5,
+"who": "Murdock",
+"year": "2014",
+"title": "Decay of velvet worms (Onychophora), and bias in the fossil record of lobopodians",
+"doi": "10.1186/s12862-014-0222-z"
+},
+{
+"n": 6,
+"who": "Oliveira",
+"year": "2016",
+"title": "Earliest Onychophoran in Amber Reveals Gondwanan Migration Patterns",
+"doi": "10.1016/j.cub.2016.07.023"
+},
+{
+"n": 7,
+"who": "Rolfe",
+"year": "1982",
+"title": "A Remarkable Stephanian Biota from Montceau-les-Mines, France",
+"doi": ""
+},
+{
+"n": 8,
+"who": "Hou",
+"year": "1995",
+"title": "Cambrian lobopodians–ancestors of extant onychophorans?",
+"doi": "10.1111/j.1096-3642.1995.tb00110.x"
+},
+{
+"n": 9,
+"who": "Poinar",
+"year": "2000",
+"title": "Fossil Onychophorans from Dominican and Baltic Amber: ''Tertiapatus dominicanus'' n.g., n.sp. (Tertiapatidae n",
+"doi": "10.1111/j.1744-7410.2000.tb00178.x"
+},
+{
+"n": 10,
+"who": "Grimaldi",
+"year": "Marc",
+"title": "Fossiliferous Cretaceous Amber from Myanmar (Burma): Its Rediscovery, Biotic Diversity, and Paleontological Si",
+"doi": "10.1206/0003-0082(2002)361<0001:FCAFMB>2.0.CO;2"
+},
+{
+"n": 11,
+"who": "Knecht",
+"year": "23 J",
+"title": "''Palaeocampa anthrax'', an armored freshwater lobopodian with chemical defenses from the Carboniferous",
+"doi": "10.1038/s42003-025-08483-0"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2016,
+"authors": "Murdock DJ, Gabbott SE, Purnell MA.",
+"title": "The impact of taphonomic data on phylogenetic resolution: Helenodora inopinata (Carboniferous, Mazon Creek Lagerstätte) and the onychophoran",
+"doi": "10.1186/s12862-016-0582-7",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Russell J. Garwood, Gregory D. Edgecombe, Sylvain Charbonnie",
+"title": "Carboniferous Onychophora from Montceau‐les‐Mines, France, and onychophoran terrestrialization",
+"doi": "10.1111/ivb.12130",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2000,
+"authors": "George O. Poinar",
+"title": "Fossil onychophorans from Dominican and Baltic amber: Tertiapatus dominicanus n.g., n.sp. (Tertiapatidae n.fam.) and Succinipatopsis balticu",
+"doi": "10.1111/j.1744-7410.2000.tb00178.x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1996,
+"authors": "George O. Poinar",
+"title": "Fossil Velvet Worms in Baltic and Dominican Amber: Onychophoran Evolution and Biogeography",
+"doi": "10.1126/science.273.5280.1370",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+11,
+"life",
+"Helenodora inopinata 2.jpg"
+],
+[
+15,
+"life",
+"Helenodora.jpg"
+],
+[
+1,
+"fossil",
+"Helenodora 2016 specimens.jpg"
+],
+[
+2,
+"fossil",
+"Helenodora FMNH 33380 - counterpart.png"
+],
+[
+3,
+"fossil",
+"Helenodora FMNH 33380 - part.png"
+],
+[
+5,
+"fossil",
+"Helenodora FMNH PE13966 - counterpart.png"
+],
+[
+6,
+"fossil",
+"Helenodora FMNH PE13966 - part.png"
+],
+[
+7,
+"fossil",
+"Helenodora FMNH PE33822 - counterpart.png"
+],
+[
+8,
+"fossil",
+"Helenodora FMNH PE33822 - part.png"
+],
+[
+9,
+"fossil",
+"Helenodora FMNH PE45049.png"
+],
+[
+10,
+"fossil",
+"Helenodora FMNH PE49784.png"
+],
+[
+13,
+"fossil",
+"Helenodora inopinata holotype-1.png"
+],
+[
+14,
+"fossil",
+"Helenodora inopinata.jpg"
+]
+],
+"unsure": [
+[
+4,
+"Helenodora FMNH PE13966 - counterpart (cropped).png"
+],
+[
+12,
+"Helenodora inopinata FMNH PE 29050 claws.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Helenodora.jpg"
+},
+"silhouette": {
+"matched": "Helenodora",
+"genus_level": true
+},
+"distribution": null,
+"gaps": []
+},
+"Helicolocellus": {
+"name": "Helicolocellus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Wang et al. 2024",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Helicolocellus cantori",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Helicolocellus cantori",
+"authority": "Wang et al. 2024",
+"first_ma": 635,
+"last_ma": 538.8
+}
+],
+"age": {
+"first_ma": 635,
+"last_ma": 538.8,
+"early": "Ediacaran",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Dengying",
+"country": "China",
+"interval": "Ediacaran",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Porifera",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "X. Wang, A.G. Liu, Z. Chen, C. Wu, Y. Liu, B. Wan, K. Pang, C. Zhou, and X. Yuan and S. Xiao. 2024. A late-Ediacaran crown-group sponge animal. Nature 630(8018):905-911",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "",
+"title": "Spongy but not glassy: Ediacaran fossil provides insight into early animal evolution",
+"doi": "10.1038/d41586-024-02033-0",
+"oa": true,
+"in_title": false,
+"abstract": "Sea sponges were among the first animals to evolve. But, perplexingly, they left few early fossils despite having dense yet porous bodies. The Ediacaran fossil Helicolocellus cantori is interpreted as having been a glass sponge without biomineralized spicules (little spikes made of glass) to support its body. Ancient conical sea sponge had no glassy skeleton, unlike modern sponges."
+},
+{
+"n": 2,
+"year": 2024,
+"authors": "Xiaopeng Wang, Alexander Liu, Zhe Chen, Chengxi Wu, Yarong L",
+"title": "A late-Ediacaran crown-group sponge animal",
+"doi": "10.1038/s41586-024-07520-y",
+"oa": true,
+"in_title": false,
+"abstract": "Sponges are the most basal metazoan phylum1 and may have played important roles in modulating the redox architecture of Neoproterozoic oceans2. Although molecular clocks predict that sponges diverged in the Neoproterozoic era3,4, their fossils have not been unequivocally demonstrated before the Cambrian period5-8, possibly because Precambrian sponges were aspiculate and non-biomineralized9. Here we describe a late-Ediacaran fossil, Helicolocellus cantori gen. et sp. nov., from the Dengying Formation (around 551-539 million years ago) of South China. This fossil is reconstructed as a large, stemmed benthic organism with a goblet-shaped body more than 0.4 m in height, with a body wall consisti"
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"life",
+"Helicolocellus Reconstruction.png"
+],
+[
+2,
+"life",
+"Helicolocellus cantori.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Helicolocellus.jpg"
+},
+"silhouette": {
+"matched": "Porifera",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
+]
+},
 "Herpetogaster": {
 "name": "Herpetogaster",
 "extant": false,
@@ -32394,6 +34869,137 @@
 "images"
 ]
 },
+"Hymenocaris": {
+"name": "Hymenocaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Salter 1853",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Hymenocaris dubia",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Hymenocaris dubia",
+"authority": "Resser and Howell 1938",
+"first_ma": 515.3,
+"last_ma": 509.7
+}
+],
+"age": {
+"first_ma": 515.3,
+"last_ma": 509.7,
+"early": "Series 2",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Kinzers",
+"country": "United States",
+"interval": "Dyeran",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Hymenostraca",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Hymenostraca",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Hymenocaris",
+"revid": 1351383172,
+"lead": "Hymenocaris is a genus of Cambrian marine arthropod. The type species, Hymenocaris vermicaudata is known from the Upper Cambrian (Furongian) Ffestiniog Formation, in North Wales, United Kingdom. == Taxonomy == Hymenocaris and the type species, H. vermicaudata, were originally described in 1853 by John William Salter based on fossils found near Tremadog and Dolgellau in North Wales, which are now attributed to the upper Cambrian (Furongian) Ffestiniog Formation. Hymenocaris perfecta, described by Charles Doolittle Walcott in 1912 from the mid-Cambrian Burgess Shale of British Columbia, Canada was later reassigned to the genus Canadaspis, with remains assigned to other alleged Hymenocaris species from the same deposit, such as Hymenocaris ovalis and Hymenocaris obliqua now considered synonyms of Canadaspis perfecta.",
+"facts": "Hymenocaris salteri, originally named in 1861 based on fossils from Ordovician rocks in Victoria, Australia is now considered a synonym of the phyllocarid species Caryocaris wrighti.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "BGS GSM59419 – Holotype",
+"doi": ""
+},
+{
+"n": 2,
+"who": "",
+"year": "1978",
+"title": "The morphology, mode of life, and affinities of ''Canadaspis perfecta'' (Crustacea: Phyllocarida), Middle Camb",
+"doi": "10.1098/rstb.1978.0005"
+},
+{
+"n": 3,
+"who": "Liu",
+"year": "2024",
+"title": "Reappraisal of New Zealand and Australian Ordovician caryocaridids presents insight into phyllocarid phylogeny",
+"doi": "10.1080/14772019.2024.2417653"
+},
+{
+"n": 4,
+"who": "Collette",
+"year": "Sept",
+"title": "Early Evolution of Phyllocarid Arthropods: Phylogeny and Systematics of Cambrian-Devonian Archaeostracans",
+"doi": "10.1666/09-092.1"
+},
+{
+"n": 5,
+"who": "Brooks",
+"year": "1969",
+"title": "Part R, Arthropoda 4, vol. 1 & 2, Complete Volume",
+"doi": "10.17161/dt.v0i0.5632"
+},
+{
+"n": 6,
+"who": "Aria",
+"year": "May ",
+"title": "Burgess Shale fossils illustrate the origin of the mandibulate body plan",
+"doi": "10.1038/nature22080"
+},
+{
+"n": 7,
+"who": "Vannier",
+"year": "June",
+"title": "Waptia fieldensis Walcott, a mandibulate arthropod from the middle Cambrian Burgess Shale",
+"doi": "10.1098/rsos.172206"
+}
+],
+"papers": [],
+"images": {
+"candidates": 6,
+"suggested": [
+[
+4,
+"life",
+"Hymenocaris NT.jpg"
+],
+[
+3,
+"fossil",
+"Hymenocaris (35504957175).jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Hymenocaris.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"silhouette"
+]
+},
 "Ikaria": {
 "name": "Ikaria",
 "extant": false,
@@ -32594,6 +35200,160 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Ilyodes": {
+"name": "Ilyodes",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"PBDB: invalid subgroup of Panarthropoda"
+],
+"has_entry": false,
+"authority": {
+"value": "Thompson and Jones 1980<ref name=\"Thompson1980\">{{Cite journal| last1 = Thompson | first1 = I.| last2 = Jones    | first2 = D. S.| title = A Possible Onychophoran from the Middle Pennsylvanian Mazon Creek Beds of Northern Illinois| journal = Journal of Paleontology| volume = 54| issue = 3| date = May 1980| jstor = 1304204 | pages = 588–596|url=http://www.maths.ed.ac.uk/~aar/idapaper.pdf| bibcode = 1974JPal...48..524M}}</ref>",
+"source": "Wikipedia taxobox, revision 1392975230"
+},
+"type_species": null,
+"species": [
+{
+"name": "Ilyodes divisa",
+"authority": "Scudder 1890",
+"first_ma": 309.8,
+"last_ma": 307.4
+},
+{
+"name": "Ilyodes elongata",
+"authority": "Scudder 1890",
+"first_ma": 309.8,
+"last_ma": 307.4
+}
+],
+"age": {
+"first_ma": 311.0,
+"last_ma": 307.0,
+"early": "Moscovian",
+"late": "Kasimovian",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Pennsylvanian (geology)|Pennsylvanian]]~{{fossil range|311|307}}\", revision 1392975230"
+},
+"formations": [
+{
+"formation": "Carbondale",
+"country": "United States",
+"interval": "Westphalian D",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Helenodora",
+"revid": 1392975230,
+"lead": "Helenodora is an extinct basal onychophoran or lobopodian genus known from the Carboniferous Carbondale Formation of Illinois. The only known species described is H. inopinata. The ecology of this animal is not well known, but it is thought that it may have lived on land and/or underwater. == Discovery and naming == At the moment, Helenodora is known from ten specimens found in the Middle Pennsylvanian, Francis Creek Shale of Illinois.",
+"facts": "The first specimens found (the holotype FMNH PE 29049 and paratype FMNH PE 29050) were described during the 80's and are composed of both a part and counterpart. Other specimens include FMNH PE 13966, 33380, 33822, 45049, and 49784 and FMNH ROM 47513, 45565, and 47978. Helenodora was suggested by some authors to be a junior synonym of Ilyodes Scudder 1890, a fossil genus that includes two species and was originally described as a myriapod. Helen Piecko of Chicago, Illinois for finding both the holotype and paratype. Later research confirmed this hypothesis, with multiple specimens possessing well-defined antennae on the more tapered region of their body. In newer specimens, the antenna are most notable in FMNH PE13966 (both the part and counterpart) but are also present in ROM 47978. In FMNH PE13966 where the antennae are complete, the appendages are 4–5 mm long and 1.2 mm wide at base. === Potential jaws === When first described, researchers noticed both the Helenodora holotype and paratype preserved a small dark patch at their front ends. The patch in the holotype was noted to have some lobe-like relief, while the one in the paratype was smaller and pyritized. In their reanalysis of the holotype, Murdock et al. found that despite what was originally claimed, the holotype patch was flat and showed no relief. However, like the holotype patch, it was indistinguishable from other",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Thompson",
+"year": "May ",
+"title": "A Possible Onychophoran from the Middle Pennsylvanian Mazon Creek Beds of Northern Illinois",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Murdock",
+"year": "2016",
+"title": "The impact of taphonomic data on phylogenetic resolution: ''Helenodora inopinata'' (Carboniferous, Mazon Creek",
+"doi": "10.1186/s12862-016-0582-7"
+},
+{
+"n": 3,
+"who": "Clements",
+"year": "2018",
+"title": "The Mazon Creek Lagerstätte: a diverse late Paleozoic ecosystem entombed within siderite concretions",
+"doi": "10.1144/jgs2018-088"
+},
+{
+"n": 4,
+"who": "Haug",
+"year": "2012",
+"title": "A Carboniferous Non-Onychophoran Lobopodian Reveals Long-Term Survival of a Cambrian Morphotype",
+"doi": "10.1016/j.cub.2012.06.066"
+},
+{
+"n": 5,
+"who": "Murdock",
+"year": "2014",
+"title": "Decay of velvet worms (Onychophora), and bias in the fossil record of lobopodians",
+"doi": "10.1186/s12862-014-0222-z"
+},
+{
+"n": 6,
+"who": "Oliveira",
+"year": "2016",
+"title": "Earliest Onychophoran in Amber Reveals Gondwanan Migration Patterns",
+"doi": "10.1016/j.cub.2016.07.023"
+},
+{
+"n": 7,
+"who": "Rolfe",
+"year": "1982",
+"title": "A Remarkable Stephanian Biota from Montceau-les-Mines, France",
+"doi": ""
+},
+{
+"n": 8,
+"who": "Hou",
+"year": "1995",
+"title": "Cambrian lobopodians–ancestors of extant onychophorans?",
+"doi": "10.1111/j.1096-3642.1995.tb00110.x"
+},
+{
+"n": 9,
+"who": "Poinar",
+"year": "2000",
+"title": "Fossil Onychophorans from Dominican and Baltic Amber: ''Tertiapatus dominicanus'' n.g., n.sp. (Tertiapatidae n",
+"doi": "10.1111/j.1744-7410.2000.tb00178.x"
+},
+{
+"n": 10,
+"who": "Grimaldi",
+"year": "Marc",
+"title": "Fossiliferous Cretaceous Amber from Myanmar (Burma): Its Rediscovery, Biotic Diversity, and Paleontological Si",
+"doi": "10.1206/0003-0082(2002)361<0001:FCAFMB>2.0.CO;2"
+},
+{
+"n": 11,
+"who": "Knecht",
+"year": "23 J",
+"title": "''Palaeocampa anthrax'', an armored freshwater lobopodian with chemical defenses from the Carboniferous",
+"doi": "10.1038/s42003-025-08483-0"
+}
+],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [],
+"unsure": [],
+"oa_figures": 2,
+"sheet": "sheets/earlyanimals: Ilyodes.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"images",
+"silhouette"
+]
 },
 "Inaria": {
 "name": "Inaria",
@@ -34068,6 +36828,103 @@
 "silhouette"
 ]
 },
+"Jiucunella": {
+"name": "Jiucunella",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Huo and Bergstrom 1991",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Jiucunella paulula",
+"authority": "Hou and Bergstrom 1991",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Jiucunella phaseloa",
+"authority": "Betts et al. 2014",
+"first_ma": 525.5,
+"last_ma": 514.5
+}
+],
+"age": {
+"first_ma": 525.5,
+"last_ma": 514.5,
+"early": "Stage 2",
+"late": "Stage 3",
+"source": "PBDB",
+"occurrences": 33
+},
+"formations": [
+{
+"formation": "Wilkawillina Limestone",
+"country": "Australia",
+"interval": "Tommotian–Atdabanian",
+"n": 20
+},
+{
+"formation": "Wirrapowie Limestone",
+"country": "Australia",
+"interval": "Early Cambrian",
+"n": 12
+},
+{
+"formation": "Unnamed unit",
+"country": "Australia",
+"interval": "Tommotian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Comptalutidae",
+"family": "Comptalutidae",
+"order": "Bradoriida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Jiucunella",
+"revid": 1341603034,
+"lead": "Jiucunella is genus of Cambrian arthropod known from the  Cambrian Chengjiang biota of China as well as Australia. == See also == List of Chengjiang Biota species by phylum == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Betts",
+"year": "Janu",
+"title": "A new early Cambrian bradoriid (Arthropoda) assemblage from the northern Flinders Ranges, South Australia",
+"doi": "10.1016/j.gr.2013.05.007"
+}
+],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Jiucunella.jpg"
+},
+"silhouette": {
+"matched": "Bradoriida",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"images"
+]
+},
 "Jokajdon": {
 "name": "Jokajdon",
 "extant": true,
@@ -34480,7 +37337,18 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "A. Yu. Ivantsov",
+"title": "The most probable Eumetazoa among late Precambrian macrofossils",
+"doi": "10.15298/invertzool.14.2.05",
+"oa": true,
+"in_title": false,
+"abstract": "In late Precambrian macrofossil assemblages ascribed to shallow-water marine benthos, remains of colonial bacteria, multicellular algae, giant protozoans, parazoans, and eumetazoans of various phyla were provisionally identified. However, the reliability of these definitions is vanishing due to limitations imposed by a specific preservation of Precambrian fossils, represented mainly by imprints or secondary external molds.A very limited number of taxa only possesses features which are indicative for their eumetazoan affinities. Thus, Vendoconularia triradiata had an inverted pyramidal theca covered with a complex sculpture alike that of some Cnidaria, (Scyphozoa?). Kimberella quadrata had a "
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [
@@ -34503,7 +37371,6 @@
 "age",
 "formations",
 "wikipedia",
-"literature",
 "silhouette"
 ]
 },
@@ -34871,6 +37738,124 @@
 "images"
 ]
 },
+"Kiisortoqia": {
+"name": "Kiisortoqia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Stein 2010",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Kiisortoqia soperi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Kiisortoqia soperi",
+"authority": "Stein 2010",
+"first_ma": 521,
+"last_ma": 516
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 516,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Buen",
+"country": "Greenland",
+"interval": "Atdabanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Arthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. Stein. 2010. A new arthropod from the Early Cambrian of North Greenland, with a ‘great appendage’-like antennula. Zoological Journal of the Linnean Society 158(3):477-500",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "Fletcher J. Young, Jakob Vinther",
+"title": "Data from: Onychophoran-like myoanatomy of the Cambrian gilled lobopodian Pambdelurion whittingtoni",
+"doi": "10.5061/dryad.7jh0q",
+"oa": true,
+"in_title": false,
+"abstract": "Arthropods are characterized by a rigid, articulating, exoskeleton operated by a lever-like system of segmentally arranged, antagonistic muscles. This skeletomuscular system evolved from an unsegmented body wall musculature acting on a hydrostatic skeleton, similar to that of the arthropods’ close relatives, the soft-bodied onychophorans. Unfortunately, fossil evidence documenting this transition is scarce. Exceptionally-preserved panarthropods from the Cambrian Lagerstätte of Sirius Passet, Greenland, including the soft-bodied stem-arthropod Pambdelurion whittingtoni and the hard-bodied arthropods Kiisortoqia soperi and Campanamuta mantonae, are unique in preserving extensive musculature. H"
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Fletcher J. Young, Jakob Vinther",
+"title": "Onychophoran‐like myoanatomy of the Cambrian gilled lobopodian Pambdelurion whittingtoni",
+"doi": "10.1111/pala.12269",
+"oa": true,
+"in_title": false,
+"abstract": "Arthropods are characterized by a rigid, articulating, exoskeleton operated by a lever‐like system of segmentally arranged, antagonistic muscles. This skeletomuscular system evolved from an unsegmented body wall musculature acting on a hydrostatic skeleton, similar to that of the arthropods’ close relatives, the soft‐bodied onychophorans. Unfortunately, fossil evidence documenting this transition is scarce. Exceptionally‐preserved panarthropods from the Cambrian Lagerstätte of Sirius Passet, Greenland, including the soft‐bodied stem‐arthropod Pambdelurion whittingtoni and the hard‐bodied arthropods Kiisortoqia soperi and Campanamuta mantonae, are unique in preserving extensive musculature. H"
+},
+{
+"n": 3,
+"year": 2008,
+"authors": "Martin Stein",
+"title": "Evolution and taxonomy of Cambrian arthropods from Greenland and Sweden",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+13,
+"life",
+"Kiisortoqia Restoration.jpg"
+],
+[
+15,
+"life",
+"Kiisortoqia.png"
+],
+[
+12,
+"fossil",
+"Jgs2019-043.08.jpg"
+],
+[
+14,
+"fossil",
+"Kiisortoqia soperi Jgs2019-043.08 (cropped).jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Kiisortoqia.jpg"
+},
+"silhouette": {
+"matched": "Arthropoda",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
+]
+},
 "Kimberella": {
 "name": "Kimberella",
 "extant": false,
@@ -35208,6 +38193,95 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Kleptothule": {
+"name": "Kleptothule",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Budd 1995",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Kleptothule rasmusseni",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Kleptothule rasmusseni",
+"authority": "Budd 1995",
+"first_ma": 521,
+"last_ma": 516
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 516,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Buen",
+"country": "Greenland",
+"interval": "Atdabanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Arthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "G. E. Budd. 1995. Kleptothule rasmusseni gen et sp nov an olenellinid-like trilobite from the Sirius Passet fauna (Buen Formation, Lower Cambrian, North Greenland). Transactions of the Royal Society of Edinburgh: Earth Sciences 86:1-12",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1995,
+"authors": "Graham E. Budd",
+"title": "Kleptothule rasmusseni gen. et sp. nov.: an ?olenellinid-like trilobite from the Sirius Passet fauna (Buen Formation, Lower Cambrian, North ",
+"doi": "10.1017/s0263593300002121",
+"oa": false,
+"in_title": true,
+"abstract": "The Lower Cambrian Sirius Passet fauna from Peary Land, North Greenland, is a rich repository of soft-bodied and poorly-sclerotised fossils. A new arthropod from the fauna,Kleptothule rasmusseni, is described. The animal is broadly trilobite-like, possessing a trilobed exoskeleton which is divided into distinct cephalic, thoracic and caudal regions. However, it is unusual in that it possesses a large number of segments, and demonstrates pronounced cephalic segmentation, and a very narrow cephalon and thorax. There is some evidence that the exoskeleton was lightly mineralised. Kleptothule is compared to some of the olenellimd trilobites, especially those taxa that possess a many-segmented ‘op"
+}
+],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+2,
+"life",
+"Kleptothule rasmusseni.jpg"
+],
+[
+1,
+"fossil",
+"Jgs2019-043.08.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Kleptothule.jpg"
+},
+"silhouette": {
+"matched": "Arthropoda",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
+]
 },
 "Kondoconcha": {
 "name": "Kondoconcha",
@@ -36826,11 +39900,202 @@
 "images"
 ]
 },
+"Lenisambulatrix": {
+"name": "Lenisambulatrix",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Ou and Mayer 2018",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Lenisambulatrix humboldti",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Lenisambulatrix humboldti",
+"authority": "Ou and Mayer 2018",
+"first_ma": 521,
+"last_ma": 516
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 516,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Yuanshan",
+"country": "China",
+"interval": "Atdabanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Panarthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "Q. Ou and G. Mayer. 2018. A Cambrian unarmoured lobopodian, †Lenisambulatrix humboldti gen. et sp. nov., compared with new material of †Diania cactiformis. Scientific Reports 8(1):1-10",
+"wikipedia": {
+"title": "Lenisambulatrix",
+"revid": 1388867843,
+"lead": "Lenisambulatrix (also known as \"Humboldt lobopodian\") is a genus of extinct worm belonging to the group Lobopodia and known from the Lower Cambrian Maotianshan shale of China. It is represented by a single species L. humboldti. The incomplete fossil was discovered and described by Qiang Ou and Georg Mayer in 2018. Due to its missing parts, its relationship with other lobopodians is not clear.",
+"facts": "The location is dated to Cambrian Series 2, Stage 3 (about 520 million years old). The excavation also yielded a fossil of Diania cactiformis, already described by Ou's team in 2011. The specimen was compressed partly with the fossil of a brachiopod Diandongia pista, which was described from the similar Maotianshan shale in 2003. This fossilisation process is similar to those of other specimens in the Chengjian region. The measurable length of the body is 2.9 cm; with a width varying from 2 to 3.6 mm. The trunk consists of at least eight segments (somites), each of which bears a pair of thick and long legs. However, the relatively thick and elongated legs measuring 11.6 to 18 mm long are unique to both Diania and Lenisambulatrix. == Classification == The slightly simplified cladogram below is from a 2025 paper by Knecht et al.",
+"original_guess": 2
+},
+"citations": [
+{
+"n": 1,
+"who": "Geggel",
+"year": "2018",
+"title": "Without Claws or Armor, 520-Million-Year-Old 'Naked' Critter Was Likely a Loner",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Ou",
+"year": "2018",
+"title": "A Cambrian unarmoured lobopodian, † ''Lenisambulatrix humboldti'' gen. et sp. nov., compared with new material",
+"doi": "10.1038/s41598-018-31499-y"
+},
+{
+"n": 3,
+"who": "Liu",
+"year": "2015",
+"title": "When a 520 million-year-old Chengjiang fossil meets a modern micro-CT – a case study",
+"doi": "10.1038/srep12802"
+},
+{
+"n": 4,
+"who": "Yang",
+"year": "2018",
+"title": "Geochronological constraint on the Cambrian Chengjiang biota, South China",
+"doi": "10.1144/jgs2017-103"
+},
+{
+"n": 5,
+"who": "Liu",
+"year": "2011",
+"title": "An armoured Cambrian lobopodian from China with arthropod-like appendages",
+"doi": "10.1038/nature09704"
+},
+{
+"n": 6,
+"who": "Zhifei",
+"year": "2003",
+"title": "Pediculate Brachiopod Diandongia pista from the Lower Cambrian of South China",
+"doi": "10.1111/j.1755-6724.2003.tb00743.x"
+},
+{
+"n": 7,
+"who": "",
+"year": "2018",
+"title": "Palaeontology: 'Reclusive' fossil worm from the Cambrian identified",
+"doi": ""
+},
+{
+"n": 8,
+"who": "Forchielli",
+"year": "2014",
+"title": "Taphonomic traits of clay-hosted early Cambrian Burgess Shale-type fossil Lagerstätten in South China",
+"doi": "10.1016/j.palaeo.2013.08.001"
+},
+{
+"n": 9,
+"who": "Gaines",
+"year": "2008",
+"title": "Cambrian Burgess Shale–type deposits share a common mode of fossilization",
+"doi": "10.1130/G24961A.1"
+},
+{
+"n": 10,
+"who": "Caron",
+"year": "2017",
+"title": "Cambrian suspension-feeding lobopodians and the early radiation of panarthropods",
+"doi": "10.1186/s12862-016-0858-y"
+},
+{
+"n": 11,
+"who": "Liu",
+"year": "2014",
+"title": "Cambrian lobopodians: A review of recent progress in our understanding of their morphology and evolution",
+"doi": "10.1016/j.palaeo.2013.06.008"
+},
+{
+"n": 12,
+"who": "Ma",
+"year": "2012",
+"title": "Morphology of Cambrian lobopodian eyes from the Chengjiang Lagerstätte and their evolutionary significance",
+"doi": "10.1016/j.asd.2012.03.002"
+},
+{
+"n": 13,
+"who": "Xian-Guang Hou",
+"year": "2004",
+"title": "The lobopodian ''Paucipodia inermis'' from the Lower Cambrian Chengjiang fauna, Yunnan, China",
+"doi": "10.1080/00241160410006555"
+},
+{
+"n": 14,
+"who": "Xianguang",
+"year": "1991",
+"title": "Composition and preservation of the Chengjiang fauna –a Lower Cambrian soft-bodied biota",
+"doi": "10.1111/j.1463-6409.1991.tb00303.x"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Ou Q, Mayer G.",
+"title": "A Cambrian unarmoured lobopodian, †Lenisambulatrix humboldti gen. et sp. nov., compared with new material of †Diania cactiformis.",
+"doi": "10.1038/s41598-018-31499-y",
+"oa": true,
+"in_title": true
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+15,
+"life",
+"Three-dimensional reconstruction of Lenisambulatrix humboldti.jpg"
+],
+[
+14,
+"fossil",
+"Lenisambulatrix humboldti fossil.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 3,
+"sheet": "sheets/earlyanimals: Lenisambulatrix.jpg"
+},
+"silhouette": {
+"matched": "Panarthropoda",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Lenisicaris": {
 "name": "Lenisicaris",
 "extant": false,
 "sources": [
-"wikipedia"
+"owner"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -38404,6 +41669,131 @@
 "silhouette"
 ]
 },
+"Lydonia": {
+"name": "Lydonia",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Pasinetti et al. 2025",
+"source": "Wikipedia taxobox, revision 1347174856"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 1000.0,
+"last_ma": 538.8,
+"early": "Neoproterozoic",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"late [[Ediacaran]] ~{{long fossil range|565|560}}{{period fossil range|Neoproter\", revision 1347174856"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Lydonia (genus)",
+"revid": 1347174856,
+"lead": "Lydonia is an extinct animal from the late Ediacaran of Newfoundland and Labrador, with possible affinities to Porifera. Specimens are ovate in shape, and is a monotypic genus, containing only Lydonia jiggamintia. == Discovery == The holotype material for Lydonia was found on the Johnson Discovery Surface, from the Trepassey Formation, of the Catalina Dome on the Bonavista Peninsula, Newfoundland, Canada in 2008 and originally referred to the ichnotaxon Blackbrookia, but was re-described and formally named in 2025. == Etymology == The generic name Lydonia is in honour of the punk rock musician John Lydon (Formally known as Johnny Rotten), due to the possible spiky, hair-like appearance it may have had in life. The specific name jiggamintia derives from the Latinised Beothuk word \"jiggamint\", to mean \"gooseberry\", a type of spiky currant.",
+"facts": "== Description == Lydonia jiggamintia is an ovate to obovate organism, growing up to 53 cm (20.9 in) in length, which is covered in small 5 mm (0.2 in) wide pores, which gives off a mesh-like appearance. The body itself, which is rounded and one end and pointed at the other, has a notable rim around its margin, and is symmetrical along its longest axis, with a longitudinal fold going down this long axis. The pores are not evenly distributed over the body in any decipherable pattern, but are all vaguely spaced around 5 mm (0.2 in) from each other. Lydonia may have also been inflated, as evidenced by its wrinkled fossil material, showing it may have a collapsed during burial, with a single specimen also featuring a noted bulging in the middle, perhaps hinting at a thicker middle, which thinned out towards the margins. The morphology of Lydonia, one end being bulbous whilst the other is pointed, may be due to it adapting to the directional palaeocurrents, by having more surface area whilst not increasing the chance of the organism being dragged along or lifted by said palaeocurrent, and aiding in filter feeding.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Hofmann",
+"year": "Janu",
+"title": "Ediacaran biota on Bonavista Peninsula, Newfoundland, Canada",
+"doi": "10.1666/06-087.1"
+},
+{
+"n": 2,
+"who": "Pasinetti",
+"year": "2025",
+"title": "The macrofossil Lydonia jiggamintia gen. et sp. nov. from the Ediacaran of Newfoundland (Canada): From pseudof",
+"doi": "10.26879/1386"
+},
+{
+"n": 3,
+"who": "Beurteaux",
+"year": "29 S",
+"title": "What may be one of Earth’s earliest animals has a punk rock vibe",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Giovanni Pasinetti, Latha R. Menon, Nagi Chida, Pascal Olsch",
+"title": "The macrofossil Lydonia jiggamintia gen. et sp. nov. from the Ediacaran of Newfoundland (Canada): From pseudofossil to metazoan-grade organi",
+"doi": "10.26879/1386",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 1985,
+"authors": "Bonnie A. McGregor",
+"title": "Role of submarine canyons in shaping the rise between Lydonia and Oceanographer canyons, Georges Bank",
+"doi": "10.1016/0025-3227(85)90120-3",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 1983,
+"authors": "David C. Twichell",
+"title": "Geology of the head of Lydonia Canyon, U.S. Atlantic outer continental shelf",
+"doi": "10.1016/0025-3227(83)90009-9",
+"oa": false,
+"in_title": true
+},
+{
+"n": 4,
+"year": 1964,
+"authors": "Michel I. Roberson",
+"title": "Continuous seismic profiler survey of oceanographer, Gilbert, and Lydonia submarine canyons, Georges Bank",
+"doi": "10.1029/jz069i022p04779",
+"oa": false,
+"in_title": true
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+2,
+"life",
+"Lydonia lifestyle.png"
+],
+[
+1,
+"fossil",
+"Lydonia fossil cast.png"
+]
+],
+"unsure": [],
+"oa_figures": 2,
+"sheet": "sheets/earlyanimals: Lydonia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"silhouette"
+]
+},
 "Lyrarapax": {
 "name": "Lyrarapax",
 "extant": false,
@@ -39310,6 +42700,141 @@
 "wikipedia",
 "literature",
 "silhouette"
+]
+},
+"Maotianoascus": {
+"name": "Maotianoascus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Chen and Zhou 1997",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Maotianoascus octonarius",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Maotianoascus octonarius",
+"authority": "Chen and Zhou 1997",
+"first_ma": 521,
+"last_ma": 514.5
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 514.5,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Heilinpu",
+"country": "China",
+"interval": "Stage 3",
+"n": 1
+},
+{
+"formation": "Yuanshan",
+"country": "China",
+"interval": "Atdabanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Scleroctenophora",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. K. Bambach, A. M. Bush, and D. H. Erwin. 2007. Supplement to Autecology and the filling of ecospace: Key metazoan radiations. Palaeontology 50(1):1-22",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "Xianguang Hou, David J. Siveter, Derek J. Siveter, Richard J",
+"title": "Species Recorded from the Chengjiang Biota",
+"doi": "10.1002/9781118896372.ch28",
+"oa": false,
+"in_title": false,
+"abstract": "Up to the end of 2015 more than 250 species, covering a wide range of major animal groups, have been established based on fossils from the Chengjiang Lagerstatte. This chapter lists some of the species include Enteromorphites intestalis, Fuxianospira gyrata, Longfenshania cordata, Megaspirellus houi, and Plantulaformis sinensis in the group of Algae. It also lists Batofasciculus ramificans, Galeactena hemispherica, Gemmactena actinala, and Maotianoascus octonarius in the group Ctenophora. The chapter provides a list of Poriferans from the Chengjiang Lagerstatte include Porifera Allantospongia mica, Choia carteri, Choia xiaolantianensis, and Choiaella radiata. It also provides a list of Cnida"
+},
+{
+"n": 2,
+"year": 2007,
+"authors": "Shixue Hu, Michael Steiner, Maoyan Zhu, Bernd-Dietrich Erdtm",
+"title": "Diverse pelagic predators from the Chengjiang Lagerstätte and the establishment of modern-style pelagic ecosystems in the early Cambrian",
+"doi": "10.1016/j.palaeo.2007.03.044",
+"oa": false,
+"in_title": false,
+"abstract": ""
+},
+{
+"n": 3,
+"year": 2007,
+"authors": "Junyuan Chen, J. William Schopf, David J. Bottjer, Chen‐Yu Z",
+"title": "Raman spectra of a Lower Cambrian ctenophore embryo from southwestern Shaanxi, China",
+"doi": "10.1073/pnas.0701246104",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2002,
+"authors": "Jerzy Dzik",
+"title": "Possible ctenophoran affinities of the precambrian “sea‐pen”Rangea",
+"doi": "10.1002/jmor.1108",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 7,
+"suggested": [
+[
+5,
+"life",
+"Maotianoascus octanarius.JPG"
+]
+],
+"unsure": [
+[
+2,
+"Comb Jelly from Chengjiang - 5357397795.jpg"
+],
+[
+3,
+"Comb Jelly from Chengjiang.jpg"
+],
+[
+6,
+"Maotianoascus octonarius - Beibei.png"
+],
+[
+7,
+"玉溪市博物馆-寒武纪早期-云南澄江-八瓣帽天囊水母 Maotianoascus octonarius.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Maotianoascus.jpg"
+},
+"silhouette": {
+"matched": "Maotianoascus",
+"genus_level": true
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
 ]
 },
 "Marilyniropa": {
@@ -41779,6 +45304,360 @@
 "silhouette"
 ]
 },
+"Mollisonia": {
+"name": "Mollisonia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Walcott 1912",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Mollisonia symmetrica",
+"source": "Wikipedia taxobox, revision 1368846678"
+},
+"species": [
+{
+"name": "Mollisonia plenovenatrix",
+"authority": "Aria and Caron 2019",
+"first_ma": 506.5,
+"last_ma": 497
+},
+{
+"name": "Mollisonia rara",
+"authority": "Walcott 1912",
+"first_ma": 506.5,
+"last_ma": 497
+},
+{
+"name": "Mollisonia sinica",
+"authority": "Zhang et al. 2002",
+"first_ma": 521,
+"last_ma": 516
+},
+{
+"name": "Mollisonia symmetrica",
+"authority": "Walcott 1912",
+"first_ma": 506.5,
+"last_ma": 497
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 471.3,
+"early": "Stage 3",
+"late": "Floian",
+"source": "PBDB",
+"occurrences": 16
+},
+"formations": [
+{
+"formation": "Burgess Shale",
+"country": "Canada",
+"interval": "Delamaran–Middle Cambrian",
+"n": 5
+},
+{
+"formation": "Wheeler",
+"country": "United States",
+"interval": "Middle Cambrian",
+"n": 2
+},
+{
+"formation": "Stephen",
+"country": "Canada",
+"interval": "Middle Cambrian",
+"n": 2
+},
+{
+"formation": "Langston",
+"country": "United States",
+"interval": "Middle Cambrian",
+"n": 1
+},
+{
+"formation": "Shuijingtuo",
+"country": "China",
+"interval": "Nangaoian",
+"n": 1
+},
+{
+"formation": "Wheeler Shale",
+"country": "United States",
+"interval": "Marjumian",
+"n": 1
+},
+{
+"formation": "Bøggild Fjord Formation",
+"country": "Greenland",
+"interval": "Floian",
+"n": 1
+},
+{
+"formation": "Yuanshan",
+"country": "China",
+"interval": "Atdabanian",
+"n": 1
+},
+{
+"formation": "Balang",
+"country": "China",
+"interval": "Stage 4",
+"n": 1
+},
+{
+"formation": "Zhangxia",
+"country": "China",
+"interval": "Miaolingian–Drumian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Mollisoniidae",
+"family": "Mollisoniidae",
+"order": "Mollisoniida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Mollisonia",
+"revid": 1368846678,
+"lead": "Mollisonia is an extinct genus of Cambrian marine arthropod. Four species have been described from North America and China. Studies suggest it is a basal member of Chelicerata, a group which includes horseshoe crabs and arachnids. == Description == The genus is characterized by a capsule-like dorsal exoskeleton (tergites), which was divided into a cephalon (head segment), 7 thoracic body segments, and a terminal pygidium. Below the cephalon was a pair of huge compound eyes, followed by three pairs of walking legs and three pairs of limbs with large gnathobasic spines used to process food.",
+"facts": "Mollisonia may have been a benthic predator, using its anterior chelicerae and posterior gnathobasic limbs to devour prey items while using the 6 legs to walk around the sea floor. This functional differentiation (head/prosomal appendages for feeding and walking, trunk/opisthosomal appendages for breathing) is closer to euchelicerates (crown-group chelicerates other than sea spiders) than the basal chelicerate genera of Habeliida (e.g. plenovenatrix) are known from the Burgess Shale, with 21 specimens are known from the Greater Phyllopod bed, where they comprise less than 0.1% of the community as of 2006. The taxonomic affinity of this genus was enigmatic until the discovery of its chelicerate features in 2019. A 2025 study suggested that Mollisonia was deeply nested within crown chelicerates as a close relative of living arachnids, based on interpretations of its fossilised neural anatomy; these interpretations have since been criticized. Archived from the original on 2020-11-12.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Ortega-Hernández",
+"year": "2022",
+"title": "Neuroanatomy in a middle Cambrian mollisoniid and the ancestral nervous system organization of chelicerates",
+"doi": "10.1038/s41467-022-28054-9"
+},
+{
+"n": 2,
+"who": "Lerosey-Aubril",
+"year": "2026",
+"title": "A chelicera-bearing arthropod reveals the Cambrian origin of chelicerates",
+"doi": "10.1038/s41586-026-10284-2"
+},
+{
+"n": 3,
+"who": "Caron",
+"year": "Octo",
+"title": "Taphonomy of the Greater Phyllopod Bed community, Burgess Shale",
+"doi": "10.2110/palo.2003.P05-070R"
+},
+{
+"n": 4,
+"who": "Zhang",
+"year": "Nove",
+"title": "The Burgess Shale arthropod Mollisonia (''M.&nbsp;sinica'' new species): new occurrence from the Middle Cambri",
+"doi": "10.1017/S0022336000057917"
+},
+{
+"n": 5,
+"who": "Peel",
+"year": "Marc",
+"title": "Unusual preservation of an Ordovician (Floian) arthropod from Peary Land, North Greenland (Laurentia)",
+"doi": "10.1007/s12542-019-00481-y"
+},
+{
+"n": 6,
+"who": "Liu",
+"year": "July",
+"title": "Cambrian euarthropod Urokodia aequalis sheds light on the origin of Artiopoda body plan",
+"doi": "10.1016/j.isci.2024.110443"
+},
+{
+"n": 7,
+"who": "Aria",
+"year": "Sept",
+"title": "A middle Cambrian arthropod with chelicerae and proto-book gills",
+"doi": "10.1038/s41586-019-1525-4"
+},
+{
+"n": 8,
+"who": "Strausfeld",
+"year": "2025",
+"title": "Cambrian origin of the arachnid brain",
+"doi": "10.1016/j.cub.2025.06.063"
+},
+{
+"n": 9,
+"who": "Bolton",
+"year": "23 F",
+"title": "Mollisonia is probably not an arachnid",
+"doi": "10.1016/j.cub.2025.12.012"
+},
+{
+"n": 10,
+"who": "O’Flynn",
+"year": "Augu",
+"title": "The early Cambrian Kylinxia zhangi and evolution of the arthropod head",
+"doi": "10.1016/j.cub.2023.08.022"
+},
+{
+"n": 11,
+"who": "",
+"year": "2011",
+"title": "''Mollisonia symmetrica''",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Samuel J. Bolton, Markus Friedrich, Prashant P. Sharma",
+"title": "Mollisonia is probably not an arachnid",
+"doi": "10.1016/j.cub.2025.12.012",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2002,
+"authors": "Xingliang Zhang, Yuanlong Zhao, Ruidong Yang, Degan Shu",
+"title": "THE BURGESS SHALE ARTHROPOD MOLLISONIA (M. SINICA NEW SPECIES): NEW OCCURRENCE FROM THE MIDDLE CAMBRIAN KAILI FAUNA OF SOUTHWEST CHINA",
+"doi": "10.1017/s0022336000057917",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "Samuel J. Bolton",
+"title": "Unraveling mite origins amid the controversy over chelicerate evolution",
+"doi": "10.24349/nznf-ilst",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "Samuel J. Bolton, Prashant P. Sharma",
+"title": "Reconciling morphology with phylogenomics in Chelicerata (Arthropoda)",
+"doi": "10.1093/zoolinnean/zlag017",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2025,
+"authors": "Nicholas James Strausfeld, David R. Andrew, Frank Hirth",
+"title": "Cambrian origin of the arachnid brain",
+"doi": "10.1016/j.cub.2025.06.063",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2024,
+"authors": "Strausfeld NJ, Hirth F.",
+"title": "Cambrian origin of the arachnid brain reveals early divergence of Chelicerata",
+"doi": "10.1101/2024.02.27.582391",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2022,
+"authors": "Ortega-Hernández J, Lerosey-Aubril R, Losso SR, Weaver JC.",
+"title": "Neuroanatomy in a middle Cambrian mollisoniid and the ancestral nervous system organization of chelicerates.",
+"doi": "10.1038/s41467-022-28054-9",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2020,
+"authors": "Rudy Lerosey‐Aubril, Julien Kimmig, Stephen Pates, Jacob Ska",
+"title": "New exceptionally preserved panarthropods from the Drumian Wheeler Konservat‐Lagerstätte of the House Range of Utah",
+"doi": "10.1002/spp2.1307",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+1,
+"life",
+"20190922 Mollisonia plenovenatrix.png"
+],
+[
+6,
+"life",
+"41467 2022 28054 Fig4 HTML.png"
+],
+[
+7,
+"life",
+"41467 2022 28054 Fig5 HTML.png"
+],
+[
+2,
+"fossil",
+"20191003 Mollisonia plenovenatrix side.png"
+],
+[
+5,
+"fossil",
+"41467 2022 28054 Fig3 HTML.png"
+],
+[
+8,
+"fossil",
+"Aria 2021 Fossil arthropods.jpg"
+],
+[
+9,
+"fossil",
+"Central nervous system preservation in Mollisonia symmetrica from"
+],
+[
+13,
+"fossil",
+"Mollisonia gracilis USNM 57661.png"
+],
+[
+14,
+"fossil",
+"Mollisonia symmetrica USNM 57659.png"
+],
+[
+15,
+"fossil",
+"Mollisonia symmetrica juvenile from the Cambrian (Wuliuan) Burges"
+]
+],
+"unsure": [
+[
+3,
+"41467 2022 28054 Fig1 HTML.png"
+],
+[
+11,
+"Gut tract and diverticula preservation in Mollisonia from the Cam"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Mollisonia.jpg"
+},
+"silhouette": {
+"matched": "Mollisonia",
+"genus_level": true
+},
+"distribution": null,
+"gaps": []
+},
 "Monomphalus": {
 "name": "Monomphalus",
 "extant": true,
@@ -41992,6 +45871,16 @@
 "year": 2025,
 "authors": "Moysiuk J, Caron JB.",
 "title": "Early evolvability in arthropod tagmosis exemplified by a new radiodont from the Burgess Shale.",
+"doi": "10.1098/rsos.242122",
+"oa": true,
+"in_title": false,
+"abstract": "Much diversity in arthropod form is the result of variation in the number and differentiation of segments (tagmosis). Fossil evidence to date has suggested that the earliest-diverging arthropods, the radiodonts, exhibited comparatively limited variability in tagmosis. We present a new radiodont, Mosura fentoni n. gen. and n. sp., from the Cambrian (Wuliuan) Burgess Shale that departs from this pattern. Mosura exhibits up to 26 trunk segments, the highest number reported for any radiodont, despite being among the smallest known. The head is short, with a small, rounded preocular sclerite, three prominent eyes and appendages with curving endites tipped with paired spines, altogether suggesting"
+},
+{
+"n": 2,
+"year": 2025,
+"authors": "Joseph Moysiuk, Jean‐Bernard Caron",
+"title": "Early evolvability in arthropod tagmosis exemplified by a new radiodont from the Burgess Shale",
 "doi": "10.1098/rsos.242122",
 "oa": true,
 "in_title": false,
@@ -43249,6 +47138,91 @@
 "silhouette"
 ]
 },
+"Nektognathus": {
+"name": "Nektognathus",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Vinther et al. 2025",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Nektognathus evasmithae",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Nektognathus evasmithae",
+"authority": "Vinther et al. 2025",
+"first_ma": 521,
+"last_ma": 514.5
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 514.5,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Buen",
+"country": "Greenland",
+"interval": "Stage 3",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Nectocarididae",
+"family": "Nectocarididae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. Vinther, L. A. Parry, M. Lee, M. L. Nielsen, Y. Oh, C. Park, J. Kihm, G. DeVivo, D. A. T. Harper, A. T. Nielsen, and T. S. Park. 2025. A fossilized ventral ganglion reveals a chaetognath affinity for Cambrian nectocaridids. Science Advances 11(eadu6990)",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Jakob Vinther, Luke A. Parry, Mirinae Lee, Morten Lunde Niel",
+"title": "A fossilized ventral ganglion reveals a chaetognath affinity for Cambrian nectocaridids",
+"doi": "10.1126/sciadv.adu6990",
+"oa": true,
+"in_title": false,
+"abstract": "Nectocaridids are enigmatic Palaeozoic animals with a controversial phylogenetic position. Previous hypotheses have placed them in their own phylum, chordates, molluscs (specifically cephalopods), or radiodont panarthropods. We describe here a nectocaridid, Nektognathus evasmithae gen. et sp. nov. from the early Cambrian (~519 million years) Sirius Passet Lagerstätte of North Greenland. Key specimens preserve paired, phosphatized arcuate structures consistent with preservation of a ventral ganglion, a feature characteristic of extant and fossil chaetognaths, including the amiskwiid Timorebestia koprii also from Sirius Passet. Nektognathus shares a gnathostomulid-like jaw apparatus, lateral f"
+}
+],
+"images": {
+"candidates": 13,
+"suggested": [
+[
+12,
+"life",
+"Nektognathus Life Reconstruction.png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Nektognathus.jpg"
+},
+"silhouette": {
+"matched": "Nectocarididae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
+]
+},
 "Nemiana": {
 "name": "Nemiana",
 "extant": false,
@@ -43869,7 +47843,18 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Mary L. Droser, James G. Gehlîng, Mary E. Dzaugis, M. J. Ken",
+"title": "A new Ediacaran fossil with a novel sediment displacive life habit",
+"doi": "10.1666/12-158",
+"oa": false,
+"in_title": false,
+"abstract": "Nilpenia rossi new genus new species, described here from the Ediacara Member (Rawnsley Quartzite, South Australia), provides evidence of a Precambrian macroscopic sessile sediment-dweller. Nilpenia, ranging up to 30 cm in diameter, consists of two zones, a complex central area surrounded by radiating, dichotomously branching structures that decrease in diameter from the center to the outer edges. Other elements of the Ediacara Biota are interpreted to have been mat-encrusters but Nilpenia uniquely grew within the upper millimeters of the actual sediment displacing sediment with growth. This sediment surface was rippled and cohesive and may well have included an endobenthic mat. The branchin"
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [
@@ -43897,7 +47882,6 @@
 "age",
 "formations",
 "wikipedia",
-"literature",
 "silhouette"
 ]
 },
@@ -44424,6 +48408,70 @@
 "silhouette"
 ]
 },
+"Occacaris": {
+"name": "Occacaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Hou 1999",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Arthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. K. Bambach, A. M. Bush, and D. H. Erwin. 2007. Supplement to Autecology and the filling of ecospace: Key metazoan radiations. Palaeontology 50(1):1-22",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 6,
+"suggested": [
+[
+5,
+"life",
+"Occacaris oviformis.jpg"
+],
+[
+4,
+"fossil",
+"Occacaris oviformis Hou.png"
+]
+],
+"unsure": [
+[
+3,
+"Hous bivalved arthropods Forfexicaris Yunnanocaris Occacaris.png"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Occacaris.jpg"
+},
+"silhouette": {
+"matched": "Arthropoda",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature"
+]
+},
 "Ocruranus": {
 "name": "Ocruranus",
 "extant": false,
@@ -44595,6 +48643,241 @@
 "type_species",
 "wikipedia",
 "images"
+]
+},
+"Odaraia": {
+"name": "Odaraia",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"PBDB: subjective synonym of Pectocaris"
+],
+"has_entry": false,
+"authority": {
+"value": "Walcott 1912",
+"source": "Wikipedia taxobox, revision 1392259305"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 521,
+"last_ma": 505.3,
+"early": "Stage 3",
+"late": "Series 2-Miaolingian",
+"source": "PBDB",
+"occurrences": 25
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Pectocariidae",
+"family": "Pectocariidae",
+"order": "Odaraiida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Odaraia",
+"revid": 1392259305,
+"lead": "Odaraia is an extinct genus of bivalved hymenocarine arthropod with a single known species Odaraia alata, found in the Middle Cambrian Burgess Shale in British Columbia, Canada. == History of research and taxonomy == The genus and species were first described by Charles Walcott in 1912. It was placed into its own family, Odaraiidae by Simonetta and Delle Cave in 1975, which has been used to include other genera of bivalved Cambrian arthropods. The species was redescribed by Derek Briggs 1981, and again redescribed in 2024 by Izquierdo-López and Caron. While originally Odaraia and other odaraiids have been interpreted as basal euarthropods not closely related to any living arthropod group, the confirmation of the presence of mandibles in Odaraia places them firmly within the modern arthropod group Mandibulata.",
+"facts": "== Description == Specimens of Odaraia reach up to 15 centimetres (5.9 in) in length. The head has a pair of large mandibles nearly as long as they are wide, the ends of which are covered in pointed \"teeth\", with setae also being present. The body is covered in a bivalved carapace, which lacks a hinge, envelops much of the underside of the body, and covers the parts of the trunk and the head, around a half to two thirds of the total length. The trunk is composed of 30-35 ring shaped segments that decrease in width towards the posterior of the animal. Two specimens preserve lobes near the front of the gut canal, interpreted as gut diverticula. Each trunk segment has several (3-5 rows) of spines running along the upper midline and adjacent to it. Each trunk segment is associated with a pair of biramous (two-branched) limbs, the endopods (the lower, leg-like branches), are thin and tapers towards their ends, and have around 19-20 podomeres, which differ little from each other (that is, they are homonomous) Each podomere of the limbs has an endite (a structure projecting from the underside of the limb), which are round to cone shaped, and covered in  downward (ventrally) and directed both to the side and downwards (ventro-laterally) facing spines of varying length. == Ecology == Odaraia is thought to have been a suspension feeder that used the spines on its trunk limb segments, whi",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Izquierdo-López",
+"year": "24 J",
+"title": "The Cambrian ''Odaraia alata'' and the colonization of nektonic suspension-feeding niches by early mandibulate",
+"doi": "10.1098/rspb.2024.0622"
+},
+{
+"n": 2,
+"who": "",
+"year": "1981",
+"title": "The arthropod ''Odaraia alata'' Walcott, Middle Cambrian, Burgess Shale, British Columbia",
+"doi": "10.1098/rstb.1981.0007"
+},
+{
+"n": 3,
+"who": "Jean-Bernard Caron",
+"year": "2006",
+"title": "Taphonomy of the Greater Phyllopod Bed community, Burgess Shale",
+"doi": "10.2110/palo.2003.P05-070R"
+},
+{
+"n": 4,
+"who": "",
+"year": "1997",
+"title": "The Crucible of Creation: the Burgess Shale and the Rise of Animals",
+"doi": ""
+},
+{
+"n": 5,
+"who": "",
+"year": "2004",
+"title": "The Cambrian Fossils of Chengjiang, China: the Flowering of Early Animal Life",
+"doi": ""
+},
+{
+"n": 6,
+"who": "",
+"year": "2011",
+"title": "''Odaraia alata''",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Izquierdo-López A, Caron JB.",
+"title": "The Cambrian &lt;i&gt;Odaraia alata&lt;/i&gt; and the colonization of nektonic suspension-feeding niches by early mandibulates.",
+"doi": "10.1098/rspb.2024.0622",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2017,
+"authors": "Cédric Aria, Jean‐Bernard Caron",
+"title": "Burgess Shale fossils illustrate the origin of the mandibulate body plan",
+"doi": "10.1038/nature22080",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2015,
+"authors": "Javier Ortega‐Hernández",
+"title": "Homology of Head Sclerites in Burgess Shale Euarthropods",
+"doi": "10.1016/j.cub.2015.04.034",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2013,
+"authors": "Legg David",
+"title": "The impact of fossils on arthropod phylogeny",
+"doi": "10.25560/24168",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2008,
+"authors": "Graham E. Budd",
+"title": "HEAD STRUCTURE IN UPPER STEM‐GROUP EUARTHROPODS",
+"doi": "10.1111/j.1475-4983.2008.00752.x",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2002,
+"authors": "Nicholas J. Butterfield",
+"title": "Leanchoilia guts and the interpretation of three-dimensional structures in Burgess Shale-type fossils",
+"doi": "10.1666/0094-8373(2002)028<0155:lgatio>2.0.co;2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1998,
+"authors": "Matthew Albion Wills",
+"title": "Crustacean disparity through the Phanerozoic: comparing morphological and stratigraphic data",
+"doi": "10.1111/j.1095-8312.1998.tb01149.x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1981,
+"authors": "Derek E. G. Briggs, S. Henry Williams",
+"title": "The restoration of flattened fossils",
+"doi": "10.1111/j.1502-3931.1981.tb01918.x",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+13,
+"life",
+"Odaraia.png"
+],
+[
+3,
+"fossil",
+"Izquierdo-López & Caron 2024 sf01.jpg"
+],
+[
+4,
+"fossil",
+"Izquierdo-López & Caron 2024 sf02.jpg"
+],
+[
+5,
+"fossil",
+"Izquierdo-López & Caron 2024 sf03.jpg"
+],
+[
+6,
+"fossil",
+"Izquierdo-López & Caron 2024 sf04.jpg"
+],
+[
+7,
+"fossil",
+"Izquierdo-López & Caron 2024 sf05.jpg"
+],
+[
+8,
+"fossil",
+"Izquierdo-López & Caron 2024 sf06.jpg"
+],
+[
+9,
+"fossil",
+"Izquierdo-López & Caron 2024 sf07.jpg"
+],
+[
+10,
+"fossil",
+"Izquierdo-López & Caron 2024 sf08.jpg"
+],
+[
+14,
+"fossil",
+"ROMIP 61121 Odaraia.png"
+]
+],
+"unsure": [
+[
+11,
+"Odaraia in a brine seep.png"
+],
+[
+12,
+"Odaraia.jpg"
+]
+],
+"oa_figures": 1,
+"sheet": "sheets/earlyanimals: Odaraia.jpg"
+},
+"silhouette": {
+"matched": "Odaraia",
+"genus_level": true
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations"
 ]
 },
 "Odontogriphus": {
@@ -45811,7 +50094,18 @@
 "pbdb_reference": "",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2011,
+"authors": "Jakob Vinther, M. Paul Smith, David A. T. Harper",
+"title": "Vetulicolians from the Lower Cambrian Sirius Passet Lagerstätte, North Greenland, and the polarity of morphological characters in basal deut",
+"doi": "10.1111/j.1475-4983.2011.01034.x",
+"oa": false,
+"in_title": false,
+"abstract": "Vetulicolians are problematic Cambrian fossils with a debated phylogenetic history. Here, we describe two vetulicolian specimens from the Lower Cambrian Sirius Passet locality in North Greenland. One of the specimens is assigned to Ooedigera peeli gen. et sp. nov, whereas the other is retained under open nomenclature. The mode of tail flexibility has been debated in the literature, and we argue here that the tail normally flexed laterally to generate power strokes rather than dorsoventrally. The phylogenetic relationships of vetulicolians are discussed in the light of current knowledge of deuterostome phylogeny and morphology, and it is concluded that the best hypothesis on currently availab"
+}
+],
 "images": {
 "candidates": 10,
 "suggested": [
@@ -45864,7 +50158,6 @@
 "age",
 "formations",
 "wikipedia",
-"literature",
 "silhouette"
 ]
 },
@@ -47152,6 +51445,75 @@
 "distribution": null,
 "gaps": []
 },
+"Pakucaris": {
+"name": "Pakucaris",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Izquierdo-López & Caron 2021",
+"source": "Wikipedia taxobox, revision 1317755467"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 506.5,
+"last_ma": 497.0,
+"early": "Miaolingian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossilrange|Miaolingian}}\", revision 1317755467"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Pakucaris",
+"revid": 1317755467,
+"lead": "Pakucaris is an extinct genus of bivalved arthropod known from a single species, Pakucaris apatis, found in the Marble Canyon locality of the Burgess Shale in British Columbia, Canada. It is thought to be a member of Hymenocarina. Unlike other members of that group, the posterior segments are covered with a separate pygidium shield, covergent on other arthropods like artiopods. Specimens range in length from 11.65 to 26.6 millimetres (0.459 to 1.047 in). The main bivalved carapace covers around 80% of the body, with the pygidium covering the remaining 20%.",
+"facts": "The head (cephalon) has a forward and downward facing pair of moderately sized eyes on short stalks, along with three pairs of attached appendages. The thorax had either 30-35 or 70-80 segments, depending on the specimen, while the pygidium had either 11-13 or 20 segments. The segments of the thorax and pygidium had pairs of thin filamentous biramous (two-branched) limbs, with the endopods (inner, leg-like branches) divided into 20/21 podomeres (segments), with paddle-like exopods (outer limb branches). It was probably nektobenthic (actively swimming close to the seafloor), and its ecology was likely that of a selective suspension feeder, using its limbs to scrape and/or suspend food particles from the sea floor, before using its limbs to capture and transfer them to the mouth.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Izquierdo-López",
+"year": "Nove",
+"title": "A Burgess Shale mandibulate arthropod with a pygidium: a case of convergent evolution",
+"doi": "10.1002/spp2.1366"
+}
+],
+"papers": [],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+2,
+"life",
+"Pakucaris.png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Pakucaris.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"silhouette"
+]
+},
 "Palaeocampa": {
 "name": "Palaeocampa",
 "extant": false,
@@ -47520,6 +51882,105 @@
 "species",
 "type_species",
 "wikipedia"
+]
+},
+"Palaeophragmodictya": {
+"name": "Palaeophragmodictya",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gehling & Rigby 1996",
+"source": "Wikipedia taxobox, revision 1386658808"
+},
+"type_species": {
+"value": "Palaeophragmodictya reticulata",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Palaeophragmodictya reticulata",
+"authority": "Gehling and Rigby 1996",
+"first_ma": 635,
+"last_ma": 538.8
+}
+],
+"age": {
+"first_ma": 635,
+"last_ma": 538.8,
+"early": "Ediacaran",
+"late": "",
+"source": "PBDB",
+"occurrences": 15
+},
+"formations": [
+{
+"formation": "Rawnsley Quartzite",
+"country": "Australia",
+"interval": "Ediacaran",
+"n": 10
+},
+{
+"formation": "Verkhovka",
+"country": "Russia",
+"interval": "Ediacaran",
+"n": 4
+},
+{
+"formation": "Contra Fogo Sandstone",
+"country": "Brazil",
+"interval": "Ediacaran",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Porifera",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Palaeophragmodictya",
+"revid": 1386658808,
+"lead": "Palaeophragmodictya is an extinct genus of sponge-grade organisms from the Ediacaran Period. Originally interpreted as a hexactinellid sponge, the organism also bears some coelomate characteristics, including bilateral symmetry. == Morphology == The organisms take the form of a rounded, dome-like bag, 7–68 mm in diameter, with an uneven margin. Radial grooves define sac-like compartments within the bag. The radial pattern has an element of bilateral symmetry.",
+"facts": "A stalk emerges from the central point of some specimens, at the top of the organism; in life, it probably extended into the water column. == Ecology == The organisms have been interpreted as tall suspension feeders, reaching 10 cm or more up into the sea water above them.",
+"original_guess": null
+},
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 5,
+"suggested": [],
+"unsure": [
+[
+2,
+"Palaeophragmodictya spinosa パレオフラグモディクチャ スピノサ.jpg"
+],
+[
+3,
+"Palaeophragmodictya spinosa パレオフラグモディクチャ.jpg"
+],
+[
+5,
+"Urn cambridge.org id binary 20220714094414656-0683 S0016756821000"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Palaeophragmodictya.jpg"
+},
+"silhouette": {
+"matched": "Porifera",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"literature",
+"images"
 ]
 },
 "Palaeoplatoda": {
@@ -49726,6 +54187,136 @@
 "images",
 "silhouette"
 ]
+},
+"Parviscopa": {
+"name": "Parviscopa",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Hofmann et al. 2008",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Parviscopa bonavistensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Parviscopa bonavistensis",
+"authority": "Hofmann et al. 2008",
+"first_ma": 635,
+"last_ma": 538.8
+}
+],
+"age": {
+"first_ma": 635,
+"last_ma": 538.8,
+"early": "Ediacaran",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Mistaken Point",
+"country": "Canada",
+"interval": "Ediacaran",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Rangeomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Rangeomorpha",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "H. J. Hofmann, S. J. O'Brien, and A. F. King. 2008. Ediacaran biota on Bonavista Peninsula, Newfoundland, Canada. Journal of Paleontology 82(1):1-36",
+"wikipedia": {
+"title": "Parviscopa",
+"revid": 1345156838,
+"lead": "Parviscopa is a genus of frondose forms characterized in 2008 based on specimens from Newfoundland, Canada. Parviscopa is a member of the Ediacaran biota (635-542 Ma), and is more specifically part of the Avalon type assemblage, which is from the older part of the Ediacaran (580–560 Ma) and is characterized by deep water deposits. == Description == Parviscopa Hofmann et al. 2008 is similar to other frondose forms. It has a stem and branches and can appear plant-like.",
+"facts": "Specimens are typically between 2-3 centimeters in length. Parviscopa is found at the Bonavista Peninsula in Newfoundland, Canada and has been assigned to the phylum Petalonamae Pflug 1972. There are presently only a few known specimens of Parviscopa, of which the type specimen is NFM F-507. == Discovery == Parviscopa was described by Hofmann, O'Brien, and King in 2008. Parviscopa means little broom made of twigs which refers to the appearance of the specimens. The specimens appear to look like typical trace fossils, but researchers agree that they represent body fossils. They were sessile organisms that were attached to the sea floor and were likely suspension feeders. They may have fed through osmosis or filter feeding. Primocandelabrum and Parviscopa do not resemble larger taxa, and they are both only a few centimeters in length.",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Hofmann",
+"year": "2008",
+"title": "Ediacaran biota on bonavista peninsula, Newfoundland, Canada",
+"doi": "10.1666/06-087.1"
+},
+{
+"n": 2,
+"who": "Liu",
+"year": "2011",
+"title": "Understanding the Ediacaran Assemblages of Avalonia: A palaeoenvironmental, taphonomic and ontogenetic study",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Liu",
+"year": "2015",
+"title": "Horizontal surface traces from the Fermeuse Formation, Ferryland (Newfoundland, Canada), and their place withi",
+"doi": ""
+},
+{
+"n": 4,
+"who": "Clapham",
+"year": "2003",
+"title": "Paleoecology of the Oldest Known Animal Communities: Ediacaran Assemblages at Mistaken Point, Newfoundland",
+"doi": "10.1666/0094-8373(2003)029<0527:POTOKA>2.0.CO;2"
+},
+{
+"n": 5,
+"who": "Liu",
+"year": "2015",
+"title": "Remarkable insights into the paleoecology of the Avalonian Ediacaran macrobiota",
+"doi": "10.1016/j.gr.2014.11.002"
+},
+{
+"n": 6,
+"who": "Mason",
+"year": "2016",
+"title": "Two new Ediacaran small fronds from Mistaken Point, Newfoundland",
+"doi": "10.1017/jpa.2016.14"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2008,
+"authors": "Hans J. Hofmann, Sean J. O’Brien, A. F. King",
+"title": "Ediacaran biota on Bonavista Peninsula, Newfoundland, Canada",
+"doi": "10.1666/06-087.1",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [
+[
+1,
+"life",
+"Parviscopa bonavistensis.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/earlyanimals: Parviscopa.jpg"
+},
+"silhouette": {
+"matched": "Rangeomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
 },
 "Paryphantopsis": {
 "name": "Paryphantopsis",
@@ -54188,6 +58779,178 @@
 "literature"
 ]
 },
+"Primicaris": {
+"name": "Primicaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Zhang et al. 2003",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Primicaris larvaformis",
+"authority": "Zhang et al. 2003",
+"first_ma": 521,
+"last_ma": 506.5
+},
+{
+"name": "Primicaris lavaformis",
+"authority": "Zhang et al. 2003",
+"first_ma": 521,
+"last_ma": 514.5
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 497,
+"early": "Stage 3",
+"late": "Miaolingian",
+"source": "PBDB",
+"occurrences": 19
+},
+"formations": [
+{
+"formation": "Yu'anshan",
+"country": "China",
+"interval": "Nangaoian",
+"n": 9
+},
+{
+"formation": "Yuanshan",
+"country": "China",
+"interval": "Atdabanian",
+"n": 8
+},
+{
+"formation": "Yanwangbian",
+"country": "China",
+"interval": "Duyunian",
+"n": 1
+},
+{
+"formation": "Stephen",
+"country": "Canada",
+"interval": "Middle Cambrian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Parvancorinidae",
+"family": "Parvancorinidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "X.-L. Zhang, J. Han, Z.-F. Zhang, H.-Q. Liu, and D.-G. Shu. 2003. Reconsideration of the supposed naraoiid larva from the Early Cambrian Chengjiang Lagerstätte, South China. Palaeontology 46(3):447-465",
+"wikipedia": {
+"title": "Primicaris",
+"revid": 1368888023,
+"lead": "Primicaris is an extinct genus of arthropod from the Cambrian-aged Chengjiang biota of China and the Burgess Shale of Canada. It contains a single described species, P. larvaformis. == Description == Specimens range from 2.08 to 6.04 millimetres (3⁄32 to 1⁄4 in) in length, and 1.50 and 4.20 millimetres (1⁄16 and 5⁄32 in) in maximum width. The undivided subovate-shaped dorsal shield covered the entire body, and wrapped around the front edge of the carapace, forming a doublure structure.",
+"facts": "Along the outer side edges of the dorsal shield run up to 12 pairs of spines. Attached to the underside of the head is a pair of slender uniramous (unbranched) segmented antennae, which have at least 15 segments (podomeres) and bear spine-like setae (bristle or hair-like structures) on the outer segments. The basal segments (protopodites) to which the two branches of the biramous limb connect, are covered in 10 robust inwards facing spines, forming a gnathobase. The exopods (outer branches of the biramous limbs), are around 43% longer than their corresponding endopods, and are composed of 10 podomeres/segments, with the segments becoming more elongate towards the tips of the exopods. == Taxonomy == Prior to the naming of the genus and species in 2003, specimens were once thought to be meraspids (juvenile stage individuals) of Naraoia spinosa. The original 2003 description speculated that Primicaris may be related to the superficially similar Ediacaran taxon Parvancorina, though this suggestion was subsequently rejected. Although originally only known from the Chengjiang biota of Yunnan, China, in 2014 additional specimens were reported from the Burgess Shale of British Columbia, Canada, which were assigned to Primicaris cf.",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Zhang",
+"year": "May ",
+"title": "Reconsideration of the supposed naraoiid larva from the Early Cambrian Chengjiang Lagerstatte, South China",
+"doi": "10.1111/1475-4983.00307"
+},
+{
+"n": 2,
+"who": "Liu",
+"year": "31 M",
+"title": "A tiny Cambrian stem-mandibulate reveals independent evolution of limb tagmatization and specialization in ear",
+"doi": "10.1038/s41598-025-03544-0"
+},
+{
+"n": 3,
+"who": "Caron",
+"year": "2014",
+"title": "A new phyllopod bed-like assemblage from the Burgess Shale of the Canadian Rockies",
+"doi": "10.1038/ncomms4210"
+},
+{
+"n": 4,
+"who": "Legg",
+"year": "2015",
+"title": "The morphology and affinities of Skania fragilis (Arthropoda) from the middle Cambrian Burgess Shale",
+"doi": "10.3140/bull.geosci.1532"
+},
+{
+"n": 5,
+"who": "Moysiuk",
+"year": "July",
+"title": "A new marrellomorph arthropod from southern Ontario: a rare case of soft-tissue preservation on a Late Ordovic",
+"doi": "10.1017/jpa.2022.11"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Liu Y, Zeng H, Zhao F, Zhu Y, Li Y, Yin Z, Zhu M.",
+"title": "A tiny Cambrian stem-mandibulate reveals independent evolution of limb tagmatization and specialization in early euarthropods.",
+"doi": "10.1038/s41598-025-03544-0",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2020,
+"authors": "Kun‐sheng Du, Javier Ortega‐Hernández, Jie Yang, X. C. Yang,",
+"title": "A new early Cambrian Konservat-Lagerstätte expands the occurrence of Burgess Shale-type deposits on the Yangtze Platform",
+"doi": "10.1016/j.earscirev.2020.103409",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2014,
+"authors": "Jean‐Bernard Caron, Robert R. Gaines, Cédric Aria, María Gab",
+"title": "A new phyllopod bed-like assemblage from the Burgess Shale of the Canadian Rockies",
+"doi": "10.1038/ncomms4210",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 11,
+"suggested": [
+[
+5,
+"life",
+"Primicaris 3D.png"
+],
+[
+7,
+"life",
+"Primicaris larvaformis.jpg"
+],
+[
+8,
+"life",
+"Primicaris.png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Primicaris.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"silhouette"
+]
+},
 "Primocandelabrum": {
 "name": "Primocandelabrum",
 "extant": false,
@@ -54562,6 +59325,86 @@
 "distribution": null,
 "gaps": [
 "authority",
+"wikipedia",
+"literature"
+]
+},
+"Protoconites": {
+"name": "Protoconites",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Chen et al. 1994",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Protoconites minor",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Protoconites minor",
+"authority": "Chen et al. 1994",
+"first_ma": 635,
+"last_ma": 525.5
+}
+],
+"age": {
+"first_ma": 635,
+"last_ma": 525.5,
+"early": "Ediacaran",
+"late": "Terreneuvian",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Yanjiahe",
+"country": "China",
+"interval": "Nemakit-Daldynian",
+"n": 1
+},
+{
+"formation": "Doushantuo",
+"country": "China",
+"interval": "Ediacaran",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Cnidaria",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "S. Xiao, X. Yuan, M. Steiner, and A. H. Knoll. 2002. Macroscopic carbonaceous compressions in a terminal Proterozoic shale: a systematic reassessment of the Miaohe biota, south China. Journal of Paleontology 76(2):347-376",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"life",
+"Protoconites 3D Reconstruction.png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Protoconites.jpg"
+},
+"silhouette": {
+"matched": "Cnidaria",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
 "wikipedia",
 "literature"
 ]
@@ -59675,6 +64518,241 @@
 "distribution": null,
 "gaps": []
 },
+"Sanctacaris": {
+"name": "Sanctacaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Briggs and Collins 1988",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Sanctacaris uncata",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Sanctacaris uncata",
+"authority": "Briggs and Collins 1988",
+"first_ma": 506.5,
+"last_ma": 497
+}
+],
+"age": {
+"first_ma": 506.5,
+"last_ma": 497,
+"early": "Miaolingian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Burgess Shale",
+"country": "Canada",
+"interval": "Middle Cambrian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Chelicerata",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Legg David",
+"title": "Sanctacaris uncata: the oldest chelicerate (Arthropoda)",
+"doi": "10.1007/s00114-014-1245-4",
+"oa": false,
+"in_title": true,
+"abstract": "The morphology of the arthropod Sanctacaris uncata, from the Middle Cambrian Burgess Shale of Canada, is reinterpreted based on a restudy of previously described material. Although originally considered a chelicerate-like arthropod, these affinities were dismissed based primarily on interpretations of the anterior appendages and hypotheses which considered the megacheirans ('great-appendage' arthropods) as putative ancestors of chelicerates. The similarities between megacheirans and chelicerates appear to be overstated however, and this study instead reaffirms the identity of putative chelicerate feature in S. uncata and similar arthropods such as Sidneyia and Emeraldella, both also from the"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Samuel J. Bolton, Prashant P. Sharma",
+"title": "Reconciling morphology with phylogenomics in Chelicerata (Arthropoda)",
+"doi": "10.1093/zoolinnean/zlag017",
+"oa": true,
+"in_title": false,
+"abstract": "Whereas traditional morphology-based analyses have most often recovered horseshoe crabs as early branching chelicerates, nearly all phylogenomic analyses instead place this lineage as nested within Arachnida. Although this repositioning is not yet widely accepted, it resolves several important problems: (i) the placement of sea spiders (Pycnogonida) among fossil taxa; (ii) the questionable status of Mollisonia and Sanctacaris as chelicerates (herein rejected); (iii) the absence of any convincing crown group chelicerates from the Cambrian, whereas large-bodied and well armoured taxa are abundant in Ordovician deposits. The earliest chelicerates are hypothesized to have been minute-bodied inha"
+},
+{
+"n": 3,
+"year": 2025,
+"authors": "Nicholas James Strausfeld, David R. Andrew, Frank Hirth",
+"title": "Cambrian origin of the arachnid brain",
+"doi": "10.1016/j.cub.2025.06.063",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2024,
+"authors": "Strausfeld NJ, Hirth F.",
+"title": "Cambrian origin of the arachnid brain reveals early divergence of Chelicerata",
+"doi": "10.1101/2024.02.27.582391",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2019,
+"authors": "Aria C, Caron JB.",
+"title": "A middle Cambrian arthropod with chelicerae and proto-book gills.",
+"doi": "10.1038/s41586-019-1525-4",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2017,
+"authors": "Aria C, Caron JB.",
+"title": "Mandibulate convergence in an armoured Cambrian stem chelicerate.",
+"doi": "10.1186/s12862-017-1088-7",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2009,
+"authors": "Graham E. Budd",
+"title": "Palaeontological Approaches to the Arthropod Head Problem",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2008,
+"authors": "Graham E. Budd",
+"title": "HEAD STRUCTURE IN UPPER STEM‐GROUP EUARTHROPODS",
+"doi": "10.1111/j.1475-4983.2008.00752.x",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+3,
+"life",
+"20191019 Sanctacaris uncata.png"
+],
+[
+1,
+"fossil",
+"12862 2017 1088 MOESM9 ESM.jpg"
+],
+[
+12,
+"fossil",
+"Pone.0124979.s004.tif"
+],
+[
+15,
+"fossil",
+"SanctacarisUncata-ROM-June11-10.jpg"
+]
+],
+"unsure": [
+[
+11,
+"M376763.jpg"
+],
+[
+13,
+"Sanctacaris.jpg"
+],
+[
+14,
+"Sanctacaris2.png"
+]
+],
+"oa_figures": 3,
+"sheet": "sheets/earlyanimals: Sanctacaris.jpg"
+},
+"silhouette": {
+"matched": "Chelicerata",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
+]
+},
+"Sarotrocercus": {
+"name": "Sarotrocercus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 7,
+"suggested": [
+[
+1,
+"life",
+"20210712 Sarotrocercus oblitus Sarotrocercus oblita.png"
+],
+[
+7,
+"fossil",
+"USNM PAL 144890 Sarotrocercus oblita Image 06.jpg"
+]
+],
+"unsure": [
+[
+6,
+"Sarotrocercus.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Sarotrocercus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"silhouette"
+]
+},
 "Scelidoropa": {
 "name": "Scelidoropa",
 "extant": true,
@@ -60313,6 +65391,110 @@
 "gaps": [
 "wikipedia",
 "literature",
+"images"
+]
+},
+"Shankouia": {
+"name": "Shankouia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Waloszek et al. 2005",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Shankouia zhenghei",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Shankouia zhenghei",
+"authority": "Chen et al. 2004",
+"first_ma": 521,
+"last_ma": 514.5
+}
+],
+"age": {
+"first_ma": 521,
+"last_ma": 514.5,
+"early": "Stage 3",
+"late": "",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Yu'anshan",
+"country": "China",
+"interval": "Nangaoian",
+"n": 2
+},
+{
+"formation": "Yuanshan",
+"country": "China",
+"interval": "Atdabanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Arthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. Waloszek, J. Chen, A. Maas, and X. Wang. 2005. Early Cambrian arthropods - new insights into arthropod head and structural evolution. Arthropod Structure & Development 34:189-205",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Javier Ortega‐Hernández, Jie Yang, Xi-guang Zhang",
+"title": "Fuxianhuiids",
+"doi": "10.1016/j.cub.2018.04.042",
+"oa": true,
+"in_title": false,
+"abstract": ""
+},
+{
+"n": 2,
+"year": 2008,
+"authors": "Nigel C. Hughes, Joachim T. Haug, Dieter Waloszek",
+"title": "Basal euarthropod development: a fossil-based perspective",
+"doi": "10.1017/cbo9780511541582.020",
+"oa": false,
+"in_title": false,
+"abstract": "The morphological gap between Euarthropoda (the crown group that contains all extant arthropods) and living arthropod-like animals such as onychophorans, tardigrades and pentastomids is bridged by a number of fossils known primarily from rocks some 520 to 490 million years old (e.g. Fuxianhuia, Chengjiangocaris, Shankouia, see Figure 15.1; cf. Waloszek et al. 2005). These centimetre-scale fossil animals illuminate critical steps in early arthropod evolution (particularly head and limb development) but provide a limited amount of developmental information because of a lack of early ontogenetic stages. Small individuals that might represent pre-mature stages are scarce or absent, and the degre"
+},
+{
+"n": 3,
+"year": 2005,
+"authors": "Dieter Waloszek, Junyuan Chen, Andreas Maas, Xiuqiang Wang",
+"title": "Early Cambrian arthropods—new insights into arthropod head and structural evolution",
+"doi": "10.1016/j.asd.2005.01.005",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Shankouia.jpg"
+},
+"silhouette": {
+"matched": "Arthropoda",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
 "images"
 ]
 },
@@ -61088,6 +66270,60 @@
 "distribution": null,
 "gaps": [
 "formations"
+]
+},
+"Sinoascus": {
+"name": "Sinoascus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Chen and Zhou 1997",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Ctenophora",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. K. Bambach, A. M. Bush, and D. H. Erwin. 2007. Supplement to Autecology and the filling of ecospace: Key metazoan radiations. Palaeontology 50(1):1-22",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+3,
+"life",
+"Sinoascus papillatus.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Sinoascus.jpg"
+},
+"silhouette": {
+"matched": "Ctenophora",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature"
 ]
 },
 "Sinosachites": {
@@ -62361,6 +67597,112 @@
 "distribution": null,
 "gaps": [
 "type_species"
+]
+},
+"Skania": {
+"name": "Skania",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Walcott 1931",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Skania fragilis",
+"authority": "Walcott 1931",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Skania sundbergi",
+"authority": "Lin et al. 2006",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 509.7,
+"last_ma": 505.3,
+"early": "Series 2-Miaolingian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Burgess Shale",
+"country": "Canada",
+"interval": "Delamaran",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Parvancorinidae",
+"family": "Parvancorinidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1979,
+"authors": "Władysław Pożaryski, Wojciech Brochwicz-Lewiński",
+"title": "O aulakogenie środkowopolskim",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "Aulakogen środkowopolski reprezentuje zasadniczą cześc ogromnej struktury synsedymentacyjnej, ktora ciągnie sie od Karpat po Morze Polnocne na odcinku przeszlo 1350 km. Struktura ta jest związana ze strefą oslabienia na kontakcie wschodnioeuropejskiej platformy prekambryjskiej i mlodej platformy paleozoicznej. Byla ona aktywna od wczesnego permu do wczesnej kredy jako row i w poźnej kredzie jako synekliza, ulegając inwersji pod koniec kredy i na początku trzeciorzedu. W calym rozwoju aulakogen ten cechuje brak magmatyzmu. Miedzy Skanią a Zatoką Pomorską aulakogen przecina sztywny blok 'poludniowo-zachodniego Baltyku, reprezentujący najdalej ku poludniowemu zachodowi wysuniety element tarczy "
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+9,
+"life",
+"Skania fragilis.jpg"
+],
+[
+10,
+"fossil",
+"Skania sundbergi.png"
+],
+[
+11,
+"fossil",
+"Smithsonian Miscellaneous Collections, Volume 85, Number 3, Figur"
+],
+[
+12,
+"fossil",
+"USNM PAL 83950 Skania fragilis Image 11.jpg"
+],
+[
+13,
+"fossil",
+"USNM PAL 83950 Skania fragilis Image 12.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Skania.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"silhouette"
 ]
 },
 "Skeemella": {
@@ -64158,6 +69500,237 @@
 "distribution": null,
 "gaps": []
 },
+"Sunella": {
+"name": "Sunella",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Huo 1965",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Sunella grandis",
+"source": "Wikipedia taxobox, revision 1392924116"
+},
+"species": [],
+"age": {
+"first_ma": 521,
+"last_ma": 37.71,
+"early": "Stage 3",
+"late": "Bartonian",
+"source": "PBDB",
+"occurrences": 5
+},
+"formations": [
+{
+"formation": "Bystrinskaya",
+"country": "Kazakhstan",
+"interval": "Botomian",
+"n": 2
+},
+{
+"formation": "Barton Clay",
+"country": "United Kingdom",
+"interval": "Bartonian",
+"n": 1
+},
+{
+"formation": "Jiumenchong",
+"country": "China",
+"interval": "Atdabanian",
+"n": 1
+},
+{
+"formation": "Shuijingtuo",
+"country": "China",
+"interval": "Nangaoian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Sunellidae",
+"family": "Sunellidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Sunella",
+"revid": 1392924116,
+"lead": "Sunella is an extinct genus of bivalved arthropod known from the Cambrian of China. Named after paleontologist and geologist Sun Yunzhu, it was described by Huo Shicheng in 1965. It is the type genus of the family Sunellidae. The type species is S. grandis.",
+"facts": "Most specimens only preserve the bivalved carapaces, which are typically 6.5–8.5 millimetres (1⁄4–5⁄16 in) in length. Soft body tissues of the taxon were reported in 2026, showing an Isoxys-like bodyplan with large grasping raptorial first appendages. grandis is typically 6.5-8.5 mm. The largest specimen is over 15 (1.mm 5 cm)(the largest recorded for a sunellid), while Combinivalvula and Jinningella reached roughly 10 mm (1 cm) and Caudicaella typically reached 10–12 mm (1-1.2 cm) due to its long cardinal spines compared to other sunellids. In comparison to other bivalved arthropods of the Cambrian, sunellids where medium-sized, larger than the bradoriids, which rarely reached above 10 mm (1 cm) and smaller than the Isoxyida which were often at least a few centimeters long with the exception of the dwarf I. carbonelli which grew to 11 mm (1.1 cm) and Surusicaris which grew to 14 mm (1.4 cm). chimera) coined in two 2026 studies, however, with drastically different interpretations. The frontalmost raptorial appendages were composed of 13 segments, and each \"endite\" was actually cluster of spine-like setae (spine-like hairs). == Ecology == The grasping raptorial appendages and specialized mouthparts of Sunella have led to suggestions that it was an active and mobile predator of small-bodied prey, using its large eyes to detect prey, with its flap-like exopods serving to propel it",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Hou",
+"year": "1987",
+"title": "EARLY CAMBRIAN LARGE BIVALVED ARTHROPODS FROM CHENGJIANG, EASTERN YUNNAN",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Fu",
+"year": "2011",
+"title": "A New Arthropod Jugatacaris Agilis N. Gen. N. Sp. from the Early Cambrian Chengjiang Biota, South China",
+"doi": "10.1666/09-173.1"
+},
+{
+"n": 3,
+"who": "Williams",
+"year": "1996",
+"title": "Isoxys (Arthropoda) from the Early Cambrian Sirius Passet Lagerstätte, North Greenland",
+"doi": "10.1017/S0022336000038646"
+},
+{
+"n": 4,
+"who": "Castle Jones",
+"year": "Apri",
+"title": "A new integrated lower Cambrian chronostratigraphy for the Normanville Group, eastern Stansbury Basin, with de",
+"doi": ""
+},
+{
+"n": 5,
+"who": "Zhang",
+"year": "2018",
+"title": "The link between metazoan diversity and paleo-oxygenation in the early Cambrian: An integrated palaeontologica",
+"doi": "10.1016/j.palaeo.2017.12.007"
+},
+{
+"n": 6,
+"who": "Aria",
+"year": "2015",
+"title": "Cephalic and limb anatomy of a new Isoxyid from the Burgess Shale and the role of \"stem bivalved arthropods\" i",
+"doi": "10.1371/journal.pone.0124979"
+},
+{
+"n": 7,
+"who": "Yang",
+"year": "2018",
+"title": "Geochronological constraint on the Cambrian Chengjiang biota, South China",
+"doi": "10.1144/jgs2017-103"
+},
+{
+"n": 8,
+"who": "",
+"year": "",
+"title": "Chengjiang Maotianshan Shales",
+"doi": ""
+},
+{
+"n": 9,
+"who": "Yang",
+"year": "2023",
+"title": "New U-Pb age from the Shuijingtuo Formation (Yangtze Gorges area) and its implications for the Cambrian timesc",
+"doi": "10.1016/j.palaeo.2023.111477"
+},
+{
+"n": 10,
+"who": "Zhao",
+"year": "2024",
+"title": "Early Cambrian sedimentary rocks in South China: A link between oceanic oxygenation and biological explosion",
+"doi": "10.1016/j.earscirev.2024.104708"
+},
+{
+"n": 11,
+"who": "Fu",
+"year": "2019",
+"title": "The Qingjiang biota—A Burgess Shale–type fossil Lagerstätte from the early Cambrian of South China",
+"doi": "10.1126/science.aau8800"
+},
+{
+"n": 12,
+"who": "Zhao",
+"year": "Octo",
+"title": "A sedimentary environment analysis of black shales based on fossil assemblage characteristics:A case study of ",
+"doi": ""
+},
+{
+"n": 13,
+"who": "",
+"year": "",
+"title": "Niutitang Formation",
+"doi": ""
+},
+{
+"n": 14,
+"who": "Tan",
+"year": "2025",
+"title": "Sedimentary Environment and Organic Matter Enrichment Mechanism of the Lower Cambrian Shale in the Northern Ma",
+"doi": "10.3390/jmse13061175"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Dayou Zhai, Huijuan Mai, Changfei Jin, Caixia Zhang, Xiangua",
+"title": "Computed tomographic data of the Cambrian pancrustacean fossil Sunella chimera from the Chengjiang biota",
+"doi": "10.17632/xc9nk8mcy2",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Zhai D, Mai H, Jin C, Zhang C, Hou X.",
+"title": "The Cambrian crown-group pancrustacean Sunella chimera sp. nov. with raptorial anteriormost appendages.",
+"doi": "10.1038/s42003-026-10772-1",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "Liu C, Pates S, Zhang M, Wu Y, Ma J, Fu D, Zhang X.",
+"title": "3D morphology of the Cambrian bivalved arthropod Sunella informs about head segmentation, arthrodization, and arthropodization.",
+"doi": "10.1038/s42003-026-09909-z",
+"oa": true,
+"in_title": true
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+13,
+"life",
+"Liu et al. 2026 Figure 7 Artistic reconstruction of Sunella dimor"
+],
+[
+14,
+"life",
+"Liu et al. 2026 Figure 7 Artistic reconstruction of Sunella dimor"
+],
+[
+15,
+"life",
+"Sunella chimera.png"
+],
+[
+12,
+"fossil",
+"Liu et al. 2026 Figure 1 Micro-CT scanning of Sunella dimorphismu"
+]
+],
+"unsure": [],
+"oa_figures": 4,
+"sheet": "sheets/earlyanimals: Sunella.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"silhouette"
+]
+},
 "Surusicaris": {
 "name": "Surusicaris",
 "extant": false,
@@ -64514,6 +70087,84 @@
 "distribution": null,
 "gaps": [
 "wikipedia"
+]
+},
+"Synophalos": {
+"name": "Synophalos",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Hou et al. 2009",
+"source": "Wikipedia taxobox, revision 1342483878"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Synophalos",
+"revid": 1342483878,
+"lead": "Synophalos is an extinct genus of bivalved arthropod. The genus contains a single species, Synophalos xynos, found in the Cambrian Stage 3-aged Chengjiang biota of Yunnan, China. The body has approximately 6 (possibly 7) abdominal segments, which terminate in a forked unsegmented tail. The holotype specimen is around 2.4 centimetres (0.94 in) long. It is noted for having been found in unusual chain-like associations where up to 20 individuals were connected via the insertion of the tail into the head carapace of the preceding individual.",
+"facts": "Individuals found in chains are around 5.7 to 8.7 millimetres (0.22 to 0.34 in) in length, smaller than the max size.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Hou",
+"year": "2009",
+"title": "A new arthropod in chain-like associations from the Chengjiang Lagerstätte (Lower Cambrian), Yunnan, China",
+"doi": "10.1111/j.1475-4983.2009.00889.x"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2009,
+"authors": "Xianguang Hou, Derek J. Siveter, Richard J. Aldridge, David ",
+"title": "A NEW ARTHROPOD IN CHAIN‐LIKE ASSOCIATIONS FROM THE CHENGJIANG LAGERSTÄTTE (LOWER CAMBRIAN), YUNNAN, CHINA",
+"doi": "10.1111/j.1475-4983.2009.00889.x",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+2,
+"life",
+"Synophalos (grupo).png"
+],
+[
+3,
+"life",
+"Synophalos (individual).png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Synophalos.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"silhouette"
 ]
 },
 "Tadaia": {
@@ -65549,6 +71200,95 @@
 "gaps": [
 "type_species",
 "silhouette"
+]
+},
+"Thalassostaphylos": {
+"name": "Thalassostaphylos",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Parry et al. 2021",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Thalassostaphylos elegans",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Thalassostaphylos elegans",
+"authority": "Parry et al. 2021",
+"first_ma": 506.5,
+"last_ma": 497
+}
+],
+"age": {
+"first_ma": 506.5,
+"last_ma": 497,
+"early": "Miaolingian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Marjum",
+"country": "United States",
+"interval": "Middle Cambrian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Ctenophora",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. A. Parry, R. Lerosey-Aubril, J. C. Weaver, and J. Ortega-Hernández. 2021. Cambrian comb jellies from Utah illuminate the early evolution of nervous and sensory systems in ctenophores. iScience 24(9)",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Luke A. Parry, Rudy Lerosey‐Aubril, James Christopher Weaver",
+"title": "Cambrian comb jellies from Utah illuminate the early evolution of nervous and sensory systems in ctenophores",
+"doi": "10.1016/j.isci.2021.102943",
+"oa": true,
+"in_title": false,
+"abstract": "Ctenophores are a group of predatory macroinvertebrates whose controversial phylogenetic position has prompted several competing hypotheses regarding the evolution of animal organ systems. Although ctenophores date back at least to the Cambrian, they have a poor fossil record due to their gelatinous bodies. Here, we describe two ctenophore species from the Cambrian of Utah, which illuminate the early evolution of nervous and sensory features in the phylum. Thalassostaphylos elegans has 16 comb rows, an oral skirt, and an apical organ with polar fields. Ctenorhabdotus campanelliformis has 24 comb rows, an oral skirt, an apical organ enclosed by a capsule and neurological tissues preserved as "
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Javier Ortega‐Hernández, Luke A. Parry, Rudy Lerosey‐Aubril,",
+"title": "NEW CAMBRIAN FOSSILS FROM UTAH ILLUMINATE THE EARLY EVOLUTION OF NERVOUS AND SENSORY SYSTEMS IN CTENOPHORES",
+"doi": "10.1130/abs/2021am-369212",
+"oa": false,
+"in_title": false,
+"abstract": "Ctenophores, or comb jellies, are a group of predatory, mainly holopelagic macroinvertebrates, whose controversial phylogenetic position has prompted several competing evolutionary scenarios regarding the origin of animal body plans. The recently proposed placement of ctenophores as a sister-group of all other animals in particular has led to the hypothesis that ctenophores evolved their nervous and muscular systems convergently with other eumetazoans. Molecular clock estimates predict that the living diversity of ctenophores has a relatively late origin, probably in the late Paleozoic, but their gelatinous bodies typically exclude them from the conventional fossil record. Here, we describe "
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Thalassostaphylos.jpg"
+},
+"silhouette": {
+"matched": "Thalassostaphylos",
+"genus_level": true
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
 ]
 },
 "Thanahita": {
@@ -68689,6 +74429,477 @@
 "silhouette"
 ]
 },
+"Tuzoia": {
+"name": "Tuzoia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Walcott 1912",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Tuzoia retifera",
+"source": "Wikipedia taxobox, revision 1392101758"
+},
+"species": [
+{
+"name": "Tuzoia australis",
+"authority": "Glaessner 1979",
+"first_ma": 516,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia bispinosa",
+"authority": "Yuan and Zhao 1999",
+"first_ma": 514.5,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia burgessensis",
+"authority": "Resser 1929",
+"first_ma": 509.7,
+"last_ma": 505.3
+},
+{
+"name": "Tuzoia canadensis",
+"authority": "Resser 1929",
+"first_ma": 514.5,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia dunbari",
+"authority": "Resser 1929",
+"first_ma": 515.3,
+"last_ma": 509.7
+},
+{
+"name": "Tuzoia getzi",
+"authority": "Resser 1929",
+"first_ma": 515.3,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia guntheri",
+"authority": "Robison and Richards 1981",
+"first_ma": 504.5,
+"last_ma": 497
+},
+{
+"name": "Tuzoia limba",
+"authority": "Shu 1990",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Tuzoia magna",
+"authority": "Yuan and Zhao 1999",
+"first_ma": 514.5,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia manchuriensis",
+"authority": "Resser and Endo 1937",
+"first_ma": 506.5,
+"last_ma": 500.5
+},
+{
+"name": "Tuzoia nitida",
+"authority": "Resser and Howell 1938",
+"first_ma": 515.3,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia nodosa",
+"authority": "Resser 1929",
+"first_ma": 515.3,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia parva",
+"authority": "(Walcott 1912)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Tuzoia peterseni",
+"authority": "Robison and Richards 1981",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Tuzoia polleni",
+"authority": "Resser 1929",
+"first_ma": 515.3,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia praemorsa",
+"authority": "Resser 1929",
+"first_ma": 514.5,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia retifera",
+"authority": "Walcott 1912",
+"first_ma": 514.5,
+"last_ma": 504.5
+},
+{
+"name": "Tuzoia sinensis",
+"authority": "Pan 1957",
+"first_ma": 516,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia spinosa",
+"authority": "Resser 1929",
+"first_ma": 515.3,
+"last_ma": 506.5
+},
+{
+"name": "Tuzoia vermontensis",
+"authority": "Resser 1929",
+"first_ma": 515.3,
+"last_ma": 506.5
+}
+],
+"age": {
+"first_ma": 516,
+"last_ma": 457.3,
+"early": "Series 2",
+"late": "Middle Ordovician-Late Ordovician",
+"source": "PBDB",
+"occurrences": 50
+},
+"formations": [
+{
+"formation": "Wulongqing",
+"country": "China",
+"interval": "Botomian",
+"n": 9
+},
+{
+"formation": "Burgess Shale",
+"country": "Canada",
+"interval": "Delamaran",
+"n": 7
+},
+{
+"formation": "Kinzers",
+"country": "United States",
+"interval": "Dyeran",
+"n": 6
+},
+{
+"formation": "Balang",
+"country": "China",
+"interval": "Stage 4",
+"n": 6
+},
+{
+"formation": "Marjum",
+"country": "United States",
+"interval": "Marjumian",
+"n": 3
+},
+{
+"formation": "Pioche Shale",
+"country": "United States",
+"interval": "Dyeran–Solvan",
+"n": 3
+},
+{
+"formation": "Parker Slate",
+"country": "United States",
+"interval": "Dyeran",
+"n": 2
+},
+{
+"formation": "Pioche",
+"country": "United States",
+"interval": "Dyeran–Delamaran",
+"n": 2
+},
+{
+"formation": "Stephen",
+"country": "Canada",
+"interval": "Solvan–Middle Cambrian",
+"n": 2
+},
+{
+"formation": "Marsden Sandstone",
+"country": "Australia",
+"interval": "Botomian",
+"n": 2
+},
+{
+"formation": "Marjum Limestone",
+"country": "United States",
+"interval": "Marjumian",
+"n": 1
+},
+{
+"formation": "Jince",
+"country": "Czech Republic",
+"interval": "Solvan–Menevian",
+"n": 1
+},
+{
+"formation": "Lead Bell Shale",
+"country": "United States",
+"interval": "Delamaran",
+"n": 1
+},
+{
+"formation": "Swan Peak",
+"country": "United States",
+"interval": "Whiterockian",
+"n": 1
+},
+{
+"formation": "Wheeler Shale",
+"country": "United States",
+"interval": "Marjumian",
+"n": 1
+},
+{
+"formation": "Mantou",
+"country": "China",
+"interval": "Wuliuan",
+"n": 1
+},
+{
+"formation": "Parker",
+"country": "United States",
+"interval": "Stage 4",
+"n": 1
+},
+{
+"formation": "Zhangxia",
+"country": "China",
+"interval": "Miaolingian–Drumian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Tuzoiidae",
+"family": "Tuzoiidae",
+"order": "Tuzoida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Tuzoia",
+"revid": 1392101758,
+"lead": "Tuzoia (from Mount Tuzo, a mountain in the Canadian Rockies) is an extinct genus of large bivalved arthropod known from Early to Middle Cambrian marine environments from what is now North America, Australia, China, Europe and Siberia. The large, domed carapace reached lengths of 180 millimetres (7.1 in), making them amongst the largest known Cambrian arthropods. == Description == The largest carapaces of Tuzoia are known to reach 18 cm (7.1 in) in length, suggesting a total body length of approximately 23 cm (9.1 in). Along the sides of the carapace a spiked ridge is present, and the edges and midline of the carapace are also spiked in many species. These spines likely functioned to aid stability while swimming.",
+"facts": "The carapaces are marked with a reticulate (net-like) pattern, which was likely to increase the structural integrity of the valves while remaining lightweight. There are likely 10 pairs of trunk legs excluding the cephalothoracic legs. However, the soft tissues described in 2022 suggest an alternative interpretation as an animal that swam close to the seafloor (nektobenthic) as a predator or a scavenger. Tuzoia was likely capable of walking along the seafloor with the carapace flexing outwards to allow the legs to contact the substrate. == Taxonomy == They were formerly considered to be the only members of the family Tuzoiidae until 2022, when a new genus Duplapex was described from the Cambrian of China, which differs from Tuzoia by having a flat carapace. Their phylogenetic position was long uncertain due to the lack of soft tissue remains, a close relationship with Isoxys was proposed based on similarities of their carapaces. However soft tissues described in 2022 suggest instead that Tuzoia was a member of Mandibulata, as the earliest diverging member of a paraphyletic Hymenocarina, and that similarities to isoxyids may be due to retained plesiomorphies. Archived from the original on 2020-11-12.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Vannier",
+"year": "2007",
+"title": "''Tuzoia'': morphology and lifestyle of a large bivalved arthropod of the Cambrian seas",
+"doi": "10.1666/pleo05070.1"
+},
+{
+"n": 2,
+"who": "",
+"year": "2015",
+"title": "Soft-bodied biota from the middle Cambrian (Drumian) Rockslide Formation, Mackenzie Mountains, northwestern Ca",
+"doi": "10.1017/jpa.2014.5"
+},
+{
+"n": 3,
+"who": "Izquierdo-López",
+"year": "Dece",
+"title": "The problematic Cambrian arthropod Tuzoia and the origin of mandibulates revisited",
+"doi": "10.1098/rsos.220933"
+},
+{
+"n": 4,
+"who": "Ma",
+"year": "Janu",
+"title": "A new bivalved arthropod from the Cambrian (Stage 3) Qingjiang biota expands the palaeogeographical distributi",
+"doi": "10.1144/jgs2020-229"
+},
+{
+"n": 5,
+"who": "Wen",
+"year": "Nove",
+"title": "The bivalved arthropod Tuzoia from the Balang Formation (Cambrian Stage 4) of Guizhou, China, and new observat",
+"doi": "10.1002/spp2.1262"
+},
+{
+"n": 6,
+"who": "Izquierdo-López",
+"year": "27 A",
+"title": "Cambrian (Stage 4-Drumian) non-trilobite arthropods from the Murero biota (Spain)",
+"doi": "10.1144/jgs2025-095"
+},
+{
+"n": 7,
+"who": "Fatka",
+"year": "Octo",
+"title": "The first report of the bivalved arthropod Tuzoia from the Skryje–Týřovice Basin (Barrandian area, Czech Repub",
+"doi": "10.1016/j.annpal.2016.10.002"
+},
+{
+"n": 8,
+"who": "Yichen",
+"year": "2022",
+"title": "New Data on the Bivalved Arthropod Tuzoia From the Cambrian (Series 2, Stage 4) Guanshan Biota in Kunming, Yun",
+"doi": "10.3389/feart.2022.862679"
+},
+{
+"n": 9,
+"who": "Izquierdo-López",
+"year": "24 J",
+"title": "The Cambrian ''Odaraia alata'' and the colonization of nektonic suspension-feeding niches by early mandibulate",
+"doi": "10.1098/rspb.2024.0622"
+},
+{
+"n": 10,
+"who": "",
+"year": "2011",
+"title": "''Tuzoia burgessensis''",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Izquierdo-López A, Caron JB.",
+"title": "The problematic Cambrian arthropod <i>Tuzoia</i> and the origin of mandibulates revisited.",
+"doi": "10.1098/rsos.220933",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Oldřich Fatka, Jaroslav Herynk",
+"title": "The first report of the bivalved arthropod Tuzoia from the Skryje–Týřovice Basin (Barrandian area, Czech Republic)",
+"doi": "10.1016/j.annpal.2016.10.002",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "Yichen Zhang, Haoyue Han, Xuan Ye, Zi Wang, Tao Wang",
+"title": "Growth-induced crack propagation in biological epidermis: a three-dimensional phase-field-cohesive zone study",
+"doi": "10.1016/j.engfracmech.2026.112339",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "Z. Sun, Han Zeng, Fangchen Zhao",
+"title": "Middle Cambrian large bivalved arthropods from Shandong, North China and their paleogeographic implications",
+"doi": "10.1016/j.palaeo.2026.113594",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2025,
+"authors": "Alejandro Corrales-García, María Gabriela Mángano, Jean‐Bern",
+"title": "Delving into the early Cambrian Cranbrook Lagerstätte of western Canada: an ichnologic analysis",
+"doi": "10.1017/jpa.2025.10143",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2023,
+"authors": "Jean‐Bernard Caron, Mark Webster, Derek E. G. Briggs, Giovan",
+"title": "The lower Cambrian Cranbrook Lagerstätte of British Columbia",
+"doi": "10.1144/jgs2023-106",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2023,
+"authors": "Julien Kimmig, Stephen Pates, Rhiannon J. LaVine, Laurel J. ",
+"title": "New soft-bodied panarthropods from diverse Spence Shale (Cambrian; Miaolingian; Wuliuan) depositional environments",
+"doi": "10.1017/jpa.2023.24",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2022,
+"authors": "Giovanni Pari, Derek E. G. Briggs, Robert R. Gaines",
+"title": "The soft-bodied biota of the Cambrian Series 2 Parker Quarry Lagerstätte of northwestern Vermont, USA",
+"doi": "10.1017/jpa.2021.125",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 20,
+"suggested": [
+[
+15,
+"life",
+"Tuzoia canadensis.png"
+],
+[
+18,
+"life",
+"Tuzoia life restoration.jpg"
+],
+[
+7,
+"fossil",
+"Kimmig et al. 2023 f09.png"
+],
+[
+13,
+"fossil",
+"Rsos220933f05.jpg"
+],
+[
+16,
+"fossil",
+"Tuzoia caparaces.png"
+],
+[
+19,
+"fossil",
+"Tuzoia parva USNM PAL 57716.jpg"
+],
+[
+20,
+"fossil",
+"USNM 80478 Tuzoia.jpg"
+]
+],
+"unsure": [
+[
+11,
+"Proceedings of the United States National Museum, Volume 76, Arti"
+]
+],
+"oa_figures": 7,
+"sheet": "sheets/earlyanimals: Tuzoia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"silhouette"
+]
+},
 "Typhloesus": {
 "name": "Typhloesus",
 "extant": false,
@@ -68717,6 +74928,16 @@
 "year": 2022,
 "authors": "Conway Morris S, Caron JB.",
 "title": "A possible home for a bizarre Carboniferous animal: is <i>Typhloesus</i> a pelagic gastropod?",
+"doi": "10.1098/rsbl.2022.0179",
+"oa": true,
+"in_title": true,
+"abstract": "By contrast to many previously enigmatic Palaeozoic fossils, the Carboniferous metazoan Typhloesus has defied phylogenetic placement. Here, we document new features, including possible phosphatized muscle tissues and a hitherto unrecognized feeding apparatus with two sets of ca 20 spinose teeth whose closest similarities appear to lie with the molluscan radula. The ribbon-like structure, located well behind the mouth area and deep into the anterior part of the body, is interpreted as being in an inverted proboscis configuration. Gut contents, mostly conodonts, in the midgut area demonstrate that Typhloesus was an active predator. This animal was capable of propelling itself in the water colu"
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Simon Conway Morris, Jean‐Bernard Caron",
+"title": "A possible home for a bizarre Carboniferous animal: is Typhloesus a pelagic gastropod?",
 "doi": "10.1098/rsbl.2022.0179",
 "oa": true,
 "in_title": true,
@@ -69110,6 +75331,111 @@
 "distribution": null,
 "gaps": []
 },
+"Utahcaris": {
+"name": "Utahcaris",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Conway Morris and Robison 1988",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Utahcaris orion",
+"source": "Wikipedia taxobox, revision 1356004136"
+},
+"species": [
+{
+"name": "Utahcaris orion",
+"authority": "Conway Morris and Robison 1988",
+"first_ma": 509.7,
+"last_ma": 505.3
+}
+],
+"age": {
+"first_ma": 509.7,
+"last_ma": 505.3,
+"early": "Series 2-Miaolingian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Lead Bell Shale",
+"country": "United States",
+"interval": "Delamaran",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Arthropoda",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "S. Conway Morris and R. A. Robison. 1988. More soft-bodied animals and algae from the Middle Cambrian of Utah and British Columbia. University of Kansas Paleontological Contributions 122:1-48",
+"wikipedia": {
+"title": "Utahcaris",
+"revid": 1356004136,
+"lead": "Utahcaris is a monotypic genus of fossil arthropod. The only known species is Utahcaris orion from the Spence Shale of Utah, dating back to the Cambrian (Wuliuan) period. == Morphology == Utahcaris is known only by two specimens, the holotype KUMIP 204785 from the original description and paratype KUMIP 204785 from the redescription in 2017. It measured up to 87 mm in body length. The body consists of a cephalon (head) and an 11-segmented trunk, covered by a series of overlapping tergites (dorsal exoskeleton).",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Legg",
+"year": "2017",
+"title": "A restudy of Utahcaris orion (Euarthropoda) from the Spence Shale (Middle Cambrian, Utah, USA)",
+"doi": "10.1017/S0016756816000789"
+},
+{
+"n": 2,
+"who": "Aria",
+"year": "2017",
+"title": "Mandibulate convergence in an armoured Cambrian stem chelicerate",
+"doi": "10.1186/s12862-017-1088-7"
+},
+{
+"n": 3,
+"who": "Lerosey-Aubril",
+"year": "2026",
+"title": "A chelicera-bearing arthropod reveals the Cambrian origin of chelicerates",
+"doi": "10.1038/s41586-026-10284-2"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 1988,
+"authors": "Simon Conway Morris, Richard A. Robison",
+"title": "More soft-bodied animals and algae from the Middle Cambrian of Utah and British Columbia",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Utahcaris.jpg"
+},
+"silhouette": {
+"matched": "Arthropoda",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
+},
 "Utaurora": {
 "name": "Utaurora",
 "extant": false,
@@ -69242,6 +75568,80 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Vachonisia": {
+"name": "Vachonisia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Lehmann 1956",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 410.62,
+"last_ma": 399.5,
+"early": "Emsian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Hunsruck Slate",
+"country": "Germany",
+"interval": "Early Emsian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Vachonisiidae",
+"family": "Vachonisiidae",
+"order": "Acercostraca",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2007,
+"authors": "Siveter DJ, Fortey RA, Sutton MD, Briggs DE, Siveter DJ.",
+"title": "A Silurian 'marrellomorph' arthropod.",
+"doi": "10.1098/rspb.2007.0712",
+"oa": false,
+"in_title": false,
+"abstract": "Xylokorys chledophilia, a new arthropod with three-dimensionally preserved soft tissues, is described from the Herefordshire (Silurian) Lagerstätte of England. The head and trunk are covered by a relatively featureless ovoid carapace, which comprises a domed central part and a flange-like border. The head bears five pairs of appendages. The first is uniramous, with dorsal and ventral projections distally. Appendages two to four are biramous and each endopod terminates in two projections. Appendage five is possibly biramous. The hypostome is very long and subrectangular in outline. There are approximately 35 pairs of biramous trunk appendages. Each exopod comprises a long slender shaft bearin"
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+2,
+"fossil",
+"Vachonisia rogeri.png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Vachonisia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"wikipedia",
+"silhouette"
+]
 },
 "Valdainia": {
 "name": "Valdainia",
@@ -71149,6 +77549,76 @@
 "literature"
 ]
 },
+"Wisangocaris": {
+"name": "Wisangocaris",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Jago et al 2016",
+"source": "Wikipedia taxobox, revision 1305612421"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Wisangocaris",
+"revid": 1305612421,
+"lead": "Wisangocaris is an extinct genus of Cambrian arthropod known from the Emu Bay Shale of Australia. Due to the fact that trilobite fragments have been found in its stomach, it was probably durophagous. It been placed in the family Sanctacarididae alongside Sanctacaris as stem-group chelicerates. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Jago",
+"year": "2016",
+"title": "An early Cambrian chelicerate from the Emu Bay Shale, South Australia",
+"doi": "10.1111/pala.12243"
+},
+{
+"n": 2,
+"who": "",
+"year": "Dece",
+"title": "Mandibulate convergence in an armoured Cambrian stem chelicerate",
+"doi": "10.1186/s12862-017-1088-7"
+}
+],
+"papers": [],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+2,
+"life",
+"Wisangocaris.png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Wisangocaris.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"silhouette"
+]
+},
 "Wiwaxia": {
 "name": "Wiwaxia",
 "extant": false,
@@ -71718,6 +78188,62 @@
 "distribution": null,
 "gaps": []
 },
+"Xanioascus": {
+"name": "Xanioascus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1996,
+"authors": "Simon Conway Morris, Desmond H. Collins",
+"title": "Middle Cambrian ctenophores from the Stephen Formation, British Columbia, Canada",
+"doi": "10.1098/rstb.1996.0024",
+"oa": false,
+"in_title": false,
+"abstract": "The Ctenophora are a marine phylum of gelatinous swimmers and crawlers, with a minimal fossilization potential. To date only two acceptable fossil specimens are known, both from the Devonian Hunsruck Slate. Here we re-describe the single specimen of Fasciculus vesanus from the Phyllopod bed of the Burgess Shale (Middle Cambrian). The globose body bore two sets of comb-rows: one elongate and estimated to total ca.16, the other shorter and totalling ca. 64, so giving a total of ca. 80. Internally there were at least two and possibly four prominent organs, each consisting of an elongate series of lobes. Xanioascus canadensis gen. nov., sp. nov. is recorded from a horizon low in the Stephen Form"
+}
+],
+"images": {
+"candidates": 3,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/earlyanimals: Xanioascus.jpg"
+},
+"silhouette": {
+"matched": "Xanioascus",
+"genus_level": true
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Xenoropa": {
 "name": "Xenoropa",
 "extant": true,
@@ -72068,6 +78594,90 @@
 "distribution": null,
 "gaps": [
 "wikipedia"
+]
+},
+"Xiaocaris": {
+"name": "Xiaocaris",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2020,
+"authors": "Liu Y, Ortega-Hernández J, Chen H, Mai H, Zhai D, Hou X.",
+"title": "Computed tomography sheds new light on the affinities of the enigmatic euarthropod Jianshania furcatus from the early Cambrian Chengjiang bi",
+"doi": "10.1186/s12862-020-01625-4",
+"oa": true,
+"in_title": false,
+"abstract": "BackgroundThe Chengjiang biota is one of the most species-rich Cambrian Konservat-Lagerstätten, and preserves a community dominated by non-biomineralized euarthropods. However, several Chengjiang euarthropods have an unfamiliar morphology, are extremely rare, or incompletely preserved.ResultsWe employed micro-computed tomography to restudy the enigmatic euarthropod Jianshania furcatus. We reveal new morphological details, and demonstrate that the specimens assigned to this species represent two different taxa. The holotype of J. furcatus features a head shield with paired anterolateral notches, stalked lateral eyes, and an articulated tailspine with a bifurcate termination. The other specime"
+}
+],
+"images": {
+"candidates": 6,
+"suggested": [
+[
+6,
+"life",
+"Liu et al. 2020 f07.png"
+],
+[
+1,
+"fossil",
+"Liu et al. 2020 f02 HTML.png"
+],
+[
+2,
+"fossil",
+"Liu et al. 2020 f03.png"
+],
+[
+3,
+"fossil",
+"Liu et al. 2020 f04.png"
+],
+[
+4,
+"fossil",
+"Liu et al. 2020 f05 HTML.png"
+],
+[
+5,
+"fossil",
+"Liu et al. 2020 f06.png"
+]
+],
+"unsure": [],
+"oa_figures": 7,
+"sheet": "sheets/earlyanimals: Xiaocaris.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"silhouette"
 ]
 },
 "Xidazoon": {
