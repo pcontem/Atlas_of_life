@@ -1,0 +1,60 @@
+name: Kobayashiceras
+rank: genus
+parent: actinocerida
+incertae_sedis: true
+placement_note: PBDB places it in the order Actinocerida without a family.
+authority: Niko 1998
+type_species: Kobayashiceras gifuense
+type_species_note: The only valid species.
+summary: An Early Devonian actinocerid from Gifu in Japan, named after the cephalopod expert Teiichi Kobayashi.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 413.02
+  early_interval: Lochkovian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Kobayashiceras gifuense
+  authority: Niko 1998
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: original description
+formations:
+- formation: Fukuji
+  group: ''
+  members: [D 1]
+  country: Japan
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: fukuji-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. Niko. 1998. Kobayashiceras gifuense, a new actinocerid cephalopod from the Lower Devonian of Japan. Journal
+    of Paleontology 72(1):36-38
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kobayashiceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kobayashiceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - Wikipedia has an article under the misspelling Kobyashiceras.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

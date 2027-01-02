@@ -1,0 +1,78 @@
+name: Augeoceras
+rank: genus
+parent: piloceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Evans 2011
+type_species: Augeoceras gracile
+type_species_note: The only valid species.
+summary: A short, fat-shelled piloceratid cephalopod, from the Early Ordovician, found in the United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 481.7
+  last_ma: 471.3
+  early_interval: Early Ordovician
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Augeoceras gracile
+  authority: Evans 2011
+  first_ma: 481.7
+  last_ma: 471.3
+  interval: Early Ordovician
+  reference: original description
+formations:
+- formation: Croisaphuill
+  group: Durness
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Tulean–Blackhillsian
+  occurrences: 1
+  ma: [471.3, 481.7]
+  id: croisaphuill-united-kingdom
+- formation: Ben Suardal Limestone
+  group: Durness
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Tulean–Blackhillsian
+  occurrences: 1
+  ma: [471.3, 481.7]
+  id: ben-suardal-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/vector.svg
+  png: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/raster/512x280.png
+  page: https://www.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d
+  attribution: Antonov
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cassinoceras
+  matched: Piloceratidae
+  genus_level: false
+sources:
+- kind: original
+  text: D.H. Evans. 2011. The Lower Ordovician cephalopod faunas of the Durness Group, North-West Scotland. Monograph
+    of the Palaeontographical Society, London 165:1-131
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Augeoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Augeoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

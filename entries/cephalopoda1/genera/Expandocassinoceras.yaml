@@ -1,0 +1,103 @@
+name: Expandocassinoceras
+rank: genus
+parent: piloceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Evans 2011
+type_species: ''
+type_species_note: ''
+summary: A short, fat-shelled piloceratid cephalopod, from the Early Ordovician, found in the United States, the
+  United Kingdom and Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 471.3
+  early_interval: Early Ordovician
+  late_interval: Floian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Expandocassinoceras arkansasense
+  authority: (Ulrich et al. 1943)
+  first_ma: 477.1
+  last_ma: 471.3
+  interval: Floian
+  reference: ''
+- name: Expandocassinoceras grande
+  authority: (Ulrich and Foerste 1943)
+  first_ma: 486.85
+  last_ma: 471.3
+  interval: Early Ordovician–Floian
+  reference: ''
+formations:
+- formation: Fort Cassin
+  group: Beekmantown
+  members: [Sciota]
+  country: United States
+  regions: [New York, Vermont]
+  interval: Cassinian
+  occurrences: 4
+  ma: [471.3, 483.4]
+  id: fort-cassin-united-states
+- formation: Croisaphuill
+  group: Durness
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Tulean–Blackhillsian
+  occurrences: 2
+  ma: [471.3, 481.7]
+  id: croisaphuill-united-kingdom
+- formation: Unnamed unit
+  group: St. George
+  members: []
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Tremadocian–Floian
+  occurrences: 1
+  ma: [471.3, 486.85]
+  id: st-george-group-canada
+- formation: Black Rock
+  group: ''
+  members: []
+  country: United States
+  regions: [Arkansas]
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: black-rock-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/vector.svg
+  png: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/raster/512x280.png
+  page: https://www.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d
+  attribution: Antonov
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cassinoceras
+  matched: Piloceratidae
+  genus_level: false
+sources:
+- kind: original
+  text: D.H. Evans. 2011. The Lower Ordovician cephalopod faunas of the Durness Group, North-West Scotland. Monograph
+    of the Palaeontographical Society, London 165:1-131
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Expandocassinoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Expandocassinoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

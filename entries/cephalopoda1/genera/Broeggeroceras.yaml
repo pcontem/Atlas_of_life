@@ -1,0 +1,93 @@
+name: Broeggeroceras
+rank: genus
+parent: westonoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Sweet 1958
+type_species: ''
+type_species_note: ''
+summary: A discosorid with an arched shell, from the Sandbian to the Katian, found in Norway.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 458.2
+  last_ma: 445.2
+  early_interval: Sandbian
+  late_interval: Katian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Broeggeroceras contractum
+  authority: Sweet 1958
+  first_ma: 453.9
+  last_ma: 451.8
+  interval: Late Ordovician
+  reference: ''
+- name: Broeggeroceras elongatum
+  authority: Sweet 1958
+  first_ma: 449.9
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+formations:
+- formation: Frognerkilen
+  group: ''
+  members: []
+  country: Norway
+  regions: [Oslo]
+  interval: Soudleyan–Oandu
+  occurrences: 2
+  ma: [451.8, 458.2]
+  id: frognerkilen-norway
+- formation: Grimsøya
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Vormsi
+  occurrences: 1
+  ma: [449.5, 449.9]
+  id: grimsya-norway
+- formation: Skjerholmen
+  group: ''
+  members: []
+  country: Norway
+  regions: []
+  interval: Pirgu
+  occurrences: 1
+  ma: [445.2, 449.5]
+  id: skjerholmen-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Broeggeroceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Broeggeroceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

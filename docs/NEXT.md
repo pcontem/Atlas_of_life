@@ -30,12 +30,31 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 6 | Archaeocyaths | written 2027-01-01 (320) | `data/archaeocyatha` |
 | 7 | Heteromorph ammonoids (Ancyloceratina, with the uncoiled ammonoids of the Triassic and Jurassic) | written 2027-01-01 (287) | `data/heteromorphs` |
 | 9 | Palaeozoic winged insects (griffinflies, palaeodictyopterans and relatives) | written 2027-01-02 (304) | `data/raw-palaeoptera1` |
+| 10 | Early nautiloids: Endocerida, Bisonocerida, Actinocerida, Discosorida, Ascocerida | written 2027-01-02 (312) | `data/raw-cephalopoda1` |
+| – | Oncocerida (short-shelled nautiloids) | 202 | `data/cephalopoda1` |
+| – | Hyoliths, tentaculitoids, machaeridians | 333 | `data/hyolitha` |
+| – | Other extinct insect orders (Titanoptera, Caloneurodea, Protorthoptera…) | 367 | `data/insecta2` |
+| – | Belemnites and relatives | 104 | `data/belemnoidea` |
 | 8 | Rudists (Hippuritida) | written 2027-01-02 (200) | `data/raw-rudists` |
 
-Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The insects and rudists above were sized on 2027-01-01 and not collected. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
+Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The last four rows were sized on 2027-01-02 and not collected. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Early nautiloids (2027-01-02)
+
+Done: atlas.yml run 226, 32 clade entries, 312 genus drafts, 15 excluded synonyms of PBDB. Summaries of 64 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
+Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `cephalopoda1`. The Oncocerida (202 genera) were left for the next volume, to keep this one at the usual size.
+
+Open:
+- **Genera known only as names**: 140 genera have no age in PBDB, above all the Devonian discosorids of Zhuravleva (1972).
+- **GBIF** knows none of the orders under these names, so no name was checked against it.
+- **Orders still to write**: Oncocerida, Ellesmerocerida, Plectronocerida, Tarphycerida, Orthocerida, Pseudorthocerida, Lituitida, Nautilida.
+- **Out of place?** *Rayonnoceras* and its family may be pseudorthocerids; *Richmondoceras* was named as an orthocerid; *Aletoceras* and *Gonatocyrtoceras* were oncocerids in the Treatise; *Palaeocycloceras* is an orthocerid and was left out.
+- **PBDB ranges that are wrong**: *Armenoceras* (to the Triassic), *Actinoceras* (to the Carboniferous), *Ignoceras* (Carboniferous), *Plectronoceras* (middle Cambrian; set by hand to the late Cambrian).
+- **Misspellings with an article in English Wikipedia**: *Kladisoceras*, *Kobyashiceras*, *Megadisocosorus* (see `data/census/not_written.yaml`).
+- **Pictures**: 15 genera have one. English Wikipedia puts a *Pleuroceras* ammonite in its stub articles; it was left out. Plates of *Cassinoceras* marked "No restrictions" on Commons could not be used (rule I3).
 
 # Griffinflies and beaked insects (2027-01-02)
 
@@ -49,7 +68,7 @@ Open:
 - ***Meganeura***: Wikipedia accepts one species, PBDB six.
 - **Sizes**: only five genera have a wingspan. Most papers give the length of single wings.
 - **Names shared with plants, towns and others**: *Becquerelia*, *Boltonia*, *Compsoneura*, *Dictyoneura*, *Dunbaria*, *Madera*, *Moravia*, *Neuburgia*, *Ostrava*, *Aykhal*, *Scepasma*: their articles and pictures were left out.
-- **Pictures**: 22 genera have one. Two plates of 1909 and 1911 marked "No restrictions" on Commons could not be used (rule I3). The well-known fossil often shown as *Meganeura* is *Arctotypus intermedius* of Lodève.
+- **Pictures**: 23 genera have one. Two plates of 1909 and 1911 marked "No restrictions" on Commons could not be used (rule I3). The well-known fossil often shown as *Meganeura* is *Arctotypus intermedius* of Lodève.
 - **Other extinct insects**, sized on 2027-01-02 and not collected: the folding-winged orders of the Palaeozoic and Triassic (Titanoptera, Caloneurodea, Glosselytrodea, Miomoptera, Protelytroptera, Protorthoptera and others), 367 genera, branch `data/insecta2`.
 
 # Rudists (2027-01-02)
@@ -58,7 +77,7 @@ Done: atlas.yml run 221, 20 clade entries, 200 genus drafts, 7 excluded synonyms
 Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `rudists`.
 
 Open:
-- **Genera known only as names**: about 50 genera have no age and no locality in PBDB (many named by Mitchell 2013 and in Yugoslav and Romanian papers).
+- **Genera known only as names**: 42 genera have no age in PBDB (many named by Mitchell 2013 and in Yugoslav and Romanian papers).
 - **Synonyms still counted as valid by PBDB** and sunk by GBIF: *Agria* (Agriopleura), *Caprinella* (Ichthyosarcolites), *Kuehnia*, *Kurtinia* and *Parasauvagesia* (Joufia), *Eodiceras*, *Megadiceras*, *Mesodiceras* and *Paradiceras* (Epidiceras), *Trechmannella* (Dictyoptychus), *Rajka* and *Synodontites* (Biradiolites), *Rhedensia* (Vaccinites), *Batolites* (Hippurites), *Kipia* (Caprina). A note in each entry; check against the Treatise.
 - **Replacement names**: *Tekirdagensis* (for *Favus*; PBDB spells it *Tekirdagia*) and *Orestella* (for *Orestia*) follow GBIF. *Oryxia* and *Sawkinsonia* are not in PBDB: ages and localities to be filled from Rineau and Villier 2018 and Mitchell 2013.
 - **Homonyms**: *Caprina* and *Plagioptychus* were in `excluded.yaml` as junior homonyms used for a goat-antelope and a condylarth; the rudists own the names, so those two items were taken out. *Carinella* stays excluded as a conodont. *Lapeirousia*, *Sauvagesia*, *Rousselia* and *Orbignya* are also plants.

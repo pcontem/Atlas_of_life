@@ -1,0 +1,75 @@
+name: Leurorthoceras
+rank: genus
+parent: actinoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Foerste 1921
+type_species: Leurorthoceras hanseni
+type_species_note: The only valid species.
+summary: A large actinocerid with a wide, beaded siphuncle, from the Middle Ordovician to the Late Ordovician, found
+  in Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 471.3
+  last_ma: 443.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Leurorthoceras hanseni
+  authority: Foerste 1921
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Amadjuak
+  group: ''
+  members: [Unit 1]
+  country: Canada
+  regions: [Nunavut]
+  interval: Chatfieldian–Edenian
+  occurrences: 2
+  ma: [450.2, 453.8]
+  id: amadjuak-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Middle Ordovician–Late Ordovician
+  occurrences: 2
+  ma: [443.1, 471.3]
+  id:
+  - unnamed-anderson-island-ordovician-fauna-canada
+  - unnamed-cephalopods-of-southwest-baffin-island-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Leurorthoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leurorthoceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Leurorthoceras”. English Wikipedia, revision 1388698123.
+  url: https://en.wikipedia.org/w/index.php?title=Leurorthoceras&oldid=1388698123
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

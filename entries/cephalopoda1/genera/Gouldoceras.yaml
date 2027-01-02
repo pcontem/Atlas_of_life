@@ -1,0 +1,75 @@
+name: Gouldoceras
+rank: genus
+parent: discosorida
+incertae_sedis: false
+placement_note: ''
+authority: Stait 1980
+type_species: ''
+type_species_note: ''
+summary: A discosorid, a short-shelled nautiloid, from the Katian, found in Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 452.3
+  last_ma: 449
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Gouldoceras obliquum
+  authority: Teichert and Glenister 1953
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Gouldoceras synchonena
+  authority: Stait 1980
+  first_ma: 452.3
+  last_ma: 449
+  interval: Katian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: Gordon
+  members: []
+  country: Australia
+  regions: [Tasmania]
+  interval: Eastonian
+  occurrences: 1
+  ma: [449.0, 452.3]
+  id: gordon-group-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: original
+  text: B. Stait. 1980. Gouldoceras n. gen. (Cephalopoda, Nautiloidea) and a revision of Hecatoceras, Teichert and
+    Glenister, from the Ordovician of Tasmania, Australia. Journal of Paleontology 54(5):1113-1118
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gouldoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gouldoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

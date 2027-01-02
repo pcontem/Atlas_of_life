@@ -9,20 +9,37 @@ regions:
 - Manitoba
 - Northwest Territories
 - Nunavut
+- Quebec
 - Québec
 - Yukon Territory
 location:
   lat: 65.25
-  lng: -71.667
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lng: -73.167
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 453.8
-  last_ma: 449.6
+  first_ma: 471.3
+  last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: ['"shale"', '"limestone"']
-pbdb_collections: ['24116', '26098', '26099', '27085', '27086', '145433']
+environment: [carbonate indet., open shallow subtidal, marine indet.]
+lithology: ['"limestone"', '"shale"', not reported]
+pbdb_collections:
+- '24116'
+- '24225'
+- '24230'
+- '24241'
+- '26098'
+- '26099'
+- '26340'
+- '26341'
+- '26342'
+- '26942'
+- '26943'
+- '27085'
+- '27086'
+- '145433'
+- '192339'
 includes:
+- PBDB collection “Amadjuak Lake, South Beach” has no formation but is a locality of the Amadjuak.
 - PBDB collection “Baffin Island, Amadjuak Lake, GSC Loc. C-151098” has no formation but is a locality of the Amadjuak.
 - PBDB collection “Baffin Island, Amadjuak Lake, GSC Loc. C-151099” has no formation but is a locality of the Amadjuak.
 summary: ''

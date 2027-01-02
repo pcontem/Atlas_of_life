@@ -1246,3 +1246,11 @@ The owner asked for the next two volumes. Archaeocyaths were next in the plan (d
 - **Branches stacked**: entry/archaeocyatha, then entry/heteromorphs; merge in that order.
 - **"|" inside PBDB fields** (a state written "||Kharas") broke the volume file: the harvest now drops it and the readers undo it in stored rows (`occ_fields`).
 - **`make_formations.py` is fast and stable**: it reads the entries through `entries_io`, parses each harvest once, keeps the file of a formation that has not changed and keeps the order of ties. A run takes two minutes instead of more than half an hour and no longer touches unrelated formations.
+
+## 2027-01-02 — Rudists, griffinflies and beaked insects, early nautiloids
+The owner asked for the next three volumes. The first two were the groups already sized in the plan (docs/NEXT.md). For the third, four groups were sized: early nautiloids (490 genera with the Oncocerida), hyoliths and tentaculitoids (333), other extinct insect orders (367)
+and belemnites (104). The nautiloids were taken, without the Oncocerida: giant shells (*Endoceras*, *Cameroceras*), strange body plans (*Ascoceras*, *Phragmoceras*) and the most articles and pictures.
+- **Branches stacked**: entry/rudists, then entry/palaeoptera1, then entry/cephalopoda1; merge in that order.
+- **Homonyms across animals**: a senior name wins over a junior homonym in `excluded.yaml` (*Caprina* and *Plagioptychus* are rudists); the item of the junior name is taken out, with a note in the entry.
+- **Ancestral series get no clade** again: Palaeodictyoptera and Plectronocerida.
+- **Size of insects** is the wingspan (`size_measure: wingspan`).

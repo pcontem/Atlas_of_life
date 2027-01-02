@@ -7,14 +7,26 @@ regions: [Asker, Baerum, Oslo Asker]
 location:
   lat: 59.865
   lng: 10.532
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 449.9
   last_ma: 448.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
 lithology: ['"limestone"']
-pbdb_collections: ['162227', '163015', '163016', '163017', '163018', '163019', '163344', '163408', '164582', '164583']
+pbdb_collections:
+- '162227'
+- '163015'
+- '163016'
+- '163017'
+- '163018'
+- '163019'
+- '163344'
+- '163408'
+- '164206'
+- '164223'
+- '164582'
+- '164583'
 includes: []
 summary: ''
 paleoenvironment: ''

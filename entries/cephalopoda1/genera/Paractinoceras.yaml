@@ -1,0 +1,125 @@
+name: Paractinoceras
+rank: genus
+parent: actinoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Hyatt 1900
+type_species: Paractinoceras canadensis
+type_species_note: The only valid species.
+summary: A slender actinocerid whose wide siphuncle narrows as the shell grows.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 471.3
+  last_ma: 443.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Paractinoceras canadensis
+  authority: (Whiteaves 1892)
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: original description
+formations:
+- formation: Martinsburg
+  group: ''
+  members: []
+  country: United States
+  regions: [Virginia]
+  interval: Maysvillian
+  occurrences: 2
+  ma: [449.6, 450.2]
+  id: martinsburg-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: unnamed-silliman-s-fossil-mount-nautiloids-canada
+- formation: Red River
+  group: ''
+  members: [Dog Head]
+  country: Canada
+  regions: [Manitoba]
+  interval: Middle Ordovician–Late Ordovician
+  occurrences: 2
+  ma: [443.1, 471.3]
+  id: red-river-canada
+- formation: Portage Chute
+  group: Bad Cache Rapids
+  members: ['2']
+  country: Canada
+  regions: [Manitoba]
+  interval: Edenian–Richmondian
+  occurrences: 1
+  ma: [445.5, 451.0]
+  id: portage-chute-canada
+- formation: Chasm Creek
+  group: Churchill River
+  members: ['2']
+  country: Canada
+  regions: [Manitoba]
+  interval: Richmondian–Gamachian
+  occurrences: 1
+  ma: [443.1, 449.6]
+  id: chasm-creek-canada
+- formation: Bighorn
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Late Ordovician
+  occurrences: 1
+  ma: [443.1, 458.2]
+  id: bighorn-united-states
+- formation: Amadjuak
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Edenian
+  occurrences: 1
+  ma: [450.2, 451.0]
+  id: amadjuak-canada
+- formation: Dolbor
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: dolbor-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Hyatt. 1900. Cephalopoda.  In K.A. von Zittel, C.R. Eastman (Translation) (eds.), Textbook of Palaeontology
+    1:502-604
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paractinoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paractinoceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paractinoceras”. English Wikipedia, revision 1389549524.
+  url: https://en.wikipedia.org/w/index.php?title=Paractinoceras&oldid=1389549524
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

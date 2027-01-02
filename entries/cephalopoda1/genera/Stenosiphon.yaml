@@ -1,0 +1,71 @@
+name: Stenosiphon
+rank: genus
+parent: proterocameroceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Flower 1956
+type_species: Stenosiphon sandoi
+type_species_note: The only valid species.
+summary: An early endocerid with a long, straight shell, from the Early Ordovician to the Late Ordovician, found
+  in the United Kingdom and the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 457.3
+  early_interval: Early Ordovician
+  late_interval: Early Ordovician-Late Ordovician
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Stenosiphon sandoi
+  authority: Flower 1956
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Croisaphuill
+  group: Durness
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Tulean–Blackhillsian
+  occurrences: 2
+  ma: [471.3, 481.7]
+  id: croisaphuill-united-kingdom
+- formation: Rockdale Run
+  group: ''
+  members: []
+  country: United States
+  regions: [Maryland]
+  interval: Canadian
+  occurrences: 1
+  ma: [457.3, 486.85]
+  id: rockdale-run-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stenosiphon (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stenosiphon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - Wikipedia has no article on this genus that the harvest could find (“Stenosiphon” is about something else).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -3,18 +3,44 @@ name: Shan Majiagou
 rank: formation
 group: ''
 country: China
-regions: [HeBei, HeNan, ShanXi]
+regions: [HeBei, HeNan, LiaoNing, Nei Mongol, ShanXi]
 location:
-  lat: 37.5
-  lng: 114.5
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  lat: 38.0
+  lng: 114.0
+  basis: median of 21 PBDB collections that yielded the atlas genera
 age:
   first_ma: 469.4
   last_ma: 458.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., peritidal, marine indet.]
+environment:
+- shallow subtidal indet.
+- marine indet.
+- deep subtidal shelf
+- peritidal
+- sand shoal
 lithology: ['"limestone"', lime mudstone, dolomite]
-pbdb_collections: ['7955', '7959', '7970', '7973', '7987', '8531', '8532', '20771']
+pbdb_collections:
+- '7955'
+- '7959'
+- '7965'
+- '7970'
+- '7973'
+- '7987'
+- '7988'
+- '7990'
+- '7993'
+- '7994'
+- '7999'
+- '8001'
+- '8005'
+- '8008'
+- '8010'
+- '8531'
+- '8532'
+- '8541'
+- '20758'
+- '20760'
+- '20771'
 includes: []
 summary: ''
 paleoenvironment: ''

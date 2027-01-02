@@ -1,0 +1,89 @@
+name: Mandaloceras
+rank: genus
+parent: mandaloceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Hyatt in Zittel 1900
+type_species: ''
+type_species_note: ''
+summary: A short, egg-shaped Silurian nautiloid whose opening narrowed to a T, best known from Bohemia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 440.5
+  last_ma: 419.62
+  early_interval: Aeronian
+  late_interval: Pridoli
+  pbdb_occurrences: 10
+  note: ''
+species: []
+formations:
+- formation: Inwood
+  group: Interlake
+  members: []
+  country: Canada
+  regions: [Manitoba]
+  interval: Telychian–Wenlock
+  occurrences: 5
+  ma: [426.7, 438.6]
+  id: inwood-canada
+- formation: Pozary
+  group: ''
+  members: [Lower]
+  country: Czech Republic
+  regions: [Cikana]
+  interval: Pridoli
+  occurrences: 3
+  ma: [419.62, 422.7]
+  id: pozary-czech-republic
+- formation: Jupiter
+  group: ''
+  members: [Goeland]
+  country: Canada
+  regions: [Quebec]
+  interval: Aeronian
+  occurrences: 1
+  ma: [438.6, 440.5]
+  id: jupiter-canada
+- formation: Pridoli
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: pridoli-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mandaloceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mandaloceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

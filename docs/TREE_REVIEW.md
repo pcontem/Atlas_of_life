@@ -1836,3 +1836,11 @@ Sources: the Wikipedia revisions cited in the clade entries, Carpenter 1992 (Tre
 - **Palaeodictyoptera** gets no clade: it is the ancestral series of the other beaked orders. Its families hang from Palaeodictyopterida; genera without a family stand there, *incertae sedis*.
 - **Megasecoptera**, **Diaphanopterodea** and **Permothemistida** hang from Palaeodictyopterida, each on its own; Megasecopteromorpha (Béthoux 2020, in PBDB) is not used yet.
 - Families with one or two genera have no clade; **Permoneuridae** (without an order in PBDB) stands in Palaeodictyopterida, *incertae sedis*, after GBIF.
+
+## 2027-01-02 — Early nautiloids
+Sources: the Wikipedia revisions cited in the clade entries (which follow the Treatise, Teichert 1964, and later work), Evans and King 2012, King and Evans 2019, Pohle and others 2022, PBDB.
+- **Endocerida**, **Bisonocerida**, **Actinocerida**, **Discosorida**, **Ascocerida**, **Yanhecerida** and **Protactinocerida** hang from Cephalopoda one by one. The larger groups (Endoceratoidea, Orthoceratoidea, Multiceratoidea) get no clade yet: Endoceratoidea in PBDB joins the endocerids with the bisonocerids, which Evans and King (2012) showed to be of separate origin, and authors place the ascocerids in two different groups.
+- **Ruedemannoceratidae** moves from Actinocerida (PBDB) to Discosorida, as its oldest family.
+- ***Kayoceras***, ***Endodiscosorus*** and ***Stokesoceras*** stand in Discosoridae (Treatise), not in Lowoceratidae (PBDB); Lowoceratidae is left with two genera and gets no clade. ***Elrodoceras*** stands in Armenoceratidae.
+- ***Plectronoceras*** and ***Majoceras*** stand directly in Cephalopoda, *incertae sedis*: their orders (Plectronocerida, an ancestral series; Intejocerida) have no other genus in the harvest.
+- *Orthoceras* and *Nautilus* stay in the outline under Nautiloidea until their volumes.

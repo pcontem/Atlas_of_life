@@ -3,19 +3,45 @@ name: Dunleith
 rank: formation
 group: Galena
 country: United States
-regions: [Illinois, 'Illinois, Iowa', Iowa, 'Iowa, Illinois', Minnesota, Missouri]
+regions:
+- Illinois
+- Illinois, Iowa
+- Illinois, Iowa, Wisconsin
+- Iowa
+- Iowa, Illinois
+- Minnesota
+- Missouri
 location:
-  lat: 42.0
-  lng: -90.5
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 42.725
+  lng: -90.75
+  basis: median of 20 PBDB collections that yielded the atlas genera
 age:
   first_ma: 457.3
   last_ma: 445.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [carbonate indet., shallow subtidal indet.]
-lithology: ['"limestone"', packstone, wackestone, '"shale"']
-pbdb_collections: ['13157', '23469', '23470', '23471', '23472', '23474', '23477', '23481', '23486', '138446', '195615',
-  '275387']
+lithology: ['"limestone"', packstone, '"shale"', wackestone]
+pbdb_collections:
+- '13157'
+- '23469'
+- '23470'
+- '23471'
+- '23472'
+- '23474'
+- '23477'
+- '23481'
+- '23486'
+- '23768'
+- '23769'
+- '23770'
+- '23771'
+- '23773'
+- '23775'
+- '23776'
+- '23777'
+- '138446'
+- '195615'
+- '275387'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,24 +3,26 @@ name: Valcour
 rank: formation
 group: Chazy
 country: United States
-regions: [New York]
+regions: [New York, Vermont]
 location:
   lat: 44.617
-  lng: -73.409
-  basis: median of 23 PBDB collections that yielded the atlas genera
+  lng: -73.41
+  basis: median of 30 PBDB collections that yielded the atlas genera
 age:
   first_ma: 471.3
-  last_ma: 452.8
+  last_ma: 449.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - marine indet.
 - carbonate indet.
 - reef, buildup or bioherm
 - open shallow subtidal
-lithology: ['"limestone"', dolomite, '"reef rocks"', lime mudstone]
+lithology: ['"limestone"', lime mudstone, dolomite, '"reef rocks"']
 pbdb_collections:
 - '435'
+- '42814'
 - '56215'
+- '89040'
 - '103008'
 - '103009'
 - '103010'
@@ -28,6 +30,10 @@ pbdb_collections:
 - '103300'
 - '103302'
 - '103316'
+- '171705'
+- '171810'
+- '171817'
+- '171897'
 - '172171'
 - '172180'
 - '172237'
@@ -40,6 +46,7 @@ pbdb_collections:
 - '172320'
 - '172336'
 - '172337'
+- '172564'
 - '179816'
 - '280018'
 includes:

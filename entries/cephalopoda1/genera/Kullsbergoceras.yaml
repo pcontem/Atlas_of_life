@@ -1,0 +1,78 @@
+name: Kullsbergoceras
+rank: genus
+parent: cyrtogomphoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Kröger and Aubrechtová 2019
+type_species: Kullsbergoceras nissei
+type_species_note: The only valid species.
+summary: A discosorid with a stout, curved shell, from the Late Ordovician, found in Sweden.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 453.9
+  last_ma: 451.8
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Kullsbergoceras nissei
+  authority: Kröger and Aubrechtová 2019
+  first_ma: 453.9
+  last_ma: 451.8
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Kullsberg Limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Dalarne]
+  interval: Keila–Oandu
+  occurrences: 1
+  ma: [451.8, 453.9]
+  id: kullsberg-limestone-sweden
+- formation: Kullsberg
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Dalarne]
+  interval: Keila–Oandu
+  occurrences: 1
+  ma: [451.8, 453.9]
+  id: kullsberg-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: original
+  text: "B. Kröger and M. Aubrechtová. 2019. The cephalopods of the Kullsberg Limestone Formation, Upper Ordovician,\
+    \ central Sweden and the effects of reef diversification on\r\ncephalopod diversity. Journal of Systematic Palaeontology"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kullsbergoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kullsbergoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

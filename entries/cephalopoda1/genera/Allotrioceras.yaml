@@ -1,0 +1,75 @@
+name: Allotrioceras
+rank: genus
+parent: allotrioceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Flower 1955
+type_species: Allotrioceras bifurcatum
+type_species_note: The only valid species.
+summary: An Ordovician fossil from New York known only from tubes taken for the siphuncle of a cephalopod.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 471.3
+  last_ma: 457.3
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Allotrioceras bifurcatum
+  authority: Flower 1955
+  first_ma: 471.3
+  last_ma: 457.3
+  interval: Middle Ordovician-Late Ordovician
+  reference: original description
+formations:
+- formation: Crown Point
+  group: Chazy
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Chazyan
+  occurrences: 1
+  ma: [457.3, 471.3]
+  id: crown-point-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/vector.svg
+  png: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/raster/512x280.png
+  page: https://www.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d
+  attribution: Antonov
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cassinoceras
+  matched: Bisonocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: J. H. McDonnell 2012. A study of the holotype of Allotrioceras Flower 1955. Proceedings volume ... annual
+    spring meeting. doi:10.56577/sm-2012.161
+  url: https://doi.org/10.56577/sm-2012.161
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Allotrioceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Allotrioceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Allotrioceras”. English Wikipedia, revision 1392109339.
+  url: https://en.wikipedia.org/w/index.php?title=Allotrioceras&oldid=1392109339
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,89 @@
+name: Faberoceras
+rank: genus
+parent: westonoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Flower 1946
+type_species: Faberoceras subarctuatum
+type_species_note: The only valid species.
+summary: A discosorid with an arched shell from the Late Ordovician of the Cincinnati region.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 451
+  last_ma: 443.1
+  early_interval: Katian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Faberoceras subarctuatum
+  authority: (Portlock 1843)
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: original description
+formations:
+- formation: Kope
+  group: ''
+  members: [Southgate]
+  country: United States
+  regions: [Ohio]
+  interval: Edenian
+  occurrences: 1
+  ma: [450.2, 451.0]
+  id: kope-united-states
+- formation: Corryville
+  group: ''
+  members: []
+  country: United States
+  regions: [Ohio]
+  interval: Maysvillian–Ashgill
+  occurrences: 1
+  ma: [443.1, 450.2]
+  id: corryville-united-states
+- formation: Killey Bridge
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Northern Ireland]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: killey-bridge-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Faberoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Faberoceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Faberoceras”. English Wikipedia, revision 1389398497.
+  url: https://en.wikipedia.org/w/index.php?title=Faberoceras&oldid=1389398497
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

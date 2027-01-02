@@ -3,19 +3,21 @@ name: Lyckholm
 rank: formation
 group: ''
 country: Estonia
-regions: [Lääne-Viru]
+regions: [Lääne, Lääne-Viru, Viini]
 location:
-  lat: 59.283
-  lng: 26.183
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 59.035
+  lng: 24.514
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 450.5
-  last_ma: 445.2
+  first_ma: 458.2
+  last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['279074']
-includes: []
+environment: [marine indet., carbonate indet.]
+lithology: ['"limestone"', not reported]
+pbdb_collections: ['24175', '164229', '167754', '167755', '167756', '279074']
+includes:
+- PBDB collection “Lyckholm, Lyckholm Stufe” has no formation but is a locality of the Lyckholm.
+- PBDB collection “Saxby, Lyckholm Stufe” has no formation but is a locality of the Lyckholm.
 summary: ''
 paleoenvironment: ''
 sources:
