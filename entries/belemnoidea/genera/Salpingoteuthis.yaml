@@ -1,0 +1,94 @@
+name: Salpingoteuthis
+rank: genus
+parent: belemnitida
+incertae_sedis: false
+placement_note: The sources place it in the family Salpingoteuthididae, which has no clade of its own here (too
+  few genera).
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: A belemnite from the Jurassic of Germany and France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 180.4
+  last_ma: 170.9
+  early_interval: Toarcian
+  late_interval: Aalenian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Salpingoteuthis dorsetensis
+  authority: (Oppel 1856)
+  first_ma: 180.4
+  last_ma: 174.7
+  interval: Toarcian
+  reference: ''
+- name: Salpingoteuthis tessoniana
+  authority: (d'Orbigny 1843)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Salpingoteuthis trisulcata
+  authority: (de Blainville 1827)
+  first_ma: 180.4
+  last_ma: 174.7
+  interval: Toarcian
+  reference: ''
+formations:
+- formation: Jurensismergel
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Early Aalenian
+  occurrences: 3
+  ma: [170.9, 174.7]
+  id: jurensismergel-germany
+- formation: Marnes de Fontaneilles
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Late Toarcian
+  occurrences: 3
+  ma: [174.7, 180.4]
+  id: marnes-de-fontaneilles-france
+- formation: Opalinuston
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Early Aalenian
+  occurrences: 1
+  ma: [170.9, 174.7]
+  id: opalinuston-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Salpingoteuthis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Salpingoteuthis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Salpingoteuthis”. English Wikipedia, revision 1340870681.
+  url: https://en.wikipedia.org/w/index.php?title=Salpingoteuthis&oldid=1340870681
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  reviews: []

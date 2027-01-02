@@ -1,0 +1,88 @@
+name: Bairstowius
+rank: genus
+parent: hastitidae
+incertae_sedis: false
+placement_note: ''
+authority: Jeletzky 1994
+type_species: Bairstowius junceus
+type_species_note: The only valid species.
+summary: A belemnite with a slim, club-shaped guard, from the Jurassic of the United Kingdom and Italy, named by
+  Jeletzky in 1994.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 199.5
+  last_ma: 184.2
+  early_interval: Sinemurian
+  late_interval: Pliensbachian
+  pbdb_occurrences: 23
+  note: ''
+species:
+- name: Bairstowius junceus
+  authority: (Phillips 1867)
+  first_ma: 199.5
+  last_ma: 184.2
+  interval: Sinemurian–Pliensbachian
+  reference: original description
+formations:
+- formation: Belemnite Marls
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Dorset]
+  interval: Jamesoni
+  occurrences: 19
+  ma: [184.2, 192.9]
+  id: belemnite-marls-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Late Sinemurian
+  occurrences: 2
+  ma: [192.9, 199.5]
+  id: unnamed-monte-nerone-section-gorgo-a-cerbara-italy
+- formation: Charmouth Mudstone
+  group: Lias
+  members: [Stonebarrow Marls]
+  country: United Kingdom
+  regions: [England]
+  interval: Early Pliensbachian
+  occurrences: 1
+  ma: [184.2, 192.9]
+  id: charmouth-mudstone-united-kingdom
+- formation: Lower Lias
+  group: Lias
+  members: []
+  country: United Kingdom
+  regions: [Gloucestershire]
+  interval: Early Pliensbachian
+  occurrences: 1
+  ma: [184.2, 192.9]
+  id: lower-lias-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: R. Weis, N. Mariotti, and A. Cencio. 2015. Systematics and evolutionary implications of Early Jurassic belemnites
+    from the Peri-Mediterranean Tethys. Palaeontologische Zeitschrift 89:729-747
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bairstowius (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bairstowius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,78 @@
+name: Antarctiteuthis
+rank: genus
+parent: belemnotheutidae
+incertae_sedis: false
+placement_note: ''
+authority: Doyle and Shakides 2004
+type_species: Antarctiteuthis donovani
+type_species_note: The only valid species.
+summary: A belemnite relative with hooked arms and hardly any guard, from the Jurassic to the Cretaceous of Antarctica,
+  named by Doyle and Shakides in 2004.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 137.05
+  early_interval: Tithonian
+  late_interval: Berriasian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Antarctiteuthis donovani
+  authority: Doyle and Shakides 2004
+  first_ma: 149.2
+  last_ma: 137.05
+  interval: Tithonian–Berriasian
+  reference: original description
+formations:
+- formation: Nordenskjold
+  group: ''
+  members: [Longing]
+  country: Antarctica
+  regions: []
+  interval: Tithonian
+  occurrences: 1
+  ma: [143.1, 149.2]
+  id: nordenskjold-antarctica
+- formation: President Beaches
+  group: Byers
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Berriasian
+  occurrences: 1
+  ma: [137.05, 143.1]
+  id: president-beaches-antarctica
+- formation: Devils Point
+  group: Byers
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Tithonian–Berriasian
+  occurrences: 1
+  ma: [137.05, 149.2]
+  id: devils-point-antarctica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: P. Doyle and E. V. Shakides. 2004. The Jurassic belemnite suborder Belemnotheutina. Palaeontology 47(4):983-998
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Antarctiteuthis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Antarctiteuthis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

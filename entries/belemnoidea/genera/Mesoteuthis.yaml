@@ -1,0 +1,75 @@
+name: Mesoteuthis
+rank: genus
+parent: belemnitida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Belemnitida.
+authority: ''
+type_species: Mesoteuthis banzensis
+type_species_note: The only valid species.
+summary: A belemnite from the Jurassic of France and Luxembourg.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 180.4
+  last_ma: 170.9
+  early_interval: Early Jurassic-Middle Jurassic
+  late_interval: Aalenian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Mesoteuthis banzensis
+  authority: Kolb 1942
+  first_ma: 180.4
+  last_ma: 170.9
+  interval: Toarcian–Aalenian
+  reference: original description
+formations:
+- formation: Braunjura alpha & Braunjura beta
+  group: Braunjura
+  members: []
+  country: France
+  regions: []
+  interval: Late Toarcian–Aalenian
+  occurrences: 2
+  ma: [170.9, 180.4]
+  id: braunjura-alpha-braunjura-beta-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Luxembourg
+  regions: []
+  interval: Aalenian
+  occurrences: 2
+  ma: [170.9, 174.7]
+  id: unnamed-hutberg-site-rumelange-bed-i-luxembourg
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Dzyuba, O. S. 2011. New species of Early Bajocian Megateuthididae (Belemnitida) from the Pacific coast
+    of Russia. Paleontological Journal 45(3): 260–265. doi:10.1134/S0031030111030051'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mesoteuthis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesoteuthis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mesoteuthis”. English Wikipedia, revision 1340862576.
+  url: https://en.wikipedia.org/w/index.php?title=Mesoteuthis&oldid=1340862576
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

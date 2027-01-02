@@ -1,0 +1,60 @@
+name: Eocylindroteuthis
+rank: genus
+parent: belemnitina
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Belemnitina.
+authority: Riegraf 1980
+type_species: Eocylindroteuthis yokoyamai
+type_species_note: The only valid species.
+summary: A belemnite from the Jurassic of Japan, named by Riegraf in 1980.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 199.5
+  last_ma: 192.9
+  early_interval: Sinemurian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eocylindroteuthis yokoyamai
+  authority: Iba et al. 2014
+  first_ma: 199.5
+  last_ma: 192.9
+  interval: Sinemurian
+  reference: original description
+formations:
+- formation: Hosoura
+  group: Shizukawa
+  members: []
+  country: Japan
+  regions: []
+  interval: Early Sinemurian
+  occurrences: 1
+  ma: [192.9, 199.5]
+  id: hosoura-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'Y. Iba, S. I. Sano, and J. Mutterlose. 2014. The early evolutionary history of belemnites: new data from
+    Japan. PLoS One 9(5):e95632'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eocylindroteuthis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocylindroteuthis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

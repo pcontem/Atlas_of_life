@@ -1,0 +1,71 @@
+name: Breviconoteuthis
+rank: genus
+parent: phragmoteuthida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Phragmoteuthida.
+authority: Rieber 1973
+type_species: Breviconoteuthis breviconus
+type_species_note: The only valid species.
+summary: A hook-armed relative of belemnites without a solid guard, from the Triassic of Switzerland and Slovakia,
+  named by Rieber in 1973.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 243.43
+  last_ma: 241.464
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Breviconoteuthis breviconus
+  authority: (Reis 1907)
+  first_ma: 243.43
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Besano
+  group: ''
+  members: [Grenzbitumenzone]
+  country: Switzerland
+  regions: [Ticino]
+  interval: Illyrian
+  occurrences: 6
+  ma: [241.464, 243.43]
+  id: besano-switzerland
+- formation: Zámostie Limestone
+  group: ''
+  members: [Ráztoka Limestone]
+  country: Slovakia
+  regions: []
+  interval: Illyrian
+  occurrences: 1
+  ma: [241.464, 243.43]
+  id: zamostie-limestone-slovakia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'M. Košťák, J. Schlögl, D. Fuchs, M. Havrila, T. Kolar-Jurkovšek, A. Vörös, M. Havelcová, J. Šurka,
+    J. Havrila, and K. Holcová. 2024. Rare Middle Triassic coleoids from the Alpine-Carpathian system: new records
+    from Slovakia and their significance. Swiss Journal of Palaeontology 143(19)'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Breviconoteuthis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Breviconoteuthis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

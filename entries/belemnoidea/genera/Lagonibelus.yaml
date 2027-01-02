@@ -1,0 +1,81 @@
+name: Lagonibelus
+rank: genus
+parent: cylindroteuthididae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: A belemnite of the cool northern seas, from the Jurassic to the Cretaceous of Russia and Svalbard.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 161.5
+  last_ma: 132.6
+  early_interval: Late Jurassic
+  late_interval: Valanginian
+  pbdb_occurrences: 35
+  note: ''
+species: []
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: [II, III, IV, V, VI]
+  country: Russia
+  regions: [Khanty-Mansi Autonomous Okrug, Siberia]
+  interval: Early Kimmeridgian–Valanginian
+  occurrences: 28
+  ma: [132.6, 154.8]
+  id:
+  - unnamed-boyarka-river-5-russia
+  - unnamed-boyarka-river-7-russia
+  - unnamed-exposure-41-bed-1-lopsiya-river-russia
+  - unnamed-lopsiya-river-outcrop-41-bed-3-russia
+- formation: Paksa
+  group: ''
+  members: [Lower]
+  country: Russia
+  regions: [Siberia]
+  interval: Late Tithonian–Berriasian
+  occurrences: 5
+  ma: [137.05, 145.06]
+  id: paksa-russia
+- formation: Janusfjellet
+  group: ''
+  members: [Agardhfjellet, Tirolarpasset]
+  country: Svalbard
+  regions: []
+  interval: Oxfordian–Tithonian
+  occurrences: 2
+  ma: [143.1, 161.5]
+  id: janusfjellet-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lagonibelus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lagonibelus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lagonibelus”. English Wikipedia, revision 1340863508.
+  url: https://en.wikipedia.org/w/index.php?title=Lagonibelus&oldid=1340863508
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): authority; type species; species list; holotype; material; biology;
+    completeness.'
+  reviews: []

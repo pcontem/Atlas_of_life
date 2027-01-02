@@ -5,9 +5,9 @@ group: Lias
 country: United Kingdom
 regions: [England, Wales]
 location:
-  lat: 51.164
-  lng: -2.752
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  lat: 51.182
+  lng: -2.772
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 205.7
   last_ma: 192.9
@@ -18,8 +18,10 @@ environment:
 - offshore
 - carbonate indet.
 - shallow subtidal indet.
-lithology: [not reported, '"shale"', '"limestone"', mudstone]
+- offshore ramp
+lithology: [not reported, '"shale"', mudstone, '"limestone"']
 pbdb_collections:
+- '29241'
 - '37812'
 - '87878'
 - '97844'
@@ -36,6 +38,8 @@ pbdb_collections:
 - '153783'
 - '176060'
 - '176439'
+- '236988'
+- '236989'
 includes: []
 summary: ''
 paleoenvironment: ''

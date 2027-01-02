@@ -1851,3 +1851,9 @@ Sources: the Wikipedia revisions cited in the clade entries (after Flower 1950 a
 - ***Balashovia*** stands in Archiacoceratidae and ***Megaloceras*** in Karoceratidae (English Wikipedia); PBDB gives them no family.
 - ***Valhalloceras*** stands directly in Oncocerida, *incertae sedis*: its family, Phthanoncoceratidae, has no other genus in the harvest.
 - Families with one genus (Hercoceratidae, Maelonoceratidae, Oocerinidae, Parauloceratidae) get no clade; the genus stands in the order with a note.
+
+## 2027-01-02 — Belemnites and relatives
+Sources: the Wikipedia revisions cited in the clade entries, Doyle and Shakides 2004, Iba and others 2012, Fuchs and others 2013 and 2016, Mutterlose 1998, PBDB.
+- **Belemnitida**, **Aulacocerida**, **Phragmoteuthida** and **Diplobelida** hang from Coleoidea one by one. Belemnoidea gets no clade: recent studies find the living ten-armed cephalopods inside it.
+- ***Belemnella***, ***Belemnellocamax***, ***Belemnocamax***, ***Gonioteuthis*** and ***Neobelemnella*** stand in Belemnitellidae; ***Cylindroteuthis***, ***Acroteuthis***, ***Pachyteuthis*** and ***Simobelus*** in Cylindroteuthididae; ***Oxyteuthis***, ***Aulacoteuthis*** and ***Praeoxyteuthis*** in Oxyteuthididae; ***Peratobelus*** in Dimitobelidae; ***Pseudodicoelites*** and ***Lenobelus*** in Pseudodicoelitidae; ***Conobelus*** and ***Pachyduvalia*** in Duvaliidae. PBDB gives most of them no family, and files *Cylindroteuthis* and *Acroteuthis* in Belemnitidae.
+- ***Ostenoteuthis*** stands directly in Coleoidea, *incertae sedis*.

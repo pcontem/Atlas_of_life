@@ -34,13 +34,28 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 11 | Oncocerida (short-shelled nautiloids) | written 2027-01-02 (201) | `data/raw-cephalopoda2` |
 | – | Hyoliths, tentaculitoids, machaeridians | 333 | `data/hyolitha` |
 | – | Other extinct insect orders (Titanoptera, Caloneurodea, Protorthoptera…) | 367 | `data/insecta2` |
-| – | Belemnites and relatives | 104 | `data/belemnoidea` |
+| 12 | Belemnites and relatives | written 2027-01-02 (121) | `data/raw-belemnoidea` |
 | 8 | Rudists (Hippuritida) | written 2027-01-02 (200) | `data/raw-rudists` |
 
 Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The last four rows were sized on 2027-01-02 and not collected. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Belemnites and their cousins (2027-01-02)
+
+Done: atlas.yml runs 230 and 234 (merge), 27 clade entries, 121 genus drafts, 9 excluded synonyms of PBDB. The census of the order names missed the Aulacocerida, which PBDB files under superfamilies of their own: they were added with the merge.
+Summaries of 32 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries). Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `belemnoidea`.
+
+Open:
+- **Genera known only as names**: 28 genera have no age in PBDB, and 56 lack the author or the year.
+- **Families**: PBDB leaves 38 belemnites without one. 14 were placed by the usual classification (a note in each); the rest stand in Belemnitida, *incertae sedis*. Check them against a revision (Doyle 1990–1992, Riegraf 1998).
+- ***Hibolithes*** and *Hibolites* are two spellings in PBDB, in two families: join their species and occurrences.
+- ***Belemnotheutis*** is kept apart from *Acanthoteuthis*, against PBDB. For the owner: agree?
+- ***Eobelemnites*** (Carboniferous) is very doubtful as a belemnite; ***Aussites*** is probably a misspelling of *Ausseites* Flower 1944.
+- ***Duvalia*** is also a plant; its picture of *Duvalia hybrida* was found on Commons under Belemnitina.
+- **Left for the living ten-armed cephalopods**: *Groenlandibelus*, *Longibelus*, *Naefia*, *Hungarosepia*, *Spirulirostra*.
+- **Pictures**: 28 genera have one. Life restorations need the check of rule I4.
 
 # Oncocerids (2027-01-02)
 

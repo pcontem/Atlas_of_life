@@ -1,0 +1,63 @@
+name: Permoteuthis
+rank: genus
+parent: phragmoteuthida
+incertae_sedis: false
+placement_note: The sources place it in the family Phragmoteuthididae, which has no clade of its own here (too few
+  genera).
+authority: Rosenkrantz 1946
+type_species: Permoteuthis groenlandica
+type_species_note: The only valid species.
+summary: A very old hook-armed relative of belemnites, from the Permian of Greenland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 259.857
+  last_ma: 254.14
+  early_interval: Wuchiapingian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Permoteuthis groenlandica
+  authority: Rosenkrantz 1946
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Foldvik Creek
+  members: []
+  country: Greenland
+  regions: []
+  interval: Wuchiapingian
+  occurrences: 2
+  ma: [254.14, 259.857]
+  id: foldvik-creek-group-greenland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Rosenkrantz. 1946. Krogbaerende cephalopoder fra Østgrønlands Perm. Meddelelser fra Dansk Geologisk Forening
+    11(1):160-161
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Permoteuthis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Permoteuthis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Permoteuthis”. English Wikipedia, revision 1279194018.
+  url: https://en.wikipedia.org/w/index.php?title=Permoteuthis&oldid=1279194018
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
