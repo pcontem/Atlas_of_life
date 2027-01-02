@@ -1,0 +1,74 @@
+name: Girvanolithes
+rank: genus
+parent: orthothecida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Orthothecida.
+authority: Malinky 2003
+type_species: ''
+type_species_note: ''
+summary: A Scottish Ordovician hyolith preserved with its gut.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 458.2
+  last_ma: 445.2
+  early_interval: Sandbian
+  late_interval: Katian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Girvanolithes subexcavatus
+  authority: (Reed 1909)
+  first_ma: 458.2
+  last_ma: 457.2
+  interval: Sandbian
+  reference: ''
+- name: Girvanolithes thraivensis
+  authority: (Reed 1909)
+  first_ma: 448.8
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+formations:
+- formation: South Threave
+  group: Drummock
+  members: [Farden]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Rawtheyan
+  occurrences: 2
+  ma: [445.2, 448.8]
+  id: south-threave-united-kingdom
+- formation: Balclatchie
+  group: Ardwell
+  members: [Bellmoor]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Harnagian
+  occurrences: 1
+  ma: [457.2, 458.2]
+  id: balclatchie-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: Gut preserved in G. thraivensis.
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. M. Malinky. 2003. Ordovician and Silurian hyoliths and gastropods reassigned from the Hyolitha from the
+    Girvan District, Scotland. Journal of Paleontology 77(4):625-645
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Girvanolithes (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Girvanolithes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

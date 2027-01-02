@@ -1,0 +1,83 @@
+name: Brevibelus
+rank: genus
+parent: belemnitida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Belemnitida.
+authority: ''
+type_species: Brevibelus breviformis
+type_species_note: The only valid species.
+summary: A belemnite from the Jurassic of Germany, Luxembourg and Iran.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 180.4
+  last_ma: 168.2
+  early_interval: Toarcian
+  late_interval: Bajocian
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Brevibelus breviformis
+  authority: (Voltz 1830)
+  first_ma: 180.4
+  last_ma: 170.9
+  interval: Toarcian–Aalenian
+  reference: original description
+formations:
+- formation: Jurensismergel
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Late Toarcian–Early Aalenian
+  occurrences: 6
+  ma: [170.9, 180.4]
+  id: jurensismergel-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Luxembourg
+  regions: []
+  interval: Aalenian–Discites
+  occurrences: 6
+  ma: [168.2, 174.7]
+  id:
+  - unnamed-hutberg-site-rumelange-bed-i-luxembourg
+  - unnamed-hutberg-site-rumelange-bed-vii-luxembourg
+- formation: Dalichai
+  group: ''
+  members: []
+  country: Iran
+  regions: []
+  interval: Aalenian
+  occurrences: 4
+  ma: [170.9, 174.7]
+  id: dalichai-iran
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brevibelus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brevibelus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Brevibelus”. English Wikipedia, revision 1020384747.
+  url: https://en.wikipedia.org/w/index.php?title=Brevibelus&oldid=1020384747
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

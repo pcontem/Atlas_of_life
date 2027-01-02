@@ -1,0 +1,86 @@
+name: Slapylites
+rank: genus
+parent: slapylitidae
+incertae_sedis: false
+placement_note: ''
+authority: Marek 1980
+type_species: Slapylites signatulus
+type_species_note: The only valid species.
+summary: A Cambrian hyolith known from complete skeletons without side struts.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 512.1
+  last_ma: 497
+  early_interval: Stage 4
+  late_interval: Miaolingian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Slapylites signatulus
+  authority: (Novák 1891)
+  first_ma: 506.5
+  last_ma: 497
+  interval: Miaolingian
+  reference: original description
+formations:
+- formation: Jbel Wawrmast
+  group: ''
+  members: [Brèche à Micmacca, Brèche à grave Micmacca]
+  country: Morocco
+  regions: []
+  interval: Toyonian–Solvan
+  occurrences: 2
+  ma: [504.5, 512.1]
+  id: jbel-wawrmast-morocco
+- formation: Alum Shale
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Solvan
+  occurrences: 1
+  ma: [504.5, 508.2]
+  id: alum-shale-sweden
+- formation: Skryje Shale
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Central Boemian]
+  interval: Drumian
+  occurrences: 1
+  ma: [500.5, 504.5]
+  id: skryje-shale-czech-republic
+- formation: Buchava
+  group: ''
+  members: [Skryje]
+  country: Czech Republic
+  regions: []
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: buchava-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Slapylites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Slapylites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

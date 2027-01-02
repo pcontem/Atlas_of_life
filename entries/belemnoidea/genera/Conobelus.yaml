@@ -1,0 +1,73 @@
+name: Conobelus
+rank: genus
+parent: duvaliidae
+incertae_sedis: false
+placement_note: ''
+authority: Stolley 1919
+type_species: Conobelus pseudoheres
+type_species_note: The only valid species.
+summary: A belemnite of the duvaliid family, often with a blade-like guard, from the Cretaceous of Hungary and Austria.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 139.1
+  last_ma: 132.6
+  early_interval: Berriasian
+  late_interval: Valanginian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Conobelus pseudoheres
+  authority: Lukeneder 2005
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Szentivánhegy Limestone
+  group: ''
+  members: []
+  country: Hungary
+  regions: []
+  interval: Late Berriasian
+  occurrences: 2
+  ma: [137.05, 139.1]
+  id: szentivanhegy-limestone-hungary
+- formation: Rossfeld
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Late Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: rossfeld-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Conobelus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Conobelus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Conobelus”. English Wikipedia, revision 1020395017.
+  url: https://en.wikipedia.org/w/index.php?title=Conobelus&oldid=1020395017
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - PBDB gives no family; placed by the usual classification of the group, to be checked against a revision.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

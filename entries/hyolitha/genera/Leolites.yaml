@@ -1,0 +1,82 @@
+name: Leolites
+rank: genus
+parent: pauxillitidae
+incertae_sedis: false
+placement_note: ''
+authority: Marek 1967
+type_species: ''
+type_species_note: ''
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Ordovician of the United
+  Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 458.2
+  last_ma: 449.2
+  early_interval: Sandbian
+  late_interval: Katian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Leolites ardmillanensis
+  authority: (Reed 1909)
+  first_ma: 458.2
+  last_ma: 457.2
+  interval: Sandbian
+  reference: ''
+- name: Leolites candidus
+  authority: (Reed 1909)
+  first_ma: 449.5
+  last_ma: 449.2
+  interval: Katian
+  reference: ''
+- name: Leolites cognatus
+  authority: Marek 1967
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Balclatchie
+  group: Ardwell
+  members: [Bellmoor]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Harnagian
+  occurrences: 1
+  ma: [457.2, 458.2]
+  id: balclatchie-united-kingdom
+- formation: Mill
+  group: Whitehouse
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Pusgillian
+  occurrences: 1
+  ma: [449.2, 449.5]
+  id: mill-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Marek. 1967. The class Hyolitha in the Caradoc of Bohemia. Sbornik geologickych ved, Řada Paleontologie
+    9:51-113
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Leolites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leolites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

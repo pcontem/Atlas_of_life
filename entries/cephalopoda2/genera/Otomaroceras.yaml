@@ -1,0 +1,103 @@
+name: Otomaroceras
+rank: genus
+parent: oncocerida
+incertae_sedis: false
+placement_note: The sources place it in the family Hercoceratidae, which has no clade of its own here (too few genera).
+authority: Manda and Turek 2009
+type_species: ''
+type_species_note: ''
+summary: An oncocerid, a nautiloid with a short curved shell, from the Devonian of the Czech Republic, named by
+  Manda and Turek in 2009.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 399.5
+  early_interval: Pragian
+  late_interval: Emsian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Otomaroceras flexum
+  authority: (Barrande 1865)
+  first_ma: 413.02
+  last_ma: 399.5
+  interval: Pragian–Emsian
+  reference: ''
+- name: Otomaroceras tardum
+  authority: (Barrande 1865)
+  first_ma: 413.02
+  last_ma: 410.62
+  interval: Pragian
+  reference: ''
+formations:
+- formation: Praha
+  group: ''
+  members: [Konĕprusy Limestone, Lodenice Limestone]
+  country: Czech Republic
+  regions: [Bohemia]
+  interval: Pragian
+  occurrences: 5
+  ma: [410.62, 413.02]
+  id: praha-czech-republic
+- formation: Prokop-Dvorce
+  group: Branik Limestone
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Pragian
+  occurrences: 2
+  ma: [410.62, 413.02]
+  id: prokop-dvorce-czech-republic
+- formation: Reporyje Limestone
+  group: Branik Limestone
+  members: []
+  country: Czech Republic
+  regions: [Prague, St. Jan pod Skalou]
+  interval: Pragian
+  occurrences: 2
+  ma: [410.62, 413.02]
+  id: reporyje-limestone-czech-republic
+- formation: Daleje-Trebotov
+  group: ''
+  members: [Suchomasty Limestone]
+  country: Czech Republic
+  regions: [Praha]
+  interval: Early Emsian
+  occurrences: 1
+  ma: [399.5, 410.62]
+  id: daleje-trebotov-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: original
+  text: S. Manda and V. Turek. 2009. Revision of the Pragian Rutoceratoidea Hyatt, 1884 (Nautiloidea, Oncocerida)
+    from the Prague Basin. Bulletin of Geosciences 84(1):127-148
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Otomaroceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Otomaroceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

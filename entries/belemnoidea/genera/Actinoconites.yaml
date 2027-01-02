@@ -1,0 +1,60 @@
+name: Actinoconites
+rank: genus
+parent: dictyoconitidae
+incertae_sedis: false
+placement_note: ''
+authority: Steinmann 1910
+type_species: Actinoconites acus
+type_species_note: The only valid species.
+summary: An aulacocerid, an early belemnite relative, from the Triassic of Mexico, named by Steinmann in 1910.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 233.6
+  last_ma: 227.3
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Actinoconites acus
+  authority: (Hauer 1892)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Sonora]
+  interval: Tuvalian
+  occurrences: 1
+  ma: [227.3, 233.6]
+  id: antimonio-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: H. W. Miller. 1961. Paleontología del Triásico superior de Sonora. Parte IV. Belemnoides del Triasico Superior
+    del Estado de Sonora. Paleontologia Mexicana 11:15pp
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Actinoconites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Actinoconites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

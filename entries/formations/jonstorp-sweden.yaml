@@ -7,14 +7,19 @@ regions: [Dalarne, Öland]
 location:
   lat: 60.937
   lng: 15.076
-  basis: median of 14 PBDB collections that yielded the atlas genera
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 449.9
+  first_ma: 452.8
   last_ma: 445.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet., 'reef, buildup or bioherm']
+environment:
+- carbonate indet.
+- marine indet.
+- reef, buildup or bioherm
+- marginal marine indet.
 lithology: ['"limestone"', '"shale"', mudstone]
 pbdb_collections:
+- '157537'
 - '159344'
 - '162387'
 - '163432'

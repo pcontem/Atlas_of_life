@@ -1,0 +1,107 @@
+name: Costatulites
+rank: genus
+parent: tentaculitida
+incertae_sedis: false
+placement_note: The sources place it in the family Costatulitidae, which has no clade of its own here (too few genera).
+authority: Berger 1982
+type_species: Costatulites richmondensis
+type_species_note: The only valid species.
+summary: A tentaculitid, a small ringed cone, from the Ordovician to the Silurian of the United States, Canada and
+  Russia, named by Berger in 1982.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 449.6
+  last_ma: 438.6
+  early_interval: Katian
+  late_interval: Llandovery
+  pbdb_occurrences: 56
+  note: ''
+species:
+- name: Costatulites richmondensis
+  authority: (Miller 1874)
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: original description
+formations:
+- formation: Waynesville
+  group: ''
+  members: [Clarksville, Fort Ancient]
+  country: United States
+  regions: [Indiana, Ohio]
+  interval: Richmondian
+  occurrences: 39
+  ma: [445.5, 449.6]
+  id: waynesville-united-states
+- formation: Bull Fork
+  group: ''
+  members: []
+  country: United States
+  regions: [Kentucky]
+  interval: Richmondian
+  occurrences: 8
+  ma: [445.5, 449.6]
+  id: bull-fork-united-states
+- formation: Vauréal
+  group: Anticosti
+  members: [Easton, Homard]
+  country: Canada
+  regions: [Quebec]
+  interval: Richmondian
+  occurrences: 4
+  ma: [445.5, 449.6]
+  id: vaureal-canada
+- formation: Whitewater
+  group: ''
+  members: [Upper]
+  country: United States
+  regions: [Indiana]
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: whitewater-united-states
+- formation: Moyerokan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Rhuddanian–Aeronian
+  occurrences: 2
+  ma: [438.6, 443.1]
+  id: moyerokan-russia
+- formation: Khaastyrka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Rhuddanian–Aeronian
+  occurrences: 1
+  ma: [438.6, 443.1]
+  id: khaastyrka-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'M. Ghavidel-Syooki, D. H. Evans, M. Ghobadi-Pour, L. E. Popov, J. J. Álvaro, U. Rakhmonov, I. A. Klishevich,
+    and M. H. Ehsani. 2015. Late Ordovician cephalopods, tentaculitides, machaeridians and echinoderms from Kuh-e
+    Faraghan, High Zagros, Iran. Alcheringa: An Australasian Journal of Palaeontology 39(4):530-549'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Costatulites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Costatulites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

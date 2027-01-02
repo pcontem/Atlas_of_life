@@ -1254,3 +1254,9 @@ and belemnites (104). The nautiloids were taken, without the Oncocerida: giant s
 - **Homonyms across animals**: a senior name wins over a junior homonym in `excluded.yaml` (*Caprina* and *Plagioptychus* are rudists); the item of the junior name is taken out, with a note in the entry.
 - **Ancestral series get no clade** again: Palaeodictyoptera and Plectronocerida.
 - **Size of insects** is the wingspan (`size_measure: wingspan`).
+
+## 2027-01-02 — Oncocerids, belemnites, hyoliths and tentaculites, extinct insect orders, tabulate corals
+The owner asked for five more volumes. Four were the groups already sized in the plan (docs/NEXT.md). For the fifth, tabulate corals (389 extinct genera) and conulariids with stromatoporoids and chaetetids (177) were sized: the corals were taken, because no coral was in the atlas yet and they built the reefs in which most animals of the last volumes lived.
+- **Branches stacked**: entry/cephalopoda2, entry/belemnoidea, entry/hyolitha, entry/insecta2, entry/tabulata; merge in that order.
+- **Families without a diagnosis in the sources** keep a clade when PBDB gives them two or more genera, but the entry says that no distinguishing feature is known and lists its genera instead (note "DEF").
+- **Genera placed outside their PBDB family** by the usual classification carry a note to check it against a revision.

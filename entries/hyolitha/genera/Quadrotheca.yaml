@@ -1,0 +1,85 @@
+name: Quadrotheca
+rank: genus
+parent: orthothecida
+incertae_sedis: false
+placement_note: The sources place it in the family Quadrothecidae, which has no clade of its own here (too few genera).
+authority: Sysoyev 1958
+type_species: ''
+type_species_note: ''
+summary: An orthothecid, a small cone-shelled animal with a lid, from the Cambrian to the Ordovician of China, Sweden
+  and Poland, named by Sysoyev in 1958.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 530.7
+  last_ma: 445.2
+  early_interval: Terreneuvian
+  late_interval: Katian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Quadrotheca quadrangularis
+  authority: (Holm 1893)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Quadrotheca shipaiensis
+  authority: Qian et al. 1979
+  first_ma: 530.7
+  last_ma: 521
+  interval: Terreneuvian
+  reference: ''
+formations:
+- formation: Huangshandong
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: huangshandong-china
+- formation: Lindegard Mudstone
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Pirgu
+  occurrences: 1
+  ma: [445.2, 449.5]
+  id: lindegard-mudstone-sweden
+- formation: Mójcza Limestone
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: mojcza-limestone-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Quadrotheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Quadrotheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

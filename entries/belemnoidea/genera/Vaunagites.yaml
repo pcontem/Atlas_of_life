@@ -1,0 +1,106 @@
+name: Vaunagites
+rank: genus
+parent: mesohibolitidae
+incertae_sedis: false
+placement_note: ''
+authority: Combémorel and Gayte 1981
+type_species: Vaunagites pistilliformis
+type_species_note: The only valid species.
+summary: A belemnite with a spear-shaped guard, from the Cretaceous of Hungary, Switzerland and Slovakia, named
+  by Combémorel and Gayte in 1981.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 132.6
+  last_ma: 121.4
+  early_interval: Hauterivian
+  late_interval: Barremian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Vaunagites pistilliformis
+  authority: (Blainville 1827)
+  first_ma: 132.6
+  last_ma: 121.4
+  interval: Hauterivian–Barremian
+  reference: original description
+formations:
+- formation: Bersek Marl
+  group: ''
+  members: []
+  country: Hungary
+  regions: []
+  interval: Late Hauterivian
+  occurrences: 8
+  ma: [125.77, 132.6]
+  id: bersek-marl-hungary
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Hauterivian
+  occurrences: 2
+  ma: [125.77, 132.6]
+  id: [unnamed-hl-jura-switzerland, unnamed-hsc-jura-switzerland]
+- formation: Kaliste
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Hauterivian
+  occurrences: 1
+  ma: [125.77, 132.6]
+  id: kaliste-slovakia
+- formation: Luckovska
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: luckovska-slovakia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Hauterivian
+  occurrences: 1
+  ma: [125.77, 132.6]
+  id: unnamed-hl-jura-switzerland
+- formation: Maiolica
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Late Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: maiolica-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'J. Mutterlose and K. Wiedenroth. 2008. Early Cretaceous (Valanginian – Hauterivian) belemnites from western
+    Morocco: stratigraphy and palaeoecology. Cretaceous Research 29(5-6):814-829'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vaunagites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vaunagites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

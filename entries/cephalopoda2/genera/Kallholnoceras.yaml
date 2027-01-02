@@ -1,0 +1,71 @@
+name: Kallholnoceras
+rank: genus
+parent: karoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Frye 1987
+type_species: Kallholnoceras cornutum
+type_species_note: The only valid species.
+summary: An early nautiloid of its family, known from the Ordovician Boda Limestone of Kallholn, Sweden.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 452.8
+  last_ma: 445.2
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kallholnoceras cornutum
+  authority: Frye 1987
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: original description
+formations:
+- formation: Boda Limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Dalarna]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: boda-limestone-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kallholnoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kallholnoceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kallholnoceras”. English Wikipedia, revision 1341219202.
+  url: https://en.wikipedia.org/w/index.php?title=Kallholnoceras&oldid=1341219202
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

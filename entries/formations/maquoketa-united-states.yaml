@@ -5,16 +5,21 @@ group: ''
 country: United States
 regions: [Iowa, Minnesota]
 location:
-  lat: 44.0
+  lat: 43.448
   lng: -92.0
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 451.0
   last_ma: 445.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet., deep subtidal ramp]
-lithology: ['"limestone"', '"shale"', phosphorite]
-pbdb_collections: ['358', '13261', '23409', '23410', '23741', '23744', '24170']
+environment:
+- carbonate indet.
+- shallow subtidal indet.
+- marine indet.
+- deep subtidal ramp
+- offshore indet.
+lithology: ['"limestone"', '"shale"', phosphorite, dolomite]
+pbdb_collections: ['356', '358', '421', '13260', '13261', '23409', '23410', '23741', '23744', '24170']
 includes: []
 summary: ''
 paleoenvironment: ''

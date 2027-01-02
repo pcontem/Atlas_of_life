@@ -1,0 +1,103 @@
+name: Volynites
+rank: genus
+parent: volynitidae
+incertae_sedis: false
+placement_note: ''
+authority: Ljaschenko 1957
+type_species: ''
+type_species_note: ''
+summary: A volynitid, a small ringed cone, from the Silurian to the Devonian of Sweden, Poland and Morocco, named
+  by Ljaschenko in 1957.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 430.6
+  last_ma: 410.62
+  early_interval: Homerian
+  late_interval: Early Devonian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Volynites nagaolingensis
+  authority: Wei et al. 2019
+  first_ma: 414.6
+  last_ma: 410.62
+  interval: Early Devonian
+  reference: ''
+- name: Volynites russiensis
+  authority: Lyashenko 1957
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Mulde Beds
+  group: ''
+  members: [Lower Part, Upper Part]
+  country: Sweden
+  regions: [Gotland]
+  interval: Homerian
+  occurrences: 3
+  ma: [426.7, 430.6]
+  id: mulde-beds-sweden
+- formation: Halla Beds
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Homerian
+  occurrences: 1
+  ma: [426.7, 430.6]
+  id: halla-beds-sweden
+- formation: Borshchov and Chortkov horizons
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: borshchov-and-chortkov-horizons-poland
+- formation: Koudiat ed Diab
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: koudiat-ed-diab-morocco
+- formation: Nagaoling
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Late Lochkovian–Pragian
+  occurrences: 1
+  ma: [410.62, 414.6]
+  id: nagaoling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Volynites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Volynites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

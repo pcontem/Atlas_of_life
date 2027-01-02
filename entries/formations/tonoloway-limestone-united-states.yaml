@@ -3,18 +3,23 @@ name: Tonoloway Limestone
 rank: formation
 group: ''
 country: United States
-regions: [Maryland]
+regions: [Maryland, West Virginia]
 location:
-  lat: 40.454
-  lng: -77.826
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 39.598
+  lng: -78.027
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 422.7
+  first_ma: 426.7
   last_ma: 419.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, peritidal]
-lithology: [siltstone, '"shale"', not reported]
-pbdb_collections: ['488', '236592', '236593']
+environment:
+- lagoonal/restricted shallow subtidal
+- peritidal
+- carbonate indet.
+- open shallow subtidal
+- shallow subtidal indet.
+lithology: [siltstone, '"shale"', not reported, '"carbonate"']
+pbdb_collections: ['488', '489', '24914', '41628', '236592', '236593']
 includes: []
 summary: ''
 paleoenvironment: ''

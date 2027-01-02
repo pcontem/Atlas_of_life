@@ -1,0 +1,115 @@
+name: Podolites
+rank: genus
+parent: volynitidae
+incertae_sedis: false
+placement_note: ''
+authority: Ljaschenko 1969
+type_species: Podolites rugosus
+type_species_note: The only valid species.
+summary: A volynitid, a small ringed cone, from the Silurian to the Devonian of Sweden, Ukraine and Russia, named
+  by Ljaschenko in 1969.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 432.9
+  last_ma: 382.31
+  early_interval: Sheinwoodian
+  late_interval: Middle Devonian
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Podolites rugosus
+  authority: Lyashenko 1969
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Klinteberg Beds
+  group: ''
+  members: [Bed A, Bed B, Beds L-M]
+  country: Sweden
+  regions: [Gotland]
+  interval: Homerian
+  occurrences: 5
+  ma: [426.7, 430.6]
+  id: klinteberg-beds-sweden
+- formation: Hemse Beds
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Gorstian
+  occurrences: 4
+  ma: [425.0, 426.7]
+  id: hemse-beds-sweden
+- formation: Halla Beds
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Homerian
+  occurrences: 2
+  ma: [426.7, 430.6]
+  id: halla-beds-sweden
+- formation: Vrublevtsy Subsuite
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: vrublevtsy-subsuite-ukraine
+- formation: Klenova
+  group: ''
+  members: [Lower]
+  country: Russia
+  regions: []
+  interval: Sheinwoodian
+  occurrences: 1
+  ma: [430.6, 432.9]
+  id: klenova-russia
+- formation: Quy Dat
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Eifelian–Givetian
+  occurrences: 1
+  ma: [382.31, 393.47]
+  id: quy-dat-vietnam
+- formation: Nagaoling
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Late Lochkovian–Pragian
+  occurrences: 1
+  ma: [410.62, 414.6]
+  id: nagaoling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Podolites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Podolites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,61 @@
+name: Bucanotheca
+rank: genus
+parent: orthothecida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Orthothecida.
+authority: Qian and Jiang 1980
+type_species: Bucanotheca distensus
+type_species_note: The only valid species.
+summary: An orthothecid, a small cone-shelled animal with a lid, from the Cambrian of China, named by Qian and Jiang
+  in 1980.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 530.7
+  last_ma: 521
+  early_interval: Terreneuvian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bucanotheca distensus
+  authority: Qian and Yin 1984
+  first_ma: 530.7
+  last_ma: 521
+  interval: Terreneuvian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: [Gezhongwu]
+  country: China
+  regions: [Guizhou]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: unnamed-wuzhishan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bucanotheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bucanotheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

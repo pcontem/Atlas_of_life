@@ -1,0 +1,90 @@
+name: Trapezotheca
+rank: genus
+parent: novitatidae
+incertae_sedis: false
+placement_note: ''
+authority: Syssoiev 1958
+type_species: ''
+type_species_note: ''
+summary: An orthothecid hyolith with a hollowed lower side, from the Cambrian of Russia and China, named by Syssoiev
+  in 1958.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 530.7
+  last_ma: 521
+  early_interval: Terreneuvian
+  late_interval: Stage 2
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Trapezotheca aemulus
+  authority: (Holm 1893)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Trapezotheca bicostata
+  authority: Rozanov et al. 1969
+  first_ma: 525.5
+  last_ma: 521
+  interval: Stage 2
+  reference: ''
+- name: Trapezotheca dens
+  authority: (Holm 1893)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Tyuser
+  group: ''
+  members: ['5']
+  country: Russia
+  regions: [Yakutiya]
+  interval: Tommotian
+  occurrences: 3
+  ma: [521.0, 525.5]
+  id: tyuser-russia
+- formation: Pestrotsvet
+  group: ''
+  members: ['9']
+  country: Russia
+  regions: [Y, Yakutia]
+  interval: Tommotian
+  occurrences: 3
+  ma: [521.0, 525.5]
+  id: pestrotsvet-russia
+- formation: Huangshandong
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: huangshandong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: V. A. Syssoiev. 1958. Superorder Hyolithoidea. Osnovy paleontologii. Molluski−golovonogie 2:184-190
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trapezotheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trapezotheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

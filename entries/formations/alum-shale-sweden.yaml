@@ -3,18 +3,33 @@ name: Alum Shale
 rank: formation
 group: ''
 country: Sweden
-regions: []
+regions: [Östergötland]
 location:
-  lat: 56.35
-  lng: 16.413
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: 58.333
+  lng: 14.696
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 497.0
+  first_ma: 508.2
   last_ma: 486.85
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., 'reef, buildup or bioherm']
+environment: [carbonate indet., deep subtidal indet., 'reef, buildup or bioherm']
 lithology: ['"limestone"', '"shale"']
-pbdb_collections: ['75944', '203756', '203757', '203758', '203759', '203760', '203761', '204481', '204483', '204485']
+pbdb_collections:
+- '8146'
+- '8149'
+- '75944'
+- '155477'
+- '155478'
+- '191156'
+- '203756'
+- '203757'
+- '203758'
+- '203759'
+- '203760'
+- '203761'
+- '204481'
+- '204483'
+- '204485'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,90 @@
+name: Digenuoceras
+rank: genus
+parent: oncoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Foerste 1935
+type_species: ''
+type_species_note: ''
+summary: A nautiloid with a curved, side-flattened shell, from the Ordovician of Canada, named by Foerste in 1935.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 457.3
+  last_ma: 443.1
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species: []
+formations:
+- formation: Portage Chute
+  group: Bad Cache Rapids
+  members: ['2']
+  country: Canada
+  regions: [Manitoba]
+  interval: Edenian–Richmondian
+  occurrences: 2
+  ma: [445.5, 451.0]
+  id: portage-chute-canada
+- formation: Chasm Creek
+  group: Churchill River
+  members: ['2', '3']
+  country: Canada
+  regions: [Manitoba]
+  interval: Richmondian–Gamachian
+  occurrences: 2
+  ma: [443.1, 449.6]
+  id: chasm-creek-canada
+- formation: Caution Creek
+  group: Churchill River
+  members: ['1']
+  country: Canada
+  regions: [Manitoba]
+  interval: Richmondian–Gamachian
+  occurrences: 1
+  ma: [443.1, 449.6]
+  id: caution-creek-canada
+- formation: Bad Cache Rapids
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Wildernessian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: bad-cache-rapids-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Digenuoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Digenuoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

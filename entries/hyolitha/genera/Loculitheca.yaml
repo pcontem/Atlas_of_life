@@ -1,0 +1,142 @@
+name: Loculitheca
+rank: genus
+parent: turcuthecidae
+incertae_sedis: false
+placement_note: ''
+authority: Sysoyev 1968
+type_species: Loculitheca zhijinensis
+type_species_note: The only valid species.
+summary: An orthothecid hyolith with an oval shell, from the Cambrian of Australia, Russia and China, named by Sysoyev
+  in 1968.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 538.8
+  last_ma: 503
+  early_interval: Terreneuvian
+  late_interval: Drumian
+  pbdb_occurrences: 27
+  note: ''
+species:
+- name: Loculitheca zhijinensis
+  authority: Qian and Yin 1984
+  first_ma: 530.7
+  last_ma: 521
+  interval: Terreneuvian
+  reference: original description
+formations:
+- formation: Gowers
+  group: ''
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Templetonian–Floran
+  occurrences: 10
+  ma: [503.0, 508.0]
+  id: gowers-australia
+- formation: Beetle Creek
+  group: ''
+  members: [Monastery Creek Phosphorite]
+  country: Australia
+  regions: [Queensland]
+  interval: Templetonian–Floran
+  occurrences: 7
+  ma: [503.0, 508.0]
+  id: beetle-creek-australia
+- formation: Ust-Yudoma
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sakha, Siberia]
+  interval: Nemakit-Daldynian
+  occurrences: 2
+  ma: [525.5, 538.8]
+  id: ust-yudoma-russia
+- formation: Krasnoporog
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Tommotian
+  occurrences: 2
+  ma: [521.0, 525.5]
+  id: krasnoporog-russia
+- formation: Pestrotsvet
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutiya]
+  interval: Tommotian
+  occurrences: 1
+  ma: [521.0, 525.5]
+  id: pestrotsvet-russia
+- formation: Sukharikha
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarskiy Kray]
+  interval: Tommotian
+  occurrences: 1
+  ma: [521.0, 525.5]
+  id: sukharikha-russia
+- formation: Dengying
+  group: ''
+  members: [Gezhongwu]
+  country: China
+  regions: [Guizhou]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: dengying-china
+- formation: Emyaksin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: emyaksin-russia
+- formation: Medvezhya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarsk Krai]
+  interval: Tommotian
+  occurrences: 1
+  ma: [521.0, 525.5]
+  id: medvezhya-russia
+- formation: Manykay
+  group: ''
+  members: [III]
+  country: Russia
+  regions: [Siberia]
+  interval: Nemakit-Daldynian
+  occurrences: 1
+  ma: [525.5, 538.8]
+  id: manykay-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Loculitheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Loculitheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

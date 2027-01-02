@@ -1,0 +1,71 @@
+name: Asijatheca
+rank: genus
+parent: orthothecida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Orthothecida.
+authority: Missarzhevsky and Mambetov 1981
+type_species: Asijatheca probata
+type_species_note: The only valid species.
+summary: An orthothecid, a small cone-shelled animal with a lid, from the Cambrian of Kazakhstan and Kyrgyzstan,
+  named by Missarzhevsky and Mambetov in 1981.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 516
+  early_interval: Stage 3
+  late_interval: ''
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Asijatheca probata
+  authority: Missarzhevsky and Mambetov 1981
+  first_ma: 521
+  last_ma: 516
+  interval: Stage 3
+  reference: original description
+formations:
+- formation: Shabakty
+  group: ''
+  members: [Geress, Taldybulak, Zhanaary]
+  country: Kazakhstan
+  regions: []
+  interval: Atdabanian
+  occurrences: 12
+  ma: [516.0, 521.0]
+  id: shabakty-kazakhstan
+- formation: Beshtash
+  group: ''
+  members: [Taldybulak]
+  country: Kyrgyzstan
+  regions: []
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: beshtash-kyrgyzstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: V. V. Missarzhevsky and A. M. Mambetov. 1981. Stratigrafiya i fauna pogranichnykh sloyev Kembriya i Dokembriya
+    Malogo Karatau [Stratigraphy and fauna of the Precambrian-Cambrian boundary beds of the Malyy Karatau]. Trudy
+    Ordena Trudovogo Krasnogo Znameni Geologicheskiy Institut Akademiya NAUK SSSR 326:1-96
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Asijatheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Asijatheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,86 @@
+name: Pleurobelus
+rank: genus
+parent: hastitidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: A belemnite with a slim, club-shaped guard, from the Jurassic of France and Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 192.9
+  last_ma: 184.2
+  early_interval: Pliensbachian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Pleurobelus compressus
+  authority: (Stahl 1824)
+  first_ma: 192.9
+  last_ma: 184.2
+  interval: Pliensbachian
+  reference: ''
+- name: Pleurobelus lagenaeformis
+  authority: (Hartmann 1832)
+  first_ma: 192.9
+  last_ma: 184.2
+  interval: Pliensbachian
+  reference: ''
+- name: Pleurobelus subirregularis
+  authority: (Lissajous 1927)
+  first_ma: 192.9
+  last_ma: 184.2
+  interval: Pliensbachian
+  reference: ''
+formations:
+- formation: Marnes de Villeneuve
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Margaritatus
+  occurrences: 4
+  ma: [184.2, 192.9]
+  id: marnes-de-villeneuve-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Late Pliensbachian
+  occurrences: 2
+  ma: [184.2, 192.9]
+  id:
+  - unnamed-monte-cammarata-cozzo-ledera-italy
+  - unnamed-monte-nerone-section-i-ranchi-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pleurobelus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pleurobelus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pleurobelus”. English Wikipedia, revision 1340868801.
+  url: https://en.wikipedia.org/w/index.php?title=Pleurobelus&oldid=1340868801
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  reviews: []
