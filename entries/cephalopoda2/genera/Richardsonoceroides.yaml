@@ -1,0 +1,97 @@
+name: Richardsonoceroides
+rank: genus
+parent: oncoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Chen 1987
+type_species: ''
+type_species_note: ''
+summary: A nautiloid with a curved, side-flattened shell, from the Ordovician of Sweden and Estonia, named by Chen
+  in 1987.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 472.1
+  last_ma: 461.4
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Richardsonoceroides kingi
+  authority: Kröger et al. 2009
+  first_ma: 472.1
+  last_ma: 465.9
+  interval: Early Ordovician-Middle Ordovician
+  reference: ''
+- name: Richardsonoceroides oelandense
+  authority: Kröger et al. 2009
+  first_ma: 472.1
+  last_ma: 465.9
+  interval: Early Ordovician-Middle Ordovician
+  reference: ''
+- name: Richardsonoceroides rhytium
+  authority: Kröger et al. 2009
+  first_ma: 472.1
+  last_ma: 465.9
+  interval: Early Ordovician-Middle Ordovician
+  reference: ''
+- name: Richardsonoceroides schiefferdeckeri
+  authority: (Dewitz 1880)
+  first_ma: 472.1
+  last_ma: 461.4
+  interval: Early Ordovician-Middle Ordovician–Darriwilian
+  reference: ''
+formations:
+- formation: Gillberga
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Kalmar]
+  interval: Hunderum–Valaste
+  occurrences: 5
+  ma: [465.9, 472.1]
+  id: gillberga-sweden
+- formation: Kandle
+  group: ''
+  members: [Ojaküla]
+  country: Estonia
+  regions: [Harju]
+  interval: Aseri
+  occurrences: 1
+  ma: [461.4, 464.3]
+  id: kandle-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: B. Kröger, Y. Zhang, and M. Isakar. 2009. Discosorids and Oncocerids (Cephalopoda) of the Middle Ordovician
+    Kunda and Aseri Regional Stages of Baltoscandia and the early evolution of these groups. Geobios 42:273-293
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Richardsonoceroides (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Richardsonoceroides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

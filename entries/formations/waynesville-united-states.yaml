@@ -5,16 +5,23 @@ group: ''
 country: United States
 regions: [Indiana, Ohio]
 location:
-  lat: 39.439
+  lat: 39.442
   lng: -84.068
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 452.8
   last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore ramp, deep subtidal ramp, marine indet., offshore, offshore shelf]
+environment:
+- offshore ramp
+- deep subtidal ramp
+- marine indet.
+- offshore
+- offshore shelf
+- deep subtidal shelf
 lithology: [packstone, '"carbonate"', '"shale"', mudstone]
-pbdb_collections: ['367', '368', '392', '72489', '72500', '72501', '72806', '72809', '72811', '72938', '204993']
+pbdb_collections: ['367', '368', '392', '27499', '72489', '72500', '72501', '72806', '72809', '72811', '72938',
+  '204993']
 includes: []
 summary: ''
 paleoenvironment: ''

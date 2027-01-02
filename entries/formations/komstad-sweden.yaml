@@ -7,14 +7,16 @@ regions: [Bornholm]
 location:
   lat: 56.417
   lng: 13.2
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 471.3
+  first_ma: 472.1
   last_ma: 464.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet.]
-lithology: ['"limestone"']
+environment: [marine indet., carbonate indet., deep subtidal shelf]
+lithology: ['"limestone"', wackestone]
 pbdb_collections:
+- '163126'
+- '163127'
 - '173564'
 - '173600'
 - '173625'

@@ -5,9 +5,9 @@ group: Ancholme, Dorset Succession
 country: United Kingdom
 regions: [England, Oxfordshire, Wiltshire, england]
 location:
-  lat: 51.349
-  lng: -2.0
-  basis: median of 61 PBDB collections that yielded the atlas genera
+  lat: 51.301
+  lng: -2.032
+  basis: median of 62 PBDB collections that yielded the atlas genera
 age:
   first_ma: 154.8
   last_ma: 143.1
@@ -16,12 +16,13 @@ environment:
 - marine indet.
 - shallow subtidal indet.
 - deep-water indet.
-- open shallow subtidal
 - offshore
+- open shallow subtidal
 - marginal marine indet.
 - terrestrial indet.
 lithology: [not reported, claystone, mudstone, '"shale"']
 pbdb_collections:
+- '1569'
 - '26790'
 - '26795'
 - '38656'
@@ -83,7 +84,8 @@ pbdb_collections:
 - '179854'
 - '242275'
 - '278525'
-includes: []
+includes:
+- PBDB records the Ringstead Coral Bed as a member of the Kimmeridge Clay Formation.
 summary: ''
 paleoenvironment: ''
 sources:
