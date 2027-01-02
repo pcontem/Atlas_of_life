@@ -1,0 +1,70 @@
+name: Changicyathus
+rank: genus
+parent: archaeocyathina
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Changicyathus tenuicaulus
+type_species_note: The only valid species.
+summary: An irregular early Cambrian reef sponge with wavy partitions, found in China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Changicyathus tenuicaulus
+  authority: (Zhang and Yuan 1985)
+  first_ma: 521
+  last_ma: 516
+  interval: Stage 3
+  reference: original description
+formations:
+- formation: Xiannudong
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Atdabanian–Botomian
+  occurrences: 2
+  ma: [512.1, 521.0]
+  id: xiannudong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/vector.svg
+  png: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/raster/679x1536.png
+  page: https://www.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Archaeocyathus
+  matched: Metacyathidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Changicyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Changicyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Family Metacyathidae in PBDB; the family has fewer than four genera and no clade entry.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

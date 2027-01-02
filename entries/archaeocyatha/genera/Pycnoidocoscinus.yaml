@@ -1,0 +1,79 @@
+name: Pycnoidocoscinus
+rank: genus
+parent: archaeocyathina
+incertae_sedis: false
+placement_note: ''
+authority: Bedford and Bedford 1936
+type_species: Pycnoidocoscinus serratus
+type_species_note: The only valid species.
+summary: An irregular early Cambrian reef sponge with wavy partitions, found in Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pycnoidocoscinus serratus
+  authority: (Kawase and Okulitch 1957)
+  first_ma: 516
+  last_ma: 512.1
+  interval: Series 2
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Yukon]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: unnamed-gsc-73840-central-coal-river-section-canada
+- formation: Sekwi
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: sekwi-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/vector.svg
+  png: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/raster/679x1536.png
+  page: https://www.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Archaeocyathus
+  matched: Archaeocyathida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pycnoidocoscinus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pycnoidocoscinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Family Pycnoidocoscinidae in PBDB; the family has fewer than four genera and no clade entry.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

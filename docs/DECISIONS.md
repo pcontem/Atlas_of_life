@@ -1240,3 +1240,9 @@ The owner asked for the next three volumes; they are numbers 3 to 5 of the inver
 - **Names shared with plants, fungi and microbes** are valid for the animal; the articles, pictures and silhouettes of the namesakes are taken out by hand (`use_wiki: false`, `no_silhouette`).
 - **Paraphyletic families of graptolites** (Anisograptidae, Normalograptidae...) keep a clade because the Treatise uses them and no published names replace them; orders known to be ancestral series (Dendroidea, Eocrinoidea) get none.
 - *Deanaspis*, left out while it was also the name of a galeaspid fish, has its entry as a trilobite.
+
+## 2027-01-01 — Archaeocyaths and heteromorph ammonoids
+The owner asked for the next two volumes. Archaeocyaths were next in the plan (docs/NEXT.md). For the second, three groups were sized: Palaeozoic winged insects (294 genera), rudists (202) and heteromorph ammonoids (287 with the families PBDB files elsewhere). The heteromorphs were taken: the strangest shapes, by far the most articles and pictures, and already marked to be written whole in `scope.yaml`.
+- **Branches stacked**: entry/archaeocyatha, then entry/heteromorphs; merge in that order.
+- **"|" inside PBDB fields** (a state written "||Kharas") broke the volume file: the harvest now drops it and the readers undo it in stored rows (`occ_fields`).
+- **`make_formations.py` is fast and stable**: it reads the entries through `entries_io`, parses each harvest once, keeps the file of a formation that has not changed and keeps the order of ties. A run takes two minutes instead of more than half an hour and no longer touches unrelated formations.

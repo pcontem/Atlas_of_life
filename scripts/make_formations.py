@@ -15,6 +15,8 @@ curation) are never overwritten. Run fmt.py afterwards.
 import collections, json, pathlib, re, statistics, unicodedata
 import yaml
 
+from entries_io import load
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FORM = ROOT / "entries/formations"
 COUNTRY = {"AR": "Argentina", "AU": "Australia", "BR": "Brazil", "CA": "Canada", "CL": "Chile", "CN": "China",
@@ -107,7 +109,9 @@ def unnamed_unit(c, f):
                 if key and cc == f["country"] and re.search(r"\b" + re.escape(mem.lower()) + r"\b", key.lower()):
                     return (slug(parent + " " + f["country"]), parent, [parent],
                             f"Beds recorded without a formation in PBDB ({c['collection_name']}) belong to the {mem}, a member of the {parent} Formation.")
-        for n in sorted(FORM_NAMES.get(f["country"], ()), key=len, reverse=True):
+        linked = f.get("id") or []  # two names of one length: the one the genus is already linked to, then the alphabet
+        linked = {linked} if isinstance(linked, str) else set(linked)
+        for n in sorted(FORM_NAMES.get(f["country"], ()), key=lambda n: (-len(n), slug(f"{n} {f['country']}") not in linked, n)):
             core = re.sub(r"(?i)\b(limestone|shale|clay|marls?|sandstone|mudstone|formation|beds?)\b", "", n).strip()
             lo, hi = FORM_AGE.get((f["country"], n), (None, None))
             # the beds must also be of the formation's age (2026-12-06: Pleistocene "Cutler Hammock" went to the Permian
@@ -141,6 +145,27 @@ def pbdb_name(e):
     return e.get("pbdb_name") or e["name"]
 
 
+def occ_fields(row):
+    """Fields of a pipe-separated PBDB occurrence row; a "|" inside the state (rows written before 2027-01-01) is undone."""
+    p = row.split("|")
+    extra = next((i for i, x in enumerate(p) if i >= 12 and x.startswith("col:")), 12) - 12
+    return p if not extra else p[:7] + [" ".join(x for x in p[7:8 + extra] if x)] + p[8 + extra:]
+
+
+RAW = {}
+
+
+def raw_volume(rd):
+    """(collections, {genus: occurrences}) of one harvest; every volume reads all harvests, so each is parsed once."""
+    if rd not in RAW:
+        seen = collections.defaultdict(list)
+        for r in json.loads((rd.parent / "pbdb_occs.json").read_text()):
+            p = occ_fields(r)
+            seen[p[0]].append(dict(form=p[3].strip(), cc=p[6], state=p[7], col=p[12].split(":")[1]))
+        RAW[rd] = (json.loads(rd.read_text())["cols"], seen)
+    return RAW[rd]
+
+
 def main():
     FORM.mkdir(parents=True, exist_ok=True)
     forms = {}
@@ -152,16 +177,13 @@ def main():
         # but placed in Ornithopoda): read the occurrences and collections of every volume; this volume's occurrences win
         cols, occ = {}, collections.defaultdict(list)
         for rd in sorted((ROOT / "data/raw").glob("*/pbdb_colls.json"), key=lambda q: q.parent.name != vol.name):
-            for k, v in json.loads(rd.read_text())["cols"].items():
+            rcols, seen = raw_volume(rd)
+            for k, v in rcols.items():
                 cols.setdefault(k, v)
-            seen = collections.defaultdict(list)
-            for r in json.loads((rd.parent / "pbdb_occs.json").read_text()):
-                p = r.split("|")
-                seen[p[0]].append(dict(form=p[3].strip(), cc=p[6], state=p[7], col=p[12].split(":")[1]))
             for g, lst in seen.items():
                 occ.setdefault(g, lst) if g not in occ else None
         for gp in sorted((vol / "genera").glob("*.yaml")):
-            e = yaml.safe_load(gp.read_text())
+            e = load(gp)
             changed = False
             for f in e["formations"]:
                 name = f["formation"]
@@ -224,10 +246,11 @@ def main():
             basis = "all PBDB collections of the formation in that country (none recorded with the atlas genera)"
         sel = [r for r in sel if r.get("lng") is not None]
         p = FORM / f"{fid}.yaml"
-        e = yaml.safe_load(p.read_text()) if p.exists() else {}
+        e = load(p) if p.exists() else {}
         env = collections.Counter(r["environment"] for r in sel if r.get("environment"))
         lith = collections.Counter(r["lithology1"] for r in sel if r.get("lithology1"))
-        new = dict(
+        rank = lambda n, old: [k for k, _ in sorted(n.items(), key=lambda kv: (-kv[1], old.index(kv[0]) if kv[0] in old else len(old), kv[0]))]
+        new = dict(  # ties keep the order the entry already has, so a run changes only what has changed
             id=fid, name=e.get("name") or d["name"], rank="formation",
             group=e.get("group") or ", ".join(sorted(d["group"])) or "",
             country=d["country"], regions=sorted(d["regions"]),
@@ -238,8 +261,8 @@ def main():
                      last_ma=min((m[0] if m[0] is not None else 0) for m in d["ma"] or d["gen_ma"]),  # an open lower limit is the present
                      note=e.get("age", {}).get("note", "") or ("Span of the PBDB ages of the beds that yielded the atlas genera."
                           if d["ma"] else "No PBDB age for these beds: span of the age of the atlas genera found here.")),
-            environment=[k for k, _ in env.most_common()],
-            lithology=[k for k, _ in lith.most_common(4)],
+            environment=rank(env, e.get("environment") or []),
+            lithology=rank(lith, e.get("lithology") or [])[:4],
             pbdb_collections=sorted((r["collection_no"] for r in sel), key=int),
             includes=sorted(d["notes"]),
             summary=e.get("summary", ""), paleoenvironment=e.get("paleoenvironment", ""),
@@ -249,7 +272,8 @@ def main():
                 + re.sub(r"\s+", "+", sorted(d["names"])[0] if d["names"] else ""))],
             curation=e.get("curation") or dict(status="draft", origin="ai-draft", checked_by="", checked_on="", notes=[], reviews=[]),
         )
-        p.write_text(yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=110))
+        if new != e:  # an unchanged formation keeps its file
+            p.write_text(yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=110))
     print(f"{len(forms)} formations")
 
 
@@ -268,7 +292,7 @@ if __name__ == "__main__":
             if len(m) >= 5 and r.get("formation") and m != r["formation"] and not re.match(r"(?i)(upper|lower|middle|basal|top)\b", m):
                 MEMBER_OF.setdefault((r["member"], COUNTRY.get(r.get("cc"), r.get("cc"))), ALIASES.get(r["formation"], (r["formation"],))[0])
     for raw in (ROOT / "entries").glob("*/genera/*.yaml"):
-        for f in yaml.safe_load(raw.read_text())["formations"]:
+        for f in load(raw)["formations"]:
             if f["formation"] != "Unnamed unit":
                 n0 = parts(f["formation"])[0]
                 FORM_NAMES[f["country"]].add(n0)

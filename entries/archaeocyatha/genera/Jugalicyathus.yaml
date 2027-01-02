@@ -1,0 +1,79 @@
+name: Jugalicyathus
+rank: genus
+parent: archaeocyathina
+incertae_sedis: false
+placement_note: ''
+authority: Gravestock 1984
+type_species: Jugalicyathus tardus
+type_species_note: The only valid species.
+summary: An irregular early Cambrian reef sponge with wavy partitions, found in Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 516
+  early_interval: Stage 3
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Jugalicyathus tardus
+  authority: Gravestock 1984
+  first_ma: 521
+  last_ma: 516
+  interval: Stage 3
+  reference: original description
+formations:
+- formation: Ajax Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [South Australia]
+  interval: Atdabanian
+  occurrences: 3
+  ma: [516.0, 521.0]
+  id: ajax-limestone-australia
+- formation: Wilkawillina Limestone
+  group: Hawker
+  members: []
+  country: Australia
+  regions: [South Australia]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: wilkawillina-limestone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/vector.svg
+  png: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/raster/679x1536.png
+  page: https://www.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Archaeocyathus
+  matched: Archaeocyathida
+  genus_level: false
+sources:
+- kind: original
+  text: D. I. Gravestock. 1984. Archaeocyatha from lower parts of the Lower Cambrian carbonate sequence in South
+    Australia. Memoir of the Association of Australasian Palaeontologists 2:1-139
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jugalicyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jugalicyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Family Jugalicyathidae in PBDB; the family has fewer than four genera and no clade entry.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -5,9 +5,9 @@ group: ''
 country: United States
 regions: [California, Nevada]
 location:
-  lat: 37.3
-  lng: -118.154
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 37.301
+  lng: -118.146
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 538.8
   last_ma: 506.5
@@ -17,8 +17,24 @@ environment:
 - deep subtidal indet.
 - transition zone/lower shoreface
 - offshore indet.
-lithology: [siltstone, '"reef rocks"', mudstone]
-pbdb_collections: ['9126', '81038', '90625', '204510']
+lithology: [bafflestone, '"reef rocks"', siltstone, '"limestone"']
+pbdb_collections:
+- '9126'
+- '81038'
+- '90625'
+- '204510'
+- '217094'
+- '217095'
+- '218891'
+- '218892'
+- '218893'
+- '226367'
+- '226368'
+- '226370'
+- '226371'
+- '226373'
+- '226374'
+- '226375'
 includes: []
 summary: ''
 paleoenvironment: ''

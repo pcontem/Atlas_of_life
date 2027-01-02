@@ -1,0 +1,83 @@
+name: Metacyathellus
+rank: genus
+parent: copleicyathidae
+incertae_sedis: false
+placement_note: ''
+authority: Debrenne and Zhuravlev 1990
+type_species: ''
+type_species_note: ''
+summary: An irregular early Cambrian reef sponge with wavy partitions, found in China, Canada and 1 other country.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 9
+  note: ''
+species: []
+formations:
+- formation: Xiannudong
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi, Sichuan]
+  interval: Atdabanian
+  occurrences: 4
+  ma: [516.0, 521.0]
+  id: xiannudong-china
+- formation: Rosella
+  group: Atan
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Botomian
+  occurrences: 3
+  ma: [512.1, 516.0]
+  id: rosella-canada
+- formation: Poleta
+  group: ''
+  members: [lower]
+  country: United States
+  regions: [Nevada]
+  interval: Botomian
+  occurrences: 2
+  ma: [512.1, 516.0]
+  id: poleta-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/vector.svg
+  png: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/raster/679x1536.png
+  page: https://www.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Archaeocyathus
+  matched: Archaeocyathida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. L. Mansy, F. Debrenne, and A. Y. Zhuravlev. 1993. Calcaires a archaeocyathes du Cambrien inferieur du
+    nord de la Colombie Britannique (Canada), implications paleogeographiques et precisions sur l'extension du continent
+    Americano-Koryakien [Lower Cambrian archaeocyath limestones of northern British Columbia (Canada), paleogeographic
+    implications and precisions on the Americano-Koryakian continent extension]. Geobios 26(6):643-683
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Metacyathellus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Metacyathellus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

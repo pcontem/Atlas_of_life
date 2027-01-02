@@ -1,0 +1,150 @@
+name: Afiacyathus
+rank: genus
+parent: ethmocyathidae
+incertae_sedis: false
+placement_note: ''
+authority: Voronin 1962
+type_species: Afiacyathus oscillatus
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Morocco, Italy and 5 other countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 508.2
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 37
+  note: ''
+species:
+- name: Afiacyathus oscillatus
+  authority: Perejon et al. 1994
+  first_ma: 521
+  last_ma: 512.1
+  interval: Stage 3–Series 2
+  reference: original description
+formations:
+- formation: Amouslek
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Atdabanian–Botomian
+  occurrences: 19
+  ma: [512.1, 521.0]
+  id: amouslek-morocco
+- formation: Matoppa
+  group: Nebida
+  members: []
+  country: Italy
+  regions: [Sardegna]
+  interval: Lenian
+  occurrences: 4
+  ma: [508.2, 516.0]
+  id: matoppa-italy
+- formation: Zwethau
+  group: Falkenberg
+  members: [Upper Torgau]
+  country: Germany
+  regions: [Brandenburg]
+  interval: Atdabanian
+  occurrences: 3
+  ma: [516.0, 521.0]
+  id: zwethau-germany
+- formation: Xiannudong
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Atdabanian
+  occurrences: 3
+  ma: [516.0, 521.0]
+  id: xiannudong-china
+- formation: Issafen
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Botomian
+  occurrences: 2
+  ma: [512.1, 516.0]
+  id: issafen-morocco
+- formation: Lemdad
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: lemdad-morocco
+- formation: Lastours
+  group: ''
+  members: []
+  country: France
+  regions: [Languedoc-Rousillon]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: lastours-france
+- formation: Évol
+  group: ''
+  members: []
+  country: Spain
+  regions: [Cataluna]
+  interval: Atdabanian–Botomian
+  occurrences: 1
+  ma: [512.1, 521.0]
+  id: evol-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Cataluna]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: unnamed-terrades-fi1-spain
+- formation: Los Navalucillos Limestone
+  group: ''
+  members: []
+  country: Spain
+  regions: [Castilla-La Mancha]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: los-navalucillos-limestone-spain
+- formation: Upper Shangan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Tuva]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: upper-shangan-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Afiacyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Afiacyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,169 @@
+name: Paranacyathus
+rank: genus
+parent: loculicyathidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Paranacyathus spinosus
+type_species_note: The only valid species.
+summary: A two-walled early Cambrian reef sponge with nearly straight porous partitions, found in Russia, Mexico
+  and 4 other countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 525.5
+  last_ma: 512.1
+  early_interval: Stage 2
+  late_interval: Series 2
+  pbdb_occurrences: 42
+  note: ''
+species:
+- name: Paranacyathus spinosus
+  authority: Gravestock 1984
+  first_ma: 521
+  last_ma: 516
+  interval: Stage 3
+  reference: original description
+formations:
+- formation: Pestrotsvet
+  group: ''
+  members: ['10', '2', '9', Khatyngian]
+  country: Russia
+  regions: [Y, Yakutia, Yakutiya]
+  interval: Tommotian–Atdabanian
+  occurrences: 14
+  ma: [516.0, 525.5]
+  id: pestrotsvet-russia
+- formation: Usa
+  group: ''
+  members: [Sanashtykgol, Unit IX, Unit VI, Unit VII, Unit VIII, Unit X, Unit XIII]
+  country: Russia
+  regions: [Kemorovo, Khakasiya]
+  interval: Atdabanian–Botomian
+  occurrences: 9
+  ma: [512.1, 521.0]
+  id: usa-russia
+- formation: Puerto Blanco
+  group: ''
+  members: [unit 3]
+  country: Mexico
+  regions: []
+  interval: Botomian
+  occurrences: 4
+  ma: [512.1, 516.0]
+  id: puerto-blanco-mexico
+- formation: Krasnoporog
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarskiy Kray]
+  interval: Tommotian–Atdabanian
+  occurrences: 4
+  ma: [516.0, 525.5]
+  id: krasnoporog-russia
+- formation: Lemdad
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Botomian
+  occurrences: 2
+  ma: [512.1, 516.0]
+  id: lemdad-morocco
+- formation: Tyuser
+  group: ''
+  members: ['5']
+  country: Russia
+  regions: [Yakutiya]
+  interval: Tommotian
+  occurrences: 2
+  ma: [521.0, 525.5]
+  id: tyuser-russia
+- formation: Torgashino
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarskiy Kray]
+  interval: Atdabanian
+  occurrences: 2
+  ma: [516.0, 521.0]
+  id: torgashino-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: unnamed-glacial-erratics-on-king-george-is-reef-facies-antarctica
+- formation: Poleta
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: poleta-united-states
+- formation: Ajax Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [South Australia]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: ajax-limestone-australia
+- formation: Upper Monok
+  group: ''
+  members: []
+  country: Russia
+  regions: [Khakasiya]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: upper-monok-russia
+- formation: Medvezhyn
+  group: ''
+  members: ['18']
+  country: Russia
+  regions: [Yakutiya]
+  interval: Tommotian
+  occurrences: 1
+  ma: [521.0, 525.5]
+  id: medvezhyn-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/vector.svg
+  png: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/raster/679x1536.png
+  page: https://www.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Archaeocyathus
+  matched: Archaeocyathida
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paranacyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paranacyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

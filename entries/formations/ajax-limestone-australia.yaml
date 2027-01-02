@@ -7,15 +7,36 @@ regions: [South Australia]
 location:
   lat: -30.592
   lng: 138.333
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 18 PBDB collections that yielded the atlas genera
 age:
   first_ma: 538.8
   last_ma: 506.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., intrashelf/intraplatform reef, 'reef, buildup or bioherm']
-lithology: ['"limestone"', mudstone]
-pbdb_collections: ['49618', '97746', '97747', '97748', '97749', '97750', '97751', '215353', '242345', '242346',
-  '242347']
+environment:
+- carbonate indet.
+- reef, buildup or bioherm
+- intrashelf/intraplatform reef
+- perireef or subreef
+lithology: ['"limestone"', mudstone, '"reef rocks"']
+pbdb_collections:
+- '49618'
+- '81172'
+- '81173'
+- '81177'
+- '81180'
+- '81181'
+- '81184'
+- '97746'
+- '97747'
+- '97748'
+- '97749'
+- '97750'
+- '97751'
+- '215353'
+- '242345'
+- '242346'
+- '242347'
+- '281042'
 includes: []
 summary: ''
 paleoenvironment: ''
