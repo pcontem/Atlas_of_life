@@ -1,0 +1,87 @@
+name: Lusiella
+rank: genus
+parent: lithomanteidae
+incertae_sedis: false
+placement_note: ''
+authority: Laurentiaux and Teixeira 1958
+type_species: ''
+type_species_note: ''
+summary: A beaked insect of the family Lithomanteidae, from the Pennsylvanian, found in Portugal and France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 316.9
+  last_ma: 300.3
+  early_interval: Pennsylvanian
+  late_interval: Gzhelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lusiella fariai
+  authority: (Laurentiaux and Teixeira 1958)
+  first_ma: 300.9
+  last_ma: 300.3
+  interval: Gzhelian
+  reference: ''
+- name: Lusiella greberi
+  authority: (Laurentiaux 1949)
+  first_ma: 316.9
+  last_ma: 314.6
+  interval: Pennsylvanian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Portugal
+  regions: []
+  interval: Stephanian C
+  occurrences: 1
+  ma:
+  - 300.3
+  - 300.9
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions:
+  - Nord-Pas-de-Calais
+  interval: Westphalian B
+  occurrences: 1
+  ma:
+  - 314.6
+  - 316.9
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: D. Laurentiaux and C. Teixeira. 1958. Um novo género de insecto paleodictióptero do Carbónico continental
+    do Baixo-Douro (Portugal). Boletim da Sociedade Geológica de Portugal 12:41-49
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lusiella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lusiella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

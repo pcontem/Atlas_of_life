@@ -1,0 +1,91 @@
+name: Sinitshenkovae
+rank: genus
+parent: megasecoptera
+incertae_sedis: false
+placement_note: ''
+authority: Nel et al. 2019
+type_species: ''
+type_species_note: ''
+summary: A megasecopteran, a beaked insect with slender wings, from the Pennsylvanian to the Kungurian, found in
+  Argentina and France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 274.4
+  early_interval: Pennsylvanian
+  late_interval: Kungurian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Sinitshenkovae gallica
+  authority: Nel et al. 2019
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Sinitshenkovae huenickeni
+  authority: (Pinto and de Ornellas 1978)
+  first_ma: 307
+  last_ma: 298.9
+  interval: Pennsylvanian
+  reference: ''
+formations:
+- formation: Bajo de Veliz
+  group: ''
+  members:
+  - Pallero
+  country: Argentina
+  regions:
+  - San Luis
+  interval: Kasimovian–Gzhelian
+  occurrences: 1
+  ma:
+  - 298.9
+  - 307.0
+- formation: Salagou
+  group: ''
+  members:
+  - Merifons
+  country: France
+  regions:
+  - Languedoc
+  interval: Kungurian
+  occurrences: 1
+  ma:
+  - 274.4
+  - 283.3
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/vector.svg
+  png: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/raster/760x1024.png
+  page: https://www.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2
+  attribution: Martina Pecharová (original illustration)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mischoptera nigra
+  matched: Megasecoptera
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. Nel, J. Lapeyrie, and R. Garrouste. 2019. The first European representative of the South American family
+    Xenopteraidae (Insecta: Megasecoptera) discovered in the Guadalupian of Lodève (France). Alcheringa 43:436-440'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sinitshenkovae (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sinitshenkovae
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

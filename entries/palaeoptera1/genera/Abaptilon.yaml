@@ -1,0 +1,70 @@
+name: Abaptilon
+rank: genus
+parent: spilapteridae
+incertae_sedis: false
+placement_note: ''
+authority: Zalessky 1946
+type_species: Abaptilon sibiricum
+type_species_note: The only valid species.
+summary: A beaked insect of the family Spilapteridae, known for patterned wings, from the Kungurian, found in Russia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 274.4
+  early_interval: Kungurian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Abaptilon sibiricum
+  authority: Zalessky 1946
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: original description
+formations:
+- formation: Kemerovskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Kungurian
+  occurrences: 1
+  ma:
+  - 274.4
+  - 283.3
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/af314da0-2107-4cc4-9adf-f65801a7a0ea/vector.svg
+  png: https://images.phylopic.org/images/af314da0-2107-4cc4-9adf-f65801a7a0ea/raster/708x1024.png
+  page: https://www.phylopic.org/images/af314da0-2107-4cc4-9adf-f65801a7a0ea
+  attribution: Martina Pecharová (original illustration)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Dunbaria fasciipennis
+  matched: Spilapteridae
+  genus_level: false
+sources:
+- kind: original
+  text: G. Zalessky. 1946. Sur le nouveau représentant de l'ordre des Palaeodictyoptères du Paléozoique supérieur
+    du bassin de Kousnetzk. Bulletin de la Société des Naturalistes de Moscou, Serie Biologique 51:58-62
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Abaptilon (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Abaptilon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

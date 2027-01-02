@@ -1,0 +1,73 @@
+name: Forcynthia
+rank: genus
+parent: palaeodictyopterida
+incertae_sedis: false
+placement_note: ''
+authority: Sinitshenkova 2004
+type_species: Forcynthia cynthiae
+type_species_note: The only valid species.
+summary: A palaeodictyopteran, a plant-sucking insect with a beak, from the Asselian, found in the United States.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 293.52
+  early_interval: Asselian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Forcynthia cynthiae
+  authority: Sinitshenkova 2004
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: original description
+formations:
+- formation: Bursum
+  group: ''
+  members:
+  - Red Tanks
+  country: United States
+  regions:
+  - New Mexico
+  interval: Asselian
+  occurrences: 1
+  ma:
+  - 293.52
+  - 298.9
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: N. D. Sinitshenkova. 2004. Important new insect fossils from Carrizo Arroyo and the Permo-Carboniferous
+    faunal boundary.  In S. G. Lucas, K. E. Zeigler (eds.), Carboniferous-Permian transition, New Mexico Museum
+    of Natural History and Science Bulletin 25:215-246
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Forcynthia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Forcynthia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,84 @@
+name: Tchirkovaea
+rank: genus
+parent: palaeodictyopterida
+incertae_sedis: false
+placement_note: ''
+authority: Zalessky 1931
+type_species: Tchirkovaea guttata
+type_species_note: The only valid species.
+summary: A Siberian beaked insect known from young and adults, used to study how wings developed in early insects.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 298.9
+  early_interval: Pennsylvanian
+  late_interval: Gzhelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Tchirkovaea guttata
+  authority: Zalessky 1931
+  first_ma: 307
+  last_ma: 298.9
+  interval: Pennsylvanian–Gzhelian
+  reference: original description
+formations:
+- formation: Alykaevskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Gzhelian
+  occurrences: 1
+  ma:
+  - 298.9
+  - 303.7
+- formation: Kata
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Kasimovian–Gzhelian
+  occurrences: 1
+  ma:
+  - 298.9
+  - 307.0
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: M. D. Zalessky. 1931. Observations sur les insectes trouvés dans les dépôts a charbon du bassin de Kousnetzk
+    et sur l'age de ces derniers d'après la fauna entomologique. Bulletin de la Société Géologique de France, Cinquième
+    Série 1:209-218
+- kind: literature
+  text: Rosová K, Sinitshenkova ND, Prokop J 2021. Evidence for wing development in the Late Palaeozoic Palaeodictyoptera
+    revisited. Arthropod structure & development. doi:10.1016/j.asd.2021.101061
+  url: https://doi.org/10.1016/j.asd.2021.101061
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tchirkovaea (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tchirkovaea
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

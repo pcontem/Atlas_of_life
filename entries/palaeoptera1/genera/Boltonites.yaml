@@ -1,0 +1,82 @@
+name: Boltonites
+rank: genus
+parent: meganeuridae
+incertae_sedis: false
+placement_note: ''
+authority: Handlirsch 1919
+type_species: Boltonites radstockensis
+type_species_note: The only valid species.
+summary: A griffinfly of the family Meganeuridae, from the Moscovian, found in the United Kingdom.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Boltonites radstockensis
+  authority: (Bolton 1914)
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Radstock
+  group: ''
+  members: []
+  country: United Kingdom
+  regions:
+  - England
+  interval: Westphalian D
+  occurrences: 1
+  ma:
+  - 307.4
+  - 309.8
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions:
+  - England
+  interval: Westphalian D
+  occurrences: 1
+  ma:
+  - 307.4
+  - 309.8
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918/vector.svg
+  png: https://images.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918/raster/512x478.png
+  page: https://www.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918
+  attribution: Joseba Iza
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Meganeura
+  matched: Meganeuridae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Handlirsch. 1919. Revision der Paläozoischen Insekten. Denkschriften der Akademie Wissenschaften, Mathematisch-Naturwissenschaftliche
+    Klasse 96:511-592
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Boltonites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Boltonites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

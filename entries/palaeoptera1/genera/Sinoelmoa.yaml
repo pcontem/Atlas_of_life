@@ -1,0 +1,62 @@
+name: Sinoelmoa
+rank: genus
+parent: parelmoidae
+incertae_sedis: false
+placement_note: ''
+authority: Yang et al. 2024
+type_species: Sinoelmoa yangquanensis
+type_species_note: The only valid species.
+summary: A diaphanopterodean, a beaked insect with folding wings, from the Asselian, found in China.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 293.52
+  early_interval: Asselian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Sinoelmoa yangquanensis
+  authority: Yang et al. 2024
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: original description
+formations:
+- formation: Shanxi
+  group: ''
+  members: []
+  country: China
+  regions:
+  - Shanxi
+  interval: Asselian
+  occurrences: 1
+  ma:
+  - 293.52
+  - 298.9
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: N. Yang, Y. Cui, Z. Xu, and O. Béthoux. 2024. Taxonomic names, in The first Permian Diaphanopterodea (Insecta,
+    Megasecopteromorpha) from China. Fossil Record 27:247-258
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sinoelmoa (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sinoelmoa
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

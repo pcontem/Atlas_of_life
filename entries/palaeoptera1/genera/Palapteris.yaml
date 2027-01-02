@@ -1,0 +1,70 @@
+name: Palapteris
+rank: genus
+parent: palaeodictyopterida
+incertae_sedis: true
+placement_note: PBDB files it in the order Palaeodictyoptera, an ancestral series, without a family.
+authority: Guthörl 1940
+type_species: Palapteris stenodictyus
+type_species_note: The only valid species.
+summary: A palaeodictyopteran, a plant-sucking insect with a beak, from the Moscovian, found in Germany.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Palapteris stenodictyus
+  authority: Guthörl 1940
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Geisheck
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Westphalian D
+  occurrences: 1
+  ma:
+  - 307.4
+  - 309.8
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: P. Guthörl. 1940. Zur Arthropoden-Fauna des Karbons und Perms. 11. Neue Insektenfunde (Palaeodictyoptera)
+    aus Schacht 5 der Grube Frankenholz-Saar. Senckenbergiana 22:35-73
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palapteris (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palapteris
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

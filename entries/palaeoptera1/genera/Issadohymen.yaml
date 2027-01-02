@@ -1,0 +1,72 @@
+name: Issadohymen
+rank: genus
+parent: megasecoptera
+incertae_sedis: false
+placement_note: ''
+authority: Sinitshenkova and Aristov 2013
+type_species: Issadohymen ponomarenkoi
+type_species_note: The only valid species.
+summary: A megasecopteran, a beaked insect with slender wings, from the Wuchiapingian, found in Russia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 259.857
+  last_ma: 254.14
+  early_interval: Wuchiapingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Issadohymen ponomarenkoi
+  authority: Sinitshenkova and Aristov 2013
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: original description
+formations:
+- formation: Poldarsa
+  group: ''
+  members:
+  - Kichuga
+  country: Russia
+  regions:
+  - Vologda
+  interval: Wuchiapingian
+  occurrences: 1
+  ma:
+  - 254.14
+  - 259.857
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/vector.svg
+  png: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/raster/760x1024.png
+  page: https://www.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2
+  attribution: Martina Pecharová (original illustration)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mischoptera nigra
+  matched: Megasecoptera
+  genus_level: false
+sources:
+- kind: original
+  text: N. D. Sinitshenkova and D. S. Aristov. 2013. The latest member of the order Mischopterida = Megasecoptera
+    (Insecta) from the Upper Permian Isady locality. Paleontological Journal 47:704-705
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Issadohymen (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Issadohymen
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
