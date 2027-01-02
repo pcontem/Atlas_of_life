@@ -3,19 +3,21 @@ name: Ohesaare
 rank: formation
 group: ''
 country: Estonia
-regions: [Saare]
+regions: [Lääne, Saare]
 location:
-  lat: 57.991
-  lng: 22.632
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 58.0
+  lng: 22.021
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 422.7
   last_ma: 419.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet.]
-lithology: ['"limestone"', not reported]
-pbdb_collections: ['13831', '193837', '238201', '239538']
+environment: [marine indet., carbonate indet.]
+lithology: [not reported, '"limestone"']
+pbdb_collections: ['13831', '175029', '175161', '193837', '238201', '239538']
 includes:
+- PBDB collection “200 m S of Ohesaare cliff” has no formation but is a locality of the Ohesaare.
+- PBDB collection “Ohesaare shore” has no formation but is a locality of the Ohesaare.
 - PBDB collection “Vertebrates of Ohesaare Stage (K4) in Estonia” has no formation but is a locality of the Ohesaare.
 summary: ''
 paleoenvironment: ''

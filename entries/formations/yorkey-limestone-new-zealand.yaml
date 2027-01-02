@@ -3,19 +3,20 @@ name: Yorkey Limestone
 rank: formation
 group: ''
 country: New Zealand
-regions: []
+regions: [South Island]
 location:
   lat: -42.117
-  lng: 171.85
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lng: 171.858
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 410.62
   last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
-lithology: [wackestone]
-pbdb_collections: ['40526']
-includes: []
+lithology: [wackestone, '"carbonate"']
+pbdb_collections: ['3582', '40526']
+includes:
+- PBDB collection “GS 5751 Yorkey Creek” has no formation but is a locality of the Yorkey Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

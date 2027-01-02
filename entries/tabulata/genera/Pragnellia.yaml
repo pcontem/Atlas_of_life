@@ -1,0 +1,97 @@
+name: Pragnellia
+rank: genus
+parent: heliolitida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Heliolitida.
+authority: Leith 1952
+type_species: Pragnellia delicatula
+type_species_note: The only valid species.
+summary: A sun coral, with round tubes set in a finer filling, from the Ordovician of Australia, the United States
+  and Russia, named by Leith in 1952.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 452.8
+  last_ma: 443.1
+  early_interval: Katian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Pragnellia delicatula
+  authority: Flower 1961
+  first_ma: 450.2
+  last_ma: 449.6
+  interval: Katian
+  reference: original description
+formations:
+- formation: Fossil Hill Limestone
+  group: Cliefden Caves
+  members: [Kalimna Limestone]
+  country: Australia
+  regions: [New South Wales]
+  interval: Eastonian
+  occurrences: 2
+  ma: [449.0, 452.3]
+  id: fossil-hill-limestone-australia
+- formation: Daylesford Limestone
+  group: ''
+  members: [Gerybong]
+  country: Australia
+  regions: [New South Wales]
+  interval: Eastonian
+  occurrences: 1
+  ma: [449.0, 452.3]
+  id: daylesford-limestone-australia
+- formation: Aleman
+  group: Montoya
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Maysvillian
+  occurrences: 1
+  ma: [449.6, 450.2]
+  id: aleman-united-states
+- formation: Tekhten
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Katian–Hirnantian
+  occurrences: 1
+  ma: [443.1, 452.8]
+  id: tekhten-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681/vector.svg
+  png: https://images.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681/raster/941x1024.png
+  page: https://www.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681
+  attribution: Mark A. Wilson (photograph)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Halysites
+  matched: Heliolitida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pragnellia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pragnellia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

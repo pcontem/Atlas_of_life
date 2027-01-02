@@ -1,0 +1,71 @@
+name: Cornwallatia
+rank: genus
+parent: gorskyitidae
+incertae_sedis: false
+placement_note: ''
+authority: Hoare 1966
+type_species: Cornwallatia tabularia
+type_species_note: The only valid species.
+summary: A creeping or organ-pipe tabulate coral, from the Permian of the United States, named by Hoare in 1966.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 283.3
+  early_interval: Asselian
+  late_interval: Artinskian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Cornwallatia tabularia
+  authority: (Hoare 1964)
+  first_ma: 298.9
+  last_ma: 283.3
+  interval: Asselian–Artinskian
+  reference: original description
+formations:
+- formation: Bird Spring
+  group: ''
+  members: []
+  country: United States
+  regions: [California, Nevada]
+  interval: Asselian–Artinskian
+  occurrences: 4
+  ma: [283.3, 298.9]
+  id: bird-spring-united-states
+- formation: Unnamed unit
+  group: Bird Spring
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Asselian–Wolfcampian
+  occurrences: 2
+  ma: [286.0, 298.9]
+  id:
+  - bird-spring-group-united-states
+  - unnamed-loc-usgs-15046-pc-mt-velma-quad-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. D. Hoare. 1966. New name for Cornwallia Hoare, 1964; and a new species of Bayhaium from Northern Nevada.
+    Journal of Paleontology 40(1):148-150
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cornwallatia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cornwallatia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

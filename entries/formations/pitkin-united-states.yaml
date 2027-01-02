@@ -6,16 +6,33 @@ country: United States
 regions: [Arkansas, Oklahoma]
 location:
   lat: 35.796
-  lng: -91.904
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lng: -92.537
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 335.4
   last_ma: 323.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet.]
-lithology: ['"shale"', '"limestone"', packstone, siltstone]
-pbdb_collections: ['12788', '157867', '157881', '157941', '157943', '160515', '160540', '160557', '160558', '160559',
-  '160562']
+environment:
+- marine indet.
+- carbonate indet.
+- reef, buildup or bioherm
+- deep subtidal indet.
+lithology: ['"shale"', '"limestone"', grainstone, packstone]
+pbdb_collections:
+- '12788'
+- '76852'
+- '76853'
+- '133187'
+- '157867'
+- '157881'
+- '157941'
+- '157943'
+- '160515'
+- '160540'
+- '160557'
+- '160558'
+- '160559'
+- '160562'
 includes:
 - PBDB collection “Pentremites-Composita Community (II), Pitkin Limestone, Oklahoma” has no formation but is a locality
   of the Pitkin.

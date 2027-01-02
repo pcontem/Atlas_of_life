@@ -5,17 +5,19 @@ group: Malinovtsy
 country: Ukraine
 regions: []
 location:
-  lat: 49.0
-  lng: 28.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 48.867
+  lng: 27.275
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 426.7
   last_ma: 422.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['26933']
-includes: []
+lithology: ['"limestone"', marl]
+pbdb_collections: ['23466', '26933']
+includes:
+- PBDB collection “Ecclimadictyon virgosum Community, Ustje and Schutnovtsy subsuites, Podolia” has no formation
+  but is a locality of the Ustje.
 summary: ''
 paleoenvironment: ''
 sources:

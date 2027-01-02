@@ -1,21 +1,23 @@
 id: ukalunda-beds-australia
 name: Ukalunda Beds
 rank: formation
-group: ''
+group: Drummond
 country: Australia
-regions: [Queensland]
+regions: [New South Wales, Queensland, Western Australia]
 location:
   lat: -20.85
   lng: 147.167
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 410.62
-  last_ma: 393.47
+  last_ma: 385.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [shallow subtidal indet., marine indet.]
-lithology: [siltstone, '"limestone"']
-pbdb_collections: ['39878', '39879', '177549', '177574', '177575', '177576', '177577', '177578', '177579']
-includes: []
+lithology: [siltstone, '"limestone"', conglomerate]
+pbdb_collections: ['8476', '39878', '39879', '177549', '177574', '177575', '177576', '177577', '177578', '177579']
+includes:
+- PBDB collection “West of Pyramid homestead, Ukalunda Beds, Ukalunda District, North Queensland” has no formation
+  but is a locality of the Ukalunda Beds.
 summary: ''
 paleoenvironment: ''
 sources:

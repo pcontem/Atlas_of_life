@@ -1,0 +1,91 @@
+name: Planocoenites
+rank: genus
+parent: coenitidae
+incertae_sedis: false
+placement_note: ''
+authority: Sokolov 1952
+type_species: ''
+type_species_note: ''
+summary: A tabulate coral with slit-like openings, from the Silurian to the Devonian of Japan, the United Kingdom
+  and China, named by Sokolov in 1952.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 430.6
+  last_ma: 382.31
+  early_interval: Homerian
+  late_interval: Givetian
+  pbdb_occurrences: 6
+  note: ''
+species: []
+formations:
+- formation: Fukuji
+  group: ''
+  members: [D 4]
+  country: Japan
+  regions: []
+  interval: Emsian
+  occurrences: 3
+  ma: [393.47, 410.62]
+  id: fukuji-japan
+- formation: Much Wenlock Limestone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Homerian
+  occurrences: 1
+  ma: [426.7, 430.6]
+  id: much-wenlock-limestone-united-kingdom
+- formation: Qiziqiao
+  group: ''
+  members: []
+  country: China
+  regions: [Hunan]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: qiziqiao-china
+- formation: Kowala
+  group: ''
+  members: [Laskowa Gora]
+  country: Poland
+  regions: []
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: kowala-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681/vector.svg
+  png: https://images.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681/raster/941x1024.png
+  page: https://www.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681
+  attribution: Mark A. Wilson (photograph)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Halysites
+  matched: Favositida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Planocoenites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Planocoenites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

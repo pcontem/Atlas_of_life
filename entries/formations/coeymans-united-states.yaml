@@ -5,16 +5,21 @@ group: Helderberg
 country: United States
 regions: [New York]
 location:
-  lat: 42.86
-  lng: -74.8
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 42.88
+  lng: -74.81
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
   last_ma: 413.02
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal, sand shoal, deep subtidal indet.]
-lithology: [packstone, grainstone]
-pbdb_collections: ['26690', '26694', '76757']
+environment:
+- shallow subtidal indet.
+- open shallow subtidal
+- sand shoal
+- deep subtidal indet.
+- reef, buildup or bioherm
+lithology: [grainstone, '"limestone"', packstone, '"reef rocks"']
+pbdb_collections: ['26690', '26694', '45305', '76757', '76846', '76848', '76849', '83108', '83110']
 includes: []
 summary: ''
 paleoenvironment: ''

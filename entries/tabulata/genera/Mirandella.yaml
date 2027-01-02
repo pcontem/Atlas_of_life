@@ -1,0 +1,104 @@
+name: Mirandella
+rank: genus
+parent: tabulata
+incertae_sedis: false
+placement_note: The sources place it in the family Mirandellidae, which has no clade of its own here (too few genera).
+authority: Tchudinova 1986
+type_species: ''
+type_species_note: ''
+summary: A tabulate coral, a colony of floored tubes, from the Permian of Russia and Tajikistan, named by Tchudinova
+  in 1986.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 266.9
+  early_interval: Cisuralian
+  late_interval: Roadian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Mirandella bona
+  authority: Tchudinova 2000
+  first_ma: 298.9
+  last_ma: 274.4
+  interval: Cisuralian–Kungurian
+  reference: ''
+- name: Mirandella formosa
+  authority: Tchudinova 2000
+  first_ma: 298.9
+  last_ma: 266.9
+  interval: Cisuralian–Roadian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Cisuralian
+  occurrences: 2
+  ma: [274.4, 298.9]
+  id:
+  - unnamed-kolyma-river-opposite-polovinnyi-island-russia
+  - unnamed-kun-oveem-river-penzhinskii-district-russia
+- formation: Lekvorkuta
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Kungurian
+  occurrences: 2
+  ma: [274.4, 283.3]
+  id: lekvorkuta-russia
+- formation: Kochusu
+  group: ''
+  members: []
+  country: Tajikistan
+  regions: []
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: kochusu-tajikistan
+- formation: Fedorovskiy
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: fedorovskiy-russia
+- formation: Uruzbulak
+  group: ''
+  members: []
+  country: Tajikistan
+  regions: []
+  interval: Asselian–Sakmarian
+  occurrences: 1
+  ma: [290.1, 298.9]
+  id: uruzbulak-tajikistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: I.I. Tchudinova. 2000. New data on the Lower Permian tabulate corals. Paleontological Journal 34(3):252-257
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mirandella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mirandella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

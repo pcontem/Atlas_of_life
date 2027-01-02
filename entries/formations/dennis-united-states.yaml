@@ -3,18 +3,19 @@ name: Dennis
 rank: formation
 group: Kansas City
 country: United States
-regions: [Iowa, Missouri, Nebraska]
+regions: [Iowa, Kansas, Missouri, Nebraska]
 location:
-  lat: 40.088
-  lng: -94.591
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 39.11
+  lng: -94.603
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 307.0
   last_ma: 303.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore]
-lithology: ['"shale"']
+environment: [marine indet., offshore, 'reef, buildup or bioherm']
+lithology: ['"shale"', bafflestone]
 pbdb_collections:
+- '49754'
 - '50933'
 - '50934'
 - '132111'

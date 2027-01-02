@@ -1,0 +1,79 @@
+name: Vacuopora
+rank: genus
+parent: lyoporidae
+incertae_sedis: false
+placement_note: ''
+authority: Sokolov and Tesakov 1963
+type_species: Vacuopora kaljoi
+type_species_note: The only valid species.
+summary: An early tabulate coral of packed tubes without pores, from the Ordovician to the Silurian of Russia and
+  Estonia, named by Sokolov and Tesakov in 1963.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 458.2
+  last_ma: 438.8
+  early_interval: Late Ordovician
+  late_interval: Llandovery
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Vacuopora kaljoi
+  authority: Klaamann 1966
+  first_ma: 440.8
+  last_ma: 438.8
+  interval: Llandovery
+  reference: original description
+formations:
+- formation: Baraniy
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutiya]
+  interval: Caradoc–Ashgill
+  occurrences: 3
+  ma: [443.1, 458.2]
+  id: baraniy-russia
+- formation: Chakyr
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: chakyr-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Lääne]
+  interval: Raikkula
+  occurrences: 1
+  ma: [438.8, 440.8]
+  id: unnamed-matsukula-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vacuopora (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vacuopora
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

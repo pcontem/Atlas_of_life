@@ -7,7 +7,7 @@ regions: [Quebec, Québec]
 location:
   lat: 49.683
   lng: -63.65
-  basis: median of 125 PBDB collections that yielded the atlas genera
+  basis: median of 135 PBDB collections that yielded the atlas genera
 age:
   first_ma: 445.2
   last_ma: 438.1
@@ -17,12 +17,24 @@ environment:
 - open shallow subtidal
 - carbonate indet.
 - offshore indet.
-lithology: [mudstone, '"limestone"', grainstone]
+- shallow subtidal indet.
+- marine indet.
+- reef, buildup or bioherm
+lithology: [mudstone, '"limestone"', lime mudstone, grainstone]
 pbdb_collections:
+- '12938'
 - '24349'
 - '24372'
 - '24387'
+- '24398'
+- '24400'
+- '24401'
+- '24404'
+- '24405'
+- '24406'
+- '24407'
 - '24447'
+- '24448'
 - '24610'
 - '24768'
 - '142516'
@@ -144,6 +156,7 @@ pbdb_collections:
 - '186438'
 - '186440'
 - '186441'
+- '197360'
 includes: []
 summary: ''
 paleoenvironment: ''

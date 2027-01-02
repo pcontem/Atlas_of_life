@@ -37,10 +37,28 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 12 | Belemnites and relatives | written 2027-01-02 (121) | `data/raw-belemnoidea` |
 | 8 | Rudists (Hippuritida) | written 2027-01-02 (200) | `data/raw-rudists` |
 
-Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The last four rows were sized on 2027-01-02 and not collected. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
+| 15 | Tabulate corals (honeycomb, chain, organ-pipe and sun corals) | written 2027-01-02 (387) | `data/raw-tabulata` |
+| – | Conulariids, stromatoporoids and chaetetids | 177 | `data/conulariida` |
+
+Not measured yet: the other ammonoids (a selection), horn corals (Rugosa), and the last orders of nautiloids. The last row was sized on 2027-01-02 and not collected. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Tabulate corals (2027-01-02)
+
+Done: atlas.yml run 233, 50 clade entries, 387 genus drafts, 7 excluded synonyms of PBDB. Summaries of 26 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
+Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `tabulata`.
+
+Open:
+- **Genera known only as names**: 104 genera have no age in PBDB, and 18 lack the author or the year.
+- **Tetradiids** (*Rhabdotetradium*, *Paratetradium*, *Paleoalveolites*) may be red algae (Steele-Petrovich). For the owner: keep them here until the algae are written? *Tetradium* itself is not in the harvest.
+- **Order unknown** for 28 genera, which stand directly in Tabulata, *incertae sedis*.
+- **Families without a diagnosis**: 22 families are known here only by the list of their genera; read Hill (1981).
+- **Names shared with others**: *Roemeria*, *Beaumontia*, *Sutherlandia*, *Pachyphragma* and *Cyrtophyllum* are plants, *Emmonsia* a fungus; *Actinopora* is a bryozoan and *Mastopora* a green alga, both probably older, so the corals may need replacement names.
+- **Living namesakes**: the Catalogue of Life brought acoel worms (Proporidae) and glass sponges (Aulocystidae); they are in `data/census/not_written.yaml`.
+- **Pictures**: 20 genera have one.
+- **Country codes**: occurrences in small countries and in the oceans still show the two-letter code of PBDB (TL, CV, O2...) in many volumes: complete `COUNTRY` in `scripts/make_formations.py` and rebuild the formations.
 
 # Lost orders of insects (2027-01-02)
 

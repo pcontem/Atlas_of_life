@@ -7,13 +7,17 @@ regions: [New South Wales]
 location:
   lat: -32.95
   lng: 148.833
-  basis: median of 82 PBDB collections that yielded the atlas genera
+  basis: median of 83 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
   last_ma: 410.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., shallow subtidal indet., marine indet.]
-lithology: ['"limestone"', grainstone, lime mudstone]
+environment:
+- carbonate indet.
+- shallow subtidal indet.
+- marine indet.
+- reef, buildup or bioherm
+lithology: ['"limestone"', grainstone, lime mudstone, bindstone]
 pbdb_collections:
 - '25705'
 - '25706'
@@ -45,6 +49,7 @@ pbdb_collections:
 - '69349'
 - '69351'
 - '69352'
+- '74162'
 - '194299'
 - '194300'
 - '194301'

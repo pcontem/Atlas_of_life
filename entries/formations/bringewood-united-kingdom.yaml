@@ -3,18 +3,22 @@ name: Bringewood
 rank: formation
 group: ''
 country: United Kingdom
-regions: []
+regions: [England]
 location:
-  lat: 52.033
+  lat: 51.792
   lng: -2.767
-  basis: median of 14 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 426.7
   last_ma: 425.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: [not reported, '"limestone"']
+environment:
+- carbonate indet.
+- shallow subtidal indet.
+- transition zone/lower shoreface
+lithology: [not reported, '"limestone"', marl, mudstone]
 pbdb_collections:
+- '49643'
 - '145435'
 - '145440'
 - '145441'
@@ -29,6 +33,7 @@ pbdb_collections:
 - '186438'
 - '186440'
 - '186441'
+- '221394'
 includes: []
 summary: ''
 paleoenvironment: ''

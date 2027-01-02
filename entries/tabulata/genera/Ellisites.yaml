@@ -1,0 +1,82 @@
+name: Ellisites
+rank: genus
+parent: heliolitida
+incertae_sedis: false
+placement_note: The sources place it in the family Ellisitidae, which has no clade of its own here (too few genera).
+authority: Dixon et al. 1986
+type_species: ''
+type_species_note: ''
+summary: A sun coral, with round tubes set in a finer filling, from the Ordovician of Canada, named by Dixon et
+  al. in 1986.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 449.6
+  last_ma: 443.1
+  early_interval: Katian
+  late_interval: Hirnantian
+  pbdb_occurrences: 5
+  note: ''
+species: []
+formations:
+- formation: Chasm Creek
+  group: ''
+  members: []
+  country: Canada
+  regions: [Manitoba]
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: chasm-creek-canada
+- formation: Ellis Bay
+  group: ''
+  members: [Prinsta]
+  country: Canada
+  regions: [Quebec]
+  interval: Gamachian
+  occurrences: 2
+  ma: [443.1, 445.5]
+  id: ellis-bay-canada
+- formation: Vaureal
+  group: ''
+  members: [Mill Bay]
+  country: Canada
+  regions: [Quebec]
+  interval: Rawtheyan
+  occurrences: 1
+  ma: [445.2, 448.8]
+  id: vaureal-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681/vector.svg
+  png: https://images.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681/raster/941x1024.png
+  page: https://www.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681
+  attribution: Mark A. Wilson (photograph)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Halysites
+  matched: Heliolitida
+  genus_level: false
+sources:
+- kind: original
+  text: O. A. Dixon, T. E. Bolton, and P. Copper. 1986. Ellisites, an Upper Ordovician heliolitid coral intermediate
+    between coccoserids and proporids. Palaeontology 29(2):391-413
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ellisites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ellisites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

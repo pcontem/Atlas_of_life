@@ -5,16 +5,53 @@ group: Hamilton
 country: United States
 regions: [New York]
 location:
-  lat: 42.9
-  lng: -76.903
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 42.888
+  lng: -76.268
+  basis: median of 30 PBDB collections that yielded the atlas genera
 age:
   first_ma: 393.47
   last_ma: 382.31
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore, open shallow subtidal]
-lithology: ['"shale"', lime mudstone]
-pbdb_collections: ['9352', '9353', '91227', '91230']
+environment:
+- deep subtidal shelf
+- open shallow subtidal
+- transition zone/lower shoreface
+- shoreface
+- shallow subtidal indet.
+- offshore
+- deep subtidal ramp
+lithology: ['"shale"', lime mudstone, '"limestone"', sandstone]
+pbdb_collections:
+- '8811'
+- '8815'
+- '8816'
+- '8914'
+- '8915'
+- '8916'
+- '8917'
+- '8924'
+- '8925'
+- '8926'
+- '8927'
+- '8929'
+- '8959'
+- '8963'
+- '8969'
+- '8970'
+- '9352'
+- '9353'
+- '10537'
+- '10540'
+- '10543'
+- '10546'
+- '10552'
+- '10553'
+- '10556'
+- '91225'
+- '91226'
+- '91227'
+- '91229'
+- '91230'
 includes: []
 summary: ''
 paleoenvironment: ''

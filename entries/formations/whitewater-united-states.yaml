@@ -3,25 +3,58 @@ name: Whitewater
 rank: formation
 group: ''
 country: United States
-regions: [Indiana, Kentucky, Ohio]
+regions: [Indiana, Kentucky, Michigan, Ohio]
 location:
-  lat: 39.542
+  lat: 39.488
   lng: -84.75
-  basis: median of 14 PBDB collections that yielded the atlas genera
+  basis: median of 31 PBDB collections that yielded the atlas genera
 age:
   first_ma: 452.8
   last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- shallow subtidal indet.
 - open shallow subtidal
+- shallow subtidal indet.
+- marine indet.
 - perireef or subreef
 - peritidal
 - lagoonal/restricted shallow subtidal
-lithology: ['"limestone"', packstone, '"reef rocks"', wackestone]
-pbdb_collections: ['373', '374', '394', '5323', '5324', '5325', '37833', '72463', '72467', '88099', '88100', '88125',
-  '88127', '204963']
-includes: []
+lithology: [packstone, '"limestone"', '"reef rocks"', wackestone]
+pbdb_collections:
+- '351'
+- '373'
+- '374'
+- '394'
+- '5323'
+- '5324'
+- '5325'
+- '37833'
+- '72444'
+- '72447'
+- '72450'
+- '72455'
+- '72457'
+- '72459'
+- '72461'
+- '72463'
+- '72467'
+- '72581'
+- '72583'
+- '72584'
+- '72868'
+- '72869'
+- '72950'
+- '88099'
+- '88100'
+- '88125'
+- '88127'
+- '173081'
+- '173147'
+- '173149'
+- '204963'
+includes:
+- PBDB collection “Platystrophia-Hebertella community, Bellevue/upper Dillsboro/Whitewater/Grant La” has no formation
+  but is a locality of the Whitewater.
 summary: ''
 paleoenvironment: ''
 sources:

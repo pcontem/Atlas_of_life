@@ -1,0 +1,60 @@
+name: Starostinella
+rank: genus
+parent: palaeacidae
+incertae_sedis: false
+placement_note: ''
+authority: Nowinski 1997
+type_species: Starostinella nordica
+type_species_note: The only valid species.
+summary: A small coral of a few deep cups, from the Permian of Svalbard, named by Nowinski in 1997.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 254.14
+  last_ma: 251.902
+  early_interval: Changhsingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Starostinella nordica
+  authority: Nowinski 1997
+  first_ma: 254.14
+  last_ma: 251.902
+  interval: Changhsingian
+  reference: original description
+formations:
+- formation: Kapp Starostin
+  group: ''
+  members: [Hovtinden]
+  country: Svalbard
+  regions: []
+  interval: Changhsingian
+  occurrences: 1
+  ma: [251.902, 254.14]
+  id: kapp-starostin-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Nowinski. 1997. A new trachypsammiid cnidarian from the Late Permian of Spitsbergen. Polish Polar Research
+    18:159-169
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Starostinella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Starostinella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

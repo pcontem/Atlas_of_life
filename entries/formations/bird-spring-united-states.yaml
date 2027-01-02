@@ -3,18 +3,35 @@ name: Bird Spring
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions: [California, Nevada]
 location:
-  lat: 34.51
-  lng: -115.418
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 34.961
+  lng: -115.516
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 323.4
-  last_ma: 318.6
+  first_ma: 330.3
+  last_ma: 283.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet.]
-lithology: [dolomite]
-pbdb_collections: ['196124', '222069']
+environment: [shallow subtidal indet., open shallow subtidal]
+lithology: ['"limestone"', dolomite, grainstone]
+pbdb_collections:
+- '39158'
+- '61675'
+- '61731'
+- '61732'
+- '120706'
+- '120736'
+- '120737'
+- '120738'
+- '120739'
+- '120740'
+- '120741'
+- '120742'
+- '120744'
+- '120745'
+- '196124'
+- '222069'
+- '282235'
 includes: []
 summary: ''
 paleoenvironment: ''

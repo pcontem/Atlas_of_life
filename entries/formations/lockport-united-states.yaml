@@ -5,16 +5,20 @@ group: ''
 country: United States
 regions: [New York]
 location:
-  lat: 43.155
-  lng: -77.616
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 43.111
+  lng: -78.725
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 432.9
   last_ma: 425.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore ramp, lagoonal/restricted shallow subtidal, marine indet.]
-lithology: ['"limestone"', dolomite]
-pbdb_collections: ['473', '14195', '26867']
+environment:
+- offshore ramp
+- lagoonal/restricted shallow subtidal
+- marine indet.
+- reef, buildup or bioherm
+lithology: ['"limestone"', dolomite, '"reef rocks"']
+pbdb_collections: ['473', '14195', '26867', '79365']
 includes: []
 summary: ''
 paleoenvironment: ''

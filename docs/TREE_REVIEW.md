@@ -1872,3 +1872,10 @@ Sources: the Wikipedia revisions cited in the clade entries, Prokop and others 2
 - **Miomoptera**, **Hypoperlida**, **Glosselytrodea**, **Permosialidae** and **Permoberothidae** stand directly in Neoptera: their links to the living groups are not settled.
 - **Protorthoptera** is an ancestral series and gets no clade.
 - ***Pruvostia*** stands in Anthracoptilidae (English Wikipedia).
+
+## 2027-01-02 — Tabulate corals
+Sources: Hill 1981 (Treatise), the Wikipedia revisions cited in the clade entries, PBDB.
+- **Tabulata** hangs from Cnidaria: Anthozoa has no clade yet. **Heliolitida** stands inside it, as in PBDB; some authors rank it beside the tabulates.
+- **Halysitidae**, **Tetradiidae** and **Palaeacidae** stand for orders of one family (Halysitida, Tetradiida, Trachypsammiida).
+- The suborders and superfamilies of PBDB (Alveolitina, Favositoidea, Auloporoidea, Syringoporoidea, Helioliticae, Proporicae...) get no clade (M6).
+- ***Paleoalveolites*** stands directly in Tabulata, *incertae sedis*.

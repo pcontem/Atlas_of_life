@@ -1,21 +1,23 @@
 id: pillara-australia
 name: Pillara
 rank: formation
-group: ''
+group: Drummond
 country: Australia
-regions: [Western Australia]
+regions: [New South Wales, Queensland, Western Australia]
 location:
-  lat: -17.4
-  lng: 124.95
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -18.108
+  lng: 125.792
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 382.31
-  last_ma: 372.15
+  last_ma: 358.86
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [perireef or subreef]
-lithology: [wackestone]
-pbdb_collections: ['83975']
-includes: []
+environment: ['reef, buildup or bioherm', perireef or subreef, marine indet.]
+lithology: ['"limestone"', '"reef rocks"', wackestone]
+pbdb_collections: ['25263', '39244', '83975', '92875', '92876', '92877', '92878', '92884']
+includes:
+- PBDB collection “Pillara Lst or Napier Fmn Corals, Loc. K530, Canning Basin” has no formation but is a locality
+  of the Pillara.
 summary: ''
 paleoenvironment: ''
 sources:

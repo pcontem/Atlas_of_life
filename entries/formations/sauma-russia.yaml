@@ -5,17 +5,19 @@ group: ''
 country: Russia
 regions: [Sverdlovskaya Oblast]
 location:
-  lat: 61.3
-  lng: 60.133
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 60.975
+  lng: 60.283
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
   last_ma: 413.02
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['reef, buildup or bioherm']
-lithology: ['"limestone"']
-pbdb_collections: ['81749']
-includes: []
+environment: ['reef, buildup or bioherm', marine indet.]
+lithology: ['"limestone"', '"reef rocks"']
+pbdb_collections: ['23694', '81749']
+includes:
+- PBDB collection “Renalcis-Tabulate Community, Sauma Stage, northern Urals” has no formation but is a locality
+  of the Sauma.
 summary: ''
 paleoenvironment: ''
 sources:
