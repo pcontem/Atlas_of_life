@@ -1,0 +1,73 @@
+name: Discoactinoceras
+rank: genus
+parent: huroniidae
+incertae_sedis: false
+placement_note: ''
+authority: Kobayashi 1927
+type_species: ''
+type_species_note: ''
+summary: A large actinocerid known mostly from its siphuncle, from the Early Ordovician to the Darriwilian, found
+  in China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 458.2
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Darriwilian
+  pbdb_occurrences: 4
+  note: ''
+species: []
+formations:
+- formation: Shan Majiagou
+  group: ''
+  members: ['2']
+  country: China
+  regions: [HeBei]
+  interval: Llanvirn–Late Llanvirn
+  occurrences: 2
+  ma: [458.2, 468.0]
+  id: shan-majiagou-china
+- formation: MaJiaGou
+  group: ''
+  members: []
+  country: China
+  regions: [ShanDong]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: majiagou-china
+- formation: Lhasai
+  group: ''
+  members: []
+  country: China
+  regions: [Tibet]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: lhasai-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Discoactinoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Discoactinoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

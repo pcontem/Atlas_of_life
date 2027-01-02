@@ -1,0 +1,100 @@
+name: Cotteroceras
+rank: genus
+parent: proterocameroceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Ulrich and Foerste 1936
+type_species: Cotteroceras compressum
+type_species_note: The only valid species.
+summary: An early endocerid with a long, straight shell, from the Tremadocian to the Floian, found in the United
+  States, the United Kingdom and Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 471.3
+  early_interval: Tremadocian
+  late_interval: Floian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Cotteroceras compressum
+  authority: Ulrich and Foerste 1936
+  first_ma: 483.4
+  last_ma: 471.3
+  interval: Early Ordovician–Floian
+  reference: original description
+formations:
+- formation: Rochdale
+  group: Beekmantown
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Stairsian
+  occurrences: 2
+  ma: [481.7, 483.4]
+  id: rochdale-united-states
+- formation: Honeycut
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Early Ordovician
+  occurrences: 1
+  ma: [471.3, 486.85]
+  id: honeycut-united-states
+- formation: Shakopee
+  group: ''
+  members: []
+  country: United States
+  regions: [Minnesota]
+  interval: Cassinian
+  occurrences: 1
+  ma: [471.3, 483.4]
+  id: shakopee-united-states
+- formation: Sangomore
+  group: Durness
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Stairsian
+  occurrences: 1
+  ma: [481.7, 483.4]
+  id: sangomore-united-kingdom
+- formation: Kochakan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: kochakan-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cotteroceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cotteroceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cotteroceras”. English Wikipedia, revision 1388828887.
+  url: https://en.wikipedia.org/w/index.php?title=Cotteroceras&oldid=1388828887
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

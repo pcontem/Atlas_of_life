@@ -1,0 +1,77 @@
+name: Ruedemannoceras
+rank: genus
+parent: ruedemannoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Flower 1940
+type_species: Ruedemannoceras stonense
+type_species_note: The only valid species.
+summary: One of the oldest discosorids, a slightly curved shell from the Middle Ordovician.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 471.3
+  last_ma: 449.6
+  early_interval: Middle Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Ruedemannoceras stonense
+  authority: (Safford 1869)
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Badger Flat
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Middle Ordovician–Whiterockian
+  occurrences: 2
+  ma: [457.3, 471.3]
+  id: badger-flat-united-states
+- formation: Murfreesboro Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [Tennessee]
+  interval: Ashbyan
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: murfreesboro-limestone-united-states
+- formation: Elnes
+  group: ''
+  members: [Engervik]
+  country: Norway
+  regions: [Nes-Hamar]
+  interval: Aseri
+  occurrences: 1
+  ma: [461.4, 464.3]
+  id: elnes-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ruedemannoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ruedemannoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

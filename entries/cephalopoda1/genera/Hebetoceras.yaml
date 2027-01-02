@@ -1,0 +1,121 @@
+name: Hebetoceras
+rank: genus
+parent: hebetoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Flower 1941
+type_species: ''
+type_species_note: ''
+summary: An early, slender ascocerid nautiloid, from the Middle Ordovician to the Late Ordovician, found in the
+  United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 471.3
+  last_ma: 449.6
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Hebetoceras cylindriforme
+  authority: Flower 1941
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: ''
+- name: Hebetoceras mirandum
+  authority: Flower 1941
+  first_ma: 471.3
+  last_ma: 457.3
+  interval: Middle Ordovician-Late Ordovician
+  reference: ''
+formations:
+- formation: Valcour
+  group: Chazy
+  members: [Hero]
+  country: United States
+  regions: [New York]
+  interval: Chazyan–Ashbyan
+  occurrences: 2
+  ma: [449.6, 471.3]
+  id: valcour-united-states
+- formation: Platteville
+  group: ''
+  members: []
+  country: United States
+  regions: [Minnesota]
+  interval: Blackriveran–Rocklandian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: platteville-united-states
+- formation: Mifflin
+  group: ''
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa, Wisconsin']
+  interval: Blackriveran
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: mifflin-united-states
+- formation: Grand Detour
+  group: ''
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa, Wisconsin']
+  interval: Blackriveran
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: grand-detour-united-states
+- formation: Nachusa
+  group: ''
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa, Wisconsin']
+  interval: Blackriveran
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: nachusa-united-states
+- formation: Quimbys Mill
+  group: ''
+  members: []
+  country: United States
+  regions: ['Illinois, Iowa, Wisconsin']
+  interval: Blackriveran
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: quimbys-mill-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9f39b2f2-1e11-46f8-97be-5109e3c112c4/vector.svg
+  png: https://images.phylopic.org/images/9f39b2f2-1e11-46f8-97be-5109e3c112c4/raster/512x340.png
+  page: https://www.phylopic.org/images/9f39b2f2-1e11-46f8-97be-5109e3c112c4
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Glossoceras gracile
+  matched: Ascocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hebetoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hebetoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -5,16 +5,29 @@ group: Beekmantown
 country: United States
 regions: [New York, Vermont]
 location:
-  lat: 43.961
-  lng: -73.414
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 44.006
+  lng: -73.44
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 486.85
   last_ma: 471.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [open shallow subtidal, shallow subtidal indet., carbonate indet.]
-lithology: [dolomite, '"limestone"', '"shale"']
-pbdb_collections: ['42793', '64618', '280001', '280003', '280006', '280010']
+lithology: ['"limestone"', dolomite, '"shale"', packstone]
+pbdb_collections:
+- '42782'
+- '42793'
+- '42798'
+- '64618'
+- '88944'
+- '90082'
+- '90194'
+- '189274'
+- '189275'
+- '280001'
+- '280003'
+- '280006'
+- '280010'
 includes: []
 summary: ''
 paleoenvironment: ''

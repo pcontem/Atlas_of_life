@@ -3,23 +3,23 @@ name: Elnes
 rank: formation
 group: ''
 country: Norway
-regions: [Nes-Hamar, Sandsvær - Eiker]
+regions: [Nes-Hamar, Oslo Asker, Sandsvær - Eiker]
 location:
   lat: 60.0
   lng: 11.0
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 469.1
   last_ma: 458.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- offshore shelf
-- deep subtidal shelf
 - carbonate indet.
-- basinal (carbonate)
+- offshore shelf
 - marine indet.
-lithology: ['"shale"', sandstone, not reported, '"limestone"']
-pbdb_collections: ['2950', '2951', '3179', '3180', '163466', '194766']
+- deep subtidal shelf
+- basinal (carbonate)
+lithology: ['"shale"', '"limestone"', sandstone, not reported]
+pbdb_collections: ['2950', '2951', '3179', '3180', '56194', '163466', '163964', '163965', '194766']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,81 @@
+name: Hemibeloitoceras
+rank: genus
+parent: westonoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Balashov 1962
+type_species: ''
+type_species_note: ''
+summary: A discosorid with an arched shell, from the Sandbian, found in Estonia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 453.9
+  last_ma: 452.8
+  early_interval: Sandbian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Hemibeloitoceras arduum
+  authority: Kröger and Aubrechtova 2017
+  first_ma: 453.9
+  last_ma: 452.8
+  interval: Sandbian
+  reference: ''
+- name: Hemibeloitoceras ellipsoidale
+  authority: Balashov 1962
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Hemibeloitoceras molis
+  authority: Kröger and Aubrechtova 2017
+  first_ma: 453.9
+  last_ma: 452.8
+  interval: Sandbian
+  reference: ''
+formations:
+- formation: Vasalemma
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Harju, Vasalemma]
+  interval: Keila
+  occurrences: 7
+  ma: [452.8, 453.9]
+  id: vasalemma-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hemibeloitoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hemibeloitoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

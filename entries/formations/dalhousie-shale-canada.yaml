@@ -1,21 +1,22 @@
 id: dalhousie-shale-canada
 name: Dalhousie Shale
 rank: formation
-group: ''
+group: Dalhousie
 country: Canada
-regions: [New Brunswick]
+regions: [New Brunswick, Quebec]
 location:
-  lat: 48.064
-  lng: -66.362
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 48.067
+  lng: -66.356
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
-  last_ma: 413.02
+  last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore, marine indet.]
+environment: [marine indet., offshore]
 lithology: [not reported, '"shale"']
-pbdb_collections: ['593', '14199']
-includes: []
+pbdb_collections: ['593', '14199', '76331']
+includes:
+- PBDB collection “Dalhousie beds - Gaspe” has no formation but is a locality of the Dalhousie Shale.
 summary: ''
 paleoenvironment: ''
 sources:

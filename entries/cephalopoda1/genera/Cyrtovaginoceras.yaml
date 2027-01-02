@@ -1,0 +1,73 @@
+name: Cyrtovaginoceras
+rank: genus
+parent: cyrtendoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Kobayashi 1934
+type_species: ''
+type_species_note: ''
+summary: A curved-shelled endocerid cephalopod, from the Early Ordovician to the Late Ordovician, found in China
+  and the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 457.3
+  early_interval: Early Ordovician-Middle Ordovician
+  late_interval: Middle Ordovician-Late Ordovician
+  pbdb_occurrences: 6
+  note: ''
+species: []
+formations:
+- formation: Honghuayuan
+  group: ''
+  members: []
+  country: China
+  regions: [AnHui, Guizhou, JiangSu, Sichuan]
+  interval: Arenig
+  occurrences: 4
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
+- formation: Meitan
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: meitan-china
+- formation: Crown Point
+  group: Chazy
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Chazyan
+  occurrences: 1
+  ma: [457.3, 471.3]
+  id: crown-point-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cyrtovaginoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyrtovaginoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

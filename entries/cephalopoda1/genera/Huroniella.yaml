@@ -1,0 +1,85 @@
+name: Huroniella
+rank: genus
+parent: huroniidae
+incertae_sedis: false
+placement_note: ''
+authority: Foerste 1924
+type_species: ''
+type_species_note: ''
+summary: A large actinocerid known mostly from its siphuncle, from the Llandovery to the Wenlock, found in Canada,
+  Russia and the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 443.1
+  last_ma: 426.7
+  early_interval: Llandovery
+  late_interval: Wenlock
+  pbdb_occurrences: 12
+  note: ''
+species: []
+formations:
+- formation: Jupiter
+  group: Anticosti
+  members: [Cybele, East Point, Ferrum, Pavillon, Richardson]
+  country: Canada
+  regions: [Quebec, Québec]
+  interval: Aeronian–Telychian
+  occurrences: 8
+  ma: [432.9, 440.5]
+  id: jupiter-canada
+- formation: Khandyg
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutiya]
+  interval: Llandovery
+  occurrences: 2
+  ma: [432.9, 443.1]
+  id: khandyg-russia
+- formation: Moyerokan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Rhuddanian–Aeronian
+  occurrences: 1
+  ma: [438.6, 443.1]
+  id: moyerokan-russia
+- formation: Hidden Valley Dolomite
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Wenlock
+  occurrences: 1
+  ma: [426.7, 432.9]
+  id: hidden-valley-dolomite-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Huroniella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Huroniella
+- kind: encyclopedia
+  text: Wikipedia contributors. “Huroniella”. English Wikipedia, revision 1388698077.
+  url: https://en.wikipedia.org/w/index.php?title=Huroniella&oldid=1388698077
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

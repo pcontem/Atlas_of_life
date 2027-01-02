@@ -3,18 +3,19 @@ name: Xia Majiagou
 rank: formation
 group: ''
 country: China
-regions: [HeBei, HeNan]
+regions: [HeBei, HeNan, JiLin, LiaoNing, ShanXi]
 location:
   lat: 39.0
   lng: 118.0
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 477.1
   last_ma: 458.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., peritidal, marine indet.]
-lithology: [dolomite, '"limestone"']
-pbdb_collections: ['7956', '7960', '7961', '7962', '7971', '7974', '20770']
+environment: [shallow subtidal indet., marine indet., peritidal, deep subtidal shelf]
+lithology: [dolomite, '"limestone"', lime mudstone]
+pbdb_collections: ['7956', '7960', '7961', '7962', '7966', '7967', '7971', '7974', '7979', '7984', '7992', '8006',
+  '20757', '20770', '21147', '21148']
 includes: []
 summary: ''
 paleoenvironment: ''

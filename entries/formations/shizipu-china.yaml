@@ -3,22 +3,23 @@ name: Shizipu
 rank: formation
 group: ''
 country: China
-regions: [Guizhou]
+regions: [Guizhou, Sichuan]
 location:
-  lat: 27.5
+  lat: 27.0
   lng: 107.0
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 468.0
   last_ma: 458.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
+- offshore shelf
 - transition zone/lower shoreface
 - marine indet.
 - deep subtidal shelf
-- offshore shelf
-lithology: ['"limestone"', '"shale"', sandstone]
-pbdb_collections: ['5141', '5142', '7341', '7359', '7384', '7638']
+- sand shoal
+lithology: ['"limestone"', '"shale"', sandstone, grainstone]
+pbdb_collections: ['5141', '5142', '7339', '7340', '7341', '7359', '7384', '7638', '7658']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,115 @@
+name: Orthonybyoceras
+rank: genus
+parent: ormoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Shimizu and Obata 1935
+type_species: ''
+type_species_note: ''
+summary: An actinocerid with round siphuncle beads, from the Darriwilian to the Katian, found in Estonia, the United
+  States and Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 469.4
+  last_ma: 445.5
+  early_interval: Darriwilian
+  late_interval: Katian
+  pbdb_occurrences: 21
+  note: ''
+species:
+- name: Orthonybyoceras covingtonense
+  authority: (Foerste and Teichert 1930)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Orthonybyoceras dyeri
+  authority: (Miller 1875)
+  first_ma: 453.9
+  last_ma: 445.5
+  interval: Sandbian–Katian
+  reference: ''
+- name: Orthonybyoceras isakari
+  authority: Kröger and Aubrechtova 2017
+  first_ma: 453.9
+  last_ma: 452.8
+  interval: Sandbian
+  reference: ''
+- name: Orthonybyoceras moisense
+  authority: Kröger and Aubrechtova 2017
+  first_ma: 453.9
+  last_ma: 452.8
+  interval: Sandbian
+  reference: ''
+formations:
+- formation: Vasalemma
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Harju, Vasalemma]
+  interval: Keila
+  occurrences: 17
+  ma: [452.8, 453.9]
+  id: vasalemma-estonia
+- formation: Grant Lake
+  group: ''
+  members: [Mount Auburn]
+  country: United States
+  regions: [Ohio]
+  interval: Maysvillian
+  occurrences: 1
+  ma: [449.6, 450.2]
+  id: grant-lake-united-states
+- formation: Clays Ferry
+  group: ''
+  members: []
+  country: United States
+  regions: [Kentucky]
+  interval: Chatfieldian
+  occurrences: 1
+  ma: [451.0, 453.8]
+  id: clays-ferry-united-states
+- formation: Bull Fork
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: bull-fork-united-states
+- formation: Cashions Creek
+  group: ''
+  members: []
+  country: Australia
+  regions: [Tasmania]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: cashions-creek-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Orthonybyoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Orthonybyoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

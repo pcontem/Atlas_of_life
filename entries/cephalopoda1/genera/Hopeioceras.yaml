@@ -1,0 +1,110 @@
+name: Hopeioceras
+rank: genus
+parent: actinocerida
+incertae_sedis: true
+placement_note: PBDB places it in the order Actinocerida without a family.
+authority: Shimuzu and Obata 1936
+type_species: ''
+type_species_note: ''
+summary: An actinocerid, a straight-shelled cephalopod with a beaded siphuncle, from the Tremadocian to the Darriwilian,
+  found in China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 486.4
+  last_ma: 458.2
+  early_interval: Tremadocian
+  late_interval: Darriwilian
+  pbdb_occurrences: 19
+  note: ''
+species: []
+formations:
+- formation: Honghuayuan
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou, Hubei, Sichuan]
+  interval: Arenig
+  occurrences: 7
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
+- formation: Lianjiashan
+  group: ''
+  members: []
+  country: China
+  regions: [HeBei]
+  interval: Arenig
+  occurrences: 5
+  ma: [468.0, 477.1]
+  id: lianjiashan-china
+- formation: Fengxiang
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Hubei]
+  interval: Tremadoc
+  occurrences: 2
+  ma: [477.1, 486.4]
+  id: fengxiang-china
+- formation: Xia Majiagou
+  group: ''
+  members: []
+  country: China
+  regions: [HeBei]
+  interval: Arenig
+  occurrences: 2
+  ma: [468.0, 477.1]
+  id: xia-majiagou-china
+- formation: Meitan
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: meitan-china
+- formation: Shan Majiagou
+  group: ''
+  members: ['2']
+  country: China
+  regions: [HeBei]
+  interval: Late Llanvirn
+  occurrences: 1
+  ma: [458.2, 461.1]
+  id: shan-majiagou-china
+- formation: Hunghuayuan
+  group: ''
+  members: [Upper]
+  country: China
+  regions: []
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: hunghuayuan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: C. Teichert, B. Kummel, W.C. Sweet, H.B. Stenzel, W.M. Furnish, B.F. Glenister, H.K. Erben, R.C. Moore,
+    and D.E. Nodine Zeller. 1964. Cephalopoda - general features - Endoceratoidea - Actinoceratoidea - Nautiloidea
+    - Bactritoidea. Treatise on Invertebrate Paleontology K(3):1-519
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hopeioceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hopeioceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

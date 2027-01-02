@@ -1,0 +1,80 @@
+name: Hecatoceras
+rank: genus
+parent: westonoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Teichert and Glenister 1952
+type_species: Hecatoceras longinquum
+type_species_note: The only valid species.
+summary: A discosorid with an arched shell, from the Late Ordovician, found in Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 458.2
+  last_ma: 449
+  early_interval: Late Ordovician
+  late_interval: Katian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Hecatoceras longinquum
+  authority: Teichert and Glenister 1952
+  first_ma: 457.3
+  last_ma: 449
+  interval: Late Ordovician–Katian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Gordon
+  members: []
+  country: Australia
+  regions: [Tasmania]
+  interval: Blackriveran–Eastonian
+  occurrences: 3
+  ma: [449.0, 457.3]
+  id: gordon-group-australia
+- formation: Benjamin Limestone
+  group: ''
+  members: [Lords Siltstone]
+  country: Australia
+  regions: [Tasmania]
+  interval: Gisbornian–Eastonian
+  occurrences: 1
+  ma: [449.0, 458.2]
+  id: benjamin-limestone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: original
+  text: C. Teichert and B. F. Glenister. 1952. Fossil Nautiloid Faunas from Australia. Journal of Paleontology 26(5):730-752
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hecatoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hecatoceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hecatoceras”. English Wikipedia, revision 1388828232.
+  url: https://en.wikipedia.org/w/index.php?title=Hecatoceras&oldid=1388828232
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

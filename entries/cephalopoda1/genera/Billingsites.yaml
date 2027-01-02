@@ -1,0 +1,164 @@
+name: Billingsites
+rank: genus
+parent: ascoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Hyatt 1864
+type_species: ''
+type_species_note: ''
+summary: A flask-shaped ascocerid of the Late Ordovician of Canada, the United States and the British Isles.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 457.3
+  last_ma: 443.1
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Billingsites anticostiensis
+  authority: (Billings 1866)
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: ''
+- name: Billingsites canadensis
+  authority: (Billings 1857)
+  first_ma: 449.6
+  last_ma: 443.1
+  interval: Katian–Late Ordovician
+  reference: ''
+- name: Billingsites manitoulinense
+  authority: Foerste 1924
+  first_ma: 449.6
+  last_ma: 445.5
+  interval: Katian
+  reference: ''
+formations:
+- formation: Caution Creek
+  group: Churchill River
+  members: ['1', Upper]
+  country: Canada
+  regions: [Manitoba]
+  interval: Richmondian–Gamachian
+  occurrences: 4
+  ma: [443.1, 449.6]
+  id: caution-creek-canada
+- formation: Portage Chute
+  group: Bad Cache Rapids
+  members: ['2']
+  country: Canada
+  regions: [Manitoba]
+  interval: Edenian–Richmondian
+  occurrences: 3
+  ma: [445.5, 451.0]
+  id: portage-chute-canada
+- formation: Vaureal
+  group: ''
+  members: [Easton]
+  country: Canada
+  regions: [Quebec]
+  interval: Richmondian
+  occurrences: 2
+  ma: [445.5, 449.6]
+  id: vaureal-canada
+- formation: Catheys
+  group: ''
+  members: []
+  country: United States
+  regions: [Tennessee]
+  interval: Shermanian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: catheys-united-states
+- formation: Stonington
+  group: ''
+  members: [Ogontz]
+  country: United States
+  regions: [Michigan]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: stonington-united-states
+- formation: Amadjuak
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Edenian
+  occurrences: 1
+  ma: [450.2, 451.0]
+  id: amadjuak-canada
+- formation: Akpatok
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: akpatok-canada
+- formation: Bad Cache Rapids
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Wildernessian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: bad-cache-rapids-canada
+- formation: Killey Bridge
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Northern Ireland]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: killey-bridge-united-kingdom
+- formation: Georgian Bay
+  group: ''
+  members: [Meaford]
+  country: Canada
+  regions: [Ontario]
+  interval: Richmondian
+  occurrences: 1
+  ma: [445.5, 449.6]
+  id: georgian-bay-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9f39b2f2-1e11-46f8-97be-5109e3c112c4/vector.svg
+  png: https://images.phylopic.org/images/9f39b2f2-1e11-46f8-97be-5109e3c112c4/raster/512x340.png
+  page: https://www.phylopic.org/images/9f39b2f2-1e11-46f8-97be-5109e3c112c4
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Glossoceras gracile
+  matched: Ascocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: Walter C. Sweet 1959. Muscle-attachment impressions in some Paleozoic nautiloid cephalopods. Journal of
+    Paleontology.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Billingsites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Billingsites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

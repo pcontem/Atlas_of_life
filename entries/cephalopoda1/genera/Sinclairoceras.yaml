@@ -1,0 +1,69 @@
+name: Sinclairoceras
+rank: genus
+parent: westonoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Flower 1952
+type_species: Sinclairoceras haha
+type_species_note: The only valid species.
+summary: A discosorid with an arched shell, from the Late Ordovician, found in Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 457.3
+  last_ma: 449.6
+  early_interval: Late Ordovician
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Sinclairoceras haha
+  authority: Flower 1952
+  first_ma: 457.3
+  last_ma: 449.6
+  interval: Late Ordovician
+  reference: original description
+formations:
+- formation: Simard
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Kirkfieldian–Shermanian
+  occurrences: 1
+  ma: [449.6, 457.3]
+  id: simard-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: original
+  text: R. H. Flower. 1952. New Ordovician Cephalopods from Eastern North America. Journal of Paleontology 26(1):24-59
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sinclairoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sinclairoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - Wikipedia has no article on this genus that the harvest could find (“Sinclairoceras” is about something else).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

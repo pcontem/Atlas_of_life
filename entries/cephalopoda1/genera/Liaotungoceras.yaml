@@ -1,0 +1,69 @@
+name: Liaotungoceras
+rank: genus
+parent: piloceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Shimizu and Obata 1936
+type_species: Liaotungoceras manchuriense
+type_species_note: The only valid species.
+summary: A short, fat-shelled piloceratid cephalopod, from the Floian, found in China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 471.3
+  early_interval: Floian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Liaotungoceras manchuriense
+  authority: (Endo 1932)
+  first_ma: 477.1
+  last_ma: 471.3
+  interval: Floian
+  reference: original description
+formations:
+- formation: Santao
+  group: ''
+  members: []
+  country: China
+  regions: [Liaoning, Manchuria]
+  interval: Floian
+  occurrences: 3
+  ma: [471.3, 477.1]
+  id: santao-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/vector.svg
+  png: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/raster/512x280.png
+  page: https://www.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d
+  attribution: Antonov
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cassinoceras
+  matched: Piloceratidae
+  genus_level: false
+sources:
+- kind: literature
+  text: S. C. Hook and R. H. Flower. 1977. Late Canadian (Zones J, K) cephalopod faunas from Southwestern United
+    States. New Mexico Bureau of Mines and Mineral Resources 32:1-56
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Liaotungoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Liaotungoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,72 @@
+name: Penhsioceras
+rank: genus
+parent: piloceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Endo 1932
+type_species: ''
+type_species_note: ''
+summary: A short, fat-shelled piloceratid cephalopod, from the Floian to the Middle Ordovician, found in China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 468
+  early_interval: Floian
+  late_interval: Early Ordovician-Middle Ordovician
+  pbdb_occurrences: 2
+  note: ''
+species: []
+formations:
+- formation: Lianjiashan
+  group: ''
+  members: []
+  country: China
+  regions: [HeBei]
+  interval: Arenig
+  occurrences: 1
+  ma: [468.0, 477.1]
+  id: lianjiashan-china
+- formation: Santao
+  group: ''
+  members: []
+  country: China
+  regions: [Liaoning]
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: santao-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/vector.svg
+  png: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/raster/512x280.png
+  page: https://www.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d
+  attribution: Antonov
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cassinoceras
+  matched: Piloceratidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Penhsioceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Penhsioceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

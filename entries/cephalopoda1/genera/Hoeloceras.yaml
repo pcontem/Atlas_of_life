@@ -1,0 +1,101 @@
+name: Hoeloceras
+rank: genus
+parent: gonioceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Sweet 1958
+type_species: ''
+type_species_note: ''
+summary: A flat-shelled actinocerid cephalopod, from the Darriwilian to the Late Ordovician, found in Norway, Sweden
+  and Estonia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 464.3
+  last_ma: 451.8
+  early_interval: Darriwilian
+  late_interval: Late Ordovician
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Hoeloceras askeri
+  authority: Sweet 1958
+  first_ma: 453.9
+  last_ma: 451.8
+  interval: Late Ordovician
+  reference: ''
+- name: Hoeloceras helgoeyense
+  authority: Sweet 1958
+  first_ma: 464.3
+  last_ma: 461.4
+  interval: Darriwilian
+  reference: ''
+- name: Hoeloceras muroni
+  authority: Kröger and Aubrechtova 2017
+  first_ma: 453.9
+  last_ma: 451.8
+  interval: Sandbian–Late Ordovician
+  reference: ''
+formations:
+- formation: Frognerkilen
+  group: ''
+  members: []
+  country: Norway
+  regions: [Oslo Asker]
+  interval: Soudleyan–Oandu
+  occurrences: 2
+  ma: [451.8, 458.2]
+  id: frognerkilen-norway
+- formation: Kullsberg
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Dalarne]
+  interval: Keila–Oandu
+  occurrences: 2
+  ma: [451.8, 453.9]
+  id: kullsberg-sweden
+- formation: Elnes
+  group: ''
+  members: [Engervik]
+  country: Norway
+  regions: [Nes-Hamar]
+  interval: Aseri
+  occurrences: 1
+  ma: [461.4, 464.3]
+  id: elnes-norway
+- formation: Vasalemma
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Vasalemma]
+  interval: Keila
+  occurrences: 1
+  ma: [452.8, 453.9]
+  id: vasalemma-estonia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: W. C. Sweet. 1958. The middle ordovician of the Oslo region, Norway 10. Nautiloid Cephalopods. Norsk Geologisk
+    Tidsskrift 38:1-178
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hoeloceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hoeloceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - Wikipedia has no article on this genus that the harvest could find (“Hoeloceras” is about something else).
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

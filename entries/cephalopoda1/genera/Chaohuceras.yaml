@@ -1,0 +1,82 @@
+name: Chaohuceras
+rank: genus
+parent: bisonocerida
+incertae_sedis: false
+placement_note: ''
+authority: Qi 1980
+type_species: ''
+type_species_note: ''
+summary: A bisonocerid, a cephalopod with a wide siphuncle, from the Floian to the Late Ordovician, found in China,
+  Malaysia and Thailand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 477.1
+  last_ma: 457.3
+  early_interval: Floian
+  late_interval: Middle Ordovician-Late Ordovician
+  pbdb_occurrences: 4
+  note: ''
+species: []
+formations:
+- formation: Honghuayuan
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Arenig
+  occurrences: 2
+  ma: [468.0, 477.1]
+  id: honghuayuan-china
+- formation: Lower Setul
+  group: ''
+  members: [I]
+  country: Malaysia
+  regions: []
+  interval: Floian
+  occurrences: 1
+  ma: [471.3, 477.1]
+  id: lower-setul-malaysia
+- formation: Thung Song
+  group: ''
+  members: []
+  country: Thailand
+  regions: [Satun]
+  interval: Whiterockian
+  occurrences: 1
+  ma: [457.3, 471.3]
+  id: thung-song-thailand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/vector.svg
+  png: https://images.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d/raster/512x280.png
+  page: https://www.phylopic.org/images/8f7c46e0-ed5e-455f-b5ae-68168151d01d
+  attribution: Antonov
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cassinoceras
+  matched: Bisonocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chaohuceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chaohuceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

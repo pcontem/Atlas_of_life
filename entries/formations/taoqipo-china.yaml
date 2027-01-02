@@ -7,15 +7,17 @@ regions: [Shaanxi]
 location:
   lat: 35.0
   lng: 109.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 458.2
-  last_ma: 454.0
+  last_ma: 445.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal shelf]
+environment: [deep subtidal shelf, shallow subtidal indet.]
 lithology: ['"limestone"']
-pbdb_collections: ['8540']
-includes: []
+pbdb_collections: ['8537', '8539', '8540']
+includes:
+- PBDB collection “Upper section, TaoQiPo Group, TaoQiPo, Yao Co., Shaan'Xi Prov., China” has no formation but is
+  a locality of the Taoqipo.
 summary: ''
 paleoenvironment: ''
 sources:

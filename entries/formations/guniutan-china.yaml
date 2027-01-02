@@ -3,22 +3,23 @@ name: Guniutan
 rank: formation
 group: ''
 country: China
-regions: [Guizhou, Hubei, Hunan, JiangSu]
+regions: [AnHui, Guizhou, Hubei, Hunan, Hunan and Hubei, JiangSu, Sichuan]
 location:
-  lat: 29.0
-  lng: 110.0
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lat: 30.0
+  lng: 111.0
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 469.4
   last_ma: 458.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
+- deep subtidal shelf
 - carbonate indet.
 - shallow subtidal indet.
-- deep subtidal shelf
 - offshore shelf
-lithology: ['"limestone"', '"carbonate"', grainstone]
-pbdb_collections: ['4712', '4713', '7690', '7932', '7939', '222776', '222777', '222778', '222779']
+lithology: ['"limestone"', '"carbonate"', grainstone, lime mudstone]
+pbdb_collections: ['4712', '4713', '7647', '7690', '7716', '7726', '7852', '7853', '7932', '7938', '7939', '222776',
+  '222777', '222778', '222779']
 includes: []
 summary: ''
 paleoenvironment: ''

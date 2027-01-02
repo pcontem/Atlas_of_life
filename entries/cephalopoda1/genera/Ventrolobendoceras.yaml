@@ -1,0 +1,79 @@
+name: Ventrolobendoceras
+rank: genus
+parent: endoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Balashov 1968
+type_species: Ventrolobendoceras grandiense
+type_species_note: The only valid species.
+summary: A large, straight-shelled endocerid cephalopod, from the Darriwilian to the Sandbian, found in Russia and
+  Estonia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 461.4
+  last_ma: 456.8
+  early_interval: Darriwilian
+  late_interval: Sandbian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Ventrolobendoceras grandiense
+  authority: Balashov 1968
+  first_ma: 461.4
+  last_ma: 456.8
+  interval: Darriwilian–Sandbian
+  reference: original description
+formations:
+- formation: Porogi
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Lasnamagi
+  occurrences: 1
+  ma: [459.7, 461.4]
+  id: porogi-russia
+- formation: Väo
+  group: ''
+  members: []
+  country: Estonia
+  regions: []
+  interval: Lasnamagi
+  occurrences: 1
+  ma: [459.7, 461.4]
+  id: vao-estonia
+- formation: Itfer
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Kukruse
+  occurrences: 1
+  ma: [456.8, 458.0]
+  id: itfer-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ventrolobendoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ventrolobendoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

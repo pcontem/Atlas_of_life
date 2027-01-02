@@ -1,0 +1,141 @@
+name: Kiaeroceras
+rank: genus
+parent: cyrtogomphoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Strand 1934
+type_species: ''
+type_species_note: ''
+summary: A discosorid with a stout, curved shell, from the Katian, found in Estonia, Norway, China and Sweden.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 452.8
+  last_ma: 445.2
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Kiaeroceras frognoyense
+  authority: Strand 1934
+  first_ma: 449.9
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+- name: Kiaeroceras heroyense
+  authority: Strand 1934
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+- name: Kiaeroceras kaebliki
+  authority: Kröger 2025
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Kiaeroceras ormsoense
+  authority: Kröger 2025
+  first_ma: 449.9
+  last_ma: 449.5
+  interval: Katian
+  reference: ''
+- name: Kiaeroceras urgense
+  authority: Kröger 2025
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Kõrgessaare
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Lääne]
+  interval: Vormsi
+  occurrences: 2
+  ma: [449.5, 449.9]
+  id: korgessaare-estonia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Cautleyan–Rawtheyan
+  occurrences: 1
+  ma: [445.2, 449.2]
+  id: taoqipo-china
+- formation: Boda Limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Dalarna]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: boda-limestone-sweden
+- formation: Sørbakken
+  group: ''
+  members: []
+  country: Norway
+  regions: [Ringerike]
+  interval: Pusgillian–Rawtheyan
+  occurrences: 1
+  ma: [445.2, 449.5]
+  id: srbakken-norway
+- formation: Lyckholm
+  group: ''
+  members: []
+  country: Estonia
+  regions: [Lääne]
+  interval: Vormsi–Pirgu
+  occurrences: 1
+  ma: [445.2, 449.9]
+  id: lyckholm-estonia
+- formation: Herøya
+  group: ''
+  members: []
+  country: Norway
+  regions: [Langesund-Skien]
+  interval: Pusgillian–Rawtheyan
+  occurrences: 1
+  ma: [445.2, 449.5]
+  id: herya-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/vector.svg
+  png: https://images.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62/raster/736x1024.png
+  page: https://www.phylopic.org/images/cfaf09ae-10cb-4262-b86a-911046476c62
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Discosorida
+  matched: Discosorida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kiaeroceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kiaeroceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kiaeroceras”. English Wikipedia, revision 1350325467.
+  url: https://en.wikipedia.org/w/index.php?title=Kiaeroceras&oldid=1350325467
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
