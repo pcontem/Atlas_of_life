@@ -8,9 +8,7 @@ type_species: Bohemiatupus elegans
 type_species_note: The only valid species.
 summary: A griffinfly with a wingspan of about half a metre, known from two wings in volcanic ash of Bohemia.
 size:
-  wingspan_m:
-  - 0.52
-  - 0.52
+  wingspan_m: [0.52, 0.52]
   note: Estimated from a forewing of about 26 cm (English Wikipedia, revision cited).
 spotlight:
   oddity: 1
@@ -35,15 +33,13 @@ species:
 formations:
 - formation: Kladno
   group: ''
-  members:
-  - Radnice
+  members: [Radnice]
   country: Czech Republic
   regions: []
   interval: Moscovian
   occurrences: 1
-  ma:
-  - 307.0
-  - 315.2
+  ma: [307.0, 315.2]
+  id: kladno-czech-republic
 fossil_material:
   holotype: M00485, a forewing and a hindwing (B. elegans) — Ovčín mine, Kladno Formation, Czech Republic.
   material: ''

@@ -47,24 +47,20 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Perm
+  regions: [Perm]
   interval: Kungurian
   occurrences: 2
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: solikamsk-russia
 - formation: Salagou
   group: ''
-  members:
-  - Merifons
+  members: [Merifons]
   country: France
   regions: []
   interval: Kungurian
   occurrences: 1
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: salagou-france
 - formation: Cians
   group: ''
   members: []
@@ -72,9 +68,8 @@ formations:
   regions: []
   interval: Roadian
   occurrences: 1
-  ma:
-  - 266.9
-  - 274.4
+  ma: [266.9, 274.4]
+  id: cians-france
 fossil_material:
   holotype: ''
   material: ''

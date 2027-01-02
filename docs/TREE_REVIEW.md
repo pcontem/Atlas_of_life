@@ -1828,3 +1828,11 @@ Sources: Skelton 2013 (classification for the revised Treatise), Mitchell 2013 (
 - **Requienioidea** (fixed by the left valve) beside the suborder **Radiolitidina** (Hippuritidina in some lists) with two superfamilies, Radiolitoidea and Caprinoidea. The suborder Requieniidina would hold one superfamily and gets no clade (M6).
 - ***Caprotina*** stands in Caprotinidae, the family that carries its name (T2), not in Caprinulidae as in PBDB.
 - Genera without a family in PBDB (*Cryptaulia*, *Palus*, *Pseudopironaea*...) stand in Hippuritida, *incertae sedis*.
+
+## 2027-01-02 — Griffinflies and beaked insects
+Sources: the Wikipedia revisions cited in the clade entries, Carpenter 1992 (Treatise), Sroka and others 2015, PBDB.
+- **Meganisoptera** moves from Insecta into **Odonatoptera**, a new clade that will also hold the true dragonflies; *Geropteron* (order Geroptera, one genus) stands directly in it. Some studies see the griffinflies as a grade; they are kept as a clade because most works use them, with a note.
+- **Palaeodictyopterida** hangs from Insecta. Palaeoptera gets no clade: it is probably not a natural group.
+- **Palaeodictyoptera** gets no clade: it is the ancestral series of the other beaked orders. Its families hang from Palaeodictyopterida; genera without a family stand there, *incertae sedis*.
+- **Megasecoptera**, **Diaphanopterodea** and **Permothemistida** hang from Palaeodictyopterida, each on its own; Megasecopteromorpha (Béthoux 2020, in PBDB) is not used yet.
+- Families with one or two genera have no clade; **Permoneuridae** (without an order in PBDB) stands in Palaeodictyopterida, *incertae sedis*, after GBIF.

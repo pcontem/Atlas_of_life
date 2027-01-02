@@ -35,13 +35,11 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Saarland
+  regions: [Saarland]
   interval: Westphalian C
   occurrences: 1
-  ma:
-  - 309.8
-  - 314.6
+  ma: [309.8, 314.6]
+  id: saarbrucken-germany
 - formation: Geisheck
   group: ''
   members: []
@@ -49,9 +47,8 @@ formations:
   regions: []
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: geisheck-germany
 fossil_material:
   holotype: ''
   material: ''

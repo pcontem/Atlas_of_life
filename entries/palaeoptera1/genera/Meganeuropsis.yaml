@@ -8,9 +8,7 @@ type_species: Meganeuropsis permiana
 type_species_note: 'The first species named with the genus (Carpenter 1939): deduced, to be checked.'
 summary: The largest insect known, a griffinfly of Kansas and Oklahoma with a wingspan of up to 71 centimetres.
 size:
-  wingspan_m:
-  - 0.71
-  - 0.71
+  wingspan_m: [0.71, 0.71]
   note: Up to 71 cm according to English Wikipedia (Meganisoptera, revision 1375607609); estimated from incomplete
     wings.
 spotlight:
@@ -42,17 +40,13 @@ species:
 formations:
 - formation: Wellington
   group: ''
-  members:
-  - Midco
+  members: [Midco]
   country: United States
-  regions:
-  - Kansas
-  - Oklahoma
+  regions: [Kansas, Oklahoma]
   interval: Artinskian
   occurrences: 4
-  ma:
-  - 283.3
-  - 290.1
+  ma: [283.3, 290.1]
+  id: wellington-united-states
 fossil_material:
   holotype: ''
   material: ''

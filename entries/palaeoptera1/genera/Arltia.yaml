@@ -59,24 +59,20 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Saarland
+  regions: [Saarland]
   interval: Westphalian C
   occurrences: 2
-  ma:
-  - 309.8
-  - 314.6
+  ma: [309.8, 314.6]
+  id: lower-saarbrucker-layer-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Saarbrücken
+  regions: [Saarbrücken]
   interval: Westphalian
   occurrences: 2
-  ma:
-  - 307.4
-  - 318.7
+  ma: [307.4, 318.7]
+  id: unnamed-friedrichstal-railway-cut-germany
 - formation: Geisheck
   group: ''
   members: []
@@ -84,9 +80,8 @@ formations:
   regions: []
   interval: Westphalian D
   occurrences: 2
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: geisheck-germany
 - formation: Corona
   group: ''
   members: []
@@ -94,9 +89,8 @@ formations:
   regions: []
   interval: Gzhelian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: corona-austria
 fossil_material:
   holotype: ''
   material: ''

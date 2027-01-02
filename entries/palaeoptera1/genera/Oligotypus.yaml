@@ -46,51 +46,40 @@ species:
 formations:
 - formation: Wellington
   group: ''
-  members:
-  - Midco
+  members: [Midco]
   country: United States
-  regions:
-  - Kansas
-  - Oklahoma
+  regions: [Kansas, Oklahoma]
   interval: Artinskian
   occurrences: 5
-  ma:
-  - 283.3
-  - 290.1
+  ma: [283.3, 290.1]
+  id: wellington-united-states
 - formation: Carbondale
   group: Kewanee
-  members:
-  - Francis Creek Shale
+  members: [Francis Creek Shale]
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
 - formation: Yanghugou
   group: ''
   members: []
   country: China
-  regions:
-  - Ningxia
+  regions: [Ningxia]
   interval: Westphalian B–Westphalian C
   occurrences: 1
-  ma:
-  - 309.8
-  - 316.9
+  ma: [309.8, 316.9]
+  id: yanghugou-china
 - formation: Pottsville
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Westphalian A
   occurrences: 1
-  ma:
-  - 316.9
-  - 318.7
+  ma: [316.9, 318.7]
+  id: pottsville-united-states
 fossil_material:
   holotype: ''
   material: ''

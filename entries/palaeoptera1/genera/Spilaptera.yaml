@@ -68,9 +68,8 @@ formations:
   regions: []
   interval: Gzhelian
   occurrences: 3
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: commentry-shales-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -78,43 +77,35 @@ formations:
   regions: []
   interval: Westphalian C–Westphalian D
   occurrences: 2
-  ma:
-  - 307.4
-  - 314.6
+  ma: [307.4, 314.6]
+  id: unnamed-lens-mines-unknown-pit-france
 - formation: Carbondale
   group: Kewanee
-  members:
-  - Francis Creek Shale
+  members: [Francis Creek Shale]
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
 - formation: Isaeva
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Voroshilovgrad
+  regions: [Voroshilovgrad]
   interval: Kasimovian
   occurrences: 1
-  ma:
-  - 303.7
-  - 307.0
+  ma: [303.7, 307.0]
+  id: isaeva-ukraine
 - formation: Flöz Dreibänke
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony
+  regions: [Lower Saxony]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: floz-dreibanke-germany
 fossil_material:
   holotype: ''
   material: ''

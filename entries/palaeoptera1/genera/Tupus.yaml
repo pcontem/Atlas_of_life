@@ -57,62 +57,49 @@ species:
 formations:
 - formation: Wellington
   group: Cimarron
-  members:
-  - Midco
+  members: [Midco]
   country: United States
-  regions:
-  - Kansas
-  - Oklahoma
+  regions: [Kansas, Oklahoma]
   interval: Artinskian
   occurrences: 8
-  ma:
-  - 283.3
-  - 290.1
+  ma: [283.3, 290.1]
+  id: wellington-united-states
 - formation: Hermit Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Arizona
+  regions: [Arizona]
   interval: Artinskian–Kungurian
   occurrences: 2
-  ma:
-  - 274.4
-  - 290.1
+  ma: [274.4, 290.1]
+  id: hermit-shale-united-states
 - formation: Salagou
   group: ''
-  members:
-  - Merifrons
+  members: [Merifrons]
   country: France
-  regions:
-  - Languedoc
+  regions: [Languedoc]
   interval: Kungurian
   occurrences: 1
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: salagou-france
 - formation: Yanghugou
   group: ''
   members: []
   country: China
-  regions:
-  - Ningxia
+  regions: [Ningxia]
   interval: Westphalian B–Westphalian C
   occurrences: 1
-  ma:
-  - 309.8
-  - 316.9
+  ma: [309.8, 316.9]
+  id: yanghugou-china
 - formation: Tupo
   group: ''
   members: []
   country: China
-  regions:
-  - Ningxia
+  regions: [Ningxia]
   interval: Bashkirian
   occurrences: 1
-  ma:
-  - 315.2
-  - 323.4
+  ma: [315.2, 323.4]
+  id: tupo-china
 fossil_material:
   holotype: ''
   material: ''

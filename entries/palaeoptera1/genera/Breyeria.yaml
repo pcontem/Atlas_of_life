@@ -114,13 +114,11 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony
+  regions: [Lower Saxony]
   interval: Westphalian C–Westphalian D
   occurrences: 4
-  ma:
-  - 307.4
-  - 314.6
+  ma: [307.4, 314.6]
+  id: floz-zweibanke-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -128,9 +126,11 @@ formations:
   regions: []
   interval: Westphalian A–Westphalian B
   occurrences: 3
-  ma:
-  - 314.6
-  - 318.7
+  ma: [314.6, 318.7]
+  id:
+  - unnamed-emma-mine-shale-below-vein-d-netherlands
+  - unnamed-julia-mine-roof-of-vein-a-netherlands
+  - unnamed-mauritz-mine-netherlands
 - formation: Kata
   group: ''
   members: []
@@ -138,9 +138,8 @@ formations:
   regions: []
   interval: Kasimovian–Gzhelian
   occurrences: 3
-  ma:
-  - 298.9
-  - 307.0
+  ma: [298.9, 307.0]
+  id: kata-russia
 - formation: Commentry Shales
   group: ''
   members: []
@@ -148,32 +147,26 @@ formations:
   regions: []
   interval: Gzhelian
   occurrences: 2
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: commentry-shales-france
 - formation: Redoak Mountain
   group: ''
-  members:
-  - Pewee Coal
+  members: [Pewee Coal]
   country: United States
-  regions:
-  - Tennessee
+  regions: [Tennessee]
   interval: Westphalian C
   occurrences: 1
-  ma:
-  - 309.8
-  - 314.6
+  ma: [309.8, 314.6]
+  id: redoak-mountain-united-states
 - formation: Flöz Dreibänke
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony
+  regions: [Lower Saxony]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: floz-dreibanke-germany
 - formation: Flénu
   group: ''
   members: []
@@ -181,9 +174,8 @@ formations:
   regions: []
   interval: Westphalian C
   occurrences: 1
-  ma:
-  - 309.8
-  - 314.6
+  ma: [309.8, 314.6]
+  id: flenu-belgium
 - formation: Piedra Shotel
   group: ''
   members: []
@@ -191,9 +183,8 @@ formations:
   regions: []
   interval: Moscovian
   occurrences: 1
-  ma:
-  - 307.0
-  - 315.2
+  ma: [307.0, 315.2]
+  id: piedra-shotel-argentina
 - formation: Unnamed unit
   group: ''
   members: []
@@ -201,9 +192,8 @@ formations:
   regions: []
   interval: Westphalian B
   occurrences: 1
-  ma:
-  - 314.6
-  - 316.9
+  ma: [314.6, 316.9]
+  id: unnamed-cuvinot-pit-boulangere-vein-anzin-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -211,9 +201,8 @@ formations:
   regions: []
   interval: Westphalian A
   occurrences: 1
-  ma:
-  - 316.9
-  - 318.7
+  ma: [316.9, 318.7]
+  id: karvina-beds-czech-republic
 fossil_material:
   holotype: ''
   material: ''

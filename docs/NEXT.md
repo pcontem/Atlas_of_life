@@ -29,13 +29,28 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 5 | Graptolites and other pterobranchs | written 2027-01-01 (343) | `data/graptolithina` |
 | 6 | Archaeocyaths | written 2027-01-01 (320) | `data/archaeocyatha` |
 | 7 | Heteromorph ammonoids (Ancyloceratina, with the uncoiled ammonoids of the Triassic and Jurassic) | written 2027-01-01 (287) | `data/heteromorphs` |
-| – | Palaeozoic winged insects (griffinflies, palaeodictyopterans and relatives) | 294 | `data/palaeoptera1` |
+| 9 | Palaeozoic winged insects (griffinflies, palaeodictyopterans and relatives) | written 2027-01-02 (304) | `data/raw-palaeoptera1` |
 | 8 | Rudists (Hippuritida) | written 2027-01-02 (200) | `data/raw-rudists` |
 
 Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The insects and rudists above were sized on 2027-01-01 and not collected. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Griffinflies and beaked insects (2027-01-02)
+
+Done: atlas.yml run 220, 23 clade entries, 304 genus drafts, the excluded synonyms of PBDB. Summaries of 55 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
+Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `palaeoptera1`.
+
+Open:
+- **Other early fliers**: *Eugeropteron*, the Erasipteridae, *Bojophlebia*, *Triplosoba*, the Syntonopteroidea and the Permian mayflies were not in the harvest; they wait for the volumes of dragonflies and mayflies.
+- **Genera only in GBIF**: 39 old names, mostly of Handlirsch (*Aenigmatodes*, *Aethophlebia*, *Archaeoptilus*, *Campyloptera*...), are valid there and absent from PBDB: see `census.md` and check them against the Treatise (Carpenter 1992). Ten with a family or a recent description were added (*Bechala*, *Kemperala*, *Permoneura*, *Ponalex*, *Severinula*...), with little data.
+- ***Commentrya***: the griffinfly has no entry, because a ray-finned fish holds the name in the atlas. Find the replacement name, if any.
+- ***Meganeura***: Wikipedia accepts one species, PBDB six.
+- **Sizes**: only five genera have a wingspan. Most papers give the length of single wings.
+- **Names shared with plants, towns and others**: *Becquerelia*, *Boltonia*, *Compsoneura*, *Dictyoneura*, *Dunbaria*, *Madera*, *Moravia*, *Neuburgia*, *Ostrava*, *Aykhal*, *Scepasma*: their articles and pictures were left out.
+- **Pictures**: 22 genera have one. Two plates of 1909 and 1911 marked "No restrictions" on Commons could not be used (rule I3). The well-known fossil often shown as *Meganeura* is *Arctotypus intermedius* of Lodève.
+- **Other extinct insects**, sized on 2027-01-02 and not collected: the folding-winged orders of the Palaeozoic and Triassic (Titanoptera, Caloneurodea, Glosselytrodea, Miomoptera, Protelytroptera, Protorthoptera and others), 367 genera, branch `data/insecta2`.
 
 # Rudists (2027-01-02)
 

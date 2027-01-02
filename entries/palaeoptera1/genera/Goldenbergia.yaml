@@ -44,20 +44,17 @@ formations:
   regions: []
   interval: Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 293.52
+  ma: [290.1, 293.52]
+  id: burguklinskaya-russia
 - formation: Auerswald coal seam
   group: ''
   members: []
   country: Germany
-  regions:
-  - Rhineland-Palatinate
+  regions: [Rhineland-Palatinate]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: auerswald-coal-seam-germany
 - formation: Lower Saarbrucker layer
   group: ''
   members: []
@@ -65,9 +62,8 @@ formations:
   regions: []
   interval: Westphalian C
   occurrences: 1
-  ma:
-  - 309.8
-  - 314.6
+  ma: [309.8, 314.6]
+  id: lower-saarbrucker-layer-germany
 fossil_material:
   holotype: ''
   material: ''
