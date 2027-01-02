@@ -5,26 +5,28 @@
 "Aulacocerida",
 "Phragmoteuthida",
 "Belemnoteuthida",
-"Diplobelida"
+"Diplobelida",
+"Aulacoceratidae",
+"Xiphoteuthididae"
 ],
 "exclude": [],
 "census_date": "2027-01-02",
 "built": "2027-01-02",
 "counts": {
-"valid": 104,
-"extinct": 104,
+"valid": 130,
+"extinct": 130,
 "living": 0,
 "with_entry": 0,
 "gaps": {
-"authority": 50,
-"type_species": 73,
-"species": 34,
-"age": 20,
-"formations": 21,
-"wikipedia": 25,
-"literature": 9,
-"images": 85,
-"silhouette": 102,
+"authority": 60,
+"type_species": 93,
+"species": 51,
+"age": 35,
+"formations": 38,
+"wikipedia": 39,
+"literature": 13,
+"images": 109,
+"silhouette": 128,
 "distribution": 0
 }
 },
@@ -1008,6 +1010,72 @@
 "silhouette"
 ]
 },
+"Actinoconites": {
+"name": "Actinoconites",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Steinmann 1910",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Actinoconites acus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Actinoconites acus",
+"authority": "(Hauer 1892)",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 233.6,
+"last_ma": 227.3,
+"early": "Carnian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Mexico",
+"interval": "Tuvalian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Dictyoconitidae",
+"family": "Dictyoconitidae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "H. W. Miller. 1961. Paleontología del Triásico superior de Sonora. Parte IV. Belemnoides del Triasico Superior del Estado de Sonora. Paleontologia Mexicana 11:15pp",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Actinoconites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Angeloteuthis": {
 "name": "Angeloteuthis",
 "extant": false,
@@ -1259,6 +1327,596 @@
 "silhouette"
 ]
 },
+"Atractites": {
+"name": "Atractites",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Guembel 1861",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Atractites alveolaris",
+"authority": "(Quenstedt 1845)",
+"first_ma": 215.38,
+"last_ma": 201.4
+},
+{
+"name": "Atractites ausseeanus",
+"authority": "(Mojsisovics 1871)",
+"first_ma": 237,
+"last_ma": 227.3
+},
+{
+"name": "Atractites bacchilidis",
+"authority": "Tommasi 1899",
+"first_ma": 247,
+"last_ma": 237
+},
+{
+"name": "Atractites bithynicus",
+"authority": "Arthaber 1915",
+"first_ma": 244.4,
+"last_ma": 227.3
+},
+{
+"name": "Atractites boeckhi",
+"authority": "(Stuerzenbaum 1876)",
+"first_ma": 247,
+"last_ma": 227.3
+},
+{
+"name": "Atractites burckhardti",
+"authority": "Smith 1914",
+"first_ma": 243.43,
+"last_ma": 239.48
+},
+{
+"name": "Atractites clavatulus",
+"authority": "Smith 1914",
+"first_ma": 243.43,
+"last_ma": 241.464
+},
+{
+"name": "Atractites conicus",
+"authority": "(Mojsisovics 1871)",
+"first_ma": 215.38,
+"last_ma": 211.18
+},
+{
+"name": "Atractites elegans",
+"authority": "Smith 1914",
+"first_ma": 243.43,
+"last_ma": 241.464
+},
+{
+"name": "Atractites ladinus",
+"authority": "Salomon 1895",
+"first_ma": 247,
+"last_ma": 237
+},
+{
+"name": "Atractites mallyi",
+"authority": "Toula 1896",
+"first_ma": 244.4,
+"last_ma": 227.3
+},
+{
+"name": "Atractites obeliscus",
+"authority": "Mojsisovics 1869",
+"first_ma": 247,
+"last_ma": 237
+},
+{
+"name": "Atractites otapiriensis",
+"authority": "(Hector 1878)",
+"first_ma": 241.464,
+"last_ma": 217
+},
+{
+"name": "Atractites secundus",
+"authority": "Mojsisovics 1869",
+"first_ma": 247,
+"last_ma": 227.3
+},
+{
+"name": "Atractites smithii",
+"authority": "Diener 1907",
+"first_ma": 247,
+"last_ma": 241.464
+},
+{
+"name": "Atractites solidus",
+"authority": "Smith 1914",
+"first_ma": 243.43,
+"last_ma": 241.464
+},
+{
+"name": "Atractites subrotundus",
+"authority": "Salomon 1895",
+"first_ma": 247,
+"last_ma": 237
+},
+{
+"name": "Atractites subundatus",
+"authority": "(Münster 1841)",
+"first_ma": 237,
+"last_ma": 233.6
+}
+],
+"age": {
+"first_ma": 264.28,
+"last_ma": 168.2,
+"early": "Capitanian",
+"late": "Early Jurassic-Middle Jurassic",
+"source": "PBDB",
+"occurrences": 144
+},
+"formations": [
+{
+"formation": "Bulog",
+"country": "Bosnia and Herzegovina",
+"interval": "Anisian",
+"n": 18
+},
+{
+"formation": "Unnamed unit",
+"country": "Chile",
+"interval": "Middle Hettangian–Late Pliensbachian",
+"n": 16
+},
+{
+"formation": "Halstatt",
+"country": "Austria",
+"interval": "Julian–Sevatian",
+"n": 10
+},
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Anisian–Late Triassic",
+"n": 9
+},
+{
+"formation": "Unnamed unit",
+"country": "Turkey",
+"interval": "Pelsonian–Tuvalian",
+"n": 7
+},
+{
+"formation": "Prida",
+"country": "United States",
+"interval": "Illyrian",
+"n": 6
+},
+{
+"formation": "Wetterstein",
+"country": "Austria",
+"interval": "Anisian–Julian",
+"n": 6
+},
+{
+"formation": "Unnamed unit",
+"country": "Russia",
+"interval": "Smithian–Julian",
+"n": 6
+},
+{
+"formation": "Fernie",
+"country": "Canada",
+"interval": "Early Pliensbachian",
+"n": 4
+},
+{
+"formation": "Zlambach",
+"country": "Austria",
+"interval": "Rhaetian",
+"n": 4
+},
+{
+"formation": "Unnamed unit",
+"country": "Romania",
+"interval": "Spathian–Illyrian",
+"n": 4
+},
+{
+"formation": "Marmolata",
+"country": "Italy",
+"interval": "Middle Triassic",
+"n": 4
+},
+{
+"formation": "Esino",
+"country": "Italy",
+"interval": "Ladinian",
+"n": 4
+},
+{
+"formation": "Unnamed unit",
+"country": "Canada",
+"interval": "Early Jurassic",
+"n": 3
+},
+{
+"formation": "Ulakhan-Krest",
+"country": "Russia",
+"interval": "Anisian–Ladinian",
+"n": 3
+},
+{
+"formation": "Unnamed unit",
+"country": "Italy",
+"interval": "Anisian–Ladinian",
+"n": 3
+},
+{
+"formation": "Schreyeralm",
+"country": "Austria",
+"interval": "Illyrian",
+"n": 3
+},
+{
+"formation": "Unnamed unit",
+"country": "Afghanistan",
+"interval": "Bithynian–Ladinian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Hungary",
+"interval": "Illyrian–Tuvalian",
+"n": 2
+},
+{
+"formation": "Pastanakhskaya/Ystannakhskaya",
+"country": "Russia",
+"interval": "Olenekian",
+"n": 2
+},
+{
+"formation": "Favret",
+"country": "United States",
+"interval": "Illyrian",
+"n": 2
+},
+{
+"formation": "Kasimlar",
+"country": "Turkey",
+"interval": "Tuvalian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "New Zealand",
+"interval": "Ladinian–Otamitan",
+"n": 2
+},
+{
+"formation": "Cephalopod Limestone",
+"country": "Indonesia",
+"interval": "Carnian–Norian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Bosnia and Herzegovina",
+"interval": "Carnian",
+"n": 2
+},
+{
+"formation": "Kamenushka",
+"country": "Russia",
+"interval": "Smithian",
+"n": 2
+},
+{
+"formation": "Schnoll",
+"country": "Austria",
+"interval": "Middle Hettangian–Late Hettangian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Tunisia",
+"interval": "Capitanian",
+"n": 1
+},
+{
+"formation": "Maude",
+"country": "Canada",
+"interval": "Late Pliensbachian",
+"n": 1
+},
+{
+"formation": "Dunnatető Limestone",
+"country": "Hungary",
+"interval": "Anisian",
+"n": 1
+},
+{
+"formation": "Hosselkus",
+"country": "United States",
+"interval": "Tuvalian",
+"n": 1
+},
+{
+"formation": "Cassian",
+"country": "Italy",
+"interval": "Julian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Austria",
+"interval": "Raricostatum",
+"n": 1
+},
+{
+"formation": "Karazin",
+"country": "Russia",
+"interval": "Anisian",
+"n": 1
+},
+{
+"formation": "Latemar",
+"country": "Italy",
+"interval": "Middle Triassic",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Nepal",
+"interval": "Anisian",
+"n": 1
+},
+{
+"formation": "Hallstatt",
+"country": "Bosnia and Herzegovina",
+"interval": "Carnian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "India",
+"interval": "Norian",
+"n": 1
+},
+{
+"formation": "Sandy Limestone",
+"country": "Nepal",
+"interval": "Carnian–Norian",
+"n": 1
+},
+{
+"formation": "Asiento",
+"country": "Chile",
+"interval": "Pliensbachian–Bajocian",
+"n": 1
+},
+{
+"formation": "Montandón",
+"country": "Chile",
+"interval": "Pliensbachian",
+"n": 1
+},
+{
+"formation": "Corniola",
+"country": "Italy",
+"interval": "Tenuicostatum",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Atractites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
+"Aulacoceras": {
+"name": "Aulacoceras",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "von Hauer 1847",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Aulacoceras carlottense",
+"authority": "Whiteaves 1889",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Aulacoceras haueri",
+"authority": "(Mojsisovics 1871)",
+"first_ma": 237,
+"last_ma": 227.3
+},
+{
+"name": "Aulacoceras inducens",
+"authority": "(Braun 1841)",
+"first_ma": 241.464,
+"last_ma": 227.3
+},
+{
+"name": "Aulacoceras sulcatum",
+"authority": "Hauer 1860",
+"first_ma": 237,
+"last_ma": 233.6
+}
+],
+"age": {
+"first_ma": 241.464,
+"last_ma": 201.4,
+"early": "Ladinian",
+"late": "Rhaetian",
+"source": "PBDB",
+"occurrences": 14
+},
+"formations": [
+{
+"formation": "Gabbs",
+"country": "United States",
+"interval": "Norian–Rhaetian",
+"n": 4
+},
+{
+"formation": "Cephalopod Limestone",
+"country": "Indonesia",
+"interval": "Carnian–Norian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Oman",
+"interval": "Norian",
+"n": 1
+},
+{
+"formation": "Cassian",
+"country": "Italy",
+"interval": "Julian",
+"n": 1
+},
+{
+"formation": "Halstatt",
+"country": "Austria",
+"interval": "Julian",
+"n": 1
+},
+{
+"formation": "Zlambach",
+"country": "Austria",
+"interval": "Rhaetian",
+"n": 1
+},
+{
+"formation": "Babulu",
+"country": "Indonesia",
+"interval": "Julian",
+"n": 1
+},
+{
+"formation": "Raibl",
+"country": "Italy",
+"interval": "Carnian",
+"n": 1
+},
+{
+"formation": "Esino",
+"country": "Italy",
+"interval": "Ladinian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Aulacoceratidae",
+"family": "Aulacoceratidae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Aulacoceras",
+"revid": 1243939605,
+"lead": "Aulacoceras is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 1988,
+"authors": "Yannicke Dauphin",
+"title": "Diagenèse aragonite-calcite chez les Céphalopodes coléoïdes : exemple des rostres d' Aulacoceras (Trias de Turquie) et de Belopterina (Éocèn",
+"doi": null,
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 1983,
+"authors": "Yannicke Dauphin",
+"title": "Microstructural analysis of the phragmocone in the Triassic genus Aulacoceras (Cephalopoda — Coleoidea) with notes on the homology of layers",
+"doi": "10.1127/njgpa/165/1983/418",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2019,
+"authors": "Alberto C. Riccardi",
+"title": "Cephalopods from the Triassic-Jurassic boundary interval in west central Argentina",
+"doi": "10.1127/njgpa/2019/0778",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [],
+"unsure": [
+[
+1,
+"Aulacoceras NMNH.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Aulacoceras.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"images",
+"silhouette"
+]
+},
 "Aulacoteuthis": {
 "name": "Aulacoteuthis",
 "extant": false,
@@ -1370,6 +2028,79 @@
 "silhouette"
 ]
 },
+"Ausseites": {
+"name": "Ausseites",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Özlem Toprak",
+"title": "The Mesozoic Stratigraphy and Ammonite Faune for Niksar-Erbaa (Tokat) Territory",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "The basement of the study territory covering theNiksar-Erbaa territories and their immediate vicinity, located on the north andabove the North Anatolian Fault, forms the rocks belonging to Permo-Triassicaged Karakaya Complex . The Mesozoic units forming the primary cover rocks inthe region consist of the Upper Jurassic-Lower Cretaceous aged Titonic faciesdeveloped Calpionelli limestones, Upper Cretaceous aged tuffs and rugged rocks. Mesozoic formations begin with Liassic sandstones, mudstones and limestones,which come transgressively with angular unconformity over the basement rocks. The Tertiary-Berriyan aged units with titanic facies bearing the ages ofCenomanian-Maestrichtian aged units s"
+},
+{
+"n": 2,
+"year": 1989,
+"authors": "A. B. Challinor, Jack A. Grant‐Mackie",
+"title": "Jurassic Coleoidea of New Caledonia",
+"doi": "10.1080/03115518908619051",
+"oa": false,
+"in_title": false,
+"abstract": "Coleoids are more diverse in the Jurassic of New Caledonia than previously reported. They are widespread and sometimes abundant in the shallow-water West Coast facies Lower and Middle Jurassic and rare in the more off-shore Central Chain facies Upper Jurassic. The fauna consists of a rare Sinemurian aulacocerid, Ausseites sp. nov., and seven taxa of Belemnitida, most of which are rare and poorly preserved, and are presented in open nomenclature only. Belemnopsis kuntkotensis var. puenensis Avias 1953 is synonymised with B. compressa Avias 1953, which is the most widespread New Caledonian belemnite and is about Bathonian-Callovian in age. Dicoelites aviasi sp. nov. immediately predates it. Ot"
+},
+{
+"n": 3,
+"year": 1957,
+"authors": "Maurice Dreyfuss",
+"title": "Presence d'un cephalopode de la famille des aulacoceratides dans l'Argovien des environs de Gornies (Herault)",
+"doi": "10.2113/gssgfbull.s6-vii.1-3.61",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Ausseites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Aussites": {
 "name": "Aussites",
 "extant": false,
@@ -1421,6 +2152,80 @@
 "species",
 "type_species",
 "age",
+"formations",
+"images",
+"silhouette"
+]
+},
+"Austroteuthis": {
+"name": "Austroteuthis",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Jeletsky and Zapfe 1967",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 205.7,
+"last_ma": 201.4,
+"early": "Rhaetian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossil range|Rhaetian|ref=}}\", revision 1020379308"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Aulacoceratidae",
+"family": "Aulacoceratidae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Austroteuthis",
+"revid": 1020379308,
+"lead": "Austroteuthis is a genus of belemnite, an extinct group of cephalopods. == See also == List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "Sepkoski's Online Genus Database",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 1971,
+"authors": "W. Kaltenegger, Anton Preisinger, Fred Rögl",
+"title": "Paläotemperaturbestimmungen an aragonitschaligen mollusken aus dem alpinen mesozoikum",
+"doi": "10.1016/0031-0182(71)90051-4",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Austroteuthis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
 "formations",
 "images",
 "silhouette"
@@ -3474,6 +4279,215 @@
 "silhouette"
 ]
 },
+"Belemnotheutis": {
+"name": "Belemnotheutis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Pearce 1842",
+"source": "Wikipedia taxobox, revision 1392389123"
+},
+"type_species": {
+"value": "Belemnotheutis antiquus",
+"source": "Wikipedia taxobox, revision 1392389123"
+},
+"species": [],
+"age": {
+"first_ma": 166.1,
+"last_ma": 152.0,
+"early": "Bathonian",
+"late": "Kimmeridgian",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossil range|166.1|152|Middle to Upper Jurassic}}\", revision 1392389123"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Belemnotheutis",
+"revid": 1392389123,
+"lead": "Belemnotheutis is an extinct coleoid cephalopod genus from the middle and upper Jurassic, related to but morphologically distinct from belemnites. Belemnotheutis fossils are some of the best preserved among coleoids. Remains of soft tissue are well-documented in some specimens, even down to microscopic muscle tissue. In 2008, a group of paleontologists even recovered viable ink from ink sacs found in several specimens. This genus was the subject of a dispute between several eminent 19th century British paleontologists, notably between Richard Owen and Gideon Mantell.",
+"facts": "== Description == The genus Belemnotheutis is characterized by an internal shell consisting of a conical phragmocone covered apically by a thin rostrum, or guard, homologous to the bullet-shaped rostrum of true belemnites, a short forward projecting proostracum, and ten hook bearing arms of equal length. Belemnotheutis fossils are sometimes found in remarkable states of preservation, some specimens retaining permineralized soft tissue. One specimen recovered from Christian Malford, Wiltshire and currently displayed in the Paleontology Department of the Natural History Museum in London is fossilized clasping a fish. In large specimens the rostrum can reach a maximum of only 1 mm (0.039 in) in thickness near the tip. It was long assumed that Belemnotheutis were confined to shallow waters, unable to venture into deeper waters due to the absence of the heavy rostra. The discovery of cameral deposits in the phragmocones of Belemnotheutis in 1952 made it clear that they were capable of controlling buoyancy. The phragmocone of Belemnotheutis is short and blunt, measuring around 35 mm (1.4 in) to 86 mm (3.4 in) in length. It begins approximately 50 mm (2.0 in) from the tip of the phragmocone and consists of a nacreous outer layer and an inner lamellar layer. The outer layer gradually thins from 0.6 mm (0.024 in) in thickness to only about 0.1 mm (0.0039 in) thick at about 65 mm (2.6 in",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Fortey",
+"year": "2009",
+"title": "Fossils: The History of Life",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Percival",
+"year": "2009",
+"title": "Coleoids from the Christian Malford ''Lagerstätte''",
+"doi": ""
+},
+{
+"n": 3,
+"who": "",
+"year": "",
+"title": "Belemnites",
+"doi": ""
+},
+{
+"n": 4,
+"who": "Mantell",
+"year": "1854",
+"title": "The Medals of Creation: Or, First Lessons in Geology and the Study of Organic Remains",
+"doi": ""
+},
+{
+"n": 5,
+"who": "Woods",
+"year": "2010",
+"title": "Palæontology Invertebrate",
+"doi": ""
+},
+{
+"n": 6,
+"who": "Doguzhaeva",
+"year": "2003",
+"title": "The Pro-ostracum and Primordial Rostrum at Early Ontogeny of Lower Jurassic Belemnites from North-Western Germ",
+"doi": ""
+},
+{
+"n": 7,
+"who": "Dirk Fuchs",
+"year": "2007",
+"title": "Cephalopods present and past: new insights and fresh perspectives",
+"doi": ""
+},
+{
+"n": 8,
+"who": "Donovan",
+"year": "1992",
+"title": "The type material of the Jurassic cephalopod ''Belemnotheutis''",
+"doi": ""
+},
+{
+"n": 9,
+"who": "Allison",
+"year": "1988",
+"title": "Phosphatized soft-bodied squids from the Jurassic Oxford Clay",
+"doi": "10.1111/j.1502-3931.1988.tb01769.x"
+},
+{
+"n": 10,
+"who": "Wilby",
+"year": "2004",
+"title": "Taphonomy and Origin of an Accumulate of Soft-Bodied Cephalopods in the Oxford Clay formation (Jurassic, Engla",
+"doi": "10.1111/j.0031-0239.2004.00405.x"
+},
+{
+"n": 11,
+"who": "Graeme Walla",
+"year": "July",
+"title": "A study of the Comparative Morphology of Cephalopod Armature",
+"doi": ""
+},
+{
+"n": 12,
+"who": "Dirk Fuchs",
+"year": "2010",
+"title": "New evidence of functional suckers in belemnoid coleoids (Cephalopoda) weakens support for the 'Neocoleoidea' ",
+"doi": "10.1093/mollus/eyq032"
+},
+{
+"n": 13,
+"who": "Doguzhaeva",
+"year": "1999",
+"title": "Structure of the Pro-Ostracum and Muscular Mantle in Belemnites",
+"doi": ""
+},
+{
+"n": 14,
+"who": "",
+"year": "19 A",
+"title": "Ink found in Jurassic-era squid",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Klug C, Hoffmann R, Tischlinger H, Fuchs D, Pohle A, Rowe A,",
+"title": "'Arm brains' (axial nerves) of Jurassic coleoids and the evolution of coleoid neuroanatomy.",
+"doi": "10.1186/s13358-023-00285-3",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 11,
+"suggested": [
+[
+3,
+"life",
+"Belemnotheutis antiquus by SP Woodward.jpg"
+],
+[
+5,
+"life",
+"Belemnotheutis early restorations.jpg"
+],
+[
+2,
+"fossil",
+"Belemnotheutis antiquus FMNH.jpg"
+],
+[
+8,
+"fossil",
+"Belemnotheutis phragmocones.jpg"
+],
+[
+9,
+"fossil",
+"General morphology of Belemnotheutis internal skeleton.png"
+]
+],
+"unsure": [
+[
+1,
+"Belemnotheutis 3d.jpg"
+],
+[
+4,
+"Belemnotheutis antiquus.jpg"
+],
+[
+6,
+"Belemnotheutis phragmocone 1.jpg"
+],
+[
+7,
+"Belemnotheutis phragmocone ventral.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Belemnotheutis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"formations",
+"silhouette"
+]
+},
 "Belospirula": {
 "name": "Belospirula",
 "extant": false,
@@ -3862,6 +4876,95 @@
 "silhouette"
 ]
 },
+"Breviatractites": {
+"name": "Breviatractites",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Mariotti and Pignatti 1992",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 247,
+"last_ma": 241.464,
+"early": "Anisian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Ulakhan-Krest",
+"country": "Russia",
+"interval": "Anisian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Breviatractites",
+"revid": 1020384729,
+"lead": "Breviatractites is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2016,
+"authors": "Günter Schweigert, Dirk Fuchs, Hans Michael Salomon",
+"title": "First record of a xiphoteuthidid coleoid (Cephalopoda: Aulacoceratida) from the Germanic Triassic (Erfurt Formation, Ladinian)",
+"doi": "10.1007/s12542-016-0319-3",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1999,
+"authors": "Nino Mariotti, Johannes S. Pignatti",
+"title": "The Xiphoteuthididae Bather, 1892 (Aulacocerida, Coleoidea): An Outline Classification",
+"doi": "10.1007/978-1-4615-4837-9_12",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Breviatractites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"images",
+"silhouette"
+]
+},
 "Brevibelus": {
 "name": "Brevibelus",
 "extant": false,
@@ -4048,6 +5151,225 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
+"images",
+"silhouette"
+]
+},
+"Buelowiteuthis": {
+"name": "Buelowiteuthis",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Jeletzky 1966",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Aulacoceratidae",
+"family": "Aulacoceratidae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. A. Jeletzky. 1966. Comparative morphology, phylogeny, and classification of fossil Coleoidea. University of Kansas Paleontological Contributions, Mollusca 7:1-162",
+"wikipedia": {
+"title": "Buelowiteuthis",
+"revid": 1020385286,
+"lead": "Buelowiteuthis is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Jeletzky",
+"year": "",
+"title": "Comparative morphology, phylogeny, and classification of fossil Coleoidea",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Buelowiteuthis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images",
+"silhouette"
+]
+},
+"Calliconites": {
+"name": "Calliconites",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gemmellaro 1904",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Calliconites drakei",
+"authority": "(Smith 1927)",
+"first_ma": 237,
+"last_ma": 227.3
+},
+{
+"name": "Calliconites milleri",
+"authority": "Doyle 1994",
+"first_ma": 237,
+"last_ma": 227.3
+},
+{
+"name": "Calliconites nevadensis",
+"authority": "(Meek 1877)",
+"first_ma": 243.43,
+"last_ma": 239.48
+},
+{
+"name": "Calliconites shimizui",
+"authority": "Niko and Ehiro 2018",
+"first_ma": 248.6,
+"last_ma": 247
+}
+],
+"age": {
+"first_ma": 248.6,
+"last_ma": 227.3,
+"early": "Olenekian",
+"late": "Carnian",
+"source": "PBDB",
+"occurrences": 15
+},
+"formations": [
+{
+"formation": "Prida",
+"country": "United States",
+"interval": "Illyrian",
+"n": 8
+},
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Illyrian–Fassanian",
+"n": 2
+},
+{
+"formation": "Antimonio",
+"country": "Mexico",
+"interval": "Carnian",
+"n": 2
+},
+{
+"formation": "Hosselkus",
+"country": "United States",
+"interval": "Tuvalian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Mexico",
+"interval": "Tuvalian",
+"n": 1
+},
+{
+"formation": "Osawa",
+"country": "Japan",
+"interval": "Spathian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Calliconites",
+"revid": 1020386258,
+"lead": "Calliconites is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Shuji Niko, Masayuki Ehiro",
+"title": "Aulacocerid coleoids from the Triassic of the South Kitakami Belt, Northeast Japan",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1999,
+"authors": "Nino Mariotti, Johannes S. Pignatti",
+"title": "The Xiphoteuthididae Bather, 1892 (Aulacocerida, Coleoidea): An Outline Classification",
+"doi": "10.1007/978-1-4615-4837-9_12",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1994,
+"authors": "George D. Stanley, Carlos Manuel González-León, Michael R. S",
+"title": "Upper Triassic Invertebrates from the Antimonio Formation, Sonora, Mexico",
+"doi": "10.1017/s0022336000062284",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Calliconites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
 "images",
 "silhouette"
 ]
@@ -4240,6 +5562,122 @@
 "silhouette": null,
 "distribution": null,
 "gaps": [
+"images",
+"silhouette"
+]
+},
+"Chitinobelus": {
+"name": "Chitinobelus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1983,
+"authors": "Adolf Seilacher",
+"title": "Papers on cephalopod paleobiology and phylogeny. Editorial Introduction.",
+"doi": "10.1127/njgpa/165/1983/327",
+"oa": false,
+"in_title": false,
+"abstract": "A few years ago the discovery, by hobby paleontologists, of belemnites with preserved soft parts in the Toarcian Posidonia Shales of Holzmaden has received much attention. Later the presumably complete specimens, that had been sold to various museums, were unmasked as forged composits. Nevertheless these happenings have fostered the scientific interest in fossil dibranchiate cephalopods in various respects: A. Belemnoid taphonomy 1. In the large majority of soft part specimens the rostral part is missing. This fact, which led to the forgeries, indicates that the habit of some cephalopod-eating vertebrates to bite off the indigestible rostra was instrumental in soft part preservation, because"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Chitinobelus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
+"Choanoteuthis": {
+"name": "Choanoteuthis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": {
+"value": "Choanoteuthis antimonioensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Choanoteuthis antimonioensis",
+"authority": "Miller 1961",
+"first_ma": 237,
+"last_ma": 227.3
+}
+],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1999,
+"authors": "Nino Mariotti, Johannes S. Pignatti",
+"title": "The Xiphoteuthididae Bather, 1892 (Aulacocerida, Coleoidea): An Outline Classification",
+"doi": "10.1007/978-1-4615-4837-9_12",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Choanoteuthis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"age",
+"formations",
+"wikipedia",
 "images",
 "silhouette"
 ]
@@ -4636,6 +6074,62 @@
 "type_species",
 "wikipedia",
 "literature",
+"images",
+"silhouette"
+]
+},
+"Claviatractites": {
+"name": "Claviatractites",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Mariotti and Pignatti 1996",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "N. Mariotti, J. Pignatti, and W. Riegraf. 2021. Part M, Chapter 23B: Systematic Descriptions: Aulacoceratida. Treatise Online 148:1–18",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1999,
+"authors": "Nino Mariotti, Johannes S. Pignatti",
+"title": "The Xiphoteuthididae Bather, 1892 (Aulacocerida, Coleoidea): An Outline Classification",
+"doi": "10.1007/978-1-4615-4837-9_12",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Claviatractites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
 "images",
 "silhouette"
 ]
@@ -5193,6 +6687,75 @@
 "gaps": [
 "authority",
 "type_species",
+"images",
+"silhouette"
+]
+},
+"Crassiatractites": {
+"name": "Crassiatractites",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Mariotti and Pignatti 1992",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Crassiatractites",
+"revid": 1020396197,
+"lead": "Crassiatractites is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 1999,
+"authors": "Nino Mariotti, Johannes S. Pignatti",
+"title": "The Xiphoteuthididae Bather, 1892 (Aulacocerida, Coleoidea): An Outline Classification",
+"doi": "10.1007/978-1-4615-4837-9_12",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Crassiatractites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
 "images",
 "silhouette"
 ]
@@ -5823,6 +7386,62 @@
 "silhouette"
 ]
 },
+"Delphinoteuthis": {
+"name": "Delphinoteuthis",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Mariotti and Pignatti 1994",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "N. Mariotti, J. Pignatti, and W. Riegraf. 2021. Part M, Chapter 23B: Systematic Descriptions: Aulacoceratida. Treatise Online 148:1–18",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1999,
+"authors": "Nino Mariotti, Johannes S. Pignatti",
+"title": "The Xiphoteuthididae Bather, 1892 (Aulacocerida, Coleoidea): An Outline Classification",
+"doi": "10.1007/978-1-4615-4837-9_12",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Delphinoteuthis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Dicoelites": {
 "name": "Dicoelites",
 "extant": false,
@@ -5950,6 +7569,226 @@
 "unsure": [],
 "oa_figures": 0,
 "sheet": "sheets/belemnoidea: Dicoelites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"images",
+"silhouette"
+]
+},
+"Dictyoconites": {
+"name": "Dictyoconites",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "von Mojsisovics 1902",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Dictyoconites americanus",
+"authority": "Smith 1927",
+"first_ma": 233.6,
+"last_ma": 227.3
+},
+{
+"name": "Dictyoconites brancoi",
+"authority": "von Mojsisovics 1902",
+"first_ma": 233.6,
+"last_ma": 227.3
+},
+{
+"name": "Dictyoconites dieneri",
+"authority": "von Mojsisovics 1902",
+"first_ma": 237,
+"last_ma": 233.6
+},
+{
+"name": "Dictyoconites doylei",
+"authority": "Riegraf 1998",
+"first_ma": 237,
+"last_ma": 227.3
+},
+{
+"name": "Dictyoconites haugi",
+"authority": "von Mojsisovics 1902",
+"first_ma": 237,
+"last_ma": 233.6
+},
+{
+"name": "Dictyoconites lacicus",
+"authority": "von Mojsisovics 1902",
+"first_ma": 227.3,
+"last_ma": 215.38
+},
+{
+"name": "Dictyoconites laeves",
+"authority": "Mojsisovics 1902",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Dictyoconites quadrilineatus",
+"authority": "von Mojsisovics 1902",
+"first_ma": 237,
+"last_ma": 233.6
+},
+{
+"name": "Dictyoconites ruber",
+"authority": "De Toni 1913",
+"first_ma": 247,
+"last_ma": 237
+},
+{
+"name": "Dictyoconites seminudus",
+"authority": "von Mojsisovics 1902",
+"first_ma": 227.3,
+"last_ma": 215.38
+},
+{
+"name": "Dictyoconites striati",
+"authority": "Mojsisovics 1902",
+"first_ma": 237,
+"last_ma": 227.3
+},
+{
+"name": "Dictyoconites suessi",
+"authority": "(Mojsisovics 1871)",
+"first_ma": 237,
+"last_ma": 233.6
+},
+{
+"name": "Dictyoconites taramellii",
+"authority": "Tommasi 1899",
+"first_ma": 247,
+"last_ma": 237
+}
+],
+"age": {
+"first_ma": 248.6,
+"last_ma": 201.4,
+"early": "Olenekian",
+"late": "Late Triassic",
+"source": "PBDB",
+"occurrences": 28
+},
+"formations": [
+{
+"formation": "Halstatt",
+"country": "Austria",
+"interval": "Julian–Lacian",
+"n": 14
+},
+{
+"formation": "Unnamed unit",
+"country": "Romania",
+"interval": "Spathian–Aegean",
+"n": 5
+},
+{
+"formation": "Hosselkus",
+"country": "United States",
+"interval": "Tuvalian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Italy",
+"interval": "Anisian–Ladinian",
+"n": 2
+},
+{
+"formation": "Cephalopod Limestone",
+"country": "Indonesia",
+"interval": "Carnian–Norian",
+"n": 2
+},
+{
+"formation": "Antimonio",
+"country": "Mexico",
+"interval": "Carnian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Mexico",
+"interval": "Tuvalian",
+"n": 1
+},
+{
+"formation": "Gabbs",
+"country": "United States",
+"interval": "Norian–Rhaetian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Dictyoconitidae",
+"family": "Dictyoconitidae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "E. von Mojsisovics. 1902. Die Cephalopoden der Hallstätter Kalke. Abhandlungen der Kaiserlich-Königlichen Geologischen Reichsanstalt 6(1):177-356",
+"wikipedia": {
+"title": "Dictyoconites",
+"revid": 1020400500,
+"lead": "Dictyoconites is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 1985,
+"authors": "Klaus Bändel",
+"title": "Composition and ontogeny ofDictyoconites (aulacocerida, cephalopoda)",
+"doi": "10.1007/bf02988810",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2018,
+"authors": "Shuji Niko, Masayuki Ehiro",
+"title": "Aulacocerid coleoids from the Triassic of the South Kitakami Belt, Northeast Japan",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1994,
+"authors": "George D. Stanley, Carlos Manuel González-León, Michael R. S",
+"title": "Upper Triassic Invertebrates from the Antimonio Formation, Sonora, Mexico",
+"doi": "10.1017/s0022336000062284",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Dictyoconites.jpg"
 },
 "silhouette": null,
 "distribution": null,
@@ -7244,6 +9083,97 @@
 "authority",
 "species",
 "type_species",
+"silhouette"
+]
+},
+"Groenlandibelus": {
+"name": "Groenlandibelus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2020,
+"authors": "Dirk Fuchs, Vladimir V. Laptikhovsky, Svetlana V. Nikolaeva,",
+"title": "Evolution of reproductive strategies in coleoid mollusks",
+"doi": "10.1017/pab.2019.41",
+"oa": false,
+"in_title": false,
+"abstract": "Coleoid cephalopods exhibited two distinct reproductive strategies, resulting in small pelagic and large demersal hatchlings, both in the geologic past and recently. In ectocochleate cephalopods, the hatching event is recorded in shell structures (e.g., nepionic constrictions, ultrastructural shifts, or ornamentation differences). In contrast, well-defined hatching markers do not exist on coleoid shells. Changes in septal spacing may be evidence of hatching (e.g., some extant sepiids), but not in all fossil groups. In the present study, we subdivide the early ontogenetic shells of phragmocone-bearing coleoids (belemnoids, spirulids, and sepiids) into key architectural stages and describe the"
+},
+{
+"n": 2,
+"year": 2013,
+"authors": "Dirk Fuchs, Yasuhiro Iba, Christina Ifrim, Tomohiro Nishimur",
+"title": "Longibelus gen. nov., a new Cretaceous coleoid genus linking Belemnoidea and early Decabrachia",
+"doi": "10.1111/pala.12036",
+"oa": false,
+"in_title": false,
+"abstract": "The phylogenetic origin and the timing of origination of the Decabrachia are controversial. This is due to a poor understanding of character complexes relating to the shell, which causes difficulties in establishing homologies among different taxa. One central problem concerns a clear differentiation between belemnoids and early spirulids. A comparative analysis of shell structures of well‐preserved specimens including types and new material of Cretaceous spirulids Groenlandibelus, Naefia and Cyrtobelus, as well as selected taxa of aulacocerid, belemnitid and diplobelid belemnoids, revealed a set of 14 characters. Seven characters (apical angle, chamber length, dorsal and ventral sutures, or"
+},
+{
+"n": 3,
+"year": 2012,
+"authors": "Dirk Fuchs, Helmut Keupp, Pat Trask, Kazushige Tanabe",
+"title": "Taxonomy, morphology and phylogeny of Late Cretaceous spirulid coleoids (Cephalopoda) from Greenland and Canada",
+"doi": "10.1111/j.1475-4983.2011.01125.x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1999,
+"authors": "Larisa A. Doguzhaeva, Royal H. Mapes, Harry Mutvei",
+"title": "A Late Carboniferous Spirulid Coleoid from ahe Southern Mid-Continent (USA): Shell Wall Ultrastructure and Evolutionary Implications",
+"doi": "10.1007/978-1-4615-4837-9_5",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1997,
+"authors": "Winfried Haas",
+"title": "The evolutionary history of the Decabrachia (Cephalopoda, Coleoidea)",
+"doi": "10.1127/pala/245/1997/63",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Groenlandibelus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
 "silhouette"
 ]
 },
@@ -8693,6 +10623,50 @@
 "silhouette"
 ]
 },
+"Longibelus": {
+"name": "Longibelus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Longibelus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Megateuthis": {
 "name": "Megateuthis",
 "extant": false,
@@ -9179,6 +11153,352 @@
 "distribution": null,
 "gaps": [
 "authority",
+"images",
+"silhouette"
+]
+},
+"Metabelemnites": {
+"name": "Metabelemnites",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Flower 1944",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Metabelemnites philippii",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Metabelemnites philippii",
+"authority": "(Hyatt and Smith 1905)",
+"first_ma": 233.6,
+"last_ma": 227.3
+}
+],
+"age": {
+"first_ma": 233.6,
+"last_ma": 227.3,
+"early": "Carnian",
+"late": "",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Hosselkus",
+"country": "United States",
+"interval": "Tuvalian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Mexico",
+"interval": "Tuvalian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Metabelemnites",
+"revid": 1340866525,
+"lead": "Metabelemnites is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 1999,
+"authors": "Nino Mariotti, Johannes S. Pignatti",
+"title": "The Xiphoteuthididae Bather, 1892 (Aulacocerida, Coleoidea): An Outline Classification",
+"doi": "10.1007/978-1-4615-4837-9_12",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Metabelemnites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"images",
+"silhouette"
+]
+},
+"Miyagiteuthis": {
+"name": "Miyagiteuthis",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Niko and Ehiro 2018",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Miyagiteuthis nipponica",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Miyagiteuthis nipponica",
+"authority": "(Shimizu and Mabuti 1941)",
+"first_ma": 227.3,
+"last_ma": 215.38
+}
+],
+"age": {
+"first_ma": 227.3,
+"last_ma": 215.38,
+"early": "Norian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Chonomori",
+"country": "Japan",
+"interval": "Lacian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Aulacoceratidae",
+"family": "Aulacoceratidae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "S. Niko and M. Ehiro. 2018. Aulacocerid coleoids from the Triassic of the South Kitakami Belt, northeast Japan. Bulletin of the Tohoku University Museum 17:1-8",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Shuji Niko, Masayuki Ehiro",
+"title": "Aulacocerid coleoids from the Triassic of the South Kitakami Belt, Northeast Japan",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "Three species of aulacocerid coleoids from the South Kitakami Belt of Northeast Japan deal herein. Miyagiteuthis gen.nov. is proposed for a Norian (Late Triassic) aulacoceratid species Dictyoconites nipponicus Shimizu and Mabuti, 1941, by taxonomic revisions of the original material and newly collected topotypes. The original two specimens of a Ladinian (Middle Triassic) xiphoteuthidid species Atractites hatai Bando, 1963, are revised and assigned this species to Choanoteuthis.A new xiphoteuthidid species Calliconites?shimizui is described from the Olenekian (Early Triassic) mudstones of the Osawa Formation in the Utatsu area."
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Miyagiteuthis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
+]
+},
+"Mojsisovicsteuthis": {
+"name": "Mojsisovicsteuthis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Mojsisovicsteuthis",
+"revid": 1340866679,
+"lead": "Mojsisovicsteuthis is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Kostak M, Schlögl J, Fuchs D, Havrila M, Kolar-Jurkovšek T, ",
+"title": "Rare Middle Triassic coleoids from Alpine-Carpathian system: A new records from Slovakia and their significance",
+"doi": "10.21203/rs.3.rs-3655162/v1",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/belemnoidea: Mojsisovicsteuthis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"images",
+"silhouette"
+]
+},
+"Naefia": {
+"name": "Naefia",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1992,
+"authors": "Ikuo OBATA",
+"title": "Notes on Cretaceous sea. 32. An enigmatic coleoid cephalopod Naefia.",
+"doi": null,
+"oa": false,
+"in_title": true,
+"abstract": ""
+},
+{
+"n": 2,
+"year": 1991,
+"authors": "Roger A. Hewitt, T. Yoshiike, Gerd E. G. Westermann",
+"title": "Shell microstructure and ecology of the Cretaceous coleoid cephalopod Naefia from the Santonian of Japan",
+"doi": "10.1016/0195-6671(91)90026-9",
+"oa": false,
+"in_title": true,
+"abstract": ""
+},
+{
+"n": 3,
+"year": 1991,
+"authors": "Harutoyo Hirano, Ikuwo Obata, M Ukishima",
+"title": "Naefia matsumotoi, a unique coleoid (Cephalopoda) from the Upper Cretaceous of Japan",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 4,
+"year": 1986,
+"authors": "Peter Doyle",
+"title": "Naefia (Coleoidea) from the Late Cretaceous of southern India",
+"doi": "10.5281/zenodo.16092121",
+"oa": true,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2013,
+"authors": "Dirk Fuchs, Yasuhiro Iba, Christina Ifrim, Tomohiro Nishimur",
+"title": "Longibelus gen. nov., a new Cretaceous coleoid genus linking Belemnoidea and early Decabrachia",
+"doi": "10.1111/pala.12036",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2012,
+"authors": "Dirk Fuchs, Helmut Keupp, Pat Trask, Kazushige Tanabe",
+"title": "Taxonomy, morphology and phylogeny of Late Cretaceous spirulid coleoids (Cephalopoda) from Greenland and Canada",
+"doi": "10.1111/j.1475-4983.2011.01125.x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1999,
+"authors": "Larisa A. Doguzhaeva, Royal H. Mapes, Harry Mutvei",
+"title": "A Late Carboniferous Spirulid Coleoid from ahe Southern Mid-Continent (USA): Shell Wall Ultrastructure and Evolutionary Implications",
+"doi": "10.1007/978-1-4615-4837-9_5",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Naefia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
 "images",
 "silhouette"
 ]
@@ -9856,6 +12176,75 @@
 "silhouette"
 ]
 },
+"Ostenoteuthis": {
+"name": "Ostenoteuthis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2000,
+"authors": "Alessandro Garassino, Desmond Thomas Donovan",
+"title": "A New Family Of Coleoids From The Lower Jurassic Of Osteno, Northern Italy",
+"doi": "10.1111/1475-4983.00160",
+"oa": false,
+"in_title": false,
+"abstract": "The discovery of well preserved and almost complete fossil coleoid cephalopods near Osteno in northern Italy has allowed the original study of a single specimen by Pinna (1972) to be enhanced. The unusual structure of the ten arms, showing a clear differentiation in the shape of the arm hooks (long and thin on six arms and short and stocky on the other four), is a distinctive character which is not present in any Jurassic family of coleoids known to date. We distinguish two new genera: Ostenoteuthis, with the species O. siroi sp. nov., and Uncinoteuthis, with the species U. cuvieri sp. nov. The new family Ostenoteuthidae (Order uncertain) is erected for them. The systematic position of this "
+}
+],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+1,
+"life",
+"Ostenoteuthidae.jpg"
+],
+[
+3,
+"life",
+"Ostenoteuthis siroi.jpg"
+],
+[
+2,
+"fossil",
+"Ostenoteuthis siroi.JPG"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Ostenoteuthis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"silhouette"
+]
+},
 "Oxyteuthis": {
 "name": "Oxyteuthis",
 "extant": false,
@@ -10364,6 +12753,62 @@
 "silhouette": null,
 "distribution": null,
 "gaps": [
+"silhouette"
+]
+},
+"Palaeobelemnopsis": {
+"name": "Palaeobelemnopsis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Palaeobelemnopsis",
+"revid": 1340867632,
+"lead": "Palaeobelemnopsis is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Palaeobelemnopsis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"images",
 "silhouette"
 ]
 },
@@ -13555,6 +16000,79 @@
 "silhouette"
 ]
 },
+"Stenoconites": {
+"name": "Stenoconites",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gordon 1966",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Stenoconites idahoensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Stenoconites idahoensis",
+"authority": "Gordon 1966",
+"first_ma": 274.4,
+"last_ma": 251.902
+}
+],
+"age": {
+"first_ma": 274.4,
+"last_ma": 251.902,
+"early": "Roadian",
+"late": "Changhsingian",
+"source": "PBDB",
+"occurrences": 6
+},
+"formations": [
+{
+"formation": "Phosphoria",
+"country": "United States",
+"interval": "Roadian",
+"n": 5
+},
+{
+"formation": "Changxing",
+"country": "China",
+"interval": "Changhsingian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Aulacoceratidae",
+"family": "Aulacoceratidae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. Gordon. 1966. Permian coleoid cephalopods from the Phosphoria Formation in Idaho and Montana. United States Geological Survey Professional Paper 550-B:B28-B35",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Stenoconites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Subhastites": {
 "name": "Subhastites",
 "extant": false,
@@ -14111,6 +16629,63 @@
 "silhouette"
 ]
 },
+"Xiphoteuthis": {
+"name": "Xiphoteuthis",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Huxley 1864",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. A. Jeletzky. 1966. Comparative morphology, phylogeny, and classification of fossil Coleoidea. University of Kansas Paleontological Contributions, Mollusca 7:1-162",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1865,
+"authors": "John Phillips",
+"title": "III. Note on Xiphoteuthis elongata",
+"doi": "10.1017/s0016756800003186",
+"oa": true,
+"in_title": true,
+"abstract": "The very important addition to our knowledge of the Belemnitidæ contained in Professor Huxley's Memoir on Xiphoteuthis encourages the hope that, by following the steps of Mr. Day, we may clear up some other perplexities among the Cephalopoda of the Lias. One of the singular forms which presents itself for more complete inquiry is the fossil called by Mr. J. Sowerby Belemnites pistilliformis, found at Lyme-Regis. It is not the species so named by Blainville, which belongs to quite another part of the series of strata. The phragmocone is as yet undiscovered. If a considerable number of specimens be examined, including varieties of figure—club-shaped, fusiform, and subcylindrical,—there will ap"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Xiphoteuthis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Youngibelus": {
 "name": "Youngibelus",
 "extant": false,
@@ -14227,6 +16802,81 @@
 "distribution": null,
 "gaps": [
 "formations",
+"silhouette"
+]
+},
+"Zugmontites": {
+"name": "Zugmontites",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Xiphoteuthididae",
+"family": "Xiphoteuthididae",
+"order": "Aulacoceratida",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Zugmontites",
+"revid": 1340872001,
+"lead": "Zugmontites is a genus of belemnite, an extinct group of cephalopods. == See also == Belemnite List of belemnites == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera (Cephalopoda entry)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Martin Košťák, Ján Schlögl, Dirk Fuchs, Milan Havrila, Tea K",
+"title": "Rare Middle Triassic coleoids from the Alpine-Carpathian system: new records from Slovakia and their significance",
+"doi": "10.1186/s13358-024-00316-7",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "Kostak M, Schlögl J, Fuchs D, Havrila M, Kolar-Jurkovšek T, ",
+"title": "Rare Middle Triassic coleoids from Alpine-Carpathian system: A new records from Slovakia and their significance",
+"doi": "10.21203/rs.3.rs-3655162/v1",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/belemnoidea: Zugmontites.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"images",
 "silhouette"
 ]
 }

@@ -5,10 +5,12 @@
   "Aulacocerida",
   "Phragmoteuthida",
   "Belemnoteuthida",
-  "Diplobelida"
+  "Diplobelida",
+  "Aulacoceratidae",
+  "Xiphoteuthididae"
  ],
  "exclude": [],
- "pbdb_base": "Belemnoidea,Belemnitida,Aulacocerida,Phragmoteuthida,Belemnoteuthida,Diplobelida",
+ "pbdb_base": "Aulacoceratoidea,Xiphoteuthidoidea",
  "date": "2027-01-02",
  "since": 2024,
  "wikipedia_config": {
@@ -41,7 +43,10 @@
     "Phragmoteuthididae",
     "Salpingoteuthididae",
     "Sinobelemnitidae",
-    "Sueviteuthidae"
+    "Sueviteuthidae",
+    "Aulacoceratidae",
+    "Xiphoteuthididae",
+    "Dictyoconitidae"
    ],
    "depth": 2
   },
@@ -50,7 +55,9 @@
    "Aulacocerida",
    "Phragmoteuthida",
    "Belemnoteuthida",
-   "Diplobelida"
+   "Diplobelida",
+   "Aulacoceratidae",
+   "Xiphoteuthididae"
   ],
   "source": "clades and families (automatic)"
  },
@@ -82,7 +89,10 @@
   "Category:Phragmoteuthididae",
   "Category:Salpingoteuthididae",
   "Category:Sinobelemnitidae",
-  "Category:Sueviteuthidae"
+  "Category:Sueviteuthidae",
+  "Category:Aulacoceratidae",
+  "Category:Xiphoteuthididae",
+  "Category:Dictyoconitidae"
  ],
  "gbif_missing": [
   "Aulacocerida",
@@ -115,7 +125,9 @@
   "Sinobelemnitidae",
   "Sueviteuthidae",
   "Phragmoteuthida",
-  "Diplobelida"
+  "Diplobelida",
+  "Aulacoceratidae",
+  "Xiphoteuthididae"
  ],
  "valid": {
   "Acanthoteuthis": {
@@ -1396,6 +1408,303 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Belemnitida",
    "wikipedia": null
+  },
+  "Actinoconites": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dictyoconitidae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Atractites": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Aulacoceras": {
+   "sources": [
+    "pbdb",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aulacoceratidae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Ausseites": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Austroteuthis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aulacoceratidae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Belemnotheutis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Breviatractites": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Buelowiteuthis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aulacoceratidae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Calliconites": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Chitinobelus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Choanoteuthis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Claviatractites": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Crassiatractites": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Delphinoteuthis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Dictyoconites": {
+   "sources": [
+    "pbdb",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dictyoconitidae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Groenlandibelus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Longibelus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Metabelemnites": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Miyagiteuthis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aulacoceratidae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Mojsisovicsteuthis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Naefia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Ostenoteuthis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Palaeobelemnopsis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Stenoconites": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aulacoceratidae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Xiphoteuthis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
+  },
+  "Zugmontites": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Xiphoteuthididae",
+   "order": "Aulacoceratida",
+   "wikipedia": null
   }
  },
  "doubtful": {
@@ -1404,6 +1713,18 @@
    "family": "Passaloteuthidae",
    "authority": "d'Orbigny, 1842",
    "gbif_key": 8185100
+  },
+  "Kepingomites": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Aulacoceratidae",
+   "authority": "Chen, 1988",
+   "gbif_key": 4624250
+  },
+  "Xinjiangoconus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Aulacoceratidae",
+   "authority": "Chen, 1988",
+   "gbif_key": 4622630
   }
  },
  "rejected": {
@@ -1435,7 +1756,12 @@
   "Spirularostra": "GBIF: synonym of Spirulirostra d'Orbigny, 1842",
   "Spirulirostre": "GBIF: synonym of Spirulirostra d'Orbigny, 1842",
   "Tetrabelus": "GBIF: doubtful",
-  "Winkleriteuthis": "GBIF: doubtful"
+  "Winkleriteuthis": "GBIF: doubtful",
+  "Asteroconites": "PBDB: subjective synonym of Aulacoceras",
+  "Chitinoteuthis": "PBDB: nomen nudum Xiphoteuthis",
+  "Mesosceptron": "PBDB: subjective synonym of Atractites",
+  "Pachysceptron": "PBDB: subjective synonym of Austroteuthis",
+  "Prographularia": "PBDB: objective synonym of"
  },
  "other_volume": {},
  "leads": []
