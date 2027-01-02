@@ -1,0 +1,100 @@
+name: Schiosia
+rank: genus
+parent: caprinidae
+incertae_sedis: false
+placement_note: ''
+authority: Böhm 1892
+type_species: Schiosia bilinguis
+type_species_note: The only valid species.
+summary: A curled caprinid rudist with canals in its shell, from the Cenomanian, found in Italy, Turkey, Greece
+  and Croatia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Late Cretaceous
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Schiosia bilinguis
+  authority: Boehm 1927
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Abruzzo, Campania, Latina]
+  interval: Late Cenomanian–Turonian
+  occurrences: 9
+  ma: [89.8, 100.5]
+  id:
+  - unnamed-lepini-simbruini-mts-italy
+  - unnamed-maiella-mt-italy
+  - unnamed-matese-mts-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-akros-massif-caprinid-banks-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Antalya]
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-section-4-karain-turkey
+- formation: Yilani
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Denizli]
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: yilani-turkey
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Croatia
+  regions: []
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-sveti-damjan-section-island-of-cres-rudist-floatstone-rudstones-facies-c-croatia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Schiosia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Schiosia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

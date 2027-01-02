@@ -1,0 +1,115 @@
+name: Alencasterites
+rank: genus
+parent: radiolitidae
+incertae_sedis: false
+placement_note: ''
+authority: Pons et al. 2016
+type_species: Alencasterites mooretownensis
+type_species_note: The only valid species.
+summary: A cone-shaped radiolitid rudist, from the Campanian to the Maastrichtian, found in Jamaica, Costa Rica
+  and Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Alencasterites mooretownensis
+  authority: (Trechmann 1924)
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: original description
+formations:
+- formation: Guinea Corn
+  group: ''
+  members: [B3 Beds, LC1 Beds]
+  country: Jamaica
+  regions: [Clarendon, Clarendon Parish]
+  interval: Maastrichtian
+  occurrences: 5
+  ma: [66.0, 72.2]
+  id: guinea-corn-jamaica
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: O2
+  regions: []
+  interval: Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: unnamed-jablonski-raup-locality-189-o2
+- formation: El Viejo
+  group: ''
+  members: []
+  country: Costa Rica
+  regions: [Guanacaste]
+  interval: Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: el-viejo-costa-rica
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: MH
+  regions: []
+  interval: Campanian–Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: unnamed-wodejebato-guyot-odp-leg-144-874-144-877-mh
+- formation: Rio Grande
+  group: ''
+  members: []
+  country: Jamaica
+  regions: [Portland]
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: rio-grande-jamaica
+- formation: Rio Grande Limestone
+  group: ''
+  members: []
+  country: Jamaica
+  regions: []
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: rio-grande-limestone-jamaica
+- formation: Suchiapa
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Chiapas]
+  interval: Middle Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: suchiapa-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J.M. Pons, E. Vicens, and R. Schmidt-Effing. 2016. Campanian rudists (Hippuritida, Bivalvia) from Costa
+    Rica (Central America). Journal of Paleontology 90(2):211-238
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Alencasterites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Alencasterites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

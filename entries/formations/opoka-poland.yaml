@@ -5,17 +5,18 @@ group: ''
 country: Poland
 regions: []
 location:
-  lat: 51.1
-  lng: 21.8
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 51.333
+  lng: 21.95
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., shallow subtidal indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['27818', '28084', '116896']
-includes: []
+environment: [peritidal, marine indet., shallow subtidal indet.]
+lithology: ['"limestone"', marl, '"carbonate"']
+pbdb_collections: ['27818', '27819', '27822', '28080', '28081', '28084', '116896']
+includes:
+- PBDB collection “Bochotnica, Middle Vistula Valley-marly opoka” has no formation but is a locality of the Opoka.
 summary: ''
 paleoenvironment: ''
 sources:

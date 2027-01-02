@@ -1,0 +1,116 @@
+name: Medeella
+rank: genus
+parent: radiolitidae
+incertae_sedis: false
+placement_note: ''
+authority: Parona 1924
+type_species: Medeella zignana
+type_species_note: The only valid species.
+summary: A cone-shaped radiolitid rudist, from the Cenomanian, found in Italy, Greece, Slovenia and other countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 66
+  early_interval: Cenomanian
+  late_interval: Late Cretaceous
+  pbdb_occurrences: 29
+  note: ''
+species:
+- name: Medeella zignana
+  authority: (Pirona 1869)
+  first_ma: 85.7
+  last_ma: 66
+  interval: Santonian–Late Cretaceous
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Apulia, Benevento, Frosinone, Goggia, Latium, Naples, Rome, Salemo, Salerno]
+  interval: Santonian–Campanian
+  occurrences: 18
+  ma: [72.2, 85.7]
+  id:
+  - unnamed-camposauro-group-italy
+  - unnamed-gargano-area-italy
+  - unnamed-m-soprano-m-sottano-group-italy
+  - unnamed-maddalena-mts-southern-apennines-italy
+  - unnamed-matese-mts-italy
+  - unnamed-monte-maggiore-mt-napels-italy
+  - unnamed-murge-area-italy
+  - unnamed-prenestini-mts-italy
+  - unnamed-simbruini-ernici-mts-italy
+  - unnamed-sorrento-peninsula-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Boeotia]
+  interval: Late Santonian–Campanian
+  occurrences: 5
+  ma: [72.2, 85.7]
+  id: unnamed-chironaea-livadia-greece-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Slovenia
+  regions: []
+  interval: Santonian–Campanian
+  occurrences: 3
+  ma: [72.2, 85.7]
+  id:
+  - unnamed-lijak-brook-rudist-bioherm-slovenia
+  - unnamed-nanos-mountain-upper-interval-medium-part-slovenia
+- formation: Melissano Limestone
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Late Campanian–Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: melissano-limestone-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Albania
+  regions: []
+  interval: Coniacian
+  occurrences: 1
+  ma: [85.7, 89.8]
+  id: unnamed-selce-rudist-biostrome-albania
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Romania
+  regions: []
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-ohaba-locality-romania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: T. Steuber. 1999. Cretaceous rudists of Boeotia, Central Greece. Special Papers in Palaeontology 61:5-229
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Medeella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Medeella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

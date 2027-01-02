@@ -1,0 +1,120 @@
+name: Pseudosabinia
+rank: genus
+parent: radiolitidae
+incertae_sedis: false
+placement_note: ''
+authority: Morris and Skelton 1995
+type_species: Pseudosabinia klinghardti
+type_species_note: The only valid species.
+summary: A cone-shaped radiolitid rudist, from the Santonian to the Maastrichtian, found in Italy, Romania, Turkey
+  and other countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 66
+  early_interval: Santonian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Pseudosabinia klinghardti
+  authority: (Boehm 1927)
+  first_ma: 85.7
+  last_ma: 66
+  interval: Santonian–Maastrichtian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Romania
+  regions: [Alba]
+  interval: Late Santonian–Early Campanian
+  occurrences: 3
+  ma: [72.2, 85.7]
+  id:
+  - unnamed-magura-hill-sixth-sandstone-romania
+  - unnamed-magura-hill-third-marl-romania
+- formation: Ciolo Limestone
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: ciolo-limestone-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id:
+  - unnamed-cape-doukato-lefkas-island-greece
+  - unnamed-porto-vromi-zakynthos-island-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Turkey
+  regions: []
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: unnamed-jablonski-raup-locality-229-turkey
+- formation: Cesarea Limestone
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: cesarea-limestone-italy
+- formation: Pucisca
+  group: ''
+  members: [Brac Marbles]
+  country: Croatia
+  regions: []
+  interval: Middle Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: pucisca-croatia
+- formation: Terbüzek
+  group: ''
+  members: []
+  country: Turkey
+  regions: []
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: terbuzek-turkey
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: T. Korbar, B. C. Tesovic, I. Radovanovic, K. Krizmanic, T. Steuber, and P. W. Skelton. 2010. Campanian Pseudosabinia
+    from the Pucisca Formation on the island of Hvar (Adriatic Sea, Croatia). Turkish Journal of Earth Sciences
+    19:721-731
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudosabinia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudosabinia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

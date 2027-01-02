@@ -5,16 +5,21 @@ group: ''
 country: Spain
 regions: [Aragón, Cataluña]
 location:
-  lat: 42.217
-  lng: 0.817
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 42.167
+  lng: 0.833
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., delta front, deltaic indet., marine indet.]
-lithology: [sandstone, not reported, marl]
-pbdb_collections: ['38677', '45435', '67004', '219291']
+environment:
+- shallow subtidal indet.
+- terrestrial indet.
+- delta front
+- deltaic indet.
+- marine indet.
+lithology: ['"limestone"', sandstone, not reported, marl]
+pbdb_collections: ['38677', '45435', '67004', '74607', '74608', '74609', '219291']
 includes: []
 summary: ''
 paleoenvironment: ''

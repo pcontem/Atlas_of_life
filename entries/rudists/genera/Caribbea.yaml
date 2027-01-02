@@ -1,0 +1,70 @@
+name: Caribbea
+rank: genus
+parent: hippuritidae
+incertae_sedis: false
+placement_note: ''
+authority: Grubic 2004
+type_species: Caribbea muellerriedi
+type_species_note: The only valid species.
+summary: A horn-shaped hippuritid rudist, from the Maastrichtian, found in Mexico and Puerto Rico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Caribbea muellerriedi
+  authority: Vermunt 1937
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Cardenas
+  group: ''
+  members: [Upper]
+  country: Mexico
+  regions: []
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: cardenas-mexico
+- formation: El Rayo
+  group: ''
+  members: []
+  country: Puerto Rico
+  regions: []
+  interval: Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: el-rayo-puerto-rico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: P. W. Skelton. 2013. Rudist classification for the revised Bivalvia volumes of the "Treatise on Invertebrate
+    Paleontology". Caribbean Journal of Earth Science 45:9-33
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Caribbea (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caribbea
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Other organisms or things share this name; their Wikipedia article and pictures were left out.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

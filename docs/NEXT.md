@@ -30,12 +30,27 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 6 | Archaeocyaths | written 2027-01-01 (320) | `data/archaeocyatha` |
 | 7 | Heteromorph ammonoids (Ancyloceratina, with the uncoiled ammonoids of the Triassic and Jurassic) | written 2027-01-01 (287) | `data/heteromorphs` |
 | – | Palaeozoic winged insects (griffinflies, palaeodictyopterans and relatives) | 294 | `data/palaeoptera1` |
-| – | Rudists (Hippuritida) | 202 | `data/rudists` |
+| 8 | Rudists (Hippuritida) | written 2027-01-02 (200) | `data/raw-rudists` |
 
 Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The insects and rudists above were sized on 2027-01-01 and not collected. The other trilobites, and the groups listed as `selected` in `data/census/scope.yaml`, are written as a selection (CLAUDE.md §4.11).
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Rudists (2027-01-02)
+
+Done: atlas.yml run 221, 20 clade entries, 200 genus drafts, 7 excluded synonyms of PBDB. Summaries of 63 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
+Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `rudists`.
+
+Open:
+- **Genera known only as names**: about 50 genera have no age and no locality in PBDB (many named by Mitchell 2013 and in Yugoslav and Romanian papers).
+- **Synonyms still counted as valid by PBDB** and sunk by GBIF: *Agria* (Agriopleura), *Caprinella* (Ichthyosarcolites), *Kuehnia*, *Kurtinia* and *Parasauvagesia* (Joufia), *Eodiceras*, *Megadiceras*, *Mesodiceras* and *Paradiceras* (Epidiceras), *Trechmannella* (Dictyoptychus), *Rajka* and *Synodontites* (Biradiolites), *Rhedensia* (Vaccinites), *Batolites* (Hippurites), *Kipia* (Caprina). A note in each entry; check against the Treatise.
+- **Replacement names**: *Tekirdagensis* (for *Favus*; PBDB spells it *Tekirdagia*) and *Orestella* (for *Orestia*) follow GBIF. *Oryxia* and *Sawkinsonia* are not in PBDB: ages and localities to be filled from Rineau and Villier 2018 and Mitchell 2013.
+- **Homonyms**: *Caprina* and *Plagioptychus* were in `excluded.yaml` as junior homonyms used for a goat-antelope and a condylarth; the rudists own the names, so those two items were taken out. *Carinella* stays excluded as a conodont. *Lapeirousia*, *Sauvagesia*, *Rousselia* and *Orbignya* are also plants.
+- **Lithiotids** (*Lithocalamus* and other reef clams of the Early Jurassic) wait for the other bivalves.
+- **New genera in papers, not in the databases**: *Saalidiceras* (Schneider and others 2026), *Valclusella* (Masse and others 2026).
+- **Pictures**: 15 genera have one. The figures of open-access papers still did not load from Europe PMC.
+- **Wrong spellings in PBDB**: most occurrences of *Ichthyosarcolites* stand under *Icthyosarcolites*.
 
 # Heteromorph ammonoids (2027-01-01)
 

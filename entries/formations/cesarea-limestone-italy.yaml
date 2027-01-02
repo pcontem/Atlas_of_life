@@ -5,17 +5,19 @@ group: ''
 country: Italy
 regions: []
 location:
-  lat: 40.05
-  lng: 18.41
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 40.042
+  lng: 18.42
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
-  last_ma: 72.2
+  last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['82393']
-includes: []
+environment: [carbonate indet., offshore indet., 'reef, buildup or bioherm']
+lithology: [wackestone, '"limestone"', mudstone]
+pbdb_collections: ['67085', '82392', '82393', '82394']
+includes:
+- PBDB collection “Santa Cesarea, Salentine Peninsula, Apulia” has no formation but is a locality of the Cesarea
+  Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -1,0 +1,84 @@
+name: Tepeyacia
+rank: genus
+parent: polyconitidae
+incertae_sedis: false
+placement_note: ''
+authority: Palmer 1928
+type_species: ''
+type_species_note: ''
+summary: A cone-shaped polyconitid rudist, from the Albian to the Cenomanian, found in Mexico and Cuba.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 93.9
+  early_interval: Albian
+  late_interval: Cenomanian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tepeyacia corrugata
+  authority: Palmer 1928
+  first_ma: 113.2
+  last_ma: 93.9
+  interval: Albian–Cenomanian
+  reference: ''
+- name: Tepeyacia gregaria
+  authority: (Palmer 1928)
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: ''
+formations:
+- formation: Mal Paso
+  group: ''
+  members: [upper]
+  country: Mexico
+  regions: []
+  interval: Albian
+  occurrences: 1
+  ma: [100.5, 113.2]
+  id: mal-paso-mexico
+- formation: Provincial
+  group: ''
+  members: []
+  country: Cuba
+  regions: []
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: provincial-cuba
+- formation: Alisitos
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Baja California]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: alisitos-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. H. Palmer. 1928. The rudistids of southern Mexico. Occasional Papers of the California Academy of Sciences
+    14:1-137
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tepeyacia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tepeyacia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

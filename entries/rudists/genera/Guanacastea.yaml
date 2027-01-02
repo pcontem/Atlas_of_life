@@ -1,0 +1,108 @@
+name: Guanacastea
+rank: genus
+parent: radiolitidae
+incertae_sedis: false
+placement_note: ''
+authority: Pons et al. 2016
+type_species: ''
+type_species_note: ''
+summary: A cone-shaped radiolitid rudist, from the Santonian to the Maastrichtian, found in Jamaica, Costa Rica,
+  Peru and other countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 66
+  early_interval: Santonian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 36
+  note: ''
+species:
+- name: Guanacastea costaricaensis
+  authority: Pons et al. 2016
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+- name: Guanacastea jamaicensis
+  authority: (Trechmann 1924)
+  first_ma: 85.7
+  last_ma: 66
+  interval: Santonian–Maastrichtian
+  reference: ''
+formations:
+- formation: Guinea Corn
+  group: ''
+  members: [B3 Beds, LC1 Beds]
+  country: Jamaica
+  regions: [Clarendon, Clarendon Parish]
+  interval: Late Maastrichtian
+  occurrences: 31
+  ma: [66.0, 72.2]
+  id: guinea-corn-jamaica
+- formation: El Viejo
+  group: ''
+  members: []
+  country: Costa Rica
+  regions: [Guanacaste]
+  interval: Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: el-viejo-costa-rica
+- formation: La Mesa
+  group: ''
+  members: [Upper]
+  country: Peru
+  regions: []
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: la-mesa-peru
+- formation: Ixcoy
+  group: ''
+  members: []
+  country: Guatemala
+  regions: []
+  interval: Campanian–Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: ixcoy-guatemala
+- formation: Collades de Basturs
+  group: ''
+  members: []
+  country: Spain
+  regions: []
+  interval: Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: collades-de-basturs-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J.M. Pons, E. Vicens, and R. Schmidt-Effing. 2016. Campanian rudists (Hippuritida, Bivalvia) from Costa
+    Rica (Central America). Journal of Paleontology 90(2):211-238
+- kind: literature
+  text: Alexander N. Zimmerman, Claudia C. Johnson, George E. Phillips, Dana Joseph Ehret 2023. Taxonomy and paleobiogeography
+    of rudist bivalves from Upper Cretaceous strata, Gulf Coastal Plain and Puerto Rico, USA. Journal of Paleontology.
+    doi:10.1017/jpa.2022.104
+  url: https://doi.org/10.1017/jpa.2022.104
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Guanacastea (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Guanacastea
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
