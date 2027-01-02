@@ -5,16 +5,21 @@ group: Slite
 country: Sweden
 regions: [Gotland]
 location:
-  lat: 57.675
-  lng: 18.517
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 57.717
+  lng: 18.8
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 432.9
   last_ma: 426.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal ramp, carbonate indet., 'reef, buildup or bioherm']
+environment:
+- open shallow subtidal
+- deep subtidal ramp
+- carbonate indet.
+- reef, buildup or bioherm
 lithology: ['"limestone"', marl]
-pbdb_collections: ['13597', '13632', '13633', '192273']
+pbdb_collections: ['13543', '13544', '13545', '13546', '13547', '13548', '13549', '13597', '13598', '13632', '13633',
+  '192273']
 includes:
 - PBDB collection “Stora Karlsö Island, Slite Group” has no formation but is a locality of the Slite Beds.
 summary: ''

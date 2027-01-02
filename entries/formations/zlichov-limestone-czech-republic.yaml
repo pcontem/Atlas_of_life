@@ -1,20 +1,41 @@
 id: zlichov-limestone-czech-republic
 name: Zlichov Limestone
 rank: formation
-group: ''
+group: Branik Limestone
 country: Czech Republic
-regions: [Barrandia]
+regions: [Barrandia, Cernosice, Morina, Vitice]
 location:
-  lat: 50.017
-  lng: 14.35
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 49.986
+  lng: 14.283
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 410.62
   last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., deep subtidal indet., marine indet.]
+environment:
+- carbonate indet.
+- shallow subtidal indet.
+- deep subtidal indet.
+- marine indet.
 lithology: ['"limestone"', grainstone, mudstone, lime mudstone]
-pbdb_collections: ['10460', '10462', '12112', '78277', '78279', '229100']
+pbdb_collections:
+- '10460'
+- '10462'
+- '12112'
+- '78277'
+- '78279'
+- '80664'
+- '80665'
+- '80666'
+- '80695'
+- '80696'
+- '80697'
+- '80698'
+- '80699'
+- '80700'
+- '229100'
+- '231007'
+- '231008'
 includes: []
 summary: ''
 paleoenvironment: ''

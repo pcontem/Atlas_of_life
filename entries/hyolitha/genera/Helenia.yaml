@@ -1,0 +1,61 @@
+name: Helenia
+rank: genus
+parent: hyolithidae
+incertae_sedis: false
+placement_note: ''
+authority: Walcott 1890
+type_species: Helenia bella
+type_species_note: The only valid species.
+summary: A name given to the loose curved struts of hyoliths before anyone knew what they were.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 516.2
+  last_ma: 506.5
+  early_interval: Series 2
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Helenia bella
+  authority: Walcott 1890
+  first_ma: 516.2
+  last_ma: 506.5
+  interval: Series 2
+  reference: original description
+formations:
+- formation: Brigus
+  group: ''
+  members: []
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Branchian
+  occurrences: 1
+  ma: [506.5, 516.2]
+  id: brigus-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: C. D. Walcott. 1890. Descriptive notes of new genera and species from the Lower Cambrian or Olenellus zone
+    of North America. Proceedings of the United States National Museum 12:33-46
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Helenia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Helenia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'Walcott (1890) gave the name to loose struts (helens) of hyoliths: a form name for a part of the animal. Candidate
+    for excluded.yaml.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

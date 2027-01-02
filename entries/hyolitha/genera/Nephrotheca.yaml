@@ -1,0 +1,137 @@
+name: Nephrotheca
+rank: genus
+parent: novitatidae
+incertae_sedis: false
+placement_note: ''
+authority: Marek 1966
+type_species: ''
+type_species_note: ''
+summary: An orthothecid hyolith with a hollowed lower side, from the Cambrian to the Ordovician of Morocco, the
+  Czech Republic and Germany, named by Marek in 1966.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 508.2
+  last_ma: 445.2
+  early_interval: Series 2-Miaolingian
+  late_interval: Katian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Nephrotheca betula
+  authority: Valent et al. 2012
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Nephrotheca ruderalis
+  authority: Marek 1989
+  first_ma: 508.2
+  last_ma: 445.2
+  interval: Series 2-Miaolingian–Katian
+  reference: ''
+- name: Nephrotheca sarkaensis
+  authority: (Novák 1891)
+  first_ma: 469.4
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: ''
+formations:
+- formation: Upper Fezouata
+  group: ''
+  members: [Lower, Middle]
+  country: Morocco
+  regions: [Tarfaya]
+  interval: Floian
+  occurrences: 2
+  ma: [471.3, 477.1]
+  id: upper-fezouata-morocco
+- formation: Sarka
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Sarka
+  occurrences: 1
+  ma: [463.3, 469.4]
+  id: sarka-czech-republic
+- formation: Dobrotiva
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Dobrotivian
+  occurrences: 1
+  ma: [459.7, 461.0]
+  id: dobrotiva-czech-republic
+- formation: Lower Ktaoua
+  group: ''
+  members: [Jbel Tafersikt]
+  country: Morocco
+  regions: []
+  interval: Berounian
+  occurrences: 1
+  ma: [450.1, 459.7]
+  id: lower-ktaoua-morocco
+- formation: Tannenknock
+  group: ''
+  members: [Galgenberg]
+  country: Germany
+  regions: []
+  interval: Undillan
+  occurrences: 1
+  ma: [500.5, 503.0]
+  id: tannenknock-germany
+- formation: Kraluv Dvur
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Praha]
+  interval: Kralodvorian
+  occurrences: 1
+  ma: [445.2, 450.1]
+  id: kraluv-dvur-czech-republic
+- formation: Exsulans Limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Scania]
+  interval: Solvan
+  occurrences: 1
+  ma: [504.5, 508.2]
+  id: exsulans-limestone-sweden
+- formation: Mójcza Limestone
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: mojcza-limestone-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Marek. 1966. New hyolithid genera from the Ordovician of Bohemia. Casopis Narodního Musea, oddíl prírodovedny
+    135:89-92
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nephrotheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nephrotheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - Name shared with a plant; pictures left out.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

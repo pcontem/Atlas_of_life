@@ -1,0 +1,86 @@
+name: Guduguwan
+rank: genus
+parent: circothecidae
+incertae_sedis: false
+placement_note: ''
+authority: Kruse 1990
+type_species: Guduguwan hardmani
+type_species_note: The only valid species.
+summary: An orthothecid hyolith with a round shell, from the Cambrian of Australia, named by Kruse in 1990.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 511.2
+  last_ma: 497
+  early_interval: Stage 4
+  late_interval: Miaolingian
+  pbdb_occurrences: 20
+  note: ''
+species:
+- name: Guduguwan hardmani
+  authority: (Foord 1890)
+  first_ma: 511.2
+  last_ma: 497
+  interval: Stage 4–Miaolingian
+  reference: original description
+formations:
+- formation: Tindall Limestone
+  group: Daly River
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Middle Cambrian
+  occurrences: 16
+  ma: [497.0, 506.5]
+  id: tindall-limestone-australia
+- formation: Montejinni Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Ordian
+  occurrences: 2
+  ma: [508.0, 511.2]
+  id: montejinni-limestone-australia
+- formation: Gum Ridge
+  group: ''
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: gum-ridge-australia
+- formation: Beetle Creek
+  group: ''
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Templetonian
+  occurrences: 1
+  ma: [504.5, 508.0]
+  id: beetle-creek-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: P. D. Kruse. 1990. Cambrian palaeontology of the Daly Basin. Northern Territory Geological Survey 7:1-58
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Guduguwan (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Guduguwan
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

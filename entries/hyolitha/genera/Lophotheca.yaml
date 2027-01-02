@@ -1,0 +1,115 @@
+name: Lophotheca
+rank: genus
+parent: orthothecida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Orthothecida.
+authority: Qian 1978
+type_species: Lophotheca costellata
+type_species_note: The only valid species.
+summary: An orthothecid, a small cone-shelled animal with a lid, from the Cambrian of China and Russia, named by
+  Qian in 1978.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 538.8
+  last_ma: 521
+  early_interval: Fortunian
+  late_interval: Stage 2
+  pbdb_occurrences: 26
+  note: ''
+species:
+- name: Lophotheca costellata
+  authority: Qian 1978
+  first_ma: 530.7
+  last_ma: 521
+  interval: Terreneuvian–Stage 2
+  reference: original description
+formations:
+- formation: Huangshandong
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Meishucunian
+  occurrences: 9
+  ma: [521.0, 530.7]
+  id: huangshandong-china
+- formation: Dengying
+  group: ''
+  members: [Tianzhushan, Zhongyicun]
+  country: China
+  regions: [Hubei, Yunnan]
+  interval: Jinnigian–Meishucunian
+  occurrences: 5
+  ma: [521.0, 538.8]
+  id: dengying-china
+- formation: Yanjiahe
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Meishucunian
+  occurrences: 4
+  ma: [521.0, 530.7]
+  id: yanjiahe-china
+- formation: Pestrotsvet
+  group: ''
+  members: [Sunnagin]
+  country: Russia
+  regions: [Khabarovsk Krai, Siberia]
+  interval: Nemakit-Daldynian
+  occurrences: 3
+  ma: [525.5, 538.8]
+  id: pestrotsvet-russia
+- formation: Ust-Yudoma
+  group: ''
+  members: [III]
+  country: Russia
+  regions: [Siberia]
+  interval: Manykaian–Nemakit-Daldynian
+  occurrences: 2
+  ma: [525.5, 538.8]
+  id: ust-yudoma-russia
+- formation: Medvezhin
+  group: ''
+  members: ['2', '4']
+  country: Russia
+  regions: [Krasnoyarsk Krai, Siberia]
+  interval: Tommotian
+  occurrences: 2
+  ma: [521.0, 525.5]
+  id: medvezhin-russia
+- formation: Yurtus
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: yurtus-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Y. Qian. 1978. The early Cambrian hyolithids in central and southwest China and their stratigraphical significance.
+    Memoirs of Nanjing Institute of Geology and Palaeontology 11:1-43
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lophotheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lophotheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

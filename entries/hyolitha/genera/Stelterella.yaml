@@ -1,0 +1,59 @@
+name: Stelterella
+rank: genus
+parent: crispatellidae
+incertae_sedis: false
+placement_note: ''
+authority: Malinky 2002
+type_species: Stelterella cymbrium
+type_species_note: The only valid species.
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Ordovician of Sweden.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 461.4
+  last_ma: 459.7
+  early_interval: Darriwilian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Stelterella cymbrium
+  authority: (Holm 1893)
+  first_ma: 461.4
+  last_ma: 459.7
+  interval: Darriwilian
+  reference: original description
+formations:
+- formation: Seby Limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Siljan]
+  interval: Lasnamagi
+  occurrences: 1
+  ma: [459.7, 461.4]
+  id: seby-limestone-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. M. Malinky. 2002. A revision of early to mid Ordovician hyoliths from Sweden. Palaeontology 45(3):511-555
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stelterella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stelterella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

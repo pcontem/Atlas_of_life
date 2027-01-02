@@ -1857,3 +1857,10 @@ Sources: the Wikipedia revisions cited in the clade entries, Doyle and Shakides 
 - **Belemnitida**, **Aulacocerida**, **Phragmoteuthida** and **Diplobelida** hang from Coleoidea one by one. Belemnoidea gets no clade: recent studies find the living ten-armed cephalopods inside it.
 - ***Belemnella***, ***Belemnellocamax***, ***Belemnocamax***, ***Gonioteuthis*** and ***Neobelemnella*** stand in Belemnitellidae; ***Cylindroteuthis***, ***Acroteuthis***, ***Pachyteuthis*** and ***Simobelus*** in Cylindroteuthididae; ***Oxyteuthis***, ***Aulacoteuthis*** and ***Praeoxyteuthis*** in Oxyteuthididae; ***Peratobelus*** in Dimitobelidae; ***Pseudodicoelites*** and ***Lenobelus*** in Pseudodicoelitidae; ***Conobelus*** and ***Pachyduvalia*** in Duvaliidae. PBDB gives most of them no family, and files *Cylindroteuthis* and *Acroteuthis* in Belemnitidae.
 - ***Ostenoteuthis*** stands directly in Coleoidea, *incertae sedis*.
+
+## 2027-01-02 — Hyoliths, tentaculites and machaeridians
+Sources: the Wikipedia revisions cited in the clade entries, Moysiuk and others 2017, Liu and others 2020, Farsan 1994, Vinn and Zatoń 2012, Zatoń and Olempska 2017, Vinther and others 2008, PBDB.
+- **Hyolitha** and **Tentaculita** hang from Spiralia: their link to the lophophorates is supported by soft parts and shell structure but still debated, and the lophophorates have no clade here. **Machaeridia** hangs from Annelida.
+- **Two orders of hyoliths**: the families of Sulcavitida (PBDB) stand in Hyolithida, and Circothecida and Exilithecida in Orthothecida, as in the cited reviews. Toxeumorphorida gets no clade: its three genera stand in Hyolitha, *incertae sedis*.
+- **Cornulitidae**, **Gonionowakiidae** and **Procorniculinidae** stand for orders of one family. Microconchida, Cornulitida and Trypanoporida sit beside Tentaculitida, not inside it as in PBDB.
+- ***Pedunculotheca*** stands directly in Hyolitha (Sun and others 2018); ***Cupitheca*** too, *incertae sedis*, since it mixes features of both orders.

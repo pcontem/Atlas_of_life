@@ -1,0 +1,73 @@
+name: Turmalites
+rank: genus
+parent: turmalitidae
+incertae_sedis: false
+placement_note: ''
+authority: Ljaschenko 1969
+type_species: ''
+type_species_note: ''
+summary: A volynitid, a small ringed cone, from the Silurian to the Devonian of Sweden and Vietnam, named by Ljaschenko
+  in 1969.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 432.9
+  last_ma: 410.62
+  early_interval: Sheinwoodian
+  late_interval: Early Devonian
+  pbdb_occurrences: 13
+  note: ''
+species: []
+formations:
+- formation: Slite Beds
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Gotland]
+  interval: Sheinwoodian
+  occurrences: 10
+  ma: [430.6, 432.9]
+  id: slite-beds-sweden
+- formation: Hogklint
+  group: ''
+  members: [Unit B]
+  country: Sweden
+  regions: [Gotland]
+  interval: Sheinwoodian
+  occurrences: 2
+  ma: [430.6, 432.9]
+  id: hogklint-sweden
+- formation: Bac Bun
+  group: ''
+  members: []
+  country: Vietnam
+  regions: []
+  interval: Lochkovian–Pragian
+  occurrences: 1
+  ma: [410.62, 419.62]
+  id: bac-bun-vietnam
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Turmalites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Turmalites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

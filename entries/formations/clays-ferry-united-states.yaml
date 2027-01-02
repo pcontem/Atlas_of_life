@@ -1,21 +1,42 @@
 id: clays-ferry-united-states
 name: Clays Ferry
 rank: formation
-group: ''
+group: Genesee
 country: United States
-regions: [Kentucky, Maryland, New York, Ohio, Virginia]
+regions: [Alaska, Kentucky, Maryland, New York, Ohio, Virginia]
 location:
   lat: 38.308
   lng: -84.845
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 453.8
   last_ma: 445.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore ramp, marine indet., deep subtidal ramp, offshore]
+environment:
+- offshore ramp
+- deep subtidal ramp
+- marine indet.
+- offshore
+- open shallow subtidal
 lithology: [grainstone, '"limestone"', packstone]
-pbdb_collections: ['349', '34563', '48772', '48773', '48776', '48778', '48779', '48781', '48788', '72697', '100247',
-  '100348', '100539']
+pbdb_collections:
+- '349'
+- '34563'
+- '48772'
+- '48773'
+- '48776'
+- '48778'
+- '48779'
+- '48781'
+- '48788'
+- '48814'
+- '48816'
+- '48818'
+- '72697'
+- '72746'
+- '100247'
+- '100348'
+- '100539'
 includes:
 - PBDB collection “Onniella-Sowerbyella community, Kope and Clays Ferry Fms.” has no formation but is a locality
   of the Clays Ferry.

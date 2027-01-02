@@ -1,0 +1,98 @@
+name: Lenatheca
+rank: genus
+parent: orthothecidae
+incertae_sedis: false
+placement_note: ''
+authority: Rozanov et al. 1969
+type_species: Lenatheca groenlandica
+type_species_note: The only valid species.
+summary: An orthothecid, a small cone-shelled animal with a lid, from the Cambrian of Russia and China, named by
+  Rozanov et al. in 1969.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 530.7
+  last_ma: 512.1
+  early_interval: Terreneuvian
+  late_interval: Series 2
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Lenatheca groenlandica
+  authority: (Poulsen 1932)
+  first_ma: 521
+  last_ma: 512.1
+  interval: Stage 3–Series 2
+  reference: original description
+formations:
+- formation: Perekhod
+  group: ''
+  members: [II]
+  country: Russia
+  regions: [Sakha]
+  interval: Atdabanian–Botomian
+  occurrences: 5
+  ma: [512.1, 521.0]
+  id: perekhod-russia
+- formation: Tyuser
+  group: ''
+  members: ['5']
+  country: Russia
+  regions: [Yakutiya]
+  interval: Tommotian
+  occurrences: 3
+  ma: [521.0, 525.5]
+  id: tyuser-russia
+- formation: Emyaksin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Atdabanian–Botomian
+  occurrences: 2
+  ma: [512.1, 521.0]
+  id: emyaksin-russia
+- formation: Huangshandong
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: huangshandong-china
+- formation: Pestrotsvet
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sakha]
+  interval: Tommotian
+  occurrences: 1
+  ma: [521.0, 525.5]
+  id: pestrotsvet-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Y. Rozanov, V. V. Missarzhevsky, N. A. Volkova, L. G. Voronova, I. N. Krylov, B.M. Keller, I. K. Korolyuk,
+    K. Lendzion, R. Mikhnyar, N. G. Pykhova, and A. D. Sidorov. 1969. Tommotskiu jarus i problema nizhney granisty
+    kembriya [The Tommotian Stage and the Cambrian lower Boundary problem]. Trudy Geoligske Institut Leningrad 206:1-379
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lenatheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lenatheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -32,7 +32,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 9 | Palaeozoic winged insects (griffinflies, palaeodictyopterans and relatives) | written 2027-01-02 (304) | `data/raw-palaeoptera1` |
 | 10 | Early nautiloids: Endocerida, Bisonocerida, Actinocerida, Discosorida, Ascocerida | written 2027-01-02 (312) | `data/raw-cephalopoda1` |
 | 11 | Oncocerida (short-shelled nautiloids) | written 2027-01-02 (201) | `data/raw-cephalopoda2` |
-| – | Hyoliths, tentaculitoids, machaeridians | 333 | `data/hyolitha` |
+| 13 | Hyoliths, tentaculitoids, machaeridians | written 2027-01-02 (329) | `data/raw-hyolitha` |
 | – | Other extinct insect orders (Titanoptera, Caloneurodea, Protorthoptera…) | 367 | `data/insecta2` |
 | 12 | Belemnites and relatives | written 2027-01-02 (121) | `data/raw-belemnoidea` |
 | 8 | Rudists (Hippuritida) | written 2027-01-02 (200) | `data/raw-rudists` |
@@ -41,6 +41,21 @@ Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The l
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Hyoliths, tentaculites and armoured worms (2027-01-02)
+
+Done: atlas.yml run 228, 58 clade entries, 329 genus drafts, the excluded synonyms of PBDB. Summaries of 44 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
+Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `hyolitha`.
+
+Open:
+- **Genera known only as names**: 122 genera have no age in PBDB (Siberian hyoliths of Syssoiev and Valkov, tentaculites of Ljaschenko and Farsan), and 83 lack the author or the year.
+- **Families without a diagnosis**: about 30 families are known here only by the list of their genera. Read Farsan (1994) for the tentaculites and Malinky's revisions for the hyoliths.
+- **Catch-all names**: *Hyolithes*, *Orthotheca*, *Circotheca* and *Tentaculites* have PBDB ranges and species lists that take in other genera.
+- ***Helenia*** was named for loose struts of hyoliths. For the owner: move it to `excluded.yaml`?
+- **Doubtful hyoliths**: *Toxeumorphora*, *Pseudotoxeuma*, *Macrotheca*, *Glossolites*, *Ladatheca*, *Turcutheca*.
+- **Possible double spellings**: *Jacutolitus* (Yacutolituus), *Dilites* (Dilytes).
+- **Names shared with plants and places**: *Tetratheca*, *Ceratotheca*, *Nephrotheca*, *Sogdiana*: articles and pictures left out.
+- **Pictures**: 18 genera have one. Life restorations need the check of rule I4.
 
 # Belemnites and their cousins (2027-01-02)
 

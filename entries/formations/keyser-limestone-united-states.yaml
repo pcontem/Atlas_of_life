@@ -3,11 +3,14 @@ name: Keyser Limestone
 rank: formation
 group: ''
 country: United States
-regions: [West Virginia, 'West Virginia, Maryland, Pennsylvania']
+regions:
+- West Virginia
+- West Virginia, Maryland, Pennsylvania
+- West Virginia, Maryland, and Pennyslvania
 location:
-  lat: 39.543
-  lng: -78.312
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 39.637
+  lng: -77.657
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 422.7
   last_ma: 393.47
@@ -17,8 +20,9 @@ environment:
 - reef, buildup or bioherm
 - open shallow subtidal
 - deep subtidal ramp
+- peritidal
 lithology: [lime mudstone, grainstone, packstone, wackestone]
-pbdb_collections: ['650', '651', '26695', '26825']
+pbdb_collections: ['649', '650', '651', '26695', '26825']
 includes: []
 summary: ''
 paleoenvironment: ''
