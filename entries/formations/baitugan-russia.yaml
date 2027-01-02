@@ -5,9 +5,9 @@ group: ''
 country: Russia
 regions: [Kazan, Perm]
 location:
-  lat: 55.742
-  lng: 52.119
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lat: 55.817
+  lng: 52.758
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 277.3
   last_ma: 264.28
@@ -17,8 +17,20 @@ environment:
 - lagoonal
 - terrestrial indet.
 - lagoonal/restricted shallow subtidal
-lithology: ['"limestone"', '"shale"', claystone, not reported]
-pbdb_collections: ['116803', '117264', '122871', '189498', '197598', '197600', '197601', '197624', '197913']
+lithology: [claystone, '"limestone"', '"shale"', not reported]
+pbdb_collections:
+- '116456'
+- '116803'
+- '117264'
+- '122871'
+- '127928'
+- '155230'
+- '189498'
+- '197598'
+- '197600'
+- '197601'
+- '197624'
+- '197913'
 includes: []
 summary: ''
 paleoenvironment: ''

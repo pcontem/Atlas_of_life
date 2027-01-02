@@ -1,0 +1,60 @@
+name: Necrophasma
+rank: genus
+parent: necrophasmidae
+incertae_sedis: false
+placement_note: ''
+authority: Martynov 1925
+type_species: Necrophasma shabarovi
+type_species_note: The only valid species.
+summary: A slender early insect of the grasshopper line, from the Jurassic of Kazakhstan, named by Martynov in 1925.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 154.8
+  last_ma: 149.2
+  early_interval: Kimmeridgian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Necrophasma shabarovi
+  authority: Martynov 1925
+  first_ma: 154.8
+  last_ma: 149.2
+  interval: Kimmeridgian
+  reference: original description
+formations:
+- formation: Karabastau
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 154.8]
+  id: karabastau-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. V. Martynov. 1925. To the knowledge of fossil insects from Jurassic beds in Turkestan. 2. Raphidioptera
+    (continued), Orthoptera (s. l. ), Odonata, Neuroptera. Izvestiya Akademii Nauk 19(12-15):569-598
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Necrophasma (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Necrophasma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

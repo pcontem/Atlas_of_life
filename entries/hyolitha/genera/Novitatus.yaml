@@ -1,0 +1,94 @@
+name: Novitatus
+rank: genus
+parent: novitatidae
+incertae_sedis: false
+placement_note: ''
+authority: Syssoiev 1968
+type_species: ''
+type_species_note: ''
+summary: An orthothecid hyolith with a hollowed lower side, from the Cambrian of Canada and Russia, named by Syssoiev
+  in 1968.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 525.5
+  last_ma: 506.5
+  early_interval: Stage 2
+  late_interval: Series 2
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Novitatus laevis
+  authority: Syssoiev 1968
+  first_ma: 525.5
+  last_ma: 521
+  interval: Stage 2
+  reference: ''
+- name: Novitatus lermontovi
+  authority: Syssoiev 1948
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Novitatus mapesi
+  authority: Malinky 1989
+  first_ma: 516.2
+  last_ma: 506.5
+  interval: Series 2
+  reference: ''
+- name: Novitatus subcordatus
+  authority: Syssoiev 1968
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Novitatus tarynicus
+  authority: Syssoiev 1972
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Brigus
+  group: ''
+  members: []
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Branchian
+  occurrences: 1
+  ma: [506.5, 516.2]
+  id: brigus-canada
+- formation: Medvezhin
+  group: ''
+  members: ['7']
+  country: Russia
+  regions: [Siberia]
+  interval: Tommotian
+  occurrences: 1
+  ma: [521.0, 525.5]
+  id: medvezhin-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Novitatus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Novitatus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

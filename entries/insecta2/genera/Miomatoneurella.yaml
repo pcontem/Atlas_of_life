@@ -1,0 +1,115 @@
+name: Miomatoneurella
+rank: genus
+parent: palaeomanteidae
+incertae_sedis: false
+placement_note: ''
+authority: Martynova 1958
+type_species: ''
+type_species_note: ''
+summary: A tiny insect with four equal wings, from the Permian of Russia, the Czech Republic and the United States,
+  named by Martynova in 1958.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 264.28
+  early_interval: Asselian
+  late_interval: Wordian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Miomatoneurella americana
+  authority: Rasnitsyn 2004
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+- name: Miomatoneurella boskovicensis
+  authority: Kukalová 1963
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+- name: Miomatoneurella reducta
+  authority: Martynova 1958
+  first_ma: 266.9
+  last_ma: 264.28
+  interval: Wordian
+  reference: ''
+- name: Miomatoneurella rossoshana
+  authority: Rasnitsyn and Aristov 2013
+  first_ma: 266.9
+  last_ma: 264.28
+  interval: Wordian
+  reference: ''
+formations:
+- formation: Letovice
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: letovice-czech-republic
+- formation: Kazankovo-Markinskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Kemerovo]
+  interval: Wordian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: kazankovo-markinskaya-russia
+- formation: Bursum
+  group: ''
+  members: [Red Tanks]
+  country: United States
+  regions: [New Mexico]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: bursum-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Udmurtia]
+  interval: Wordian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: unnamed-chepanikha-rossokha-river-valley-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3010e744-6b06-4022-9ce6-354db93e99fe/vector.svg
+  png: https://images.phylopic.org/images/3010e744-6b06-4022-9ce6-354db93e99fe/raster/512x301.png
+  page: https://www.phylopic.org/images/3010e744-6b06-4022-9ce6-354db93e99fe
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Archaeomiopteridae
+  matched: Miomoptera
+  genus_level: false
+sources:
+- kind: original
+  text: O. M. Martynova. 1958. Novye nasekomye iz Permskikh i Mezozoiskikh otlozhenii SSSR. Materialy po Osnovam
+    Paleontologii 2:69-94
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miomatoneurella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miomatoneurella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

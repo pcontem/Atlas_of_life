@@ -17,8 +17,8 @@ regions:
 - Würtemberg
 location:
   lat: 50.01
-  lng: 10.083
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  lng: 10.022
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 247.0
   last_ma: 237.0
@@ -28,11 +28,13 @@ environment:
 - lagoonal/restricted shallow subtidal
 - deep subtidal indet.
 - shallow subtidal indet.
+- reef, buildup or bioherm
 lithology: ['"limestone"', not reported, dolomite, marl]
 pbdb_collections:
 - '39763'
 - '59960'
 - '59966'
+- '67649'
 - '89457'
 - '109710'
 - '137679'
@@ -46,6 +48,8 @@ pbdb_collections:
 - '149852'
 - '153774'
 includes:
+- PBDB collection “Enslingen, Schwäbisch Hall, Placunopsis bioherm, Upper Muschelkalk” has no formation but is a
+  locality of the Muschelkalk.
 - PBDB collection “Muschelkalk-Bonebed, Crailsheim” has no formation but is a locality of the Muschelkalk.
 - PBDB collection “upper Muschelkalk, Schlotheim area, Thüringen” has no formation but is a locality of the Muschelkalk.
 summary: ''

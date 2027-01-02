@@ -1,0 +1,69 @@
+name: Palaeoedischia
+rank: genus
+parent: neoptera
+incertae_sedis: true
+placement_note: Filed by the sources in the old order Protorthoptera, an ancestral series without a clade here.
+authority: Meunier 1914
+type_species: Palaeoedischia boulei
+type_species_note: The only valid species.
+summary: A little-known early insect with folding wings, from the Carboniferous of France, named by Meunier in 1914.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 303.7
+  last_ma: 298.9
+  early_interval: Gzhelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Palaeoedischia boulei
+  authority: Meunier 1914
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: original description
+formations:
+- formation: Commentry Shales
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Gzhelian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: commentry-shales-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/vector.svg
+  png: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/raster/595x1536.png
+  page: https://www.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7
+  attribution: Felix Vaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zelandoperla fenestrata
+  matched: Protorthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: F. Meunier. 1914. Un noveau Protorthoptère [Orth.] du houiller de Commentry (Allier). Bulletin de la Société
+    Entomologique de France 1914:363-364
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeoedischia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoedischia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

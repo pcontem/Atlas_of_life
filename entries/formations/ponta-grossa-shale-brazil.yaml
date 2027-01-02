@@ -5,16 +5,33 @@ group: ''
 country: Brazil
 regions: [Lambedor]
 location:
-  lat: -25.083
-  lng: -50.275
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: -24.513
+  lng: -50.335
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
   last_ma: 358.86
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., prodelta]
-lithology: ['"shale"', sandstone]
-pbdb_collections: ['37081', '37082', '37104', '37106', '37143', '37144', '37146', '75171', '75174', '75176']
+environment: [marine indet., prodelta, transition zone/lower shoreface]
+lithology: ['"shale"', mudstone, sandstone]
+pbdb_collections:
+- '37080'
+- '37081'
+- '37082'
+- '37084'
+- '37104'
+- '37105'
+- '37106'
+- '37107'
+- '37143'
+- '37144'
+- '37145'
+- '37146'
+- '75171'
+- '75174'
+- '75176'
+- '241002'
+- '241003'
 includes: []
 summary: ''
 paleoenvironment: ''

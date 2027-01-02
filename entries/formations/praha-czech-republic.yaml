@@ -3,26 +3,38 @@ name: Praha
 rank: formation
 group: ''
 country: Czech Republic
-regions: [Praha]
+regions: [Bohemia, Cerna, Praha]
 location:
   lat: 50.017
   lng: 14.342
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  basis: median of 24 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
   last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [slope, shallow subtidal indet., carbonate indet., marine indet.]
+environment:
+- marine indet.
+- slope
+- shallow subtidal indet.
+- carbonate indet.
+- deep subtidal indet.
 lithology: ['"limestone"', wackestone]
 pbdb_collections:
 - '78276'
 - '78280'
 - '78281'
 - '78283'
+- '78886'
+- '78904'
+- '78906'
 - '102195'
+- '104660'
+- '104794'
 - '153840'
 - '157332'
 - '165729'
+- '172935'
+- '172945'
 - '189753'
 - '189754'
 - '189755'
@@ -31,6 +43,7 @@ pbdb_collections:
 - '189764'
 - '229099'
 - '235199'
+- '235200'
 includes: []
 summary: ''
 paleoenvironment: ''

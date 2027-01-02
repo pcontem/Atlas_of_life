@@ -1,0 +1,123 @@
+name: Ovalitheca
+rank: genus
+parent: hyolitha
+incertae_sedis: true
+placement_note: Order and family not given by the sources.
+authority: ''
+type_species: Ovalitheca acuticostata
+type_species_note: The only valid species.
+summary: A hyolith, a small cone-shelled animal with a lid, from the Cambrian of China, Russia and India.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 538.8
+  last_ma: 521
+  early_interval: Terreneuvian
+  late_interval: Stage 2
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Ovalitheca acuticostata
+  authority: Xing and Yue 1984
+  first_ma: 538.8
+  last_ma: 514.5
+  interval: Fortunian–Stage 3
+  reference: original description
+formations:
+- formation: Pestrotsvet
+  group: ''
+  members: [Sunnagin]
+  country: Russia
+  regions: [Khabarovsk Krai, Siberia]
+  interval: Nemakit-Daldynian–Tommotian
+  occurrences: 3
+  ma: [521.0, 538.8]
+  id: pestrotsvet-russia
+- formation: Dengying
+  group: ''
+  members: [Tianzhushan]
+  country: China
+  regions: [Hubei]
+  interval: Meishucunian
+  occurrences: 3
+  ma: [521.0, 530.7]
+  id: dengying-china
+- formation: Maidiping
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Meishucunian
+  occurrences: 2
+  ma: [521.0, 530.7]
+  id: maidiping-china
+- formation: Tal
+  group: ''
+  members: [Chert-Phosphorite]
+  country: India
+  regions: []
+  interval: Nemakit-Daldynian
+  occurrences: 1
+  ma: [525.5, 538.8]
+  id: tal-india
+- formation: Yurtus
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: yurtus-china
+- formation: Kuanchuanpu
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: kuanchuanpu-china
+- formation: Zhujiaqing
+  group: ''
+  members: [Zhongyicun]
+  country: China
+  regions: [Yunnan]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: zhujiaqing-china
+- formation: Medvezhin
+  group: ''
+  members: ['1']
+  country: Russia
+  regions: [Siberia]
+  interval: Tommotian
+  occurrences: 1
+  ma: [521.0, 525.5]
+  id: medvezhin-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ovalitheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ovalitheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,61 @@
+name: Laticornus
+rank: genus
+parent: hyolithida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Hyolithida.
+authority: Missarzhevsky and Mambetov 1981
+type_species: Laticornus curtus
+type_species_note: The only valid species.
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Cambrian of Kazakhstan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Laticornus curtus
+  authority: Missarzhevsky and Mambetov 1981
+  first_ma: 521
+  last_ma: 512.1
+  interval: Stage 3–Series 2
+  reference: original description
+formations:
+- formation: Shabakty
+  group: ''
+  members: [Geress]
+  country: Kazakhstan
+  regions: []
+  interval: Atdabanian–Botomian
+  occurrences: 2
+  ma: [512.1, 521.0]
+  id: shabakty-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: V. V. Missarzhevsky and A. M. Mambetov. 1981. Stratigrafiya i fauna pogranichnykh sloyev Kembriya i Dokembriya
+    Malogo Karatau [Stratigraphy and fauna of the Precambrian-Cambrian boundary beds of the Malyy Karatau]. Trudy
+    Ordena Trudovogo Krasnogo Znameni Geologicheskiy Institut Akademiya NAUK SSSR 326:1-96
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Laticornus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Laticornus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

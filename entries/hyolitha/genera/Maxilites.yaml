@@ -1,0 +1,97 @@
+name: Maxilites
+rank: genus
+parent: hyolithida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Hyolithida.
+authority: Marek 1972
+type_species: Maxilites snajdri
+type_species_note: The only valid species.
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Cambrian of the Czech Republic,
+  Germany and Sweden.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 508.2
+  last_ma: 497
+  early_interval: Series 2-Miaolingian
+  late_interval: Miaolingian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Maxilites snajdri
+  authority: Marek 1972
+  first_ma: 508.2
+  last_ma: 504.5
+  interval: Series 2-Miaolingian
+  reference: original description
+formations:
+- formation: Jince
+  group: ''
+  members: [Skryje]
+  country: Czech Republic
+  regions: [Bohemia, Litavka]
+  interval: Amgan–Middle Cambrian
+  occurrences: 3
+  ma: [497.0, 508.2]
+  id: jince-czech-republic
+- formation: Tannenknock
+  group: ''
+  members: [Wildenstein]
+  country: Germany
+  regions: []
+  interval: Undillan
+  occurrences: 2
+  ma: [500.5, 503.0]
+  id: tannenknock-germany
+- formation: Oelandicus Shale
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Solvan
+  occurrences: 1
+  ma: [504.5, 508.2]
+  id: oelandicus-shale-sweden
+- formation: Skryje Shale
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Central Boemian]
+  interval: Drumian
+  occurrences: 1
+  ma: [500.5, 504.5]
+  id: skryje-shale-czech-republic
+- formation: Buchava
+  group: ''
+  members: [Skryje]
+  country: Czech Republic
+  regions: []
+  interval: Middle Cambrian
+  occurrences: 1
+  ma: [497.0, 506.5]
+  id: buchava-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Marek. 1972. Middle Cambrian hyolithes Maxilites gen. nov. Časopis Národního Musea, oddíl přírodovědny
+    141(1-2):69-72
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Maxilites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Maxilites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,60 @@
+name: Eogloborilus
+rank: genus
+parent: orthothecida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Orthothecida.
+authority: Qian 1977
+type_species: Eogloborilus pyriformis
+type_species_note: The only valid species.
+summary: An orthothecid, a small cone-shelled animal with a lid, from the Cambrian of China, named by Qian in 1977.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 530.7
+  last_ma: 521
+  early_interval: Terreneuvian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eogloborilus pyriformis
+  authority: Qian 1977
+  first_ma: 530.7
+  last_ma: 521
+  interval: Terreneuvian
+  reference: original description
+formations:
+- formation: Huangshandong
+  group: ''
+  members: []
+  country: China
+  regions: [Hubei]
+  interval: Meishucunian
+  occurrences: 1
+  ma: [521.0, 530.7]
+  id: huangshandong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Y. Qian. 1977. Hyolitha and some problematica from the Lower Cambrian Meishucun Stage in Central and SW
+    China. Acta Palaeontologica Sinica 16(2):255-278
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eogloborilus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eogloborilus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

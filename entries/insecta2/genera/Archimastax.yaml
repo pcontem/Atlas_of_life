@@ -1,0 +1,70 @@
+name: Archimastax
+rank: genus
+parent: neoptera
+incertae_sedis: true
+placement_note: Filed by the sources in the old order Protorthoptera, an ancestral series without a clade here.
+authority: Handlirsch 1906
+type_species: Archimastax americanus
+type_species_note: The only valid species.
+summary: A little-known early insect with folding wings, from the Carboniferous of the United States, named by Handlirsch
+  in 1906.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 323.4
+  last_ma: 318.6
+  early_interval: Bashkirian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Archimastax americanus
+  authority: Handlirsch 1906
+  first_ma: 323.4
+  last_ma: 318.6
+  interval: Bashkirian
+  reference: original description
+formations:
+- formation: Bloyd Shale
+  group: ''
+  members: [Woolsey]
+  country: United States
+  regions: [Arkansas]
+  interval: Morrowan
+  occurrences: 1
+  ma: [318.6, 323.4]
+  id: bloyd-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/vector.svg
+  png: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/raster/595x1536.png
+  page: https://www.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7
+  attribution: Felix Vaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zelandoperla fenestrata
+  matched: Protorthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: A. Handlirsch. 1906. Revision of American Paleozoic insects. Proceedings of the United States National Museum
+    29(1441):661-820
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Archimastax (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archimastax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

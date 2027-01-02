@@ -7,16 +7,28 @@ regions: [Guangxi, Guizhou]
 location:
   lat: 25.613
   lng: 106.633
-  basis: median of 32 PBDB collections that yielded the atlas genera
+  basis: median of 40 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 250.8
+  first_ma: 251.902
   last_ma: 241.464
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet., shallow subtidal indet.]
+environment:
+- carbonate indet.
+- shallow subtidal indet.
+- open shallow subtidal
+- marine indet.
 lithology: [not reported, '"limestone"', lime mudstone]
 pbdb_collections:
 - '120378'
 - '140081'
+- '187266'
+- '187267'
+- '187275'
+- '187276'
+- '187277'
+- '187280'
+- '187281'
+- '187282'
 - '227047'
 - '230316'
 - '230317'

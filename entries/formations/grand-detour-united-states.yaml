@@ -3,18 +3,23 @@ name: Grand Detour
 rank: formation
 group: Platteville
 country: United States
-regions: ['Illinois, Iowa', 'Illinois, Iowa, Wisconsin', Iowa/Wisconsin, illinois]
+regions:
+- Illinois, Iowa
+- Illinois, Iowa, Wisconsin
+- Iowa/Wisconsin
+- Wisconsin
+- illinois
 location:
   lat: 42.0
-  lng: -90.5
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lng: -90.25
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 457.3
   last_ma: 449.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [carbonate indet.]
 lithology: ['"limestone"']
-pbdb_collections: ['23119', '23436', '23756', '23791', '195626']
+pbdb_collections: ['23119', '23436', '23756', '23791', '98349', '195626']
 includes: []
 summary: ''
 paleoenvironment: ''

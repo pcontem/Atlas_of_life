@@ -1,0 +1,118 @@
+name: Mesohibolites
+rank: genus
+parent: mesohibolitidae
+incertae_sedis: false
+placement_note: ''
+authority: Stolley 1919
+type_species: Mesohibolites semicanaliculatus
+type_species_note: The only valid species.
+summary: A belemnite with a spear-shaped guard, from the Cretaceous of France, Slovakia and Switzerland, named by
+  Stolley in 1919.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 132.6
+  last_ma: 110.1
+  early_interval: Hauterivian
+  late_interval: Albian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Mesohibolites semicanaliculatus
+  authority: (Blainville 1827)
+  first_ma: 121.4
+  last_ma: 119.57
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Luckovska
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Barremian
+  occurrences: 3
+  ma: [121.4, 125.77]
+  id: luckovska-slovakia
+- formation: Grès verts helvétiques
+  group: ''
+  members: [Bostan]
+  country: France
+  regions: []
+  interval: Early Aptian
+  occurrences: 2
+  ma: [119.57, 121.4]
+  id: gres-verts-helvetiques-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Drôme]
+  interval: Late Barremian
+  occurrences: 2
+  ma: [121.4, 125.77]
+  id: unnamed-locality-3-serre-de-bleyton-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Early Aptian
+  occurrences: 1
+  ma: [119.57, 121.4]
+  id: unnamed-ap2p-jura-switzerland
+- formation: Grès verts Dauphinois
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: gres-verts-dauphinois-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Hungary
+  regions: []
+  interval: Late Hauterivian
+  occurrences: 1
+  ma: [125.77, 132.6]
+  id: unnamed-marvany-banya-quarry-zirc-bakony-mts-veszprem-megye-hungary
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Late Aptian
+  occurrences: 1
+  ma: [113.2, 119.57]
+  id: unnamed-hokodz-river-basin-caucasus-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mesohibolites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesohibolites
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mesohibolites”. English Wikipedia, revision 1340863890.
+  url: https://en.wikipedia.org/w/index.php?title=Mesohibolites&oldid=1340863890
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

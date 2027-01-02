@@ -1,13 +1,13 @@
 id: kowala-poland
 name: Kowala
 rank: formation
-group: ''
+group: Kielce, Kielce facies, Lysogory facies
 country: Poland
-regions: []
+regions: [Kostomloty]
 location:
-  lat: 50.817
-  lng: 20.467
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: 50.474
+  lng: 20.401
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
   last_ma: 358.86
@@ -17,8 +17,23 @@ environment:
 - open shallow subtidal
 - marine indet.
 - perireef or subreef
-lithology: ['"limestone"', lime mudstone, '"shale"', rudstone]
-pbdb_collections: ['82658', '82667', '82739', '83086', '236675']
+lithology: ['"limestone"', wackestone, lime mudstone, '"shale"']
+pbdb_collections:
+- '78907'
+- '79000'
+- '79001'
+- '79003'
+- '79004'
+- '79005'
+- '79006'
+- '79007'
+- '82658'
+- '82667'
+- '82739'
+- '83086'
+- '236675'
+- '241000'
+- '241001'
 includes:
 - PBDB collection “Kowala Holocephali” has no formation but is a locality of the Kowala.
 summary: ''

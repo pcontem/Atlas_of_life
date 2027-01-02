@@ -1,0 +1,91 @@
+name: Parasheimia
+rank: genus
+parent: neoptera
+incertae_sedis: true
+placement_note: Filed by the sources in the old order Protorthoptera, an ancestral series without a clade here;
+  family Sheimiidae.
+authority: Aristov 2004
+type_species: ''
+type_species_note: ''
+summary: A little-known early insect with folding wings, from the Permian of Russia, named by Aristov in 2004.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Parasheimia kazanica
+  authority: Aristov and Rasnitsyn 2008
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+- name: Parasheimia rotundata
+  authority: Aristov 2004
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Parasheimia truncata
+  authority: Aristov 2004
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+formations:
+- formation: Koshelevka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Suksun]
+  interval: Kungurian
+  occurrences: 2
+  ma: [274.4, 283.3]
+  id: koshelevka-russia
+- formation: Iva-Gora Beds
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkangelsk]
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: iva-gora-beds-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/vector.svg
+  png: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/raster/595x1536.png
+  page: https://www.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7
+  attribution: Felix Vaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zelandoperla fenestrata
+  matched: Protorthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: D. S. Aristov. 2004. The Fauna of Grylloblattid Insects (Grylloblattida) of the Lower Permian Locality of
+    Tshekarda. Paleontological Journal 38:S80-S145
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parasheimia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parasheimia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

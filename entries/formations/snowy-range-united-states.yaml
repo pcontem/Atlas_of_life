@@ -5,9 +5,9 @@ group: ''
 country: United States
 regions: [Montana, Wyoming]
 location:
-  lat: 45.541
-  lng: -110.216
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lat: 45.867
+  lng: -110.567
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 497.0
   last_ma: 486.85
@@ -17,8 +17,10 @@ environment:
 - marginal marine indet.
 - shallow subtidal indet.
 - marine indet.
-lithology: ['"limestone"', conglomerate]
-pbdb_collections: ['247', '9514', '9516', '9788', '90644', '90672', '137830']
+- lagoonal
+- reef, buildup or bioherm
+lithology: ['"limestone"', conglomerate, '"shale"', not reported]
+pbdb_collections: ['242', '247', '9514', '9516', '9788', '90644', '90672', '137830', '168863', '199765']
 includes: []
 summary: ''
 paleoenvironment: ''

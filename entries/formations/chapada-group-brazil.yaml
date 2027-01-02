@@ -3,18 +3,25 @@ name: Chapada Group (beds not assigned to a formation)
 rank: formation
 group: Chapada
 country: Brazil
-regions: [Mato Grosso]
+regions:
+- Amazonas
+- Goias
+- Maranhao
+- Mato Grosso
+- Matto Grosso do Sul
+- Parana
+- Santa Catarina
 location:
-  lat: -15.0
-  lng: -56.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -17.0
+  lng: -53.0
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 410.62
-  last_ma: 387.95
+  last_ma: 382.31
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
 lithology: [sandstone]
-pbdb_collections: ['37115']
+pbdb_collections: ['37098', '37099', '37100', '37111', '37115', '37155', '37158', '37159']
 includes:
 - PBDB places these beds in the Chapada Group without naming the formation.
 summary: ''

@@ -1,0 +1,61 @@
+name: Mesojurina
+rank: genus
+parent: jurinidae
+incertae_sedis: false
+placement_note: ''
+authority: Martynova 1943
+type_species: Mesojurina sogjutensis
+type_species_note: The only valid species.
+summary: A small insect with a broad-rimmed, net-veined forewing, from the Jurassic of Kyrgyzstan, named by Martynova
+  in 1943.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 201.4
+  last_ma: 192.9
+  early_interval: Early Jurassic
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Mesojurina sogjutensis
+  authority: Martynova 1943
+  first_ma: 201.4
+  last_ma: 192.9
+  interval: Early Jurassic
+  reference: original description
+formations:
+- formation: Dzhil
+  group: ''
+  members: []
+  country: Kyrgyzstan
+  regions: [Tonskiy]
+  interval: Hettangian–Sinemurian
+  occurrences: 1
+  ma: [192.9, 201.4]
+  id: dzhil-kyrgyzstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: O. A. Martynova. 1943. Glosselytrodea from the Jurassic shales of the coal bed Sogjuta. Comptes Rendus (Doklady)
+    de l'Académie des Sciences de l'URSS 39:284-285
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mesojurina (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesojurina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

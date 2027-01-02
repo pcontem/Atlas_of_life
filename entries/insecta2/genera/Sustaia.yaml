@@ -1,0 +1,60 @@
+name: Sustaia
+rank: genus
+parent: paoliidae
+incertae_sedis: false
+placement_note: ''
+authority: Kukalová 1958
+type_species: Sustaia impar
+type_species_note: The only valid species.
+summary: An early relative of cockroaches and mantises with netted wings, from the Carboniferous of the Czech Republic.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 318.7
+  last_ma: 316.9
+  early_interval: Bashkirian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Sustaia impar
+  authority: Kukalová 1958
+  first_ma: 318.7
+  last_ma: 316.9
+  interval: Bashkirian
+  reference: original description
+formations:
+- formation: Karvina
+  group: ''
+  members: [Upper Sucha Beds]
+  country: Czech Republic
+  regions: []
+  interval: Westphalian A
+  occurrences: 1
+  ma: [316.9, 318.7]
+  id: karvina-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. Kukalová. 1958. Paoliidae Handlirsch (Insecta-Protorthoptera) aus dem Oberschlesischen Steinkohlenbecken.
+    Geologie: Zeitschrift für das Gesamtgebiet der Geologie und Mineralogie sowie der Angewandten Geophysik 7:935-959'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sustaia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sustaia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

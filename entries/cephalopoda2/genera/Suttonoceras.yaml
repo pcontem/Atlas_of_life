@@ -1,0 +1,70 @@
+name: Suttonoceras
+rank: genus
+parent: diestoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Miller and Youngquist 1947
+type_species: Suttonoceras rossorum
+type_species_note: The only valid species.
+summary: A nautiloid with a fat, nearly straight shell, from the Ordovician of Canada, named by Miller and Youngquist
+  in 1947.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 486.85
+  last_ma: 477.1
+  early_interval: Tremadocian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Suttonoceras rossorum
+  authority: Miller and Youngquist 1947
+  first_ma: 486.85
+  last_ma: 477.1
+  interval: Tremadocian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Tremadocian
+  occurrences: 1
+  ma: [477.1, 486.85]
+  id: unnamed-sutton-island-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: original
+  text: A. K. Miller and W. Youngquist. 1947. Ordovician fossils from the southwestern part of the Canadian Arctic
+    Archipelago. Journal of Paleontology 21(1):1-18
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Suttonoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Suttonoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

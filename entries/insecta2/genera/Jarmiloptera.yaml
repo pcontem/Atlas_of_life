@@ -1,0 +1,61 @@
+name: Jarmiloptera
+rank: genus
+parent: caloneurodea
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Caloneurodea.
+authority: Prokop et al. 2015
+type_species: Jarmiloptera mouralensis
+type_species_note: The only valid species.
+summary: A caloneurodean, a slender insect with four equal clear wings, from the Permian of France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 290.1
+  last_ma: 283.3
+  early_interval: Artinskian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Jarmiloptera mouralensis
+  authority: Prokop et al. 2015
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: original description
+formations:
+- formation: Salagou
+  group: ''
+  members: [Merifons]
+  country: France
+  regions: [Languedoc]
+  interval: Artinskian
+  occurrences: 2
+  ma: [283.3, 290.1]
+  id: salagou-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. Prokop, J. Szwedo, J. Lapeyrie, R. Garrouste, and A. Nel. 2015. New Middle Permian insects from Salagou
+    Formation of the Lodève Basin in southern France (Insecta: Pterygota). Annales de la Société Entomologique de
+    France 51:14-51'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jarmiloptera (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jarmiloptera
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

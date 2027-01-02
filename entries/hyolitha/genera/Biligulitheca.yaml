@@ -1,0 +1,61 @@
+name: Biligulitheca
+rank: genus
+parent: hyolithida
+incertae_sedis: true
+placement_note: The sources place it in the family Parakorilithidae, which has no clade of its own here (too few
+  genera). Root to be checked.
+authority: Qian et al. 2001
+type_species: Biligulitheca bullata
+type_species_note: The only valid species.
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Cambrian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 514.5
+  early_interval: Stage 3
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Biligulitheca bullata
+  authority: Qian et al. 2001
+  first_ma: 521
+  last_ma: 514.5
+  interval: Stage 3
+  reference: original description
+formations:
+- formation: Guojiaba
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Nangaoian
+  occurrences: 1
+  ma: [514.5, 521.0]
+  id: guojiaba-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Y. Qian, Y. -S. Xie, and T.-G. He. 2001. Hyoliths of the Lower Cambrian Chiungchussuan Stage in south Shaanxi
+    Province. Acta Palaeontologica Sinica 40(1):31-43
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Biligulitheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Biligulitheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

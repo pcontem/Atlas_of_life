@@ -1,0 +1,80 @@
+name: Dicoelites
+rank: genus
+parent: dicoelitidae
+incertae_sedis: false
+placement_note: ''
+authority: Boehm 1906
+type_species: ''
+type_species_note: ''
+summary: A belemnite with two grooves on its guard, from the Jurassic of Indonesia and Antarctica, named by Boehm
+  in 1906.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 154.8
+  last_ma: 145.06
+  early_interval: Late Jurassic
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Dicoelites avena
+  authority: Mayer 1920
+  first_ma: 182.9
+  last_ma: 168.6
+  interval: Toarcian–Bajocian
+  reference: ''
+- name: Dicoelites dicoelus
+  authority: (Rothpletz 1892)
+  first_ma: 201.4
+  last_ma: 161.5
+  interval: Early Jurassic-Middle Jurassic
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Indonesia
+  regions: []
+  interval: Early Jurassic–Middle Jurassic
+  occurrences: 2
+  ma: [161.5, 201.4]
+  id: unnamed-batu-baraketak-mud-volcano-rotti-island-indonesia
+- formation: Hauberg Mountains
+  group: Latady
+  members: [Novocin]
+  country: Antarctica
+  regions: []
+  interval: Kimmeridgian–Early Tithonian
+  occurrences: 1
+  ma: [145.06, 154.8]
+  id: hauberg-mountains-antarctica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dicoelites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dicoelites
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dicoelites”. English Wikipedia, revision 1020400409.
+  url: https://en.wikipedia.org/w/index.php?title=Dicoelites&oldid=1020400409
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

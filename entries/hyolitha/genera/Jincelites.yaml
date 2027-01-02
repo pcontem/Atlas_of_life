@@ -1,0 +1,60 @@
+name: Jincelites
+rank: genus
+parent: hyolithida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Hyolithida.
+authority: Valent et al. 2009
+type_species: Jincelites vogeli
+type_species_note: The only valid species.
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Cambrian of Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 503
+  last_ma: 500.5
+  early_interval: Drumian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Jincelites vogeli
+  authority: Valent et al. 2009
+  first_ma: 503
+  last_ma: 500.5
+  interval: Drumian
+  reference: original description
+formations:
+- formation: Tannenknock
+  group: ''
+  members: [Galgenberg, Wildenstein]
+  country: Germany
+  regions: []
+  interval: Undillan
+  occurrences: 4
+  ma: [500.5, 503.0]
+  id: tannenknock-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. Valent, O. Fatka, V. Micka, and B. Szabad. 2009. Jincelites vogeli gen. et sp. nov. (Hyolitha) from the
+    Cambrian of the Czech Republic (Příbram-Jince Basin, Teplá-Barrandian region). Bulletin of Geosciences 84(1):179-184
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jincelites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jincelites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

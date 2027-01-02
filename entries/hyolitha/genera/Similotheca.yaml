@@ -1,0 +1,82 @@
+name: Similotheca
+rank: genus
+parent: hyolithida
+incertae_sedis: false
+placement_note: The sources place it in the family Similothecidae, which has no clade of its own here (too few genera).
+authority: Malinky 1988
+type_species: ''
+type_species_note: ''
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Cambrian of Greenland and
+  Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 516.2
+  last_ma: 506.5
+  early_interval: Series 2
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Similotheca bastionense
+  authority: Malinky and Skovsted 2004
+  first_ma: 515.3
+  last_ma: 509.7
+  interval: Series 2
+  reference: ''
+- name: Similotheca groenlandica
+  authority: Malinky and Skovsted 2004
+  first_ma: 515.3
+  last_ma: 509.7
+  interval: Series 2
+  reference: ''
+- name: Similotheca similis
+  authority: (Walcott 1890)
+  first_ma: 516.2
+  last_ma: 506.5
+  interval: Series 2
+  reference: ''
+formations:
+- formation: Bastion
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Dyeran
+  occurrences: 3
+  ma: [509.7, 515.3]
+  id: bastion-greenland
+- formation: Brigus
+  group: ''
+  members: []
+  country: Canada
+  regions: [Newfoundland and Labrador]
+  interval: Branchian
+  occurrences: 1
+  ma: [506.5, 516.2]
+  id: brigus-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. M. Malinky. 1988. Early Paleozoic Hyolitha from North America: reexamination of Walcott’s and Resser’s
+    type specimens. Journal of Paleontology 62(2):218-233'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Similotheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Similotheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
