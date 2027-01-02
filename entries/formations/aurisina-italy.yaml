@@ -5,17 +5,18 @@ group: ''
 country: Italy
 regions: [Friuli-Venezia Giulia]
 location:
-  lat: 45.779
-  lng: 13.589
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 45.756
+  lng: 13.628
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal]
-lithology: ['"limestone"']
-pbdb_collections: ['13286']
-includes: []
+environment: [lagoonal/restricted shallow subtidal, 'reef, buildup or bioherm']
+lithology: ['"limestone"', bafflestone]
+pbdb_collections: ['13286', '34740']
+includes:
+- PBDB collection “Cava Romana, Aurisina, Italy” has no formation but is a locality of the Aurisina.
 summary: ''
 paleoenvironment: ''
 sources:

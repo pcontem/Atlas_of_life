@@ -1,21 +1,23 @@
 id: sant-corneli-spain
 name: Sant Corneli
 rank: formation
-group: ''
+group: Tremp
 country: Spain
-regions: []
+regions: [Bergueda, Cantabria, Catalunia, Cataluña, Valencia, lleida]
 location:
-  lat: 42.167
-  lng: 0.9
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 42.175
+  lng: 0.983
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 89.8
   last_ma: 83.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet.]
-lithology: [marl]
-pbdb_collections: ['66969']
-includes: []
+environment: [shallow subtidal indet., 'reef, buildup or bioherm']
+lithology: ['"limestone"', floatstone, packstone, marl]
+pbdb_collections: ['24062', '66969', '66979', '67610', '74581', '74582', '74583', '162688', '162691', '162692',
+  '162693', '162694']
+includes:
+- PBDB collection “Sant Corneli anticline” has no formation but is a locality of the Sant Corneli.
 summary: ''
 paleoenvironment: ''
 sources:

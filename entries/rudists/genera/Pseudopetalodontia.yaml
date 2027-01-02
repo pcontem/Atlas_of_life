@@ -1,0 +1,80 @@
+name: Pseudopetalodontia
+rank: genus
+parent: monopleuridae
+incertae_sedis: false
+placement_note: ''
+authority: Masse et al. 2007
+type_species: Pseudopetalodontia felixi
+type_species_note: The only valid species.
+summary: A small monopleurid rudist with a cap-like upper valve, from the Albian, found in the United States and
+  Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Pseudopetalodontia felixi
+  authority: (Douvillé 1900)
+  first_ma: 113.2
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Mural Limestone
+  group: Bisbee
+  members: [Upper]
+  country: United States
+  regions: [Arizona]
+  interval: Early Albian
+  occurrences: 2
+  ma: [110.1, 113.2]
+  id: mural-limestone-united-states
+- formation: Alisitos
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Baja California]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: alisitos-mexico
+- formation: Stuart City
+  group: Fredericksburg
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Late Albian
+  occurrences: 1
+  ma: [100.5, 106.3]
+  id: stuart-city-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. P. Masse, J. Beltramo, J. Martinez-Reyes, and A. Arnaud-Vanneau. 2007. Revision of Albian polyconitid
+    and monopleurid rudist bivalves from the New World.  In R. W. Scott (ed.), Cretaceous rudists and carbonate
+    platforms: environmental feedback, SEPM Special Publication 87:221-230'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudopetalodontia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudopetalodontia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

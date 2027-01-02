@@ -1,0 +1,37 @@
+id: gosau-group-germany
+name: Gosau Group (beds not assigned to a formation)
+rank: formation
+group: Gosau
+country: Germany
+regions: []
+location:
+  lat: 47.65
+  lng: 12.883
+  basis: median of 5 PBDB collections that yielded the atlas genera
+age:
+  first_ma: 85.7
+  last_ma: 83.6
+  note: Span of the PBDB ages of the beds that yielded the atlas genera.
+environment:
+- perireef or subreef
+- lagoonal/restricted shallow subtidal
+- open shallow subtidal
+- reef, buildup or bioherm
+lithology: [wackestone, framestone]
+pbdb_collections: ['74481', '74482', '74483', '74484', '74486']
+includes:
+- PBDB places these beds in the Gosau Group without naming the formation.
+summary: ''
+paleoenvironment: ''
+sources:
+- kind: database
+  text: Paleobiology Database — collections of the Gosau Group (beds not assigned to a formation) (coordinates,
+    environment, lithology; downloaded 2026-11-16).
+  url: https://paleobiodb.org/classic/displayCollResults?formation=
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []

@@ -5,16 +5,21 @@ group: ''
 country: Oman
 regions: []
 location:
-  lat: 24.395
-  lng: 55.877
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 24.867
+  lng: 55.95
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 72.2
+  first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal]
-lithology: ['"limestone"', packstone]
-pbdb_collections: ['175469', '175473']
+environment:
+- open shallow subtidal
+- deep subtidal shelf
+- shallow subtidal indet.
+- perireef or subreef
+- reef, buildup or bioherm
+lithology: [packstone, mudstone, sandstone, '"limestone"']
+pbdb_collections: ['67456', '151616', '151617', '151619', '151653', '151655', '175469', '175473']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1821,3 +1821,10 @@ Sources: the Wikipedia revisions cited in the clade entries, which follow the re
 - **Turrilitoidea** with six families; the separate suborder Turrilitina is not used. *Hamites* is probably an ancestral series; Hamitidae is kept with that caveat.
 - Families with one or two genera (Astiericeratidae, Trochleiceratidae, Cochloceratidae, Megacrioceratidae) have no clade.
 - Genera absent from PBDB were placed after the family lists of Wikipedia; *Schaffhauseria* stands in Ancyloceratina, *incertae sedis*.
+
+## 2027-01-02 — Rudists
+Sources: Skelton 2013 (classification for the revised Treatise), Mitchell 2013 (antillocaprinids), PBDB, which follows both, and the Wikipedia revisions cited in the clade entries.
+- **Hippuritida** hangs from Bivalvia. The megalodontids and the venerid *Chamoidea*, sometimes called rudists, are not in it.
+- **Requienioidea** (fixed by the left valve) beside the suborder **Radiolitidina** (Hippuritidina in some lists) with two superfamilies, Radiolitoidea and Caprinoidea. The suborder Requieniidina would hold one superfamily and gets no clade (M6).
+- ***Caprotina*** stands in Caprotinidae, the family that carries its name (T2), not in Caprinulidae as in PBDB.
+- Genera without a family in PBDB (*Cryptaulia*, *Palus*, *Pseudopironaea*...) stand in Hippuritida, *incertae sedis*.

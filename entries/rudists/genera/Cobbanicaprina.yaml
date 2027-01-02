@@ -1,0 +1,61 @@
+name: Cobbanicaprina
+rank: genus
+parent: caprinidae
+incertae_sedis: false
+placement_note: ''
+authority: Mitchell 2013
+type_species: Cobbanicaprina bighornensis
+type_species_note: The only valid species.
+summary: A curled caprinid rudist with canals in its shell, from the Cenomanian, found in the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cobbanicaprina bighornensis
+  authority: Mitchell 2013
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Frontier
+  group: Colorado
+  members: [Belle Fourche]
+  country: United States
+  regions: [Montana]
+  interval: Middle Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: frontier-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. F. Mitchell. 2013. First record of a middle Cenomanian caprinuloideid rudist (Hippuritida, Bivalvia)
+    from Montana, USA, and its geographical and stratigraphical significance. Cretaceous Research 46(78):59-64
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cobbanicaprina (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cobbanicaprina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

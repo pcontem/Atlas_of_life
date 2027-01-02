@@ -3,18 +3,44 @@ name: Halal
 rank: formation
 group: ''
 country: Egypt
-regions: []
+regions: [Sinai]
 location:
-  lat: 30.672
-  lng: 33.419
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 30.367
+  lng: 33.517
+  basis: median of 21 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 100.5
+  first_ma: 110.1
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['191717']
+environment:
+- shallow subtidal indet.
+- reef, buildup or bioherm
+- open shallow subtidal
+- carbonate indet.
+- offshore
+lithology: ['"limestone"', '"mixed carbonate-siliciclastic"', marl, floatstone]
+pbdb_collections:
+- '50269'
+- '50273'
+- '140607'
+- '140615'
+- '140618'
+- '140620'
+- '150677'
+- '150737'
+- '151604'
+- '151605'
+- '184766'
+- '184767'
+- '184768'
+- '184769'
+- '184770'
+- '184771'
+- '184772'
+- '191717'
+- '193561'
+- '193562'
+- '193571'
 includes: []
 summary: ''
 paleoenvironment: ''
