@@ -1,0 +1,85 @@
+name: Alexahymen
+rank: genus
+parent: bardohymenidae
+incertae_sedis: false
+placement_note: ''
+authority: Kukalová-Peck 1972
+type_species: ''
+type_species_note: ''
+summary: A slender-winged megasecopteran of the family Bardohymenidae, from the Moscovian to the Asselian, found
+  in the Czech Republic and Germany.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 293.52
+  early_interval: Moscovian
+  late_interval: Asselian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Alexahymen aestatis
+  authority: (Brauckmann 1991)
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: ''
+- name: Alexahymen maruska
+  authority: Kukalová-Peck 1972
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+formations:
+- formation: Letovice
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: letovice-czech-republic
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Lower Saxony]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: floz-zweibanke-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/vector.svg
+  png: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/raster/760x1024.png
+  page: https://www.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2
+  attribution: Martina Pecharová (original illustration)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mischoptera nigra
+  matched: Megasecoptera
+  genus_level: false
+sources:
+- kind: original
+  text: J. Kukalová-Peck. 1972. Unusual structures in the Paleozoic insect Orders Megasecoptera and Palaeodictyoptera,
+    with a description of a new family. Psyche 79:243-268
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Alexahymen (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Alexahymen
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

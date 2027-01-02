@@ -1,0 +1,69 @@
+name: Ephemerites
+rank: genus
+parent: meganeuridae
+incertae_sedis: false
+placement_note: ''
+authority: Geinitz 1865
+type_species: Ephemerites rueckerti
+type_species_note: The only valid species.
+summary: A griffinfly of the family Meganeuridae, from the Cisuralian, found in Germany.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 290.1
+  early_interval: Cisuralian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ephemerites rueckerti
+  authority: Geinitz 1865
+  first_ma: 298.9
+  last_ma: 290.1
+  interval: Cisuralian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Oberfranken]
+  interval: Asselian–Sakmarian
+  occurrences: 1
+  ma: [290.1, 298.9]
+  id: unnamed-max-coal-pit-stockheim-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918/vector.svg
+  png: https://images.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918/raster/512x478.png
+  page: https://www.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918
+  attribution: Joseba Iza
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Meganeura
+  matched: Meganeuridae
+  genus_level: false
+sources:
+- kind: original
+  text: H. B. Geinitz. 1865. Über einige seltene Versteinerungen aus der unteren Dyas und der Steinkohlen-Formation.
+    Neues Jahrbuch für Mineralogie, Geologie und Palaeontologie 1865:385-394
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ephemerites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ephemerites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,60 @@
+name: Velisoptera
+rank: genus
+parent: diaphanopterodea
+incertae_sedis: false
+placement_note: ''
+authority: Pinto and Adami-Rodrigues 1997
+type_species: Velisoptera taschi
+type_species_note: The only valid species.
+summary: A beaked insect that could fold its wings over its back, from the Pennsylvanian, found in Argentina.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 298.9
+  early_interval: Pennsylvanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Velisoptera taschi
+  authority: Pinto and Adami-Rodrigues 1997
+  first_ma: 307
+  last_ma: 298.9
+  interval: Pennsylvanian
+  reference: original description
+formations:
+- formation: Bajo de Veliz
+  group: ''
+  members: [Pallero]
+  country: Argentina
+  regions: [San Luis]
+  interval: Kasimovian–Gzhelian
+  occurrences: 1
+  ma: [298.9, 307.0]
+  id: bajo-de-veliz-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: I. D. Pinto and K. Adami-Rodrigues. 1997. Velisoptera taschi nov. gen., nov. sp. a Carboniferous insect
+    from Bajo de Velis, Argentina. Pesquisas 24(1/2):47-52
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Velisoptera (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Velisoptera
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

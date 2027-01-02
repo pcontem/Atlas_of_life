@@ -1,0 +1,73 @@
+name: Madera
+rank: genus
+parent: lycocercidae
+incertae_sedis: false
+placement_note: ''
+authority: Carpenter 1970
+type_species: Madera mamayi
+type_species_note: The only valid species.
+summary: A beaked insect of the family Lycocercidae, from the Kasimovian, found in the United States.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 303.7
+  early_interval: Kasimovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Madera mamayi
+  authority: Carpenter 1970
+  first_ma: 307
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: original description
+formations:
+- formation: Madera
+  group: ''
+  members: [Tinajas]
+  country: United States
+  regions: [New Mexico]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: madera-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: F. M. Carpenter. 1970. Fossil insects from New Mexico. Psyche 77(4):400-412
+- kind: literature
+  text: Avalos-Hernández O, Kits J, Trujano-Ortega M, García-Vázquez UO, Cano-Santana Z 2014. New records of bee
+    flies (Diptera, Bombyliidae) from Cuatro Ciénegas, Coahuila, Mexico. ZooKeys. doi:10.3897/zookeys.422.7598
+  url: https://doi.org/10.3897/zookeys.422.7598
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Madera (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Madera
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Other organisms or things share this name; their Wikipedia article and pictures were left out.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

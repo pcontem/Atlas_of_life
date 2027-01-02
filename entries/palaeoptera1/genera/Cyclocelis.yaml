@@ -1,0 +1,91 @@
+name: Cyclocelis
+rank: genus
+parent: megasecoptera
+incertae_sedis: false
+placement_note: ''
+authority: Brongniart 1894
+type_species: ''
+type_species_note: ''
+summary: A megasecopteran, a beaked insect with slender wings, from the Gzhelian to the Kungurian, found in France
+  and Russia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 303.7
+  last_ma: 274.4
+  early_interval: Gzhelian
+  late_interval: Kungurian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Cyclocelis chatini
+  authority: (Brongniart 1894)
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: ''
+- name: Cyclocelis devexa
+  authority: Sinitshenkova 2019
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Cyclocelis obscura
+  authority: Brongniart 1894
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: ''
+formations:
+- formation: Commentry Shales
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Gzhelian
+  occurrences: 4
+  ma: [298.9, 303.7]
+  id: commentry-shales-france
+- formation: Lekvorkuta
+  group: ''
+  members: []
+  country: Russia
+  regions: [Komi republic]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: lekvorkuta-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/vector.svg
+  png: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/raster/760x1024.png
+  page: https://www.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2
+  attribution: Martina Pecharová (original illustration)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mischoptera nigra
+  matched: Megasecoptera
+  genus_level: false
+sources:
+- kind: original
+  text: C. Brongniart. 1894. Recherches pour servir à l'histoire des insectes fossiles des temps primaires, précédées
+    d'une étude sur la nervation des ailes des insectes. Thèses Présentées à la Faculté des Sciences de Paris 821:1-494
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cyclocelis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyclocelis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

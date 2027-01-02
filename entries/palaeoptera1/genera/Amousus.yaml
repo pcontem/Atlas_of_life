@@ -1,0 +1,69 @@
+name: Amousus
+rank: genus
+parent: homoiopteridae
+incertae_sedis: false
+placement_note: ''
+authority: Handlirsch 1911
+type_species: Amousus mazonus
+type_species_note: The only valid species.
+summary: A large beaked insect of the family Homoiopteridae, from the Moscovian, found in the United States.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Amousus mazonus
+  authority: Handlirsch 1911
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Carbondale
+  group: Kewanee
+  members: [Francis Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/601abea1-af74-4ad8-afff-0b7f591be3f0/vector.svg
+  png: https://images.phylopic.org/images/601abea1-af74-4ad8-afff-0b7f591be3f0/raster/627x1024.png
+  page: https://www.phylopic.org/images/601abea1-af74-4ad8-afff-0b7f591be3f0
+  attribution: Azucena Molina-Solís, after the work of Carsten Brauckmann
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Homoioptera vorhallensis
+  matched: Homoiopteridae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Handlirsch. 1911. New Paleozoic insects from the vicinity of Mazon Creek, Illinois. American Journal
+    of Science, Series 4 31:297-326
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amousus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amousus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,117 @@
+name: Martynovia
+rank: genus
+parent: martynoviidae
+incertae_sedis: false
+placement_note: ''
+authority: Tillyard 1932
+type_species: ''
+type_species_note: ''
+summary: A small diaphanopterodean, a beaked insect with folding wings, from the Asselian to the Kungurian, found
+  in the United States, France and the Czech Republic.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 274.4
+  early_interval: Asselian
+  late_interval: Kungurian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Martynovia halli
+  authority: Beckemeyer 2004
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: ''
+- name: Martynovia insignis
+  authority: Tillyard 1932
+  first_ma: 298.9
+  last_ma: 274.4
+  interval: Asselian–Kungurian
+  reference: ''
+- name: Martynovia longipennis
+  authority: Carpenter 1947
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: ''
+- name: Martynovia protohymenoides
+  authority: (Tillyard 1932)
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: ''
+formations:
+- formation: Wellington
+  group: Sumner
+  members: [Midco]
+  country: United States
+  regions: [Kansas, Oklahoma]
+  interval: Artinskian
+  occurrences: 6
+  ma: [283.3, 290.1]
+  id: wellington-united-states
+- formation: Salagou
+  group: ''
+  members: [Merifons]
+  country: France
+  regions: [Languedoc]
+  interval: Artinskian–Kungurian
+  occurrences: 2
+  ma: [274.4, 290.1]
+  id: salagou-france
+- formation: Letovice
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Moravia]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: letovice-czech-republic
+- formation: Bursum
+  group: ''
+  members: [Red Tanks]
+  country: United States
+  regions: [New Mexico]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: bursum-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b38ca427-ae3f-40ea-9283-8747a3682a6a/vector.svg
+  png: https://images.phylopic.org/images/b38ca427-ae3f-40ea-9283-8747a3682a6a/raster/512x317.png
+  page: https://www.phylopic.org/images/b38ca427-ae3f-40ea-9283-8747a3682a6a
+  attribution: Irene Frigo
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Niphargus
+  matched: Martynovia
+  genus_level: true
+  w: 512
+  h: 317
+sources:
+- kind: original
+  text: 'R. J. Tillyard. 1932. Kansas Permian Insects, Part 14: The Order Neuroptera. American Journal of Science,
+    Series 5 23(133):1-30'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Martynovia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Martynovia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

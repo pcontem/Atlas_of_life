@@ -1,0 +1,69 @@
+name: Saarlandia
+rank: genus
+parent: palaeodictyopterida
+incertae_sedis: true
+placement_note: PBDB files it in the order Palaeodictyoptera, an ancestral series, without a family.
+authority: Guthörl 1930
+type_species: Saarlandia flexisubcostata
+type_species_note: The only valid species.
+summary: A palaeodictyopteran, a plant-sucking insect with a beak, from the Pennsylvanian, found in Germany.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 318.7
+  last_ma: 307.4
+  early_interval: Pennsylvanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Saarlandia flexisubcostata
+  authority: Guthörl 1930
+  first_ma: 318.7
+  last_ma: 307.4
+  interval: Pennsylvanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Saarbrücken]
+  interval: Westphalian
+  occurrences: 1
+  ma: [307.4, 318.7]
+  id: unnamed-friedrichstal-railway-cut-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: P. Guthörl. 1930. Neue Insektenfunde aus dem Saarcarbon. Neues Jahrbuch für Mineralogie, Geologie und Paläontologie
+    Abhandlungen, Abteilung B 64:147-164
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Saarlandia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saarlandia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

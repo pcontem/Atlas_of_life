@@ -1,0 +1,145 @@
+name: Oligotypus
+rank: genus
+parent: meganeuridae
+incertae_sedis: false
+placement_note: ''
+authority: Carpenter 1931
+type_species: ''
+type_species_note: ''
+summary: A small griffinfly of the Carboniferous of China and the Permian of the United States, with wings 4 to
+  16 centimetres long.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 318.7
+  last_ma: 283.3
+  early_interval: Bashkirian
+  late_interval: Artinskian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Oligotypus huangheensis
+  authority: (Prokop et al. 2008)
+  first_ma: 316.9
+  last_ma: 309.8
+  interval: Pennsylvanian
+  reference: ''
+- name: Oligotypus makowskii
+  authority: Carpenter and Richardson 1971
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: ''
+- name: Oligotypus tillyardi
+  authority: Carpenter 1931
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: ''
+- name: Oligotypus tuscaloosae
+  authority: Beckemeyer and Engel 2011
+  first_ma: 318.7
+  last_ma: 316.9
+  interval: Bashkirian
+  reference: ''
+formations:
+- formation: Wellington
+  group: ''
+  members: [Midco]
+  country: United States
+  regions: [Kansas, Oklahoma]
+  interval: Artinskian
+  occurrences: 5
+  ma: [283.3, 290.1]
+  id: wellington-united-states
+- formation: Carbondale
+  group: Kewanee
+  members: [Francis Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
+- formation: Yanghugou
+  group: ''
+  members: []
+  country: China
+  regions: [Ningxia]
+  interval: Westphalian B–Westphalian C
+  occurrences: 1
+  ma: [309.8, 316.9]
+  id: yanghugou-china
+- formation: Pottsville
+  group: ''
+  members: []
+  country: United States
+  regions: [Alabama]
+  interval: Westphalian A
+  occurrences: 1
+  ma: [316.9, 318.7]
+  id: pottsville-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Oligotypus huangheensis.png
+  url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Oligotypus_huangheensis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Oligotypus_huangheensis.png
+  artist: Y. Li, Olivier Béthoux, Hong Pang, Ren Dong
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2013'
+  caption: Wings of Oligotypus huangheensis, China
+  width: 850
+  height: 1024
+  review: unreviewed
+  local: img/gallery/Oligotypus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918/vector.svg
+  png: https://images.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918/raster/512x478.png
+  page: https://www.phylopic.org/images/b7b2895c-f9c3-436a-8efa-d80b14fe0918
+  attribution: Joseba Iza
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Meganeura
+  matched: Meganeuridae
+  genus_level: false
+sources:
+- kind: original
+  text: 'F. M. Carpenter. 1931. The Lower Permian Insects of Kansas. Part 2: The Orders Paleodictyoptera, Protodonata
+    and Odonata. American Journal of Science 5(21):97-139'
+- kind: literature
+  text: 'Carpenter, Frank M. 1933. The Lower Permian Insects of Kansas. Part 6. Delopteridae, Protelytroptera, Plectoptera
+    and a New Collection of Protodonata, Odonata, Megasecoptera, Homoptera, and Psocoptera. Proceedings of the American
+    Academy of Arts and Sciences 68(11): 411–504. doi:10.2307/20022959'
+- kind: literature
+  text: 'Carpenter, Frank M. 1947. Lower Permian Insects from Oklahoma. Part 1. Introduction and the Orders Megasecoptera,
+    Protodonata, and Odonata. Proceedings of the American Academy of Arts and Sciences 76(2): 25–54. doi:10.2307/20023497'
+- kind: literature
+  text: 'Carpenter, F. M.; Richardson, Jr 1971. Additional Insects in Pennsylvanian Concretions From Illinois. Psyche:
+    A Journal of Entomology 78(4): 267–295. doi:10.1155/1971/80989'
+- kind: literature
+  text: 'Ren, D.; Nel, A.; Prokop, J. 2008. New early griffenfly, ''''Sinomeganeura huangheensis'''' from the Late
+    Carboniferous of northern China (Meganisoptera: Meganeuridae). Insect Systematics & Evolution 38(2): 223–229.
+    doi:10.1163/187631208788784075'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligotypus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligotypus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Oligotypus”. English Wikipedia, revision 1343422359.
+  url: https://en.wikipedia.org/w/index.php?title=Oligotypus&oldid=1343422359
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - The size in the summary joins the smallest wing as preserved and the largest estimate of Wikipedia.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -5,17 +5,18 @@ group: ''
 country: Czech Republic
 regions: []
 location:
-  lat: 49.805
-  lng: 18.47
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 49.825
+  lng: 18.495
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 320.0
   last_ma: 316.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [mire/swamp]
-lithology: [mudstone]
-pbdb_collections: ['122624']
-includes: []
+environment: [mire/swamp, terrestrial indet.]
+lithology: [mudstone, '"shale"']
+pbdb_collections: ['122624', '161382']
+includes:
+- PBDB collection “Barbora mine, Karviná, roof of seam 31” has no formation but is a locality of the Karviná beds.
 summary: ''
 paleoenvironment: ''
 sources:

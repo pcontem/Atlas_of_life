@@ -1,0 +1,69 @@
+name: Xiaheyanella
+rank: genus
+parent: calvertiellidae
+incertae_sedis: false
+placement_note: ''
+authority: Fu et al. 2015
+type_species: Xiaheyanella orta
+type_species_note: The only valid species.
+summary: A beaked insect of the family Calvertiellidae, from the Moscovian, found in China.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 314.6
+  last_ma: 309.8
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Xiaheyanella orta
+  authority: Fu et al. 2015
+  first_ma: 314.6
+  last_ma: 309.8
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Yanghugou
+  group: ''
+  members: []
+  country: China
+  regions: [Ningxia]
+  interval: Westphalian C
+  occurrences: 1
+  ma: [309.8, 314.6]
+  id: yanghugou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Fu, O. Béthoux, Q. Yang, and D. Ren. 2015. The earliest and most oriental Calvertiellidae unearthed (Palaeodictyoptera;
+    Late Carboniferous; China). Insect Systematics & Evolution 46:485-492
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Xiaheyanella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xiaheyanella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,73 @@
+name: Eumecoptera
+rank: genus
+parent: palaeodictyopterida
+incertae_sedis: true
+placement_note: PBDB files it in the order Palaeodictyoptera, an ancestral series, without a family.
+authority: Handlirsch 1906
+type_species: Eumecoptera laxa
+type_species_note: The only valid species.
+summary: A palaeodictyopteran, a plant-sucking insect with a beak, from the Moscovian, found in Germany.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 314.6
+  last_ma: 309.8
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eumecoptera laxa
+  authority: (Goldenberg 1877)
+  first_ma: 314.6
+  last_ma: 309.8
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Lower Saarbrucker layer
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Westphalian C
+  occurrences: 1
+  ma: [309.8, 314.6]
+  id: lower-saarbrucker-layer-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Eumecoptera
+  genus_level: true
+sources:
+- kind: original
+  text: A. Handlirsch. 1906. Die Fossilen Insekten und die Phylogenie der Rezenten Formen, parts I-IV. Ein Handbuch
+    fur Palaontologen und Zoologen
+- kind: literature
+  text: Edgar F. Riek 1956. A re-examination ot the mecopteroid and orthopteroid fossils (insecta) from the Triassic
+    beds at Denmark Hill, Queensland, with discriptions of further specimens. Australian Journal of Zoology. doi:10.1071/zo9560098
+  url: https://doi.org/10.1071/zo9560098
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eumecoptera (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eumecoptera
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

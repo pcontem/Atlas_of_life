@@ -1,0 +1,68 @@
+name: Monsteropterum
+rank: genus
+parent: palaeodictyopterida
+incertae_sedis: true
+placement_note: PBDB files it in the order Palaeodictyoptera, an ancestral series, without a family.
+authority: Kukalová-Peck 1972
+type_species: Monsteropterum moravicum
+type_species_note: The only valid species.
+summary: A large beaked insect from the early Permian of Moravia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 293.52
+  early_interval: Asselian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Monsteropterum moravicum
+  authority: Kukalová-Peck 1972
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: original description
+formations:
+- formation: Letovice
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: letovice-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: J. Kukalová-Peck. 1972. Unusual structures in the Paleozoic insect Orders Megasecoptera and Palaeodictyoptera,
+    with a description of a new family. Psyche 79:243-268
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Monsteropterum (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Monsteropterum
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

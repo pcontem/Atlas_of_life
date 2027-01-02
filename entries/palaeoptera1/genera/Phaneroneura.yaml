@@ -1,0 +1,97 @@
+name: Phaneroneura
+rank: genus
+parent: martynoviidae
+incertae_sedis: false
+placement_note: ''
+authority: Carpenter 1947
+type_species: ''
+type_species_note: ''
+summary: A small diaphanopterodean, a beaked insect with folding wings, from the Asselian to the Kungurian, found
+  in the United States and France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 274.4
+  early_interval: Asselian
+  late_interval: Kungurian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Phaneroneura martynovae
+  authority: Carpenter 1947
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: ''
+- name: Phaneroneura minuta
+  authority: Béthoux et al. 2003
+  first_ma: 290.1
+  last_ma: 274.4
+  interval: Artinskian–Kungurian
+  reference: ''
+- name: Phaneroneura reducta
+  authority: Carpenter 1947
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: ''
+- name: Phaneroneura rineharti
+  authority: Sinitshenkova 2004
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+formations:
+- formation: Wellington
+  group: ''
+  members: [Midco]
+  country: United States
+  regions: [Oklahoma]
+  interval: Artinskian
+  occurrences: 3
+  ma: [283.3, 290.1]
+  id: wellington-united-states
+- formation: Salagou
+  group: ''
+  members: [Merifons, Octon]
+  country: France
+  regions: [Languedoc]
+  interval: Artinskian–Kungurian
+  occurrences: 2
+  ma: [274.4, 290.1]
+  id: salagou-france
+- formation: Bursum
+  group: ''
+  members: [Red Tanks]
+  country: United States
+  regions: [New Mexico]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: bursum-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. M. Carpenter. 1947. Lower Permian Insects from Oklahoma. Part 1. Introduction and the Orders Megasecoptera,
+    Protodonata, and Odonata. Proceedings of the American Academy of Arts and Sciences 76:25-54
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phaneroneura (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phaneroneura
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

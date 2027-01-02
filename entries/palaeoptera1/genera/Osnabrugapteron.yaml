@@ -1,0 +1,71 @@
+name: Osnabrugapteron
+rank: genus
+parent: archaemegaptilidae
+incertae_sedis: false
+placement_note: ''
+authority: Rosová et al. 2022
+type_species: Osnabrugapteron rasnitsyni
+type_species_note: The only valid species.
+summary: A beaked insect of the family Archaemegaptilidae, from the Moscovian, found in Germany.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Osnabrugapteron rasnitsyni
+  authority: Rosová et al. 2022
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Flöz Mittel
+  group: ''
+  members: []
+  country: Germany
+  regions: [Lower Saxony]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: floz-mittel-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: K. Rosová, M. Pecharová, A. Leipner, and J. Prokop. 2022. New palaeodictyopterid insects from the Pennsylvanian
+    of Piesberg reveal spectacular disparity in the patterns of the wing venation (Megasecoptera, Palaeodictyoptera).
+    Historical Biology 35:152-162
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Osnabrugapteron (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Osnabrugapteron
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

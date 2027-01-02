@@ -1,0 +1,84 @@
+name: Patteiskya
+rank: genus
+parent: graphiptilidae
+incertae_sedis: false
+placement_note: ''
+authority: Laurentiaux 1958
+type_species: ''
+type_species_note: ''
+summary: A beaked insect of the family Graphiptilidae, from the Bashkirian, found in Germany.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 321.3
+  last_ma: 320
+  early_interval: Bashkirian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Patteiskya bouckaerti
+  authority: (Laurentiaux 1958)
+  first_ma: 321.3
+  last_ma: 320
+  interval: Bashkirian
+  reference: ''
+- name: Patteiskya volmensis
+  authority: (Brauckmann 1984)
+  first_ma: 321.3
+  last_ma: 320
+  interval: Bashkirian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Ruhr]
+  interval: Marsdenian
+  occurrences: 1
+  ma: [320.0, 321.3]
+  id: unnamed-hagen-vorhalle-quarry-germany
+- formation: Upper Hagen Beds
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Marsdenian
+  occurrences: 1
+  ma: [320.0, 321.3]
+  id: upper-hagen-beds-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: D. Laurentiaux. 1958. Patteiskya bouckaerti nov. gen. et sp., Insekt aus dem Namur des Ruhrkarbons. Neues
+    Jahrbuch für Geologie und Paläontologie, Montashefte 1958(7):302-306
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Patteiskya (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Patteiskya
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

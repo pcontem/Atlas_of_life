@@ -1,0 +1,69 @@
+name: Lithoptilus
+rank: genus
+parent: palaeodictyopterida
+incertae_sedis: false
+placement_note: ''
+authority: Lameere 1917
+type_species: Lithoptilus boulei
+type_species_note: The only valid species.
+summary: A palaeodictyopteran, a plant-sucking insect with a beak, from the Gzhelian, found in France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 303.7
+  last_ma: 298.9
+  early_interval: Gzhelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Lithoptilus boulei
+  authority: (Meunier 1908)
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: original description
+formations:
+- formation: Commentry Shales
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Gzhelian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: commentry-shales-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/vector.svg
+  png: https://images.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860/raster/512x417.png
+  page: https://www.phylopic.org/images/2db7593e-3abc-4794-b2e1-8e738802a860
+  attribution: T. Michael Keesey (after Kukalová)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Stenodictya
+  matched: Palaeodictyoptera
+  genus_level: false
+sources:
+- kind: original
+  text: A. Lameere. 1917. Revision sommaire des insectes fossiles du Stéphanien de Commentry. Bulletin du Muséum
+    National d'Histoire Naturelle 23:141-200
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lithoptilus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lithoptilus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

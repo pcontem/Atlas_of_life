@@ -1,0 +1,75 @@
+name: Aspidohymen
+rank: genus
+parent: megasecoptera
+incertae_sedis: false
+placement_note: ''
+authority: Martynov 1930
+type_species: ''
+type_species_note: ''
+summary: A megasecopteran, a beaked insect with slender wings, from the Roadian, found in Russia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 266.9
+  early_interval: Roadian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Aspidohymen chopardi
+  authority: Zalessky 1937
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+- name: Aspidohymen extensus
+  authority: Martynov 1930
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+formations:
+- formation: Baitugan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Kazan]
+  interval: Roadian
+  occurrences: 2
+  ma: [266.9, 274.4]
+  id: baitugan-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/vector.svg
+  png: https://images.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2/raster/760x1024.png
+  page: https://www.phylopic.org/images/03c05665-2f39-4f3d-9006-21c99ea0d9c2
+  attribution: Martina Pecharová (original illustration)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mischoptera nigra
+  matched: Megasecoptera
+  genus_level: false
+sources:
+- kind: original
+  text: A. V. Martynov. 1930. New Permian Insects from Tikhie Gory, Kazan Province I. Palaeoptera. Trudy Geologicheskogo
+    Muzeya, Akademii Nauk SSSR 6:69-86
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aspidohymen (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aspidohymen
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

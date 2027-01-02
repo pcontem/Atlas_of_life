@@ -1,0 +1,85 @@
+name: Lamproptilia
+rank: genus
+parent: spilapteridae
+incertae_sedis: false
+placement_note: ''
+authority: Brongniart 1885
+type_species: ''
+type_species_note: ''
+summary: A beaked insect of the family Spilapteridae, known for patterned wings, from the Moscovian to the Gzhelian,
+  found in France and the United Kingdom.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 314.6
+  last_ma: 298.9
+  early_interval: Moscovian
+  late_interval: Gzhelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lamproptilia grandeuryi
+  authority: Brongniart 1885
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: ''
+- name: Lamproptilia tenuitegminata
+  authority: Bolton 1911
+  first_ma: 314.6
+  last_ma: 307.4
+  interval: Moscovian
+  reference: ''
+formations:
+- formation: Commentry Shales
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Gzhelian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: commentry-shales-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Westphalian C–Westphalian D
+  occurrences: 1
+  ma: [307.4, 314.6]
+  id: unnamed-drummau-hill-near-neath-graigola-seam-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/af314da0-2107-4cc4-9adf-f65801a7a0ea/vector.svg
+  png: https://images.phylopic.org/images/af314da0-2107-4cc4-9adf-f65801a7a0ea/raster/708x1024.png
+  page: https://www.phylopic.org/images/af314da0-2107-4cc4-9adf-f65801a7a0ea
+  attribution: Martina Pecharová (original illustration)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Dunbaria fasciipennis
+  matched: Spilapteridae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Brongniart. 1885. Les insectes fossiles des terrains primaires. Coup d'oeil rapide sur la fauna entomologique
+    des terrains paléozoïques. Bulletin de la Société des Amis des Sciences Naturelles de Rouen 21(3):50-68
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lamproptilia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lamproptilia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
