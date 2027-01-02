@@ -1,0 +1,106 @@
+name: Jovellania
+rank: genus
+parent: jovellaniidae
+incertae_sedis: false
+placement_note: ''
+authority: Bayle 1879
+type_species: ''
+type_species_note: ''
+summary: A long, slowly widening nautiloid with faint waves on its shell, from the Devonian of Europe and Morocco.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 469.4
+  last_ma: 413.02
+  early_interval: Darriwilian
+  late_interval: Lochkovian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Jovellania buchi
+  authority: (Verneul 1850)
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+- name: Jovellania cheirae
+  authority: Kröger 2008
+  first_ma: 419.62
+  last_ma: 413.02
+  interval: Lochkovian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Lochkovian
+  occurrences: 2
+  ma: [413.02, 419.62]
+  id: tafilalt-limestone-morocco
+- formation: Yanwashan
+  group: ''
+  members: []
+  country: China
+  regions: [ZheJiang]
+  interval: Caradoc
+  occurrences: 1
+  ma: [449.5, 458.2]
+  id: yanwashan-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Sardinia]
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: unnamed-kopaninoceras-community-lochkovian-italy
+- formation: Shihtien
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Darriwilian
+  occurrences: 1
+  ma: [458.2, 469.4]
+  id: shihtien-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jovellania (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jovellania
+- kind: encyclopedia
+  text: Wikipedia contributors. “Jovellania”. English Wikipedia, revision 1388829308.
+  url: https://en.wikipedia.org/w/index.php?title=Jovellania&oldid=1388829308
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'The PBDB range begins in the Ordovician, which does not fit a genus of the Silurian and Devonian: check the
+    occurrences.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

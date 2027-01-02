@@ -1,0 +1,89 @@
+name: Acleistoceras
+rank: genus
+parent: acleistoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Hyatt 1884
+type_species: Acleistoceras albani
+type_species_note: The only valid species.
+summary: A short, wide, nearly straight nautiloid of the shallow Devonian seas of North America.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 382.31
+  early_interval: Emsian
+  late_interval: Givetian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Acleistoceras albani
+  authority: (Clarke 1908)
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Silica
+  group: ''
+  members: []
+  country: United States
+  regions: [Ohio]
+  interval: Givetian
+  occurrences: 7
+  ma: [382.31, 387.95]
+  id: silica-united-states
+- formation: Amherstburg
+  group: ''
+  members: [Formosa Reef Limestone]
+  country: Canada
+  regions: [Ontario]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: amherstburg-canada
+- formation: Gaspe
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: gaspe-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Acleistoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acleistoceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Acleistoceras”. English Wikipedia, revision 1389548854.
+  url: https://en.wikipedia.org/w/index.php?title=Acleistoceras&oldid=1389548854
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

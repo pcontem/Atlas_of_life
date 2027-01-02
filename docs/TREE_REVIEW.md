@@ -1844,3 +1844,10 @@ Sources: the Wikipedia revisions cited in the clade entries (which follow the Tr
 - ***Kayoceras***, ***Endodiscosorus*** and ***Stokesoceras*** stand in Discosoridae (Treatise), not in Lowoceratidae (PBDB); Lowoceratidae is left with two genera and gets no clade. ***Elrodoceras*** stands in Armenoceratidae.
 - ***Plectronoceras*** and ***Majoceras*** stand directly in Cephalopoda, *incertae sedis*: their orders (Plectronocerida, an ancestral series; Intejocerida) have no other genus in the harvest.
 - *Orthoceras* and *Nautilus* stay in the outline under Nautiloidea until their volumes.
+
+## 2027-01-02 — Oncocerids
+Sources: the Wikipedia revisions cited in the clade entries (after Flower 1950 and Sweet 1964), King and Evans 2019, PBDB.
+- **Oncocerida** hangs from Cephalopoda, like the orders of the volume of early nautiloids.
+- ***Balashovia*** stands in Archiacoceratidae and ***Megaloceras*** in Karoceratidae (English Wikipedia); PBDB gives them no family.
+- ***Valhalloceras*** stands directly in Oncocerida, *incertae sedis*: its family, Phthanoncoceratidae, has no other genus in the harvest.
+- Families with one genus (Hercoceratidae, Maelonoceratidae, Oocerinidae, Parauloceratidae) get no clade; the genus stands in the order with a note.

@@ -1,0 +1,75 @@
+name: Exocyrtoceras
+rank: genus
+parent: brevicoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Flower 1938
+type_species: ''
+type_species_note: ''
+summary: A brevicoceratid, a nautiloid with a short or openly coiled shell, from the Devonian of Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 393.47
+  last_ma: 387.95
+  early_interval: Eifelian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Exocyrtoceras minutum
+  authority: Flower 1945
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+- name: Exocyrtoceras reimanni
+  authority: Flower 1945
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Amherstburg
+  group: ''
+  members: [Formosa Reef Limestone]
+  country: Canada
+  regions: [Ontario]
+  interval: Eifelian
+  occurrences: 4
+  ma: [387.95, 393.47]
+  id: amherstburg-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Exocyrtoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Exocyrtoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

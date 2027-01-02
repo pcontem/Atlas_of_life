@@ -1,0 +1,80 @@
+name: Ankyloceras
+rank: genus
+parent: karoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Zhuravleva 1974
+type_species: Ankyloceras nesnayamiense
+type_species_note: The only valid species.
+summary: A curved nautiloid of the Early Devonian, first found on Novaya Zemlya in the Russian Arctic.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 422.7
+  last_ma: 413.02
+  early_interval: Pridoli
+  late_interval: Lochkovian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ankyloceras nesnayamiense
+  authority: (Foerste 1925)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Pyatipaltsevskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkhangel'skaya Oblast']
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: pyatipaltsevskaya-russia
+- formation: Scyphocrinites Limestone
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Pridoli
+  occurrences: 1
+  ma: [419.62, 422.7]
+  id: scyphocrinites-limestone-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ankyloceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ankyloceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ankyloceras”. English Wikipedia, revision 1393066760.
+  url: https://en.wikipedia.org/w/index.php?title=Ankyloceras&oldid=1393066760
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

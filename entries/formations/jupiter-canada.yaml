@@ -5,14 +5,20 @@ group: Anticosti
 country: Canada
 regions: [Anticosti, Quebec, Québec]
 location:
-  lat: 49.406
-  lng: -63.05
-  basis: median of 48 PBDB collections that yielded the atlas genera
+  lat: 49.377
+  lng: -63.0
+  basis: median of 69 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 432.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal, carbonate indet., offshore ramp]
+environment:
+- carbonate indet.
+- open shallow subtidal
+- deep subtidal indet.
+- offshore ramp
+- reef, buildup or bioherm
+- shallow subtidal indet.
 lithology: [lime mudstone, '"shale"', '"limestone"', mudstone]
 pbdb_collections:
 - '24412'
@@ -31,6 +37,27 @@ pbdb_collections:
 - '24825'
 - '24826'
 - '24827'
+- '113368'
+- '158592'
+- '158598'
+- '158604'
+- '158608'
+- '158732'
+- '158747'
+- '158748'
+- '159915'
+- '159916'
+- '159917'
+- '159918'
+- '159919'
+- '159922'
+- '159924'
+- '159925'
+- '159927'
+- '160001'
+- '160004'
+- '160009'
+- '160010'
 - '184407'
 - '184408'
 - '184409'
