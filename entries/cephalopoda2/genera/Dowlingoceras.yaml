@@ -1,0 +1,109 @@
+name: Dowlingoceras
+rank: genus
+parent: diestoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Foerste 1928
+type_species: ''
+type_species_note: ''
+summary: A nautiloid with a fat, nearly straight shell, from the Ordovician of Canada, the United Kingdom and Sweden,
+  named by Foerste in 1928.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 471.3
+  last_ma: 443.1
+  early_interval: Middle Ordovician-Late Ordovician
+  late_interval: Late Ordovician
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Dowlingoceras gracile
+  authority: Whiteaves 1892
+  first_ma: 451
+  last_ma: 450.2
+  interval: Katian
+  reference: ''
+- name: Dowlingoceras kallholnense
+  authority: Kröger 2025
+  first_ma: 452.8
+  last_ma: 445.2
+  interval: Katian
+  reference: ''
+- name: Dowlingoceras tornense
+  authority: Kröger 2025
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Middle Ordovician–Late Ordovician
+  occurrences: 1
+  ma: [443.1, 471.3]
+  id: unnamed-rowley-island-cephalopods-canada
+- formation: Amadjuak
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Edenian
+  occurrences: 1
+  ma: [450.2, 451.0]
+  id: amadjuak-canada
+- formation: Bardahessiagh
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Northern Ireland]
+  interval: Soudleyan–Longvillian
+  occurrences: 1
+  ma: [455.0, 458.2]
+  id: bardahessiagh-united-kingdom
+- formation: Boda Limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Dalarna]
+  interval: Katian
+  occurrences: 1
+  ma: [445.2, 452.8]
+  id: boda-limestone-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dowlingoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dowlingoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

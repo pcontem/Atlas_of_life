@@ -31,7 +31,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 7 | Heteromorph ammonoids (Ancyloceratina, with the uncoiled ammonoids of the Triassic and Jurassic) | written 2027-01-01 (287) | `data/heteromorphs` |
 | 9 | Palaeozoic winged insects (griffinflies, palaeodictyopterans and relatives) | written 2027-01-02 (304) | `data/raw-palaeoptera1` |
 | 10 | Early nautiloids: Endocerida, Bisonocerida, Actinocerida, Discosorida, Ascocerida | written 2027-01-02 (312) | `data/raw-cephalopoda1` |
-| – | Oncocerida (short-shelled nautiloids) | 202 | `data/cephalopoda1` |
+| 11 | Oncocerida (short-shelled nautiloids) | written 2027-01-02 (201) | `data/raw-cephalopoda2` |
 | – | Hyoliths, tentaculitoids, machaeridians | 333 | `data/hyolitha` |
 | – | Other extinct insect orders (Titanoptera, Caloneurodea, Protorthoptera…) | 367 | `data/insecta2` |
 | – | Belemnites and relatives | 104 | `data/belemnoidea` |
@@ -41,6 +41,20 @@ Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The l
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Oncocerids (2027-01-02)
+
+Done: atlas.yml run 227, 20 clade entries, 201 genus drafts, 10 excluded synonyms of PBDB. Summaries of 52 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
+Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `cephalopoda2`.
+
+Open:
+- **Genera known only as names**: 83 genera have no age in PBDB, many of them Devonian genera of Zhuravleva (1972, 1974) and Silurian genera of Foerste; 28 lack the author or the year.
+- ***Cyrtoceras*** is a name that was never correctly established (English Wikipedia, after the Treatise), but valid in PBDB. For the owner: move it to `excluded.yaml`?
+- ***Rizoceras*** and *Rizosceras* are two spellings in PBDB: find the original one and join their species.
+- **Families without a diagnosis** in the sources (Aktjuboceratidae, Archiacoceratidae, Cyrthoceratidae, Devonocheilidae, Oonoceratidae, Tripleuroceratidae): the entry says so; read Zhuravleva (1972) and the Treatise.
+- ***Xainzanoceras*** is a lituitid and waits for that order (`data/census/not_written.yaml`).
+- ***Oligoceras*** is also a plant: the cephalopod has no author in PBDB.
+- **Pictures**: 6 genera have one. The harvest brought a *Pleuroceras* ammonite for 50 stub articles; it was left out.
 
 # Early nautiloids (2027-01-02)
 

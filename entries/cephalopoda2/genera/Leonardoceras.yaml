@@ -1,0 +1,71 @@
+name: Leonardoceras
+rank: genus
+parent: graciloceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Flower 1968
+type_species: Leonardoceras parvum
+type_species_note: The only valid species.
+summary: A small, slender nautiloid from the Ordovician limestones of the Toquima Range, Nevada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 471.3
+  last_ma: 457.3
+  early_interval: Dapingian
+  late_interval: Middle Ordovician-Late Ordovician
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Leonardoceras parvum
+  authority: Flower 1968
+  first_ma: 471.3
+  last_ma: 457.3
+  interval: Dapingian–Middle Ordovician-Late Ordovician
+  reference: original description
+formations:
+- formation: Antelope Valley
+  group: Pogonip
+  members: [Nileus Beds]
+  country: United States
+  regions: [Nevada]
+  interval: Rangerian–Whiterockian
+  occurrences: 3
+  ma: [457.3, 471.3]
+  id: antelope-valley-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: original
+  text: R. H. Flower. 1968. Some additional Whiterock Cephalopoda. New Mexico Institute of Mining and Technology,
+    State Bureau of Mines and Mineral Resources. Memoir 19:17-55
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Leonardoceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leonardoceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Leonardoceras”. English Wikipedia, revision 1334896410.
+  url: https://en.wikipedia.org/w/index.php?title=Leonardoceras&oldid=1334896410
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
