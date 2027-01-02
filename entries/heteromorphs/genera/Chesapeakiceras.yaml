@@ -1,0 +1,78 @@
+name: Chesapeakiceras
+rank: genus
+parent: diplomoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Kennedy and Cobban 1998
+type_species: Chesapeakiceras nodatum
+type_species_note: The only valid species.
+summary: An uncoiled Late Cretaceous ammonite, often folded like a paper clip, found in the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  early_interval: Santonian
+  late_interval: Campanian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Chesapeakiceras nodatum
+  authority: (Kennedy and Cobban 1993)
+  first_ma: 85.7
+  last_ma: 72.2
+  interval: Santonian–Campanian
+  reference: original description
+formations:
+- formation: Merchantville
+  group: Matawan
+  members: []
+  country: United States
+  regions: [Delaware]
+  interval: Late Santonian–Early Campanian
+  occurrences: 3
+  ma: [72.2, 85.7]
+  id: merchantville-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34/vector.svg
+  png: https://images.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34/raster/663x1536.png
+  page: https://www.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34
+  attribution: Dmitry Bogdanov (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diplomoceras
+  matched: Diplomoceratidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. J. Kennedy and W. A. Cobban. 1998. Chesapeakiceras, new name for Chesapeakella Kennedy and Cobban, 1993
+    (September 14), not Chesapeakella Campbell, 1993 (June 13). Journal of Paleontology 72:403
+- kind: literature
+  text: Madison Gane, Ralph O. Johnson, Harry M. Maisch, Jason P. Schein 2016. Redescription of the rare Late Cretaceous
+    ammonite Chesapeakiceras nodatum, from the Chesapeake and Delaware Canal, USA. Proceedings of the Academy of
+    Natural Sciences of Philadelphia. doi:10.1635/053.165.0102
+  url: https://doi.org/10.1635/053.165.0102
+- kind: literature
+  text: Gane M, Johnson Ralph, Maisch Harry, Schein Jason P 2016. Redescription of the rare Late Cretaceous ammonite
+    Chesapeakiceras nodatum, from the Chesapeake and Delaware Canal, USA. Proceedings. Academy of Natural Sciences
+    of Philadelphia.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chesapeakiceras (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chesapeakiceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

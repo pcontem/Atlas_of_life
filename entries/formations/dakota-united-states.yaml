@@ -5,17 +5,23 @@ group: Benton
 country: United States
 regions: [Arizona, Kansas, Nebraska]
 location:
-  lat: 38.0
-  lng: -98.567
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lat: 37.008
+  lng: -104.199
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 106.3
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., marine indet., terrestrial indet., shoreface, '"floodplain"']
+environment:
+- coastal indet.
+- marine indet.
+- terrestrial indet.
+- shoreface
+- '"floodplain"'
+- estuary/bay
 lithology: [sandstone, '"siliciclastic"', gravel, not reported]
-pbdb_collections: ['34726', '37814', '55990', '83071', '115125', '228156', '239336', '276831', '276833', '276875',
-  '276876']
+pbdb_collections: ['34726', '37814', '53505', '55990', '83071', '115125', '228156', '239336', '276831', '276833',
+  '276875', '276876']
 includes: []
 summary: ''
 paleoenvironment: ''

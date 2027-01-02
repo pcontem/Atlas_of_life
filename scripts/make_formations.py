@@ -94,7 +94,8 @@ def med(v):
 
 # formation names that are ordinary landscape words: they never claim a site by its name (2026-12-29: the Pliocene Ridge
 # Formation of California took "Gypsum Ridge", "Howells Ridge" and a beach ridge in Michigan)
-PLACE_WORDS = {"ridge", "point", "creek", "river", "valley", "canyon", "mountain", "beach", "island", "basin", "hills", "plains"}
+# 2027-01-01: the quarry El Rosario of Coahuila is not in the Rosario Formation of Baja California
+PLACE_WORDS = {"rosario", "ridge", "point", "creek", "river", "valley", "canyon", "mountain", "beach", "island", "basin", "hills", "plains"}
 
 
 def unnamed_unit(c, f):
@@ -192,7 +193,7 @@ def main():
                     used = [o["col"] for o in occ[pbdb_name(e)] if not o["form"] and COUNTRY.get(o["cc"], o["cc"]) == f["country"]
                             and (not f["regions"] or o["state"] in f["regions"])]
                     units = {}
-                    for c in used:
+                    for c in (c for c in used if c in cols):  # a collection missing from the harvest places nothing
                         u = unnamed_unit(cols.get(c), f)
                         units.setdefault(u[0], (u, []))[1].append(c)
                     if not units:  # no collection: keep a per-genus locality

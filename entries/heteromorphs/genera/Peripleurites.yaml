@@ -1,0 +1,96 @@
+name: Peripleurites
+rank: genus
+parent: choristoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Mojsisovics 1893
+type_species: Peripleurites roemeri
+type_species_note: The only valid species.
+summary: A small, uncoiled Late Triassic ammonoid, found in Colombia, Canada and 1 other country.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 211.18
+  last_ma: 201.4
+  early_interval: Norian
+  late_interval: Rhaetian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Peripleurites roemeri
+  authority: (Mojsisovics 1893)
+  first_ma: 211.18
+  last_ma: 201.4
+  interval: Norian–Rhaetian
+  reference: original description
+formations:
+- formation: Saldana
+  group: ''
+  members: [Chicala]
+  country: Colombia
+  regions: [Tolima]
+  interval: Sevatian–Rhaetian
+  occurrences: 2
+  ma: [201.4, 211.18]
+  id: saldana-colombia
+- formation: Pardonet
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Sevatian
+  occurrences: 2
+  ma: [205.7, 211.18]
+  id: pardonet-canada
+- formation: Bleskovy pramen
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: bleskovy-pramen-slovakia
+- formation: Stuhini
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: stuhini-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f94ad46-8b4d-487c-8e86-f1fb392dcd6f/vector.svg
+  png: https://images.phylopic.org/images/7f94ad46-8b4d-487c-8e86-f1fb392dcd6f/raster/512x398.png
+  page: https://www.phylopic.org/images/7f94ad46-8b4d-487c-8e86-f1fb392dcd6f
+  attribution: Vincent BACHA
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Goniatitida
+  matched: Ceratitida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Peripleurites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Peripleurites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

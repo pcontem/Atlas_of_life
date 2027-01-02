@@ -1,0 +1,89 @@
+name: Astreptoceras
+rank: genus
+parent: diplomoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Henderson 1970
+type_species: Astreptoceras zelandicum
+type_species_note: The only valid species.
+summary: An uncoiled Late Cretaceous ammonite, often folded like a paper clip, found in Antarctica and New Zealand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 86.1
+  last_ma: 66
+  early_interval: Late Cretaceous
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Astreptoceras zelandicum
+  authority: (Marshall 1926)
+  first_ma: 86.1
+  last_ma: 66
+  interval: Late Cretaceous
+  reference: original description
+formations:
+- formation: Santa Marta
+  group: ''
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: santa-marta-antarctica
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Antarctica
+  regions: []
+  interval: Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: unnamed-locality-8754-lachman-crags-south-antarctica
+- formation: Otamatea
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [Auckland]
+  interval: Piripauan–Haumurian
+  occurrences: 1
+  ma: [66.0, 86.1]
+  id: otamatea-new-zealand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34/vector.svg
+  png: https://images.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34/raster/663x1536.png
+  page: https://www.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34
+  attribution: Dmitry Bogdanov (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diplomoceras
+  matched: Diplomoceratidae
+  genus_level: false
+  w: 259
+  h: 600
+sources:
+- kind: original
+  text: R. A. Henderson. 1970. Ammonoidea from the Mata Series (Santonian-Maastrichtian) of New Zealand. Special
+    Papers in Palaeontology 6:1-82
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Astreptoceras (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Astreptoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
