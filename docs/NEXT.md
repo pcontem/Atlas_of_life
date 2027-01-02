@@ -33,7 +33,7 @@ Bizarre and extinct groups first (owner). Order proposed to the owner, sizes fro
 | 10 | Early nautiloids: Endocerida, Bisonocerida, Actinocerida, Discosorida, Ascocerida | written 2027-01-02 (312) | `data/raw-cephalopoda1` |
 | 11 | Oncocerida (short-shelled nautiloids) | written 2027-01-02 (201) | `data/raw-cephalopoda2` |
 | 13 | Hyoliths, tentaculitoids, machaeridians | written 2027-01-02 (329) | `data/raw-hyolitha` |
-| – | Other extinct insect orders (Titanoptera, Caloneurodea, Protorthoptera…) | 367 | `data/insecta2` |
+| 14 | Other extinct insect orders (Titanoptera, Caloneurodea, Protorthoptera…) | written 2027-01-02 (393) | `data/raw-insecta2` |
 | 12 | Belemnites and relatives | written 2027-01-02 (121) | `data/raw-belemnoidea` |
 | 8 | Rudists (Hippuritida) | written 2027-01-02 (200) | `data/raw-rudists` |
 
@@ -41,6 +41,20 @@ Not measured yet: the other ammonoids (a selection) and Palaeozoic corals. The l
 
 Open:
 - **To measure**: fossil decapods, Palaeozoic corals, crinoids and nautiloids follow the general rule for now, but PBDB may list many more than the Catalogue of Life: size them before their volumes.
+
+# Lost orders of insects (2027-01-02)
+
+Done: atlas.yml run 229, 50 clade entries, 393 genus drafts, 54 excluded synonyms of PBDB. Summaries of 20 genera written by hand from the harvested text and general knowledge of the group; the others composed from the PBDB record (group, age, countries).
+Every entry carries a note to check them. Placement in docs/TREE_REVIEW.md. Volume folder: `insecta2`.
+
+Open:
+- **Genera of the old order Protorthoptera**: 79 genera stand directly in Neoptera, *incertae sedis*. Béthoux and others have placed many of them (Archaeorthoptera, stem cockroaches, stem stoneflies): read those revisions one by one.
+- **Genera known from GBIF only**: 29 names of the old literature (*Gerarus* and relatives, *Cacurgus*, *Permosialis*, *Nugonioneura*...) are absent from PBDB. They were added with little data: take species, ages and localities from the Treatise (Carpenter 1992). More such names, without a family or doubtful, are listed in `census.md`.
+- **Cnemidolestodea in the sense of Aristov and Rasnitsyn** is followed by PBDB; French authors use a much narrower order. Check the families Protembiidae, Sylvabestiidae and Tillyardembiidae.
+- **Families without a diagnosis**: most families of Cnemidolestodea, Protelytroptera and Caloneurodea are known here only by the list of their genera.
+- **Names shared with others**: *Stephanopsis* is also a living crab spider, with the older name; *Klebsiella* is also a bacterium. Two genera of fishes and mammals keep *Commentrya*, *Pseudogramma* and *Nanotitan* out.
+- **Sizes**: only two genera have a wingspan.
+- **Pictures**: 5 genera have one.
 
 # Hyoliths, tentaculites and armoured worms (2027-01-02)
 

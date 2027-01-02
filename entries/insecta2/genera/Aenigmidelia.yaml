@@ -1,0 +1,60 @@
+name: Aenigmidelia
+rank: genus
+parent: paoliidae
+incertae_sedis: false
+placement_note: ''
+authority: Sharov 1961
+type_species: Aenigmidelia incredibilis
+type_species_note: The only valid species.
+summary: An early relative of cockroaches and mantises with netted wings, from the Permian of Russia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 266.9
+  early_interval: Roadian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aenigmidelia incredibilis
+  authority: Sharov 1961
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: original description
+formations:
+- formation: Mitina
+  group: ''
+  members: []
+  country: Russia
+  regions: [Kemerovo]
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: mitina-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. G. Sharov. 1961. Order Protoblattodea, Paraplecoptera, Plecoptera, in Paleozoiskie nasekomye kuznetskogo
+    basseina. Akademiya Nauk SSSR, Trudy Paleontologicheskogo Instituta 85:157-234
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aenigmidelia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aenigmidelia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

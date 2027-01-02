@@ -1,0 +1,61 @@
+name: Lusitaneura
+rank: genus
+parent: caloneurodea
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Caloneurodea.
+authority: Loureiro et al. 2010
+type_species: Lusitaneura covensis
+type_species_note: The only valid species.
+summary: A caloneurodean, a slender insect with four equal clear wings, from the Carboniferous of Portugal.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 300.9
+  last_ma: 300.3
+  early_interval: Gzhelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Lusitaneura covensis
+  authority: Loureiro et al. 2010
+  first_ma: 300.9
+  last_ma: 300.3
+  interval: Gzhelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Portugal
+  regions: []
+  interval: Stephanian C
+  occurrences: 1
+  ma: [300.3, 300.9]
+  id: unnamed-sao-pedro-da-cova-portugal
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'J. P. Loureiro, P. Correia, A. Nel, and A. Pinto De Jesus. 2010. Lusitaneura covensis n. gen., n. sp.,
+    first Caloneurodea from the Carboniferous of Portugal (Insecta: Pterygota: Panorthoptera). Annales de la Société
+    Entomologique de France 46:242-246'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lusitaneura (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lusitaneura
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

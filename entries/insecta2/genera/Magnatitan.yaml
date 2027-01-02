@@ -1,0 +1,79 @@
+name: Magnatitan
+rank: genus
+parent: paratitanidae
+incertae_sedis: false
+placement_note: ''
+authority: Park et al. 2022
+type_species: Magnatitan jongheoni
+type_species_note: The only valid species.
+summary: A large titanopteran from the Triassic of South Korea, named in 2022.
+extant: true
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: Large predatory insect with grasping forelegs.
+  size_rank: 1
+  size_rank_why: A large insect.
+  override: ''
+age:
+  first_ma: 227.3
+  last_ma: 0
+  early_interval: Norian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Magnatitan jongheoni
+  authority: Park et al. 2022
+  first_ma: 227.3
+  last_ma: 205.7
+  interval: Norian
+  reference: original description
+formations:
+- formation: Amisan
+  group: Nampo
+  members: []
+  country: South Korea
+  regions: []
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: amisan-south-korea
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31/vector.svg
+  png: https://images.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31/raster/512x333.png
+  page: https://www.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elcanidae
+  matched: Orthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: T. Y. S. Park, D. Y. Kim, G. S. Nam, and M. Lee. 2022. A new titanopteran Magnatitan jongheoni n. gen. n.
+    sp. from southwestern Korean Peninsula. Journal of Paleontology 96:1111-1118
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Magnatitan (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Magnatitan
+- kind: database
+  text: Catalogue of Life, latest release — Magnatitan Park, Kim, Nam & Lee, 2022 and its accepted living species
+    (downloaded 2027-01-02).
+  url: https://www.catalogueoflife.org/data/taxon/DZ6FD
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

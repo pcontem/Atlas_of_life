@@ -1,0 +1,76 @@
+name: Karajurina
+rank: genus
+parent: glosselytridae
+incertae_sedis: false
+placement_note: ''
+authority: Vilesov and Novokshonov 1994
+type_species: ''
+type_species_note: ''
+summary: A small insect with a broad-rimmed, net-veined forewing, from the Permian of Kazakhstan and Russia, named
+  by Vilesov and Novokshonov in 1994.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 259.857
+  last_ma: 251.902
+  early_interval: Wuchiapingian
+  late_interval: Changhsingian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Karajurina desperata
+  authority: Rasnitsyn and Aristov 2013
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: ''
+- name: Karajurina unica
+  authority: Vilesov and Novokshonov 1994
+  first_ma: 254.14
+  last_ma: 251.902
+  interval: Changhsingian
+  reference: ''
+formations:
+- formation: Akkolka
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [Zaisan]
+  interval: Changhsingian
+  occurrences: 1
+  ma: [251.902, 254.14]
+  id: akkolka-kazakhstan
+- formation: Poldarsa
+  group: ''
+  members: [Kichuga]
+  country: Russia
+  regions: [Vologda]
+  interval: Wuchiapingian
+  occurrences: 1
+  ma: [254.14, 259.857]
+  id: poldarsa-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. P. Vilesov and V. G. Novokshonov. 1994. New fossil insects (Myrmeleontida, Jurinida) from the Upper Permian
+    of Eastern Kazakhstan. Paleontological Journal 28:81-92
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Karajurina (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Karajurina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

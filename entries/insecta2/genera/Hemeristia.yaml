@@ -1,0 +1,70 @@
+name: Hemeristia
+rank: genus
+parent: neoptera
+incertae_sedis: true
+placement_note: Filed by the sources in the old order Protorthoptera, an ancestral series without a clade here.
+authority: Dana 1864
+type_species: Hemeristia occidentalis
+type_species_note: The only valid species.
+summary: A little-known early insect with folding wings, from the Carboniferous of the United States, named by Dana
+  in 1864.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hemeristia occidentalis
+  authority: Dana 1864
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Carbondale
+  group: ''
+  members: [Francis Creek]
+  country: United States
+  regions: [Illinois]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/vector.svg
+  png: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/raster/595x1536.png
+  page: https://www.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7
+  attribution: Felix Vaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zelandoperla fenestrata
+  matched: Protorthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: J. D. Dana. 1864. On fossil insects from the Carboniferous formation in Illinois. The American Journal of
+    Science and Arts, Second Series 37:34-35
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hemeristia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hemeristia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

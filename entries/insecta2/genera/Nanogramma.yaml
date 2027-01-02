@@ -1,0 +1,60 @@
+name: Nanogramma
+rank: genus
+parent: caloneurodea
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Caloneurodea.
+authority: Béthoux et al. 2004
+type_species: Nanogramma gandi
+type_species_note: The only valid species.
+summary: A caloneurodean, a slender insect with four equal clear wings, from the Permian of France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 290.1
+  last_ma: 283.3
+  early_interval: Artinskian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Nanogramma gandi
+  authority: Béthoux et al. 2004
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: original description
+formations:
+- formation: Salagou
+  group: ''
+  members: [Merifons]
+  country: France
+  regions: [Languedoc]
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: salagou-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'O. Béthoux, A. Nel, and J. Lapeyrie. 2004. The extinct order Caloneurodea (Insecta: Pterygota: Panorthoptera):
+    Wing venation, systematic and phylogenetic relationships. Annales Zoologici 54:289-318'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nanogramma (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nanogramma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

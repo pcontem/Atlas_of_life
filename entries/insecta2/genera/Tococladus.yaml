@@ -1,0 +1,115 @@
+name: Tococladus
+rank: genus
+parent: tococladidae
+incertae_sedis: false
+placement_note: ''
+authority: Carpenter 1966
+type_species: ''
+type_species_note: ''
+summary: A slender early insect of the grasshopper line, from the Carboniferous to the Permian of France, Russia
+  and the United States, named by Carpenter in 1966.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 314.6
+  last_ma: 259.857
+  early_interval: Moscovian
+  late_interval: Capitanian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Tococladus garrici
+  authority: Béthoux et al. 2003
+  first_ma: 290.1
+  last_ma: 274.4
+  interval: Artinskian–Kungurian
+  reference: ''
+- name: Tococladus kargalensis
+  authority: (Rasnitsyn and Aristov 2013)
+  first_ma: 264.28
+  last_ma: 259.857
+  interval: Capitanian
+  reference: ''
+- name: Tococladus rallus
+  authority: Carpenter 1966
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: ''
+- name: Tococladus similis
+  authority: Novokshonov 1999
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+formations:
+- formation: Salagou
+  group: ''
+  members: [Merifons, Octon]
+  country: France
+  regions: [Languedoc]
+  interval: Artinskian–Kungurian
+  occurrences: 3
+  ma: [274.4, 290.1]
+  id: salagou-france
+- formation: Koshelevka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Suksun]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: koshelevka-russia
+- formation: Wellington
+  group: ''
+  members: []
+  country: United States
+  regions: [Kansas]
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: wellington-united-states
+- formation: Amanak
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Capitanian
+  occurrences: 1
+  ma: [259.857, 264.28]
+  id: amanak-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Westphalian C–Westphalian D
+  occurrences: 1
+  ma: [307.4, 314.6]
+  id: unnamed-lens-mines-unknown-pit-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'F. M. Carpenter. 1966. The Lower Permian Insects of Kansas: Part 11. The Orders Protorthoptera and Orthoptera.
+    Psyche 73(1):46-88'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tococladus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tococladus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

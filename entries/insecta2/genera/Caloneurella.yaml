@@ -1,0 +1,60 @@
+name: Caloneurella
+rank: genus
+parent: caloneuridae
+incertae_sedis: false
+placement_note: ''
+authority: Carpenter 1934
+type_species: Caloneurella carbonaria
+type_species_note: The only valid species.
+summary: A caloneurodean, a slender insect with four equal clear wings, from the Carboniferous of the United States.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Caloneurella carbonaria
+  authority: Carpenter 1934
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Llewellyn
+  group: ''
+  members: []
+  country: United States
+  regions: [Pennsylvania]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: llewellyn-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. M. Carpenter. 1934. Carboniferous insects from Pennsylvania in the Carnegie Museum and the Museum of
+    Comparative Zoology. Annals of the Carnegie Museum 22:323-341
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Caloneurella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caloneurella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

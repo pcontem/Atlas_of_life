@@ -1,0 +1,77 @@
+name: Vilviopsis
+rank: genus
+parent: caloneuridae
+incertae_sedis: false
+placement_note: ''
+authority: Martynov 1938
+type_species: ''
+type_species_note: ''
+summary: A caloneurodean, a slender insect with four equal clear wings, from the Permian of the United States and
+  Russia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 266.9
+  early_interval: Asselian
+  late_interval: Roadian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Vilviopsis extensa
+  authority: Martynov 1938
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+- name: Vilviopsis picta
+  authority: Rasnitsyn 2004
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+formations:
+- formation: Bursum
+  group: ''
+  members: [Red Tanks]
+  country: United States
+  regions: [New Mexico]
+  interval: Asselian
+  occurrences: 2
+  ma: [293.52, 298.9]
+  id: bursum-united-states
+- formation: Iva-Gora Beds
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkangelsk]
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: iva-gora-beds-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. V. Martynov. 1938. Permian fossil Insects from the Arkhangelsk district. Part V. The family Euthygrammidae
+    and its relationships (with the description of a new genus and family from Chekarda). Akademiya Nauk SSSR, Trudy
+    Paleontologicheskogo Instituta 7(3):69-80
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vilviopsis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vilviopsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

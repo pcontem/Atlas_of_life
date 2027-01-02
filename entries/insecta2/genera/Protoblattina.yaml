@@ -1,0 +1,60 @@
+name: Protoblattina
+rank: genus
+parent: paoliidae
+incertae_sedis: false
+placement_note: ''
+authority: Meunier 1909
+type_species: Protoblattina bouvieri
+type_species_note: The only valid species.
+summary: An early relative of cockroaches and mantises with netted wings, from the Carboniferous of France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 303.7
+  last_ma: 298.9
+  early_interval: Gzhelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Protoblattina bouvieri
+  authority: Meunier 1909
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: original description
+formations:
+- formation: Commentry Shales
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Gzhelian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: commentry-shales-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. Meunier. 1909. Insectes du Stéphanien de Commentry (sixième note). Bulletin du Muséum National d'Histoire
+    Naturelle 15:40-49
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protoblattina (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protoblattina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

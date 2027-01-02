@@ -1,0 +1,106 @@
+name: Narkemina
+rank: genus
+parent: cnemidolestidae
+incertae_sedis: false
+placement_note: ''
+authority: Martynov 1930
+type_species: ''
+type_species_note: ''
+summary: A slender early insect of the grasshopper line, from the Carboniferous to the Permian of Russia, Brazil
+  and Madagascar, named by Martynov in 1930.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 283.3
+  early_interval: Pennsylvanian
+  late_interval: Artinskian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Narkemina angustata
+  authority: Martynov 1930
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: ''
+- name: Narkemina angustiformis
+  authority: Sharov 1961
+  first_ma: 307
+  last_ma: 298.9
+  interval: Pennsylvanian–Gzhelian
+  reference: ''
+- name: Narkemina genuina
+  authority: Sharov 1961
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: ''
+- name: Narkemina kata
+  authority: Aristov 2013
+  first_ma: 307
+  last_ma: 298.9
+  interval: Pennsylvanian
+  reference: ''
+formations:
+- formation: Itarare
+  group: Tubarão
+  members: []
+  country: Brazil
+  regions: [São Paulo]
+  interval: Gzhelian
+  occurrences: 3
+  ma: [298.9, 303.7]
+  id: itarare-brazil
+- formation: Alykaevskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Gzhelian
+  occurrences: 3
+  ma: [298.9, 303.7]
+  id: alykaevskaya-russia
+- formation: Kata
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Kasimovian–Gzhelian
+  occurrences: 2
+  ma: [298.9, 307.0]
+  id: kata-russia
+- formation: Unnamed unit
+  group: Sakoa
+  members: []
+  country: Madagascar
+  regions: []
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: sakoa-group-madagascar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. V. Martynov. 1930. Palaeozoic insects from the Kuznetzk Basin. Izvestiya glavnogo geologo-Razvedochnogo
+    Upravleniya, Moskva 49(10):1221-1248
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Narkemina (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Narkemina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,86 @@
+name: Paolia
+rank: genus
+parent: paoliidae
+incertae_sedis: false
+placement_note: ''
+authority: Smith 1871
+type_species: Paolia vetusta
+type_species_note: The only valid species.
+summary: One of the oldest winged insects, with richly netted wings, from Indiana and western Europe.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 320
+  last_ma: 307.4
+  early_interval: Bashkirian
+  late_interval: Moscovian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Paolia vetusta
+  authority: Smith 1871
+  first_ma: 320
+  last_ma: 316.9
+  interval: Bashkirian
+  reference: original description
+formations:
+- formation: Mansfield
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Yeadonian
+  occurrences: 1
+  ma: [318.7, 320.0]
+  id: mansfield-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Westphalian C–Westphalian D
+  occurrences: 1
+  ma: [307.4, 314.6]
+  id: unnamed-lens-mines-unknown-pit-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Netherlands
+  regions: []
+  interval: Westphalian A
+  occurrences: 1
+  ma: [316.9, 318.7]
+  id: unnamed-hendrik-mine-above-vein-xvii-netherlands
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d792cf69-7fa9-4340-a8a4-20102b09ab25/vector.svg
+  png: https://images.phylopic.org/images/d792cf69-7fa9-4340-a8a4-20102b09ab25/raster/724x1024.png
+  page: https://www.phylopic.org/images/d792cf69-7fa9-4340-a8a4-20102b09ab25
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Coffea arabica
+  matched: Paolia
+  genus_level: true
+sources:
+- kind: original
+  text: S. I. Smith. 1871. Notice of a fossil insect from the Carboniferous Formation of Indiana. The American Journal
+    of Science and Arts, Third Series 1:44-46
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paolia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paolia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

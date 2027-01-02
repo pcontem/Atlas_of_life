@@ -1864,3 +1864,11 @@ Sources: the Wikipedia revisions cited in the clade entries, Moysiuk and others 
 - **Two orders of hyoliths**: the families of Sulcavitida (PBDB) stand in Hyolithida, and Circothecida and Exilithecida in Orthothecida, as in the cited reviews. Toxeumorphorida gets no clade: its three genera stand in Hyolitha, *incertae sedis*.
 - **Cornulitidae**, **Gonionowakiidae** and **Procorniculinidae** stand for orders of one family. Microconchida, Cornulitida and Trypanoporida sit beside Tentaculitida, not inside it as in PBDB.
 - ***Pedunculotheca*** stands directly in Hyolitha (Sun and others 2018); ***Cupitheca*** too, *incertae sedis*, since it mixes features of both orders.
+
+## 2027-01-02 — Lost orders of insects
+Sources: the Wikipedia revisions cited in the clade entries, Prokop and others 2014 and 2023, Guan and others 2016, Béthoux 2007, Schubnel and others 2021, Pérez-de la Fuente and others 2022, Wipfler and others 2019, PBDB.
+- **Neoptera** is the root of the volume and hangs from Insecta; the living orders of folding-winged insects will hang from it. **Polyneoptera** holds Archaeorthoptera, Paoliida and Protelytroptera (stem earwigs, in Exopterygota in PBDB).
+- **Archaeorthoptera** holds Cnemidolestodea, Caloneurodea, Titanoptera, Geraridae and Cacurgidae. Titanoptera is a suborder of Orthoptera in PBDB; since studies disagree on whether it lies inside or beside that order, it stands in the clade both share.
+- **Miomoptera**, **Hypoperlida**, **Glosselytrodea**, **Permosialidae** and **Permoberothidae** stand directly in Neoptera: their links to the living groups are not settled.
+- **Protorthoptera** is an ancestral series and gets no clade.
+- ***Pruvostia*** stands in Anthracoptilidae (English Wikipedia).

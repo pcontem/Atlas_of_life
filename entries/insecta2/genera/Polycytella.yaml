@@ -1,0 +1,76 @@
+name: Polycytella
+rank: genus
+parent: polycytellidae
+incertae_sedis: false
+placement_note: ''
+authority: Tillyard 1922
+type_species: ''
+type_species_note: ''
+summary: A small insect with a broad-rimmed, net-veined forewing, from the Triassic of Australia and South Africa,
+  named by Tillyard in 1922.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 205.7
+  early_interval: Carnian
+  late_interval: Norian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Polycytella rasnitsyni
+  authority: Béthoux and Anderson 2021
+  first_ma: 237
+  last_ma: 227.3
+  interval: Carnian
+  reference: ''
+- name: Polycytella triassica
+  authority: Tillyard 1922
+  first_ma: 227.3
+  last_ma: 205.7
+  interval: Norian
+  reference: ''
+formations:
+- formation: Blackstone
+  group: Ipswich Coal Measures
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: blackstone-australia
+- formation: Molteno
+  group: Stormberg
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: molteno-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. J. Tillyard. 1922. Mesozoic Insects of Queensland. No. 9 Orthoptera, and additions to the Protorthoptera,
+    Odonata, Hemiptera and Planipennia. The Proceedings of the Linnean Society of New South Wales 47:447-470
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Polycytella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polycytella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

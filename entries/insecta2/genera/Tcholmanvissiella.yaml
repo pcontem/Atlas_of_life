@@ -1,0 +1,69 @@
+name: Tcholmanvissiella
+rank: genus
+parent: mesotitanidae
+incertae_sedis: false
+placement_note: ''
+authority: Gorochov 1987
+type_species: Tcholmanvissiella gigantea
+type_species_note: The only valid species.
+summary: A titanopteran, a large predatory insect with grasping forelegs, from the Permian of Russia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 266.9
+  early_interval: Roadian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tcholmanvissiella gigantea
+  authority: Gorochov 1987
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: original description
+formations:
+- formation: Iva-Gora Beds
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkangelsk]
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: iva-gora-beds-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9702dc98-2506-405e-a249-aa8a13e14c15/vector.svg
+  png: https://images.phylopic.org/images/9702dc98-2506-405e-a249-aa8a13e14c15/raster/512x235.png
+  page: https://www.phylopic.org/images/9702dc98-2506-405e-a249-aa8a13e14c15
+  attribution: Melissa Broussard
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Gigatitan extensus
+  matched: Mesotitanidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. V. Gorochov. 1987. Permian Orthoptera of the Infraorder Oedischiidea (Ensifera). Paleontological Journal
+    21(1):72-84
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tcholmanvissiella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tcholmanvissiella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
