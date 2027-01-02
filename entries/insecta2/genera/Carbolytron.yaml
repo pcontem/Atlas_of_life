@@ -7,13 +7,12 @@ authority: Peng et al. 2026
 type_species: Carbolytron oudardi
 type_species_note: The only valid species.
 summary: A beetle-like insect from the Carboniferous of France, perhaps the oldest forerunner of earwigs.
-extant: true
 size:
   wingspan_m: null
   note: No size given in the harvested sources (pending).
 age:
   first_ma: 314.6
-  last_ma: 0
+  last_ma: 307.4
   early_interval: Moscovian
   late_interval: ''
   pbdb_occurrences: 1
@@ -59,10 +58,6 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Carbolytron (downloaded 2027-01-02).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carbolytron
-- kind: database
-  text: Catalogue of Life, latest release — Carbolytron Peng, Roques, Nel & Boderau, 2026 and its accepted living
-    species (downloaded 2027-01-02).
-  url: https://www.catalogueoflife.org/data/taxon/VRZ5T
 curation:
   status: draft
   origin: ai-draft
@@ -72,4 +67,5 @@ curation:
   - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
   - Far older than the other protelytropterans, which are Permian.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - The Catalogue of Life lists the genus as living, which is an error; that record is not used.
   reviews: []

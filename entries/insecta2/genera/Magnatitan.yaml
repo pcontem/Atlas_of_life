@@ -7,7 +7,6 @@ authority: Park et al. 2022
 type_species: Magnatitan jongheoni
 type_species_note: The only valid species.
 summary: A large titanopteran from the Triassic of South Korea, named in 2022.
-extant: true
 size:
   wingspan_m: null
   note: No size given in the harvested sources (pending).
@@ -19,7 +18,7 @@ spotlight:
   override: ''
 age:
   first_ma: 227.3
-  last_ma: 0
+  last_ma: 205.7
   early_interval: Norian
   late_interval: ''
   pbdb_occurrences: 1
@@ -64,10 +63,6 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Magnatitan (downloaded 2027-01-02).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Magnatitan
-- kind: database
-  text: Catalogue of Life, latest release — Magnatitan Park, Kim, Nam & Lee, 2022 and its accepted living species
-    (downloaded 2027-01-02).
-  url: https://www.catalogueoflife.org/data/taxon/DZ6FD
 curation:
   status: draft
   origin: ai-draft
@@ -76,4 +71,5 @@ curation:
   notes:
   - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - The Catalogue of Life lists the genus as living, which is an error; that record is not used.
   reviews: []
