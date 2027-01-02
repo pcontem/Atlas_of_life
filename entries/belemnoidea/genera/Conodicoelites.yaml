@@ -1,0 +1,83 @@
+name: Conodicoelites
+rank: genus
+parent: dicoelitidae
+incertae_sedis: false
+placement_note: ''
+authority: Stevens 1964
+type_species: Conodicoelites kuntkotensis
+type_species_note: The only valid species.
+summary: A belemnite with two grooves on its guard, from the Jurassic of New Zealand, Canada and India, named by
+  Stevens in 1964.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 180.4
+  last_ma: 152.21
+  early_interval: Early Jurassic-Middle Jurassic
+  late_interval: Late Jurassic
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Conodicoelites kuntkotensis
+  authority: (Waagen 1875)
+  first_ma: 157.9
+  last_ma: 152.21
+  interval: Late Jurassic
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [Auckland]
+  interval: Temaikan
+  occurrences: 2
+  ma: [164.3, 176.0]
+  id: unnamed-te-whakapatiki-stream-r17-f566-new-zealand
+- formation: Phantom Creek
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Late Toarcian–Early Aalenian
+  occurrences: 1
+  ma: [170.9, 180.4]
+  id: phantom-creek-canada
+- formation: Wagad Sandstone
+  group: ''
+  members: []
+  country: India
+  regions: [Gujarat]
+  interval: Late Oxfordian–Early Kimmeridgian
+  occurrences: 1
+  ma: [152.21, 157.9]
+  id: wagad-sandstone-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Conodicoelites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Conodicoelites
+- kind: encyclopedia
+  text: Wikipedia contributors. “Conodicoelites”. English Wikipedia, revision 1340862042.
+  url: https://en.wikipedia.org/w/index.php?title=Conodicoelites&oldid=1340862042
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,129 @@
+name: Calliconites
+rank: genus
+parent: xiphoteuthididae
+incertae_sedis: false
+placement_note: ''
+authority: Gemmellaro 1904
+type_species: ''
+type_species_note: ''
+summary: An early belemnite relative with a long chambered shell, from the Triassic of the United States, Mexico
+  and Japan, named by Gemmellaro in 1904.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 248.6
+  last_ma: 227.3
+  early_interval: Olenekian
+  late_interval: Carnian
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Calliconites drakei
+  authority: (Smith 1927)
+  first_ma: 237
+  last_ma: 227.3
+  interval: Carnian
+  reference: ''
+- name: Calliconites milleri
+  authority: Doyle 1994
+  first_ma: 237
+  last_ma: 227.3
+  interval: Carnian
+  reference: ''
+- name: Calliconites nevadensis
+  authority: (Meek 1877)
+  first_ma: 243.43
+  last_ma: 239.48
+  interval: Anisian–Middle Triassic
+  reference: ''
+- name: Calliconites shimizui
+  authority: Niko and Ehiro 2018
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+formations:
+- formation: Prida
+  group: Star Peak
+  members: [Fossil Hill]
+  country: United States
+  regions: [Nevada]
+  interval: Illyrian
+  occurrences: 8
+  ma: [241.464, 243.43]
+  id: prida-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Illyrian–Fassanian
+  occurrences: 2
+  ma: [239.48, 243.43]
+  id:
+  - unnamed-cottonwood-canon-west-humboldt-range-united-states
+  - unnamed-divide-between-troy-canyon-and-south-fork-of-american-canyon-united-states
+- formation: Antimonio
+  group: ''
+  members: [Lower]
+  country: Mexico
+  regions: [Sonora]
+  interval: Carnian
+  occurrences: 2
+  ma: [227.3, 237.0]
+  id: antimonio-mexico
+- formation: Hosselkus
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tuvalian
+  occurrences: 1
+  ma: [227.3, 233.6]
+  id: hosselkus-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Sonora]
+  interval: Tuvalian
+  occurrences: 1
+  ma: [227.3, 233.6]
+  id: antimonio-mexico
+- formation: Osawa
+  group: ''
+  members: []
+  country: Japan
+  regions: []
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: osawa-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Calliconites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Calliconites
+- kind: encyclopedia
+  text: Wikipedia contributors. “Calliconites”. English Wikipedia, revision 1020386258.
+  url: https://en.wikipedia.org/w/index.php?title=Calliconites&oldid=1020386258
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

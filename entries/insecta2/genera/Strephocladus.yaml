@@ -1,0 +1,88 @@
+name: Strephocladus
+rank: genus
+parent: anthracoptilidae
+incertae_sedis: false
+placement_note: ''
+authority: Scudder 1885
+type_species: ''
+type_species_note: ''
+summary: A slim-winged early relative of cockroaches and mantises, from the Carboniferous to the Permian of France
+  and Germany, named by Scudder in 1885.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307.4
+  last_ma: 274.4
+  early_interval: Pennsylvanian
+  late_interval: Kungurian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Strephocladus gandi
+  authority: Prokop et al. 2015
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Strephocladus mouralsensis
+  authority: Prokop et al. 2015
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: ''
+- name: Strephocladus permianus
+  authority: Guan et al. 2016
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Strephocladus subtilis
+  authority: (Kliver 1883)
+  first_ma: 307.4
+  last_ma: 300.3
+  interval: Pennsylvanian
+  reference: ''
+formations:
+- formation: Salagou
+  group: ''
+  members: [Merifons, Merifrons]
+  country: France
+  regions: []
+  interval: Artinskian–Kungurian
+  occurrences: 3
+  ma: [274.4, 290.1]
+  id: salagou-france
+- formation: Lower Ottweiler Schichten
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: Stephanian
+  occurrences: 1
+  ma: [300.3, 307.4]
+  id: lower-ottweiler-schichten-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. H. Scudder. 1885. Palaeodictyoptera; or the affinities and classification of Paleozoic Hexapoda. Memoirs
+    of the Boston Society of Natural History 3(11):319-351
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Strephocladus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Strephocladus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

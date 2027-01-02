@@ -1,0 +1,75 @@
+name: Aulohelia
+rank: genus
+parent: auloporida
+incertae_sedis: false
+placement_note: The sources place it in the family Auloheliidae, which has no clade of its own here (too few genera).
+authority: Gerth 1922
+type_species: ''
+type_species_note: ''
+summary: A creeping or organ-pipe tabulate coral, from the Permian of Indonesia and China, named by Gerth in 1922.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 259.857
+  early_interval: Guadalupian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Aulohelia irregularis
+  authority: Gerth 1922
+  first_ma: 274.4
+  last_ma: 259.857
+  interval: Guadalupian
+  reference: ''
+- name: Aulohelia laevis
+  authority: Gerth 1922
+  first_ma: 274.4
+  last_ma: 264.28
+  interval: Guadalupian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Indonesia
+  regions: []
+  interval: Roadian–Wordian
+  occurrences: 4
+  ma: [264.28, 274.4]
+  id: unnamed-basleo-indonesia
+- formation: Langcuo
+  group: ''
+  members: []
+  country: China
+  regions: [Xizang]
+  interval: Wordian–Capitanian
+  occurrences: 1
+  ma: [259.857, 266.9]
+  id: langcuo-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: H. Gerth. 1922. Der palaeontologische Charakter der Anthozoën-fauna des Perm von Timor. Jaarboek van het
+    Mijnwezen Nederlandsch Oost-Indie 49:1-32
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aulohelia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aulohelia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

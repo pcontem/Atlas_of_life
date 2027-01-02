@@ -1,0 +1,97 @@
+name: Bayhaium
+rank: genus
+parent: roemeriidae
+incertae_sedis: false
+placement_note: ''
+authority: Langenheim and McCutcheon 1959
+type_species: ''
+type_species_note: ''
+summary: A creeping or organ-pipe tabulate coral, from the Permian of the United States and China, named by Langenheim
+  and McCutcheon in 1959.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 286
+  early_interval: Asselian
+  late_interval: Cisuralian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Bayhaium liuzhaiense
+  authority: Ding 1995
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+- name: Bayhaium merriamorum
+  authority: Langenheim and McCutcheon 1959
+  first_ma: 298.9
+  last_ma: 286
+  interval: Cisuralian
+  reference: ''
+- name: Bayhaium nandanense
+  authority: Wu 1987
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+- name: Bayhaium virginiae
+  authority: Wilson 1982
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+formations:
+- formation: McCloud
+  group: ''
+  members: [D, E, F]
+  country: United States
+  regions: [California]
+  interval: Asselian–Wolfcampian
+  occurrences: 4
+  ma: [286.0, 298.9]
+  id: mccloud-united-states
+- formation: Maping
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Asselian
+  occurrences: 4
+  ma: [293.52, 298.9]
+  id: maping-china
+- formation: McCloud Limestone
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Wolfcampian
+  occurrences: 1
+  ma: [286.0, 298.9]
+  id: mccloud-limestone-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. L. Langenheim, Jr. and V. A. McCutcheon. 1959. Bayhaium merriamorum, a New Permian Tabulate Coral From
+    California. Journal of Paleontology 33(1):99-102
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bayhaium (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bayhaium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

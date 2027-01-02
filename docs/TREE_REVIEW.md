@@ -1844,3 +1844,38 @@ Sources: the Wikipedia revisions cited in the clade entries (which follow the Tr
 - ***Kayoceras***, ***Endodiscosorus*** and ***Stokesoceras*** stand in Discosoridae (Treatise), not in Lowoceratidae (PBDB); Lowoceratidae is left with two genera and gets no clade. ***Elrodoceras*** stands in Armenoceratidae.
 - ***Plectronoceras*** and ***Majoceras*** stand directly in Cephalopoda, *incertae sedis*: their orders (Plectronocerida, an ancestral series; Intejocerida) have no other genus in the harvest.
 - *Orthoceras* and *Nautilus* stay in the outline under Nautiloidea until their volumes.
+
+## 2027-01-02 — Oncocerids
+Sources: the Wikipedia revisions cited in the clade entries (after Flower 1950 and Sweet 1964), King and Evans 2019, PBDB.
+- **Oncocerida** hangs from Cephalopoda, like the orders of the volume of early nautiloids.
+- ***Balashovia*** stands in Archiacoceratidae and ***Megaloceras*** in Karoceratidae (English Wikipedia); PBDB gives them no family.
+- ***Valhalloceras*** stands directly in Oncocerida, *incertae sedis*: its family, Phthanoncoceratidae, has no other genus in the harvest.
+- Families with one genus (Hercoceratidae, Maelonoceratidae, Oocerinidae, Parauloceratidae) get no clade; the genus stands in the order with a note.
+
+## 2027-01-02 — Belemnites and relatives
+Sources: the Wikipedia revisions cited in the clade entries, Doyle and Shakides 2004, Iba and others 2012, Fuchs and others 2013 and 2016, Mutterlose 1998, PBDB.
+- **Belemnitida**, **Aulacocerida**, **Phragmoteuthida** and **Diplobelida** hang from Coleoidea one by one. Belemnoidea gets no clade: recent studies find the living ten-armed cephalopods inside it.
+- ***Belemnella***, ***Belemnellocamax***, ***Belemnocamax***, ***Gonioteuthis*** and ***Neobelemnella*** stand in Belemnitellidae; ***Cylindroteuthis***, ***Acroteuthis***, ***Pachyteuthis*** and ***Simobelus*** in Cylindroteuthididae; ***Oxyteuthis***, ***Aulacoteuthis*** and ***Praeoxyteuthis*** in Oxyteuthididae; ***Peratobelus*** in Dimitobelidae; ***Pseudodicoelites*** and ***Lenobelus*** in Pseudodicoelitidae; ***Conobelus*** and ***Pachyduvalia*** in Duvaliidae. PBDB gives most of them no family, and files *Cylindroteuthis* and *Acroteuthis* in Belemnitidae.
+- ***Ostenoteuthis*** stands directly in Coleoidea, *incertae sedis*.
+
+## 2027-01-02 — Hyoliths, tentaculites and machaeridians
+Sources: the Wikipedia revisions cited in the clade entries, Moysiuk and others 2017, Liu and others 2020, Farsan 1994, Vinn and Zatoń 2012, Zatoń and Olempska 2017, Vinther and others 2008, PBDB.
+- **Hyolitha** and **Tentaculita** hang from Spiralia: their link to the lophophorates is supported by soft parts and shell structure but still debated, and the lophophorates have no clade here. **Machaeridia** hangs from Annelida.
+- **Two orders of hyoliths**: the families of Sulcavitida (PBDB) stand in Hyolithida, and Circothecida and Exilithecida in Orthothecida, as in the cited reviews. Toxeumorphorida gets no clade: its three genera stand in Hyolitha, *incertae sedis*.
+- **Cornulitidae**, **Gonionowakiidae** and **Procorniculinidae** stand for orders of one family. Microconchida, Cornulitida and Trypanoporida sit beside Tentaculitida, not inside it as in PBDB.
+- ***Pedunculotheca*** stands directly in Hyolitha (Sun and others 2018); ***Cupitheca*** too, *incertae sedis*, since it mixes features of both orders.
+
+## 2027-01-02 — Lost orders of insects
+Sources: the Wikipedia revisions cited in the clade entries, Prokop and others 2014 and 2023, Guan and others 2016, Béthoux 2007, Schubnel and others 2021, Pérez-de la Fuente and others 2022, Wipfler and others 2019, PBDB.
+- **Neoptera** is the root of the volume and hangs from Insecta; the living orders of folding-winged insects will hang from it. **Polyneoptera** holds Archaeorthoptera, Paoliida and Protelytroptera (stem earwigs, in Exopterygota in PBDB).
+- **Archaeorthoptera** holds Cnemidolestodea, Caloneurodea, Titanoptera, Geraridae and Cacurgidae. Titanoptera is a suborder of Orthoptera in PBDB; since studies disagree on whether it lies inside or beside that order, it stands in the clade both share.
+- **Miomoptera**, **Hypoperlida**, **Glosselytrodea**, **Permosialidae** and **Permoberothidae** stand directly in Neoptera: their links to the living groups are not settled.
+- **Protorthoptera** is an ancestral series and gets no clade.
+- ***Pruvostia*** stands in Anthracoptilidae (English Wikipedia).
+
+## 2027-01-02 — Tabulate corals
+Sources: Hill 1981 (Treatise), the Wikipedia revisions cited in the clade entries, PBDB.
+- **Tabulata** hangs from Cnidaria: Anthozoa has no clade yet. **Heliolitida** stands inside it, as in PBDB; some authors rank it beside the tabulates.
+- **Halysitidae**, **Tetradiidae** and **Palaeacidae** stand for orders of one family (Halysitida, Tetradiida, Trachypsammiida).
+- The suborders and superfamilies of PBDB (Alveolitina, Favositoidea, Auloporoidea, Syringoporoidea, Helioliticae, Proporicae...) get no clade (M6).
+- ***Paleoalveolites*** stands directly in Tabulata, *incertae sedis*.

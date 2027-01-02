@@ -1,0 +1,78 @@
+name: Lenalituus
+rank: genus
+parent: sulcavitidae
+incertae_sedis: false
+placement_note: ''
+authority: Missarzhevsky 1980
+type_species: Lenalituus pusillus
+type_species_note: The only valid species.
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Cambrian of Mongolia, Germany
+  and Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 508.2
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Lenalituus pusillus
+  authority: Missarzhevsky 1980
+  first_ma: 521
+  last_ma: 508.2
+  interval: Stage 3–Series 2
+  reference: original description
+formations:
+- formation: Salanygol
+  group: ''
+  members: [Upper]
+  country: Mongolia
+  regions: [Zavkahn]
+  interval: Atdabanian–Lenian
+  occurrences: 2
+  ma: [508.2, 521.0]
+  id: salanygol-mongolia
+- formation: Zwetau
+  group: ''
+  members: [Ludwigsdorf]
+  country: Germany
+  regions: [Saxony]
+  interval: Atdabanian–Lenian
+  occurrences: 1
+  ma: [508.2, 521.0]
+  id: zwetau-germany
+- formation: Tyuser
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutia]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: tyuser-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: V. V. Missarzhevsky. 1980. Early Cambrian mongolian hyolitha and gastropoda. Paleontological Journal 15(1):18-25
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lenalituus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lenalituus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -3,22 +3,28 @@ name: Jaani
 rank: formation
 group: ''
 country: Estonia
-regions: [Saare]
+regions: [Hiiu, Hiiumaa, Ida-Viru County, Järva, Jõgeva, Lääne, Rapla, Saare, Viljandi]
 location:
   lat: 58.517
   lng: 24.683
-  basis: median of 29 PBDB collections that yielded the atlas genera
+  basis: median of 35 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 433.5
+  first_ma: 438.8
   last_ma: 430.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - deep subtidal shelf
+- marine indet.
 - shallow subtidal indet.
 - deep subtidal indet.
+- carbonate indet.
 - open shallow subtidal
-lithology: [marl, dolomite]
+lithology: [marl, dolomite, not reported, '"limestone"']
 pbdb_collections:
+- '160536'
+- '174958'
+- '174959'
+- '175059'
 - '180380'
 - '180381'
 - '183428'
@@ -47,8 +53,11 @@ pbdb_collections:
 - '183486'
 - '183487'
 - '183488'
+- '195595'
+- '195596'
 - '278928'
-includes: []
+includes:
+- PBDB collection “Jaani shore” has no formation but is a locality of the Jaani.
 summary: ''
 paleoenvironment: ''
 sources:

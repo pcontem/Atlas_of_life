@@ -7,15 +7,17 @@ regions: [Moravia]
 location:
   lat: 49.567
   lng: 17.25
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 387.95
   last_ma: 385.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [wackestone]
-pbdb_collections: ['5767']
-includes: []
+environment: [marine indet., perireef or subreef]
+lithology: [wackestone, '"limestone"', lime mudstone]
+pbdb_collections: ['5767', '5777', '84368']
+includes:
+- PBDB collection “Celechovice na Hane, Horizon 10 (Moravia)” has no formation but is a locality of the Celechovice
+  Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -3,26 +3,33 @@ name: Vasalemma
 rank: formation
 group: ''
 country: Estonia
-regions: [Harju, Ida-Viru, Laane, Lääne, Tallinn, Vasalemma]
+regions: [Harju, Ida-Viru, Laane, Lääne, Saare, Tallinn, Vasalemma]
 location:
   lat: 59.238
   lng: 24.287
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 20 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 458.0
-  last_ma: 449.9
+  first_ma: 458.2
+  last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: ['reef, buildup or bioherm', carbonate indet., marine indet.]
 lithology: ['"limestone"', '"mixed carbonate-siliciclastic"', not reported, grainstone]
 pbdb_collections:
 - '87273'
+- '144443'
 - '166062'
 - '168223'
 - '168766'
 - '169041'
+- '175130'
 - '188570'
+- '188677'
+- '188678'
+- '188680'
+- '188683'
 - '193518'
 - '193519'
+- '193520'
 - '193689'
 - '193691'
 - '196945'
@@ -31,6 +38,7 @@ pbdb_collections:
 includes:
 - PBDB collection “Vasalemma borehole 1064, CIII” has no formation but is a locality of the Vasalemma.
 - PBDB collection “Vasalemma borehole 1064, DI” has no formation but is a locality of the Vasalemma.
+- PBDB collection “Vasalemma quarry” has no formation but is a locality of the Vasalemma.
 summary: ''
 paleoenvironment: ''
 sources:

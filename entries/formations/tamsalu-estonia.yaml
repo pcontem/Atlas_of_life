@@ -3,18 +3,33 @@ name: Tamsalu
 rank: formation
 group: ''
 country: Estonia
-regions: [Hiiumaa]
+regions: [Hiiu, Hiiumaa, Jõgeva, Lääne, Lääne-Viru County, Rapla]
 location:
-  lat: 58.826
-  lng: 26.754
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 58.902
+  lng: 24.496
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 440.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., shallow subtidal indet.]
-lithology: [grainstone, '"limestone"']
-pbdb_collections: ['193029', '195592']
+environment: [marine indet., carbonate indet., shallow subtidal indet.]
+lithology: [not reported, '"limestone"', grainstone]
+pbdb_collections:
+- '174099'
+- '174178'
+- '174946'
+- '174947'
+- '174971'
+- '175056'
+- '175064'
+- '175069'
+- '175122'
+- '175135'
+- '175139'
+- '175140'
+- '193029'
+- '195592'
+- '197468'
 includes: []
 summary: ''
 paleoenvironment: ''

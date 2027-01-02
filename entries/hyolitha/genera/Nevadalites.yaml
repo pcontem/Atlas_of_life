@@ -1,0 +1,61 @@
+name: Nevadalites
+rank: genus
+parent: slapylitidae
+incertae_sedis: false
+placement_note: ''
+authority: Marek 1976
+type_species: Nevadalites palmeri
+type_species_note: The only valid species.
+summary: A hyolith without the side struts of its relatives, from the Cambrian of the United States, named by Marek
+  in 1976.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 497
+  last_ma: 493.5
+  early_interval: Furongian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Nevadalites palmeri
+  authority: Marek 1976
+  first_ma: 497
+  last_ma: 493.5
+  interval: Furongian
+  reference: original description
+formations:
+- formation: Dunderberg Shale
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Steptoean
+  occurrences: 1
+  ma: [493.5, 497.0]
+  id: dunderberg-shale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'M. Valent, O. Fatka, and L. Marek. 2017. Slapylitidae: a new family of hyolithids (Cambrian–?Devonian;
+    Baltica, Laurentia, Gondwana). Palaeontologische Zeitschrift 91:497-505'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nevadalites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nevadalites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

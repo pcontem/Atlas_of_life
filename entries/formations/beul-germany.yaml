@@ -7,13 +7,19 @@ regions: [Saureland]
 location:
   lat: 51.389
   lng: 7.866
-  basis: median of 60 PBDB collections that yielded the atlas genera
+  basis: median of 70 PBDB collections that yielded the atlas genera
 age:
   first_ma: 382.31
   last_ma: 358.86
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., slope, deep subtidal indet., 'reef, buildup or bioherm']
-lithology: ['"limestone"', wackestone, '"shale"']
+environment:
+- carbonate indet.
+- slope
+- platform/shelf-margin reef
+- reef, buildup or bioherm
+- deep subtidal indet.
+- lagoonal/restricted shallow subtidal
+lithology: ['"limestone"', floatstone, wackestone, lime mudstone]
 pbdb_collections:
 - '145430'
 - '145431'
@@ -29,6 +35,16 @@ pbdb_collections:
 - '186440'
 - '186441'
 - '186442'
+- '227629'
+- '227692'
+- '227702'
+- '227708'
+- '227711'
+- '227712'
+- '227713'
+- '227715'
+- '227718'
+- '227719'
 - '227929'
 - '227930'
 - '228002'

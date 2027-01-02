@@ -1,0 +1,82 @@
+name: Sololites
+rank: genus
+parent: hyolithidae
+incertae_sedis: false
+placement_note: ''
+authority: Marek 1967
+type_species: ''
+type_species_note: ''
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Cambrian to the Ordovician
+  of Australia, the United Kingdom and Sweden.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 508
+  last_ma: 445.2
+  early_interval: Series 2-Miaolingian
+  late_interval: Katian
+  pbdb_occurrences: 21
+  note: ''
+species: []
+formations:
+- formation: Gowers
+  group: ''
+  members: []
+  country: Australia
+  regions: [Queeensland, Queensland]
+  interval: Templetonian–Floran
+  occurrences: 15
+  ma: [503.0, 508.0]
+  id: gowers-australia
+- formation: Beetle Creek
+  group: ''
+  members: [Monastery Creek Phosphorite]
+  country: Australia
+  regions: [Queensland]
+  interval: Templetonian–Floran
+  occurrences: 4
+  ma: [503.0, 508.0]
+  id: beetle-creek-australia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Rawtheyan
+  occurrences: 1
+  ma: [445.2, 448.8]
+  id: unnamed-east-of-cribarth-united-kingdom
+- formation: Lindegard Mudstone
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Pirgu
+  occurrences: 1
+  ma: [445.2, 449.5]
+  id: lindegard-mudstone-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: P. D. Kruse. 2002. Biostratigraphic potential of Middle Cambrian hyoliths from the eastern Georgina Basin.
+    Alcheringa 26(3):353-398
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sololites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sololites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

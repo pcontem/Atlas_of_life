@@ -1,0 +1,70 @@
+name: Appertia
+rank: genus
+parent: neoptera
+incertae_sedis: true
+placement_note: Filed by the sources in the old order Protorthoptera, an ancestral series without a clade here;
+  family Appertiidae.
+authority: Paulian 1965
+type_species: Appertia besairiei
+type_species_note: The only valid species.
+summary: A little-known early insect with folding wings, from the Permian of Madagascar, named by Paulian in 1965.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 290.1
+  last_ma: 283.3
+  early_interval: Artinskian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Appertia besairiei
+  authority: Paulian 1965
+  first_ma: 290.1
+  last_ma: 283.3
+  interval: Artinskian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Sakoa
+  members: []
+  country: Madagascar
+  regions: []
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: sakoa-group-madagascar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/vector.svg
+  png: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/raster/595x1536.png
+  page: https://www.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7
+  attribution: Felix Vaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zelandoperla fenestrata
+  matched: Protorthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: R. Paulian. 1965. Découverte d’une faune entomologique permienne à Madagascar. Comptes Rendus de l'Académie
+    des Sciences, Paris 260:4028-4030
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Appertia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Appertia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

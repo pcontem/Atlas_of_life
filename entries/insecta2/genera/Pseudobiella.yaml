@@ -1,0 +1,59 @@
+name: Pseudobiella
+rank: genus
+parent: permobiellidae
+incertae_sedis: false
+placement_note: ''
+authority: Carpenter 1970
+type_species: Pseudobiella fasciata
+type_species_note: The only valid species.
+summary: A caloneurodean, a slender insect with four equal clear wings, from the Carboniferous of the United States.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 303.7
+  early_interval: Kasimovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pseudobiella fasciata
+  authority: Carpenter 1970
+  first_ma: 307
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: original description
+formations:
+- formation: Madera
+  group: ''
+  members: [Tinajas]
+  country: United States
+  regions: [New Mexico]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: madera-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. M. Carpenter. 1970. Fossil insects from New Mexico. Psyche 77(4):400-412
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudobiella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudobiella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

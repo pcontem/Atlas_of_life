@@ -1,0 +1,71 @@
+name: Pruvostiella
+rank: genus
+parent: caloneurodea
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Caloneurodea.
+authority: Handlirsch 1922
+type_species: Pruvostiella lecomtei
+type_species_note: The only valid species.
+summary: A caloneurodean, a slender insect with four equal clear wings, from the Carboniferous to the Jurassic of
+  India and France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 154.8
+  early_interval: Moscovian
+  late_interval: Middle Jurassic-Late Jurassic
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Pruvostiella lecomtei
+  authority: (Pruvost 1919)
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Spili Shale
+  group: ''
+  members: ['"lower Member"']
+  country: India
+  regions: [Himachal Pradesh]
+  interval: Middle Callovian–Late Oxfordian
+  occurrences: 3
+  ma: [154.8, 165.3]
+  id: spili-shale-india
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Nord-Pas-de-Calais]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: unnamed-lens-mines-unknown-pit-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'A. Handlirsch. 1922. Insecta Palaeozoica. Fossilium Catalogus. I: Animalia. Pars 16: Insecta Palaeozoica'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pruvostiella (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pruvostiella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - The PBDB range reaches the Jurassic through a record from India that needs checking.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

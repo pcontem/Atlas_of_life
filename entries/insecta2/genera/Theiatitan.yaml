@@ -1,0 +1,74 @@
+name: Theiatitan
+rank: genus
+parent: neoptera
+incertae_sedis: false
+placement_note: The sources place it in the family Theiatitanidae, which has no clade of its own here (too few genera).
+authority: Schubnel et al. 2021
+type_species: Theiatitan azari
+type_species_note: The only valid species.
+summary: The oldest titanopteran, from the Carboniferous of France, with wings built to flash or click.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: Oldest known insect with wings made for signalling.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 314.6
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Theiatitan azari
+  authority: Schubnel et al. 2021
+  first_ma: 314.6
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Westphalian C–Westphalian D
+  occurrences: 1
+  ma: [307.4, 314.6]
+  id: unnamed-lens-mines-unknown-pit-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: The fluted panels of the forewing may have made sounds or flashes of light to signal to others.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31/vector.svg
+  png: https://images.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31/raster/512x333.png
+  page: https://www.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elcanidae
+  matched: Orthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: 'T. Schubnel, P. Roques, and A. Nel. 2021. Taxonomic names, in Sound vs. light: wing-based communication
+    in Carboniferous insects. Communications Biology 4(794)'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Theiatitan (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Theiatitan
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []

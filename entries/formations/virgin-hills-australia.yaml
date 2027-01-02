@@ -1,13 +1,13 @@
 id: virgin-hills-australia
 name: Virgin Hills
 rank: formation
-group: ''
+group: Drummond
 country: Australia
-regions: [Western Australia]
+regions: [New South Wales, Queensland, Western Australia]
 location:
-  lat: -18.731
-  lng: 126.075
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  lat: -18.725
+  lng: 126.07
+  basis: median of 22 PBDB collections that yielded the atlas genera
 age:
   first_ma: 382.31
   last_ma: 358.86
@@ -19,14 +19,21 @@ environment:
 - shallow subtidal indet.
 - carbonate indet.
 - deep subtidal shelf
-lithology: ['"limestone"', '"mixed carbonate-siliciclastic"', grainstone]
+lithology: ['"limestone"', grainstone, '"mixed carbonate-siliciclastic"', '"shale"']
 pbdb_collections:
 - '38996'
+- '39283'
+- '39286'
+- '39288'
+- '39294'
+- '92891'
+- '92894'
 - '214754'
 - '214755'
 - '214756'
 - '214757'
 - '216425'
+- '216426'
 - '223137'
 - '223168'
 - '223180'
@@ -36,7 +43,11 @@ pbdb_collections:
 - '232511'
 - '232517'
 - '239061'
-includes: []
+includes:
+- PBDB collection “?Virgin Hills Formation Corals, Loc. K105, Canning Basin” has no formation but is a locality
+  of the Virgin Hills.
+- PBDB collection “Gogo/Virgin Hills Formation boundary Corals, Loc. K312, Canning Basin” has no formation but is
+  a locality of the Virgin Hills.
 summary: ''
 paleoenvironment: ''
 sources:

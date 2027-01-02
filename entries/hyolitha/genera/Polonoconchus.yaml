@@ -1,0 +1,70 @@
+name: Polonoconchus
+rank: genus
+parent: palaeoconchidae
+incertae_sedis: false
+placement_note: ''
+authority: Zaton and Krawczynski 2011
+type_species: Polonoconchus skalensis
+type_species_note: The only valid species.
+summary: A tiny coiled tube that grew on shells and other surfaces, from the Devonian of Poland, named by Zaton
+  and Krawczynski in 2011.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 387.95
+  early_interval: Emsian
+  late_interval: Eifelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Polonoconchus skalensis
+  authority: Zaton and Krawczyński 2011
+  first_ma: 410.62
+  last_ma: 387.95
+  interval: Emsian–Eifelian
+  reference: original description
+formations:
+- formation: Grzegorzowice
+  group: ''
+  members: []
+  country: Poland
+  regions: [Swietokrzyskie]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: grzegorzowice-poland
+- formation: Skaly
+  group: ''
+  members: []
+  country: Poland
+  regions: [Swietokrzyskie]
+  interval: Late Eifelian
+  occurrences: 1
+  ma: [387.95, 390.5]
+  id: skaly-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. Zatoń and W. Krawczyński. 2011. New Devonian microconchids (Tentaculita) from the Holy Cross Mountains,
+    Poland. Journal of Paleontology 85(4):757-769
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Polonoconchus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polonoconchus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

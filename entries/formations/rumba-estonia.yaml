@@ -3,19 +3,33 @@ name: Rumba
 rank: formation
 group: ''
 country: Estonia
-regions: [Rapla]
+regions:
+- Hiiumaa
+- Ida-Viru County
+- Järva
+- Jõgeva
+- Lääne
+- Lääne-Viru
+- Lääne-Viru County
+- Oru
+- Rapla
+- Saare
+- Viljandi
 location:
-  lat: 58.821
-  lng: 24.605
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 58.739
+  lng: 24.077
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 432.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['195609']
-includes: []
+environment: [carbonate indet., marine indet.]
+lithology: ['"limestone"', not reported]
+pbdb_collections: ['175049', '195607', '195609', '195610', '195627', '195629', '195633', '195635']
+includes:
+- PBDB collection “Rumba 307 boring, Tammiku member” has no formation but is a locality of the Rumba.
+- PBDB collection “Rumba 307 boring” has no formation but is a locality of the Rumba.
+- PBDB collection “Rumba” has no formation but is a locality of the Rumba.
 summary: ''
 paleoenvironment: ''
 sources:

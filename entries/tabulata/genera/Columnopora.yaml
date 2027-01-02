@@ -1,0 +1,63 @@
+name: Columnopora
+rank: genus
+parent: sarcinulida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Sarcinulida.
+authority: Nicholson 1874
+type_species: ''
+type_species_note: ''
+summary: A tabulate coral with tubes joined by plates, from the Ordovician of Canada, named by Nicholson in 1874.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 449.6
+  last_ma: 445.2
+  early_interval: Katian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species: []
+formations:
+- formation: Georgian Bay
+  group: ''
+  members: [Kagawong]
+  country: Canada
+  regions: [Ontario]
+  interval: Richmondian
+  occurrences: 5
+  ma: [445.5, 449.6]
+  id: georgian-bay-canada
+- formation: Vaureal
+  group: ''
+  members: [Mill Bay]
+  country: Canada
+  regions: [Quebec]
+  interval: Rawtheyan
+  occurrences: 1
+  ma: [445.2, 448.8]
+  id: vaureal-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: L. Tapanila. 2004. The earliest Helicosalpinx from Canada and the global expansion of commensalism in Late
+    Ordovician sarcinulid corals (Tabulata). Palaeogeography, Palaeoclimatology, Palaeoecology 215:99-110
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Columnopora (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Columnopora
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

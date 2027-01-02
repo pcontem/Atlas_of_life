@@ -3,19 +3,20 @@ name: Hirmuse
 rank: formation
 group: ''
 country: Estonia
-regions: [Kuusiku, Rookula]
+regions: [Kuusiku, Lääne-Viru, Rookula]
 location:
-  lat: 59.0
-  lng: 26.0
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 59.266
+  lng: 26.317
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 452.8
-  last_ma: 451.8
+  first_ma: 458.2
+  last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet.]
-lithology: [marl]
-pbdb_collections: ['37773', '37777']
-includes: []
+environment: [shallow subtidal indet., carbonate indet.]
+lithology: [marl, not reported]
+pbdb_collections: ['37773', '37777', '144637', '144639', '144640', '144641', '197531', '197532', '197533', '197552']
+includes:
+- PBDB collection “Oandu, North Estonia, Hirmuse Fm” has no formation but is a locality of the Hirmuse.
 summary: ''
 paleoenvironment: ''
 sources:

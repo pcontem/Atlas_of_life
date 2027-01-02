@@ -5,9 +5,9 @@ group: buttle
 country: Sweden
 regions: [Gotland]
 location:
-  lat: 57.397
-  lng: 18.291
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  lat: 57.395
+  lng: 18.266
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 430.6
   last_ma: 425.0
@@ -15,12 +15,15 @@ age:
 environment:
 - perireef or subreef
 - carbonate indet.
+- reef, buildup or bioherm
 - sand shoal
 - lagoonal/restricted shallow subtidal
-- reef, buildup or bioherm
 - deep subtidal indet.
-lithology: [rudstone, not reported, grainstone, floatstone]
+lithology: [rudstone, not reported, '"limestone"', grainstone]
 pbdb_collections:
+- '13601'
+- '61775'
+- '61776'
 - '163298'
 - '163303'
 - '163525'

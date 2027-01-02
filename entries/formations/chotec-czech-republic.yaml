@@ -5,16 +5,20 @@ group: ''
 country: Czech Republic
 regions: [Barrandia, Central Bohemian, Koneprusy]
 location:
-  lat: 49.915
-  lng: 14.202
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 49.916
+  lng: 14.225
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 393.47
   last_ma: 0.129
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal indet., shallow subtidal indet., terrestrial indet.]
+environment:
+- deep subtidal indet.
+- shallow subtidal indet.
+- carbonate indet.
+- terrestrial indet.
 lithology: ['"limestone"', lime mudstone, grainstone, not reported]
-pbdb_collections: ['10474', '12041', '12252', '12257', '195228', '276604']
+pbdb_collections: ['10474', '12041', '12252', '12257', '80751', '80753', '195228', '276604']
 includes: []
 summary: ''
 paleoenvironment: ''

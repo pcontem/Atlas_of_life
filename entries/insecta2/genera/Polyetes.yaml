@@ -1,0 +1,85 @@
+name: Polyetes
+rank: genus
+parent: neoptera
+incertae_sedis: true
+placement_note: Filed by the sources in the old order Protorthoptera, an ancestral series without a clade here.
+authority: Handlirsch 1906
+type_species: ''
+type_species_note: ''
+summary: A little-known early insect with folding wings, from the Carboniferous of the United States and the United
+  Kingdom, named by Handlirsch in 1906.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 316.9
+  last_ma: 307.4
+  early_interval: Pennsylvanian
+  late_interval: Moscovian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Polyetes furcifer
+  authority: Handlirsch 1906
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: ''
+- name: Polyetes problematica
+  authority: Bolton 1934
+  first_ma: 316.9
+  last_ma: 314.6
+  interval: Pennsylvanian
+  reference: ''
+formations:
+- formation: Carbondale
+  group: Kewanee
+  members: [Francis Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Wales]
+  interval: Westphalian B
+  occurrences: 1
+  ma: [314.6, 316.9]
+  id: unnamed-cefn-coed-colliery-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/vector.svg
+  png: https://images.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7/raster/595x1536.png
+  page: https://www.phylopic.org/images/9f6e17fb-34a2-4884-ac2d-9cefcfb986f7
+  attribution: Felix Vaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zelandoperla fenestrata
+  matched: Protorthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: A. Handlirsch. 1906. Revision of American Paleozoic insects. Proceedings of the United States National Museum
+    29(1441):661-820
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Polyetes (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polyetes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

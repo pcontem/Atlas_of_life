@@ -1,25 +1,26 @@
 id: santa-marta-antarctica
 name: Santa Marta
 rank: formation
-group: ''
+group: Marambio
 country: Antarctica
 regions: []
 location:
-  lat: -63.75
-  lng: -58.0
-  basis: median of 25 PBDB collections that yielded the atlas genera
+  lat: -63.833
+  lng: -57.9
+  basis: median of 32 PBDB collections that yielded the atlas genera
 age:
   first_ma: 85.7
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - offshore
+- marine indet.
 - coastal indet.
 - shoreface
-- marine indet.
 - transition zone/lower shoreface
-lithology: [sandstone, siltstone, conglomerate]
+lithology: [sandstone, '"siliciclastic"', siltstone, conglomerate]
 pbdb_collections:
+- '63950'
 - '83338'
 - '83352'
 - '83354'
@@ -40,6 +41,12 @@ pbdb_collections:
 - '83390'
 - '83566'
 - '83567'
+- '83761'
+- '83762'
+- '83763'
+- '83764'
+- '83765'
+- '83766'
 - '277224'
 - '277225'
 - '277227'

@@ -5,18 +5,22 @@ group: ''
 country: Germany
 regions: []
 location:
-  lat: 51.389
-  lng: 7.869
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 51.391
+  lng: 7.866
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 387.95
   last_ma: 372.15
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., 'reef, buildup or bioherm']
-lithology: ['"limestone"', '"shale"', siltstone]
+environment: [carbonate indet., 'reef, buildup or bioherm', platform/shelf-margin reef]
+lithology: ['"limestone"', floatstone, '"shale"', siltstone]
 pbdb_collections:
+- '197084'
 - '197088'
 - '227413'
+- '227716'
+- '227717'
+- '227918'
 - '228003'
 - '228004'
 - '228005'

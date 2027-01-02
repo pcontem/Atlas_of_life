@@ -1,21 +1,32 @@
 id: manitoulin-canada
 name: Manitoulin
 rank: formation
-group: ''
+group: Gaspé Sandstone, Matapedia
 country: Canada
-regions: [Ontario]
+regions:
+- British Columbia
+- Manitoba
+- New Brunswick
+- Northwest Territories
+- Northwest Territories and Yukon
+- Nunavut
+- Ontario
+- Quebec
+- Yukon
 location:
-  lat: 45.898
-  lng: -82.132
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 45.782
+  lng: -81.867
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 432.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal, 'reef, buildup or bioherm']
+environment: ['reef, buildup or bioherm', lagoonal, marine indet.]
 lithology: [dolomite, wackestone]
-pbdb_collections: ['508', '79160']
-includes: []
+pbdb_collections: ['446', '508', '79159', '79160']
+includes:
+- PBDB collection “Orthid-bryozoan community, Manitoulin and Cabot Head Fms.” has no formation but is a locality
+  of the Manitoulin.
 summary: ''
 paleoenvironment: ''
 sources:

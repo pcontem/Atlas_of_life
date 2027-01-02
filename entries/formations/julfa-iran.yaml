@@ -5,17 +5,19 @@ group: ''
 country: Iran
 regions: []
 location:
-  lat: 38.938
-  lng: 45.578
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 38.954
+  lng: 45.504
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 259.857
-  last_ma: 254.14
+  first_ma: 274.4
+  last_ma: 251.902
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['75773']
-includes: []
+environment: [marine indet., deep subtidal indet., 'reef, buildup or bioherm']
+lithology: ['"limestone"', not reported]
+pbdb_collections: ['75773', '97229', '107685', '113724', '224055', '233584']
+includes:
+- PBDB collection “Corals of the Julfa Ali-Bashi section (multiple formations)” has no formation but is a locality
+  of the Julfa.
 summary: ''
 paleoenvironment: ''
 sources:

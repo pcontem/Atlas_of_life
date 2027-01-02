@@ -5,16 +5,35 @@ group: ''
 country: Sweden
 regions: [Gotland]
 location:
-  lat: 57.313
+  lat: 57.683
   lng: 18.633
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 432.9
   last_ma: 426.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., 'reef, buildup or bioherm']
-lithology: ['"mixed carbonate-siliciclastic"', '"limestone"', mudstone]
-pbdb_collections: ['185621', '192203', '192365']
+environment:
+- reef, buildup or bioherm
+- carbonate indet.
+- marine indet.
+- open shallow subtidal
+lithology: ['"limestone"', '"mixed carbonate-siliciclastic"', mudstone]
+pbdb_collections:
+- '13597'
+- '13598'
+- '13672'
+- '61764'
+- '61765'
+- '61766'
+- '61767'
+- '61768'
+- '61770'
+- '61771'
+- '61772'
+- '61773'
+- '185621'
+- '192203'
+- '192365'
 includes: []
 summary: ''
 paleoenvironment: ''

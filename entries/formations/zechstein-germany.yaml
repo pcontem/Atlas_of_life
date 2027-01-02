@@ -5,9 +5,9 @@ group: ''
 country: Germany
 regions: []
 location:
-  lat: 51.345
-  lng: 8.895
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: 51.23
+  lng: 9.122
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 259.857
   last_ma: 254.14
@@ -17,8 +17,22 @@ environment:
 - reef, buildup or bioherm
 - marine indet.
 - shallow subtidal indet.
-lithology: ['"limestone"', grainstone]
-pbdb_collections: ['94445', '96856', '130037', '130038', '130039', '130041', '130061', '130062', '130063', '130274']
+lithology: ['"limestone"', '"carbonate"', grainstone, dolomite]
+pbdb_collections:
+- '10696'
+- '94445'
+- '96856'
+- '130037'
+- '130038'
+- '130039'
+- '130041'
+- '130061'
+- '130062'
+- '130063'
+- '130274'
+- '161272'
+- '161273'
+- '161274'
 includes: []
 summary: ''
 paleoenvironment: ''

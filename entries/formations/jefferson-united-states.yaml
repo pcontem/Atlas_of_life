@@ -3,18 +3,22 @@ name: Jefferson
 rank: formation
 group: ''
 country: United States
-regions: [Wyoming]
+regions: [Idaho, Montana, Wyoming]
 location:
-  lat: 44.0
+  lat: 42.5
   lng: -109.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 387.95
   last_ma: 372.15
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet.]
-lithology: [not reported]
-pbdb_collections: ['209780']
+environment:
+- reef, buildup or bioherm
+- shallow subtidal indet.
+- fluvial indet.
+- marine indet.
+lithology: ['"limestone"', not reported, '"reef rocks"', floatstone]
+pbdb_collections: ['632', '668', '5702', '5703', '45302', '76992', '209780']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,11 +3,11 @@ name: Jaagarahu
 rank: formation
 group: ''
 country: Estonia
-regions: [Saare]
+regions: [Ida-Viru County, Järva, Jõgeva, Lääne, Rapla, Saare, Viljandi]
 location:
   lat: 58.351
   lng: 22.08
-  basis: median of 57 PBDB collections that yielded the atlas genera
+  basis: median of 59 PBDB collections that yielded the atlas genera
 age:
   first_ma: 432.9
   last_ma: 428.6
@@ -17,7 +17,8 @@ environment:
 - peritidal
 - reef, buildup or bioherm
 - carbonate indet.
-lithology: [dolomite, framestone, '"limestone"']
+- marine indet.
+lithology: [dolomite, framestone, '"limestone"', not reported]
 pbdb_collections:
 - '163569'
 - '163570'
@@ -74,9 +75,13 @@ pbdb_collections:
 - '164462'
 - '164463'
 - '164464'
+- '174965'
+- '175074'
 - '239515'
 - '239516'
-includes: []
+includes:
+- PBDB collection “Jaagarahu” has no formation but is a locality of the Jaagarahu.
+- PBDB collection “on the highway Jaagarahu-Tagamoisa” has no formation but is a locality of the Jaagarahu.
 summary: ''
 paleoenvironment: ''
 sources:

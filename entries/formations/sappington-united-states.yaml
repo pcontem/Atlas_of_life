@@ -5,16 +5,20 @@ group: ''
 country: United States
 regions: [Montana]
 location:
-  lat: 45.778
+  lat: 45.851
   lng: -111.815
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 365.2
   last_ma: 351.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet., offshore, transition zone/lower shoreface]
-lithology: ['"shale"']
-pbdb_collections: ['7155', '123117', '163813']
+environment:
+- marginal marine indet.
+- offshore
+- transition zone/lower shoreface
+- reef, buildup or bioherm
+lithology: ['"shale"', '"reef rocks"']
+pbdb_collections: ['643', '7155', '123117', '163813']
 includes: []
 summary: ''
 paleoenvironment: ''

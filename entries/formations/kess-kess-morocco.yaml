@@ -1,20 +1,25 @@
 id: kess-kess-morocco
 name: Kess Kess
 rank: formation
-group: ''
+group: Amerboh
 country: Morocco
 regions: []
 location:
   lat: 31.367
-  lng: -4.5
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lng: -4.142
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 419.62
   last_ma: 379.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., deep subtidal shelf, carbonate indet., offshore shelf]
-lithology: ['"limestone"', mudstone, '"shale"']
-pbdb_collections: ['13936', '13938', '13939', '27070', '91611', '208233', '208298']
+environment:
+- marine indet.
+- offshore shelf
+- deep subtidal shelf
+- carbonate indet.
+- reef, buildup or bioherm
+lithology: ['"limestone"', mudstone, '"shale"', claystone]
+pbdb_collections: ['13936', '13938', '13939', '27070', '63041', '91611', '91724', '208148', '208233', '208298']
 includes: []
 summary: ''
 paleoenvironment: ''

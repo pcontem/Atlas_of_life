@@ -5,16 +5,25 @@ group: Jolliet
 country: Canada
 regions: [Quebec, Québec]
 location:
-  lat: 49.73
+  lat: 49.667
   lng: -63.0
-  basis: median of 23 PBDB collections that yielded the atlas genera
+  basis: median of 38 PBDB collections that yielded the atlas genera
 age:
   first_ma: 452.8
   last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet., basinal (carbonate)]
+environment:
+- carbonate indet.
+- marine indet.
+- reef, buildup or bioherm
+- basinal (carbonate)
+- shallow subtidal indet.
 lithology: ['"limestone"', '"shale"', lime mudstone, not reported]
 pbdb_collections:
+- '24172'
+- '24173'
+- '24330'
+- '24351'
 - '24566'
 - '24569'
 - '24605'
@@ -32,12 +41,23 @@ pbdb_collections:
 - '24756'
 - '24759'
 - '34618'
+- '55455'
 - '56000'
 - '63675'
+- '80603'
+- '113158'
+- '173860'
+- '173872'
 - '173875'
+- '173990'
+- '174027'
 - '182446'
 - '202369'
 - '202373'
+- '204335'
+- '279869'
+- '279880'
+- '279882'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,19 +3,20 @@ name: Vizhay
 rank: formation
 group: ''
 country: Russia
-regions: [Sverdlovskaya Oblast]
+regions: [Sverdlovskaya, Sverdlovskaya Oblast]
 location:
-  lat: 61.283
-  lng: 60.15
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 61.242
+  lng: 60.083
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 413.02
+  first_ma: 419.62
   last_ma: 410.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['reef, buildup or bioherm']
+environment: ['reef, buildup or bioherm', marine indet.]
 lithology: ['"limestone"']
-pbdb_collections: ['81750', '81793']
-includes: []
+pbdb_collections: ['79033', '81750', '81793', '81796']
+includes:
+- PBDB collection “Vizhay River, Middle Urals” has no formation but is a locality of the Vizhay.
 summary: ''
 paleoenvironment: ''
 sources:

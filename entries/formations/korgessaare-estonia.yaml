@@ -3,18 +3,31 @@ name: Körgessaare
 rank: formation
 group: ''
 country: Estonia
-regions: [Lääne]
+regions: [Hiiu, Lääne]
 location:
-  lat: 58.86
-  lng: 24.075
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 59.019
+  lng: 23.583
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 449.9
-  last_ma: 449.5
+  first_ma: 452.8
+  last_ma: 445.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['174104', '195643', '195644']
+environment: [marine indet., carbonate indet., open shallow subtidal]
+lithology: ['"limestone"', not reported]
+pbdb_collections:
+- '87306'
+- '87310'
+- '168506'
+- '168529'
+- '168626'
+- '168734'
+- '174074'
+- '174104'
+- '174129'
+- '174130'
+- '195643'
+- '195644'
+- '229044'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -5,18 +5,46 @@ group: ''
 country: China
 regions: [Guizhou, Hubei, Hunan]
 location:
-  lat: 30.166
+  lat: 29.155
   lng: 109.0
-  basis: median of 36 PBDB collections that yielded the atlas genera
+  basis: median of 62 PBDB collections that yielded the atlas genera
 age:
   first_ma: 251.902
   last_ma: 248.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet., open shallow subtidal]
-lithology: ['"limestone"', marl, bindstone, lime mudstone]
+environment:
+- open shallow subtidal
+- marine indet.
+- carbonate indet.
+- basinal (siliciclastic)
+lithology: [packstone, '"limestone"', marl, bindstone]
 pbdb_collections:
 - '113870'
 - '123521'
+- '138560'
+- '200981'
+- '200982'
+- '200983'
+- '200984'
+- '200985'
+- '200987'
+- '200988'
+- '200989'
+- '200990'
+- '200991'
+- '200994'
+- '200996'
+- '200997'
+- '200999'
+- '201000'
+- '201001'
+- '201002'
+- '201003'
+- '201004'
+- '201006'
+- '201007'
+- '201012'
+- '201013'
 - '204817'
 - '204818'
 - '204825'
@@ -24,6 +52,8 @@ pbdb_collections:
 - '204839'
 - '204850'
 - '204856'
+- '204863'
+- '204867'
 - '204873'
 - '204877'
 - '204881'

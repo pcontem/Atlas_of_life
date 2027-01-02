@@ -6,15 +6,21 @@ country: Germany
 regions: [Baden-Württemberg, Hessen, Thuringia]
 location:
   lat: 50.038
-  lng: 8.795
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lng: 9.424
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 247.0
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet., shallow subtidal indet.]
-lithology: ['"limestone"', not reported]
-pbdb_collections: ['44357', '105185', '138101', '139869']
+environment:
+- marine indet.
+- carbonate indet.
+- shallow subtidal indet.
+- deep subtidal ramp
+- open shallow subtidal
+- reef, buildup or bioherm
+lithology: ['"limestone"', not reported, '"reef rocks"', marl]
+pbdb_collections: ['38545', '44357', '67647', '105185', '138101', '139869', '157578', '160525']
 includes: []
 summary: ''
 paleoenvironment: ''

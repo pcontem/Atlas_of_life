@@ -3,22 +3,56 @@ name: Irondequoit Limestone
 rank: formation
 group: Clinton
 country: United States
-regions: [Alaska, New York]
+regions:
+- Alaska
+- Georgia
+- Illinois
+- Indiana
+- Iowa
+- Nevada
+- New York
+- Ohio
+- Oklahoma
+- Tennessee
+- Wisconsin
 location:
-  lat: 43.171
+  lat: 43.163
   lng: -79.036
-  basis: median of 20 PBDB collections that yielded the atlas genera
+  basis: median of 22 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 426.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet., 'reef, buildup or bioherm', offshore, offshore ramp]
-lithology: [dolomite, '"reef rocks"', '"shale"', bindstone]
-pbdb_collections: ['463', '742', '743', '744', '745', '746', '747', '748', '749', '750', '766', '767', '768', '780',
-  '781', '782', '13053', '26866', '81907', '82502']
+lithology: [dolomite, '"reef rocks"', bindstone, '"limestone"']
+pbdb_collections:
+- '462'
+- '463'
+- '742'
+- '743'
+- '744'
+- '745'
+- '746'
+- '747'
+- '748'
+- '749'
+- '750'
+- '766'
+- '767'
+- '768'
+- '780'
+- '781'
+- '782'
+- '13053'
+- '22817'
+- '26866'
+- '81907'
+- '82502'
 includes:
 - PBDB collection “Clorinda community, Willowvale, Williamson and Irondequoit Fms.” has no formation but is a locality
   of the Irondequoit Limestone.
+- PBDB collection “Isorthis community, Willowvale and Irondequoit Fms.” has no formation but is a locality of the
+  Irondequoit Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

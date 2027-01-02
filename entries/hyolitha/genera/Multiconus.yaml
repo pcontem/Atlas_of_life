@@ -1,0 +1,82 @@
+name: Multiconus
+rank: genus
+parent: tentaculitida
+incertae_sedis: false
+placement_note: The sources place it in the family Multiconidae, which has no clade of its own here (too few genera).
+authority: Ljaschenko 1955
+type_species: ''
+type_species_note: ''
+summary: A tentaculitid, a small ringed cone, from the Devonian of Poland, Afghanistan and the United States, named
+  by Ljaschenko in 1955.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 419.62
+  last_ma: 372.15
+  early_interval: Lochkovian
+  late_interval: Middle Devonian-Late Devonian
+  pbdb_occurrences: 6
+  note: ''
+species: []
+formations:
+- formation: Ivane Horizon
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Pragian
+  occurrences: 3
+  ma: [410.62, 413.02]
+  id: ivane-horizon-poland
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Afghanistan
+  regions: [Herat]
+  interval: Givetian–Frasnian
+  occurrences: 1
+  ma: [372.15, 387.95]
+  id: unnamed-bed-15-of-the-robat-e-pai-section-afghanistan
+- formation: McCann Hill Chert
+  group: ''
+  members: []
+  country: United States
+  regions: [Alaska]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: mccann-hill-chert-united-states
+- formation: Borshchov and Chortkov horizons
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Lochkovian
+  occurrences: 1
+  ma: [413.02, 419.62]
+  id: borshchov-and-chortkov-horizons-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Multiconus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Multiconus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

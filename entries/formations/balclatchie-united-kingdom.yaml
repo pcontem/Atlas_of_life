@@ -7,15 +7,27 @@ regions: [Scotland]
 location:
   lat: 55.217
   lng: -4.783
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 458.2
   last_ma: 452.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore]
-lithology: [mudstone, siltstone]
-pbdb_collections: ['115302', '115303', '165043', '192744', '192745', '208115', '208116', '208120', '208121', '208125',
-  '208129']
+environment: [offshore, carbonate indet.]
+lithology: [mudstone, siltstone, '"limestone"']
+pbdb_collections:
+- '72413'
+- '73131'
+- '115302'
+- '115303'
+- '165043'
+- '192744'
+- '192745'
+- '208115'
+- '208116'
+- '208120'
+- '208121'
+- '208125'
+- '208129'
 includes: []
 summary: ''
 paleoenvironment: ''

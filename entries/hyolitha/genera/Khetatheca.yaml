@@ -1,0 +1,106 @@
+name: Khetatheca
+rank: genus
+parent: orthothecida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Orthothecida.
+authority: Missarzhevsky 1989
+type_species: Khetatheca cotuiensis
+type_species_note: The only valid species.
+summary: An orthothecid, a small cone-shelled animal with a lid, from the Cambrian of Russia, named by Missarzhevsky
+  in 1989.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 538.8
+  last_ma: 521
+  early_interval: Terreneuvian
+  late_interval: Stage 2
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Khetatheca cotuiensis
+  authority: (Syssoiev 1959)
+  first_ma: 538.8
+  last_ma: 521
+  interval: Terreneuvian–Stage 2
+  reference: original description
+formations:
+- formation: Medvezhin
+  group: ''
+  members: ['1', '2', '4', '7']
+  country: Russia
+  regions: [Krasnoyarsk Krai, Siberia]
+  interval: Tommotian
+  occurrences: 5
+  ma: [521.0, 525.5]
+  id: medvezhin-russia
+- formation: Pestrotsvet
+  group: ''
+  members: ['5']
+  country: Russia
+  regions: [Krasnoyarsk Krai, Yakutia]
+  interval: Tommotian
+  occurrences: 3
+  ma: [521.0, 525.5]
+  id: pestrotsvet-russia
+- formation: Medvezhyn
+  group: ''
+  members: ['12', '14']
+  country: Russia
+  regions: [Krasnoyarsk Krai, Yakutiya]
+  interval: Tommotian
+  occurrences: 3
+  ma: [521.0, 525.5]
+  id: medvezhyn-russia
+- formation: Medvezhya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarsk Krai, Sakha]
+  interval: Tommotian
+  occurrences: 2
+  ma: [521.0, 525.5]
+  id: medvezhya-russia
+- formation: Emyaksin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarsk Krai]
+  interval: Tommotian
+  occurrences: 2
+  ma: [521.0, 525.5]
+  id: emyaksin-russia
+- formation: Kessyusa
+  group: ''
+  members: [Upper]
+  country: Russia
+  regions: [Sakha]
+  interval: Nemakit-Daldynian–Tommotian
+  occurrences: 1
+  ma: [521.0, 538.8]
+  id: kessyusa-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Khetatheca (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Khetatheca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

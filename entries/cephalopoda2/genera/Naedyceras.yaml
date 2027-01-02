@@ -1,0 +1,106 @@
+name: Naedyceras
+rank: genus
+parent: brevicoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Hyatt 1884
+type_species: ''
+type_species_note: ''
+summary: A brevicoceratid, a nautiloid with a short or openly coiled shell, from the Devonian of Germany, Canada
+  and the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 413.02
+  last_ma: 382.31
+  early_interval: Pragian
+  late_interval: Givetian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Naedyceras contractum
+  authority: Flower 1945
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Naedyceras gibbosum
+  authority: Flower 1945
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Roteisenstein
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: Late Givetian
+  occurrences: 2
+  ma: [382.31, 383.4]
+  id: roteisenstein-germany
+- formation: Manitoba Limestone
+  group: ''
+  members: []
+  country: Canada
+  regions: [Manitoba]
+  interval: Early Givetian
+  occurrences: 1
+  ma: [385.9, 387.95]
+  id: manitoba-limestone-canada
+- formation: Onondaga
+  group: ''
+  members: []
+  country: United States
+  regions: [New York]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: onondaga-united-states
+- formation: Praha
+  group: ''
+  members: [Konĕprusy Limestone]
+  country: Czech Republic
+  regions: [Bohemia]
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: praha-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Naedyceras (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Naedyceras
+- kind: encyclopedia
+  text: Wikipedia contributors. “Naedyceras Group”. English Wikipedia, revision 1390035034.
+  url: https://en.wikipedia.org/w/index.php?title=Naedyceras_Group&oldid=1390035034
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,18 +3,22 @@ name: Massenkalk
 rank: formation
 group: ''
 country: Germany
-regions: [Sauerland]
+regions: [Nordrhein-Westfalen, Sauerland]
 location:
-  lat: 50.045
-  lng: 9.995
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 51.167
+  lng: 7.925
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 385.9
+  first_ma: 387.95
   last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., platform/shelf-margin reef]
-lithology: ['"limestone"']
-pbdb_collections: ['211294', '229409']
+environment:
+- reef, buildup or bioherm
+- marine indet.
+- platform/shelf-margin reef
+- perireef or subreef
+lithology: ['"limestone"', bafflestone]
+pbdb_collections: ['28047', '60175', '60179', '60181', '60183', '77073', '211294', '229409']
 includes: []
 summary: ''
 paleoenvironment: ''

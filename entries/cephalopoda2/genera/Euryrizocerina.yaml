@@ -1,0 +1,70 @@
+name: Euryrizocerina
+rank: genus
+parent: oonoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Manda and Turek 2009
+type_species: Euryrizocerina normata
+type_species_note: The only valid species.
+summary: An oncocerid, a nautiloid with a short curved shell, from the Silurian of the Czech Republic, named by
+  Manda and Turek in 2009.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 425
+  last_ma: 422.7
+  early_interval: Ludfordian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Euryrizocerina normata
+  authority: (Barrande 1877)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Kopanina
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Ludfordian
+  occurrences: 1
+  ma: [422.7, 425.0]
+  id: kopanina-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/vector.svg
+  png: https://images.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93/raster/709x1536.png
+  page: https://www.phylopic.org/images/1a7ad3ae-84a4-4d2c-8ce4-9087d162ca93
+  attribution: Alexander Pohle (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Oncocerida
+  matched: Oncocerida
+  genus_level: false
+sources:
+- kind: original
+  text: S. Manda and V. Turek. 2009. A Silurian oncocerid with preserved colour pattern and muscle scars (Nautiloidea).
+    Bulletin of Geosciences 84(4):755-766
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Euryrizocerina (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Euryrizocerina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

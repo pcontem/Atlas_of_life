@@ -1,0 +1,76 @@
+name: Vinculumtes
+rank: genus
+parent: syringoporidae
+incertae_sedis: false
+placement_note: ''
+authority: Khayznikova 1989
+type_species: ''
+type_species_note: ''
+summary: An organ-pipe coral, its tubes tied by cross-links, from the Ordovician to the Silurian of Russia, named
+  by Khayznikova in 1989.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 449.5
+  last_ma: 432.9
+  early_interval: Late Ordovician
+  late_interval: Llandovery
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Vinculumtes migratum
+  authority: Khayznikova 1989
+  first_ma: 443.1
+  last_ma: 432.9
+  interval: Llandovery
+  reference: ''
+- name: Vinculumtes orbis
+  authority: Khayznikova 1989
+  first_ma: 449.5
+  last_ma: 443.1
+  interval: Late Ordovician
+  reference: ''
+formations:
+- formation: Baraniy
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutiya]
+  interval: Ashgill
+  occurrences: 3
+  ma: [443.1, 449.5]
+  id: baraniy-russia
+- formation: Khandyg
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutiya]
+  interval: Llandovery
+  occurrences: 2
+  ma: [432.9, 443.1]
+  id: khandyg-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: K. B. Khayznikova. 1989. Biostratigrafiya i tabulyaty biogermnykh otlozheniy rannego paleozoya; Yuzhnoye
+    Verkhoyanye [Biostratigraphy and Tabulata of lower Paleozoic bioherm deposits; southern Verkhoyansk region]
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vinculumtes (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vinculumtes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

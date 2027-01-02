@@ -1,0 +1,99 @@
+name: Permotermopsis
+rank: genus
+parent: paoliidae
+incertae_sedis: false
+placement_note: ''
+authority: Martynov 1937
+type_species: ''
+type_species_note: ''
+summary: An early relative of cockroaches and mantises with netted wings, from the Permian of Russia and France.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Permotermopsis gallica
+  authority: Boderau et al. 2025
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Permotermopsis pectinata
+  authority: Martynov 1937
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+- name: Permotermopsis roseni
+  authority: Martynov 1937
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+formations:
+- formation: Iva-Gora Beds
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkangelsk]
+  interval: Roadian
+  occurrences: 4
+  ma: [266.9, 274.4]
+  id: iva-gora-beds-russia
+- formation: Sheimo-Gora Beds
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkangelsk]
+  interval: Roadian
+  occurrences: 2
+  ma: [266.9, 274.4]
+  id: sheimo-gora-beds-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: unnamed-soyana-russia
+- formation: Salagou
+  group: ''
+  members: [Merifons]
+  country: France
+  regions: [Languedoc]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: salagou-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. V. Martynov. 1937. O kryl'yak termitov v svyazi s voprosom filogenii etoy i sosednikh grupp nasekomykh.
+    Akademiku N.V. Nasonovu, k Vos'midesyatilatiyu so Dnya Rozhdeniya i Shestidaesyatigaetiyu Nauchnoy Deyatel'nosti
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Permotermopsis (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Permotermopsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

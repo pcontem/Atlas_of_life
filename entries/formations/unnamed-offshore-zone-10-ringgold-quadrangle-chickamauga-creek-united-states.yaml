@@ -3,18 +3,30 @@ name: Unnamed beds, Offshore zone -10, Ringgold Quadrangle, Chickamauga Creek
 rank: formation
 group: Chazy
 country: United States
-regions: [Georgia, New York, Vermont]
+regions:
+- Alaska
+- Georgia
+- Illinois
+- Indiana
+- Iowa
+- Nevada
+- New York
+- Oklahoma
+- Tennessee
+- Vermont
+- Virginia
+- Wisconsin
 location:
-  lat: 34.916
-  lng: -85.109
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 34.875
+  lng: -85.125
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 458.2
-  last_ma: 449.5
+  first_ma: 471.3
+  last_ma: 443.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [offshore indet.]
 lithology: ['"limestone"']
-pbdb_collections: ['33182']
+pbdb_collections: ['32779', '32808', '32823', '32872', '33182', '33332']
 includes: []
 summary: ''
 paleoenvironment: ''

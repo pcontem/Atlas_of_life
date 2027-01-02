@@ -1,0 +1,72 @@
+name: Holcobelus
+rank: genus
+parent: belemnitida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Belemnitida.
+authority: ''
+type_species: Holcobelus munieri
+type_species_note: The only valid species.
+summary: A belemnite from the Jurassic of Luxembourg and Iran.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 174.7
+  last_ma: 170.9
+  early_interval: Aalenian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Holcobelus munieri
+  authority: (Eudes-Deslongchamps 1878)
+  first_ma: 174.7
+  last_ma: 170.9
+  interval: Aalenian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Luxembourg
+  regions: []
+  interval: Murchisonae
+  occurrences: 2
+  ma: [170.9, 174.7]
+  id: unnamed-hutberg-site-rumelange-bed-i-luxembourg
+- formation: Dalichai
+  group: ''
+  members: []
+  country: Iran
+  regions: []
+  interval: Aalenian
+  occurrences: 2
+  ma: [170.9, 174.7]
+  id: dalichai-iran
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Holcobelus (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Holcobelus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Holcobelus”. English Wikipedia, revision 1341183229.
+  url: https://en.wikipedia.org/w/index.php?title=Holcobelus&oldid=1341183229
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

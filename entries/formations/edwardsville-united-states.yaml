@@ -7,14 +7,37 @@ regions: [Indiana]
 location:
   lat: 39.039
   lng: -86.5
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 351.9
   last_ma: 339.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['reef, buildup or bioherm', delta front]
-lithology: [grainstone, sandstone]
-pbdb_collections: ['558', '2257', '2455']
+environment:
+- interdistributary bay
+- reef, buildup or bioherm
+- delta front
+- carbonate indet.
+lithology: ['"shale"', grainstone, sandstone, siltstone]
+pbdb_collections:
+- '556'
+- '557'
+- '558'
+- '2184'
+- '2185'
+- '2187'
+- '2191'
+- '2202'
+- '2204'
+- '2207'
+- '2208'
+- '2251'
+- '2252'
+- '2257'
+- '2439'
+- '2442'
+- '2445'
+- '2448'
+- '2455'
 includes: []
 summary: ''
 paleoenvironment: ''

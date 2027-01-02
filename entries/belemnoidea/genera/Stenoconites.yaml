@@ -1,0 +1,70 @@
+name: Stenoconites
+rank: genus
+parent: aulacoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Gordon 1966
+type_species: Stenoconites idahoensis
+type_species_note: The only valid species.
+summary: An early belemnite relative with a ribbed and grooved guard, from the Permian of the United States and
+  China, named by Gordon in 1966.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 251.902
+  early_interval: Roadian
+  late_interval: Changhsingian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Stenoconites idahoensis
+  authority: Gordon 1966
+  first_ma: 274.4
+  last_ma: 251.902
+  interval: Roadian–Changhsingian
+  reference: original description
+formations:
+- formation: Phosphoria
+  group: ''
+  members: [Meade Peak]
+  country: United States
+  regions: [Idaho]
+  interval: Roadian
+  occurrences: 5
+  ma: [266.9, 274.4]
+  id: phosphoria-united-states
+- formation: Changxing
+  group: ''
+  members: []
+  country: China
+  regions: [Zhejiang]
+  interval: Changhsingian
+  occurrences: 1
+  ma: [251.902, 254.14]
+  id: changxing-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. Gordon. 1966. Permian coleoid cephalopods from the Phosphoria Formation in Idaho and Montana. United
+    States Geological Survey Professional Paper 550-B:B28-B35
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stenoconites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stenoconites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

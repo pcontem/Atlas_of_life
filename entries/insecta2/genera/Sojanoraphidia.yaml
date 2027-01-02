@@ -1,0 +1,75 @@
+name: Sojanoraphidia
+rank: genus
+parent: protembiidae
+incertae_sedis: false
+placement_note: ''
+authority: Martynova 1952
+type_species: ''
+type_species_note: ''
+summary: A slender early insect of the grasshopper line, from the Permian of Russia, named by Martynova in 1952.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Sojanoraphidia martynovae
+  authority: Storozhenko and Novokshonov 1995
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Sojanoraphidia rossica
+  authority: Martynova 1952
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+formations:
+- formation: Koshelevka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Suksun]
+  interval: Kungurian
+  occurrences: 3
+  ma: [274.4, 283.3]
+  id: koshelevka-russia
+- formation: Iva-Gora Beds
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkangelsk]
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: iva-gora-beds-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: O. M. Martynova. 1952. Permskie setchatokrylye SSSR. Akademiya Nauk SSSR, Trudy Paleontologicheskogo Instituta
+    40:197-237
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sojanoraphidia (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sojanoraphidia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

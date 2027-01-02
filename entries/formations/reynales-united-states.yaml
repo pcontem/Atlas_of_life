@@ -3,21 +3,29 @@ name: Reynales
 rank: formation
 group: Clinton
 country: United States
-regions: [Alaska, New York]
+regions:
+- Alaska
+- Georgia
+- Illinois
+- Indiana
+- Iowa
+- Nevada
+- New York
+- Oklahoma
+- Tennessee
+- Wisconsin
 location:
   lat: 43.213
-  lng: -75.456
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lng: -77.33
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 443.1
   last_ma: 432.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore indet.]
-lithology: ['"limestone"', sandstone]
-pbdb_collections: ['451', '452', '81892']
+environment: [offshore indet., carbonate indet., marine indet., offshore ramp]
+lithology: ['"limestone"', wackestone]
+pbdb_collections: ['452', '26777', '81827', '81829', '81841', '81868', '81892', '81895', '81902']
 includes:
-- PBDB collection “Eocoelia community, Bear Creek, Furnaceville, Thorold, Reynales, Oneida, Walcott” has no formation
-  but is a locality of the Reynales.
 - PBDB collection “Pentamerus community, Reynales and Wolcott Fms.” has no formation but is a locality of the Reynales.
 summary: ''
 paleoenvironment: ''

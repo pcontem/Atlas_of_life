@@ -1,0 +1,61 @@
+name: Wappleria
+rank: genus
+parent: caloneurodea
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Caloneurodea.
+authority: Santos et al. 2024
+type_species: Wappleria tremoris
+type_species_note: The only valid species.
+summary: A caloneurodean, a slender insect with four equal clear wings, from the Carboniferous of Spain.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 303.7
+  last_ma: 298.9
+  early_interval: Gzhelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Wappleria tremoris
+  authority: Santos et al. 2024
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: []
+  interval: Gzhelian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: unnamed-el-bierzo-northwest-of-tremor-de-arriba-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. A. Santos, J. B. Diez, and A. Nel. 2024. Wappleria tremoris gen. et sp. nov. the first representative
+    of the insect order Caloneurodea in Spain (León, NW Spain) found in a Late Carboniferous forest. Historical
+    Biology 37:982-986
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wappleria (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wappleria
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

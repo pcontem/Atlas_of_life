@@ -3,19 +3,20 @@ name: Mason Porcus
 rank: formation
 group: ''
 country: Italy
-regions: [Sardinia]
+regions: [Friuli, Sardinia]
 location:
   lat: 39.433
   lng: 8.5
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 413.02
+  first_ma: 422.7
   last_ma: 410.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore]
-lithology: ['"shale"']
-pbdb_collections: ['26162']
-includes: []
+environment: [offshore, marine indet.]
+lithology: ['"shale"', '"limestone"', wackestone]
+pbdb_collections: ['26162', '26164', '26173']
+includes:
+- PBDB collection “Mason Porcus East, MP2 through MP5A” has no formation but is a locality of the Mason Porcus.
 summary: ''
 paleoenvironment: ''
 sources:

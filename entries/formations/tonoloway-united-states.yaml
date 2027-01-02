@@ -3,18 +3,24 @@ name: Tonoloway
 rank: formation
 group: Salina
 country: United States
-regions: [Pennsylvania]
+regions: [Maryland, Pennsylvania]
 location:
-  lat: 40.454
-  lng: -77.826
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 39.568
+  lng: -78.839
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 426.7
   last_ma: 419.62
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, peritidal]
-lithology: [siltstone, '"shale"', not reported]
-pbdb_collections: ['488', '236592', '236593']
+environment:
+- carbonate indet.
+- lagoonal/restricted shallow subtidal
+- peritidal
+- marine indet.
+- open shallow subtidal
+- shallow subtidal indet.
+lithology: ['"limestone"', siltstone, '"shale"', not reported]
+pbdb_collections: ['488', '489', '24914', '41645', '41717', '41719', '41729', '41737', '236592', '236593']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -4,22 +4,25 @@ rank: formation
 group: Cow Head
 country: Canada
 regions:
+- British Columbia
+- Manitoba
 - New Brunswick
 - Newfoundland and Labrador
 - Northwest Territories
 - Northwest Territories and Yukon
 - Nunavut
+- Ontario
 - Quebec
 - Québec
 - Yukon
 - Yukon Territory
 location:
   lat: 65.05
-  lng: -136.683
-  basis: median of 99 PBDB collections that yielded the atlas genera
+  lng: -136.633
+  basis: median of 102 PBDB collections that yielded the atlas genera
 age:
   first_ma: 497.0
-  last_ma: 410.62
+  last_ma: 393.47
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - deep subtidal indet.
@@ -27,10 +30,11 @@ environment:
 - carbonate indet.
 - marine indet.
 - slope
+- basinal (carbonate)
 - basinal (siliciclastic)
 - offshore indet.
 - deep subtidal shelf
-- basinal (carbonate)
+- shallow subtidal indet.
 lithology: ['"shale"', '"limestone"', lime mudstone, not reported]
 pbdb_collections:
 - '302'
@@ -42,6 +46,7 @@ pbdb_collections:
 - '515'
 - '540'
 - '592'
+- '603'
 - '5715'
 - '23078'
 - '23099'
@@ -65,6 +70,7 @@ pbdb_collections:
 - '25490'
 - '25491'
 - '25492'
+- '25495'
 - '25496'
 - '25497'
 - '25504'
@@ -73,6 +79,7 @@ pbdb_collections:
 - '25513'
 - '25515'
 - '25516'
+- '25528'
 - '25529'
 - '25530'
 - '25531'
@@ -134,6 +141,8 @@ pbdb_collections:
 - '237813'
 includes:
 - PBDB collection “Ampyx-Triarthrus biofacies, Road River Fm.” has no formation but is a locality of the Road River.
+- PBDB collection “Skenidioides-Spirigerina-Vagrania community, Delorme and Road River Fms.” has no formation but
+  is a locality of the Road River.
 summary: ''
 paleoenvironment: ''
 sources:

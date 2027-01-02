@@ -1,0 +1,86 @@
+name: Buchavalites
+rank: genus
+parent: parentilitidae
+incertae_sedis: false
+placement_note: ''
+authority: Marek 1975
+type_species: ''
+type_species_note: ''
+summary: A hyolithid, a small cone-shelled animal with a lid and side struts, from the Cambrian to the Ordovician
+  of the Czech Republic and Sweden.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 508.2
+  last_ma: 445.2
+  early_interval: Series 2-Miaolingian
+  late_interval: Katian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Buchavalites pompeckji
+  authority: Marek 1975
+  first_ma: 504.5
+  last_ma: 500.5
+  interval: Drumian
+  reference: ''
+- name: Buchavalites primus
+  authority: (Barrande 1867)
+  first_ma: 504.5
+  last_ma: 500.5
+  interval: Drumian
+  reference: ''
+formations:
+- formation: Skryje Shale
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Central Boemian]
+  interval: Drumian
+  occurrences: 2
+  ma: [500.5, 504.5]
+  id: skryje-shale-czech-republic
+- formation: Exsulans Limestone
+  group: ''
+  members: []
+  country: Sweden
+  regions: [Scania]
+  interval: Solvan
+  occurrences: 1
+  ma: [504.5, 508.2]
+  id: exsulans-limestone-sweden
+- formation: Lindegard Mudstone
+  group: ''
+  members: []
+  country: Sweden
+  regions: []
+  interval: Pirgu
+  occurrences: 1
+  ma: [445.2, 449.5]
+  id: lindegard-mudstone-sweden
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: |-
+    L. Marek. 1975. Objev nové hyolithové fauny ve skryjsko-týřovickém kambriu (The discovery of a new
+    hyolithid fauna in the Middle Cambrian of Bohemia). Bohemia Centralis, Praha 4:64-71
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Buchavalites (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Buchavalites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

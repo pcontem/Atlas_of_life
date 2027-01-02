@@ -1,0 +1,158 @@
+name: Dendropora
+rank: genus
+parent: favositida
+incertae_sedis: true
+placement_note: Family not given by the sources; placed in Favositida.
+authority: Michelin 1846
+type_species: ''
+type_species_note: ''
+summary: A honeycomb-type tabulate coral, from the Silurian to the Permian of Afghanistan, France and Tajikistan,
+  named by Michelin in 1846.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 443.1
+  last_ma: 264.28
+  early_interval: Llandovery-Pridoli
+  late_interval: Wordian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Dendropora briceae
+  authority: Mistiaen 1991
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Dendropora explicita
+  authority: Michelin 1846
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: ''
+formations:
+- formation: Dewal
+  group: Nawar
+  members: []
+  country: Afghanistan
+  regions: [Ghazni]
+  interval: Givetian–Frasnian
+  occurrences: 3
+  ma: [372.15, 387.95]
+  id: dewal-afghanistan
+- formation: Blacourt
+  group: ''
+  members: [Couderousse, Griset]
+  country: France
+  regions: [Nord-Pas-de-Calais]
+  interval: Early Givetian–Givetian
+  occurrences: 2
+  ma: [382.31, 387.95]
+  id: blacourt-france
+- formation: Cawak
+  group: Nawar
+  members: []
+  country: Afghanistan
+  regions: [Ghazni]
+  interval: Givetian–Frasnian
+  occurrences: 2
+  ma: [372.15, 387.95]
+  id: cawak-afghanistan
+- formation: Bursykhirmanskaya
+  group: ''
+  members: []
+  country: Tajikistan
+  regions: []
+  interval: Pragian
+  occurrences: 1
+  ma: [410.62, 413.02]
+  id: bursykhirmanskaya-tajikistan
+- formation: Djebel Tebaga Biohermal Complex
+  group: ''
+  members: []
+  country: Tunisia
+  regions: [Madanin]
+  interval: Wordian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: djebel-tebaga-biohermal-complex-tunisia
+- formation: Unnamed unit
+  group: La Vid
+  members: []
+  country: Spain
+  regions: [Castilla-Léon]
+  interval: Late Emsian
+  occurrences: 1
+  ma: [393.47, 399.5]
+  id: la-vid-group-spain
+- formation: Beaulieu
+  group: ''
+  members: [Patures]
+  country: France
+  regions: [Nord-Pas-de-Calais]
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: beaulieu-france
+- formation: Nevremont
+  group: ''
+  members: []
+  country: France
+  regions: [Nord-Pas-de-Calais]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: nevremont-france
+- formation: Badragha
+  group: ''
+  members: []
+  country: Afghanistan
+  regions: [Vardak]
+  interval: Late Givetian–Early Frasnian
+  occurrences: 1
+  ma: [379.0, 383.4]
+  id: badragha-afghanistan
+- formation: Vaughn Gulch
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Silurian
+  occurrences: 1
+  ma: [419.62, 443.1]
+  id: vaughn-gulch-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681/vector.svg
+  png: https://images.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681/raster/941x1024.png
+  page: https://www.phylopic.org/images/0cee27fd-51ff-4490-8391-9bce9d6a7681
+  attribution: Mark A. Wilson (photograph)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Halysites
+  matched: Favositida
+  genus_level: false
+sources:
+- kind: literature
+  text: L.P. Fernández, M. Nose, E. Fernández-Martínez, I. Méndez-Bedia, St. Schroeder, and F. Soto. 2006. Reefal
+    and mud mound facies development in the Lower Devonian La Vid Group at the Colle outcrops (Léon province, Cantabrian
+    Zone, NW Spain). Facies 52:307-327
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dendropora (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dendropora
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

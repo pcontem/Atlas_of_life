@@ -1,0 +1,69 @@
+name: Permotitan
+rank: genus
+parent: titanoptera
+incertae_sedis: true
+placement_note: PBDB places it beside the titanopterans, without a family.
+authority: Gorochov 2004
+type_species: Permotitan vladimiri
+type_species_note: The only valid species.
+summary: A titanopteran, a large predatory insect with grasping forelegs, from the Permian of Russia.
+size:
+  wingspan_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 274.4
+  early_interval: Kungurian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Permotitan vladimiri
+  authority: Gorochov 2004
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: original description
+formations:
+- formation: Lekvorkuta
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: lekvorkuta-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31/vector.svg
+  png: https://images.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31/raster/512x333.png
+  page: https://www.phylopic.org/images/791a3515-d248-44f9-9914-71d77d166e31
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elcanidae
+  matched: Orthoptera
+  genus_level: false
+sources:
+- kind: original
+  text: A. V. Gorochov. 2004. Primitive Titanoptera and early evolution of Polyneoptera. Meetings in Memory of N.A.
+    Cholodkovsky 57:1-54
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Permotitan (downloaded 2027-01-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Permotitan
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
