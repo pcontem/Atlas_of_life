@@ -5,21 +5,22 @@ group: Belly River
 country: Canada
 regions: [Alberta]
 location:
-  lat: 49.884
-  lng: -111.069
-  basis: median of 14 PBDB collections that yielded the atlas genera
+  lat: 49.6
+  lng: -111.0
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- marine indet.
 - shoreface
+- marine indet.
+- transition zone/lower shoreface
 - marginal marine indet.
 - fine channel fill
 - fluvial indet.
-lithology: [not reported, sandstone, '"shale"', siltstone]
+lithology: [sandstone, not reported, '"shale"', siltstone]
 pbdb_collections:
 - '36379'
 - '45560'
@@ -28,6 +29,9 @@ pbdb_collections:
 - '59378'
 - '59379'
 - '64654'
+- '82680'
+- '82684'
+- '82687'
 - '91424'
 - '91425'
 - '135811'

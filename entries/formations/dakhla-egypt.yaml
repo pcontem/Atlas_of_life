@@ -5,16 +5,35 @@ group: ''
 country: Egypt
 regions: [Al Wadi al Jadid, El Wadi El Gedid, Western Desert]
 location:
-  lat: 25.662
-  lng: 29.0
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 25.743
+  lng: 28.898
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., coastal indet., marginal marine indet., lagoonal]
-lithology: [mudstone, sandstone, '"shale"', siltstone]
-pbdb_collections: ['83310', '128401', '232233', '241462', '278661', '281039']
+environment:
+- coastal indet.
+- marine indet.
+- carbonate indet.
+- marginal marine indet.
+- lagoonal
+lithology: [siltstone, mudstone, sandstone, '"shale"']
+pbdb_collections:
+- '46599'
+- '46601'
+- '83310'
+- '128401'
+- '224160'
+- '224161'
+- '224162'
+- '224163'
+- '224165'
+- '224166'
+- '232233'
+- '241462'
+- '278661'
+- '281039'
 includes: []
 summary: ''
 paleoenvironment: ''

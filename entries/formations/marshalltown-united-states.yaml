@@ -5,16 +5,21 @@ group: Matawan
 country: United States
 regions: [Delaware, New Jersey]
 location:
-  lat: 39.762
-  lng: -75.276
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 39.555
+  lng: -75.651
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., estuary/bay, coastal indet.]
+environment:
+- terrestrial indet.
+- estuary/bay
+- transition zone/lower shoreface
+- coastal indet.
+- marine indet.
 lithology: [sandstone]
-pbdb_collections: ['14455', '27570', '126600', '126810', '167663', '213754']
+pbdb_collections: ['6157', '14455', '27570', '35048', '35049', '126600', '126810', '167663', '213754']
 includes: []
 summary: ''
 paleoenvironment: ''

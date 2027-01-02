@@ -5,16 +5,30 @@ group: Chalk
 country: United Kingdom
 regions: [England]
 location:
-  lat: 51.111
-  lng: 1.221
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 51.0
+  lng: -2.392
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [basinal (carbonate), offshore shelf, carbonate indet.]
-lithology: [chalk, wackestone, not reported]
-pbdb_collections: ['59055', '63042', '118335', '159610', '221383', '279343']
+environment: [carbonate indet., basinal (carbonate), offshore shelf, coastal indet.]
+lithology: [lime mudstone, chalk, wackestone, conglomerate]
+pbdb_collections:
+- '59055'
+- '63042'
+- '82797'
+- '82810'
+- '82855'
+- '82857'
+- '82911'
+- '82913'
+- '82916'
+- '82919'
+- '118335'
+- '159610'
+- '221383'
+- '279343'
 includes:
 - PBDB collection “Burham (Lower Chalk, Toulmin Smith collection)” has no formation but is a locality of the Lower
   Chalk.

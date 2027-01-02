@@ -1,0 +1,69 @@
+name: Cadniacyathus
+rank: genus
+parent: densocyathidae
+incertae_sedis: false
+placement_note: ''
+authority: Bedford and Bedford 1937
+type_species: Cadniacyathus asperatus
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Mongolia and Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 516
+  last_ma: 508.2
+  early_interval: Series 2
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cadniacyathus asperatus
+  authority: Bedford and Bedford 1937
+  first_ma: 516
+  last_ma: 512.1
+  interval: Series 2
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Lenian
+  occurrences: 1
+  ma: [508.2, 516.0]
+  id: unnamed-egiin-gol-river-basin-south-of-severnoy-mountain-mongolia
+- formation: Ajax Limestone
+  group: ''
+  members: []
+  country: Australia
+  regions: [South Australia]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: ajax-limestone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. Bedford and W. R. Bedford. 1937. Further notes on Archaeos (Pleospongia) from the Lower Cambrian of South
+    Australia. Memoirs of the Kyancutta Museum 4(1):27 -38
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cadniacyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cadniacyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,68 @@
+name: Notostreptites
+rank: genus
+parent: turrilitidae
+incertae_sedis: false
+placement_note: ''
+authority: Henderson 1990
+type_species: Notostreptites exilis
+type_species_note: The only valid species.
+summary: A screw-shaped Early Cretaceous ammonite, found in Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 106.3
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Notostreptites exilis
+  authority: Henderson 1990
+  first_ma: 106.3
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Wangarlu Mudstone
+  group: Bathurst Island
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Late Albian
+  occurrences: 1
+  ma: [100.5, 106.3]
+  id: wangarlu-mudstone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/vector.svg
+  png: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/raster/512x415.png
+  page: https://www.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab
+  attribution: Neale Monks
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hamites
+  matched: Ammonitida
+  genus_level: false
+sources:
+- kind: original
+  text: R. A. Henderson. 1990. Late Albian ammonites from the Northern Territory, Australia. Alcheringa 14:109-148
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Notostreptites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notostreptites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

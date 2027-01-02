@@ -3,19 +3,20 @@ name: Moreno
 rank: formation
 group: Great Valley
 country: United States
-regions: [California]
+regions: [Alabama, California, Colorado, Montana, Nebraska, New Jersey, South Dakota]
 location:
-  lat: 36.5
-  lng: -120.69
-  basis: median of 18 PBDB collections that yielded the atlas genera
+  lat: 36.714
+  lng: -120.727
+  basis: median of 45 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 72.2
+  first_ma: 85.7
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet., offshore, marginal marine indet.]
-lithology: ['"shale"', not reported]
+lithology: ['"shale"', not reported, '"siliciclastic"', sandstone]
 pbdb_collections:
 - '24846'
+- '44278'
 - '55358'
 - '55359'
 - '76728'
@@ -27,13 +28,40 @@ pbdb_collections:
 - '76738'
 - '76739'
 - '76740'
+- '83774'
+- '83777'
+- '83778'
+- '83785'
+- '83786'
+- '83788'
+- '83789'
+- '83791'
+- '83793'
+- '83794'
+- '86853'
+- '86856'
 - '96736'
 - '103992'
 - '108392'
 - '116613'
+- '158103'
+- '185396'
+- '185455'
+- '185495'
+- '185505'
+- '185509'
+- '185758'
 - '192042'
 - '206948'
-includes: []
+- '215463'
+- '220358'
+- '225708'
+- '225709'
+- '225825'
+- '225933'
+- '225934'
+includes:
+- PBDB collection “CAS Loc. 28542 - Moreno Gulch [Asuncion Gp]” has no formation but is a locality of the Moreno.
 summary: ''
 paleoenvironment: ''
 sources:

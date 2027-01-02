@@ -1,0 +1,81 @@
+name: Graphoscyphia
+rank: genus
+parent: dictyocyathidae
+incertae_sedis: false
+placement_note: ''
+authority: Debrenne 1974
+type_species: ''
+type_species_note: ''
+summary: An irregular early Cambrian reef sponge with wavy partitions, found in Mexico, China and 1 other country.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Series 2
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species: []
+formations:
+- formation: Puerto Blanco
+  group: ''
+  members: [unit 3]
+  country: Mexico
+  regions: []
+  interval: Botomian
+  occurrences: 2
+  ma: [512.1, 516.0]
+  id: puerto-blanco-mexico
+- formation: Xiannudong
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Atdabanian–Botomian
+  occurrences: 2
+  ma: [512.1, 521.0]
+  id: xiannudong-china
+- formation: Parara
+  group: ''
+  members: [Koolywurtie]
+  country: Australia
+  regions: [South Australia]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: parara-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/vector.svg
+  png: https://images.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35/raster/679x1536.png
+  page: https://www.phylopic.org/images/0e5f8582-237b-4985-b8b9-243ed830ce35
+  attribution: Tree of Life App
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Archaeocyathus
+  matched: Archaeocyathida
+  genus_level: false
+sources:
+- kind: literature
+  text: F. Debrenne, A. Gandin, and S. M. Rowland. 1989. Lower Cambrian bioconstructions in Northwestern Mexico
+    (Sonora). Depositional setting, paleoecology and systematics of Archaeocyaths. Géobios 22(2):137-195
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Graphoscyphia (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Graphoscyphia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

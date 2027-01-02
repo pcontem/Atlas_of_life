@@ -1,0 +1,106 @@
+name: Alataucyathus
+rank: genus
+parent: coscinocyathina
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Alataucyathus jaroschevitschi
+type_species_note: The only valid species.
+summary: A two-walled early Cambrian sponge crossed by arched porous plates, found in Russia and Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 26
+  note: ''
+species:
+- name: Alataucyathus jaroschevitschi
+  authority: Zhuravleva 1955
+  first_ma: 521
+  last_ma: 512.1
+  interval: Stage 3–Series 2
+  reference: original description
+formations:
+- formation: Usa
+  group: ''
+  members: [Unit IX, Unit VIII, Unit X, Unit XI]
+  country: Russia
+  regions: [Kemorovo, Khakasiya]
+  interval: Atdabanian
+  occurrences: 15
+  ma: [516.0, 521.0]
+  id: usa-russia
+- formation: Salaany Gol
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Atdabanian–Botomian
+  occurrences: 3
+  ma: [512.1, 521.0]
+  id: salaany-gol-mongolia
+- formation: Balakhtison
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarskiy Kray]
+  interval: Atdabanian
+  occurrences: 3
+  ma: [516.0, 521.0]
+  id: balakhtison-russia
+- formation: Il'chir
+  group: ''
+  members: [Band 4]
+  country: Russia
+  regions: [Tuva]
+  interval: Atdabanian
+  occurrences: 2
+  ma: [516.0, 521.0]
+  id: il-chir-russia
+- formation: Bayan Kol
+  group: ''
+  members: [Lower]
+  country: Russia
+  regions: [Tuva]
+  interval: Atdabanian
+  occurrences: 2
+  ma: [516.0, 521.0]
+  id: bayan-kol-russia
+- formation: Salanygol
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: salanygol-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Alataucyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Alataucyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Family Alataucyathidae in PBDB; the family has fewer than four genera and no clade entry.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,18 +3,22 @@ name: Campito
 rank: formation
 group: ''
 country: United States
-regions: [Nevada]
+regions: [California, Nevada]
 location:
-  lat: 37.706
-  lng: -117.534
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 37.507
+  lng: -117.847
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 521.0
   last_ma: 515.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [transition zone/lower shoreface, carbonate indet.]
-lithology: ['"shale"', '"limestone"']
-pbdb_collections: ['10574', '199532']
+environment:
+- transition zone/lower shoreface
+- carbonate indet.
+- marine indet.
+- reef, buildup or bioherm
+lithology: ['"shale"', '"limestone"', bafflestone, sandstone]
+pbdb_collections: ['10574', '199532', '203379', '226366']
 includes: []
 summary: ''
 paleoenvironment: ''

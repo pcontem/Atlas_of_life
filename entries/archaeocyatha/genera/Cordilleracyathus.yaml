@@ -1,0 +1,117 @@
+name: Cordilleracyathus
+rank: genus
+parent: ethmophyllidae
+incertae_sedis: false
+placement_note: ''
+authority: Handfield 1971
+type_species: Cordilleracyathus blussoni
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Canada, Mexico and 1 other country.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 508.2
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 22
+  note: ''
+species:
+- name: Cordilleracyathus blussoni
+  authority: Handfield 1971
+  first_ma: 521
+  last_ma: 512.1
+  interval: Stage 3–Series 2
+  reference: original description
+formations:
+- formation: Sekwi
+  group: Atan
+  members: [Limestone]
+  country: Canada
+  regions: [British Columbia, Northwest Territories]
+  interval: Atdabanian–Botomian
+  occurrences: 9
+  ma: [512.1, 521.0]
+  id: sekwi-canada
+- formation: Puerto Blanco
+  group: ''
+  members: [unit 3]
+  country: Mexico
+  regions: []
+  interval: Botomian
+  occurrences: 4
+  ma: [512.1, 516.0]
+  id: puerto-blanco-mexico
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia, Yukon]
+  interval: Botomian–Toyonian
+  occurrences: 4
+  ma: [508.2, 516.0]
+  id:
+  - unnamed-gataga-river-muskwa-ranges-canada
+  - unnamed-mount-fury-pelly-mountains-subunit-1e-buildup-canada
+  - unnamed-shrimp-lake-1-pelly-mountains-subunit-1d-buildup-canada
+- formation: Rosella
+  group: Atan
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Botomian
+  occurrences: 2
+  ma: [512.1, 516.0]
+  id: rosella-canada
+- formation: Sekwi Fm
+  group: ''
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: sekwi-fm-canada
+- formation: Leithsville
+  group: ''
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: leithsville-united-states
+- formation: Poleta
+  group: ''
+  members: [lower]
+  country: United States
+  regions: [Nevada]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: poleta-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cordilleracyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cordilleracyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

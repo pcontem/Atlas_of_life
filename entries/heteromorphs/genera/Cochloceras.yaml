@@ -1,0 +1,84 @@
+name: Cochloceras
+rank: genus
+parent: choristoceratoidea
+incertae_sedis: false
+placement_note: ''
+authority: Hauer 1860
+type_species: Cochloceras fischeri
+type_species_note: The only valid species.
+summary: A tiny Late Triassic ammonoid coiled in a tight screw like a snail.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 2
+  oddity_why: A Triassic ammonoid coiled like a snail.
+  size_rank: 0
+  size_rank_why: ''
+  override: ''
+age:
+  first_ma: 227.3
+  last_ma: 205.7
+  early_interval: Norian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cochloceras fischeri
+  authority: Hauer 1860
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Gabbs
+  group: ''
+  members: [Lower]
+  country: United States
+  regions: [Nevada]
+  interval: Sevatian
+  occurrences: 1
+  ma: [205.7, 211.18]
+  id: gabbs-united-states
+- formation: Unnamed unit
+  group: ''
+  members: [Nuculamergel]
+  country: Indonesia
+  regions: []
+  interval: Lacian
+  occurrences: 1
+  ma: [215.38, 227.3]
+  id: unnamed-cliffs-sw-of-lilinta-misool-indonesia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7f94ad46-8b4d-487c-8e86-f1fb392dcd6f/vector.svg
+  png: https://images.phylopic.org/images/7f94ad46-8b4d-487c-8e86-f1fb392dcd6f/raster/512x398.png
+  page: https://www.phylopic.org/images/7f94ad46-8b4d-487c-8e86-f1fb392dcd6f
+  attribution: Vincent BACHA
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Goniatitida
+  matched: Ceratitida
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cochloceras (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cochloceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Family Cochloceratidae in PBDB; the family has no clade entry because it holds one or two genera.
+  - Draft summary written from the harvested text and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

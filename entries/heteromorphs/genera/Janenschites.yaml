@@ -1,0 +1,105 @@
+name: Janenschites
+rank: genus
+parent: bochianitidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Janenschites oosteri
+type_species_note: The only valid species.
+summary: A straight or nearly straight Early Cretaceous ammonite, found in Slovakia, Austria and 1 other country.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 137.05
+  last_ma: 125.77
+  early_interval: Valanginian
+  late_interval: Hauterivian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Janenschites oosteri
+  authority: (Sarison and Schöndelmayer 1902)
+  first_ma: 137.05
+  last_ma: 125.77
+  interval: Valanginian–Hauterivian
+  reference: original description
+formations:
+- formation: Ladce
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Late Valanginian
+  occurrences: 3
+  ma: [132.6, 137.05]
+  id: ladce-slovakia
+- formation: Mraznica
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Valanginian
+  occurrences: 2
+  ma: [132.6, 137.05]
+  id: mraznica-slovakia
+- formation: Kaliste
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Hauterivian
+  occurrences: 1
+  ma: [125.77, 132.6]
+  id: kaliste-slovakia
+- formation: Rossfeld
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Late Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: rossfeld-austria
+- formation: Rosa Blanca
+  group: ''
+  members: [El Sapo]
+  country: Colombia
+  regions: [Santander]
+  interval: Early Hauterivian
+  occurrences: 1
+  ma: [125.77, 132.6]
+  id: rosa-blanca-colombia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/vector.svg
+  png: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/raster/512x415.png
+  page: https://www.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab
+  attribution: Neale Monks
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hamites
+  matched: Ammonitida
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Janenschites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Janenschites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

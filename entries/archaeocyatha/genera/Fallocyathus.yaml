@@ -1,0 +1,116 @@
+name: Fallocyathus
+rank: genus
+parent: ajacicyathina
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Fallocyathus canalgrandensis
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Russia, Mongolia and 2 other
+  countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 512.1
+  early_interval: Stage 3
+  late_interval: Series 2
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Fallocyathus canalgrandensis
+  authority: Perejon et al. 2000
+  first_ma: 516
+  last_ma: 512.1
+  interval: Series 2
+  reference: original description
+formations:
+- formation: Oi-Muran Reef Massif
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutia]
+  interval: Botomian
+  occurrences: 2
+  ma: [512.1, 516.0]
+  id: oi-muran-reef-massif-russia
+- formation: Oymuranskiy
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: oymuranskiy-russia
+- formation: Salaany Gol
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Atdabanian–Botomian
+  occurrences: 1
+  ma: [512.1, 521.0]
+  id: salaany-gol-mongolia
+- formation: Ust'kundat
+  group: ''
+  members: [Unit V]
+  country: Russia
+  regions: [Kemorovo]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: ust-kundat-russia
+- formation: Pedroche
+  group: Ossa-Morena
+  members: []
+  country: Spain
+  regions: [Córdoba]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: pedroche-spain
+- formation: Planu Sartu
+  group: Gonnesa
+  members: []
+  country: Italy
+  regions: [Sardegna]
+  interval: Botomian
+  occurrences: 1
+  ma: [512.1, 516.0]
+  id: planu-sartu-italy
+- formation: Pestrotsvet
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yakutiya]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: pestrotsvet-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Fallocyathus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fallocyathus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Family Fallocyathidae in PBDB; the family has fewer than four genera and no clade entry.
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

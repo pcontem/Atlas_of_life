@@ -1,0 +1,97 @@
+name: Schlueterella
+rank: genus
+parent: diplomoceratidae
+incertae_sedis: false
+placement_note: ''
+authority: Wiedmann 1962
+type_species: Schlueterella kawadai
+type_species_note: The only valid species.
+summary: An uncoiled Late Cretaceous ammonite, often folded like a paper clip, found in India, Japan and 2 other
+  countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 72.2
+  early_interval: Turonian
+  late_interval: Campanian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Schlueterella kawadai
+  authority: Matsumoto and Miyauchi 1984
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Anaipadi
+  group: ''
+  members: []
+  country: India
+  regions: [Tamil Nadu]
+  interval: Early Coniacian
+  occurrences: 1
+  ma: [85.7, 89.8]
+  id: anaipadi-india
+- formation: Chinomigawa
+  group: Yezo
+  members: []
+  country: Japan
+  regions: []
+  interval: Middle Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: chinomigawa-japan
+- formation: Haslam
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Late Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: haslam-canada
+- formation: Krasnoyarka
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sakhalin]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: krasnoyarka-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34/vector.svg
+  png: https://images.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34/raster/663x1536.png
+  page: https://www.phylopic.org/images/50f45f7a-0ca2-4eca-aa66-c91aca285d34
+  attribution: Dmitry Bogdanov (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diplomoceras
+  matched: Diplomoceratidae
+  genus_level: false
+sources:
+- kind: literature
+  text: Y. Shigeta and M. Izukura. 2018. Discovery of the middle Campanian (Late Cretaceous) "Soya Fauna" ammonoids
+    in the Hidaka area, Hokkaido, Japan. The Bulletin of the Hobetsu Museum 33:11-25
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Schlueterella (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Schlueterella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

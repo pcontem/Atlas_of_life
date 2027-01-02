@@ -12,7 +12,7 @@ for each time (in a browser if the shell has no network) and save {Ma: [[plng, p
 order; 999.99 means "not on a plate" and is stored as null.
 """
 import json, pathlib, sys
-import yaml
+from entries_io import load
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PTS = ROOT / "data/raw/paleomaps/formation_points.json"
@@ -38,7 +38,7 @@ def main():
                 known[key(lng, lat) + (int(t),)] = [None, None] if p[0] > 900 else [round(p[0], 3), round(p[1], 3)]
     out, missing = {}, {}
     for p in sorted((ROOT / "entries/formations").glob("*.yaml")):
-        e = yaml.safe_load(p.read_text())
+        e = load(p)
         a, loc = e["age"], e["location"]
         if loc["lat"] is None:
             continue

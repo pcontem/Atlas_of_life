@@ -3,21 +3,43 @@ name: West Melbury Marly Chalk
 rank: formation
 group: Chalk
 country: United Kingdom
-regions: [England]
+regions: [England, Sussex]
 location:
-  lat: 52.138
-  lng: 0.094
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: 52.086
+  lng: 0.037
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 106.3
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal, marine indet., carbonate indet., terrestrial indet.]
-lithology: [marl, chalk, not reported, claystone]
-pbdb_collections: ['49496', '94210', '94253', '94263', '137412', '143306', '159608', '213568', '214383', '214385']
+environment:
+- open shallow subtidal
+- marine indet.
+- carbonate indet.
+- coastal indet.
+- terrestrial indet.
+lithology: [marl, chalk, sandstone, not reported]
+pbdb_collections:
+- '49496'
+- '82793'
+- '82798'
+- '94210'
+- '94253'
+- '94263'
+- '137412'
+- '143306'
+- '154013'
+- '159608'
+- '213568'
+- '214383'
+- '214385'
+- '230775'
 includes:
 - Beds recorded without a formation in PBDB (Barrington Chalk Marl) belong to the Chalk Marl, a member of the West
   Melbury Marly Chalk Formation.
+- Beds recorded without a formation in PBDB (Dead Maid Pit, Mere [Glauconitic Marl or Popple Bed]) belong to the
+  Glauconitic Marl, a member of the West Melbury Marly Chalk Formation.
+- PBDB records the Glauconitic Marl as a member of the West Melbury Marly Chalk Formation.
 summary: ''
 paleoenvironment: ''
 sources:

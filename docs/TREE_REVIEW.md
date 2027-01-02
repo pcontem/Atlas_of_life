@@ -1805,3 +1805,19 @@ Sources: the Wikipedia revisions cited in the clade entries (with Zamora and col
 - **Coronata**, **Parablastoidea**, **Paracrinoidea** and **Blastoidea** hang from Blastozoa. Fissiculata is kept; the genera of **Spiraculata** without a family stand in Blastoidea, and its families there or in Pentremitida and Cribroblastida.
 - **Mitrata** holds Anomalocystitidae; PBDB's suborders of mitrates are not used. **Cornuta** is probably an ancestral series, kept until its members are placed in smaller natural groups.
 - *Springerocystis*, *Columbocystis* and *Foerstecystis* (eocrinoids in PBDB) stand in Paracrinoidea.
+
+## 2027-01-01 — Archaeocyaths
+Sources: PBDB, whose classification follows the revised Treatise (Debrenne, Zhuravlev and Kruse 2012), and the list of orders and suborders in English Wikipedia (Archaeocyatha, revision 1393364837).
+- **Archaeocyatha** hangs from Porifera (Rowland 2001): calcified sponges, not a phylum of their own.
+- The six orders of the Treatise and the suborders with at least two genera have clades; superfamilies and families with fewer than four genera have none (M6): their genera stand in the suborder, and the entry names the family.
+- The old groups **Regulares** and **Irregulares** are not used. No published phylogeny tests the orders: they may not all be natural groups.
+- *Arimasia* (Ediacaran), *Rosnaiella* and *Bacatocyathus* stand directly in Archaeocyatha, *incertae sedis*.
+
+## 2027-01-01 — Heteromorph ammonoids
+Sources: the Wikipedia revisions cited in the clade entries, which follow the revised Treatise (Wright 1996), Mikhailova and Baraboshkin 2009, and PBDB.
+- **Ancyloceratina**, **Spiroceratidae** and **Choristoceratoidea** hang from Ammonoidea, each on its own: shells uncoiled at least three times. The orders Ammonitida and Ceratitida get their clades with the other ammonoids.
+- **Deshayesitoidea** (Ammonitina in PBDB), **Crioceratitidae** (Perisphinctoidea in PBDB) and **Bochianitidae** (a superfamily of its own in PBDB) stand in Ancyloceratina, as in the revised Treatise. The origin of the suborder, and whether it is one natural group, is disputed (note in the entry).
+- **Acanthohoplitidae**, **Aegocrioceratidae**, **Protancyloceratidae** and **Scaphitidae** hang directly from Ancyloceratina: the sources disagree on their superfamilies, or the superfamily would hold a single family (M6).
+- **Turrilitoidea** with six families; the separate suborder Turrilitina is not used. *Hamites* is probably an ancestral series; Hamitidae is kept with that caveat.
+- Families with one or two genera (Astiericeratidae, Trochleiceratidae, Cochloceratidae, Megacrioceratidae) have no clade.
+- Genera absent from PBDB were placed after the family lists of Wikipedia; *Schaffhauseria* stands in Ancyloceratina, *incertae sedis*.

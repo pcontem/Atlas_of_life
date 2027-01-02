@@ -7,14 +7,30 @@ regions: [England]
 location:
   lat: 51.242
   lng: -0.049
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 201.4
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., marine indet.]
-lithology: [sandstone, '"limestone"']
-pbdb_collections: ['52568', '241433', '241434', '241435', '241436', '241437', '241438', '241459']
+environment: [marine indet., coastal indet.]
+lithology: [sandstone, '"shale"', '"limestone"', '"carbonate"']
+pbdb_collections:
+- '1775'
+- '1776'
+- '1820'
+- '1821'
+- '1822'
+- '1838'
+- '1839'
+- '52568'
+- '77924'
+- '241433'
+- '241434'
+- '241435'
+- '241436'
+- '241437'
+- '241438'
+- '241459'
 includes: []
 summary: ''
 paleoenvironment: ''

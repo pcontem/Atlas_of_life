@@ -5,16 +5,35 @@ group: ''
 country: United States
 regions: [Montana, Wyoming]
 location:
-  lat: 43.743
-  lng: -109.592
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 42.851
+  lng: -106.931
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 85.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [dry floodplain, estuary/bay, terrestrial indet., marginal marine indet.]
+environment:
+- marine indet.
+- dry floodplain
+- estuary/bay
+- terrestrial indet.
+- marginal marine indet.
 lithology: [sandstone, '"shale"', mudstone, not reported]
-pbdb_collections: ['27889', '28437', '206447', '280487']
+pbdb_collections:
+- '27889'
+- '28437'
+- '88421'
+- '88542'
+- '88543'
+- '88544'
+- '175709'
+- '175711'
+- '175712'
+- '175713'
+- '175714'
+- '206447'
+- '231777'
+- '280487'
 includes: []
 summary: ''
 paleoenvironment: ''

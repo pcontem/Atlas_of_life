@@ -1,0 +1,115 @@
+name: Puebloites
+rank: genus
+parent: hamitidae
+incertae_sedis: false
+placement_note: ''
+authority: Corban and Scott 1972
+type_species: Puebloites greenhornensis
+type_species_note: The only valid species.
+summary: An Late Cretaceous ammonite shaped like an open paper clip, found in Brazil, the United States and 2 other
+  countries.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Turonian
+  pbdb_occurrences: 17
+  note: ''
+species:
+- name: Puebloites greenhornensis
+  authority: Cobban and Scott 1973
+  first_ma: 100.5
+  last_ma: 89.8
+  interval: Cenomanian–Turonian
+  reference: original description
+formations:
+- formation: Cotinguiba
+  group: ''
+  members: [Sapucari]
+  country: Brazil
+  regions: [Sergipe]
+  interval: Middle Turonian
+  occurrences: 6
+  ma: [89.8, 93.9]
+  id: cotinguiba-brazil
+- formation: Greenhorn Limestone
+  group: ''
+  members: [Bridge Creek Limestone]
+  country: United States
+  regions: [Colorado]
+  interval: Turonian
+  occurrences: 4
+  ma: [89.8, 93.9]
+  id: greenhorn-limestone-united-states
+- formation: Mancos Shale
+  group: ''
+  members: [lower shale]
+  country: United States
+  regions: [Arizona]
+  interval: Late Cenomanian–Early Turonian
+  occurrences: 4
+  ma: [89.8, 100.5]
+  id: mancos-shale-united-states
+- formation: Greenhorn
+  group: ''
+  members: [Bridge Creek Limestone]
+  country: United States
+  regions: [Colorado]
+  interval: Early Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: greenhorn-united-states
+- formation: Branderfleck
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Middle Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: branderfleck-austria
+- formation: Salinas
+  group: ''
+  members: []
+  country: Angola
+  regions: []
+  interval: Middle Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: salinas-angola
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/vector.svg
+  png: https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/raster/512x415.png
+  page: https://www.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab
+  attribution: Neale Monks
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Hamites
+  matched: Hamitidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Puebloites (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Puebloites
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

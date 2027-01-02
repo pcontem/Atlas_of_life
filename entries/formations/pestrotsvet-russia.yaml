@@ -3,26 +3,43 @@ name: Pestrotsvet
 rank: formation
 group: ''
 country: Russia
-regions: [Khabarovsk, Khabarovsk Krai, Krasnoyarsk Krai, Siberia, Yakutia, Yakutiya]
+regions:
+- Khabarovsk
+- Khabarovsk Krai
+- Khabarovskiy Kray
+- Krasnoyarsk Krai
+- Sakha
+- Siberia
+- Y
+- Yakutia
+- Yakutiya
 location:
-  lat: 57.667
-  lng: 131.2
-  basis: median of 20 PBDB collections that yielded the atlas genera
+  lat: 60.833
+  lng: 126.133
+  basis: median of 70 PBDB collections that yielded the atlas genera
 age:
   first_ma: 538.8
-  last_ma: 521.0
+  last_ma: 516.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- carbonate indet.
-- perireef or subreef
 - reef, buildup or bioherm
+- perireef or subreef
+- carbonate indet.
 - marine indet.
-lithology: ['"limestone"', dolomite, floatstone, marl]
+- deep subtidal shelf
+lithology: ['"limestone"', dolomite, wackestone, floatstone]
 pbdb_collections:
+- '10065'
+- '10067'
+- '10093'
 - '45847'
 - '45849'
+- '45850'
+- '45856'
 - '50314'
+- '50315'
 - '50319'
+- '50320'
 - '50321'
 - '50367'
 - '50368'
@@ -32,13 +49,56 @@ pbdb_collections:
 - '50418'
 - '50419'
 - '50420'
+- '80794'
 - '80796'
+- '80800'
+- '80802'
 - '80804'
+- '80807'
+- '80808'
 - '80809'
+- '80810'
+- '80811'
 - '80812'
+- '80813'
+- '80814'
+- '80815'
+- '80816'
+- '80866'
+- '80867'
+- '80876'
+- '81194'
+- '81195'
+- '81196'
+- '81197'
+- '81198'
+- '81200'
+- '81201'
+- '81203'
+- '81204'
+- '81205'
+- '81213'
+- '81214'
+- '81215'
+- '81216'
+- '81217'
+- '81218'
+- '81219'
+- '81220'
+- '81221'
+- '96245'
+- '96251'
+- '96391'
+- '96393'
+- '96394'
 - '96396'
 - '99465'
+- '174242'
 - '232845'
+- '232887'
+- '232888'
+- '232980'
+- '233071'
 includes: []
 summary: ''
 paleoenvironment: ''

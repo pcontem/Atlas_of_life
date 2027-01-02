@@ -1,0 +1,78 @@
+name: Orbicyathellus
+rank: genus
+parent: ajacicyathidae
+incertae_sedis: false
+placement_note: ''
+authority: Osadchaya 1973
+type_species: Orbicyathellus bogradi
+type_species_note: The only valid species.
+summary: A two-walled, cup-shaped early Cambrian sponge with radial septa, found in Russia and Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 521
+  last_ma: 516
+  early_interval: Stage 3
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Orbicyathellus bogradi
+  authority: Zadorozhnaya  et al. 1973
+  first_ma: 521
+  last_ma: 516
+  interval: Stage 3
+  reference: original description
+formations:
+- formation: Usa
+  group: ''
+  members: []
+  country: Russia
+  regions: [Khakasiya]
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: usa-russia
+- formation: Gavrilovka
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: gavrilovka-russia
+- formation: Egyin-Gol
+  group: ''
+  members: [Lower]
+  country: Mongolia
+  regions: []
+  interval: Atdabanian
+  occurrences: 1
+  ma: [516.0, 521.0]
+  id: egyin-gol-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Orbicyathellus (downloaded 2027-01-01).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Orbicyathellus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary composed from the PBDB record (group, age, countries) and the traits of its group; to be rewritten from
+    the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
